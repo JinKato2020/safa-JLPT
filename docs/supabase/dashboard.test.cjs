@@ -11,23 +11,64 @@ test('every dashboard script parses before any connection is attempted', () => {
   for (const [, source] of scripts) assert.doesNotThrow(() => new vm.Script(source));
 });
 
-test('analysis handles unavailable views independently', async () => {
+test('overview waits only for summary and signup, and a timed-out panel can retry independently', async () => {
   const html = fs.readFileSync(path.join(__dirname, 'dashboard.html'), 'utf8');
-  const source = html.slice(html.indexOf('async function loadAnalysis(){'), html.indexOf('const CONTENT_LEVELS ='));
-  for (const available of [true, false]) {
-    const nodes = {};
-    const rendered = [];
-    const ctx = {
-      _url: '', _key: '', api: () => null,
-      grabAll: async () => ({ facetAcc: available ? [] : {__err: true}, contentUsage: available ? {__err: true} : [] }),
-      dataOk: value => value && !value.__err,
-      $: id => nodes[id] ||= {}, renderTrend: () => {},
-      renderFacetAcc: () => rendered.push('facet'), renderContentUsage: () => rendered.push('content'),
-    };
-    await vm.runInNewContext(source + '\nloadAnalysis();', ctx);
-    assert.deepEqual(rendered, [available ? 'facet' : 'content']);
-    assert.match(nodes[available ? 'tContentUsage' : 'tFacetAcc'].innerHTML, /<td/);
+  const helpers = html.slice(html.indexOf('let dashboardSession;'), html.indexOf('function classifySections()'));
+  const loaders = html.slice(html.indexOf('function loadCore(){'), html.indexOf('const CONTENT_LEVELS'));
+  const calls = [], rendered = [], statuses = new Map(), pending = [];
+  const renderers = Object.fromEntries([
+    'Summary','Signups','Geo','Level','Stock','Devices','AvatarUsage','Trend','ContentUsage',
+    'FacetAcc','ScoreDist','MockDist','MockMonthly','Referrals','Friends','Bugs',
+  ].map(name=>['render'+name, ()=>rendered.push(name)]));
+  const response = (url,key,view) => {
+    calls.push(view);
+    return new Promise((resolve,reject)=>pending.push({resolve,reject}));
+  };
+  const ctx = { ...renderers, AbortController, api:response, apiRaw:response, $:()=>({}) };
+  const api = vm.runInNewContext(helpers + loaders + `
+    panelStatus = (id,message,retry) => statuses.set(id,{message,retry});
+    ({newDashboardSession,loadCore,loadAnalysis,loadDevices});
+  `, {...ctx,statuses});
+  const next = () => new Promise(resolve=>setImmediate(resolve));
+  api.newDashboardSession('https://example.test','test-key');
+  const core = api.loadCore();
+  await next();
+  assert.deepEqual(calls,['v_admin_summary']);
+  pending.shift().resolve([]);
+  await next();
+  assert.deepEqual(rendered,['Summary']);
+  assert.equal(calls[1],'v_admin_signups');
+  pending.shift().resolve([]);
+  await core;
+  assert.equal(calls.length,2);
+
+  const analysis = api.loadAnalysis();
+  await next();
+  assert.equal(calls.at(-1),'v_admin_learning_content_matrix');
+  pending.shift().reject(Object.assign(new Error('timeout'),{code:'57014'}));
+  await next();
+  assert.match(statuses.get('tContentUsage').message,/時間内/);
+  assert.equal(calls.at(-1),'v_admin_level');
+  const retry = statuses.get('tContentUsage').retry();
+  for(let i=0;i<7;i++){
+    assert.equal(pending.length,1);
+    pending.shift().resolve([]);
+    await next();
   }
+  await analysis;
+  assert.equal(calls.at(-1),'v_admin_learning_content_matrix');
+  pending.shift().resolve([]);
+  assert.equal(await retry,true);
+  assert.equal(statuses.get('tContentUsage').message,'');
+  assert.ok(rendered.includes('Level') && rendered.includes('ContentUsage'));
+
+  const devices = api.loadDevices();
+  await next();
+  assert.equal(calls.at(-1),'v_admin_devices');
+  pending.shift().reject(Object.assign(new Error('timeout'),{code:'57014'}));
+  await devices;
+  assert.equal(typeof statuses.get('avatarUsage').retry,'function');
+  assert.ok(rendered.includes('Summary'));
 });
 
 test('user study count renders in its actual column scope without summary helpers', () => {

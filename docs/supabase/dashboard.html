@@ -241,6 +241,7 @@
         <label><input type="radio" name="geowin" class="geowin" value="30"> 30日</label>
         <label><input type="radio" name="geowin" class="geowin" value="all"> 全体</label>
       </span></h2>
+    <div id="tGeoRetention"></div>
     <div class="scroll"><table id="tGeo"></table></div>
   </section>
 
@@ -334,6 +335,8 @@
       <span><span class="st st-free">無</span>無料</span>
       <span>※札にカーソルを当てると詳細</span>
     </div>
+    <div id="tStudyStarts"></div>
+    <div id="tCampaigns"></div>
     <div class="scroll"><table id="tDevices"></table></div>
   </section>
 
@@ -420,15 +423,19 @@ function simpleTbl(el, cols, rows, cellFns){
   el.innerHTML = head + body;
 }
 
-async function api(url, key, view){
-  const res = await fetch(`${url}/rest/v1/${view}?select=*`, { headers: { apikey: key, Authorization: `Bearer ${key}` } });
-  if(!res.ok){ throw new Error(`${view}: HTTP ${res.status}\n${await res.text()}`); }
-  return res.json();
+async function api(url, key, view, signal){
+  return apiRaw(url, key, view + '?select=*', signal);
 }
 // select/order/limit などのクエリを自分で付けて叩く版（bug_reports を新しい順・上限つきで直接読む用）。
-async function apiRaw(url, key, path){
-  const res = await fetch(`${url}/rest/v1/${path}`, { headers: { apikey: key, Authorization: `Bearer ${key}` } });
-  if(!res.ok){ throw new Error(`${path}: HTTP ${res.status}\n${await res.text()}`); }
+async function apiRaw(url, key, path, signal){
+  const res = await fetch(`${url}/rest/v1/${path}`, { signal, headers: { apikey: key, Authorization: `Bearer ${key}` } });
+  if(!res.ok){
+    const body = await res.text();
+    const error = new Error(`${path.split('?')[0]}: HTTP ${res.status}\n${body}`);
+    error.status = res.status;
+    try{ error.code = JSON.parse(body).code; }catch(_){}
+    throw error;
+  }
   return res.json();
 }
 
@@ -471,16 +478,104 @@ const TAB_OF = {
   trendCharts:'analysis', tContentUsage:'analysis', tFacetAcc:'analysis', tScoreDist:'analysis', tMockDist:'analysis', tMockMonthly:'analysis',
   tReferrals:'relations', tFriends:'relations', tBugs:'relations',
 };
-const TABS = [['core','概要'],['analysis','学習分析（重い）'],['relations','関係・報告'],['school','団体ライセンス']];
+const TABS = [['core','概要'],['analysis','学習分析'],['relations','関係・報告'],['school','団体ライセンス']];
 const loadedTabs = new Set();
 let curTab = 'core';
-let _url = '', _key = '';
-const dataOk = v => v && !v.__err;
+let dashboardSession;
 
-async function grabAll(map){
-  const R = {};
-  await Promise.all(Object.entries(map).map(async ([k,pr])=>{ try{ R[k] = await pr; }catch(e){ R[k] = { __err:e }; } }));
-  return R;
+// 同じ履歴を走査するビューのAPIリクエストを同時に実行しない。
+function newDashboardSession(url, key){
+  dashboardSession?.controller.abort();
+  return dashboardSession = {url, key, controller:new AbortController(), queue:Promise.resolve(), jobs:new Map()};
+}
+
+function panelStatus(id, message, retry, label='再取得'){
+  let status = $(id + 'Status');
+  if(!status){
+    status = document.createElement('div');
+    status.id = id + 'Status';
+    status.className = 'muted';
+    status.setAttribute('role', 'status');
+    $(id).closest('section').querySelector('h2').after(status);
+  }
+  status.textContent = message;
+  if(retry){
+    const button = document.createElement('button');
+    button.type = 'button';
+    button.className = 'ghost';
+    button.textContent = label;
+    button.addEventListener('click', retry);
+    status.append(' ', button);
+  }
+  status.hidden = !message && !retry;
+}
+
+function panelError(error){
+  if(error.code === '57014') return '集計が時間内に終わりませんでした。';
+  if(error.status === 401 || error.status === 403) return '接続キーと閲覧権限を確認してください。';
+  return '取得できませんでした。';
+}
+
+function loadPanel(id, session=dashboardSession){
+  if(!session || session.controller.signal.aborted) return;
+  const previous = session.jobs.get(id);
+  if(previous) return previous;
+  const {url,key,controller} = session;
+  const read = view => api(url,key,view,controller.signal);
+  const panels = {
+    kpi: ['v_admin_summary', rows => renderSummary(rows[0] || {})],
+    signupCharts: ['v_admin_signups', renderSignups],
+    tGeo: ['v_admin_geo', rows => { geoData = rows; renderGeo(); }],
+    tGeoRetention: ['v_admin_retention_geo', rows => { geoRet = rows; renderGeo(); }],
+    tLevel: ['v_admin_level', renderLevel],
+    tStock: ['v_admin_stock', renderStock],
+    tDevices: ['v_admin_devices', rows => { devData = rows; renderDevices(); renderAvatarUsage(); }],
+    tStudyStarts: ['v_admin_study_sessions', rows => {
+      const counts = new Map(rows.map(row=>[row.merge_key,row]));
+      devData = devData.map(row=>{
+        const count = counts.get(row.account_id || row.anon_id);
+        return {...row, study_sessions:count?.study_sessions ?? null, study_measured_since:count?.measured_since ?? null,
+          study_legacy_completed:count?.legacy_completed_sessions ?? 0};
+      });
+      renderDevices();
+    }],
+    tCampaigns: ['free_pro_campaigns?select=region&active=eq.true', rows => {
+      campaignRegions = rows.map(row=>String(row.region||'').toUpperCase()).filter(Boolean);
+      renderDevices();
+    }],
+    trendCharts: ['v_admin_daily', rows => { dailyData = rows; renderTrend(); }],
+    tContentUsage: ['v_admin_learning_content_matrix', renderContentUsage],
+    tFacetAcc: ['v_admin_facet_acc', renderFacetAcc],
+    tScoreDist: ['v_admin_score_dist', renderScoreDist],
+    tMockDist: ['v_admin_mock_dist', renderMockDist],
+    tMockMonthly: ['v_admin_mock_monthly', renderMockMonthly],
+    tReferrals: ['v_admin_referrals', renderReferrals],
+    tFriends: ['v_admin_friends', renderFriends],
+    tBugs: ['bug_reports?select=*&order=created_at.desc&limit=500', renderBugs],
+  };
+  const statusIds = id==='tDevices' ? ['tDevices','avatarUsage'] : [id];
+  const status = (message,retry) => statusIds.forEach(target=>panelStatus(target,message,retry));
+  const [view, render] = panels[id];
+  status('取得待ち…');
+  const job = session.queue.then(async ()=>{
+    if(controller.signal.aborted) return;
+    status('読み込み中…');
+    try{
+      const rows = view.includes('?') ? await apiRaw(url,key,view,controller.signal) : await read(view);
+      if(controller.signal.aborted) return;
+      render(rows);
+      status('');
+      $('updated').textContent = '最終取得 ' + new Date().toLocaleString('ja-JP');
+      return true;
+    }catch(error){
+      if(controller.signal.aborted) return;
+      session.jobs.delete(id);
+      status(panelError(error), ()=>id==='tDevices' ? loadDevices(session) : id==='tGeo' ? loadGeo(session) : loadPanel(id,session));
+    }
+  });
+  session.queue = job;
+  session.jobs.set(id,job);
+  return job;
 }
 
 function classifySections(){
@@ -513,13 +608,17 @@ function applyTabVisibility(name){
 }
 
 async function showTab(name){
+  const session = dashboardSession;
   curTab = name;
   applyTabVisibility(name);
   // 団体ライセンスは軽い(学校/先生/人数だけ)ので、開くたびに最新化する。他タブは一度読んだらキャッシュ。
-  if(name !== 'school' && loadedTabs.has(name)) return;
+  if(name !== 'school' && loadedTabs.has(name)){
+    if(name==='core' && devData.length) freezeCols();
+    return;
+  }
   loadedTabs.add(name);
   try{ await loadTab(name); }
-  catch(e){ loadedTabs.delete(name); $('err').textContent = 'エラー: ' + e.message; }
+  catch(e){ if(session === dashboardSession){ loadedTabs.delete(name); $('err').textContent = 'エラー: ' + e.message; } }
 }
 
 function loadTab(name){
@@ -534,59 +633,25 @@ async function loadSchoolTab(){
   try{ await schoolLoad(); }catch(_){}
 }
 
-// 概要タブ（常用・比較的軽い）＝既定で即読み込み。
-async function loadCore(){
-  const R = await grabAll({
-    summary: api(_url,_key,'v_admin_summary'),
-    geo:     api(_url,_key,'v_admin_geo'),
-    retGeo:  api(_url,_key,'v_admin_retention_geo'),
-    level:   api(_url,_key,'v_admin_level'),
-    stock:   api(_url,_key,'v_admin_stock'),
-    devices: api(_url,_key,'v_admin_devices'),
-    studyStarts: api(_url,_key,'v_admin_study_sessions'),
-    signups: api(_url,_key,'v_admin_signups'),
-    campaigns: apiRaw(_url,_key,'free_pro_campaigns?select=region&active=eq.true'),
-  });
-  // 主要ビューが落ちたら全体エラーに倒す（キー/権限ミスの早期検知）。定着率は任意。
-  for(const k of ['summary','geo','level','stock','devices']){ if(!dataOk(R[k])) throw R[k].__err; }
-  renderSummary(R.summary[0]||{});
-  geoData = R.geo || []; geoRet = dataOk(R.retGeo) ? (R.retGeo||[]) : []; renderGeo();
-  renderLevel(R.level);
-  renderStock(R.stock);
-  // 系統A(地域キャンペーンPro)の対象地域。free_pro_campaigns(active=true)。テーブル未作成でも他は壊さない(任意)。
-  campaignRegions = dataOk(R.campaigns) ? (R.campaigns||[]).map(x=>String(x.region||'').toUpperCase()).filter(Boolean) : [];
-  const studyStarts = new Map((dataOk(R.studyStarts) ? R.studyStarts : []).map(r=>[r.merge_key,r]));
-  devData = (R.devices || []).map(r=>{
-    const count = studyStarts.get(r.account_id || r.anon_id);
-    return {...r, study_sessions:count?.study_sessions ?? null, study_measured_since:count?.measured_since ?? null, study_legacy_completed:count?.legacy_completed_sessions ?? 0};
-  });
-  renderDevices(); renderAvatarUsage();
-  if(dataOk(R.signups)) renderSignups(R.signups);
-  else $('signupCharts').innerHTML = `<div class="empty">登録者推移のビューが未作成です。docs/supabase/dashboard_views.sql を SQL Editor で（再）実行してください。</div>`;
+// 概要はサマリーから表示し、大きい明細はボタンを押したときだけ読む。
+function loadCore(){
+  return Promise.all([loadPanel('kpi'),loadPanel('signupCharts')]);
 }
 
-// 学習分析タブ（重い＝tel_event/tel_mock を集計）＝タブを開いた時だけ取得。
-async function loadAnalysis(){
-  const R = await grabAll({
-    daily:       api(_url,_key,'v_admin_daily'),
-    contentUsage: api(_url,_key,'v_admin_learning_content_matrix'),
-    facetAcc:    api(_url,_key,'v_admin_facet_acc'),
-    scoreDist:   api(_url,_key,'v_admin_score_dist'),
-    mockDist:    api(_url,_key,'v_admin_mock_dist'),
-    mockMonthly: api(_url,_key,'v_admin_mock_monthly'),
-  });
-  if(dataOk(R.daily)){ dailyData = R.daily||[]; renderTrend(); }
-  else { dailyData = []; $('trendCharts').innerHTML = `<div class="empty">成長推移のビューが未作成です。docs/supabase/dashboard_views.sql を SQL Editor で（再）実行してください。</div>`; }
-  if(dataOk(R.facetAcc)) renderFacetAcc(R.facetAcc);
-  else $('tFacetAcc').innerHTML = `<tr><td class="empty">分野別正解率のビューが未作成です。docs/supabase/dashboard_views.sql を SQL Editor で（再）実行してください。</td></tr>`;
-  if(dataOk(R.contentUsage)) renderContentUsage(R.contentUsage);
-  else $('tContentUsage').innerHTML = '<tr><td class="empty">集計の接続を確認してください。初回設定は docs/supabase/dashboard_content_usage.sql を実行します。</td></tr>';
-  if(dataOk(R.scoreDist)) renderScoreDist(R.scoreDist);
-  else $('tScoreDist').innerHTML = `<tr><td class="empty">予想得点・カバー率の分布ビューが未作成です。docs/supabase/dashboard_views.sql を SQL Editor で（再）実行してください。</td></tr>`;
-  if(dataOk(R.mockDist)) renderMockDist(R.mockDist);
-  else $('tMockDist').innerHTML = `<tr><td class="empty">模試得点分布ビューが未作成です。docs/supabase/dashboard_views.sql を（再）実行してください。</td></tr>`;
-  if(dataOk(R.mockMonthly)) renderMockMonthly(R.mockMonthly);
-  else $('tMockMonthly').innerHTML = `<tr><td class="empty">模試月次ビューが未作成です。docs/supabase/dashboard_views.sql を（再）実行してください。</td></tr>`;
+async function loadGeo(session=dashboardSession){
+  if(await loadPanel('tGeo',session)) return loadPanel('tGeoRetention',session);
+}
+
+async function loadDevices(session=dashboardSession){
+  if(await loadPanel('tDevices',session)){
+    return Promise.all([loadPanel('tCampaigns',session),loadPanel('tStudyStarts',session)]);
+  }
+}
+
+function loadAnalysis(){
+  return Promise.all([
+    'tContentUsage','tLevel','trendCharts','tFacetAcc','tScoreDist','tMockDist','tMockMonthly','tStock'
+  ].map(id=>loadPanel(id)));
 }
 
 const CONTENT_LEVELS = ['N5', 'N4', 'N3'];
@@ -692,18 +757,8 @@ function renderContentUsage(rows){
 }
 
 // 関係・報告タブ（紹介・友だち・バグ）＝タブを開いた時だけ取得。
-async function loadRelations(){
-  const R = await grabAll({
-    referrals: api(_url,_key,'v_admin_referrals'),
-    friends:   api(_url,_key,'v_admin_friends'),
-    bugs:      apiRaw(_url,_key,'bug_reports?select=*&order=created_at.desc&limit=500'),
-  });
-  if(dataOk(R.referrals)) renderReferrals(R.referrals);
-  else $('tReferrals').innerHTML = `<tr><td class="empty">紹介ビューが未作成です。docs/supabase/dashboard_views.sql を SQL Editor で（再）実行してください。</td></tr>`;
-  if(dataOk(R.friends)) renderFriends(R.friends);
-  else $('tFriends').innerHTML = `<tr><td class="empty">友だちビューが未作成です。docs/supabase/dashboard_views.sql を SQL Editor で（再）実行してください。</td></tr>`;
-  if(dataOk(R.bugs)) renderBugs(R.bugs);
-  else $('tBugs').innerHTML = `<tr><td class="empty">bug_reports テーブルが未作成です。docs/supabase/bug_reports.sql を SQL Editor で実行してください。</td></tr>`;
+function loadRelations(){
+  return Promise.all(['tReferrals','tFriends','tBugs'].map(id=>loadPanel(id)));
 }
 
 async function loadAll(){
@@ -712,20 +767,33 @@ async function loadAll(){
   $('err').textContent = '';
   if(!url || !key){ $('err').textContent = 'URL と service_role キーを入力してください。'; return; }
   saveConnection(url, key);
-  _url = url; _key = key;
-  try{
-    classifySections();
-    buildTabBar();
-    loadedTabs.clear();               // 再読込＝全タブを取り直し対象に戻す
-    await loadCore();                  // 既定タブ「概要」だけ先に取得（重い分析は開いた時に読む）
-    loadedTabs.add('core');
-    $('app').style.display = '';
-    await showTab(curTab || 'core');   // 前回開いていたタブを復元（core以外なら遅延取得）
-    $('updated').textContent = '最終取得 ' + new Date().toLocaleString('ja-JP');
-  }catch(e){
-    $('err').textContent = 'エラー: ' + e.message +
-      '\n（ビュー未作成なら docs/supabase/dashboard_views.sql を SQL Editor で実行。401/permission なら service_role キーを確認）';
+  const restore = dashboardSession?.url === url && dashboardSession?.key === key
+    ? ['tGeo','tDevices'].filter(id=>dashboardSession.jobs.has(id)) : [];
+  const session = newDashboardSession(url,key);
+  classifySections();
+  buildTabBar();
+  loadedTabs.clear();
+  $('updated').textContent = '';
+  geoData = []; geoRet = []; devData = []; campaignRegions = null;
+  selected.clear();
+  updateSelBar();
+  $('devCount').textContent = '';
+  for(const id of ['kpi','signupCharts','tGeo','tGeoRetention','tLevel','tStock','tDevices','tStudyStarts','tCampaigns',
+    'avatarUsage','trendCharts','tFacetAcc','tContentUsage','tScoreDist','tMockDist','tMockMonthly','tReferrals','tFriends','tBugs']){
+    $(id).innerHTML = '';
+    $(id + 'Status')?.remove();
   }
+  panelStatus('tGeo','',()=>loadGeo(session),'国・地域別の集計を表示');
+  for(const id of ['tDevices','avatarUsage']){
+    panelStatus(id,'',()=>loadDevices(session),id==='tDevices'?'利用者一覧を表示':'アバター集計を表示');
+  }
+  $('app').style.display = '';
+  applyTabVisibility(curTab);
+  const core = loadCore();
+  loadedTabs.add('core');
+  if(curTab!=='core') void showTab(curTab);
+  const restored = restore.map(id=>id==='tGeo' ? loadGeo(session) : loadDevices(session));
+  await Promise.all([core,...restored]);
 }
 
 function renderSummary(s){
@@ -1166,7 +1234,7 @@ function proCell(r){
 // ── 系統A: 地域キャンペーンPro(完全無料) ──
 // キャンペーンは端末のOS地域設定(regionCode)で判定され、サーバーに保存されない([[free_pro_campaign]])。
 // 正確表示にはアプリが送る device_region を使い、未送信(旧版/旧匿名)は IP国(geo_country)で推定(ズレ得る)。
-let campaignRegions = []; // free_pro_campaigns(active=true) の対象地域。loadCoreでセット。'ALL'=全世界。
+let campaignRegions = null; // null = 未取得。'ALL'=全世界。
 function campaignStatus(r){
   const dev = String(r.device_region||'').toUpperCase(); // 端末OS地域(正確=キャンペーン判定の実値)
   const ip  = String(r.geo_country||'').toUpperCase();    // IP国(フォールバック=推定)
@@ -1176,6 +1244,7 @@ function campaignStatus(r){
   return { on:null, approx:false, code:'' }; // 端末地域もIP国も無い=判定不能
 }
 function campaignCell(r){
+  if(!campaignRegions) return st('st-none', '—', '地域キャンペーンの対象地域を取得していません');
   const s = campaignStatus(r);
   if(s.on===null) return st('st-none', '?', '系A 不明: 端末の地域設定もIP国も無い(匿名の旧版など)。キャンペーンProの判定ができません');
   const code = esc(s.code ? countryLabel(s.code) : '—') + (s.approx ? '~' : '');  // 国名(日本/ベトナム…)。表に無いコードはそのまま
@@ -1629,7 +1698,7 @@ $('tDevices').addEventListener('click', (ev)=>{
   const th = ev.target.closest('th.sortable');
   if(th){ const k = th.dataset.k; if(k===sortKey){ sortDir = -sortDir; } else { sortKey = k; sortDir = (k==='who'||k==='level'||k==='kind')?1:-1; } renderDevices(); }
 });
-$('search').addEventListener('input', renderDevices);
+$('search').addEventListener('input', ()=>{ if(devData.length) renderDevices(); });
 // 行チェック / ヘッダーの全選択(表示中のみ)。同じ匿名IDの行はまとめて反映される。
 $('tDevices').addEventListener('change', (ev)=>{
   const cb = ev.target.closest('input.rowchk');
@@ -1638,7 +1707,7 @@ $('tDevices').addEventListener('change', (ev)=>{
   if(all){ const f = displayedRows(); f.forEach(r=> all.checked ? selected.add(rowKey(r)) : selected.delete(rowKey(r))); renderDevices(); }
 });
 $('btnDel').addEventListener('click', openDeleteModal);
-$('btnClear').addEventListener('click', ()=>{ selected.clear(); renderDevices(); });
+$('btnClear').addEventListener('click', ()=>{ selected.clear(); if(devData.length) renderDevices(); });
 $('modal').addEventListener('click', (ev)=>{ if(ev.target.id==='modal') closeModal(); });
 // レベル表示チェックボックス(成長推移／分野別正解率／予想得点・カバー率)。onのレベルだけ手元データで描き直す(再取得不要)。
 document.addEventListener('change', (ev)=>{
