@@ -18,7 +18,12 @@ function main() {
     if (rel === '_manifest.json') continue;
     const text = readFileSync(abs, 'utf8');
     let count = 0;
-    if (rel.endsWith('.json')) { const j = JSON.parse(text); count = Array.isArray(j.items) ? j.items.length : (j.items ? Object.keys(j.items).length : 0); }
+    if (rel.endsWith('.json')) {
+      const j = JSON.parse(text);
+      // N2・N1の作問在庫もここに保存する。学習画面で提供中の級だけを同梱・OTAの目録に載せる。
+      if (rel.startsWith('problems/') && ['N2', 'N1'].includes(j.level)) continue;
+      count = Array.isArray(j.items) ? j.items.length : (j.items ? Object.keys(j.items).length : 0);
+    }
     files[rel] = { text, count };
   }
   const jsonPaths = Object.keys(files).filter((p) => p.endsWith('.json')).sort();
