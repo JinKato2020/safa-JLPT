@@ -3,8 +3,9 @@ import { join } from 'node:path';
 import releasedIds from './upperReleasedIds.json';
 
 export function buildUpperRelease() {
-  const released = new Set([...releasedIds.claudeReviewed, ...releasedIds.kanjiReading]);
-  if (released.size !== releasedIds.claudeReviewed.length + releasedIds.kanjiReading.length) {
+  const approvedIds = Object.values(releasedIds).flat();
+  const released = new Set(approvedIds);
+  if (released.size !== approvedIds.length) {
     throw new Error('N1/N2 release contains duplicate approved IDs');
   }
   const remaining = new Set(released);

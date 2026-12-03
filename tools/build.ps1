@@ -9,6 +9,7 @@
     tools\build.ps1 -Message "..." -NoWatch         # dispatch まで（監視しない＝既定の運用方針）
 
   やること: manifest再生成 → テスト+tsc → commit → push → Build番号算出 → dispatch → 監視(-NoWatch で省略)
+  iOSを含むビルドは、IPA作成後に必ずTestFlightへ提出する。
   Build番号 = 3000 + commit数（push後に数える。2026-10-17 squashで base 2000→3000・workflowと一致必須）
   ※アプリの実体はリポジトリ直下（submodule 撤去・独立化で app/ は廃止）。$APP=リポジトリルート。
 
@@ -217,7 +218,7 @@ Write-Host "  commits=$commits -> Build $build"
 
 # ---- 7. dispatch -----------------------------------------------------------
 Step 7 "ビルド起動（platforms=$Platforms / variant=$Variant）"
-gh workflow run build-jlpt.yml -f platforms=$Platforms -f build_number=$build -f variant=$Variant
+gh workflow run build-jlpt.yml --ref main -f platforms=$Platforms -f build_number=$build -f variant=$Variant
 if ($LASTEXITCODE -ne 0) { Die 'dispatch に失敗しました。' }
 Start-Sleep -Seconds 8
 $runId = gh run list --workflow=build-jlpt.yml --event workflow_dispatch --limit 1 --json databaseId -q '.[0].databaseId'

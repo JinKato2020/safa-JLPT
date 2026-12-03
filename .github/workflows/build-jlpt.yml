@@ -4,7 +4,7 @@ run-name: "${{ inputs.build_number && format('{0} — {1} {2} ビルド', inputs
 # =============================================================================
 # まいにちJLPT — 1ワークフローに統合(ユーザー要望 2026-07-17):
 #  ① deploy-pages  : push(main)時 → GitHub Pages 配信(聴解音声/法務ページ/辞書/問題コンテンツ)
-#  ② build-ios     : 手動時 → iOS ビルド & TestFlight 提出 (com.safa.jlpt)
+#  ② build-ios     : 手動時 → iOS ビルド & 必須の TestFlight 提出 (com.safa.jlpt)
 #  ③ build-android : 手動時 → Android AAB → Play内部テスト(internal)へ自動提出 (App C枠 com.safa.english)
 #                    ※internal=審査なしで即時反映=iOS TestFlight 相当(2026-09-04 alphaから変更)。テスターはPlayの「内部テスト」トラックに登録が必要。
 #  「ビルドして」= iOS+Android 両方が既定(platforms=both)。②③は別ランナーで並列に走る。
@@ -55,12 +55,6 @@ on:
         required: false
         default: ''
         type: string
-      submit:
-        description: 'iOS: ビルド後 TestFlight へ提出(既定true)'
-        required: false
-        default: 'true'
-        type: choice
-        options: ['true', 'false']
       aab:
         description: 'Android: AAB(Play提出形式)を生成。既定ON。※ONだとAABのみ生成＝実機直挿し用APKは出ない'
         type: boolean
@@ -422,6 +416,7 @@ jobs:
             archive
 
       - name: Export IPA
+        id: export_ipa
         run: |
           set -o pipefail
           cd ios
@@ -429,32 +424,47 @@ jobs:
             -archivePath build/App.xcarchive \
             -exportPath build \
             -exportOptionsPlist ../ExportOptions.plist
-          IPA_PATH=$(find build -name "*.ipa" | head -1)
-          if [ -z "$IPA_PATH" ]; then echo "::error::IPA export failed"; exit 1; fi
-          echo "::notice::IPA created: $IPA_PATH"
-
-      - name: Upload IPA artifact
-        uses: actions/upload-artifact@v5
-        with:
-          name: ios-ipa-jlpt-build-${{ env.BUILD_NUMBER }}
-          path: ios/build/*.ipa
-          retention-days: 30
+          shopt -s nullglob
+          ipa_files=(build/*.ipa)
+          if (( ${#ipa_files[@]} != 1 )); then
+            echo "::error::Expected one exported IPA, found ${#ipa_files[@]}"
+            exit 1
+          fi
+          echo "::notice::IPA created: ${ipa_files[0]}"
+          echo "path=ios/${ipa_files[0]}" >> "$GITHUB_OUTPUT"
 
       - name: Upload to TestFlight
-        if: ${{ inputs.submit != 'false' }}
         env:
+          IPA_PATH: ${{ steps.export_ipa.outputs.path }}
           KEY_ID_RAW: ${{ secrets.APP_STORE_CONNECT_KEY_ID }}
           ISSUER_ID_RAW: ${{ secrets.APP_STORE_CONNECT_ISSUER_ID }}
           KEY_B64: ${{ secrets.APP_STORE_CONNECT_API_KEY_BASE64 }}
         run: |
+          set -eo pipefail
           KEY_ID=$(printf '%s' "$KEY_ID_RAW" | tr -d '\r\n[:space:]')
           ISSUER_ID=$(printf '%s' "$ISSUER_ID_RAW" | tr -d '\r\n[:space:]')
-          mkdir -p ~/.appstoreconnect/private_keys
-          printf '%s' "$KEY_B64" | base64 --decode > ~/.appstoreconnect/private_keys/AuthKey_${KEY_ID}.p8
-          IPA_PATH=$(find ios/build -name "*.ipa" | head -1)
+          if [ -z "$KEY_ID" ] || [ -z "$ISSUER_ID" ] || [ -z "$KEY_B64" ]; then
+            echo "::error::TestFlight 提出に必要な App Store Connect 認証情報がありません"
+            exit 1
+          fi
+          umask 077
+          key_dir="$HOME/.appstoreconnect/private_keys"
+          key_file="$key_dir/AuthKey_${KEY_ID}.p8"
+          mkdir -p "$key_dir"
+          trap 'rm -f -- "$key_file"' EXIT
+          printf '%s' "$KEY_B64" | base64 --decode > "$key_file"
           echo "::notice::Uploading $IPA_PATH to TestFlight..."
           xcrun altool --upload-app --file "$IPA_PATH" --type ios --apiKey "$KEY_ID" --apiIssuer "$ISSUER_ID"
-          rm -rf ~/.appstoreconnect
+          echo "::notice::TestFlight upload accepted for build ${BUILD_NUMBER}."
+          echo "TestFlight upload accepted for build ${BUILD_NUMBER}." >> "$GITHUB_STEP_SUMMARY"
+
+      - name: Upload IPA artifact
+        if: ${{ !cancelled() && steps.export_ipa.outcome == 'success' }}
+        uses: actions/upload-artifact@v5
+        with:
+          name: ios-ipa-jlpt-build-${{ env.BUILD_NUMBER }}
+          path: ${{ steps.export_ipa.outputs.path }}
+          retention-days: 30
 
   # ③ Androidビルド(手動時のみ)。App C(com.safa.english)の既存Play枠へ「上書き」する AAB/APK。
   #    ・applicationId=com.safa.english(app.json)・versionCode=2000+commit(App C現1270より上)。

@@ -16,11 +16,42 @@ import { rehydrateBanks } from './rehydrate';
 
 test('公開教材は採用した問題IDだけで、大問と級の区分を保持する', () => {
   const ids = release.files.flatMap((f) => f.items.map((q) => q.id));
-  assert.deepEqual(ids.sort(), [...releaseIds.claudeReviewed, ...releaseIds.kanjiReading].sort());
+  assert.deepEqual(ids.sort(), Object.values(releaseIds).flat().sort());
   assert.equal(new Set(ids).size, ids.length);
   for (const id of ['N2-13g', 'N2-14h', 'N2-L3i', 'N1-L4g', 'N1-L4h', 'N1-L5i', 'N2-L1g']) assert.ok(!ids.includes(id));
   const raw = { level: 'N1', daimon: 'naiyou_tan', items: [{ id: 'N1-unreviewed' }] };
   assert.deepEqual(rehydrateBanks({ 'problems/dokkai/naiyou_tan_N1.json': raw }).READING, []);
+});
+
+test('追加の文章の文法と語形成を級別に出題できる', () => {
+  const added = new Set<string>(releaseIds.passageGrammarAndWordFormation);
+  for (const level of ['N1', 'N2'] as const) {
+    const sets = passageGrammarSetsFor(level).filter((set) => added.has(set.id));
+    assert.equal(sets.length, 20);
+    for (const set of sets) {
+      assert.equal(set.questions.length, 5, set.id);
+      for (const [index, question] of set.questions.entries()) {
+        assert.equal(question.blankNo, index + 1, question.id);
+        assert.ok(set.passages[0].body.includes('【' + question.blankNo + '】'), question.id);
+        assert.equal(new Set(question.choices).size, 4, question.id);
+        assert.equal(dictionaryItemById(question.pointId ?? '')?.type, 'grammar', question.id);
+      }
+      const answers = new Map(set.questions.map((q) => [q.id, q.choices[q.answerIndex]]));
+      for (const item of presentPassageQuestions(set)) {
+        const question = item.questions[0];
+        assert.equal(question.choices[question.answerIndex], answers.get(question.id), question.id);
+      }
+    }
+  }
+  const formation = UPPER_CHOICE_BANK.filter((item) => item.daimon === 'word_formation' && added.has(item.id));
+  assert.equal(formation.length, 100);
+  for (const item of formation) {
+    assert.equal(item.level, 'N2', item.id);
+    const q = questionForUnit(item.id, () => 0.5);
+    assert.ok(q, item.id);
+    assert.equal(q.choices[q.answerIndex], item.answer, item.id);
+    assert.equal(dictionaryItemById(q.saveRef?.id ?? '')?.type, 'vocab', item.id);
+  }
 });
 
 test('N1/N2の設定から全37形式に到達し、語彙・文法の出題を正本辞書に結びつける', () => {
@@ -45,6 +76,33 @@ test('N1/N2の設定から全37形式に到達し、語彙・文法の出題を�
     const state = { ...INITIAL_STATE, settings: { ...INITIAL_STATE.settings, level } };
     assert.ok(buildExamMix(level, state, 0).length > 0);
     assert.ok(Number.isFinite(expectedScoreFor(state, 0).score));
+  }
+});
+
+test('上級の四択は保存時の順番によらずシャッフルし、正答を追従させる', () => {
+  const samples = [
+    [0.75, 0.75, 0.75],
+    [0.75, 0.75, 0],
+    [0.75, 0, 0],
+    [0, 0, 0],
+  ];
+
+  for (const bank of UPPER_CHOICE_BANK) {
+    const expected = [...new Set([bank.answer, ...bank.choices])].sort();
+    for (const useMock of [false, true]) {
+      for (const [position, values] of samples.entries()) {
+        const draws = values.values();
+        const question = questionForUnit(bank.id, () => {
+          const draw = draws.next();
+          assert.ok(!draw.done, bank.id);
+          return draw.value;
+        }, useMock);
+        assert.ok(question, bank.id);
+        assert.equal(question.answerIndex, position, bank.id);
+        assert.equal(question.choices[position], bank.answer, bank.id);
+        assert.deepEqual([...question.choices].sort(), expected, bank.id);
+      }
+    }
   }
 });
 
