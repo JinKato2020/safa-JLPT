@@ -1,3 +1,4 @@
+import { passageStudyAttempts } from '../data/answerStudy';
 import StudyLayout from '../components/StudyLayout';
 import { useStudyColors } from '../components/StudyPresentation';
 // ミニ読解。お知らせ/メール/メモ等の本文を読み、4択で自動採点(重み3=mini)→読解リング点灯。
@@ -8,16 +9,16 @@ import { SafeAreaView } from 'react-native-safe-area-context';
 import { useNavigation, useRoute, type RouteProp } from '@react-navigation/native';
 import { spacing, radius, type as ty, type ThemeColors } from '../theme';
 import { useAppState } from '../store/store';
-import { useT, meaningL1 } from '../i18n';
+import { useT } from '../i18n';
 import { progressSnapshot } from '../store/selectors';
 import AfterStudyReward from '../components/AfterStudyReward';
 import { walletPoints } from '../store/wallet';
-import { resolveStudiedWords, type StudiedQuestion } from '../data/studiedWords';
+import type { StudiedQuestion } from '../data/studiedWords';
 
 import DevIdPicker from '../components/DevIdPicker';
 import { readingItemsFor, readingItemsForSub } from '../data';
 import PassageSetPlayer from '../components/PassageSetPlayer';
-import { readingToSet, type PassageSet } from '../quiz/passageSet';
+import { presentPassageQuestions, readingToSet, studyPassageKey, type PassageSet } from '../quiz/passageSet';
 import type { RootStackParamList } from '../navigation/types';
 import { sample } from '../quiz/quiz';
 import { effectiveP } from '../engine/engine';
@@ -47,9 +48,10 @@ export default function ReadingScreen() {
     const needy = all.filter((p) => p.questions.some((q) => { const st = state.items[q.id]; return !st || effectiveP(st, now) < 0.6; }));
     const rest = all.filter((p) => !needy.includes(p));
     const passages = [...sample(needy, SESSION_PASSAGES), ...sample(rest, SESSION_PASSAGES)].slice(0, SESSION_PASSAGES);
-    return passages.map(readingToSet);
+    return passages.flatMap((p) => presentPassageQuestions(readingToSet(p)));
   });
   const [idx, setIdx] = useState(0);
+  const [reviewList, setReviewList] = useState<StudiedQuestion[]>([]);
   const [pickerOpen, setPickerOpen] = useState(false); // 開発用: 問題IDタップで同じ大問の全問へジャンプ
   const [before] = useState(() => progressSnapshot(state, Date.now()));
   const [walletStart] = useState(() => walletPoints(state));
@@ -59,12 +61,12 @@ export default function ReadingScreen() {
   // 【開発用】同じ大問(小区分 sub。無い時=読解全体)の全問へジャンプ。開発ビルド or バージョン7回タップで解禁した端末のみ。
   const devTools = __DEV__ || state.settings.devToolsUnlocked === true;
   const devSets = useMemo(
-    () => (devTools ? (sub ? readingItemsForSub(state.settings.level, sub) : readingItemsFor(state.settings.level)).map(readingToSet) : []),
+    () => (devTools ? (sub ? readingItemsForSub(state.settings.level, sub) : readingItemsFor(state.settings.level)).flatMap((p) => presentPassageQuestions(readingToSet(p))) : []),
     [devTools, sub, state.settings.level],
   );
-  const devIds = useMemo(() => devSets.map((st) => st.id), [devSets]);
+  const devIds = useMemo(() => devSets.map(studyPassageKey), [devSets]);
   const jumpTo = (id: string) => {
-    const pos = devSets.findIndex((st) => st.id === id);
+    const pos = devSets.findIndex((st) => studyPassageKey(st) === id);
     if (pos < 0) return;
     setSets(devSets);
     setIdx(pos);
@@ -75,31 +77,13 @@ export default function ReadingScreen() {
   if (!gateAllowed) return <LimitReachedSheet onClose={() => nav.goBack()} />;
 
   if (!set) {
-    // セッション内で回答した全設問のうち、最終的に正解だった数(reps>0=直近の quizAnswer が正解=SRSのgood判定)。
-    const allQuestionIds = sets.flatMap((st) => st.questions.map((q) => q.id));
-    const answered = allQuestionIds.length;
-    const correct = allQuestionIds.filter((id) => (state.items[id]?.reps ?? 0) > 0).length;
+    const answered = reviewList.length;
+    const correct = reviewList.filter((q) => q.correct).length;
     const after = progressSnapshot(state, Date.now());
-    // 読解の設問に文法点(pointId)があれば学習語として拾う(正誤=reps>0。無ければ単語リストは空=同UI)。
-    const studiedRefs = sets.flatMap((st) => st.questions).filter((q) => q.pointId).map((q) => ({ ref: { type: 'grammar' as const, id: q.pointId! }, correct: (state.items[q.id]?.reps ?? 0) > 0 }));
-    // 問題の見直し(本文つき)。設問ごとに本文＋問題＋選択肢＋正誤を持たせて全画面へ。
-    const reviewList: StudiedQuestion[] = sets.flatMap((st) => {
-      const passage = st.passages.map((p) => (p.title ? p.title + '\n' : '') + (p.body ?? '')).join('\n\n').trim();
-      return st.questions.map((q, qi) => ({
-        passage: passage || undefined,
-        question: q.q ?? '',
-        choices: q.choices,
-        answerIndex: q.answerIndex,
-        explain: q.explain,
-        correct: (state.items[q.id]?.reps ?? 0) > 0,
-        label: q.q && q.q.trim() ? q.q : st.passages[0]?.title || `問題 ${qi + 1}`,
-      }));
-    });
     return (
       <SafeAreaView style={s.c}>
         <ScrollView contentContainerStyle={s.doneBody}>
           <AfterStudyReward
-            words={resolveStudiedWords(studiedRefs, meaningL1(state.settings))}
             reviewList={reviewList}
             shellsEarned={Math.max(0, walletPoints(state) - walletStart)}
             scored={after.touched - before.touched}
@@ -117,9 +101,10 @@ export default function ReadingScreen() {
   }
 
   return (
-    <StudyLayout scrollable={false} current={idx + 1} total={sets.length} title={route.params?.title} id={set.id} onClose={() => nav.goBack()} onPressId={devTools ? () => setPickerOpen(true) : undefined} onReport={() => (nav.navigate as (n: string, p?: Record<string, unknown>) => void)('BugReport', { itemId: set.id, level: state.settings.level, daimon: route.params?.title, screen: 'Reading' })} reportA11y={t('bug.report')} >
-      {devTools ? <DevIdPicker visible={pickerOpen} ids={devIds} currentId={set.id} onPick={jumpTo} onClose={() => setPickerOpen(false)} /> : null}
-      <PassageSetPlayer key={set.id} set={set} isLast={idx + 1 >= sets.length} onNext={() => setIdx((i) => i + 1)} />
+    <StudyLayout scrollable={false} current={idx + 1} total={sets.length} title={route.params?.title} id={studyPassageKey(set)} onClose={() => nav.goBack()} onPressId={devTools ? () => setPickerOpen(true) : undefined} onReport={() => (nav.navigate as (n: string, p?: Record<string, unknown>) => void)('BugReport', { itemId: studyPassageKey(set), level: state.settings.level, daimon: route.params?.title, screen: 'Reading' })} reportA11y={t('bug.report')} >
+      {devTools ? <DevIdPicker visible={pickerOpen} ids={devIds} currentId={studyPassageKey(set)} onPick={jumpTo} onClose={() => setPickerOpen(false)} /> : null}
+      <PassageSetPlayer key={studyPassageKey(set)} set={set} isLast={idx + 1 >= sets.length} onNext={() => setIdx((i) => i + 1)}
+        onGraded={(results) => setReviewList((list) => [...list, ...passageStudyAttempts(set, results)])} />
     </StudyLayout>
   );
 }

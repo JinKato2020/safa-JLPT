@@ -1502,5 +1502,14 @@
   "feedback.email_error": "이메일 앱을 열 수 없습니다. {email} 주소로 보내주세요.",
   "sakura.exam_all": "시험 탭에 아직 풀지 않은 대문항이 {n}개 있어요({names}). 모든 대문항을 한 번씩 풀면 예상 점수가 올바르게 표시됩니다.",
   "sakura.exam_all_more": "시험 탭에 아직 풀지 않은 대문항이 {n}개 있어요({names} 등). 모든 대문항을 한 번씩 풀면 예상 점수가 올바르게 표시됩니다.",
-  "sakura.exam_all_sep": ", "
+  "sakura.exam_all_sep": ", ",
+  "quiz.study_targets": "이 문제에서 복습할 내용",
+  "quiz.review_mistakes": "틀린 단어와 문법 복습",
+  "mock.dai_word_formation": "단어 형성",
+  "study.sub_tougou_dokkai": "통합 독해",
+  "study.sub_shuchou": "필자의 주장 이해",
+  "study.lsub_tougou": "통합 청해",
+  "mock.upper_unavailable": "이 급수의 모의시험은 준비 중입니다",
+  "listening.device_voice": "기기의 일본어 음성으로 재생합니다.",
+  "listening.device_voice_error": "오디오를 재생할 수 없습니다. 대본과 선택지를 확인할 수 있습니다."
 }

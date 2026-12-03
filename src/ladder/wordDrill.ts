@@ -9,7 +9,8 @@ import grammar from '../data/shared/grammar.json';
 import grammarDrillBlank from '../data/shared/grammarDrillBlank.json';
 import vocabExamplesAi from '../data/dict/vocabExamplesAi.json';
 import vocabProduceOverride from '../data/shared/vocabProduceOverride.json';
-const VOCAB_EXAMPLE = vocabExamplesAi as Record<string, { ja?: string }>;
+import upper from '../data/dict/upperDictionary.json';
+const VOCAB_EXAMPLE: Record<string, { ja?: string }> = { ...vocabExamplesAi, ...upper.examples };
 // 産出(語彙パズル)の上書き。機械的な～除去では正しい産出形にならない語(いくら～ても→いくら/～おわる→おわり)用。
 const PRODUCE_OVERRIDE = (vocabProduceOverride as { items: Record<string, { reading: string; example: string }> }).items;
 import { grammarMeaningProblem, vocabMeaningProblem, vocabReadingProblem, vocabWritingProblem } from './wordTabProblems';
@@ -29,9 +30,9 @@ export type DrillProblem =
   | { kind: 'vWriting'; itemId: string; prompt: string; reading: string; choices: string[]; answerIndex: number };
 
 type V = { id: string; level: string; word: string; reading: string; meaning: string };
-const VOCAB = vocab as V[];
+const VOCAB = [...vocab, ...upper.vocab] as V[];
 type G = { id: string; level: string; point: string; meaning: string; exampleJa?: string };
-const GRAMMAR = grammar as G[];
+const GRAMMAR = [...grammar, ...upper.grammar] as G[];
 
 const TARGET_TILES = 8; // タイル総数の目安(答えのモーラ＋ダミー)
 

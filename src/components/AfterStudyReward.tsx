@@ -18,6 +18,8 @@ import { recordQualifyingDay, isTriggerMet } from '../referral/trigger';
 import { reportQualified, getDeviceRef } from '../referral/referralClient';
 import { composeVoice, pickFlavor, renderVoice } from '../story/voice';
 import { pickAfterStudyImage } from '../data/afterStudyArt';
+import { mistakeStudyRefs } from '../data/answerStudy';
+import { MistakeStudyPanel } from './AnswerStudyPanel';
 import { useDaylight } from '../data/tabArt';
 import { cachedAfterStudyImage } from '../data/afterStudyRemote';
 import { homeStatus } from '../home/homeStatus';
@@ -33,10 +35,11 @@ const SHELLS_PER_SESSION = 20; // 1学習=満点20貝。問題数に依らず「
 // 学習後の桜コメントの締め(ねぎらい)。多言語化: 台詞は i18n キー voice.close_end.1..8(ja正本)。renderVoice で解決。
 const AFTER_CLOSER_COUNT = 8;
 
-export default function AfterStudyReward({ words = [], reviewByRef, reviewList, shellsEarned = 0, scored = 0, accuracy, correct, total, mode, seed, review = false }: {
+export default function AfterStudyReward({ words = [], reviewByRef, reviewList, studyAttempts, shellsEarned = 0, scored = 0, accuracy, correct, total, mode, seed, review = false }: {
   words?: StudiedWord[];
   reviewByRef?: Record<string, StudiedQuestion>; // 語ごとの正誤表(単語帳)行→問題の見直しへ(文字語彙・文法)。ref(type:id)→スナップショット
   reviewList?: StudiedQuestion[]; // 語に紐づかない問題(読解・聴解)の見直し一覧。順番どおり。
+  studyAttempts?: readonly StudiedQuestion[];
   shellsEarned?: number;
   scored?: number;      // 計測用(session_complete)。画面には出さない。
   accuracy?: number;    // 正解率%(◯問正解 と 貝 の正規化に使う)
@@ -175,6 +178,12 @@ export default function AfterStudyReward({ words = [], reviewByRef, reviewList, 
           <Text style={s.shellNote}>{t('reward.note_rate')}</Text>
         )}
       </View>
+
+      <MistakeStudyPanel refs={mistakeStudyRefs(studyAttempts ?? [
+        ...words.flatMap((word) => word.q ? [word.q] : []),
+        ...Object.values(reviewByRef ?? {}),
+        ...(reviewList ?? []),
+      ])} />
 
       {/* ③ 単語ごとの登録チェック＋正誤(毎回)。復習モードは記憶した(正解)語だけ確認の上で外せる。 */}
       {words.length > 0 ? (

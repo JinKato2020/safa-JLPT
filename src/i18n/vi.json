@@ -1502,5 +1502,14 @@
   "feedback.email_error": "Không thể mở ứng dụng email. Vui lòng gửi email đến {email}.",
   "sakura.exam_all": "Bạn còn {n} câu hỏi lớn chưa làm trong tab Bài kiểm tra ({names}). Hoàn thành tất cả các câu hỏi lớn một lần để điểm dự đoán hiển thị chính xác.",
   "sakura.exam_all_more": "Bạn còn {n} câu hỏi lớn chưa làm trong tab Bài kiểm tra (ví dụ: {names}). Hoàn thành tất cả các câu hỏi lớn một lần để điểm dự đoán hiển thị chính xác.",
-  "sakura.exam_all_sep": ", "
+  "sakura.exam_all_sep": ", ",
+  "quiz.study_targets": "Nội dung cần nhớ từ câu này",
+  "quiz.review_mistakes": "Ôn lại từ vựng và ngữ pháp đã làm sai",
+  "mock.dai_word_formation": "Cấu tạo từ",
+  "study.sub_tougou_dokkai": "Đọc hiểu tổng hợp",
+  "study.sub_shuchou": "Hiểu quan điểm của tác giả",
+  "study.lsub_tougou": "Nghe hiểu tổng hợp",
+  "mock.upper_unavailable": "Đề thi thử cho cấp độ này đang được chuẩn bị",
+  "listening.device_voice": "Phát bằng giọng tiếng Nhật của thiết bị.",
+  "listening.device_voice_error": "Không phát được âm thanh. Bạn có thể xem kịch bản và các lựa chọn."
 }

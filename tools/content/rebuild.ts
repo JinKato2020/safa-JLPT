@@ -4,6 +4,7 @@
 import { readFileSync, writeFileSync, mkdirSync, readdirSync, statSync } from 'node:fs';
 import { join } from 'node:path';
 import { buildManifest } from './manifest.ts';
+import { buildUpperRelease } from './buildUpperRelease.ts';
 
 const OUT = 'content';
 function walk(dir: string): string[] {
@@ -12,6 +13,7 @@ function walk(dir: string): string[] {
   return out;
 }
 function main() {
+  buildUpperRelease();
   const files: Record<string, { text: string; count: number }> = {};
   for (const abs of walk(OUT)) {
     const rel = abs.slice(OUT.length + 1).split('\\').join('/');
@@ -20,9 +22,11 @@ function main() {
     let count = 0;
     if (rel.endsWith('.json')) {
       const j = JSON.parse(text);
-      // N2・N1の作問在庫もここに保存する。学習画面で提供中の級だけを同梱・OTAの目録に載せる。
+      // 上級の試作を含む正本はここで除外し、採用済みIDだけを upper/released.json に収録する。
       if (rel.startsWith('problems/') && ['N2', 'N1'].includes(j.level)) continue;
-      count = Array.isArray(j.items) ? j.items.length : (j.items ? Object.keys(j.items).length : 0);
+      count = rel === 'upper/released.json'
+        ? j.files.reduce((n: number, f: { items: unknown[] }) => n + f.items.length, 0)
+        : Array.isArray(j.items) ? j.items.length : (j.items ? Object.keys(j.items).length : 0);
     }
     files[rel] = { text, count };
   }

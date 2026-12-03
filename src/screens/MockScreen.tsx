@@ -1,6 +1,9 @@
+import AnswerStudyPanel, { MistakeStudyPanel } from '../components/AnswerStudyPanel';
+import { contextStudyRefs, distinctStudyRefs, passageStudyRefs } from '../data/answerStudy';
 import StudyChoiceList from '../components/StudyChoiceList';
 import StudyPrompt from '../components/StudyPrompt';
 import StudyAudioButton from '../components/StudyAudioButton';
+import StudyLayout from '../components/StudyLayout';
 import { useStudyScroll } from '../components/StudyPresentation';
 
 import ReviewFeedbackCard from '../home/ReviewFeedbackCard';
@@ -18,7 +21,8 @@ import { spacing, radius, type as ty, useColors, type ThemeColors } from '../the
 import { useAppState, useAppActions } from '../store/store';
 
 import { guessCorrect, jftMockScore, mockScoreEstimate } from '../store/selectors';
-import { dayStr } from '../store/state';
+import { dayStr, type SaveRef } from '../store/state';
+import type { PassageGrade } from '../quiz/passageSet';
 import { rubyNeeded, READING_SUBTYPES } from '../data';
 import RubyText from '../components/RubyText';
 
@@ -30,14 +34,14 @@ import { mockTicketCount } from '../store/tickets';
 import { sendMock } from '../telemetry/telemetry';
 import { DAIMON_LABEL, type Daimon } from '../data/examBlueprint';
 import { buildExam, type MockItem, type Sec } from '../mock/buildExam';
-import type { Level } from '../engine/engine';
+import { isUpperLevel, type Level } from '../engine/engine';
 import type { RootStackParamList } from '../navigation/types';
 
 const IMG_BREAK = require('../../assets/mock/mock_break.jpg');
 const IMG_END = require('../../assets/mock/mock_end.jpg');
 // 合否証明書は「レベル(N5/N4/N3)を画像に焼き込んだ」6枚から選ぶ。端末ごとのフォント差でレベル文字がズレないよう、
 // 文字レイヤ重ねをやめ画像の一部にした(tools/bake_cert_levels.py で mock_cert_{pass,fail}.jpg の隙間へ焼き込み生成)。
-const IMG_CERT: Record<'pass' | 'fail', Record<Level, number>> = {
+const IMG_CERT: Record<'pass' | 'fail', Partial<Record<Level, number>>> = {
   pass: {
     N5: require('../../assets/mock/mock_cert_pass_n5.jpg'),
     N4: require('../../assets/mock/mock_cert_pass_n4.jpg'),
@@ -107,7 +111,7 @@ function passJlpt(answers: { section: Sec; correct: boolean }[], level: Level): 
   return overallOk && secOk;
 }
 
-interface Answer { id: string; section: Sec; correct: boolean; label: string; drillable: boolean; daimon?: Daimon; }
+interface Answer { id: string; section: Sec; correct: boolean; picked?: number; label: string; drillable: boolean; daimon?: Daimon; }
 
 // 区分別の実測正誤を集計。moji_goi は大問で漢字(①②)/語彙(③④⑤)へ分割した追加キーも持つ(成績表レーダー用)。
 //  moji_goi 自体は得点計算(mockScoreEstimate)のため従来どおり残す。結果画面と履歴保存で同じ集計を使う。
@@ -144,7 +148,33 @@ function stepQuestionIds(it: MockItem): { id: string; section: Sec; label: strin
   return [{ id: it.id, section: it.section, label: it.prompt ?? it.title ?? '' }];
 }
 
+function mockStudyRefs(item: MockItem, level: Level): SaveRef[] {
+  if (item.saveRef) return distinctStudyRefs([item.saveRef]);
+  if (item.kind !== 'listening') return [];
+  return contextStudyRefs({ ...item.studyTargets, q: item.question,
+    choices: item.choices, answerIndex: item.answerIndex }, item.script ?? '', level);
+}
+
+function mockMistakeRefs(exam: MockItem[], answers: Answer[], level: Level) {
+  const wrongIds = new Set(answers.filter((answer) => !answer.correct && answer.picked != null).map((answer) => answer.id));
+  return distinctStudyRefs(exam.flatMap((item) => {
+    const set = item.set;
+    return set ? set.questions.filter((q) => wrongIds.has(q.id)).flatMap((q) => passageStudyRefs(set, q))
+      : wrongIds.has(item.id) ? mockStudyRefs(item, level) : [];
+  }));
+}
+
 export default function MockScreen() {
+  const state = useAppState();
+  const nav = useNavigation();
+  const t = useT();
+  if (isUpperLevel(state.settings.level) && state.settings.targetExam !== 'jft') {
+    return <StudyLayout current={0} total={0} showProgress={false} countLabel="" title={t('mock.upper_unavailable')} onClose={() => nav.goBack()}>{null}</StudyLayout>;
+  }
+  return <MockPlayer />;
+}
+
+function MockPlayer() {
   const nav = useNavigation<Nav>();
   const route = useRoute<RouteProp<RootStackParamList, 'Mock'>>();
   const full = route.params?.full ?? true; // ミニ模試は廃止。既定はフル(全区分)。
@@ -175,6 +205,7 @@ export default function MockScreen() {
   const [endedAt, setEndedAt] = useState<number | null>(null);
   // フロー: break(各科目の前=模試休憩画面) → exam(出題) →(科目終わり)→ 次の科目の break … 最後の科目後 → end(模試終了) → calc(計算演出) → result(合否)
   const [phase, setPhase] = useState<'exam' | 'break' | 'end' | 'calc' | 'result' | 'review'>(preview ? 'end' : 'break');
+  const [openMistakes, setOpenMistakes] = useState(false);
   const ticketSpentRef = useRef(false); // チケットは最初の科目スタートで1回だけ消費
   const calcProg = useRef(new Animated.Value(0)).current; // 結果計算バー(0→1で約5秒)
   const [calcPct, setCalcPct] = useState(0);
@@ -182,8 +213,6 @@ export default function MockScreen() {
   const bubbleOp = useRef(new Animated.Value(0)).current; // 桜吹き出しのフェードイン
   const [playing, setPlaying] = useState(false);
   const [playCount, setPlayCount] = useState(0); // 現在の聴解問題の再生回数(JFTは2回まで)
-  // 模試中は回答後の正誤・スクリプト・解説を出さない(最後に「解答・解説」でまとめて表示)。picks=各問の選択(復習表示用)。
-  const [picks, setPicks] = useState<Record<string, number>>({});
   const soundRef = useRef<Audio.Sound | null>(null);
   const recordedRef = useRef(false);
   const pendingRef = useRef<Answer | null>(null); // 選択済み・未確定の回答(word/listening)。「次へ」で確定・時間切れ時もこの正誤で記録。
@@ -407,8 +436,7 @@ export default function MockScreen() {
 
   // 解答・スクリプト・解説のまとめ画面(模試終了後)。全問の正解＋(聴解)スクリプト＋解説を体裁よく一覧。
   if (phase === 'review') {
-    const correctById: Record<string, boolean> = {};
-    for (const a of answers) correctById[a.id] = a.correct;
+    const answerById = new Map(answers.map((answer) => [answer.id, answer]));
     // 大問ラベル(グループ見出し用)。exam順に並べ、ラベルが変わったら見出しを挟む。
     const groupLabel = (it: MockItem): string => {
       const key = it.kind === 'listening' ? it.grpKey
@@ -418,9 +446,9 @@ export default function MockScreen() {
       return key ? t(key) : '';
     };
     // 1設問カード。正解=緑(✓)、自分の誤答=赤。pickedはword/listeningのみ(passageは未追跡=正解と○×のみ)。
-    const QCard = ({ ck, qNo, sentence, script, question, choices, answerIndex, pickedIndex, explain, ok }: {
+    const renderQuestionCard = ({ ck, qNo, sentence, script, question, choices, answerIndex, pickedIndex, explain, ok, studyRefs, studyIncorrect }: {
       ck: string; qNo?: string; sentence?: string; script?: string; question?: string;
-      choices: string[]; answerIndex: number; pickedIndex?: number; explain?: string; ok?: boolean;
+      choices: string[]; answerIndex: number; pickedIndex?: number; explain?: string; ok?: boolean; studyRefs?: SaveRef[]; studyIncorrect?: boolean;
     }) => (
       <View key={ck} style={s.rvCard}>
         <View style={s.rvHead}>
@@ -442,6 +470,7 @@ export default function MockScreen() {
             );
           })}
         </View>
+        {studyRefs ? <AnswerStudyPanel refs={studyRefs} incorrect={studyIncorrect ?? ok === false} study={false} /> : null}
         {explain ? (<View style={s.rvExplain}><Text style={s.rvExplainLbl}>{t('passage.explainLabel')}</Text><Text style={s.rvExplainTxt}>{explain}</Text></View>) : null}
       </View>
     );
@@ -454,19 +483,26 @@ export default function MockScreen() {
             {p.body ? p.body.split('\n').map((ln, li) => (ln ? <RubyText key={li} text={ln} style={s.rvPassageBody} rubyStyle={s.mockRuby} rubyGate={rubyGate} /> : <View key={li} style={{ height: spacing.xs }} />)) : null}
           </View>
         ))}
-        {it.set!.questions.map((q, qi) => (
-          <QCard key={q.id} ck={q.id} qNo={q.blankNo != null ? t('passage.blankLabel', { n: q.blankNo }) : t('passage.qLabel', { n: qi + 1 })}
-            question={q.q} choices={q.choices} answerIndex={q.answerIndex} explain={q.explain} ok={correctById[q.id]} />
-        ))}
+        {it.set!.questions.map((q, qi) => renderQuestionCard({
+          ck: q.id, qNo: q.blankNo != null ? t('passage.blankLabel', { n: q.blankNo }) : t('passage.qLabel', { n: qi + 1 }),
+          question: q.q, choices: q.choices, answerIndex: q.answerIndex, explain: q.explain,
+          ok: answerById.get(q.id)?.correct, pickedIndex: answerById.get(q.id)?.picked,
+          studyRefs: it.set!.kind === 'passage_grammar' ? passageStudyRefs(it.set!, q) : undefined,
+        }))}
+        {it.set!.kind === 'reading' ? (
+          <AnswerStudyPanel study={false} incorrect={it.set!.questions.some((q) => answerById.get(q.id)?.correct === false)}
+            refs={distinctStudyRefs(it.set!.questions.flatMap((q) => passageStudyRefs(it.set!, q))).slice(0, 3)} />
+        ) : null}
       </View>
     );
     // 復習は全問を縦に並べると重い(数十〜百問＋ルビ解析)。FlatListで可視域だけ描画する“行データ”に変換。
     type RvRow =
       | { kind: 'group'; key: string; label: string }
       | { kind: 'passage'; key: string; it: MockItem }
-      | { kind: 'q'; key: string; props: Parameters<typeof QCard>[0] };
+      | { kind: 'q'; key: string; props: Parameters<typeof renderQuestionCard>[0] };
     const rows: RvRow[] = [];
     let lastG = '';
+    const shownClips = new Set<string>();
     exam.forEach((it, ii) => {
       const g = groupLabel(it);
       if (g && g !== lastG) { lastG = g; rows.push({ kind: 'group', key: `g${ii}`, label: g }); }
@@ -474,11 +510,22 @@ export default function MockScreen() {
         rows.push({ kind: 'passage', key: `p${ii}`, it });
       } else {
         const sentence = it.furi || it.prompt || it.reading || (it.example ? it.example.map((sg) => sg.text).join('') : '');
+        let studyRefs = mockStudyRefs(it, level);
+        let studyIncorrect = answerById.get(it.id)?.correct === false;
+        if (it.kind === 'listening' && it.clipId) {
+          if (shownClips.has(it.clipId)) studyRefs = [];
+          else {
+            shownClips.add(it.clipId);
+            const clipItems = exam.filter((entry) => entry.clipId === it.clipId);
+            studyIncorrect = clipItems.some((entry) => answerById.get(entry.id)?.correct === false);
+            studyRefs = distinctStudyRefs(clipItems.flatMap((entry) => mockStudyRefs(entry, level))).slice(0, 3);
+          }
+        }
         rows.push({ kind: 'q', key: it.id, props: {
           ck: it.id, qNo: it.title || undefined, sentence: sentence || undefined,
           script: it.kind === 'listening' && it.script ? formatScript(it.script) : undefined,
-          question: it.question, choices: it.choices, answerIndex: it.answerIndex, pickedIndex: picks[it.id],
-          explain: it.explain, ok: correctById[it.id],
+          question: it.question, choices: it.choices, answerIndex: it.answerIndex, pickedIndex: answerById.get(it.id)?.picked,
+          explain: it.explain, ok: answerById.get(it.id)?.correct, studyRefs, studyIncorrect,
         } });
       }
     });
@@ -496,9 +543,10 @@ export default function MockScreen() {
           renderItem={({ item }) => {
             if (item.kind === 'group') return <Text style={s.rvGroup}>{item.label}</Text>;
             if (item.kind === 'passage') return renderPassage(item.it);
-            return <QCard {...item.props} />;
+            return renderQuestionCard(item.props);
           }}
           contentContainerStyle={s.rvBody}
+          ListHeaderComponent={<MistakeStudyPanel refs={mockMistakeRefs(exam, answers, level)} study={false} initiallyOpen={openMistakes} />}
           initialNumToRender={5}
           maxToRenderPerBatch={5}
           windowSize={7}
@@ -517,6 +565,7 @@ export default function MockScreen() {
     // 予想得点(客観): この模試の区分別正答→得点区分の点(得点/満点・足切り)。JLPTのみ。
     const est = isJft ? null : mockScoreEstimate(level, byCat);
     const wrongDrill = answers.filter((a) => !a.correct && a.drillable);
+    const mistakeRefs = preview ? [] : mockMistakeRefs(exam, answers, level);
     const elapsed = (endedAt ?? Date.now()) - startedAt;
     // 合否: 開発者プレビューは指定どおり / 本番はJFT=jftScore・JLPT=passJlpt(総合＋各区分の足切り)。
     const passed = preview ? preview === 'pass' : (isJft ? !!jftSc?.pass : passJlpt(answers, level));
@@ -561,9 +610,14 @@ export default function MockScreen() {
                   >
                     <Text style={s.detailBtnT}>{t('mock.see_details_btn')}</Text>
                   </Pressable>
-                  <Pressable style={s.reviewBtn} onPress={() => setPhase('review')}>
+                  <Pressable style={s.reviewBtn} onPress={() => { setOpenMistakes(false); setPhase('review'); }}>
                     <Text style={s.reviewBtnT}>{t('mock.review_btn')}</Text>
                   </Pressable>
+                  {mistakeRefs.length > 0 ? (
+                    <Pressable style={s.reviewBtn} onPress={() => { setOpenMistakes(true); setPhase('review'); }}>
+                      <Text style={s.reviewBtnT}>{t('quiz.review_mistakes')}</Text>
+                    </Pressable>
+                  ) : null}
                 </View>
               ) : (
                 // JFT: 成績表画面が無いので従来どおり下スクロールの要約を残す。
@@ -659,6 +713,7 @@ export default function MockScreen() {
           ) : (
             <Text style={s.allOk}>{t('mock.all_ok')}</Text>
           )}
+          <MistakeStudyPanel refs={mistakeRefs} study={false} />
           <Pressable style={s.reviewBtn} onPress={() => setPhase('review')}>
             <Text style={s.reviewBtnT}>{t('mock.review_btn')}</Text>
           </Pressable>
@@ -676,7 +731,7 @@ export default function MockScreen() {
   const onPick = (choiceIdx: number) => {
     setPicked(choiceIdx);
     pendingRef.current = {
-      id: cur.id, section: cur.section, correct: choiceIdx === cur.answerIndex,
+      id: cur.id, section: cur.section, correct: choiceIdx === cur.answerIndex, picked: choiceIdx,
       label: cur.prompt ?? cur.title ?? '', drillable: cur.kind === 'word', daimon: cur.daimon,
     };
   };
@@ -685,7 +740,6 @@ export default function MockScreen() {
     // 「次へ」で回答を確定(選び直し可・ここで採点/記録)。passage-setはPassageSetPlayer側で採点済み。
     const pend = pendingRef.current;
     if (pend && !answers.some((a) => a.id === pend.id)) {
-      setPicks((p) => ({ ...p, [pend.id]: picked ?? -1 })); // 復習表示用に最終選択を保存
       mockAnswer(pend.id, pend.correct);
       setAnswers((a) => [...a, pend]);
     }
@@ -697,10 +751,10 @@ export default function MockScreen() {
   };
   // passage-setステップ(読解/文章の文法)が全問回答された時にPassageSetPlayerから1回だけ呼ばれる。設問ごとにmock集計へ加算(採点は
   // PassageSetPlayer内のquizAnswerが既に記録済み=ここではMockScreenローカルの正誤集計(結果画面/区分ヒートマップ/JFT得点)のみ行う)。
-  const accumulateScore = (results: { id: string; correct: boolean }[]) => {
+  const accumulateScore = (results: PassageGrade[]) => {
     const section = cur.section;
     const label = cur.set?.passages[0]?.title ?? '';
-    setAnswers((a) => [...a, ...results.map((r) => ({ id: r.id, section, correct: r.correct, label, drillable: false }))]);
+    setAnswers((a) => [...a, ...results.map((r) => ({ id: r.id, section, correct: r.correct, picked: r.picked, label, drillable: false }))]);
   };
 
   const reveal = picked !== null;

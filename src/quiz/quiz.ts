@@ -3,6 +3,8 @@
 import type { StudyItem } from '../data';
 import { VOCAB_EXAMPLE, GRAMMAR_CLOZE_OK, VOCAB_CLOZE_OK, VOCAB_SYN, VOCAB_FREQ } from '../data';
 import { highlightSegments } from './highlight';
+import { shuffle } from './choiceOrder';
+export { shuffleChoices } from './choiceOrder';
 import { effectiveP, type ItemState } from '../engine/engine';
 
 // 問題形式(弱点ヒートマップの軸＋出題の多様化)。
@@ -61,14 +63,6 @@ export function hasKanji(s: string): boolean {
   return KANJI_RE.test(s);
 }
 
-function shuffle<T>(arr: T[], rng: Rng): T[] {
-  const a = arr.slice();
-  for (let i = a.length - 1; i > 0; i--) {
-    const j = Math.floor(rng() * (i + 1));
-    [a[i], a[j]] = [a[j], a[i]];
-  }
-  return a;
-}
 
 /** 選択肢の語義は最初の1つだけ(英gloss はカンマ区切りで長いため短く) */
 function firstSense(meaning: string): string {
@@ -311,12 +305,6 @@ export function sample<T>(arr: T[], n: number, rng: Rng = Math.random): T[] {
   return shuffle(arr, rng).slice(0, n);
 }
 
-/** 手書き4択(読解/聴解)の選択肢をシャッフルし正答位置を再計算。データは正答=先頭で持ち、表示で位置をランダム化。 */
-export function shuffleChoices(choices: string[], answerIndex: number, rng: Rng = Math.random): { choices: string[]; answerIndex: number } {
-  const correct = choices[answerIndex];
-  const sh = shuffle(choices, rng);
-  return { choices: sh, answerIndex: Math.max(0, sh.indexOf(correct)) };
-}
 
 export interface DueStats {
   due: number;     // 期限切れ=今日の復習

@@ -11,6 +11,7 @@ import { useAppState } from '../store/store';
 import { useT } from '../i18n';
 import { rubyNeeded } from '../data';
 import RubyText from '../components/RubyText';
+import AnswerStudyPanel from '../components/AnswerStudyPanel';
 import type { RootStackParamList } from '../navigation/types';
 
 const hasFuri = (x: string) => /[（(][^）)]*[）)]/.test(x);
@@ -90,6 +91,7 @@ export default function QuestionReviewScreen() {
         </View>
 
         {/* 解説 */}
+        <AnswerStudyPanel refs={q.studyRefs ?? []} incorrect={q.correct === false} />
         {q.explain ? (
           <View style={[s.card, s.explainCard]}>
             <Text style={s.cardLabel}>{t('qreview.explanation')}</Text>

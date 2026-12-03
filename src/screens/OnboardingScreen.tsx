@@ -22,10 +22,11 @@ import type { Level } from '../engine/engine';
 import type { TargetExam } from '../store/state';
 
 const OPENING = require('../../assets/onboarding/opening.jpg');
-const LEVELS: Level[] = ['N5', 'N4', 'N3'];
+const LEVELS = ['N5', 'N4', 'N3'] as const;
+type OnboardingLevel = typeof LEVELS[number];
 // 学習リマインドはオンボでは尋ねない(設定画面で入力)。
 
-const LEVEL_DESC_KEYS: Record<Level, string> = {
+const LEVEL_DESC_KEYS: Record<OnboardingLevel, string> = {
   N5: 'onboarding.desc_n5',
   N4: 'onboarding.desc_n4',
   N3: 'onboarding.desc_n3',
@@ -94,7 +95,7 @@ export default function OnboardingScreen() {
   const [personality, setPersonality] = useState<string>(PERSONALITIES[0].key); // 性格(20種)
   const [moodMsg, setMoodMsg] = useState<string>(MOOD_MESSAGES[0].key);          // 気分(20種)
   const [pickerOpen, setPickerOpen] = useState<null | 'personality' | 'mood' | 'lang'>(null); // タップで開くリスト選択
-  const [level, setLevel] = useState<Level>('N4');                // JLPTの目標級
+  const [level, setLevel] = useState<OnboardingLevel>('N4');      // JLPTの目標級
   const [examDate, setExamDate] = useState<string | null>(exams[0] ?? null); // 受験予定日=既定は直近のJLPT
   // 聴解音声=既定は配信(都度=stream)。オフラインで使いたい級だけレベル別に一括DL(設定画面と同じ)。
   const [dlLevel, setDlLevel] = useState<Level | null>(null); // 一括DL中の級(ゲート表示)。null=非表示

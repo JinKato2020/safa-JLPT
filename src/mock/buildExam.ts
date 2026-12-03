@@ -5,7 +5,8 @@ import { examReadingFor, examListeningFor, passageGrammarSetsFor, passageGrammar
 import { sample, shuffleChoices, type ExampleHint, type SaveRef } from '../quiz/quiz';
 import { blueprintCounts, daimonCounts, DAIMON_SEC, DOKKAI_BLUEPRINT, CHOUKAI_BLUEPRINT, type Daimon } from '../data/examBlueprint';
 import { daimonUnitIds, questionForUnit, mockUnitIds, MOJI_DAIMON } from '../data/daimon';
-import { readingToSet, type PassageSet } from '../quiz/passageSet';
+import { presentListeningQuestions } from '../quiz/choiceOrder';
+import { presentPassageSet, readingToSet, type PassageSet, type StudyTargets } from '../quiz/passageSet';
 import type { Level } from '../engine/engine';
 
 export type Sec = 'moji_goi' | 'bunpou' | 'dokkai' | 'choukai';
@@ -28,6 +29,7 @@ export interface MockItem {
   body?: string;
   clipId?: string;
   script?: string;
+  studyTargets?: StudyTargets;
   audioChoices?: boolean; // 概要/発話/即時=選択肢が音声で読まれる=番号のみ表示・シャッフル不可
   explain?: string;
   itemId?: string;
@@ -115,7 +117,7 @@ export function knowledgeForDaimon(levels: Level[], daimon: Daimon, count: numbe
 function readingSetItems(levels: Level[], nPassages: number, seen: Seen): MockItem[] {
   const picked = pickFresh(levels.flatMap((lv) => examReadingFor(lv)), (p) => p.questions.some((q) => !!seen[q.id]), nPassages);
   return picked.map((p) => {
-    const set = readingToSet(p);
+    const set = presentPassageSet(readingToSet(p));
     return { kind: 'passageSet' as const, id: set.id, section: 'dokkai' as Sec, question: '', choices: [], answerIndex: -1, set };
   });
 }
@@ -125,16 +127,15 @@ function passageGrammarItems(levels: Level[], seen: Seen): MockItem[] {
   const all = levels.flatMap((lv) => { const m = passageGrammarMockSetsFor(lv); return m.length ? m : passageGrammarSetsFor(lv); });
   if (all.length === 0) return [];
   const picked = pickFresh(all, (st) => st.questions.some((q) => !!seen[q.id]), 1);
-  return picked.map((set) => ({ kind: 'passageSet' as const, id: set.id, section: 'bunpou' as Sec, question: '', choices: [], answerIndex: -1, set }));
+  return picked.map((set) => ({ kind: 'passageSet' as const, id: set.id, section: 'bunpou' as Sec, question: '', choices: [], answerIndex: -1, set: presentPassageSet(set) }));
 }
 function listeningItems(levels: Level[], nClips: number, seen: Seen): MockItem[] {
   const picked = pickFresh(levels.flatMap((lv) => examListeningFor(lv)), (cl) => cl.questions.some((q) => !!seen[q.id]), nClips);
   return picked.flatMap((cl) =>
-    cl.questions.map((q) => {
-      const sc = shuffleChoices(q.choices, q.answerIndex);
+    presentListeningQuestions(cl).map((q) => {
       return {
         kind: 'listening' as const, id: q.id, section: 'choukai' as Sec,
-        title: cl.title, clipId: cl.id, script: cl.script, question: q.q, choices: sc.choices, answerIndex: sc.answerIndex, explain: q.explain,
+        title: cl.title, clipId: cl.id, script: cl.script, studyTargets: q, audioChoices: cl.audioChoices, question: q.q, choices: q.choices, answerIndex: q.answerIndex, explain: q.explain,
       };
     }),
   );
@@ -152,7 +153,7 @@ function readingByBlueprint(levels: Level[], level: Level, full: boolean, seen: 
     let q = 0;
     for (const p of picked) {
       if (q >= targetQ) break;
-      out.push({ kind: 'passageSet', id: p.id, section: 'dokkai' as Sec, question: '', choices: [], answerIndex: -1, set: readingToSet(p) });
+      out.push({ kind: 'passageSet', id: p.id, section: 'dokkai' as Sec, question: '', choices: [], answerIndex: -1, set: presentPassageSet(readingToSet(p)) });
       q += p.questions.length;
     }
   }
@@ -170,10 +171,9 @@ function listeningByBlueprint(levels: Level[], level: Level, full: boolean, seen
     let q = 0;
     for (const cl of picked) {
       if (q >= targetQ) break;
-      for (const qq of cl.questions) {
+      for (const qq of presentListeningQuestions(cl)) {
         // 発話/即時(audioChoices)は選択肢が音声で順に流れる=正解位置が音声に焼込み済ゆえシャッフル不可(ListeningScreenと同じ)。
-        const sc = cl.audioChoices ? { choices: qq.choices, answerIndex: qq.answerIndex } : shuffleChoices(qq.choices, qq.answerIndex);
-        out.push({ kind: 'listening' as const, id: qq.id, section: 'choukai' as Sec, grpKey: LISTEN_SUB_LABEL[sub], title: cl.title, clipId: cl.id, script: cl.script, audioChoices: cl.audioChoices, question: qq.q, choices: sc.choices, answerIndex: sc.answerIndex, explain: qq.explain });
+        out.push({ kind: 'listening' as const, id: qq.id, section: 'choukai' as Sec, grpKey: LISTEN_SUB_LABEL[sub], title: cl.title, clipId: cl.id, script: cl.script, studyTargets: qq, audioChoices: cl.audioChoices, question: qq.q, choices: qq.choices, answerIndex: qq.answerIndex, explain: qq.explain });
       }
       q += cl.questions.length;
     }

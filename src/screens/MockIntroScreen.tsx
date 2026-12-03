@@ -11,7 +11,7 @@ import { useAppState } from '../store/store';
 import { mockTicketCount } from '../store/tickets';
 import { useT } from '../i18n';
 import { useColors, type ThemeColors } from '../theme';
-import type { Level } from '../engine/engine';
+import { isUpperLevel, type Level } from '../engine/engine';
 import type { RootStackParamList } from '../navigation/types';
 
 const TOP = require('../../assets/mock/mock_intro_top.jpg');
@@ -21,7 +21,7 @@ type Nav = NativeStackNavigationProp<RootStackParamList>;
 // 試験時間(min)＝現行(2022年改定後)の合計。各分野(cutoff)の time は試験科目の時間で、合計=min になる。
 //  ※N3の「言語知識(30分)/読解(70分)」は試験科目(文字語彙/文法・読解)の時間割り当て。文法の採点は言語知識側。
 // label は i18n キー(mock.block_*)、time は分(数値)。表示時に t() で解決。
-const MOCK_INFO: Record<Level, { min: number; pass: string; cutoff: { label: string; val: string; time: number }[] }> = {
+const MOCK_INFO: Partial<Record<Level, { min: number; pass: string; cutoff: { label: string; val: string; time: number }[] }>> = {
   N5: { min: 90,  pass: '80/180', cutoff: [{ label: 'mock.block_gengo_dokkai', val: '38/120', time: 60 }, { label: 'mock.block_choukai', val: '19/60', time: 30 }] },
   N4: { min: 115, pass: '90/180', cutoff: [{ label: 'mock.block_gengo_dokkai', val: '38/120', time: 80 }, { label: 'mock.block_choukai', val: '19/60', time: 35 }] },
   N3: { min: 140, pass: '95/180', cutoff: [{ label: 'mock.block_gengo', val: '19/60', time: 30 }, { label: 'mock.block_dokkai', val: '19/60', time: 70 }, { label: 'mock.block_choukai', val: '19/60', time: 40 }] },
@@ -37,10 +37,17 @@ export default function MockIntroScreen() {
   const { width, height } = useWindowDimensions();
   const insets = useSafeAreaInsets();
   const level = (state.settings.level as Level) ?? 'N5';
-  const info = MOCK_INFO[level] ?? MOCK_INFO.N5;
+  const info = MOCK_INFO[level] ?? MOCK_INFO.N5!;
   const isPro = useProStatus().isPro;
   const tickets = isPro ? mockTicketCount(state) : 0;
   const unlimitedMock = state.settings.devUnlimitedMock === true;
+  if (isUpperLevel(level) && state.settings.targetExam !== 'jft') return (
+    <SafeAreaView style={s.c}>
+      <Pressable accessibilityRole="button" onPress={() => nav.goBack()} style={s.head}>
+        <Text style={s.subtC}>{t('mock.close')} · {t('mock.upper_unavailable')}</Text>
+      </Pressable>
+    </SafeAreaView>
+  );
   // チケットが無い時は模試を始めさせない(開発用の無制限モードは除く)。
   const begin = () => {
     if (!unlimitedMock && !isPro) { nav.navigate('Paywall'); return; }

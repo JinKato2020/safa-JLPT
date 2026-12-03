@@ -1,12 +1,14 @@
 import StudyChoiceList from './StudyChoiceList';
 import AnswerFooter from './AnswerFooter';
+import AnswerStudyPanel from './AnswerStudyPanel';
+import type { SaveRef } from '../store/state';
 import { StudySceneBanner, useStudyColors } from './StudyPresentation';
 // 情報検索(joho)の図表主体プレイヤー。N5/N4/N3 共通。画像を使わず軽量な figure データを
 // ネイティブ描画。公式3型に対応: route=経路図 / card=ポスター表 / notice=掲示板 / table=グリッド。
 // 見た目は「掲示物風」＝和紙色の紙＋画びょう＋印刷罫の表＋※お知らせ枠(2026-08-21改修)。
 //   紙(figureCard=keiji)はダークでも紙色で固定＝実物の掲示に寄せる。周囲UI(設問/選択肢/解説)はテーマ追従。
 // 選択肢タップで即採点→解説→「次へ」。全テキストは RubyText＋レベルゲート(同級以上のみルビ)。
-import { useState } from 'react';
+import { useRef, useState } from 'react';
 import { View, Text, ScrollView, StyleSheet } from 'react-native';
 import RubyText from './RubyText';
 import { type Figure, type FigureBlock, type FigureTable } from '../quiz/passageSet';
@@ -14,7 +16,7 @@ import { useSimpleMode, spacing, radius, type as ty, type ThemeColors } from '..
 import { useT } from '../i18n';
 
 type Props = {
-  level: 'N5' | 'N4' | 'N3';
+  level: import('../engine/engine').Level;
   title: string;
   situation: string;
   figure?: Figure;
@@ -25,7 +27,8 @@ type Props = {
   rubyGate: (run: string) => boolean;
   isLast: boolean;
   mock?: boolean; // 模試中は正誤・解説を出さない(採点記録はする)。
-  onGraded: (correct: boolean) => void; // 初回の選択で1回だけ発火
+  studyRefs?: readonly SaveRef[];
+  onGraded: (correct: boolean, picked: number) => void; // 初回の選択で1回だけ発火
   onNext: () => void;
 };
 
@@ -37,6 +40,7 @@ export function InfoSearchFigure(props: Props) {
   const s = makeStyles(c);
   const t = useT();
   const [picked, setPicked] = useState<number | null>(null);
+  const graded = useRef(false);
   const revealed = picked !== null;        // 選択済み(=「次へ」を出す)
   const locked = revealed && !mock;        // 練習=選択で即ロック / 模試=「次へ」まで選び直せる
   const showFeedback = locked;             // 模試中は正誤・解説を隠す
@@ -48,11 +52,20 @@ export function InfoSearchFigure(props: Props) {
     R(text, style, { ruby: s.rubyPaper, center: opts?.center, key: opts?.key });
 
   const pick = (idx: number) => {
-    if (locked) return; // 練習は選択で確定。模試は「次へ」まで選び直せる。
+    if (graded.current) return; // 練習は選択で確定。模試は「次へ」まで選び直せる。
     setPicked(idx);
-    if (!mock) onGraded(idx === answer); // 練習は即採点。模試は handleNext で確定。
+    if (!mock) {
+      graded.current = true;
+      onGraded(idx === answer, idx);
+    }
   };
-  const handleNext = () => { if (mock && picked !== null) onGraded(picked === answer); onNext(); };
+  const handleNext = () => {
+    if (mock && picked !== null && !graded.current) {
+      graded.current = true;
+      onGraded(picked === answer, picked);
+    }
+    onNext();
+  };
 
   // notice(お知らせ)は ※ の点線枠で。決め手はここに埋まる＝自分で読んで気づく設計。
   const renderNotice = (b: FigureBlock, key: number) => (
@@ -208,6 +221,7 @@ export function InfoSearchFigure(props: Props) {
       ) : (
         <Text style={s.hint}>{t('passage.hint')}</Text>
       )}
+      {showFeedback && <AnswerStudyPanel refs={props.studyRefs ?? []} incorrect={picked !== answer} />}
     </ScrollView>
     {revealed && <AnswerFooter study={!mock} onNext={handleNext} nextKind={isLast ? 'result' : 'next'} />}
     </View>

@@ -1502,5 +1502,14 @@
   "feedback.email_error": "無法開啟郵件應用，請傳送郵件至 {email}。",
   "sakura.exam_all": "考試標籤頁中，有{n}個大題（{names}）您還未解答。所有大題都解答一遍後，才能正確顯示預估分數。",
   "sakura.exam_all_more": "考試標籤頁中，有{n}個大題（如{names}）您還未解答。所有大題都解答一遍後，才能正確顯示預估分數。",
-  "sakura.exam_all_sep": "、"
+  "sakura.exam_all_sep": "、",
+  "quiz.study_targets": "本題學習重點",
+  "quiz.review_mistakes": "複習答錯的詞彙與文法",
+  "mock.dai_word_formation": "構詞",
+  "study.sub_tougou_dokkai": "綜合閱讀理解",
+  "study.sub_shuchou": "理解作者觀點",
+  "study.lsub_tougou": "綜合聽力理解",
+  "mock.upper_unavailable": "此級別的模擬考正在準備中",
+  "listening.device_voice": "使用裝置的日語語音播放。",
+  "listening.device_voice_error": "無法播放音訊。你可以查看文稿和選項。"
 }

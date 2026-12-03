@@ -25,6 +25,8 @@ import { resolveStudiedWords, type StudiedQuestion } from '../data/studiedWords'
 import { progressSnapshot } from '../store/selectors';
 import AfterStudyReward, { type StudiedWord } from '../components/AfterStudyReward';
 import AnswerFooter from '../components/AnswerFooter';
+import AnswerStudyPanel from '../components/AnswerStudyPanel';
+import { distinctStudyRefs } from '../data/answerStudy';
 import ExamHeader from '../components/ExamHeader';
 import StudyAudioButton from '../components/StudyAudioButton';
 import MixedExamQuestion from '../components/MixedExamQuestion';
@@ -52,7 +54,7 @@ export default function WordDrillScreen() {
   const s = useMemo(() => makeStyles(c), [c]);
 
   const kind = route.params.kind;
-  const level = route.params.level ?? (state.settings.level as 'N5' | 'N4' | 'N3');
+  const level = route.params.level ?? state.settings.level;
   const l1 = meaningL1(state.settings);
   // seedは初回固定(再レンダで並びが変わらないように)。SRS=未習/低習得優先。
   const [seed] = useState(() => (Date.now() & 0xffff) | 1);
@@ -181,12 +183,17 @@ export default function WordDrillScreen() {
               const correct = index === q.answerIndex;
               setSel(index);
               setExamReview(list => [...list, {
-                ...q, picked: index,
+                ...q, picked: index, studyRefs: distinctStudyRefs(q.saveRef ? [q.saveRef] : []),
                 explain: q.orderSentence ?? q.explain, correct,
               }]);
               record(correct, p.itemId);
             }} />
         ) : <StudyInstruction>{t(p.kind === 'practiceChoice' ? p.instruction : askKeyFor(p.kind))}</StudyInstruction>}
+
+        {p.kind === 'examChoice' && judged !== null ? (
+          <AnswerStudyPanel key={i} refs={distinctStudyRefs(p.question.saveRef ? [p.question.saveRef] : [])}
+            incorrect={!judged} />
+        ) : null}
 
         {p.kind === 'practiceChoice' && (
           <MixedChoice key={p.itemId} p={p} sel={sel} revealed={judged !== null} s={s} onSelect={index => {

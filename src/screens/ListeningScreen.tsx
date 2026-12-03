@@ -10,6 +10,7 @@ import { View, Text, Pressable, StyleSheet, ScrollView, ActivityIndicator, Image
 import { SafeAreaView } from 'react-native-safe-area-context';
 import { useNavigation, useRoute, type RouteProp } from '@react-navigation/native';
 import { Audio, type AVPlaybackStatus } from 'expo-av';
+import * as Speech from 'expo-speech';
 import { spacing, radius, type as ty, type ThemeColors } from '../theme';
 import { useAppState, useAppActions } from '../store/store';
 import { useT, meaningL1, pickTr } from '../i18n';
@@ -17,6 +18,8 @@ import { progressSnapshot } from '../store/selectors';
 import AfterStudyReward from '../components/AfterStudyReward';
 import type { StudiedQuestion } from '../data/studiedWords';
 import AnswerFooter from '../components/AnswerFooter';
+import AnswerStudyPanel from '../components/AnswerStudyPanel';
+import { contextStudyRefs, distinctStudyRefs } from '../data/answerStudy';
 import { walletPoints } from '../store/wallet';
 
 import DevIdPicker from '../components/DevIdPicker';
@@ -24,17 +27,28 @@ import RubyText from '../components/RubyText';
 import Slider from '../components/Slider';
 import { listeningItemsFor, listeningItemsForSub, listeningSubtype, rubyNeeded, PASSAGE_TRANS, Q_TRANS, type ListeningItem, type PassageQuestion } from '../data';
 import { practicePool } from '../listening/pool';
+import { listeningUtterances } from '../listening/utterances';
 import type { RootStackParamList } from '../navigation/types';
 import { listeningSource } from '../data/listeningAudio';
 import { illustSource } from '../data/listeningImage';
-import { sample, reinsertForRelearn, shuffleChoices } from '../quiz/quiz';
-import { effectiveP } from '../engine/engine';
+import { presentListeningQuestions } from '../quiz/choiceOrder';
+import { sample, reinsertForRelearn } from '../quiz/quiz';
+import { effectiveP, isUpperLevel } from '../engine/engine';
 
 const SESSION_CLIPS = 3;
 const RELEARN_GAP = 2;
 const MAX_STEPS = 24;
 
 interface ClipStep { clip: ListeningItem; qs: PassageQuestion[]; } // 1音声＝1ページ。その音声の全設問を同ページに。
+
+function listenSteps(clip: ListeningItem): ClipStep[] {
+  const qs = presentListeningQuestions(clip);
+  return isUpperLevel(clip.level) ? qs.map((q) => ({ clip, qs: [q] })) : [{ clip, qs }];
+}
+
+function listenStepId(step: ClipStep): string {
+  return isUpperLevel(step.clip.level) ? step.qs[0].id : step.clip.id;
+}
 
 // 話者ターン(全角スペース区切り)ごとに改行して読みやすく。
 function formatScript(s: string): string {
@@ -64,24 +78,31 @@ export default function ListeningScreen() {
     const clips = [...sample(needy, SESSION_CLIPS), ...sample(rest, SESSION_CLIPS)].slice(0, SESSION_CLIPS);
     // 1クリップ＝1ページ。その音声の全設問をまとめて持つ。
     // 通常はテキスト4択をシャッフル。発話/即時(audioChoices)は選択肢が音声で順番に流れるため、番号と一致させるべくシャッフルしない。
-    return clips.map((cl) => ({ clip: cl, qs: cl.questions.map((q) => (cl.audioChoices ? { ...q } : { ...q, ...shuffleChoices(q.choices, q.answerIndex) })) }));
+    return clips.flatMap(listenSteps);
   });
   const [idx, setIdx] = useState(0);
   const [pickerOpen, setPickerOpen] = useState(false); // 開発用: 問題IDタップで同じ大問の全問へジャンプ
   const [picked, setPicked] = useState<(number | null)[]>([]); // 現クリップの設問ごとの選択(qIndex→choiceIndex)
   const [showTrans, setShowTrans] = useState(false); // 回答後の対訳(台本/設問/選択肢)トグル。区分によっては訳が無い(hasTrans=false)。
   const [answered, setAnswered] = useState(0);
+  const [studyAttempts, setStudyAttempts] = useState<StudiedQuestion[]>([]);
   const [correct, setCorrect] = useState(0);
   const [before] = useState(() => progressSnapshot(state, Date.now()));
   const [walletStart] = useState(() => walletPoints(state));
   const [showScript, setShowScript] = useState(false);
   const [playing, setPlaying] = useState(false);
+  const [speechError, setSpeechError] = useState(false);
   const soundRef = useRef<Audio.Sound | null>(null);
+  const speaking = useRef(false);
   const playGen = useRef(0); // 再生の世代。新しいタップ/停止で+1し、進行中の古い再生を無効化(2度押しの音重なり防止)。
 
   useEffect(() => {
     Audio.setAudioModeAsync({ playsInSilentModeIOS: true }).catch(() => undefined);
-    return () => { soundRef.current?.unloadAsync().catch(() => undefined); };
+    return () => {
+      playGen.current++;
+      soundRef.current?.unloadAsync().catch(() => undefined);
+      if (speaking.current) void Speech.stop().catch(() => undefined);
+    };
   }, []);
 
   // 聴解音声の取得方式: 配信(都度ストリーミング)/一括DL(オフライン)。未設定→download(従来挙動)。
@@ -104,10 +125,13 @@ export default function ListeningScreen() {
 
   const stopSound = async () => {
     playGen.current++; // 進行中の再生(まだsoundRefに入っていない読込中のものも含む)を無効化
-    if (soundRef.current) {
-      await soundRef.current.unloadAsync().catch(() => undefined);
-      soundRef.current = null;
+    const sound = soundRef.current;
+    soundRef.current = null;
+    if (speaking.current) {
+      speaking.current = false;
+      await Speech.stop().catch(() => undefined);
     }
+    if (sound) await sound.unloadAsync().catch(() => undefined);
     setPlaying(false);
   };
 
@@ -118,16 +142,18 @@ export default function ListeningScreen() {
     () => (devTools ? (devSub ? listeningItemsForSub(state.settings.level, devSub) : listeningItemsFor(state.settings.level)) : []),
     [devTools, devSub, state.settings.level],
   );
-  const devIds = useMemo(() => devList.map((cl) => cl.id), [devList]);
+  const devSteps = useMemo(() => devList.flatMap(listenSteps), [devList]);
+  const devIds = useMemo(() => devSteps.map(listenStepId), [devSteps]);
   const jumpTo = (id: string) => {
-    const pos = devList.findIndex((cl) => cl.id === id);
+    const pos = devSteps.findIndex((candidate) => listenStepId(candidate) === id);
     if (pos < 0) return;
     stopSound();
     // 一巡できるよう大問の全問を steps に載せ替え、選んだ問題へ移動(即時/発話は選択肢音声順のためシャッフルしない)。
-    setSteps(devList.map((cl) => ({ clip: cl, qs: cl.questions.map((q) => (cl.audioChoices ? { ...q } : { ...q, ...shuffleChoices(q.choices, q.answerIndex) })) })));
+    setSteps(devSteps);
     setIdx(pos);
     setPicked([]);
     setShowScript(false);
+    setSpeechError(false);
     setPickerOpen(false);
   };
 
@@ -135,8 +161,39 @@ export default function ListeningScreen() {
   // 新しいタップ(または停止)が来たら、この再生は「古い」と判断して破棄する=最後に押したタップだけが鳴る。
   const play = async () => {
     if (!step) return;
+    const myGen = playGen.current + 1;
     await stopSound();                 // 直前の音を停止(+世代を進めて進行中の再生を無効化)
-    const myGen = playGen.current;      // このタップの世代を確定
+    if (myGen !== playGen.current) return;
+    setSpeechError(false);
+    if (isUpperLevel(step.clip.level) && !step.clip.audio) {
+      const voices = (await Speech.getAvailableVoicesAsync().catch(() => []))
+        .filter((voice) => /^ja\b/i.test(voice.language));
+      if (myGen !== playGen.current) return;
+      const utterances = listeningUtterances(step.clip);
+      const rate = state.settings.listeningRate ?? 1;
+      const voiceIndex = new Map<string, number>();
+      const speakLine = (index: number) => {
+        if (myGen !== playGen.current) return;
+        const line = utterances[index];
+        if (!line) { speaking.current = false; setPlaying(false); return; }
+        if (!voiceIndex.has(line.speaker)) voiceIndex.set(line.speaker, voiceIndex.size);
+        const voice = voices.length ? voices[(voiceIndex.get(line.speaker) ?? 0) % voices.length] : undefined;
+        const fail = () => {
+          if (myGen !== playGen.current) return;
+          speaking.current = false;
+          setPlaying(false);
+          setSpeechError(true);
+        };
+        try {
+          Speech.speak(line.text, { language: 'ja-JP', voice: voice?.identifier, rate,
+            onDone: () => speakLine(index + 1), onError: fail, onStopped: fail });
+        } catch { fail(); }
+      };
+      speaking.current = true;
+      setPlaying(true);
+      speakLine(0);
+      return;
+    }
     const src = await listeningSource(step.clip.id, { stream });
     if (!src || myGen !== playGen.current) return; // 読込中に新しいタップ/停止→破棄
     try {
@@ -156,29 +213,13 @@ export default function ListeningScreen() {
 
   if (!step) {
     const after = progressSnapshot(state, Date.now());
-    // 問題の見直し(台本つき)。再挿入で重複したクリップは除外し、各設問に台本＋問題＋選択肢＋正誤を持たせて全画面へ。
-    const seenClip = new Set<string>();
-    const reviewList: StudiedQuestion[] = [];
-    for (const st of steps) {
-      if (seenClip.has(st.clip.id)) continue;
-      seenClip.add(st.clip.id);
-      for (const q of st.clip.questions) {
-        reviewList.push({
-          clipTitle: st.clip.title,
-          script: st.clip.script,
-          question: q.q ?? '',
-          choices: q.choices,
-          answerIndex: q.answerIndex,
-          correct: (state.items[q.id]?.reps ?? 0) > 0,
-          label: q.q && q.q.trim() ? q.q : st.clip.title,
-        });
-      }
-    }
+    const reviewList = [...new Map(studyAttempts.map((attempt) => [attempt.itemId, attempt])).values()];
     return (
       <SafeAreaView style={s.c}>
         <ScrollView contentContainerStyle={s.doneBody}>
           <AfterStudyReward
             reviewList={reviewList}
+            studyAttempts={studyAttempts}
             shellsEarned={Math.max(0, walletPoints(state) - walletStart)}
             scored={after.touched - before.touched}
             accuracy={answered ? Math.round((correct / answered) * 100) : 0}
@@ -201,6 +242,12 @@ export default function ListeningScreen() {
     const ok = ci === q.answerIndex;
     setPicked((p) => { const n = [...p]; n[qi] = ci; return n; });
     // スクリプトは自動表示しない。ユーザーが「スクリプトを見る」を押した時だけ開示する(ユーザー指定2026-07-31)。
+    const studyRefs = contextStudyRefs(q, step.clip.script, step.clip.level);
+    setStudyAttempts((list) => [...list, {
+      itemId: q.id, clipTitle: step.clip.title, script: step.clip.script, question: q.q ?? '',
+      choices: q.choices, answerIndex: q.answerIndex, explain: q.explain, picked: ci,
+      correct: ok, label: q.q || step.clip.title, studyRefs,
+    }]);
     quizAnswer(q.id, ok);
     setAnswered((a) => a + 1);
     if (ok) setCorrect((x) => x + 1);
@@ -215,11 +262,13 @@ export default function ListeningScreen() {
     }
     setPicked([]);
     setShowScript(false);
+    setSpeechError(false);
     setShowTrans(false);
     setIdx((i) => i + 1);
   };
 
   const isAudioChoices = !!step.clip.audioChoices; // 発話/即時=本文＋選択肢を音声で再生、画面は番号で選ぶ
+  const usesDeviceVoice = isUpperLevel(step.clip.level) && !step.clip.audio;
   const isHatsuwa = !isAudioChoices && !!step.clip.illust; // (旧)発話表現=イラスト＋場面文、音声なし
   const isGaiyou = listeningSubtype(step.clip) === 'gaiyou'; // 概要も課題/ポイントと同じ音声再生UI(mp3未生成でも再生ボタンは出す)
   const anyPicked = picked.some((p) => p != null);
@@ -266,8 +315,8 @@ export default function ListeningScreen() {
   const audioControls = (<>{scriptBlock}{speedBar}</>); // 音声のある区分=スクリプトトグル＋スピードバー
 
   return (
-    <StudyLayout current={idx + 1} total={steps.length} title={route.params?.title} id={step?.clip.id} onClose={async () => { await stopSound(); nav.goBack(); }} onPressId={devTools ? () => setPickerOpen(true) : undefined} onReport={async () => { await stopSound(); (nav.navigate as (n: string, p?: Record<string, unknown>) => void)('BugReport', { itemId: step?.clip.id, level: state.settings.level, daimon: route.params?.title, screen: 'Listening' }); }} reportA11y={t('bug.report')}  footer={allDone ? <AnswerFooter study onNext={advance} nextKind={idx + 1 >= steps.length ? 'result' : 'next'} /> : null}>
-        {devTools ? <DevIdPicker visible={pickerOpen} ids={devIds} currentId={step?.clip.id} onPick={jumpTo} onClose={() => setPickerOpen(false)} /> : null}
+    <StudyLayout current={idx + 1} total={steps.length} title={route.params?.title} id={listenStepId(step)} onClose={async () => { await stopSound(); nav.goBack(); }} onPressId={devTools ? () => setPickerOpen(true) : undefined} onReport={async () => { await stopSound(); (nav.navigate as (n: string, p?: Record<string, unknown>) => void)('BugReport', { itemId: listenStepId(step), level: state.settings.level, daimon: route.params?.title, screen: 'Listening' }); }} reportA11y={t('bug.report')}  footer={allDone ? <AnswerFooter study onNext={advance} nextKind={idx + 1 >= steps.length ? 'result' : 'next'} /> : null}>
+        {devTools ? <DevIdPicker visible={pickerOpen} ids={devIds} currentId={listenStepId(step)} onPick={jumpTo} onClose={() => setPickerOpen(false)} /> : null}
 
         <StudyPrompt>
           <Text style={s.clipTitle}>{step.clip.title}</Text>
@@ -292,7 +341,7 @@ export default function ListeningScreen() {
               )}
               <RubyText text={step.clip.script} style={s.hatsuwaScene} rubyStyle={s.scriptRuby} rubyGate={rubyGate} />
             </>
-          ) : (step.clip.audio || isGaiyou) ? (
+          ) : (step.clip.audio || isGaiyou || usesDeviceVoice) ? (
             <>
               <StudyAudioButton playing={playing} label={playing ? t('listening.playing') : t('listening.play')} onPress={play} />
               {audioControls}
@@ -305,7 +354,8 @@ export default function ListeningScreen() {
           )}
         </StudyPrompt>
 
-        {step.qs.length === 0 || picked.length === 0 ? <Text style={s.hint}>{t(isHatsuwa ? 'listening.hint_hatsuwa' : step.clip.audio ? 'listening.hint' : 'listening.dev_text')}</Text> : null}
+        {usesDeviceVoice && <Text style={s.hint}>{t(speechError ? 'listening.device_voice_error' : 'listening.device_voice')}</Text>}
+        {step.qs.length === 0 || picked.length === 0 ? <Text style={s.hint}>{t(isHatsuwa ? 'listening.hint_hatsuwa' : step.clip.audio || usesDeviceVoice ? 'listening.hint' : 'listening.dev_text')}</Text> : null}
         {/* 1音声の全設問を同ページに。各設問を個別タップ→正誤表示→全問回答後に次へボタン。 */}
         {step.qs.map((q, qi) => {
           const reveal = picked[qi] != null;
@@ -315,14 +365,21 @@ export default function ListeningScreen() {
               {q.q ? <RubyText text={q.q} style={s.qText} rubyStyle={s.scriptRuby} rubyGate={rubyGate} /> : null}
               {reveal && showTrans && qtr(q.id)?.q ? <Text style={s.qTransTxt}>{qtr(q.id)!.q}</Text> : null}
               <StudyChoiceList choices={q.choices} selectedIndex={picked[qi] ?? null} answerIndex={q.answerIndex}
-                revealed={reveal} onSelect={(ci) => onPick(qi, ci)} numbersOnly={isAudioChoices && !reveal}
-                renderChoice={(ch, _ci, textStyle) => {
-                  const ctr = reveal && showTrans ? qtr(q.id)?.choices[step.clip.questions[qi]?.choices.indexOf(ch) ?? -1] : undefined;
+                revealed={reveal} onSelect={(ci) => onPick(qi, ci)} numbersOnly={isAudioChoices && !reveal && !speechError}
+                renderChoice={(ch, ci, textStyle) => {
+                  const ctr = reveal && showTrans ? qtr(q.id)?.choices[q.sourceIndices?.[ci] ?? ci] : undefined;
                   return <><RubyText text={ch} style={textStyle} rubyStyle={s.scriptRuby} rubyGate={rubyGate} />{ctr ? <Text style={s.choiceTransTxt}>{ctr}</Text> : null}</>;
                 }} />
             </View>
           );
         })}
+
+        {allDone && (
+          <AnswerStudyPanel key={idx} beforeAudio={stopSound}
+            refs={distinctStudyRefs(step.qs.flatMap((q) =>
+              contextStudyRefs(q, step.clip.script, step.clip.level))).slice(0, 3)}
+            incorrect={step.qs.some((q, qi) => picked[qi] !== q.answerIndex)} />
+        )}
 
         {/* 回答後の対訳トグル(台本/設問/選択肢)。訳がある区分(現状=課題理解)でのみ表示。 */}
         {allDone && hasTrans ? (

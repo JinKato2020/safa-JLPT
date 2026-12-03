@@ -1502,5 +1502,14 @@
   "feedback.email_error": "Could not open your email app. Please email {email}.",
   "sakura.exam_all": "There are {n} sections in the Exam tab you haven’t tried yet ({names}). Try every section once and your predicted score will become accurate.",
   "sakura.exam_all_more": "There are {n} sections in the Exam tab you haven’t tried yet ({names}, and more). Try every section once and your predicted score will become accurate.",
-  "sakura.exam_all_sep": ", "
+  "sakura.exam_all_sep": ", ",
+  "quiz.study_targets": "From this question",
+  "quiz.review_mistakes": "Review missed words and grammar",
+  "mock.dai_word_formation": "Word formation",
+  "study.sub_tougou_dokkai": "Integrated reading",
+  "study.sub_shuchou": "Understanding the argument",
+  "study.lsub_tougou": "Integrated listening",
+  "mock.upper_unavailable": "Mock exams for this level are in preparation",
+  "listening.device_voice": "Playback uses your device’s Japanese voice.",
+  "listening.device_voice_error": "Audio is unavailable. You can read the script and answer choices."
 }

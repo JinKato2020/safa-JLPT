@@ -2,7 +2,7 @@ import StudyLayout from '../components/StudyLayout';
 import StudyChoiceList from '../components/StudyChoiceList';
 import StudyPrompt, { StudyInstruction } from '../components/StudyPrompt';
 import { useEffect, useMemo, useState } from 'react';
-import { View, Text, Pressable, StyleSheet, ScrollView, type StyleProp, type TextStyle } from 'react-native';
+import { View, Text, Pressable, StyleSheet, ScrollView } from 'react-native';
 import { SafeAreaView } from 'react-native-safe-area-context';
 
 import { useNavigation, useRoute, type RouteProp } from '@react-navigation/native';
@@ -15,34 +15,20 @@ import { progressSnapshot } from '../store/selectors';
 import { useT, meaningL1, pickTr } from '../i18n';
 import AfterStudyReward from '../components/AfterStudyReward';
 import AnswerFooter from '../components/AnswerFooter';
+import AnswerStudyPanel from '../components/AnswerStudyPanel';
+import { distinctStudyRefs } from '../data/answerStudy';
 import { walletPoints } from '../store/wallet';
 import { resolveStudiedWords, type StudiedQuestion } from '../data/studiedWords';
 
 import DevIdPicker from '../components/DevIdPicker';
 import { allWordsFor, rubyNeeded } from '../data';
 import { buildUnitQueue, makeQuestion, EXAM_FORMATS } from '../quiz/quiz';
-import { daimonUnitIds, questionForUnit, learnCardFor, MOJI_DAIMON, BUNPOU_DAIMON, type LearnCard } from '../data/daimon';
+import { daimonUnitIds, questionForUnit, mojiDaimons, BUNPOU_DAIMON } from '../data/daimon';
 import type { StudyItem } from '../data';
 import type { RootStackParamList } from '../navigation/types';
 import RubyText from '../components/RubyText';
 import { useSessionGate } from '../pro/useSessionGate';
 import LimitReachedSheet from '../pro/LimitReachedSheet';
-
-// 学習カードの例文を表示。ふりがな「漢字（かな）」はレベル適応ルビ、対象部「【…】」は括弧を外して下線に統一。
-function LearnText({ text, target: explicitTarget, style, hitStyle, rubyStyle, rubyGate }: { text: string; target?: string; style: StyleProp<TextStyle>; hitStyle: StyleProp<TextStyle>; rubyStyle: StyleProp<TextStyle>; rubyGate: (run: string) => boolean }) {
-  // ふりがな=「かな」が入った括弧のみルビ化する。訳文中の半角(補足)…例: ネパール語 "(आदरार्थी)" や英語 "(honorific)"…は
-  // かな以外なのでルビ化しない(Devanagari等はルビ処理で母音記号が土台から外れ ◌ に化けるため)。全角・半角どちらの括弧も対象。
-  const hasFuri = /[（(][ぁ-ゖァ-ヶー]+[）)]/.test(text);
-  if (hasFuri) {
-    const m = text.match(/【([\s\S]+?)】/);
-    // 【…】があればそれを下線対象に、無ければ明示targetを使う(⑤用法=活用語も追従)。
-    const target = m ? m[1].replace(/[（(][^）)]*[）)]/g, '') : (explicitTarget ?? ''); // 対象語のふりがなを除いた素の語でマッチ
-    const body = text.replace(/[【】]/g, ''); // 括弧を外し、中身は下線対象(target)として渡す
-    return <RubyText text={body} target={target} style={style} hitStyle={hitStyle} rubyStyle={rubyStyle} rubyGate={rubyGate} center />;
-  }
-  // ふりがな無し=従来Text。【…】は下線に。
-  return <Text style={style}>{text.split(/【(.+?)】/).map((p, i) => (i % 2 === 1 ? <Text key={i} style={hitStyle}>{p}</Text> : p))}</Text>;
-}
 
 const SESSION_SIZE = 10;
 // 文法ミックス出題用の大問(passage_grammarはセット形式=questionForUnitで単問化できないため除外。専用画面PassageGrammarScreenへ)。
@@ -61,7 +47,7 @@ export default function QuizScreen() {
   const daimon = route.params?.daimon; // 大問学習(本番の大問を固定形式で連続出題・状態は「項目#大問」キー)
   const state = useAppState();
   const { settings, items } = state;
-  const { quizAnswer, addToMyList } = useAppActions();
+  const { quizAnswer } = useAppActions();
   const c = useStudyColors();
   const s = useMemo(() => makeStyles(c), [c]);
   const t = useT();
@@ -80,18 +66,10 @@ export default function QuizScreen() {
     }
     // 学習(バランス/カテゴリ)も検証済の大問バンクから出題(makeQuestionの曖昧な意味当てクイズを廃止＝一意性確保)。
     // 文章の文法(passage_grammar)は questionForUnit で解決できないセット形式なので、ミックス出題からは除外(専用のPassageGrammarScreenへ)。
-    const daimons = category === 'moji_goi' ? MOJI_DAIMON : category === 'bunpou' ? MIX_BUNPOU_DAIMON : [...MOJI_DAIMON, ...MIX_BUNPOU_DAIMON];
+    const vocabFormats = mojiDaimons(settings.level);
+    const daimons = category === 'moji_goi' ? vocabFormats : category === 'bunpou' ? MIX_BUNPOU_DAIMON : [...vocabFormats, ...MIX_BUNPOU_DAIMON];
     return buildUnitQueue(daimons.flatMap((d) => daimonUnitIds(settings.level, d, 'learn')), items, Date.now(), SESSION_SIZE);
   });
-  // 大問モード=4択の前に「学習カード」で自習(スキップ可)。学習する語=初期キューと同じ。
-  const [learnList] = useState<{ unit: string; card: LearnCard }[]>(() =>
-    daimon
-      ? (queue.filter((x): x is string => typeof x === 'string'))
-          .map((u) => ({ unit: u, card: learnCardFor(u, meaningL1(settings)) }))
-          .filter((x): x is { unit: string; card: LearnCard } => !!x.card)
-      : [],
-  );
-  const [phase, setPhase] = useState<'learn' | 'test'>(() => (daimon && learnList.length ? 'learn' : 'test'));
   const [idx, setIdx] = useState(0);
   const [pickerOpen, setPickerOpen] = useState(false); // 開発用: 問題IDタップで同じ大問の全問へジャンプ
   const [picked, setPicked] = useState<number | null>(null);
@@ -135,38 +113,6 @@ export default function QuizScreen() {
   if (gateAllowed === null) return null;
   if (!gateAllowed) return <LimitReachedSheet onClose={() => nav.goBack()} />;
 
-  // 学習フェーズは同じセットのカードを縦一覧で読む。開始ボタンは一覧の上と下に置く。
-  if (phase === 'learn') {
-    const goTest = () => setPhase('test');
-    const startButton = (position: 'top' | 'bottom') => (
-      <Pressable testID={`learn-start-${position}`} accessibilityRole="button" onPress={goTest}
-        style={({ pressed }) => [s.learnStart, pressed && { opacity: 0.8 }]}>
-        <Text style={s.learnStartText}>{t('quiz.learn_start')}</Text>
-      </Pressable>
-    );
-    return (
-      <StudyLayout title={[t('quiz.learn_tag'), title].filter(Boolean).join(' · ')} current={0} total={learnList.length}
-        countLabel={t('quiz.learn_count', { n: learnList.length })} showProgress={false}
-        compactBody scrollKey="learn-list" onClose={() => nav.goBack()}>
-        {startButton('top')}
-        {learnList.map(({ unit, card: lc }, i) => (
-          <View key={`${unit}-${i}`} testID="learn-card">
-            <StudyPrompt style={s.learnCard}>
-              <Text style={s.learnNumber}>{i + 1}</Text>
-              <View style={s.learnContent}>
-                {lc.title ? <LearnText text={lc.title} style={s.learnTitle} hitStyle={s.learnHit} rubyStyle={s.learnRuby} rubyGate={rubyGate} /> : null}
-                {lc.sub ? <Text style={s.reading}>{lc.sub}</Text> : null}
-                {lc.body ? <LearnText text={lc.body} target={lc.hit} style={s.learnBody} hitStyle={s.learnHit} rubyStyle={s.learnRuby} rubyGate={rubyGate} /> : null}
-                {lc.note ? <LearnText text={lc.note} style={s.learnNote} hitStyle={s.learnHit} rubyStyle={s.learnRuby} rubyGate={rubyGate} /> : null}
-              </View>
-            </StudyPrompt>
-          </View>
-        ))}
-        {startButton('bottom')}
-      </StudyLayout>
-    );
-  }
-
   if (!item || !question) {
     const after = progressSnapshot(state, Date.now());
     return (
@@ -174,6 +120,7 @@ export default function QuizScreen() {
         <ScrollView contentContainerStyle={{ padding: spacing.lg, gap: spacing.sm, alignItems: 'center', flexGrow: 1, justifyContent: 'center' }}>
           <AfterStudyReward
             words={resolveStudiedWords(studiedRefs, meaningL1(settings))}
+            studyAttempts={studiedRefs.flatMap((attempt) => attempt.q ? [attempt.q] : [])}
             reviewByRef={Object.fromEntries(studiedRefs.filter((r) => r.q && r.ref).map((r) => [r.ref!.type + ':' + r.ref!.id, r.q!]))}
             shellsEarned={Math.max(0, walletPoints(state) - walletStart)}
             scored={after.touched - before.touched}
@@ -189,6 +136,7 @@ export default function QuizScreen() {
     );
   }
 
+  const studyRefs = distinctStudyRefs(question.saveRef ? [question.saveRef] : []);
   const onPick = (choiceIdx: number) => {
     if (picked !== null) return;
     const isCorrect = choiceIdx === question.answerIndex;
@@ -196,7 +144,7 @@ export default function QuizScreen() {
     setStudiedRefs((r) => [...r, { ref: question.saveRef, correct: isCorrect, q: {
       itemId: question.itemId, prompt: question.prompt, example: question.example, furi: question.furi, furiTarget: question.furiTarget,
       noTargetRuby: question.noTargetRuby, question: question.question, choices: question.choices, answerIndex: question.answerIndex,
-      picked: choiceIdx, explain: question.explain ?? question.orderSentence, correct: isCorrect,
+      studyRefs, picked: choiceIdx, explain: question.explain ?? question.orderSentence, correct: isCorrect,
     } }]); // 全問=正誤＋問題スナップショットを蓄積(辞書に無い問題も残す=学習後リストに意味空欄で出す)
     if (answerId) quizAnswer(answerId, isCorrect);
     setAnswered((a) => a + 1);
@@ -243,6 +191,10 @@ export default function QuizScreen() {
           renderChoice={(ch, _index, textStyle) => /[（(]/.test(ch)
             ? <RubyText text={ch} style={textStyle} rubyStyle={s.cRuby} rubyGate={rubyGate} />
             : <Text style={textStyle}>{ch}</Text>} />
+
+        {picked !== null ? (
+          <AnswerStudyPanel key={idx} refs={studyRefs} incorrect={picked !== question.answerIndex} />
+        ) : null}
 
         {/* 文の組み立て: 回答後に「正しい文(日本語順)＋母語の意味」を表示(データのある問題のみ)。 */}
         {picked !== null && question.orderSentence ? (
@@ -299,16 +251,6 @@ const makeStyles = (c: ThemeColors) => StyleSheet.create({
   reading: { fontSize: ty.small, color: c.mute },
   sentence: { fontSize: ty.h2, lineHeight: 32, color: c.ink, textAlign: 'left', alignSelf: 'stretch' }, // 言い換え=文＋下線を主表示
 
-  learnCard: { flexDirection: 'row', alignItems: 'flex-start', paddingVertical: spacing.sm, paddingHorizontal: 12 },
-  learnContent: { flex: 1, gap: 2 },
-  learnTitle: { fontSize: ty.h2, fontWeight: '800', color: c.ink },
-  learnBody: { fontSize: ty.body, color: c.ink2 },
-  learnNote: { fontSize: ty.small, color: c.ink },
-  learnHit: { color: c.ink, fontWeight: '800', textDecorationLine: 'underline' },
-  learnRuby: { fontSize: 9, lineHeight: 11, color: c.mute, textAlign: 'center' },
-  learnNumber: { minWidth: 18, paddingTop: 3, fontSize: ty.small, color: c.blueDark, fontWeight: '800' },
-  learnStart: { minHeight: 44, borderRadius: 12, paddingVertical: spacing.sm, paddingHorizontal: spacing.lg, alignItems: 'center', justifyContent: 'center', backgroundColor: c.blue },
-  learnStartText: { fontSize: ty.body, fontWeight: '800', color: '#fff', textAlign: 'center' },
   exHit: { color: c.blueDark, textDecorationLine: 'underline' },
   qRuby: { fontSize: 10, lineHeight: 12, color: c.mute, textAlign: 'center' },
   cRuby: { fontSize: 9, lineHeight: 11, color: c.faint, textAlign: 'center' },

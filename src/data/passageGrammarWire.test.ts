@@ -3,12 +3,13 @@ import { test } from 'node:test';
 import assert from 'node:assert/strict';
 import { BANK, daimonUnitIds, METRIC_EXCLUDED_POINTS } from './daimon';
 import { PASSAGE_GRAMMAR, passageGrammarSetsFor } from './index';
+import { isUpperLevel } from '../engine/engine';
 
 test('BANK に passage_grammar が含まれない(新経路へ移行)', () => {
   assert.equal(BANK.some((b) => b.daimon === 'passage_grammar'), false);
 });
 test('passageGrammarSetsFor は級で絞る', () => {
-  assert.ok(PASSAGE_GRAMMAR.length === 210); // 2026-08-23 N4 51-60/N3 51-70追加(N5 80/N4 60/N3 70)
+  assert.equal(PASSAGE_GRAMMAR.filter((s) => !isUpperLevel(s.level)).length, 210);
   const n3 = passageGrammarSetsFor('N3');
   assert.ok(n3.length === 70 && n3.every((s) => s.level === 'N3'));
 });

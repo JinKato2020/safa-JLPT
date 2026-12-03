@@ -16,7 +16,7 @@ import { homeStatus, studyHM } from '../home/homeStatus';
 import { examCountdown } from '../home/examCountdown';
 import { weekGain, scoreGain, growthBars } from '../home/growthStats';
 import { dayStr, lastNDays, type MockResult } from '../store/state';
-import type { Level } from '../engine/engine';
+import { isUpperLevel, type Level } from '../engine/engine';
 import { expectedScoreFor, coverageBars, coverageCurve } from '../store/selectors';
 import { relativePositionFor, isOfficialLevel } from '../ladder/relativePosition';
 import { OFFICIAL_TOTAL_STAT, OFFICIAL_PASS_RATE, type OfficialLevel } from '../data/officialStats';
@@ -355,6 +355,8 @@ export default function AICoachScreen() {
               <Text style={s.diff}>{t('coach.mock_note')}</Text>
             </>
           ) : (
+            isUpperLevel(state.settings.level) && state.settings.targetExam !== 'jft' ?
+              <Text style={s.mockEmptyT}>{t('mock.upper_unavailable')}</Text> :
             <Pressable style={s.mockEmpty} onPress={() => nav.navigate('Mock', { full: true })}>
               <Text style={s.mockEmptyT}>{t('coach.mock_empty')}</Text>
               <Text style={s.mockEmptyCta}>{t('coach.mock_empty_cta')}</Text>

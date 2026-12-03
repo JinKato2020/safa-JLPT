@@ -2,7 +2,7 @@ import { KANJI, cardFaceReadings, formatKanjiReading, meaningIn } from '../data'
 import flags from '../data/words/kanjiFacets.json';
 import reps from '../data/words/kanjiDrillReps.json';
 import similar from '../data/words/kanjiSimilar.json';
-import { effectiveP, type ItemState } from '../engine/engine';
+import { effectiveP, type ItemState, type Level } from '../engine/engine';
 import { makeFormQuestion } from '../kanji/kanjiForm';
 import { makeRecognitionQuestion } from '../kanji/kanjiRecognition';
 import { buildKanjiQuiz, buildVocabQuiz, type LQItem, type LQQuestion } from '../listening/listeningQuiz';
@@ -35,7 +35,7 @@ export function practicePriority(mastery: MasterySlice, unit: string, now: numbe
 }
 
 export function practiceCandidates(
-  level: 'N5' | 'N4' | 'N3', l1: Parameters<typeof meaningIn>[1],
+  level: Level, l1: Parameters<typeof meaningIn>[1],
   mastery: MasterySlice, now: number, items: Record<string, ItemState>, rng = Math.random,
 ): PracticeProblem[] {
   const priority = (id: string) => practicePriority(mastery, id, now, items[id]);

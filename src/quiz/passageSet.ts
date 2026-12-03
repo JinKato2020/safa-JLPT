@@ -1,5 +1,8 @@
 // 1文章＝複数設問の共通モデルと純関数。読解(reading.json)と文章の文法(passageGrammar.json)を統一。
 // 情報検索(joho)は figure(軽量な表データ＋注記)を持ち、InfoSearchFigure が描画する。
+import { shuffleChoices } from './choiceOrder';
+import { isUpperLevel, type Level } from '../engine/engine';
+
 export interface FigureTable { caption?: string; columns: string[]; rows: string[][] }
 export interface FigureBadge { label?: string; value: string }
 export interface FigureField { label: string; value: string }
@@ -27,10 +30,12 @@ export interface Figure {
   footer?: string;   // 連絡先など
 }
 export interface PassageBlock { title?: string; body: string; format?: string }
-export interface SetQuestion { id: string; q?: string; blankNo?: number; choices: string[]; answerIndex: number; pointId?: string; explain?: string }
+export interface StudyTargets { targetId?: string; vocabId?: string; studyVocabIds?: string[]; evidence?: string[] }
+export interface SetQuestion extends StudyTargets { id: string; q?: string; blankNo?: number; sourceIndices?: number[]; choices: string[]; answerIndex: number; pointId?: string; explain?: string }
+export interface PassageGrade { id: string; correct: boolean; picked: number }
 export interface PassageSet {
   id: string;
-  level: 'N5' | 'N4' | 'N3';
+  level: Level;
   kind: 'reading' | 'passage_grammar';
   subtype?: string;
   passages: PassageBlock[];
@@ -41,23 +46,67 @@ export interface PassageSet {
 
 interface ReadingRaw {
   id: string; level: string; subtype?: string; format?: string; title?: string; body?: string;
-  questions: { id: string; q: string; choices: string[]; answerIndex: number; explain?: string }[];
+  questions: SetQuestion[];
   table?: Record<string, string | number>[];
   figure?: Figure;
 }
 
+function releasedTableFigure(body: string): Figure | undefined {
+  const blocks: FigureBlock[] = [];
+  let text: string[] = [];
+  let table: string[][] = [];
+  const flushText = () => { if (text.length) { blocks.push({ type: 'notice', lines: text }); text = []; } };
+  const flushTable = () => {
+    if (!table.length) return;
+    const [columns, ...rows] = table;
+    blocks.push({ type: 'table', table: { columns, rows } });
+    table = [];
+  };
+  for (const line of body.split('\n')) {
+    if (line.startsWith('|') && line.endsWith('|')) {
+      flushText();
+      const cells = line.slice(1, -1).split('|').map((cell) => cell.trim());
+      if (!cells.every((cell) => /^:?-+:?$/.test(cell))) table.push(cells);
+    } else {
+      flushTable();
+      if (line.trim()) text.push(line);
+    }
+  }
+  flushTable();
+  flushText();
+  return blocks.some((block) => block.type === 'table') ? { blocks } : undefined;
+}
+
 /** reading.json の1エントリを PassageSet に写像（データ改変なし）。情報検索は figure/table と設問の解説も持ち越す。 */
 export function readingToSet(p: ReadingRaw): PassageSet {
+  const level = p.level as Level;
+  const figure = p.figure ?? (isUpperLevel(level) && p.subtype === 'joho' ? releasedTableFigure(p.body ?? '') : undefined);
   return {
     id: p.id,
-    level: p.level as PassageSet['level'],
+    level,
     kind: 'reading',
     subtype: p.subtype,
     passages: [{ title: p.title, body: p.body ?? '', format: p.format }],
-    questions: p.questions.map((q) => ({ id: q.id, q: q.q, choices: q.choices, answerIndex: q.answerIndex, explain: q.explain })),
-    ...(p.figure ? { figure: p.figure } : {}),
+    questions: p.questions.map((q) => ({ ...q })),
+    ...(figure ? { figure } : {}),
     ...(p.table ? { table: p.table } : {}),
   };
+}
+
+/** 出題時に一度だけ並べ替え、このセットを採点と見直しにも使う。 */
+export function presentPassageSet(set: PassageSet): PassageSet {
+  return { ...set, questions: set.questions.map((q) => ({ ...q, ...shuffleChoices(q.choices, q.answerIndex) })) };
+}
+
+export function presentPassageQuestions(set: PassageSet): PassageSet[] {
+  const presented = presentPassageSet(set);
+  return isUpperLevel(set.level)
+    ? presented.questions.map((question) => ({ ...presented, questions: [question] }))
+    : [presented];
+}
+
+export function studyPassageKey(set: PassageSet): string {
+  return isUpperLevel(set.level) ? set.questions[0]?.id ?? set.id : set.id;
 }
 
 /** 一括採点。answers[i]=選択index or null。全問回答済みで allAnswered。 */

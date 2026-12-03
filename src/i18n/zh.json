@@ -1502,5 +1502,14 @@
   "feedback.email_error": "无法打开邮件应用，请发送邮件至 {email}。",
   "sakura.exam_all": "考试标签页中，有{n}个大题（{names}）您还未解答。所有大题都解答一遍后，才能正确显示预估分数。",
   "sakura.exam_all_more": "考试标签页中，有{n}个大题（如{names}）您还未解答。所有大题都解答一遍后，才能正确显示预估分数。",
-  "sakura.exam_all_sep": "、"
+  "sakura.exam_all_sep": "、",
+  "quiz.study_targets": "本题学习重点",
+  "quiz.review_mistakes": "复习答错的词汇和语法",
+  "mock.dai_word_formation": "构词",
+  "study.sub_tougou_dokkai": "综合阅读理解",
+  "study.sub_shuchou": "理解作者观点",
+  "study.lsub_tougou": "综合听力理解",
+  "mock.upper_unavailable": "此级别的模拟考试正在准备中",
+  "listening.device_voice": "使用设备的日语语音播放。",
+  "listening.device_voice_error": "无法播放音频。你可以查看文稿和选项。"
 }

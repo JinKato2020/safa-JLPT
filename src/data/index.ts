@@ -28,8 +28,8 @@ import kanjiCards from './words/kanjiCards.json';
 import { getContentFiles } from './content/source';
 import { rehydrateBanks } from './content/rehydrate';
 const _R = rehydrateBanks(getContentFiles() as Record<string, any>); // eslint-disable-line @typescript-eslint/no-explicit-any
-import type { Category, Level } from '../engine/engine';
-import type { PassageSet } from '../quiz/passageSet';
+import { isUpperLevel, type Category, type Level } from '../engine/engine';
+import type { PassageSet, StudyTargets } from '../quiz/passageSet';
 
 export interface KanjiItem {
   id: string; level: Level; category: 'moji_goi'; type: 'kanji';
@@ -377,8 +377,8 @@ export function totalItemsFor(level: Level, category: Category): number {
 }
 
 // --- 読解/聴解(本セッション作成。設問単位でリング/採点に合流) ---
-export interface PassageQuestion {
-  id: string; q: string; choices: string[]; answerIndex: number; explain: string;
+export interface PassageQuestion extends StudyTargets {
+  id: string; q: string; choices: string[]; answerIndex: number; sourceIndices?: number[]; explain: string;
 }
 export interface ReadingItem {
   id: string; level: Level; category: 'dokkai'; type: 'reading';
@@ -386,6 +386,7 @@ export interface ReadingItem {
   subtype?: ReadingSubtype; // 小区分の明示指定(データ正本)。無ければ format から推定。
 }
 export interface ListeningItem {
+  choiceOrder?: 'fixed' | 'shared' | 'shuffle';
   id: string; level: Level; category: 'choukai'; type: 'listening';
   title: string; script: string; questions: PassageQuestion[];
   qtype?: string; // 公式型ラベル: 課題理解/ポイント理解/概要理解/発話表現/即時応答 等(任意)
@@ -397,6 +398,7 @@ export interface ListeningItem {
 
 export const READING = _R.READING as ReadingItem[];
 export const LISTENING = _R.LISTENING as ListeningItem[];
+export const UPPER_CHOICE_BANK = _R.UPPER_CHOICE_BANK;
 /** 読解/聴解/文章の文法の本文対訳。itemId→lang→行配列。lang は content の i18n にある言語すべて(言語追加はコード改修不要)。PassageSetPlayer 等で pickTr(l1, …) して表示。 */
 export const PASSAGE_TRANS = _R.PASSAGE_TRANS as Record<string, Record<string, string[]>>;
 /** 設問・選択肢の対訳。設問id→lang→{ q, choices[] }。 */
@@ -419,11 +421,11 @@ export function passageGrammarMockSetsFor(level: string): PassageSet[] {
 /** 学習用の読解(後ろ EXAM_READING 本は模試専用に除外)。 */
 export function readingItemsFor(level: Level): ReadingItem[] {
   const all = READING.filter((i) => i.level === level);
-  return all.length > EXAM_READING ? all.slice(0, all.length - EXAM_READING) : all;
+  return !isUpperLevel(level) && all.length > EXAM_READING ? all.slice(0, all.length - EXAM_READING) : all;
 }
 
 /** 読解の小区分(JLPT大問型)。学習タブで区分の下にさらに分ける。長文=N3大問6。 */
-export type ReadingSubtype = 'naiyou_tan' | 'naiyou_chu' | 'choubun' | 'joho';
+export type ReadingSubtype = 'naiyou_tan' | 'naiyou_chu' | 'choubun' | 'tougou_dokkai' | 'shuchou' | 'joho';
 const FORMAT_SUB: Record<string, ReadingSubtype> = {
   'お知らせ': 'naiyou_tan', 'メール': 'naiyou_tan', 'メモ': 'naiyou_tan', '掲示': 'naiyou_tan', '予定': 'naiyou_tan', '案内': 'naiyou_tan', '説明書': 'naiyou_tan', '紹介': 'naiyou_tan',
   '中文': 'naiyou_chu', '説明文': 'naiyou_chu', '意見文': 'naiyou_chu', '随筆': 'naiyou_chu', '手紙': 'naiyou_chu',
@@ -449,19 +451,22 @@ export const READING_SUBTYPES: { key: ReadingSubtype; labelKey: string }[] = [
   { key: 'naiyou_tan', labelKey: 'study.sub_naiyou_tan' },
   { key: 'naiyou_chu', labelKey: 'study.sub_naiyou_chu' },
   { key: 'choubun', labelKey: 'study.sub_choubun' },
+  { key: 'tougou_dokkai', labelKey: 'study.sub_tougou_dokkai' },
+  { key: 'shuchou', labelKey: 'study.sub_shuchou' },
   { key: 'joho', labelKey: 'study.sub_joho' },
 ];
 export function examReadingFor(level: Level): ReadingItem[] {
+  if (isUpperLevel(level)) return [];
   const all = READING.filter((i) => i.level === level);
   return all.length > EXAM_READING ? all.slice(all.length - EXAM_READING) : [];
 }
 export function listeningItemsFor(level: Level): ListeningItem[] {
   const all = LISTENING.filter((i) => i.level === level);
-  return all.length > EXAM_LISTENING ? all.slice(0, all.length - EXAM_LISTENING) : all;
+  return !isUpperLevel(level) && all.length > EXAM_LISTENING ? all.slice(0, all.length - EXAM_LISTENING) : all;
 }
 
 /** 聴解の小区分(JLPT聴解 大問型)。学習タブで聴解の下にさらに分ける。 */
-export type ListeningSubtype = 'kadai' | 'point' | 'gaiyou' | 'hatsuwa' | 'sokuji';
+export type ListeningSubtype = 'kadai' | 'point' | 'gaiyou' | 'hatsuwa' | 'sokuji' | 'tougou_choukai';
 const QTYPE_SUB: Record<string, ListeningSubtype> = {
   '課題理解': 'kadai', '指示・アナウンス': 'kadai',
   'ポイント理解': 'point', '店・公共機関': 'point',
@@ -493,8 +498,10 @@ export const LISTENING_SUBTYPES: { key: ListeningSubtype; labelKey: string }[] =
   { key: 'gaiyou', labelKey: 'study.lsub_gaiyou' },
   { key: 'hatsuwa', labelKey: 'study.lsub_hatsuwa' },
   { key: 'sokuji', labelKey: 'study.lsub_sokuji' },
+  { key: 'tougou_choukai', labelKey: 'study.lsub_tougou' },
 ];
 export function examListeningFor(level: Level): ListeningItem[] {
+  if (isUpperLevel(level)) return [];
   const all = LISTENING.filter((i) => i.level === level);
   return all.length > EXAM_LISTENING ? all.slice(all.length - EXAM_LISTENING) : [];
 }

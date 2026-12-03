@@ -1,8 +1,9 @@
-import { VOCAB, GRAMMAR, KANJI, allItemIdsFor, READING_MOCK, LISTENING_MOCK, type meaningIn } from '../data';
+import { allItemIdsFor, READING_MOCK, LISTENING_MOCK, type meaningIn } from '../data';
 import { SIGNAL_WEIGHT } from '../engine/engine';
-import { daimonUnitIds, questionForUnit, mockUnitIds, MOJI_DAIMON, BUNPOU_DAIMON } from '../data/daimon';
+import { daimonUnitIds, questionForUnit, mockUnitIds, mojiDaimons, BUNPOU_DAIMON } from '../data/daimon';
 import type { Level } from '../engine/engine';
 import { sample, type Question, type Rng } from '../quiz/quiz';
+import { levelListFor } from '../words/levelList';
 import type { AppState } from '../store/state';
 import { practicePriority, practiceCandidates, practiceFamily, type PracticeProblem } from './practiceMix';
 
@@ -17,12 +18,13 @@ export type ExamProblem = {
 type Candidate = { id: string; make: () => ExamProblem | null };
 
 function examFormats(level: Level, rng: Rng): Candidate[][] {
-  return [...MOJI_DAIMON, ...BUNPOU_DAIMON.filter(d => d !== 'passage_grammar')].map(daimon =>
+  const vocabFormats = mojiDaimons(level);
+  return [...vocabFormats, ...BUNPOU_DAIMON.filter(d => d !== 'passage_grammar')].map(daimon =>
     daimonUnitIds(level, daimon, 'learn').map(id => ({
       id,
       make: (): ExamProblem | null => {
         const question = questionForUnit(id, rng);
-        return question && { kind: 'examChoice', itemId: id, family: MOJI_DAIMON.includes(daimon) ? 'vocab' : 'grammar', question };
+        return question && { kind: 'examChoice', itemId: id, family: vocabFormats.includes(daimon) ? 'vocab' : 'grammar', question };
       },
     })),
   );
@@ -78,11 +80,11 @@ export type MixedProblem = PracticeProblem | ExamProblem;
 // Infer past tab usage from graded units in this level, including repeated answers.
 function examShare(level: Level, items: Progress['items']) {
   const examIds = new Set([
-    ...[...MOJI_DAIMON, ...BUNPOU_DAIMON].flatMap(d => [...daimonUnitIds(level, d), ...mockUnitIds(level, d)]),
+    ...[...mojiDaimons(level), ...BUNPOU_DAIMON].flatMap(d => [...daimonUnitIds(level, d), ...mockUnitIds(level, d)]),
     ...[...READING_MOCK, ...LISTENING_MOCK].filter(i => i.level === level).flatMap(i => i.questions.map(q => q.id)),
     ...allItemIdsFor(level, 'dokkai'), ...allItemIdsFor(level, 'choukai'),
   ]);
-  const practiceIds = new Set([...VOCAB, ...GRAMMAR, ...KANJI].filter(i => i.level === level)
+  const practiceIds = new Set((['vocab', 'grammar', 'kanji'] as const).flatMap(kind => levelListFor(kind, level))
     .flatMap(i => i.type === 'kanji' ? [i.id, i.char] : [i.id]));
   let exam = 0;
   let practice = 0;

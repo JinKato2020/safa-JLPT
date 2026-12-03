@@ -1,15 +1,16 @@
 import { test } from 'node:test';
 import assert from 'node:assert/strict';
 import { PASSAGE_GRAMMAR as sets } from '../index'; // 旧 passageGrammar.json 相当(rehydrate由来)
-import grammar from '../shared/grammar.json';
+import { DICTIONARY_GRAMMAR } from '../dictView';
 
 const S = sets as any[];
-const gids = new Set((grammar as any[]).map((g) => g.id));
+const gids = new Set(DICTIONARY_GRAMMAR.map((g) => g.id));
 
 test('210セット・N5 80/N4 60/N3 70', () => {
-  assert.equal(S.length, 210); // 2026-08-23 N4 51-60(+10)・N3 51-70(+20)追加でカバー率100%化
+  const lower = S.filter((s) => ['N5', 'N4', 'N3'].includes(s.level));
+  assert.equal(lower.length, 210); // 2026-08-23 N4 51-60(+10)・N3 51-70(+20)追加でカバー率100%化
   const by: Record<string, number> = {};
-  for (const s of S) by[s.level] = (by[s.level] || 0) + 1;
+  for (const s of lower) by[s.level] = (by[s.level] || 0) + 1;
   assert.deepEqual(by, { N5: 80, N4: 60, N3: 70 });
 });
 

@@ -115,6 +115,7 @@ import f112 from '../../../content/problems/moji_goi/synonym_N4.json';
 import f113 from '../../../content/problems/moji_goi/synonym_N5.json';
 import f114 from '../../../content/problems/moji_goi/usage_N3.json';
 import f115 from '../../../content/problems/moji_goi/usage_N4.json';
+import f116 from '../../../content/upper/released.json';
 export const BUNDLED: Record<string, unknown> = {
   'lexicon/exampleGrammar_N3.json': f0,
   'lexicon/exampleGrammar_N4.json': f1,
@@ -232,4 +233,5 @@ export const BUNDLED: Record<string, unknown> = {
   'problems/moji_goi/synonym_N5.json': f113,
   'problems/moji_goi/usage_N3.json': f114,
   'problems/moji_goi/usage_N4.json': f115,
+  'upper/released.json': f116,
 };

@@ -12,6 +12,7 @@
     "本当": { "answer": "ほんとう", "readings": ["ほんとう", "ほんと"] },
     "明日": { "answer": null, "readings": ["あした", "あす"] },
     "一日": { "answer": null, "readings": ["いちにち", "ついたち"] },
-    "今日": { "answer": null, "readings": ["きょう", "こんにち"] }
+    "今日": { "answer": null, "readings": ["きょう", "こんにち"] },
+    "一昨年": { "answer": null, "readings": ["おととし", "いっさくねん"] }
   }
 }

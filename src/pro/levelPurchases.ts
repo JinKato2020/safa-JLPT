@@ -6,7 +6,8 @@ export const LEVEL_PRODUCTS = {
   N4: { product: 'JLPT_PRO_N4', entitlement: 'pro_n4', package: 'n4_lifetime' },
   N5: { product: 'JLPT_PRO_N5', entitlement: 'pro_n5', package: 'n5_lifetime' },
 } as const;
-export const PURCHASE_LEVELS: Level[] = ['N5', 'N4', 'N3'];
+type PurchaseLevel = keyof typeof LEVEL_PRODUCTS;
+export const PURCHASE_LEVELS: PurchaseLevel[] = ['N5', 'N4', 'N3'];
 export type PurchaseAccess = { allLevels: boolean; levels: Level[] };
 export const EMPTY_PURCHASE_ACCESS: PurchaseAccess = { allLevels: false, levels: [] };
 
@@ -23,7 +24,7 @@ export function purchaseAccessFromInfo(info: PurchaseInfo): PurchaseAccess {
   };
 }
 
-export function levelForPackage(identifier: string): Level | null {
+export function levelForPackage(identifier: string): PurchaseLevel | null {
   return PURCHASE_LEVELS.find(level => LEVEL_PRODUCTS[level].package === identifier) ?? null;
 }
 

@@ -12,7 +12,7 @@ import { useAppState, useAppActions } from '../store/store';
 import { scheduleDailyReminder, cancelReminder } from '../store/notifications';
 import { dayStr, daysBetween } from '../store/state';
 import { META } from '../data';
-import type { Level } from '../engine/engine';
+import { JLPT_LEVELS, type Level } from '../engine/engine';
 import type { ThemeMode } from '../store/state';
 import { useT, UI_LANGS, useUiLang, meaningLangFor } from '../i18n';
 import { legalUrl } from '../config/legal';
@@ -29,7 +29,6 @@ import UnlockCelebration from '../components/UnlockCelebration';
 import { UNLOCKS, type UnlockKey } from '../store/unlocks';
 import WeeklyLetter, { type WeeklyService } from '../home/WeeklyLetter';
 
-const LEVELS: Level[] = ['N5', 'N4', 'N3'];
 const pad2 = (n: number) => String(n).padStart(2, '0');
 
 export default function ProfileScreen() {
@@ -101,8 +100,8 @@ export default function ProfileScreen() {
         <View style={s.card}>
           {/* JLPTの目標レベル(目標試験の選択はJLPTのみ実装のため廃止) */}
           <Text style={s.setLbl}>{t('profile.targetLevel')}</Text>
-          <View style={s.chipRow}>
-            {LEVELS.map((lv) => (
+          <View style={s.chipWrap}>
+            {JLPT_LEVELS.map((lv) => (
               <Pressable key={lv} onPress={() => setSettings({ level: lv })} style={[s.chip, state.settings.level === lv && s.chipOn]}>
                 <Text style={[s.chipTxt, state.settings.level === lv && s.chipTxtOn]}>{lv}</Text>
               </Pressable>

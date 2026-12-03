@@ -3,7 +3,10 @@
 type Any = Record<string, any>;
 // pool='mock'(模試専用プール=通常学習に出さない初見文)は wantMock で学習バンクと分離する。
 const filesByDaimon = (files: Record<string, Any>, daimon: string, wantMock = false): Any[] =>
-  Object.entries(files).filter(([p, f]) => p.startsWith('problems/') && (f as Any).daimon === daimon && (((f as Any).pool === 'mock') === wantMock)).map(([, f]) => f as Any);
+  Object.entries(files).filter(([path, file]) => path.startsWith('problems/') && file.daimon === daimon
+    && ((file.pool === 'mock') === wantMock)
+    && ((file.level !== 'N1' && file.level !== 'N2') || path.startsWith('problems/released/')))
+    .map(([, file]) => file);
 const stripI18n = (o: Any): Any => { const { i18n, ...rest } = o; return rest; };
 // i18n の各言語(ja以外)から field を集めて {lang: value} を作る(汎用)。無い言語は入れない。
 // これで大問対訳は「content に i18n.<lang> がある言語」を自動で全部拾う=言語追加はコード改修不要。
@@ -21,6 +24,15 @@ function bankItems(files: Record<string, Any>, daimon: string, map: (it: Any, le
 const restoreQ = (q: Any): Any => { const { i18n, ...rest } = q; return { ...rest, explain: i18n?.ja?.explain ?? '' }; };
 
 export function rehydrateBanks(files: Record<string, Any>) {
+  const released = files['upper/released.json']?.files as Any[] | undefined;
+  const upper = (released ?? []).filter((file) => file.level === 'N1' || file.level === 'N2');
+  const UPPER_CHOICE_BANK = upper
+    .filter((file) => ['kanji_read', 'orthography', 'word_formation', 'context', 'synonym', 'usage', 'grammar_form', 'order'].includes(file.daimon))
+    .flatMap((file) => file.items.map((item: Any) => ({
+      ...stripI18n(item), level: file.level, daimon: file.daimon, orderSentence: item.i18n?.ja?.explain,
+    })));
+  const withReleased = { ...files, ...Object.fromEntries(upper.map((file) =>
+    [`problems/released/${file.daimon}_${file.level}.json`, file])) };
   const krMap = (it: Any, level: string) => ({ ...stripI18n(it), level, daimon: 'kanji_read' });
   const KANJI_READ_BANK = bankItems(files, 'kanji_read', krMap);              // 学習(通常)
   const KANJI_READ_MOCK = bankItems(files, 'kanji_read', krMap, true);        // 模試専用プール(初見)
@@ -53,8 +65,8 @@ export function rehydrateBanks(files: Record<string, Any>) {
   // 組み立て(⑦)の模試専用プール(初見)。学習の KNOWLEDGE_BANK からは pool='mock' が除外されるので別に取り出す。回答後表示の正しい文は i18n.ja.explain から復元(学習の order と同じ)。
   const ORDER_MOCK = bankItems(files, 'order', (it, level) => ({ ...stripI18n(it), level, daimon: 'order', explain: it.i18n?.ja?.explain, explainTr: byLang(it.i18n, 'explain') }), true);
 
-  const READING_SUBTYPES = ['naiyou_tan', 'naiyou_chu', 'choubun', 'joho'];
-  const LISTENING_SUBTYPES = ['kadai', 'point', 'gaiyou', 'hatsuwa', 'sokuji'];
+  const READING_SUBTYPES = ['naiyou_tan', 'naiyou_chu', 'choubun', 'tougou_dokkai', 'shuchou', 'joho'];
+  const LISTENING_SUBTYPES = ['kadai', 'point', 'gaiyou', 'hatsuwa', 'sokuji', 'tougou_choukai'];
   // 本文/設問の対訳は言語キー付きで持つ(id→lang→…)。content に i18n.<lang> がある言語を全部拾う=言語追加はコード改修不要。
   const PASSAGE_TRANS: Record<string, Record<string, string[]>> = {};
   // 設問・選択肢の訳(内容理解のみ)。key=設問id → lang → { q, choices[](元の順序) }。回答後に母語/英語で表示。
@@ -76,7 +88,7 @@ export function rehydrateBanks(files: Record<string, Any>) {
     for (const q of (questions ?? [])) putQ(q.id, q.i18n, 'q');
     return { ...rest, level, subtype: st, questions: (questions ?? []).map(restoreQ) };
   };
-  const READING = READING_SUBTYPES.flatMap((st) => bankItems(files, st, readingMap(st)));
+  const READING = READING_SUBTYPES.flatMap((st) => bankItems(withReleased, st, readingMap(st)));
   // 読解4大問(⑨〜⑫)の模試専用プール(初見)。翻訳/ルビは後日OTAバッチ。同じ readingMap を通すので将来の ne/en も自動捕捉。
   const READING_MOCK = READING_SUBTYPES.flatMap((st) => bankItems(files, st, readingMap(st), true));
   // 聴解も読解と同型: 台本訳=i18n.{lang}.body(行配列)→PASSAGE_TRANS / 設問訳=設問i18n.{lang}.{q,choices}→Q_TRANS。回答後に表示(課題理解2026-09-02)。
@@ -87,7 +99,7 @@ export function rehydrateBanks(files: Record<string, Any>) {
     for (const q of (questions ?? [])) putQ(q.id, q.i18n, 'qOrC');
     return { ...rest, level, subtype: st, questions: (questions ?? []).map(restoreQ) };
   };
-  const LISTENING = LISTENING_SUBTYPES.flatMap((st) => bankItems(files, st, listeningMap(st)));
+  const LISTENING = LISTENING_SUBTYPES.flatMap((st) => bankItems(withReleased, st, listeningMap(st)));
   // 聴解5大問の模試専用プール(初見)。学習と別に持ち、MockScreenが exam でのみ使う。音声(mp3)は後日TTSバッチ。
   const LISTENING_MOCK = LISTENING_SUBTYPES.flatMap((st) => bankItems(files, st, listeningMap(st), true));
   const pgMap = (it: Any, level: string) => {
@@ -97,7 +109,7 @@ export function rehydrateBanks(files: Record<string, Any>) {
     for (const q of (questions ?? [])) putQ(q.id, q.i18n, 'cOnly');
     return { ...rest, level, questions: (questions ?? []).map((q: Any) => { const { i18n: _q, ...qr } = q; return qr; }) };
   };
-  const PASSAGE_GRAMMAR = bankItems(files, 'passage_grammar', pgMap);
+  const PASSAGE_GRAMMAR = bankItems(withReleased, 'passage_grammar', pgMap);
   // 文章の文法(⑧)の模試専用プール(初見)。学習セット(passageGrammarSetsFor)と別に持ち、MockScreenが exam でのみ使う。
   const PASSAGE_GRAMMAR_MOCK = bankItems(files, 'passage_grammar', pgMap, true);
 
@@ -106,5 +118,5 @@ export function rehydrateBanks(files: Record<string, Any>) {
     for (const [p, f] of Object.entries(files)) if (p.startsWith('lexicon/') && (f as Any).kind === kind) Object.assign(out, (f as Any).items);
     return out;
   };
-  return { KANJI_READ_BANK, KANJI_READ_MOCK, ORTHOGRAPHY_BANK, ORTHOGRAPHY_MOCK, CONTEXT_BANK, CONTEXT_MOCK, SYNONYM_BANK, SYNONYM_MOCK, USAGE_MOCK, GRAMMAR_FORM_MOCK, ORDER_MOCK, KNOWLEDGE_BANK, READING, READING_MOCK, LISTENING, LISTENING_MOCK, PASSAGE_GRAMMAR, PASSAGE_GRAMMAR_MOCK, MEANING_L10N: mergeLex('meaning'), EXAMPLE_L10N: mergeLex('example'), KANJIGLOSS_L10N: mergeLex('kanjigloss'), FURIGANA_L10N: mergeLex('furigana'), VOCAB_FIX: mergeLex('vocabfix'), KANJI_FIX: mergeLex('kanjifix'), GRAMMAR_FIX: mergeLex('grammarfix'), PASSAGE_TRANS, Q_TRANS };
+  return { UPPER_CHOICE_BANK, KANJI_READ_BANK, KANJI_READ_MOCK, ORTHOGRAPHY_BANK, ORTHOGRAPHY_MOCK, CONTEXT_BANK, CONTEXT_MOCK, SYNONYM_BANK, SYNONYM_MOCK, USAGE_MOCK, GRAMMAR_FORM_MOCK, ORDER_MOCK, KNOWLEDGE_BANK, READING, READING_MOCK, LISTENING, LISTENING_MOCK, PASSAGE_GRAMMAR, PASSAGE_GRAMMAR_MOCK, MEANING_L10N: mergeLex('meaning'), EXAMPLE_L10N: mergeLex('example'), KANJIGLOSS_L10N: mergeLex('kanjigloss'), FURIGANA_L10N: mergeLex('furigana'), VOCAB_FIX: mergeLex('vocabfix'), KANJI_FIX: mergeLex('kanjifix'), GRAMMAR_FIX: mergeLex('grammarfix'), PASSAGE_TRANS, Q_TRANS };
 }

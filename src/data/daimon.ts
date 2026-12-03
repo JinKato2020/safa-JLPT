@@ -3,10 +3,10 @@
 //    → 習得度は「項目#大問」キーで大問ごとに別管理(本番精度・ユーザー指定(A))。
 //  ・各大問は出題形式を固定(makeQuestionにallowedで強制 or 知識バンクの4択)。
 //  ・読解/聴解は1問=1ユニット(設問id)で既にサブタイプ別＝本モジュールは文字語彙/文法を担当。
-import { VOCAB, GRAMMAR, GRAMMAR_CLOZE_OK, KNOWLEDGE_BANK, USAGE_MOCK, GRAMMAR_FORM_MOCK, ORDER_MOCK, KANJI, VOCAB_EXAMPLE, KANJI_READ_BANK, KANJI_READ_MOCK, CONTEXT_BANK, CONTEXT_MOCK, SYNONYM_BANK, SYNONYM_MOCK, ORTHOGRAPHY_BANK, ORTHOGRAPHY_MOCK, SENTENCE_FURI, LEARN_FURI, JFT_EXPRESSION, passageGrammarSetsFor, meaningIn, type StudyItem } from './index';
+import { VOCAB, GRAMMAR, GRAMMAR_CLOZE_OK, KNOWLEDGE_BANK, USAGE_MOCK, GRAMMAR_FORM_MOCK, ORDER_MOCK, KANJI, VOCAB_EXAMPLE, KANJI_READ_BANK, KANJI_READ_MOCK, CONTEXT_BANK, CONTEXT_MOCK, SYNONYM_BANK, SYNONYM_MOCK, ORTHOGRAPHY_BANK, ORTHOGRAPHY_MOCK, SENTENCE_FURI, LEARN_FURI, JFT_EXPRESSION, UPPER_CHOICE_BANK, passageGrammarSetsFor, meaningIn, type StudyItem } from './index';
 import type { Daimon } from './examBlueprint';
 import { hasKanji, makeQuestion, sample, shuffleChoices, type Question, type QFormat, type Rng, type SaveRef } from '../quiz/quiz';
-import type { Level } from '../engine/engine';
+import { isUpperLevel, type Level } from '../engine/engine';
 import METRIC_EXCLUDED_ARR from './exam/metricExcludedPoints.json';
 import VOCAB_KANJI_CLASS from './shared/vocabKanjiClass.json';
 // 漢字読み/表記の出題級 = その語の testLevel = MAX(語彙級, 全漢字の級)。ユーザー決定(2026-08-24)=現状ベストの近似。
@@ -45,15 +45,17 @@ function saveRefForVocabUnit(unit: string): SaveRef {
 
 // 大問 → 固定出題形式(makeQuestion用QFormat) / 'bank'(知識バンクの4択)。
 export const DAIMON_FORMAT: Record<Daimon, QFormat | 'bank'> = {
-  kanji_read: 'reading', orthography: 'orthography', context: 'cloze', synonym: 'synonym', usage: 'bank',
+  kanji_read: 'reading', orthography: 'orthography', word_formation: 'bank', context: 'cloze', synonym: 'synonym', usage: 'bank',
   grammar_form: 'cloze', order: 'bank', passage_grammar: 'bank',
 };
 // 文字語彙/文法のヒートマップ表示用に大問→QFormat(バンク系も近い形式へ寄せる)。
 const DAIMON_QFORMAT: Record<Daimon, QFormat> = {
-  kanji_read: 'reading', orthography: 'orthography', context: 'cloze', synonym: 'synonym', usage: 'usage',
+  kanji_read: 'reading', orthography: 'orthography', word_formation: 'cloze', context: 'cloze', synonym: 'synonym', usage: 'usage',
   grammar_form: 'cloze', order: 'cloze', passage_grammar: 'cloze',
 };
 export const MOJI_DAIMON: Daimon[] = ['kanji_read', 'orthography', 'context', 'synonym', 'usage'];
+const N2_MOJI_DAIMON: Daimon[] = ['kanji_read', 'orthography', 'word_formation', 'context', 'synonym', 'usage'];
+export const mojiDaimons = (level: Level) => level === 'N2' ? N2_MOJI_DAIMON : MOJI_DAIMON;
 export const BUNPOU_DAIMON: Daimon[] = ['grammar_form', 'order', 'passage_grammar'];
 
 // 知識バンクの安定id(状態キー/重複排除用)。id = kb-NNNNNN(data由来・knowledgeBank.jsonに焼き込み済み。Task 1)。
@@ -69,7 +71,24 @@ const bankOf = (level: string, daimon: Daimon): BankUnit[] => BANK_BY.get(`${lev
 const BANK_INDEX = new Map(BANK.map((b) => [b.id, b] as const));
 // 知識バンクid(kb-NNNNNN) → 級。skillWeight等、状態キーだけから難易度を逆引きしたい呼び出し元向け。
 const BANK_LEVEL = new Map(BANK.map((b) => [b.id, b.level] as const));
-export function bankLevelOf(id: string): string | undefined { return BANK_LEVEL.get(id); }
+type UpperChoice = BankUnit & {
+  sentence?: string; underline?: string; prompt?: string; vocabId?: string; orderSentence?: string;
+};
+const UPPER_CHOICES = UPPER_CHOICE_BANK as UpperChoice[];
+const UPPER_BY_ID = new Map(UPPER_CHOICES.map((item) => [item.id, item] as const));
+const UPPER_BY_DAIMON = new Map<string, string[]>();
+for (const item of UPPER_CHOICES) {
+  const key = `${item.level}:${item.daimon}`;
+  const ids = UPPER_BY_DAIMON.get(key);
+  if (ids) ids.push(item.id);
+  else UPPER_BY_DAIMON.set(key, [item.id]);
+}
+export function bankLevelOf(id: string): string | undefined { return BANK_LEVEL.get(id) ?? UPPER_BY_ID.get(id)?.level; }
+export function upperQuestionRef(id: string): SaveRef | undefined {
+  const item = UPPER_BY_ID.get(id);
+  if (item?.pointId) return { type: 'grammar', id: item.pointId };
+  if (item?.vocabId) return { type: 'vocab', id: item.vocabId };
+}
 
 // 固定問題集(漢字読み/表記/文脈規定/類義)の語id。新ID=vocabIdフィールド / 旧ID=先頭3文字(kr:等)を除去。
 // これで問題IDは自由な連番にでき、単語との連携(ユニットキー <vocabId>#daimon)は保たれる。
@@ -127,6 +146,11 @@ function split(all: string[], mode: 'all' | 'learn' | 'exam'): string[] {
 /** ある級・大問の学習ユニットid列。item系=`<itemId>#<daimon>`、bank系=bank id。mode=all/learn(学習)/exam(模試専用)。
  *  context/grammar_form は item系＋バンク併用、usage/order は純バンク、passage_grammar はセット(passageGrammar.json)設問id。 */
 export function daimonUnitIds(level: Level, daimon: Daimon, mode: 'all' | 'learn' | 'exam' = 'all'): string[] {
+  if (isUpperLevel(level)) {
+    if (mode === 'exam') return [];
+    if (daimon === 'passage_grammar') return passageGrammarSetsFor(level).flatMap((set) => set.questions.map((q) => q.id));
+    return UPPER_BY_DAIMON.get(`${level}:${daimon}`) ?? [];
+  }
   // 文章の文法=BANKから除外済(Task 5)。母数/リング/カバー率は passageGrammar.json の全設問idを分母にする
   // (PassageGrammarScreen+PassageSetPlayerが quizAnswer(q.id,...) を記録=同じ状態キー空間に乗る)。
   // 文章の文法=設問idを母数に。ただし指標対象外の点(本文非依存の活用ドリル)は分母から除外(出題自体はセットで継続)。
@@ -147,11 +171,12 @@ export function daimonUnitIds(level: Level, daimon: Daimon, mode: 'all' | 'learn
 export const SECTION_DAIMONS: Record<'moji_goi' | 'bunpou', Daimon[]> = { moji_goi: MOJI_DAIMON, bunpou: BUNPOU_DAIMON };
 /** セクション(文字語彙/文法)の全大問の学習ユニットid(横断)。リング分母/カバー率/評価の母数用。 */
 export function sectionUnitIds(level: Level, section: 'moji_goi' | 'bunpou', mode: 'all' | 'learn' | 'exam' = 'all'): string[] {
-  return SECTION_DAIMONS[section].flatMap((d) => daimonUnitIds(level, d, mode));
+  return (section === 'moji_goi' ? mojiDaimons(level) : BUNPOU_DAIMON).flatMap((d) => daimonUnitIds(level, d, mode));
 }
 /** ある級・セクションで実在する大問(ユニットが1件以上あるもの)。学習タブのサブカード用。 */
 export function daimonsWithUnits(level: Level, section: 'moji_goi' | 'bunpou'): { daimon: Daimon; n: number }[] {
-  return SECTION_DAIMONS[section].map((d) => ({ daimon: d, n: daimonUnitIds(level, d, 'all').length })).filter((x) => x.n > 0);
+  return (section === 'moji_goi' ? mojiDaimons(level) : BUNPOU_DAIMON)
+    .map((d) => ({ daimon: d, n: daimonUnitIds(level, d, 'all').length })).filter((x) => x.n > 0);
 }
 
 const ITEM_INDEX = new Map<string, StudyItem>([...VOCAB, ...GRAMMAR].map((it) => [it.id, it] as const));
@@ -254,6 +279,16 @@ function kanjiLevelTag(unit: string): string {
 
 /** 学習ユニットid → 4択問題(出題形式は大問で固定)。Question.itemId はユニットid(=状態キー)にする。 */
 export function questionForUnit(unit: string, rng: Rng = Math.random, useMock = false): Question | null {
+  const upper = UPPER_BY_ID.get(unit);
+  if (upper) {
+    return {
+      itemId: unit, prompt: upper.prompt ?? upper.stem ?? '', question: upper.question,
+      format: DAIMON_QFORMAT[upper.daimon],
+      ...build4Choices(upper.answer, upper.choices, rng),
+      ...(upper.sentence ? { example: underlineSegments(upper.sentence, upper.underline ?? '') } : {}),
+      orderSentence: upper.orderSentence, saveRef: upperQuestionRef(unit),
+    };
+  }
   // useMock=模試: 用法は模試専用プール(初見)を優先。無ければ学習バンクへフォールバック。
   const bank = (useMock ? (USAGE_MOCK_INDEX.get(unit) ?? GF_MOCK_INDEX.get(unit) ?? ORDER_MOCK_INDEX.get(unit)) : undefined) ?? BANK_INDEX.get(unit);
   if (bank) {

@@ -32,6 +32,7 @@ export interface StudiedQuestion {
   explain?: string;    // 解説(あれば)
   correct?: boolean;   // この回の正誤(一覧のバッジ用)
   label?: string;      // 見直し一覧の行ラベル
+  studyRefs?: SaveRef[];
 }
 
 const V = new Map(VOCAB.map((v) => [v.id, v]));

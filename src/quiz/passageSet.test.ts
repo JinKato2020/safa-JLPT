@@ -1,7 +1,43 @@
 import { test } from 'node:test';
 import assert from 'node:assert/strict';
 import { READING as reading } from '../data'; // 旧 exam/reading.json 相当(rehydrate由来)
-import { readingToSet, gradeSet, type SetQuestion } from './passageSet';
+import { readingToSet, presentPassageSet, gradeSet, type SetQuestion } from './passageSet';
+import { presentListeningQuestions, shuffleChoices } from './choiceOrder';
+
+test('表示位置から正本の選択肢、正答、対訳を同じ順列で引ける', () => {
+  const original = ['同じ表示', '同じ表示', '別の肢'];
+  const shown = shuffleChoices(original, 1, () => 0);
+  assert.deepEqual(shown.sourceIndices, [1, 2, 0]);
+  assert.equal(shown.answerIndex, 0);
+  assert.deepEqual(shown.choices, shown.sourceIndices.map((i) => original[i]));
+});
+
+test('読解の図表も出題時に並べ、同じセットで採点・見直しできる', () => {
+  const q = { id: 'q', q: '問い', choices: ['甲', '乙', '丙'], answerIndex: 2 };
+  const set = readingToSet({ id: 'p', level: 'N3', figure: {}, questions: [q] });
+  const exam = presentPassageSet(set);
+  const shown = exam.questions[0];
+  assert.equal(shown.choices[shown.answerIndex], '丙');
+  assert.equal(gradeSet([shown.answerIndex], exam.questions).correctCount, 1);
+  assert.equal(shown.sourceIndices?.[shown.answerIndex], 2);
+  assert.deepEqual(set.questions[0].choices, ['甲', '乙', '丙']);
+});
+
+test('紙で読む肢は並べ替え、音声番号と統合理解の共通候補は維持する', () => {
+  const q = { choices: ['甲', '乙', '丙', '丁'], answerIndex: 2 };
+  const clip = { questions: [q] };
+  const [shown] = presentListeningQuestions(clip, () => 0);
+  assert.deepEqual(shown.choices, ['乙', '丙', '丁', '甲']);
+  assert.equal(shown.answerIndex, 1);
+  for (const fixed of [{ ...clip, audioChoices: true }, { questions: [q, q], subtype: 'tougou_choukai', choiceOrder: 'fixed' as const }]) {
+    assert.deepEqual(presentListeningQuestions(fixed, () => 0), fixed.questions);
+  }
+  const second = { ...q, answerIndex: 3 };
+  const common = presentListeningQuestions({ questions: [q, second], choiceOrder: 'shared' }, () => 0);
+  assert.deepEqual(common[0].choices, ['乙', '丙', '丁', '甲']);
+  assert.deepEqual(common[1].choices, common[0].choices);
+  assert.deepEqual(common.map((question) => question.choices[question.answerIndex]), ['丙', '丁']);
+});
 
 test('readingToSet は passage+questions を保持', () => {
   const p = (reading as any[])[0];

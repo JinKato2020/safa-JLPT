@@ -1,6 +1,7 @@
 import type { Category, Level } from '../engine/engine';
 import type { Daimon } from '../data/examBlueprint';
 import type { StudiedQuestion } from '../data/studiedWords';
+import type { ReadingSubtype, ListeningSubtype } from '../data';
 
 export type RootStackParamList = {
   Onboarding: undefined;
@@ -26,10 +27,10 @@ export type RootStackParamList = {
   Mock: { full?: boolean; preview?: 'pass' | 'fail' } | undefined; // ミニ/フル模試(本番形式・弱点ヒートマップ)。preview=開発者用に終了画面(合格/不合格)を直接表示
   // 模試成績表(詳細結果)。合否画面の「詳細結果を見る」から遷移。JLPT専用。区分別実測(byCat)から得点/相対位置/偏差値をその場で算出。
   MockResultDetail: { level: Level; byCat: Record<string, { c: number; t: number }>; passed: boolean; elapsedMs: number };
-  Reading: { subtype?: 'naiyou_tan' | 'naiyou_chu' | 'choubun' | 'joho'; title?: string } | undefined;   // 読解(小区分つき)。title=大問名ヘッダー
+  Reading: { subtype?: ReadingSubtype; title?: string } | undefined;   // 読解(小区分つき)。title=大問名ヘッダー
   PassageGrammar: { title?: string } | undefined; // 文章の文法(大問⑧・セット形式=1文章＋5設問。passageGrammar.json)。title=大問名ヘッダー
-  Listening: { subtype?: 'kadai' | 'point' | 'gaiyou' | 'hatsuwa' | 'sokuji'; title?: string } | undefined; // 聴解(小区分つき)。title=大問名ヘッダー
-  Kakitori: { level?: 'N5' | 'N4' | 'N3'; mode?: 'drill' | 'review'; char?: string; script?: 'kanji' | 'hiragana' | 'katakana' } | undefined; // 書き取り(漢字/ひらがな/カタカナ・3ステップ、単字自由練習対応)
+  Listening: { subtype?: ListeningSubtype; title?: string } | undefined; // 聴解(小区分つき)。title=大問名ヘッダー
+  Kakitori: { level?: Level; mode?: 'drill' | 'review'; char?: string; script?: 'kanji' | 'hiragana' | 'katakana' } | undefined; // 書き取り(漢字/ひらがな/カタカナ・3ステップ、単字自由練習対応)
   KanjiDetail: { char: string; scope?: 'level' | 'all' };
   GrammarNote: { id: string }; // 文法の「くわしい解説」(サイトの解説を取り込み・grammarNotes.ts) // scope=level:自レベル読み(単語タブ) / all(既定):全読み(辞書)
   GrammarLessons: undefined;
@@ -37,7 +38,7 @@ export type RootStackParamList = {
   KanjiRecognition: { mode?: 'mean' | 'read' } | undefined; // 漢字認識テスト(字を単独提示→意味/読み4択)。mode=意味/読みを別ボタンに分離
   KanjiForm: undefined; // 漢字の形の弁別テスト(似た字4択→正しい字を選ぶ・form面)
   RadicalLessons: undefined;
-  WordDrill: { kind: import('../ladder/wordDrill').DrillKind | 'practiceMix' | 'examMix' | 'weaknessMix'; level?: 'N5' | 'N4' | 'N3' };
+  WordDrill: { kind: import('../ladder/wordDrill').DrillKind | 'practiceMix' | 'examMix' | 'weaknessMix'; level?: Level };
   PosterList: undefined; // ポスター朗読のテーマ選択(単語タブ→語彙カード「ポスター朗読」から)
   PosterAudio: { lessonId?: string } | undefined; // ポスター朗読(画像＋カードをハイライトしながら母語→日本語で連続再生)
   // バグ・不具合の報告フォーム。入口=設定タブ「サポート・規約」/ 各問題画面ヘッダーの⚠報告。

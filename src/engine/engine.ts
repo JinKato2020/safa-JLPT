@@ -2,7 +2,10 @@
 // 掲示板§2: 準備度=1スコア(0-100)+信頼バンド。3信号融合・区分別 weakest-link・減衰・較正。
 // 設計の肝: 項目別 習得度 p を信号で更新／使わないと減衰／区分リングへ集約／最弱区分へ引っ張る。
 
-export type Level = 'N5' | 'N4' | 'N3';
+export const JLPT_LEVELS = ['N5', 'N4', 'N3', 'N2', 'N1'] as const;
+export type Level = typeof JLPT_LEVELS[number];
+export type UpperLevel = Extract<Level, 'N2' | 'N1'>;
+export const isUpperLevel = (level: Level): level is UpperLevel => level === 'N2' || level === 'N1';
 export type Category = 'moji_goi' | 'bunpou' | 'dokkai' | 'choukai';
 export type Grade = 'again' | 'hard' | 'good' | 'easy';
 

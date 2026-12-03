@@ -9,6 +9,8 @@ export const JLPT_BLUEPRINT: Record<string, Record<ExamSec, number>> = {
   N5: { moji_goi: 35, bunpou: 26, dokkai: 6, choukai: 24 }, // 計91（公式値へ修正2026-08-29。旧=圧縮 moji21/bunpou17=計68）
   N4: { moji_goi: 35, bunpou: 25, dokkai: 10, choukai: 28 }, // 計98
   N3: { moji_goi: 35, bunpou: 23, dokkai: 16, choukai: 28 }, // 計102
+  N2: { moji_goi: 32, bunpou: 22, dokkai: 21, choukai: 32 },
+  N1: { moji_goi: 25, bunpou: 20, dokkai: 26, choukai: 37 },
 };
 // JFT-Basic 4セクション(①文字と語彙②会話と表現③聴解④読解 ≈各12・読解14・計50)。
 export const JFT_BLUEPRINT: Record<ExamSec, number> = { moji_goi: 12, bunpou: 12, choukai: 12, dokkai: 14 };
@@ -23,18 +25,18 @@ export function blueprintCounts(level: string, full: boolean, jft: boolean): Rec
 
 // ── 大問(知識区分)内訳 ──────────────────────────────────────
 // 文字語彙=漢字読み/表記/文脈規定/言い換え類義/用法、文法=文法形式の判断/文の組み立て/文章の文法。
-export type Daimon = 'kanji_read' | 'orthography' | 'context' | 'synonym' | 'usage' | 'grammar_form' | 'order' | 'passage_grammar';
+export type Daimon = 'kanji_read' | 'orthography' | 'word_formation' | 'context' | 'synonym' | 'usage' | 'grammar_form' | 'order' | 'passage_grammar';
 export const DAIMON_SEC: Record<Daimon, ExamSec> = {
-  kanji_read: 'moji_goi', orthography: 'moji_goi', context: 'moji_goi', synonym: 'moji_goi', usage: 'moji_goi',
+  kanji_read: 'moji_goi', orthography: 'moji_goi', word_formation: 'moji_goi', context: 'moji_goi', synonym: 'moji_goi', usage: 'moji_goi',
   grammar_form: 'bunpou', order: 'bunpou', passage_grammar: 'bunpou',
 };
 // 各大問の出題形式。配列=makeQuestionに渡す許可QFormat / '@bank'=生成バンクから出題。
 export const DAIMON_ALLOWED: Record<Daimon, string[] | '@bank'> = {
-  kanji_read: ['reading'], orthography: ['orthography'], context: ['cloze'], synonym: ['synonym'], usage: '@bank',
+  kanji_read: ['reading'], orthography: ['orthography'], word_formation: '@bank', context: ['cloze'], synonym: ['synonym'], usage: '@bank',
   grammar_form: ['cloze', 'usage'], order: '@bank', passage_grammar: '@bank',
 };
 export const DAIMON_LABEL: Record<Daimon, string> = {
-  kanji_read: 'mock.dai_kanji_read', orthography: 'mock.dai_orthography', context: 'mock.dai_context', synonym: 'mock.dai_synonym',
+  kanji_read: 'mock.dai_kanji_read', orthography: 'mock.dai_orthography', word_formation: 'mock.dai_word_formation', context: 'mock.dai_context', synonym: 'mock.dai_synonym',
   usage: 'mock.dai_usage', grammar_form: 'mock.dai_grammar_form', order: 'mock.dai_order', passage_grammar: 'mock.dai_passage_grammar',
 };
 // 級別 大問別 出題数(本番典型構成)。区分合計は JLPT_BLUEPRINT と一致。
@@ -42,6 +44,8 @@ export const DAIMON_BLUEPRINT: Record<string, Partial<Record<Daimon, number>>> =
   N5: { kanji_read: 12, orthography: 8, context: 10, synonym: 5, grammar_form: 16, order: 5, passage_grammar: 5 }, // 公式値へ修正(2026-08-29)。旧=圧縮値7/5/6/3/9/4/4
   N4: { kanji_read: 9, orthography: 6, context: 10, synonym: 5, usage: 5, grammar_form: 15, order: 5, passage_grammar: 5 },
   N3: { kanji_read: 8, orthography: 6, context: 11, synonym: 5, usage: 5, grammar_form: 13, order: 5, passage_grammar: 5 },
+  N2: { kanji_read: 5, orthography: 5, word_formation: 5, context: 7, synonym: 5, usage: 5, grammar_form: 12, order: 5, passage_grammar: 5 },
+  N1: { kanji_read: 6, context: 7, synonym: 6, usage: 6, grammar_form: 10, order: 5, passage_grammar: 5 },
 };
 /** 知識区分の大問別 出題数。full=本番数、!full=round(÷3)。 */
 export function daimonCounts(level: string, full: boolean): { daimon: Daimon; count: number }[] {
@@ -58,15 +62,19 @@ export const DOKKAI_BLUEPRINT: Record<string, Record<string, number>> = {
   N5: { naiyou_tan: 3, naiyou_chu: 2, joho: 1 },                      // 計6（情報検索＝本番の問題6・1問。2026-08-14 追加）
   N4: { naiyou_tan: 4, naiyou_chu: 4, joho: 2 },                      // 計10
   N3: { naiyou_tan: 4, naiyou_chu: 6, choubun: 4, joho: 2 },          // 計16
+  N2: { naiyou_tan: 5, naiyou_chu: 9, tougou_dokkai: 2, shuchou: 3, joho: 2 },
+  N1: { naiyou_tan: 4, naiyou_chu: 9, choubun: 4, tougou_dokkai: 3, shuchou: 4, joho: 2 },
 };
 // 聴解の区分: 課題理解/ポイント理解/概要理解/発話表現/即時応答(ListeningSubtype キー)。
 export const CHOUKAI_BLUEPRINT: Record<string, Record<string, number>> = {
   N5: { kadai: 7, point: 6, hatsuwa: 5, sokuji: 6 },                  // 計24
   N4: { kadai: 8, point: 7, hatsuwa: 5, sokuji: 8 },                  // 計28
   N3: { kadai: 6, point: 6, gaiyou: 3, hatsuwa: 4, sokuji: 9 },       // 計28
+  N2: { kadai: 5, point: 6, gaiyou: 5, sokuji: 12, tougou_choukai: 4 },
+  N1: { kadai: 6, point: 7, gaiyou: 6, sokuji: 14, tougou_choukai: 4 },
 };
 // 文字語彙の 漢字/語彙 配分(大問出題数の合算): 漢字=漢字読み+表記、語彙=文脈規定+言い換え+用法。
 export function mojiSplit(level: string): { kanji: number; vocab: number } {
   const d = DAIMON_BLUEPRINT[level] ?? DAIMON_BLUEPRINT.N4;
-  return { kanji: (d.kanji_read ?? 0) + (d.orthography ?? 0), vocab: (d.context ?? 0) + (d.synonym ?? 0) + (d.usage ?? 0) };
+  return { kanji: (d.kanji_read ?? 0) + (d.orthography ?? 0), vocab: (d.word_formation ?? 0) + (d.context ?? 0) + (d.synonym ?? 0) + (d.usage ?? 0) };
 }

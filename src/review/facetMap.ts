@@ -1,7 +1,8 @@
 // 面別マスタリー統合復習 — ユニットid/大問/書き取り → 面(facet) 写像。
 // 設計: docs/superpowers/specs/2026-08-01-unified-facet-review-design.md §3。
 // 苦手度は単語×面(read/write/mean/listen/grammar)に一本化する。ここは「どのキーがどの面か」の唯一の正本。
-import { KNOWLEDGE_BANK, GRAMMAR, VOCAB, KANJI, passageGrammarSetsFor } from '../data';
+import { KNOWLEDGE_BANK, GRAMMAR, VOCAB, KANJI, UPPER_CHOICE_BANK, passageGrammarSetsFor } from '../data';
+import { JLPT_LEVELS } from '../engine/engine';
 
 // facet(面): read=読み / write=表記(語彙)・書き取りは面に非計上(練習) / mean=意味 / listen=聞き取り /
 //   grammar=文法 / form=漢字の形の弁別(似た字4択・漢字専用の面)。
@@ -19,6 +20,7 @@ export interface FacetTarget {
 const DAIMON_FACET: Record<string, Facet> = {
   kanji_read: 'read',
   orthography: 'write',
+  word_formation: 'mean',
   context: 'mean',
   synonym: 'mean',
   usage: 'mean',
@@ -46,6 +48,9 @@ const GRAMMAR_ID_SET = new Set<string>(GRAMMAR.map((g) => g.id));
 //  解決できない分(用法で語が引けない/文法でpointId欠落)は kb-id のまま(問題単位)。
 interface KbResolved { daimon: string; itemId: string }
 const KB_RESOLVE = new Map<string, KbResolved>();
+for (const b of UPPER_CHOICE_BANK as { id: string; daimon: string; vocabId?: string; pointId?: string }[]) {
+  KB_RESOLVE.set(b.id, { daimon: b.daimon, itemId: b.pointId ?? b.vocabId ?? b.id });
+}
 for (const b of KNOWLEDGE_BANK as { id: string; daimon: string; stem?: string; pointId?: string }[]) {
   let itemId = b.id;
   if (b.daimon === 'usage') {
@@ -58,7 +63,7 @@ for (const b of KNOWLEDGE_BANK as { id: string; daimon: string; stem?: string; p
 }
 // 文章の文法(passageGrammar)の全設問id(全級)→ grammar。
 const PASSAGE_Q_IDS = new Set<string>(
-  (['N5', 'N4', 'N3'] as const).flatMap((lv) => passageGrammarSetsFor(lv).flatMap((s) => s.questions.map((q) => q.id))),
+  JLPT_LEVELS.flatMap((lv) => passageGrammarSetsFor(lv).flatMap((s) => s.questions.map((q) => q.id))),
 );
 // 素id(語彙/漢字/文法の生id)判定用。bare id がこれらなら「一度触れた学習項目」＝聞き取り/私の単語帳由来。
 const VOCAB_IDS = new Set<string>(VOCAB.map((v) => v.id));

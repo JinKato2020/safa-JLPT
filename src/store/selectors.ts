@@ -3,7 +3,7 @@ import { computeReadiness, effectiveP, type Category, type Level, type SectionIn
 import { examOf } from '../engine/examProfile';
 import { ringItemIdsFor, allItemIdsFor, jftItemIdsFor, allJftItemIdsFor, JFT_BANDS, META, KANJI, VOCAB, GRAMMAR, VOCAB_FREQ, readingIdsBySub, listeningIdsBySub } from '../data';
 import { JLPT_BLUEPRINT, JFT_BLUEPRINT, DOKKAI_BLUEPRINT, CHOUKAI_BLUEPRINT, DAIMON_BLUEPRINT, type Daimon } from '../data/examBlueprint';
-import { MOJI_DAIMON, BUNPOU_DAIMON, daimonUnitIds, bankLevelOf, METRIC_EXCLUDED_POINTS } from '../data/daimon';
+import { mojiDaimons, BUNPOU_DAIMON, daimonUnitIds, bankLevelOf, METRIC_EXCLUDED_POINTS } from '../data/daimon';
 import { hasKanji } from '../quiz/quiz';
 import { facetsForUnit, type Facet } from '../review/facetMap';
 import { facetEffectiveP } from '../review/facetMastery';
@@ -127,7 +127,7 @@ function categoryPct(state: AppState, now: number, cat: Category, full: boolean,
   }
   // 文字語彙/文法(JLPT)は大問別。リング=正答率 / 合格率=カバー率×習得。本番出題数で加重。
   if (!jft && (cat === 'moji_goi' || cat === 'bunpou')) {
-    const daimons = cat === 'moji_goi' ? MOJI_DAIMON : BUNPOU_DAIMON;
+    const daimons = cat === 'moji_goi' ? mojiDaimons(lv) : BUNPOU_DAIMON;
     const bp = DAIMON_BLUEPRINT[lv] ?? {};
     return wAvgPct(daimons.map((d) => [knowFn(state, now, daimonUnitIds(lv, d)), bp[d] ?? 0]));
   }
@@ -229,7 +229,7 @@ export function untouchedExamDaimons(state: AppState): { key: string; labelKey: 
   const touched = (ids: string[] | undefined) => !ids?.length || ids.some((id) => !!state.items[id]);
   const out: { key: string; labelKey: string }[] = [];
   const bp = DAIMON_BLUEPRINT[lv] ?? {};
-  for (const d of [...MOJI_DAIMON, ...BUNPOU_DAIMON]) {
+  for (const d of [...mojiDaimons(lv), ...BUNPOU_DAIMON]) {
     if ((bp[d] ?? 0) > 0 && !touched(daimonUnitIds(lv, d))) out.push({ key: d, labelKey: `mock.dai_${d}` });
   }
   const rd = readingIdsBySub(lv, true), ls = listeningIdsBySub(lv, true);
@@ -264,7 +264,7 @@ export function daimonCoveragePct(state: AppState, now: number, daimon: Daimon):
  *  文字語彙5大問＋文法3大問(=Daimon型の全8種)。読解/聴解はスキルリング(readiness)側で把握。 */
 export function daimonMasteryCounts(state: AppState, now: number): { daimon: Daimon; learned: number; total: number }[] {
   const lv = state.settings.level;
-  return [...MOJI_DAIMON, ...BUNPOU_DAIMON].map((d) => {
+  return [...mojiDaimons(lv), ...BUNPOU_DAIMON].map((d) => {
     const ids = daimonUnitIds(lv, d);
     let learned = 0;
     for (const id of ids) { const st = state.items[id]; if (st && effectiveP(st, now) >= 0.6) learned++; }
@@ -354,7 +354,7 @@ export function ladderPassEntries(state: AppState, now: number): DaimonExpectati
   const sumCounts = (m: Record<string, number> | undefined): number => Object.values(m ?? {}).reduce((a, b) => a + b, 0);
   const entries: DaimonExpectation[] = [];
   // 語彙/文法の8大問=本番出題数、読解/聴解=区分合計の出題数。ラベルは得点区分ルーティング用(gengo/dokkai/choukai)。
-  for (const d of MOJI_DAIMON) entries.push({ daimon: 'context', n: bp[d] ?? 0, mu: meanPredicted(daimonUnitIds(lv, d)) });
+  for (const d of mojiDaimons(lv)) entries.push({ daimon: 'context', n: bp[d] ?? 0, mu: meanPredicted(daimonUnitIds(lv, d)) });
   for (const d of BUNPOU_DAIMON) entries.push({ daimon: 'grammar_form', n: bp[d] ?? 0, mu: meanPredicted(daimonUnitIds(lv, d)) });
   entries.push({ daimon: 'reading', n: sumCounts(DOKKAI_BLUEPRINT[lv]), mu: skillMu('dokkai') });
   entries.push({ daimon: 'listening', n: sumCounts(CHOUKAI_BLUEPRINT[lv]), mu: skillMu('choukai') });

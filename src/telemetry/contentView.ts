@@ -8,7 +8,7 @@ export function contentView(route: ContentRoute): { content: string; level?: str
   const params = (route.params ?? {}) as Record<string, unknown>;
   const content = (key: string) => ({ content: key });
   const practice = (key: string) => ({
-    content: key, level: option(params.level, ['N3', 'N4', 'N5'], '') || undefined,
+    content: key, level: option(params.level, ['N1', 'N2', 'N3', 'N4', 'N5'], '') || undefined,
   });
   const category = (value: unknown) => option(value, ['kanji', 'vocab', 'grammar'], 'all');
 
@@ -16,12 +16,12 @@ export function contentView(route: ContentRoute): { content: string; level?: str
     case 'Quiz':
       if (params.review === true) return content('Quiz:review');
       return content('Quiz:' + option(params.daimon, [
-        'kanji_read', 'orthography', 'context', 'synonym', 'usage', 'grammar_form', 'order', 'passage_grammar',
+        'kanji_read', 'orthography', 'word_formation', 'context', 'synonym', 'usage', 'grammar_form', 'order', 'passage_grammar',
       ], 'general'));
     case 'Reading':
-      return content('Reading:' + option(params.subtype, ['naiyou_tan', 'naiyou_chu', 'choubun', 'joho'], 'all'));
+      return content('Reading:' + option(params.subtype, ['naiyou_tan', 'naiyou_chu', 'choubun', 'tougou_dokkai', 'shuchou', 'joho'], 'all'));
     case 'Listening':
-      return content('Listening:' + option(params.subtype, ['kadai', 'point', 'gaiyou', 'hatsuwa', 'sokuji'], 'all'));
+      return content('Listening:' + option(params.subtype, ['kadai', 'point', 'gaiyou', 'hatsuwa', 'sokuji', 'tougou_choukai'], 'all'));
     case 'Kakitori':
       return practice('Kakitori:' + option(params.script, ['hiragana', 'katakana'], 'kanji'));
     case 'WordDrill':
