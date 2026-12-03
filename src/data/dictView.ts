@@ -1,55 +1,116 @@
-// 共有辞書(remote: dictRemote.SharedDict)を、辞書画面の表示用 StudyItem に変換する層。
-//  ・JLPT も App B も「同じ共有辞書」を見せるための橋渡し(辞書画面のみ。クイズ/SRSの素材は別)。
-//  ・SRS習得度(✓/・)を保つため、word|reading / char を端末同梱データのSRS item id に対応付ける。
-//    対応が無い語(共有辞書のみに在る語)は id を合成(sv:/sk:)＝習得度は「新規」表示。
-//  ・ja-kanji は level を持たない(KANJIDIC由来)ので、同梱データから char→level を補完。
-//    補完できない漢字は level 空＝「全」表示時のみ出る(各級フィルタには出ない)。
-import { VOCAB, KANJI, DICT_EXT_VOCAB, DICT_EXT_KANJI, type VocabItem, type KanjiItem } from '.';
+// JLPT辞書用の項目。学習エンジンの級・出題範囲とは別に管理する。
+import {
+  VOCAB, KANJI, GRAMMAR, DICT_EXT_VOCAB, DICT_EXT_KANJI,
+  KANJI_CARDS, KANJI_EXAMPLE_MULTI, type KanjiCard,
+  type VocabItem, type KanjiItem, type GrammarItem,
+} from '.';
+import upper from './dict/upperDictionary.json';
 import type { SharedDict } from './dict/dictRemote';
-import type { Level } from '../engine/engine';
 
-export type DictMaps = {
-  wrId: Record<string, string>;     // "word|reading" → SRS item id(同梱)
-  charId: Record<string, string>;   // char → SRS item id(同梱)
-  charLevel: Record<string, string>;// char → level(同梱から補完)
-};
+type DictionaryLevel = 'N5' | 'N4' | 'N3' | 'N2' | 'N1' | '';
+export type DictionaryVocab = Omit<VocabItem, 'level'> & { level: DictionaryLevel };
+export type DictionaryKanji = Omit<KanjiItem, 'level'> & { level: DictionaryLevel };
+export type DictionaryGrammar = Omit<GrammarItem, 'level'> & { level: DictionaryLevel };
+export type DictionaryItem = DictionaryVocab | DictionaryKanji | DictionaryGrammar;
 
-/** 同梱データから習得度マッピング＆漢字レベル補完表を作る(画面マウント時に一度)。 */
-export function buildDictMaps(): DictMaps {
-  const wrId: Record<string, string> = {};
-  for (const v of [...VOCAB, ...DICT_EXT_VOCAB]) wrId[`${v.word}|${v.reading}`] = v.id;
-  const charId: Record<string, string> = {};
-  const charLevel: Record<string, string> = {};
-  for (const k of [...KANJI, ...DICT_EXT_KANJI]) { charId[k.char] = k.id; charLevel[k.char] = k.level; }
-  return { wrId, charId, charLevel };
+export const DICTIONARY_VOCAB = [...VOCAB, ...upper.supplemental.vocab, ...upper.vocab] as DictionaryVocab[];
+export const DICTIONARY_KANJI = [...KANJI, ...upper.supplemental.kanji, ...upper.kanji] as DictionaryKanji[];
+export const DICTIONARY_GRAMMAR = [...GRAMMAR, ...upper.supplemental.grammar, ...upper.grammar] as DictionaryGrammar[];
+type UpperExample = { ja:string; en:string; target:string; tr?:Record<string,string> };
+type UpperGrammarExamples = { baseTarget:string; baseTr?:Record<string,string>; extra:UpperExample[] };
+export const UPPER_VOCAB_EXAMPLES = upper.examples as Record<string, UpperExample>;
+export const UPPER_GRAMMAR_EXAMPLES = upper.grammarExamples as Record<string, UpperGrammarExamples>;
+const UPPER_KANJI_EXAMPLES = upper.kanjiExamples as Record<string, Partial<Record<'on' | 'kun',
+  Record<string, {word:string; reading:string; gloss:string}>>>>;
+
+const wordKey = (word: string, reading: string) => `${word}|${reading}`;
+const vocabByPair = new Map<string, DictionaryVocab>();
+for (const v of DICTIONARY_VOCAB) {
+  const key = wordKey(v.word, v.reading);
+  if (!vocabByPair.has(key)) vocabByPair.set(key, v);
+}
+const kanjiByChar = new Map(DICTIONARY_KANJI.map(k => [k.char, k]));
+const referenceVocab = new Map<string, DictionaryVocab>();
+for (const v of DICT_EXT_VOCAB) {
+  const key = wordKey(v.word, v.reading);
+  if (!vocabByPair.has(key) && !referenceVocab.has(key)) referenceVocab.set(key, { ...v, level:'' });
+}
+const referenceKanji = new Map<string, DictionaryKanji>();
+for (const k of DICT_EXT_KANJI) {
+  if (!kanjiByChar.has(k.char)) referenceKanji.set(k.char, { ...k, level:'' });
+}
+export const OFFLINE_DICTIONARY_VOCAB = [...DICTIONARY_VOCAB, ...referenceVocab.values()];
+export const OFFLINE_DICTIONARY_KANJI = [...DICTIONARY_KANJI, ...referenceKanji.values()];
+const byId = new Map<string, DictionaryItem>();
+// 旧参考辞書で保存したIDも引けるようにする。通常の級別一覧は正本IDを使う。
+for (const item of [...DICT_EXT_VOCAB, ...DICT_EXT_KANJI, ...DICTIONARY_VOCAB, ...DICTIONARY_KANJI, ...DICTIONARY_GRAMMAR]) {
+  byId.set(item.id, item);
 }
 
-/** 共有辞書の語彙 → 表示用 VocabItem[]。意味=gloss(英・JMdict)。 */
-export function sharedVocabItems(dict: SharedDict, m: DictMaps): VocabItem[] {
-  return dict.vocab.map((v): VocabItem => ({
-    id: m.wrId[`${v.word}|${v.reading}`] ?? `sv:${v.word}|${v.reading}`,
-    level: v.level as Level,
-    category: 'moji_goi',
-    type: 'vocab',
-    word: v.word,
-    reading: v.reading,
-    meaning: v.gloss || (v.senses && v.senses.join(', ')) || '',
-    tags: [],
-  }));
+export const dictionaryItemById = (id: string): DictionaryItem | undefined => byId.get(id);
+export const dictionaryKanjiByChar = (char: string) => kanjiByChar.get(char) ?? referenceKanji.get(char);
+
+function sharedLevel(level: string): DictionaryLevel {
+  return level === 'N5' || level === 'N4' || level === 'N3' ? level : '';
 }
 
-/** 共有辞書の漢字 → 表示用 KanjiItem[]。on/kun/意味は配列を連結。level は同梱から補完(無ければ空)。 */
-export function sharedKanjiItems(dict: SharedDict, m: DictMaps): KanjiItem[] {
-  return dict.kanji.map((k): KanjiItem => ({
-    id: m.charId[k.char] ?? `sk:${k.char}`,
-    level: ((m.charLevel[k.char] ?? '') as Level),
-    category: 'moji_goi',
-    type: 'kanji',
-    char: k.char,
-    on: (k.on || []).join('、'),
-    kun: (k.kun || []).join('、'),
-    meaning: (k.meanings || []).join('; '),
-    strokes: k.strokes ?? 0,
-    grade: k.grade ?? 0,
-  }));
+/** 共有辞書は参考項目を補う。正本の項目と同名・同音の別IDは、各級の項目として残す。 */
+export function sharedVocabItems(dict: SharedDict): DictionaryVocab[] {
+  const lowerGlosses = new Map<string, string>();
+  const extras = new Map(referenceVocab);
+  for (const v of dict.vocab) {
+    const key = wordKey(v.word, v.reading);
+    const meaning = v.gloss || v.senses?.join(', ') || '';
+    const item = vocabByPair.get(key);
+    if (item) {
+      if (item.level !== 'N1' && item.level !== 'N2' && meaning) lowerGlosses.set(item.id, meaning);
+    } else if (!extras.has(key)) {
+      extras.set(key, { id: `sv:${key}`, level: sharedLevel(v.level), category:'moji_goi', type:'vocab',
+        word:v.word, reading:v.reading, meaning, tags:[] });
+    }
+  }
+  return [
+    ...DICTIONARY_VOCAB.map(v => lowerGlosses.has(v.id) ? { ...v, meaning:lowerGlosses.get(v.id)! } : v),
+    ...extras.values(),
+  ];
+}
+
+export function sharedKanjiItems(dict: SharedDict): DictionaryKanji[] {
+  const extras = new Map(referenceKanji);
+  for (const k of dict.kanji) {
+    if (kanjiByChar.has(k.char) || extras.has(k.char)) continue;
+    extras.set(k.char, { id:`sk:${k.char}`, level:'', category:'moji_goi', type:'kanji', char:k.char,
+      on:(k.on || []).join('、'), kun:(k.kun || []).join('、'), meaning:(k.meanings || []).join('; '),
+      strokes:k.strokes ?? 0, grade:k.grade ?? 0 });
+  }
+  return [...DICTIONARY_KANJI, ...extras.values()];
+}
+
+const normalizeReading = (value: string) => value.replace(/[.-]/g, '').replace(/[ァ-ヶ]/g, c =>
+  String.fromCharCode(c.charCodeAt(0) - 0x60));
+
+/** 既存カードを優先し、上級は正本の読みと一致する既存例語で補う。 */
+export function dictionaryKanjiCard(char: string): KanjiCard | undefined {
+  const existing = KANJI_CARDS[char];
+  if (existing) return existing;
+  const item = dictionaryKanjiByChar(char);
+  if (!item) return undefined;
+  const exampleData = KANJI_EXAMPLE_MULTI[char];
+  const curated = UPPER_KANJI_EXAMPLES[item.id];
+  const upperLevel = item.level === 'N2' || item.level === 'N1';
+  return {
+    level:item.level, glossShort:item.meaning, glossFull:item.meaning,
+    readings: (['on','kun'] as const).flatMap(type => {
+      const readings = new Set(item[type].split(/[、,]/).map(value => normalizeReading(value.trim())).filter(Boolean));
+      return [...readings].map(reading => {
+        const example = curated?.[type]?.[reading];
+        const reference = upperLevel ? undefined : (exampleData?.[type] ?? []).find(ex => normalizeReading(ex.reading) === reading);
+        const examples = example ? [example] : reference ? [{
+          word:reference.word, reading:reference.wordReading,
+          gloss:vocabByPair.get(wordKey(reference.word, reference.wordReading))?.meaning ?? '',
+        }] : [];
+        return {type, reading, level:item.level, gloss:'', examples};
+      });
+    }),
+  };
 }

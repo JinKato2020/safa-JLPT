@@ -13,7 +13,8 @@ import { spacing, radius, type as ty, shadow, type ThemeColors } from '../theme'
 import { useStudyColors, studyPaper, StudySceneBanner } from '../components/StudyPresentation';
 import { useAppState, useAppActions } from '../store/store';
 import type { SaveRef } from '../store/state';
-import { VOCAB, GRAMMAR, KANJI, meaningIn } from '../data';
+import { meaningIn } from '../data';
+import { dictionaryItemById } from '../data/dictView';
 import type { BookKind } from '../data/mywordsArt';
 import { useT, meaningL1 } from '../i18n';
 import type { DictStackParamList, RootStackParamList } from '../navigation/types';
@@ -39,26 +40,21 @@ export default function MyWordsScreen() {
   const accentOf = (_k: BookKind) => c.blue; // 色分けしない(区分共通の単色。ユーザー指定)
   const bookTitle = (k: BookKind) => t(k === 'vocab' ? 'mywords.book_vocab' : k === 'kanji' ? 'mywords.book_kanji' : 'mywords.book_grammar');
 
-  const vocabById = useMemo(() => new Map(VOCAB.map((v) => [v.id, v])), []);
-  const grammarById = useMemo(() => new Map(GRAMMAR.map((g) => [g.id, g])), []);
-  const kanjiById = useMemo(() => new Map(KANJI.map((k) => [k.id, k])), []);
-
   const rowsByKind = useMemo(() => {
     const out: Record<BookKind, Row[]> = { vocab: [], kanji: [], grammar: [] };
     for (const ref of state.myList ?? []) {
-      if (ref.type === 'vocab') {
-        const v = vocabById.get(ref.id);
-        if (v) out.vocab.push({ ref, title: v.word, sub: `${v.reading ? v.reading + ' ・ ' : ''}${nm(v.id, v.meaning)}`, level: v.level });
-      } else if (ref.type === 'kanji') {
-        const k = kanjiById.get(ref.id);
-        if (k) out.kanji.push({ ref, title: k.char, sub: nm(k.char, k.meaning), level: k.level, big: true });
+      const item = dictionaryItemById(ref.id);
+      if (!item || item.type !== ref.type) continue;
+      if (item.type === 'vocab') {
+        out.vocab.push({ ref, title: item.word, sub: `${item.reading ? item.reading + ' ・ ' : ''}${nm(item.id, item.meaning)}`, level: item.level });
+      } else if (item.type === 'kanji') {
+        out.kanji.push({ ref, title: item.char, sub: nm(item.char, item.meaning), level: item.level, big: true });
       } else {
-        const g = grammarById.get(ref.id);
-        if (g) out.grammar.push({ ref, title: g.point, sub: nm(g.id, g.meaning), level: g.level });
+        out.grammar.push({ ref, title: item.point, sub: nm(item.id, item.meaning), level: item.level });
       }
     }
     return out;
-  }, [state.myList, vocabById, kanjiById, grammarById, l1]);
+  }, [state.myList, l1]);
 
   const counts = { vocab: rowsByKind.vocab.length, kanji: rowsByKind.kanji.length, grammar: rowsByKind.grammar.length };
   // 開いたら直接1冊を表示。既定=最初に中身のある帳(無ければ漢字帳)。

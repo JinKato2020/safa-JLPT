@@ -1,0 +1,210 @@
+"""作問正本からアプリのN1・N2辞書を生成し、問題からの参照を検査する。"""
+
+import argparse
+from collections import Counter
+import json
+from pathlib import Path
+import re
+
+
+ROOT = Path(__file__).resolve().parents[1]
+MASTER = ROOT / "問題" / "正本リスト"
+DATA = ROOT / "src" / "data"
+OUTPUT = DATA / "dict" / "upperDictionary.json"
+SOURCES = {"vocab": "語彙", "kanji": "漢字", "grammar": "文法"}
+CORE = {"vocab": "shared/vocab.json", "kanji": "dict/kanji.json", "grammar": "shared/grammar.json"}
+REF_TYPES = {"vocabId": "vocab", "kanjiId": "kanji", "pointId": "grammar", "targetId": None}
+EDITORIAL = ROOT / "tools" / "dictionary"
+RUBY = re.compile(r"（[ぁ-ゖァ-ヺー・]+）")
+
+
+def read(path):
+    return json.loads(path.read_text(encoding="utf-8"))
+
+
+def references(node):
+    if isinstance(node, list):
+        for child in node:
+            yield from references(child)
+    elif isinstance(node, dict):
+        for key, value in node.items():
+            if key in REF_TYPES and value:
+                yield key, value
+            else:
+                yield from references(value)
+
+
+def plain(text):
+    return RUBY.sub("", text)
+
+
+def kana(text):
+    return "".join(chr(ord(c) - 0x60) if "ァ" <= c <= "ヶ" else c
+                   for c in text.strip() if c not in ".-")
+
+
+def on_in_word(char, reading, word, word_reading):
+    variants = [reading]
+    # 湿気（しっき）のように音読みの末尾が促音に変わる例も受け入れる。
+    if len(reading) > 1 and reading[-1] in "きくちつ":
+        variants.append(reading[:-1] + "っ")
+    if word == char:
+        return word_reading in variants
+    if word.startswith(char) and any(word_reading.startswith(variant) for variant in variants):
+        return True
+    if word.endswith(char) and any(word_reading.endswith(variant) for variant in variants):
+        return True
+    # 他の字の読みを拾わないよう、中央の字は読みの両端を除外する。
+    return char in word[1:-1] and any(variant in word_reading[1:-1] for variant in variants)
+
+
+def kanji_examples(rows, vocab):
+    source = read(DATA / "dict" / "kanjiExamplesMulti.json")
+    manual = read(EDITORIAL / "upper_kanji_examples.json")
+    vocabulary = {}
+    for word in vocab:
+        vocabulary.setdefault((word["word"], kana(word["reading"])), word)
+    known = {row["id"] for row in rows}
+    if set(manual) - known:
+        raise ValueError(f"漢字例語の正本IDがありません {sorted(set(manual) - known)}")
+    result, totals, paired = {}, Counter(), Counter()
+    for row in rows:
+        target, char = row["id"], row["char"]
+        level = row["level"]
+        overrides = {}
+        for example in manual.get(target, []):
+            key = (example["type"], kana(example["reading"]))
+            if key in overrides:
+                raise ValueError(f"一つの読みの例語が重複しています {target} {key}")
+            overrides[key] = example
+        exemplars = {}
+        for kind in ("on", "kun"):
+            for raw in dict.fromkeys(split for split in re.split("[、,]", row[kind]) if split.strip()):
+                rd = kana(raw)
+                key = (kind, rd)
+                if key in exemplars:
+                    continue
+                totals[level] += 1
+                _, dot, ending = raw.strip().strip("-").partition(".")
+                spell = char + ending if dot else char
+                vocab_example = vocabulary.get((spell, rd))
+                # 上級用に再利用する訓読みは、字と送り仮名の対応が明確な単独の表記に限定する。
+                def acceptable(example):
+                    wr = kana(example["wordReading"])
+                    return (char in example["word"] and
+                            (on_in_word(char, rd, example["word"], wr) if kind == "on"
+                             else example["word"] == spell and rd == wr))
+                example = overrides.pop(key, None)
+                if example:
+                    if not (char in example["word"] and
+                            (on_in_word(char, rd, example["word"], kana(example["wordReading"])) if kind == "on"
+                             else rd in kana(example["wordReading"])) and example.get("gloss")):
+                        raise ValueError(f"校閲用の漢字例語の読みを確認してください {target} {key}")
+                else:
+                    example = next((candidate for candidate in source.get(char, {}).get(kind, [])
+                                    if kana(candidate["reading"]) == rd and acceptable(candidate)), None)
+                    if not example and kind == "kun" and vocab_example:
+                        example = {"word": spell, "wordReading": rd, "gloss": vocab_example["meaning"]}
+                exemplars[key] = example
+                if example:
+                    matched = vocabulary.get((example["word"], kana(example["wordReading"])))
+                    paired[level] += 1
+                    result.setdefault(target, {}).setdefault(kind, {})[rd] = {
+                        "word": example["word"], "reading": example["wordReading"],
+                        "gloss": example.get("gloss", matched["meaning"] if matched else ""),
+                    }
+        if overrides:
+            raise ValueError(f"漢字正本に無い読みの例語があります {target} {sorted(overrides)}")
+    for level in ("N2", "N1"):
+        print(f"{level} 漢字の読みごとの例語 {paired[level]}/{totals[level]}件")
+    return result
+
+
+def grammar_examples(rows):
+    source = read(EDITORIAL / "upper_grammar_examples.json")
+    by_id = {row["id"]: row for row in rows}
+    for target, group in source.items():
+        base = by_id.get(target)
+        extras = group["extra"]
+        if not base or len(extras) != 2:
+            raise ValueError(f"文法正本と基本1文＋追加2文を確認してください {target}")
+        entries = [{"ja": base["exampleJa"], "en": base["exampleEn"],
+                    "target": group["baseTarget"], "pattern": group["basePattern"]}, *extras]
+        if (len({plain(ex["ja"]) for ex in entries}) != 3 or len({ex["pattern"] for ex in entries}) != 3
+                or any(not all(ex[k].strip() for k in ("ja", "en", "target", "pattern"))
+                       or ex["target"] not in plain(ex["ja"]) for ex in entries)):
+            raise ValueError(f"異なるパターンの3例文と対象表現を確認してください {target}")
+    return source
+
+
+def build():
+    upper, core, all_ids = {}, {}, {}
+    for kind, name in SOURCES.items():
+        core[kind] = read(DATA / CORE[kind])
+        rows = read(MASTER / f"{name}_N5-N1.json")
+        for row in rows:
+            target = row["id"]
+            if target in all_ids or row["type"] != kind:
+                raise ValueError(f"正本のIDまたは区分が不正です {target} {kind}")
+            all_ids[target] = row
+        upper[kind] = [row for row in rows if row["level"] in ("N2", "N1")]
+        lower_ids = {row["id"] for row in core[kind]}
+        required = {"vocab": ("word", "reading", "meaning"), "kanji": ("char", "meaning", "strokes"),
+                    "grammar": ("point", "meaning", "exampleJa", "exampleEn")}[kind]
+        for row in upper[kind]:
+            if (row["id"] in lower_ids or
+                    not re.fullmatch(fr'{row["level"].lower()}-{kind[0]}-[0-9]+', row["id"]) or
+                    not all(row.get(field) for field in required)):
+                raise ValueError(f"辞書項目に不備があります {row['id']}")
+
+    chars = [row["char"] for row in core["kanji"] + upper["kanji"]]
+    if len(chars) != len(set(chars)):
+        raise ValueError("漢字正本と既存アプリに同じ字の重複があります")
+    app_ids = {row["id"] for kind in SOURCES for row in core[kind] + upper[kind]}
+    count, unique, missing = 0, set(), set()
+    supplemental = {kind: {} for kind in SOURCES}
+    for path in sorted((ROOT / "content" / "problems").rglob("*N[12].json")):
+        for field, target in references(read(path)):
+            count += 1
+            unique.add(target)
+            master = all_ids.get(target)
+            if not master or (REF_TYPES[field] and master["type"] != REF_TYPES[field]):
+                missing.add(f"{path.name} {field}={target}")
+            elif target not in app_ids:
+                supplemental[master["type"]][target] = master
+    if not count or missing:
+        raise ValueError("問題から参照できないIDがあります\n" + "\n".join(sorted(missing)))
+
+    examples = read(EDITORIAL / "upper_vocab_examples.json")
+    vocab = {row["id"]: row for row in upper["vocab"]}
+    for target, example in examples.items():
+        if (target not in vocab or not example["en"].strip() or not example["target"].strip()
+                or example["target"] not in plain(example["ja"])):
+            raise ValueError(f"語彙例文または対象表現を確認してください {target}")
+    upper["examples"] = examples
+    upper["kanjiExamples"] = kanji_examples(upper["kanji"], core["vocab"] + upper["vocab"])
+    upper["grammarExamples"] = grammar_examples(upper["grammar"])
+    upper["supplemental"] = {kind: list(rows.values()) for kind, rows in supplemental.items()}
+    for kind in SOURCES:
+        print(kind, dict(Counter(row["level"] for row in upper[kind])))
+    print(f"N1・N2の問題参照 {count}箇所・{len(unique)}種類を照合。語彙例文 {len(examples)}件。"
+          f"既存アプリに未収録の参照項目 {sum(map(len, supplemental.values()))}件")
+    print(f"文法3例文 {len(upper['grammarExamples'])}項目")
+    return upper
+
+
+def main():
+    parser = argparse.ArgumentParser(description=__doc__)
+    parser.add_argument("--check", action="store_true", help="生成ファイルの照合のみ")
+    args = parser.parse_args()
+    data = build()
+    result = json.dumps(data, ensure_ascii=False, separators=(",", ":")) + "\n"
+    if args.check:
+        if OUTPUT.read_text(encoding="utf-8") != result:
+            raise SystemExit("辞書の生成ファイルを更新してください")
+    else:
+        OUTPUT.write_text(result, encoding="utf-8", newline="\n")
+
+
+if __name__ == "__main__":
+    main()

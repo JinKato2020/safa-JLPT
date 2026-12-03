@@ -1,0 +1,749 @@
+{
+  "n2-k-1": [
+    {
+      "type": "on",
+      "reading": "りょう",
+      "word": "了承",
+      "wordReading": "りょうしょう",
+      "gloss": "acceptance, acknowledgment"
+    }
+  ],
+  "n2-k-162": [
+    {
+      "type": "on",
+      "reading": "ちょう",
+      "word": "官庁",
+      "wordReading": "かんちょう",
+      "gloss": "government agency"
+    }
+  ],
+  "n2-k-251": [
+    {
+      "type": "on",
+      "reading": "ちょ",
+      "word": "著者",
+      "wordReading": "ちょしゃ",
+      "gloss": "author"
+    },
+    {
+      "type": "kun",
+      "reading": "あらわす",
+      "word": "著す",
+      "wordReading": "あらわす",
+      "gloss": "to write and publish"
+    },
+    {
+      "type": "kun",
+      "reading": "いちじるしい",
+      "word": "著しい",
+      "wordReading": "いちじるしい",
+      "gloss": "marked, remarkable"
+    }
+  ],
+  "n2-k-262": [
+    {
+      "type": "on",
+      "reading": "しょう",
+      "word": "承認",
+      "wordReading": "しょうにん",
+      "gloss": "approval"
+    },
+    {
+      "type": "kun",
+      "reading": "うけたまわる",
+      "word": "承る",
+      "wordReading": "うけたまわる",
+      "gloss": "to hear or receive (humble)"
+    }
+  ],
+  "n2-k-335": [
+    {
+      "type": "on",
+      "reading": "しつ",
+      "word": "湿度",
+      "wordReading": "しつど",
+      "gloss": "humidity"
+    },
+    {
+      "type": "kun",
+      "reading": "しめる",
+      "word": "湿る",
+      "wordReading": "しめる",
+      "gloss": "to become damp"
+    },
+    {
+      "type": "kun",
+      "reading": "しめす",
+      "word": "湿す",
+      "wordReading": "しめす",
+      "gloss": "to moisten"
+    }
+  ],
+  "n1-k-54": [
+    {
+      "type": "on",
+      "reading": "ぼう",
+      "word": "妨害",
+      "wordReading": "ぼうがい",
+      "gloss": "obstruction, interference"
+    },
+    {
+      "type": "kun",
+      "reading": "さまたげる",
+      "word": "妨げる",
+      "wordReading": "さまたげる",
+      "gloss": "to hinder"
+    }
+  ],
+  "n1-k-115": [
+    {
+      "type": "on",
+      "reading": "こう",
+      "word": "絞首",
+      "wordReading": "こうしゅ",
+      "gloss": "hanging"
+    },
+    {
+      "type": "kun",
+      "reading": "しぼる",
+      "word": "絞る",
+      "wordReading": "しぼる",
+      "gloss": "to squeeze or wring out"
+    },
+    {
+      "type": "kun",
+      "reading": "しめる",
+      "word": "絞める",
+      "wordReading": "しめる",
+      "gloss": "to choke by squeezing"
+    }
+  ],
+  "n1-k-168": [
+    {
+      "type": "on",
+      "reading": "そく",
+      "word": "促進",
+      "wordReading": "そくしん",
+      "gloss": "promotion, acceleration"
+    },
+    {
+      "type": "kun",
+      "reading": "うながす",
+      "word": "促す",
+      "wordReading": "うながす",
+      "gloss": "to urge, to prompt"
+    }
+  ],
+  "n1-k-197": [
+    {
+      "type": "on",
+      "reading": "さつ",
+      "word": "撮影",
+      "wordReading": "さつえい",
+      "gloss": "photography, filming"
+    },
+    {
+      "type": "kun",
+      "reading": "とる",
+      "word": "撮る",
+      "wordReading": "とる",
+      "gloss": "to take a photo"
+    },
+    {
+      "type": "kun",
+      "reading": "どり",
+      "word": "自撮り",
+      "wordReading": "じどり",
+      "gloss": "selfie"
+    }
+  ],
+  "n1-k-271": [
+    {
+      "type": "on",
+      "reading": "たい",
+      "word": "滞在",
+      "wordReading": "たいざい",
+      "gloss": "a stay"
+    },
+    {
+      "type": "kun",
+      "reading": "とどこおる",
+      "word": "滞る",
+      "wordReading": "とどこおる",
+      "gloss": "to be delayed, to stall"
+    }
+  ],
+  "n1-k-331": [
+    {
+      "type": "on",
+      "reading": "はん",
+      "word": "伴侶",
+      "wordReading": "はんりょ",
+      "gloss": "partner, spouse"
+    },
+    {
+      "type": "on",
+      "reading": "ばん",
+      "word": "伴奏",
+      "wordReading": "ばんそう",
+      "gloss": "musical accompaniment"
+    },
+    {
+      "type": "kun",
+      "reading": "ともなう",
+      "word": "伴う",
+      "wordReading": "ともなう",
+      "gloss": "to accompany or involve"
+    }
+  ],
+  "n1-k-335": [
+    {
+      "type": "on",
+      "reading": "けん",
+      "word": "懸命",
+      "wordReading": "けんめい",
+      "gloss": "with all one's effort"
+    },
+    {
+      "type": "on",
+      "reading": "け",
+      "word": "懸念",
+      "wordReading": "けねん",
+      "gloss": "concern"
+    },
+    {
+      "type": "kun",
+      "reading": "かける",
+      "word": "懸ける",
+      "wordReading": "かける",
+      "gloss": "to stake or risk"
+    },
+    {
+      "type": "kun",
+      "reading": "かかる",
+      "word": "懸かる",
+      "wordReading": "かかる",
+      "gloss": "to be at stake"
+    }
+  ],
+  "n1-k-368": [
+    {
+      "type": "on",
+      "reading": "じょう",
+      "word": "譲歩",
+      "wordReading": "じょうほ",
+      "gloss": "concession"
+    },
+    {
+      "type": "kun",
+      "reading": "ゆずる",
+      "word": "譲る",
+      "wordReading": "ゆずる",
+      "gloss": "to yield or give up"
+    }
+  ],
+  "n1-k-378": [
+    {
+      "type": "on",
+      "reading": "けん",
+      "word": "兼業",
+      "wordReading": "けんぎょう",
+      "gloss": "a second occupation"
+    },
+    {
+      "type": "kun",
+      "reading": "かねる",
+      "word": "兼ねる",
+      "wordReading": "かねる",
+      "gloss": "to serve two roles"
+    }
+  ],
+  "n1-k-410": [
+    {
+      "type": "on",
+      "reading": "せん",
+      "word": "潜水",
+      "wordReading": "せんすい",
+      "gloss": "diving"
+    },
+    {
+      "type": "kun",
+      "reading": "ひそむ",
+      "word": "潜む",
+      "wordReading": "ひそむ",
+      "gloss": "to lurk"
+    },
+    {
+      "type": "kun",
+      "reading": "もぐる",
+      "word": "潜る",
+      "wordReading": "もぐる",
+      "gloss": "to dive"
+    },
+    {
+      "type": "kun",
+      "reading": "くぐる",
+      "word": "潜る",
+      "wordReading": "くぐる",
+      "gloss": "to pass under or through"
+    },
+    {
+      "type": "kun",
+      "reading": "ひそめる",
+      "word": "潜める",
+      "wordReading": "ひそめる",
+      "gloss": "to conceal or lower (one's voice)"
+    }
+  ],
+  "n1-k-438": [
+    {
+      "type": "on",
+      "reading": "ふん",
+      "word": "紛失",
+      "wordReading": "ふんしつ",
+      "gloss": "loss, misplacement"
+    },
+    {
+      "type": "kun",
+      "reading": "まぎれる",
+      "word": "紛れる",
+      "wordReading": "まぎれる",
+      "gloss": "to mingle or become lost among others"
+    },
+    {
+      "type": "kun",
+      "reading": "まぎらす",
+      "word": "紛らす",
+      "wordReading": "まぎらす",
+      "gloss": "to distract oneself from something"
+    },
+    {
+      "type": "kun",
+      "reading": "まぎらわす",
+      "word": "紛らわす",
+      "wordReading": "まぎらわす",
+      "gloss": "to distract or ease a feeling"
+    },
+    {
+      "type": "kun",
+      "reading": "まぎらわしい",
+      "word": "紛らわしい",
+      "wordReading": "まぎらわしい",
+      "gloss": "easily confused, misleading"
+    }
+  ],
+  "n1-k-624": [
+    {
+      "type": "on",
+      "reading": "じゅん",
+      "word": "潤滑",
+      "wordReading": "じゅんかつ",
+      "gloss": "lubrication"
+    },
+    {
+      "type": "kun",
+      "reading": "うるおう",
+      "word": "潤う",
+      "wordReading": "うるおう",
+      "gloss": "to become moist or prosper"
+    },
+    {
+      "type": "kun",
+      "reading": "うるおす",
+      "word": "潤す",
+      "wordReading": "うるおす",
+      "gloss": "to moisten"
+    }
+  ],
+  "n1-k-649": [
+    {
+      "type": "on",
+      "reading": "ぎょう",
+      "word": "仰天",
+      "wordReading": "ぎょうてん",
+      "gloss": "astonishment"
+    },
+    {
+      "type": "on",
+      "reading": "こう",
+      "word": "信仰",
+      "wordReading": "しんこう",
+      "gloss": "religious faith"
+    },
+    {
+      "type": "kun",
+      "reading": "あおぐ",
+      "word": "仰ぐ",
+      "wordReading": "あおぐ",
+      "gloss": "to look up, to seek (advice)"
+    },
+    {
+      "type": "kun",
+      "reading": "おおせ",
+      "word": "仰せ",
+      "wordReading": "おおせ",
+      "gloss": "an order, someone's words (honorific)"
+    },
+    {
+      "type": "kun",
+      "reading": "おっしゃる",
+      "word": "仰る",
+      "wordReading": "おっしゃる",
+      "gloss": "to say (honorific)"
+    }
+  ],
+  "n1-k-784": [
+    {
+      "type": "on",
+      "reading": "ふ",
+      "word": "赴任",
+      "wordReading": "ふにん",
+      "gloss": "taking up a new post"
+    },
+    {
+      "type": "kun",
+      "reading": "おもむく",
+      "word": "赴く",
+      "wordReading": "おもむく",
+      "gloss": "to proceed to a place"
+    }
+  ],
+  "n1-k-866": [
+    {
+      "type": "on",
+      "reading": "しゃ",
+      "word": "遮断",
+      "wordReading": "しゃだん",
+      "gloss": "blocking, cutting off"
+    },
+    {
+      "type": "kun",
+      "reading": "さえぎる",
+      "word": "遮る",
+      "wordReading": "さえぎる",
+      "gloss": "to block or interrupt"
+    }
+  ],
+  "n1-k-900": [
+    {
+      "type": "on",
+      "reading": "しゃく",
+      "word": "酌量",
+      "wordReading": "しゃくりょう",
+      "gloss": "consideration of mitigating circumstances"
+    },
+    {
+      "type": "kun",
+      "reading": "くむ",
+      "word": "酌む",
+      "wordReading": "くむ",
+      "gloss": "to pour sake"
+    }
+  ],
+  "n1-k-961": [
+    {
+      "type": "on",
+      "reading": "ぼ",
+      "word": "慕情",
+      "wordReading": "ぼじょう",
+      "gloss": "longing, affection"
+    },
+    {
+      "type": "kun",
+      "reading": "したう",
+      "word": "慕う",
+      "wordReading": "したう",
+      "gloss": "to admire or long for"
+    }
+  ],
+  "n2-k-173": [
+    {
+      "type": "kun",
+      "reading": "ききめ",
+      "word": "効き目",
+      "wordReading": "ききめ",
+      "gloss": "effect, efficacy"
+    }
+  ],
+  "n1-k-332": [
+    {
+      "type": "on",
+      "reading": "へい",
+      "word": "併用",
+      "wordReading": "へいよう",
+      "gloss": "combined use"
+    },
+    {
+      "type": "kun",
+      "reading": "あわせる",
+      "word": "併せる",
+      "wordReading": "あわせる",
+      "gloss": "to combine"
+    }
+  ],
+  "n2-k-2": [
+    {
+      "type": "on",
+      "reading": "がん",
+      "word": "弾丸",
+      "wordReading": "だんがん",
+      "gloss": "bullet"
+    }
+  ],
+  "n2-k-3": [
+    {
+      "type": "on",
+      "reading": "ぎょく",
+      "word": "宝玉",
+      "wordReading": "ほうぎょく",
+      "gloss": "precious gem"
+    },
+    {
+      "type": "kun",
+      "reading": "だま",
+      "word": "雪玉",
+      "wordReading": "ゆきだま",
+      "gloss": "snowball"
+    }
+  ],
+  "n2-k-4": [
+    {
+      "type": "on",
+      "reading": "く",
+      "word": "久遠",
+      "wordReading": "くおん",
+      "gloss": "eternity"
+    }
+  ],
+  "n2-k-8": [
+    {
+      "type": "on",
+      "reading": "ひょう",
+      "word": "氷点下",
+      "wordReading": "ひょうてんか",
+      "gloss": "below freezing"
+    },
+    {
+      "type": "kun",
+      "reading": "ひ",
+      "word": "氷室",
+      "wordReading": "ひむろ",
+      "gloss": "icehouse"
+    }
+  ],
+  "n2-k-11": [
+    {
+      "type": "on",
+      "reading": "ちく",
+      "word": "竹林",
+      "wordReading": "ちくりん",
+      "gloss": "bamboo grove"
+    }
+  ],
+  "n2-k-12": [
+    {
+      "type": "on",
+      "reading": "し",
+      "word": "製糸",
+      "wordReading": "せいし",
+      "gloss": "silk reeling"
+    }
+  ],
+  "n2-k-17": [
+    {
+      "type": "on",
+      "reading": "う",
+      "word": "羽毛",
+      "wordReading": "うもう",
+      "gloss": "down and feathers"
+    }
+  ],
+  "n2-k-19": [
+    {
+      "type": "on",
+      "reading": "こく",
+      "word": "渓谷",
+      "wordReading": "けいこく",
+      "gloss": "ravine"
+    }
+  ],
+  "n2-k-20": [
+    {
+      "type": "on",
+      "reading": "ばく",
+      "word": "麦芽",
+      "wordReading": "ばくが",
+      "gloss": "malt"
+    },
+    {
+      "type": "kun",
+      "reading": "むぎ",
+      "word": "小麦",
+      "wordReading": "こむぎ",
+      "gloss": "wheat"
+    }
+  ],
+  "n2-k-24": [
+    {
+      "type": "kun",
+      "reading": "ぼし",
+      "word": "流れ星",
+      "wordReading": "ながれぼし",
+      "gloss": "shooting star"
+    }
+  ],
+  "n2-k-26": [
+    {
+      "type": "kun",
+      "reading": "ほとり",
+      "word": "辺",
+      "wordReading": "ほとり",
+      "gloss": "vicinity, especially the edge of a body of water"
+    },
+    {
+      "type": "kun",
+      "reading": "べ",
+      "word": "海辺",
+      "wordReading": "うみべ",
+      "gloss": "seashore"
+    }
+  ],
+  "n2-k-28": [
+    {
+      "type": "on",
+      "reading": "こう",
+      "word": "黄砂",
+      "wordReading": "こうさ",
+      "gloss": "windblown yellow dust"
+    },
+    {
+      "type": "kun",
+      "reading": "き",
+      "word": "黄色",
+      "wordReading": "きいろ",
+      "gloss": "yellow"
+    }
+  ],
+  "n2-k-30": [
+    {
+      "type": "on",
+      "reading": "うん",
+      "word": "雲海",
+      "wordReading": "うんかい",
+      "gloss": "sea of clouds"
+    },
+    {
+      "type": "kun",
+      "reading": "ぐも",
+      "word": "雨雲",
+      "wordReading": "あまぐも",
+      "gloss": "rain cloud"
+    }
+  ],
+  "n1-k-1": [
+    {
+      "type": "on",
+      "reading": "とう",
+      "word": "刀剣",
+      "wordReading": "とうけん",
+      "gloss": "swords"
+    }
+  ],
+  "n1-k-3": [
+    {
+      "type": "kun",
+      "reading": "また",
+      "word": "又は",
+      "wordReading": "または",
+      "gloss": "or"
+    }
+  ],
+  "n1-k-4": [
+    {
+      "type": "on",
+      "reading": "し",
+      "word": "一矢",
+      "wordReading": "いっし",
+      "gloss": "a single arrow"
+    }
+  ],
+  "n1-k-5": [
+    {
+      "type": "kun",
+      "reading": "ひつじ",
+      "word": "子羊",
+      "wordReading": "こひつじ",
+      "gloss": "lamb"
+    }
+  ],
+  "n1-k-6": [
+    {
+      "type": "kun",
+      "reading": "うじ",
+      "word": "氏神",
+      "wordReading": "うじがみ",
+      "gloss": "guardian deity of a clan or community"
+    }
+  ],
+  "n1-k-7": [
+    {
+      "type": "on",
+      "reading": "け",
+      "word": "仮病",
+      "wordReading": "けびょう",
+      "gloss": "feigned illness"
+    },
+    {
+      "type": "kun",
+      "reading": "かり",
+      "word": "仮住まい",
+      "wordReading": "かりずまい",
+      "gloss": "temporary accommodation"
+    }
+  ],
+  "n1-k-9": [
+    {
+      "type": "on",
+      "reading": "く",
+      "word": "功徳",
+      "wordReading": "くどく",
+      "gloss": "Buddhist merit"
+    }
+  ],
+  "n1-k-11": [
+    {
+      "type": "on",
+      "reading": "しょ",
+      "word": "猛暑",
+      "wordReading": "もうしょ",
+      "gloss": "extreme heat"
+    }
+  ],
+  "n1-k-16": [
+    {
+      "type": "kun",
+      "reading": "しるべ",
+      "word": "道標",
+      "wordReading": "みちしるべ",
+      "gloss": "guidepost"
+    }
+  ],
+  "n1-k-20": [
+    {
+      "type": "on",
+      "reading": "しょう",
+      "word": "松竹梅",
+      "wordReading": "しょうちくばい",
+      "gloss": "pine, bamboo and plum"
+    }
+  ],
+  "n1-k-21": [
+    {
+      "type": "kun",
+      "reading": "もとい",
+      "word": "基",
+      "wordReading": "もとい",
+      "gloss": "foundation"
+    }
+  ]
+}

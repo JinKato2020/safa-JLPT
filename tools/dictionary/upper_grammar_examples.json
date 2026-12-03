@@ -1,0 +1,218 @@
+{
+  "n2-g-1": {
+    "baseTarget": "あげく",
+    "basePattern": "動詞タ形・長く迷った結果",
+    "extra": [
+      {
+        "target": "のあげく",
+        "pattern": "名詞＋の・協議が不成立",
+        "ja": "三時間（さんじかん）に及（およ）ぶ議論（ぎろん）のあげく、両者（りょうしゃ）は予算（よさん）で折（お）り合（あ）えず、計画（けいかく）は白紙（はくし）に戻（もど）った。",
+        "en": "After three hours of discussion, the two sides could not agree on the budget, and the plan was scrapped."
+      },
+      {
+        "target": "調べたあげく",
+        "pattern": "動詞タ形・解決を断念して依頼",
+        "ja": "故障（こしょう）の原因（げんいん）を一日（いちにち）かけて調（しら）べたあげく、自力（じりき）では直（なお）せず、修理（しゅうり）を頼（たの）むことにした。",
+        "en": "After spending a day trying to find the cause of the breakdown, we gave up trying to fix it ourselves and called for repairs."
+      }
+    ]
+  },
+  "n2-g-8": {
+    "baseTarget": "だけあって",
+    "basePattern": "動詞タ形・経験に見合う結果",
+    "extra": [
+      {
+        "target": "だけあって",
+        "pattern": "名詞・専門家らしい対応",
+        "ja": "さすが専門家（せんもんか）だけあって、傷（きず）を広（ひろ）げずに古（ふる）い写真（しゃしん）を修復（しゅうふく）した。",
+        "en": "As you would expect from a specialist, she restored the old photograph without making the damage worse."
+      },
+      {
+        "target": "だけあって",
+        "pattern": "形容詞・価格に見合う質",
+        "ja": "値段（ねだん）が高（たか）いだけあって、この靴（くつ）は長（なが）く歩（ある）いても足（あし）が疲（つか）れにくい。",
+        "en": "As you would expect at that price, these shoes keep your feet from tiring easily, even on long walks."
+      }
+    ]
+  },
+  "n2-g-18": {
+    "baseTarget": "起こり得る",
+    "basePattern": "うる・起こる可能性",
+    "extra": [
+      {
+        "target": "変わり得る",
+        "pattern": "える・条件次第で変わる",
+        "ja": "同（おな）じ質問（しつもん）でも、尋（たず）ねる順番（じゅんばん）によって答（こた）えは変（か）わり得（え）る。",
+        "en": "Even with the same questions, the answers can change depending on the order in which they are asked."
+      },
+      {
+        "target": "あり得ない",
+        "pattern": "えない・可能性を否定",
+        "ja": "記録装置（きろくそうち）は電源（でんげん）が切（き）れていたので、その間（あいだ）に新（あたら）しい記録（きろく）が残（のこ）ったということはあり得（え）ない。",
+        "en": "The recorder was switched off, so it is impossible that it made any new recordings during that time."
+      }
+    ]
+  },
+  "n2-g-20": {
+    "baseTarget": "をきっかけに",
+    "basePattern": "をきっかけに・自発的な変化",
+    "extra": [
+      {
+        "target": "がきっかけで",
+        "pattern": "がきっかけで・出来事を原因として説明",
+        "ja": "駅前（えきまえ）の再開発（さいかいはつ）がきっかけで、商店街（しょうてんがい）の人（ひと）たちが一緒（いっしょ）に街（まち）の将来（しょうらい）を考（かんが）えるようになった。",
+        "en": "The redevelopment near the station prompted local shopkeepers to start thinking together about the neighborhood’s future."
+      },
+      {
+        "target": "をきっかけとして",
+        "pattern": "をきっかけとして・改まった報告",
+        "ja": "今回（こんかい）の調査（ちょうさ）をきっかけとして、市（し）は高齢者（こうれいしゃ）の移動手段（いどうしゅだん）を見直（みなお）すことにした。",
+        "en": "Following this survey, the city decided to review transport options for older residents."
+      }
+    ]
+  },
+  "n2-g-23": {
+    "baseTarget": "反面",
+    "basePattern": "な形容詞・利点と負担",
+    "extra": [
+      {
+        "target": "反面",
+        "pattern": "動詞タ形・変化の両面",
+        "ja": "予約（よやく）が便利（べんり）になった反面（はんめん）、電話（でんわ）でしか申（もう）し込（こ）めない人（ひと）が取（と）り残（のこ）されることもある。",
+        "en": "Booking has become more convenient, but people who can only book by phone sometimes get left behind."
+      },
+      {
+        "target": "反面",
+        "pattern": "動詞辞書形・働き方の両面",
+        "ja": "在宅（ざいたく）で働（はたら）ける反面（はんめん）、同僚（どうりょう）と気軽（きがる）に相談（そうだん）できる機会（きかい）は少（すく）ない。",
+        "en": "You can work from home, but there are fewer opportunities to talk things through informally with colleagues."
+      }
+    ]
+  },
+  "n2-g-38": {
+    "baseTarget": "お答えしかねます",
+    "basePattern": "する動詞・回答を丁寧に断る",
+    "extra": [
+      {
+        "target": "応じかねます",
+        "pattern": "動詞連用形・依頼に応じられない",
+        "ja": "この資料（しりょう）は館内（かんない）での閲覧（えつらん）に限（かぎ）られるため、貸（か）し出（だ）しのご希望（きぼう）には応（おう）じかねます。",
+        "en": "As this material may only be consulted on site, we are unable to lend it out."
+      },
+      {
+        "target": "決めかねている",
+        "pattern": "かねている・判断が定まらない",
+        "ja": "どちらの案（あん）にも利点（りてん）があり、担当者（たんとうしゃ）は採用（さいよう）する案（あん）を決（き）めかねている。",
+        "en": "Both proposals have their merits, and the person in charge is still unable to decide which one to adopt."
+      }
+    ]
+  },
+  "n1-g-1": {
+    "baseTarget": "敢えて",
+    "basePattern": "自分の選択・困難を引き受ける",
+    "extra": [
+      {
+        "target": "あえて言うなら",
+        "pattern": "条件表現・評価を避けずに述べる",
+        "ja": "あえて言（い）うなら、試作品（しさくひん）の問題（もんだい）は性能（せいのう）よりも使（つか）い方（かた）の分（わ）かりにくさにある。",
+        "en": "If I had to say, the prototype’s main problem is how hard it is to use rather than how well it performs."
+      },
+      {
+        "target": "あえて尋ねなかった",
+        "pattern": "否定・踏み込むのを控える",
+        "ja": "転職（てんしょく）の理由（りゆう）は、本人（ほんにん）が話（はな）し出（だ）すまであえて尋（たず）ねなかった。",
+        "en": "I deliberately avoided asking why they had changed jobs and waited for them to bring it up."
+      }
+    ]
+  },
+  "n1-g-3": {
+    "baseTarget": "あっての",
+    "basePattern": "商売を支える相手",
+    "extra": [
+      {
+        "target": "あっての",
+        "pattern": "活動を成り立たせる条件",
+        "ja": "会場（かいじょう）を使（つか）わせてくださる地域（ちいき）の皆（みな）さんの協力（きょうりょく）あっての活動（かつどう）です。",
+        "en": "Our activities are possible only because local residents let us use the venue."
+      },
+      {
+        "target": "あっての",
+        "pattern": "制度を守る前提",
+        "ja": "倉庫（そうこ）では効率（こうりつ）を求（もと）められるが、安全（あんぜん）あっての効率（こうりつ）だ。手順（てじゅん）は省（はぶ）けない。",
+        "en": "The warehouse needs to run efficiently, but that depends on safety. We cannot skip the procedures."
+      }
+    ]
+  },
+  "n1-g-6": {
+    "baseTarget": "欠くべからざる",
+    "basePattern": "連体形・不可欠だと示す",
+    "extra": [
+      {
+        "target": "入るべからず",
+        "pattern": "文末・掲示で禁止する",
+        "ja": "倉庫（そうこ）の裏口（うらぐち）には「係員（かかりいん）以外（いがい）入（はい）るべからず」と札（ふだ）が掛（か）かっていた。",
+        "en": "A sign on the warehouse’s back door read, “Authorized staff only.”"
+      },
+      {
+        "target": "許すべからざる",
+        "pattern": "連体形・容認できないと評価する",
+        "ja": "会社（かいしゃ）は、調査結果（ちょうさけっか）を書（か）き換（か）える行為（こうい）を許（ゆる）すべからざる不正（ふせい）と位置（いち）づけた。",
+        "en": "The company classified altering the survey findings as unacceptable misconduct."
+      }
+    ]
+  },
+  "n1-g-16": {
+    "baseTarget": "何であれ",
+    "basePattern": "疑問語を伴う・条件を問わない",
+    "extra": [
+      {
+        "target": "であれ遠隔参加であれ",
+        "pattern": "二つの選択肢を並べる",
+        "ja": "対面参加（たいめんさんか）であれ遠隔参加（えんかくさんか）であれ、投票（とうひょう）の前（まえ）に本人確認（ほんにんかくにん）が必要（ひつよう）です。",
+        "en": "Whether you take part in person or remotely, your identity must be verified before you vote."
+      },
+      {
+        "target": "であろうと",
+        "pattern": "身分にかかわらない条件",
+        "ja": "相手（あいて）が管理職（かんりしょく）であろうと、連絡先（れんらくさき）を本人（ほんにん）の許可（きょか）なく渡（わた）してはいけない。",
+        "en": "Even if the person asking is a manager, you must not disclose someone’s contact details without their permission."
+      }
+    ]
+  },
+  "n1-g-36": {
+    "baseTarget": "いかんにかかわらず",
+    "basePattern": "理由を条件にしない",
+    "extra": [
+      {
+        "target": "いかんによらず",
+        "pattern": "結果にかかわらず実施する",
+        "ja": "審査（しんさ）の結果（けっか）のいかんによらず、応募者全員（おうぼしゃぜんいん）に書面（しょめん）で通知（つうち）します。",
+        "en": "All applicants will be notified in writing, regardless of the outcome of the review."
+      },
+      {
+        "target": "いかんを問わず",
+        "pattern": "理由を問わず一定の対応を取る",
+        "ja": "災害時（さいがいじ）には、欠勤理由（けっきんりゆう）のいかんを問（と）わず、まず従業員（じゅうぎょういん）の安否（あんぴ）を確認（かくにん）する。",
+        "en": "In an emergency, our first priority is to check that employees are safe, regardless of why they are absent."
+      }
+    ]
+  },
+  "n1-g-151": {
+    "baseTarget": "を皮切りに",
+    "basePattern": "場所を替えて連続公演を始める",
+    "extra": [
+      {
+        "target": "を皮切りに",
+        "pattern": "一人の発言が続く発言を促す",
+        "ja": "委員長（いいんちょう）の発言（はつげん）を皮切（かわき）りに、それまで黙（だま）っていた委員（いいん）からも意見（いけん）が次々（つぎつぎ）と出（で）た。",
+        "en": "After the committee chair spoke, members who had been silent began to offer their opinions one after another."
+      },
+      {
+        "target": "を皮切りとして",
+        "pattern": "最初の公開から段階的に公開対象を広げる",
+        "ja": "来月（らいげつ）公開（こうかい）する議事録（ぎじろく）を皮切（かわき）りとして、委員会（いいんかい）は過去（かこ）の配布資料（はいふしりょう）も順次（じゅんじ）公開（こうかい）する予定（よてい）だ。",
+        "en": "Starting with next month’s minutes, the committee plans to release older meeting materials in stages."
+      }
+    ]
+  }
+}

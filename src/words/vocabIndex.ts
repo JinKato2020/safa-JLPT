@@ -2,6 +2,7 @@
 // app語彙に無い漢字カード例語(根本/生ビール 等)は補助音声index(kx-*)で解決する。
 import vocab from '../data/shared/vocab.json';
 import kanjiExampleAudio from '../data/dict/kanjiExampleAudio.json';
+import upper from '../data/dict/upperDictionary.json';
 
 const INDEX = new Map<string, string>();
 for (const v of vocab as { id: string; word: string; reading: string }[]) {
@@ -12,6 +13,10 @@ for (const v of vocab as { id: string; word: string; reading: string }[]) {
 for (const e of kanjiExampleAudio as { id: string; word: string; reading: string }[]) {
   const key = `${e.word}|${e.reading}`;
   if (!INDEX.has(key)) INDEX.set(key, e.id);
+}
+for (const v of upper.vocab) {
+  const key = `${v.word}|${v.reading}`;
+  if (!INDEX.has(key)) INDEX.set(key, v.id);
 }
 
 export function vocabIdForWord(word: string, reading: string): string | null {

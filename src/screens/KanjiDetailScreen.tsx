@@ -10,8 +10,9 @@ import { spacing, radius, type as ty, type ThemeColors } from '../theme';
 import { useStudyColors, studyPaper, StudySceneBanner } from '../components/StudyPresentation';
 import { useAppState, useAppActions } from '../store/store';
 import { isInMyList } from '../store/state';
-import { KANJI, KANJI_CARDS, meaningIn, readingAboveUserLevel } from '../data';
+import { meaningIn, readingAboveUserLevel } from '../data';
 import type { KanjiCard } from '../data';
+import { dictionaryKanjiByChar, dictionaryKanjiCard } from '../data/dictView';
 import { useT, meaningL1 } from '../i18n';
 import RubyText from '../components/RubyText';
 import { rubyForWord } from '../kakitori/furigana';
@@ -20,6 +21,7 @@ import { Audio } from 'expo-av';
 import * as Speech from 'expo-speech';
 import { playVocab } from '../data/vocabAudio';
 import { vocabIdForWord } from '../words/vocabIndex';
+import { hasCharData } from '../kakitori/charData';
 
 const hiraToKata = (s: string): string => s.replace(/[ぁ-ゖ]/g, (ch) => String.fromCharCode(ch.charCodeAt(0) + 0x60));
 
@@ -28,8 +30,7 @@ const hiraToKata = (s: string): string => s.replace(/[ぁ-ゖ]/g, (ch) => String
 interface RdExample { furiWord: string; word: string; reading: string; gloss: string; }
 interface RdLine { type: 'on' | 'kun'; label: string; level: string; gloss: string; examples: RdExample[]; }
 // 詳細は全読みを表示(表面で隠したレベル超えの読みの受け皿)。levelも保持しバッジ判定に使う。
-function cardReadingLines(char: string): RdLine[] {
-  const card = KANJI_CARDS[char];
+function cardReadingLines(card: KanjiCard | undefined): RdLine[] {
   if (!card) return [];
   return card.readings.map((r) => ({
     type: r.type,
@@ -54,13 +55,13 @@ export default function KanjiDetailScreen() {
   const s = useMemo(() => makeStyles(c), [c]);
 
   const l1 = meaningL1(settings);
-  const info = useMemo(() => KANJI.find((k) => k.char === char), [char]);
-  const card = KANJI_CARDS[char] as KanjiCard | undefined;
+  const info = dictionaryKanjiByChar(char);
+  const card = useMemo(() => dictionaryKanjiCard(char), [char]);
   // 意味: 母語(l1) > カードの簡潔意味(glossShort) > 同梱の全義。母語訳がある時は英語の全義を併記しない(二言語併記はしない)。
   const l1Meaning = l1 && l1 !== 'en' ? meaningIn(char, l1) : undefined;
   const meaning = l1Meaning ?? card?.glossShort ?? info?.meaning;
   const meaningFull = l1Meaning ? undefined : (card?.glossFull ?? info?.meaning);
-  const readings = useMemo(() => cardReadingLines(char), [char]);
+  const readings = useMemo(() => cardReadingLines(card), [card]);
   // 漢字を my単語帳 に保存(★トグル)。kanji.json の id を参照に使う。
   const saveRef = info ? ({ type: 'kanji', id: info.id } as const) : null;
   const saved = saveRef ? isInMyList(state.myList, saveRef) : false;
@@ -125,12 +126,12 @@ export default function KanjiDetailScreen() {
           <Text style={s.noData}>{t('kanjiDetail.noReadings')}</Text>
         )}
 
-        <Pressable
+        {hasCharData(char) && <Pressable
           style={s.cta}
           onPress={() => nav.navigate('Kakitori', { char })}
         >
           <Text style={s.ctaTxt}>{t('kanjiDetail.practice')}</Text>
-        </Pressable>
+        </Pressable>}
       </ScrollView>
     </SafeAreaView>
   );

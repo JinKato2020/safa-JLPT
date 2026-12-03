@@ -13,11 +13,14 @@ import { spacing, radius, type as ty, shadow, type ThemeColors } from '../theme'
 import { useStudyColors, studyPaper, StudySceneBanner } from '../components/StudyPresentation';
 import { useAppState, useAppActions } from '../store/store';
 import { isInMyList, type SaveRef } from '../store/state';
-import { KANJI, VOCAB, GRAMMAR, KANJI_CARDS, VOCAB_EXAMPLE, VOCAB_FURIGANA, DICT_EXT_VOCAB, DICT_EXT_KANJI, meaningIn, exampleIn, kanjiGlossIn, cardFaceReadings, grammarExtraFor, grammarExtraTr } from '../data';
+import { VOCAB_EXAMPLE, VOCAB_FURIGANA, meaningIn, exampleIn, kanjiGlossIn, cardFaceReadings, grammarExtraFor, grammarExtraTr } from '../data';
 import { effectiveP } from '../engine/engine';
-import type { StudyItem } from '../data';
 import { loadSharedDict, syncDictCache, type SharedDict } from '../data/dict/dictRemote';
-import { buildDictMaps, sharedVocabItems, sharedKanjiItems } from '../data/dictView';
+import {
+  OFFLINE_DICTIONARY_VOCAB, OFFLINE_DICTIONARY_KANJI, DICTIONARY_GRAMMAR, UPPER_VOCAB_EXAMPLES, UPPER_GRAMMAR_EXAMPLES,
+  dictionaryItemById, dictionaryKanjiByChar, dictionaryKanjiCard, sharedVocabItems, sharedKanjiItems,
+  type DictionaryItem, type DictionaryVocab,
+} from '../data/dictView';
 import { useT, meaningL1 } from '../i18n';
 import { highlightSegments } from '../quiz/highlight';
 import RubyText from '../components/RubyText';
@@ -37,10 +40,7 @@ const KUBUN: { key: Kubun; labelKey: string; glyph: string }[] = [
 ];
 // 辞書のレベル並び(易→難)。「全」表示時はこの順でソート。
 const LEVEL_ORDER = ['N5', 'N4', 'N3', 'N2', 'N1'];
-// 漢字の char → kanji.json id。詳細カードと同じidで my単語帳に保存し、簡易カードからの登録と重複しないようにする。
-const KANJI_ID_BY_CHAR = new Map(KANJI.map((k) => [k.char, k.id]));
-
-function haystack(it: StudyItem): string {
+function haystack(it: DictionaryItem): string {
   if (it.type === 'vocab') return `${it.word} ${it.reading} ${it.meaning}`.toLowerCase();
   if (it.type === 'kanji') return `${it.char} ${it.on} ${it.kun} ${it.meaning}`.toLowerCase();
   return `${it.point} ${it.romaji} ${it.meaning} ${it.exampleJa} ${it.exampleEn}`.toLowerCase();
@@ -53,12 +53,13 @@ const hiraToKata = (s: string): string => s.replace(/[ぁ-ゖ]/g, (ch) => String
 interface CardLine { tag: string; label: string; furiWord: string; word: string; gloss: string; }
 // カード表面はレベル適応: 自分のレベル(またはその漢字のレベル)以下の読みだけ。上の読みは詳細でのみ。
 function cardReadingLines(char: string, userLevel: string): CardLine[] {
-  return cardFaceReadings(char, userLevel).map((r) => {
+  const face = cardFaceReadings(char, userLevel);
+  return (face.length ? face : dictionaryKanjiCard(char)?.readings ?? []).map((r) => {
     const ex = r.examples[0];
     return {
       tag: r.type, // 'on'|'kun'。表示は i18n(browse.tag_on/kun)でレンダリング時に解決。
       label: r.type === 'on' ? hiraToKata(r.reading) : r.reading,
-      furiWord: ex ? rubyForWord(ex.word, ex.reading) : r.reading,
+      furiWord: ex ? rubyForWord(ex.word, ex.reading) : '',
       word: ex?.word ?? '', // 例語そのもの(母語グロスの引き当てキー)
       gloss: ex?.gloss ?? '', // 英語の簡潔gloss(母語訳が無い時のフォールバック)
     };
@@ -94,32 +95,32 @@ export default function BrowseScreen() {
   // 共有辞書(単一ソース=Pages配信)を取得＋キャッシュ。読めるまでは同梱データで表示(オフラインfallback)。
   const [shared, setShared] = useState<SharedDict | null>(null);
   useEffect(() => {
+    if (study || kubun === 'grammar') return;
     let alive = true;
     (async () => {
       try { await syncDictCache(); const d = await loadSharedDict(); if (alive) setShared(d); }
       catch { /* オフライン等は同梱データのまま */ }
     })();
     return () => { alive = false; };
-  }, []);
+  }, [study, kubun]);
 
-  const maps = useMemo(buildDictMaps, []);
-  const sVocab = useMemo(() => (shared ? sharedVocabItems(shared, maps) : null), [shared, maps]);
-  const sKanji = useMemo(() => (shared ? sharedKanjiItems(shared, maps) : null), [shared, maps]);
-  // 辞書は共有辞書(remote)優先・未取得時は同梱にフォールバック。文法はJLPT固有(共有辞書に無い)=同梱のまま。
-  const src = useMemo<StudyItem[]>(
+  const sVocab = useMemo(() => (!study && kubun === 'vocab' && shared ? sharedVocabItems(shared) : null), [shared, study, kubun]);
+  const sKanji = useMemo(() => (!study && kubun === 'kanji' && shared ? sharedKanjiItems(shared) : null), [shared, study, kubun]);
+  const studyResults = useMemo(() => study ? levelListFor(kubun, settings.level) : [], [study, kubun, settings.level]);
+  const src = useMemo<DictionaryItem[]>(
     () =>
       study
-        ? levelListFor(kubun, settings.level)
-        : kubun === 'vocab' ? (sVocab ?? [...VOCAB, ...DICT_EXT_VOCAB])
-        : kubun === 'kanji' ? (sKanji ?? [...KANJI, ...DICT_EXT_KANJI])
-        : GRAMMAR,
-    [kubun, sVocab, sKanji, study, settings.level],
+        ? studyResults
+        : kubun === 'vocab' ? (sVocab ?? OFFLINE_DICTIONARY_VOCAB)
+        : kubun === 'kanji' ? (sKanji ?? OFFLINE_DICTIONARY_KANJI)
+        : DICTIONARY_GRAMMAR,
+    [kubun, sVocab, sKanji, study, studyResults],
   );
   // 例文: 共有辞書があれば共有(語|読み / char)を、無ければ同梱を使う。
   // 同梱学習語は辞書タブでも「ローカル例文」を優先する(リモート共有辞書の不適合＝いくら→幾ら/あっち→彼方 を避ける)。
   // 同梱に無い辞書専用語(sv:…)のみリモートを使う。
-  const vocabExOf = (it: StudyItem & { type: 'vocab' }) =>
-    VOCAB_EXAMPLE[it.id] ?? (shared ? shared.examples[`${it.word}|${it.reading}`] : undefined);
+  const vocabExOf = (it: DictionaryVocab) =>
+    VOCAB_EXAMPLE[it.id] ?? (shared && it.level !== 'N1' && it.level !== 'N2' ? shared.examples[`${it.word}|${it.reading}`] : undefined);
   // この区分に存在するレベルだけをN5→N1順で(プルダウン用)。
   const availLevels = useMemo(() => LEVEL_ORDER.filter((l) => src.some((i) => i.level === l)), [src]);
   // 選択レベルがこの区分に無ければ「全」扱い(例: 文法でN1選択→全表示)。
@@ -129,19 +130,19 @@ export default function BrowseScreen() {
     if (study) return src; // 既に当該レベルのコアのみ・検索なし
     if (entryId) {
       const entry = src.find((item) => item.id === entryId)
-        ?? (kubun === 'vocab' ? VOCAB.find((item) => item.id === entryId) : undefined);
-      return entry ? [entry] : [];
+        ?? dictionaryItemById(entryId);
+      return entry?.type === kubun ? [entry] : [];
     }
     const byLevel =
       effLevel === 'all'
-        ? [...src].sort((a, b) => LEVEL_ORDER.indexOf(a.level) - LEVEL_ORDER.indexOf(b.level)) // 全=N5→N1でソート
+        ? [...src].sort((a, b) => (LEVEL_ORDER.indexOf(a.level)+1 || 6) - (LEVEL_ORDER.indexOf(b.level)+1 || 6))
         : src.filter((i) => i.level === effLevel);
     const q = query.trim().toLowerCase();
     return q ? byLevel.filter((i) => haystack(i).includes(q)) : byLevel;
   }, [src, effLevel, query, study, entryId, kubun]);
   const browseList = !study && !entryId;
 
-  const statusMark = (item: StudyItem) => {
+  const statusMark = (item: DictionaryItem) => {
     const st = items[item.id];
     const status = !st ? 'new' : effectiveP(st, now) >= 0.6 ? 'learned' : 'seen';
     return (
@@ -192,14 +193,14 @@ export default function BrowseScreen() {
     );
   };
 
-  const renderItem = ({ item }: { item: StudyItem }) => {
+  const renderItem = ({ item }: { item: DictionaryItem }) => {
     const playWord = (id: string, reading: string) => {
       playVocab(id).then((ok) => {
         if (!ok && reading) Speech.speak(reading, { language: 'ja-JP' });
       });
     };
     // 参考表示の単語ID(漢字は詳細/保存と同じ kanji.json id に統一)。長い時は末尾省略・コピー可。
-    const refId = item.type === 'kanji' ? (KANJI_ID_BY_CHAR.get(item.char) ?? item.id) : item.id;
+    const refId = item.type === 'kanji' ? (dictionaryKanjiByChar(item.char)?.id ?? item.id) : item.id;
     const idNode = <Text style={s.idText} selectable numberOfLines={1}>ID: {refId}</Text>;
 
     // 右上の操作列(レベル・習得マーク・(再生)・単語帳登録)。見出し行の右に置き、例文の折り返しは邪魔しない。
@@ -214,14 +215,15 @@ export default function BrowseScreen() {
     );
 
     if (item.type === 'vocab') {
-      const ex = vocabExOf(item);
+      const authored = UPPER_VOCAB_EXAMPLES[item.id];
+      const ex = authored ?? vocabExOf(item);
       // ふりがな付きの正データ(VOCAB_FURIGANA=vocabExamplesAi由来)を優先=ルビ表示。無ければ素の例文。
       const furi = VOCAB_FURIGANA[item.id];
-      const ja = furi ?? ex?.ja;
+      const ja = authored?.ja ?? furi ?? ex?.ja;
       const norm = (str?: string) => (str ? str.replace(/[（(][^）)]*[）)]/g, '').replace(/\s|　/g, '') : '');
       // 訳は母語(l1)優先。無い時だけ英訳(表示JAと同一文の時のみ)にフォールバック。二言語は併記しない。
       const en = ex?.en && ja && norm(ex.ja) === norm(ja) ? ex.en : undefined;
-      const nex = l1 && l1 !== 'en' ? exampleIn(item.id, l1) : undefined;
+      const nex = l1 && l1 !== 'en' ? (authored ? authored.tr?.[l1] : exampleIn(item.id, l1)) : undefined;
       return (
         <View style={s.row}>
           <View style={s.headRow}>
@@ -248,7 +250,7 @@ export default function BrowseScreen() {
             })}
           </View>
           {/* 例文はカード幅いっぱい(見出し行の下)。右上の操作列に幅を削られない。 */}
-          {ja ? renderSentence(ja, item.word, nex ?? en) : null}
+          {ja ? renderSentence(ja, authored?.target ?? item.word, nex ?? en) : null}
           {idNode}
         </View>
       );
@@ -257,14 +259,14 @@ export default function BrowseScreen() {
     if (item.type === 'kanji') {
       // 簡易カードから直接 my単語帳 登録できるよう★ボタンを配置(詳細を開かずに保存可)。
       // 本体タップは従来通り詳細へ。保存idは詳細カードと同じ kanji.json id で統一。
-      const kanjiId = KANJI_ID_BY_CHAR.get(item.char) ?? item.id;
+      const kanjiId = refId;
       const lines = cardReadingLines(item.char, settings.level);
       return (
         <View style={s.row}>
           <Pressable style={s.kanjiMain} onPress={() => nav.navigate('KanjiDetail', { char: item.char, scope: study ? 'level' : 'all' })}>
             <Text style={s.term}>{item.char}</Text>
             {/* 意味は母語(l1)のみ。母語訳が無い時だけ簡潔意味(英語)にフォールバック。二言語併記はしない。 */}
-            <Text style={s.meaning}>{nm(item.char) ?? KANJI_CARDS[item.char]?.glossShort ?? item.meaning}</Text>
+            <Text style={s.meaning}>{nm(item.char) ?? dictionaryKanjiCard(item.char)?.glossShort ?? item.meaning}</Text>
             {/* 音訓の例語(カード幅いっぱい)。 */}
             <View style={s.readBox}>
               {lines.map((e, i) => (
@@ -301,7 +303,10 @@ export default function BrowseScreen() {
       for (let i = 0; i < flat.length - 1 && !tgt; i++) { const suf = flat.slice(i); if (suf.length >= 2 && plainEx.includes(suf)) tgt = suf; }
     }
     // 例文の訳は母語(l1)優先・無ければ英訳(exampleEn)。二言語併記はしない。
-    const gex = (l1 && l1 !== 'en' ? exampleIn(item.id, l1) : undefined) ?? item.exampleEn;
+    const upperExamples = UPPER_GRAMMAR_EXAMPLES[item.id];
+    const target = upperExamples?.baseTarget ?? tgt ?? item.point;
+    const gex = (l1 && l1 !== 'en' ? upperExamples?.baseTr?.[l1] ?? exampleIn(item.id, l1) : undefined) ?? item.exampleEn;
+    const extras = upperExamples?.extra;
     return (
       <View style={s.row}>
         <View style={s.headRow}>
@@ -317,8 +322,12 @@ export default function BrowseScreen() {
           </View>
           {corner({ type: 'grammar', id: item.id })}
         </View>
-        {renderSentence(item.exampleJa, tgt ?? item.point, gex)}
-        {grammarExtraFor(item.id).map((ex, i) => (
+        {renderSentence(item.exampleJa, target, gex)}
+        {extras ? extras.map((ex, i) => (
+          <View key={i} style={s.extraExample}>
+            {renderSentence(ex.ja, ex.target, ex.tr?.[l1] ?? ex.en)}
+          </View>
+        )) : grammarExtraFor(item.id).map((ex, i) => (
           <View key={i} style={s.extraExample}>
             {renderSentence(ex.ja, tgt ?? item.point, grammarExtraTr(ex, l1))}
           </View>
@@ -377,7 +386,7 @@ export default function BrowseScreen() {
       {study ? (
         <SectionList
           key={`sec-${kubun}-${settings.level}`}
-          sections={studySections(kubun, results).map((sec) => ({ ...sec, key: sec.catId }))}
+          sections={studySections(kubun, studyResults).map((sec) => ({ ...sec, key: sec.catId }))}
           keyExtractor={(item) => item.id}
           renderItem={renderItem}
           renderSectionHeader={({ section }) => (
