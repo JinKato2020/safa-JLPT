@@ -54,6 +54,17 @@ test('追加の文章の文法と語形成を級別に出題できる', () => {
   }
 });
 
+test('N1・N2の文字・語彙と文法は全対象大問で100問以上を収録する', () => {
+  for (const level of ['N1', 'N2'] as const) {
+    for (const daimon of Object.keys(DAIMON_BLUEPRINT[level])) {
+      const count = daimon === 'passage_grammar'
+        ? passageGrammarSetsFor(level).reduce((total, set) => total + set.questions.length, 0)
+        : daimonUnitIds(level, daimon as keyof typeof DAIMON_BLUEPRINT.N2, 'learn').length;
+      assert.ok(count >= 100, `${level} ${daimon} は ${count} 問`);
+    }
+  }
+});
+
 test('N1/N2の設定から全37形式に到達し、語彙・文法の出題を正本辞書に結びつける', () => {
   for (const level of JLPT_LEVELS.filter(isUpperLevel)) {
     const groups = [...daimonsWithUnits(level, 'moji_goi'), ...daimonsWithUnits(level, 'bunpou')];

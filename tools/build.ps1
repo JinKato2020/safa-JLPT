@@ -144,6 +144,7 @@ python tools/trans_i18n.py --fill 2>&1 | Select-Object -Last 14 | ForEach-Object
 # passageTransNe.test.ts は除外。翻訳保留中で赤のまま＝想定内（CIにテスト段は無いのでビルドは通る）。
 Step 3 'テスト + tsc'
 $tests = @(
+  'src/data/content/upperRelease.test.ts'
   'src/data/exam/passageGrammar.test.ts'
   'src/data/passageGrammarWire.test.ts'
   'src/data/bunshouGrammarBalance.test.ts'

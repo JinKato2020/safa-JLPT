@@ -211,6 +211,9 @@ jobs:
       - name: Install npm dependencies
         run: npm ci || npm install
 
+      - name: Verify N1 and N2 study banks
+        run: node --import tsx --test src/data/content/upperRelease.test.ts
+
       # 殻(variant)を解決: 以降の段は BUNDLE_ID / APP_VARIANT を読む。
       #  APP_VARIANT は app.config.js が prebuild 時に読む(immersive=app.jsonそのまま=従来と同一)。
       - name: Resolve variant (bundle id / APP_VARIANT)
@@ -511,6 +514,8 @@ jobs:
           restore-keys: gradle-jlpt-android-
       - name: Install npm dependencies
         run: npm ci || npm install
+      - name: Verify N1 and N2 study banks
+        run: node --import tsx --test src/data/content/upperRelease.test.ts
       - name: Calculate versionCode (2000+commit, App C 1270 超・iOS Build番号と同一値)
         run: |
           # 2026-10-17 履歴squashでcommit数が1に激減→base 2000では番号が2001へ退行し、
