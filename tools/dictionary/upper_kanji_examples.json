@@ -54,6 +54,22 @@
       "word": "承る",
       "wordReading": "うけたまわる",
       "gloss": "to hear or receive (humble)"
+    },
+    {
+      "type": "on",
+      "reading": "じょう",
+      "word": "承久",
+      "wordReading": "じょうきゅう",
+      "gloss": "Jōkyū era (1219–1222)",
+      "referenceOnly": true
+    },
+    {
+      "type": "kun",
+      "reading": "うける",
+      "word": "承ける",
+      "wordReading": "うける",
+      "gloss": "to receive (uncommon spelling)",
+      "referenceOnly": true
     }
   ],
   "n2-k-335": [
@@ -77,6 +93,24 @@
       "word": "湿す",
       "wordReading": "しめす",
       "gloss": "to moisten"
+    },
+    {
+      "type": "kun",
+      "reading": "うるおう",
+      "word": "湿う",
+      "wordReading": "うるおう",
+      "gloss": "to become damp (uncommon spelling)",
+      "source": "https://www.aozora.gr.jp/cards/000154/card1636.html",
+      "referenceOnly": true
+    },
+    {
+      "type": "kun",
+      "reading": "うるおす",
+      "word": "湿す",
+      "wordReading": "うるおす",
+      "gloss": "to moisten (uncommon spelling)",
+      "source": "https://www.aozora.gr.jp/cards/000027/card2427.html",
+      "referenceOnly": true
     }
   ],
   "n1-k-54": [
@@ -293,6 +327,15 @@
       "word": "潜める",
       "wordReading": "ひそめる",
       "gloss": "to conceal or lower (one's voice)"
+    },
+    {
+      "type": "kun",
+      "reading": "かくれる",
+      "word": "潜れる",
+      "wordReading": "かくれる",
+      "gloss": "to hide from view (uncommon spelling)",
+      "source": "https://www.aozora.gr.jp/cards/000165/card49570.html",
+      "referenceOnly": true
     }
   ],
   "n1-k-438": [
@@ -463,6 +506,15 @@
       "word": "効き目",
       "wordReading": "ききめ",
       "gloss": "effect, efficacy"
+    },
+    {
+      "type": "kun",
+      "reading": "ならう",
+      "word": "効う",
+      "wordReading": "ならう",
+      "gloss": "to follow an example (uncommon spelling)",
+      "source": "https://www.aozora.gr.jp/cards/000051/card1452.html",
+      "referenceOnly": true
     }
   ],
   "n1-k-332": [
@@ -622,6 +674,13 @@
       "word": "黄色",
       "wordReading": "きいろ",
       "gloss": "yellow"
+    },
+    {
+      "type": "kun",
+      "reading": "こ",
+      "word": "黄金",
+      "wordReading": "こがね",
+      "gloss": "gold"
     }
   ],
   "n2-k-30": [
@@ -744,6 +803,2435 @@
       "word": "基",
       "wordReading": "もとい",
       "gloss": "foundation"
+    }
+  ],
+  "n2-k-32": [
+    {
+      "type": "kun",
+      "reading": "かろやか",
+      "word": "軽やか",
+      "wordReading": "かろやか",
+      "gloss": "light and graceful"
+    },
+    {
+      "type": "kun",
+      "reading": "かろんじる",
+      "word": "軽んじる",
+      "wordReading": "かろんじる",
+      "gloss": "to attach little importance to"
+    }
+  ],
+  "n2-k-34": [
+    {
+      "type": "kun",
+      "reading": "くろがね",
+      "word": "鉄",
+      "wordReading": "くろがね",
+      "gloss": "iron (literary)",
+      "referenceOnly": true
+    }
+  ],
+  "n2-k-37": [
+    {
+      "type": "on",
+      "reading": "ちゅう",
+      "word": "仲裁",
+      "wordReading": "ちゅうさい",
+      "gloss": "arbitration"
+    }
+  ],
+  "n2-k-38": [
+    {
+      "type": "kun",
+      "reading": "ひくめる",
+      "word": "低める",
+      "wordReading": "ひくめる",
+      "gloss": "to lower"
+    }
+  ],
+  "n2-k-40": [
+    {
+      "type": "on",
+      "reading": "は",
+      "word": "波長",
+      "wordReading": "はちょう",
+      "gloss": "wavelength"
+    }
+  ],
+  "n2-k-41": [
+    {
+      "type": "on",
+      "reading": "しゅう",
+      "word": "拾得物",
+      "wordReading": "しゅうとくぶつ",
+      "gloss": "found property"
+    }
+  ],
+  "n2-k-43": [
+    {
+      "type": "kun",
+      "reading": "きそう",
+      "word": "競う",
+      "wordReading": "きそう",
+      "gloss": "to compete"
+    },
+    {
+      "type": "kun",
+      "reading": "せる",
+      "word": "競る",
+      "wordReading": "せる",
+      "gloss": "to bid against others"
+    }
+  ],
+  "n2-k-48": [
+    {
+      "type": "kun",
+      "reading": "まつり",
+      "word": "夏祭り",
+      "wordReading": "なつまつり",
+      "gloss": "summer festival"
+    }
+  ],
+  "n2-k-50": [
+    {
+      "type": "kun",
+      "reading": "わらべ",
+      "word": "童歌",
+      "wordReading": "わらべうた",
+      "gloss": "traditional children's song"
+    }
+  ],
+  "n2-k-53": [
+    {
+      "type": "kun",
+      "reading": "あたたか",
+      "word": "温か",
+      "wordReading": "あたたか",
+      "gloss": "warm"
+    },
+    {
+      "type": "kun",
+      "reading": "ぬく",
+      "word": "温もり",
+      "wordReading": "ぬくもり",
+      "gloss": "warmth"
+    }
+  ],
+  "n2-k-58": [
+    {
+      "type": "on",
+      "reading": "りょく",
+      "word": "緑茶",
+      "wordReading": "りょくちゃ",
+      "gloss": "green tea"
+    },
+    {
+      "type": "on",
+      "reading": "ろく",
+      "word": "緑青",
+      "wordReading": "ろくしょう",
+      "gloss": "verdigris"
+    }
+  ],
+  "n2-k-59": [
+    {
+      "type": "kun",
+      "reading": "ねり",
+      "word": "練り物",
+      "wordReading": "ねりもの",
+      "gloss": "food made from a kneaded paste"
+    }
+  ],
+  "n2-k-68": [
+    {
+      "type": "kun",
+      "reading": "かこう",
+      "word": "囲う",
+      "wordReading": "かこう",
+      "gloss": "to enclose"
+    },
+    {
+      "type": "kun",
+      "reading": "かこい",
+      "word": "囲い",
+      "wordReading": "かこい",
+      "gloss": "enclosure"
+    }
+  ],
+  "n2-k-71": [
+    {
+      "type": "on",
+      "reading": "け",
+      "word": "希有",
+      "wordReading": "けう",
+      "gloss": "rare, exceptional"
+    },
+    {
+      "type": "kun",
+      "reading": "まれ",
+      "word": "希",
+      "wordReading": "まれ",
+      "gloss": "rare"
+    }
+  ],
+  "n2-k-80": [
+    {
+      "type": "kun",
+      "reading": "いさむ",
+      "word": "勇む",
+      "wordReading": "いさむ",
+      "gloss": "to be eager and full of spirit"
+    }
+  ],
+  "n2-k-82": [
+    {
+      "type": "on",
+      "reading": "せん",
+      "word": "浅海",
+      "wordReading": "せんかい",
+      "gloss": "shallow sea"
+    }
+  ],
+  "n2-k-83": [
+    {
+      "type": "kun",
+      "reading": "いくさ",
+      "word": "軍",
+      "wordReading": "いくさ",
+      "gloss": "war (literary)",
+      "referenceOnly": true
+    }
+  ],
+  "n2-k-86": [
+    {
+      "type": "kun",
+      "reading": "かど",
+      "word": "門出",
+      "wordReading": "かどで",
+      "gloss": "setting out on a new stage in life"
+    }
+  ],
+  "n2-k-87": [
+    {
+      "type": "on",
+      "reading": "か",
+      "word": "荷重",
+      "wordReading": "かじゅう",
+      "gloss": "mechanical load"
+    }
+  ],
+  "n2-k-89": [
+    {
+      "type": "kun",
+      "reading": "あびせる",
+      "word": "浴びせる",
+      "wordReading": "あびせる",
+      "gloss": "to shower someone with something"
+    }
+  ],
+  "n2-k-91": [
+    {
+      "type": "kun",
+      "reading": "ほそる",
+      "word": "細る",
+      "wordReading": "ほそる",
+      "gloss": "to grow thinner"
+    },
+    {
+      "type": "kun",
+      "reading": "こまか",
+      "word": "細か",
+      "wordReading": "こまか",
+      "gloss": "fine, detailed"
+    }
+  ],
+  "n2-k-93": [
+    {
+      "type": "on",
+      "reading": "ひょう",
+      "word": "兵糧",
+      "wordReading": "ひょうろう",
+      "gloss": "military provisions"
+    },
+    {
+      "type": "kun",
+      "reading": "つわもの",
+      "word": "兵",
+      "wordReading": "つわもの",
+      "gloss": "seasoned warrior"
+    }
+  ],
+  "n2-k-95": [
+    {
+      "type": "kun",
+      "reading": "はえる",
+      "word": "栄える",
+      "wordReading": "はえる",
+      "gloss": "to stand out to advantage"
+    },
+    {
+      "type": "kun",
+      "reading": "ばえ",
+      "word": "見栄え",
+      "wordReading": "みばえ",
+      "gloss": "visual appeal"
+    }
+  ],
+  "n2-k-96": [
+    {
+      "type": "kun",
+      "reading": "ぼし",
+      "word": "日干し",
+      "wordReading": "ひぼし",
+      "gloss": "sun-drying"
+    }
+  ],
+  "n2-k-99": [
+    {
+      "type": "kun",
+      "reading": "こう",
+      "word": "恋う",
+      "wordReading": "こう",
+      "gloss": "to yearn for (literary)",
+      "referenceOnly": true
+    }
+  ],
+  "n2-k-101": [
+    {
+      "type": "on",
+      "reading": "き",
+      "word": "祈願",
+      "wordReading": "きがん",
+      "gloss": "prayer for a wish to come true"
+    }
+  ],
+  "n2-k-102": [
+    {
+      "type": "kun",
+      "reading": "やき",
+      "word": "炭火焼き",
+      "wordReading": "すみびやき",
+      "gloss": "charcoal grilling"
+    }
+  ],
+  "n2-k-103": [
+    {
+      "type": "on",
+      "reading": "きょう",
+      "word": "胸部",
+      "wordReading": "きょうぶ",
+      "gloss": "chest"
+    },
+    {
+      "type": "kun",
+      "reading": "むな",
+      "word": "胸騒ぎ",
+      "wordReading": "むなさわぎ",
+      "gloss": "uneasy premonition"
+    }
+  ],
+  "n2-k-113": [
+    {
+      "type": "on",
+      "reading": "さつ",
+      "word": "別冊",
+      "wordReading": "べっさつ",
+      "gloss": "separate volume"
+    },
+    {
+      "type": "on",
+      "reading": "さく",
+      "word": "冊封",
+      "wordReading": "さくほう",
+      "gloss": "imperial investiture (historical)",
+      "referenceOnly": true
+    }
+  ],
+  "n1-k-2": [
+    {
+      "type": "kun",
+      "reading": "ひのと",
+      "word": "丁",
+      "wordReading": "ひのと",
+      "gloss": "fourth of the ten heavenly stems"
+    }
+  ],
+  "n1-k-26": [
+    {
+      "type": "on",
+      "reading": "きゅう",
+      "word": "号泣",
+      "wordReading": "ごうきゅう",
+      "gloss": "sobbing aloud"
+    }
+  ],
+  "n1-k-30": [
+    {
+      "type": "kun",
+      "reading": "わきまえる",
+      "word": "弁える",
+      "wordReading": "わきまえる",
+      "gloss": "to understand what is appropriate"
+    },
+    {
+      "type": "kun",
+      "reading": "はなびら",
+      "word": "弁",
+      "wordReading": "はなびら",
+      "gloss": "a flower petal (uncommon reading)",
+      "source": "https://www.aozora.gr.jp/cards/000148/card56143.html",
+      "referenceOnly": true
+    }
+  ],
+  "n1-k-31": [
+    {
+      "type": "kun",
+      "reading": "あかし",
+      "word": "証",
+      "wordReading": "あかし",
+      "gloss": "proof, evidence"
+    }
+  ],
+  "n1-k-32": [
+    {
+      "type": "kun",
+      "reading": "おかす",
+      "word": "冒す",
+      "wordReading": "おかす",
+      "gloss": "to brave a danger"
+    }
+  ],
+  "n1-k-35": [
+    {
+      "type": "kun",
+      "reading": "ゆう",
+      "word": "結う",
+      "wordReading": "ゆう",
+      "gloss": "to tie up hair"
+    },
+    {
+      "type": "kun",
+      "reading": "ゆわえる",
+      "word": "結わえる",
+      "wordReading": "ゆわえる",
+      "gloss": "to fasten with a cord"
+    }
+  ],
+  "n1-k-38": [
+    {
+      "type": "on",
+      "reading": "こ",
+      "word": "虚空",
+      "wordReading": "こくう",
+      "gloss": "empty space"
+    },
+    {
+      "type": "kun",
+      "reading": "むなしい",
+      "word": "虚しい",
+      "wordReading": "むなしい",
+      "gloss": "futile, empty"
+    },
+    {
+      "type": "kun",
+      "reading": "うつろ",
+      "word": "虚ろ",
+      "wordReading": "うつろ",
+      "gloss": "vacant, hollow"
+    }
+  ],
+  "n1-k-39": [
+    {
+      "type": "on",
+      "reading": "げん",
+      "word": "幻想",
+      "wordReading": "げんそう",
+      "gloss": "fantasy"
+    },
+    {
+      "type": "kun",
+      "reading": "まぼろし",
+      "word": "幻",
+      "wordReading": "まぼろし",
+      "gloss": "apparition"
+    }
+  ],
+  "n1-k-40": [
+    {
+      "type": "on",
+      "reading": "きゅう",
+      "word": "弓道",
+      "wordReading": "きゅうどう",
+      "gloss": "Japanese archery"
+    }
+  ],
+  "n1-k-45": [
+    {
+      "type": "on",
+      "reading": "せち",
+      "word": "お節料理",
+      "wordReading": "おせちりょうり",
+      "gloss": "traditional New Year dishes"
+    },
+    {
+      "type": "kun",
+      "reading": "ぶし",
+      "word": "かつお節",
+      "wordReading": "かつおぶし",
+      "gloss": "dried bonito"
+    }
+  ],
+  "n1-k-47": [
+    {
+      "type": "on",
+      "reading": "ばつ",
+      "word": "派閥",
+      "wordReading": "はばつ",
+      "gloss": "faction"
+    }
+  ],
+  "n1-k-48": [
+    {
+      "type": "on",
+      "reading": "ぜつ",
+      "word": "饒舌",
+      "wordReading": "じょうぜつ",
+      "gloss": "talkativeness"
+    }
+  ],
+  "n1-k-50": [
+    {
+      "type": "kun",
+      "reading": "はく",
+      "word": "履く",
+      "wordReading": "はく",
+      "gloss": "to put on footwear"
+    }
+  ],
+  "n1-k-52": [
+    {
+      "type": "kun",
+      "reading": "わざわい",
+      "word": "災い",
+      "wordReading": "わざわい",
+      "gloss": "misfortune"
+    }
+  ],
+  "n1-k-56": [
+    {
+      "type": "on",
+      "reading": "び",
+      "word": "語尾",
+      "wordReading": "ごび",
+      "gloss": "word ending"
+    }
+  ],
+  "n1-k-57": [
+    {
+      "type": "on",
+      "reading": "けん",
+      "word": "嫌悪",
+      "wordReading": "けんお",
+      "gloss": "disgust"
+    }
+  ],
+  "n1-k-58": [
+    {
+      "type": "on",
+      "reading": "しゅう",
+      "word": "悪臭",
+      "wordReading": "あくしゅう",
+      "gloss": "foul smell"
+    },
+    {
+      "type": "kun",
+      "reading": "におう",
+      "word": "臭う",
+      "wordReading": "におう",
+      "gloss": "to smell unpleasant"
+    },
+    {
+      "type": "kun",
+      "reading": "におい",
+      "word": "臭い",
+      "wordReading": "におい",
+      "gloss": "unpleasant smell"
+    }
+  ],
+  "n1-k-59": [
+    {
+      "type": "on",
+      "reading": "けつ",
+      "word": "墓穴",
+      "wordReading": "ぼけつ",
+      "gloss": "burial pit"
+    }
+  ],
+  "n1-k-60": [
+    {
+      "type": "on",
+      "reading": "てき",
+      "word": "汽笛",
+      "wordReading": "きてき",
+      "gloss": "steam whistle"
+    }
+  ],
+  "n1-k-61": [
+    {
+      "type": "kun",
+      "reading": "かたき",
+      "word": "敵",
+      "wordReading": "かたき",
+      "gloss": "foe"
+    },
+    {
+      "type": "kun",
+      "reading": "かなう",
+      "word": "敵う",
+      "wordReading": "かなう",
+      "gloss": "to be a match for"
+    },
+    {
+      "type": "kun",
+      "reading": "あだ",
+      "word": "敵",
+      "wordReading": "あだ",
+      "gloss": "an enemy or adversary (uncommon reading)",
+      "source": "https://www.kanjipedia.jp/kanji/0005009100",
+      "referenceOnly": true
+    }
+  ],
+  "n1-k-62": [
+    {
+      "type": "kun",
+      "reading": "あがる",
+      "word": "挙がる",
+      "wordReading": "あがる",
+      "gloss": "to be raised or put forward"
+    },
+    {
+      "type": "kun",
+      "reading": "こぞる",
+      "word": "挙る",
+      "wordReading": "こぞる",
+      "gloss": "to join all together"
+    }
+  ],
+  "n1-k-70": [
+    {
+      "type": "kun",
+      "reading": "くわだてる",
+      "word": "企てる",
+      "wordReading": "くわだてる",
+      "gloss": "to plan an undertaking"
+    },
+    {
+      "type": "kun",
+      "reading": "たくらむ",
+      "word": "企む",
+      "wordReading": "たくらむ",
+      "gloss": "to scheme"
+    }
+  ],
+  "n1-k-72": [
+    {
+      "type": "on",
+      "reading": "ばち",
+      "word": "罰当たり",
+      "wordReading": "ばちあたり",
+      "gloss": "sacrilegious"
+    }
+  ],
+  "n1-k-74": [
+    {
+      "type": "kun",
+      "reading": "ぬげる",
+      "word": "脱げる",
+      "wordReading": "ぬげる",
+      "gloss": "to come off (clothing)"
+    }
+  ],
+  "n1-k-75": [
+    {
+      "type": "on",
+      "reading": "ぐう",
+      "word": "神宮",
+      "wordReading": "じんぐう",
+      "gloss": "major Shinto shrine"
+    },
+    {
+      "type": "kun",
+      "reading": "みや",
+      "word": "宮参り",
+      "wordReading": "みやまいり",
+      "gloss": "shrine visit after a baby's birth"
+    }
+  ],
+  "n1-k-77": [
+    {
+      "type": "kun",
+      "reading": "あたい",
+      "word": "価",
+      "wordReading": "あたい",
+      "gloss": "worth, value"
+    }
+  ],
+  "n1-k-78": [
+    {
+      "type": "kun",
+      "reading": "すべる",
+      "word": "統べる",
+      "wordReading": "すべる",
+      "gloss": "to govern"
+    }
+  ],
+  "n1-k-80": [
+    {
+      "type": "on",
+      "reading": "とう",
+      "word": "葛藤",
+      "wordReading": "かっとう",
+      "gloss": "inner conflict"
+    },
+    {
+      "type": "kun",
+      "reading": "ふじ",
+      "word": "藤棚",
+      "wordReading": "ふじだな",
+      "gloss": "wisteria trellis"
+    }
+  ],
+  "n1-k-82": [
+    {
+      "type": "kun",
+      "reading": "こたえる",
+      "word": "応える",
+      "wordReading": "こたえる",
+      "gloss": "to respond to expectations"
+    }
+  ],
+  "n1-k-87": [
+    {
+      "type": "on",
+      "reading": "き",
+      "word": "鬼才",
+      "wordReading": "きさい",
+      "gloss": "exceptional creative talent"
+    }
+  ],
+  "n1-k-89": [
+    {
+      "type": "kun",
+      "reading": "たつ",
+      "word": "裁つ",
+      "wordReading": "たつ",
+      "gloss": "to cut cloth"
+    }
+  ],
+  "n1-k-93": [
+    {
+      "type": "kun",
+      "reading": "はる",
+      "word": "張る",
+      "wordReading": "はる",
+      "gloss": "to stretch taut"
+    },
+    {
+      "type": "kun",
+      "reading": "はり",
+      "word": "張り紙",
+      "wordReading": "はりがみ",
+      "gloss": "posted notice"
+    },
+    {
+      "type": "kun",
+      "reading": "ばり",
+      "word": "ガラス張り",
+      "wordReading": "がらすばり",
+      "gloss": "glass-walled"
+    }
+  ],
+  "n1-k-94": [
+    {
+      "type": "kun",
+      "reading": "さわ",
+      "word": "沢登り",
+      "wordReading": "さわのぼり",
+      "gloss": "stream climbing"
+    },
+    {
+      "type": "kun",
+      "reading": "つや",
+      "word": "色沢",
+      "wordReading": "いろつや",
+      "gloss": "color and luster (uncommon spelling)",
+      "source": "https://www.aozora.gr.jp/cards/000023/card1700.html",
+      "referenceOnly": true
+    }
+  ],
+  "n1-k-95": [
+    {
+      "type": "on",
+      "reading": "せ",
+      "word": "施主",
+      "wordReading": "せしゅ",
+      "gloss": "client commissioning construction"
+    }
+  ],
+  "n1-k-97": [
+    {
+      "type": "kun",
+      "reading": "ひいでる",
+      "word": "秀でる",
+      "wordReading": "ひいでる",
+      "gloss": "to excel"
+    }
+  ],
+  "n1-k-99": [
+    {
+      "type": "on",
+      "reading": "きょう",
+      "word": "狭義",
+      "wordReading": "きょうぎ",
+      "gloss": "narrow sense of a term"
+    },
+    {
+      "type": "kun",
+      "reading": "せばめる",
+      "word": "狭める",
+      "wordReading": "せばめる",
+      "gloss": "to narrow something"
+    },
+    {
+      "type": "kun",
+      "reading": "せばまる",
+      "word": "狭まる",
+      "wordReading": "せばまる",
+      "gloss": "to become narrower"
+    }
+  ],
+  "n1-k-114": [
+    {
+      "type": "on",
+      "reading": "ひ",
+      "word": "肥料",
+      "wordReading": "ひりょう",
+      "gloss": "fertilizer"
+    },
+    {
+      "type": "kun",
+      "reading": "こえる",
+      "word": "肥える",
+      "wordReading": "こえる",
+      "gloss": "to become fertile or plump"
+    },
+    {
+      "type": "kun",
+      "reading": "こやす",
+      "word": "肥やす",
+      "wordReading": "こやす",
+      "gloss": "to enrich the soil"
+    },
+    {
+      "type": "kun",
+      "reading": "こやし",
+      "word": "肥やし",
+      "wordReading": "こやし",
+      "gloss": "manure, fertilizer"
+    }
+  ],
+  "n2-k-196": [
+    {
+      "type": "kun",
+      "reading": "きまる",
+      "word": "極まる",
+      "wordReading": "きまる",
+      "gloss": "to be finally decided (uncommon spelling)",
+      "source": "https://www.kanjipedia.jp/kotoba/0001578400",
+      "referenceOnly": true
+    }
+  ],
+  "n2-k-204": [
+    {
+      "type": "kun",
+      "reading": "しるす",
+      "word": "録す",
+      "wordReading": "しるす",
+      "gloss": "to make a written record (uncommon spelling)",
+      "source": "https://www.kanjipedia.jp/kanji/0007390500",
+      "referenceOnly": true
+    }
+  ],
+  "n2-k-253": [
+    {
+      "type": "kun",
+      "reading": "おさめる",
+      "word": "蔵める",
+      "wordReading": "おさめる",
+      "gloss": "to store something away (uncommon spelling)",
+      "source": "https://www.kanjipedia.jp/kotoba/0004324800",
+      "referenceOnly": true
+    },
+    {
+      "type": "kun",
+      "reading": "かくれる",
+      "word": "蔵れる",
+      "wordReading": "かくれる",
+      "gloss": "to hide or be concealed (uncommon spelling)",
+      "source": "https://www.aozora.gr.jp/cards/000034/card55507.html",
+      "referenceOnly": true
+    }
+  ],
+  "n2-k-257": [
+    {
+      "type": "kun",
+      "reading": "はらわた",
+      "word": "臓",
+      "wordReading": "はらわた",
+      "gloss": "internal organs (uncommon reading)",
+      "source": "https://www.kanjipedia.jp/kotoba/0004327800",
+      "referenceOnly": true
+    }
+  ],
+  "n2-k-286": [
+    {
+      "type": "kun",
+      "reading": "いりえ",
+      "word": "湾",
+      "wordReading": "いりえ",
+      "gloss": "an inlet or cove (uncommon reading)",
+      "source": "https://www.kanjipedia.jp/kanji/0007433100",
+      "referenceOnly": true
+    }
+  ],
+  "n2-k-353": [
+    {
+      "type": "kun",
+      "reading": "わきばさむ",
+      "word": "脇挟む",
+      "wordReading": "わきばさむ",
+      "gloss": "to tuck under one's arm (literary)",
+      "source": "https://kotobank.jp/word/%E8%84%87%E6%8C%9F%E3%82%80-664829",
+      "referenceOnly": true
+    }
+  ],
+  "n1-k-67": [
+    {
+      "type": "kun",
+      "reading": "しらべる",
+      "word": "検べる",
+      "wordReading": "しらべる",
+      "gloss": "to inspect or check (uncommon spelling)",
+      "source": "https://www.kanjipedia.jp/kotoba/0001940900",
+      "referenceOnly": true
+    }
+  ],
+  "n2-k-118": [
+    {
+      "type": "kun",
+      "reading": "みだる",
+      "word": "乱る",
+      "wordReading": "みだる",
+      "gloss": "to fall into disorder (classical)",
+      "source": "https://www.aozora.gr.jp/cards/000050/card43466.html",
+      "referenceOnly": true
+    }
+  ],
+  "n2-k-200": [
+    {
+      "type": "kun",
+      "reading": "っこ",
+      "word": "江戸児",
+      "wordReading": "えどっこ",
+      "gloss": "native of Edo (historical spelling)",
+      "source": "https://www.aozora.gr.jp/cards/000050/card1087.html",
+      "referenceOnly": true
+    }
+  ],
+  "n2-k-201": [
+    {
+      "type": "kun",
+      "reading": "こごる",
+      "word": "凍る",
+      "wordReading": "こごる",
+      "gloss": "to congeal or freeze (uncommon reading)",
+      "source": "https://www.aozora.gr.jp/cards/000106/card52354.html",
+      "referenceOnly": true
+    }
+  ],
+  "n2-k-65": [
+    {
+      "type": "kun",
+      "reading": "にわか",
+      "word": "卒",
+      "wordReading": "にわか",
+      "gloss": "sudden (classical reading)",
+      "source": "https://www.aozora.gr.jp/cards/000051/card1452.html",
+      "referenceOnly": true
+    }
+  ],
+  "n2-k-115": [
+    {
+      "type": "kun",
+      "reading": "かたまり",
+      "word": "団",
+      "wordReading": "かたまり",
+      "gloss": "a mass or cluster (uncommon reading)",
+      "source": "https://www.aozora.gr.jp/cards/000050/card4743.html",
+      "referenceOnly": true
+    }
+  ],
+  "n2-k-341": [
+    {
+      "type": "on",
+      "reading": "もう",
+      "word": "帽子",
+      "wordReading": "もうす",
+      "gloss": "a hat or cap (historical reading)",
+      "source": "https://www.aozora.gr.jp/cards/000061/card377.html",
+      "referenceOnly": true
+    }
+  ],
+  "n2-k-211": [
+    {
+      "type": "kun",
+      "reading": "はぶく",
+      "word": "略く",
+      "wordReading": "はぶく",
+      "gloss": "to leave out (uncommon spelling)",
+      "source": "https://www.aozora.gr.jp/cards/000050/card4585.html",
+      "referenceOnly": true
+    }
+  ],
+  "n2-k-36": [
+    {
+      "type": "kun",
+      "reading": "すじ",
+      "word": "線",
+      "wordReading": "すじ",
+      "gloss": "a line or streak (uncommon reading)",
+      "source": "https://www.aozora.gr.jp/cards/000038/card1409.html",
+      "referenceOnly": true
+    }
+  ],
+  "n2-k-73": [
+    {
+      "type": "kun",
+      "reading": "わざ",
+      "word": "芸",
+      "wordReading": "わざ",
+      "gloss": "a skill or art (uncommon reading)",
+      "source": "https://www.aozora.gr.jp/cards/000250/card43720.html",
+      "referenceOnly": true
+    }
+  ],
+  "n2-k-291": [
+    {
+      "type": "kun",
+      "reading": "とし",
+      "word": "齢",
+      "wordReading": "とし",
+      "gloss": "age (uncommon reading)",
+      "source": "https://www.aozora.gr.jp/cards/000025/card201.html",
+      "referenceOnly": true
+    },
+    {
+      "type": "kun",
+      "reading": "よわい",
+      "word": "齢",
+      "wordReading": "よわい",
+      "gloss": "age (literary)",
+      "source": "https://www.kanjipedia.jp/kotoba/0007269700",
+      "referenceOnly": true
+    }
+  ],
+  "n1-k-803": [
+    {
+      "type": "kun",
+      "reading": "この",
+      "word": "之",
+      "wordReading": "この",
+      "gloss": "this (classical)",
+      "source": "https://www.aozora.gr.jp/cards/000129/card2084.html",
+      "referenceOnly": true
+    }
+  ],
+  "n1-k-501": [
+    {
+      "type": "kun",
+      "reading": "また",
+      "word": "也",
+      "wordReading": "また",
+      "gloss": "also (classical)",
+      "source": "https://www.aozora.gr.jp/cards/000238/card1276.html",
+      "referenceOnly": true
+    }
+  ],
+  "n1-k-1198": [
+    {
+      "type": "kun",
+      "reading": "すすめる",
+      "word": "侑める",
+      "wordReading": "すすめる",
+      "gloss": "to offer food or drink (uncommon spelling)",
+      "source": "https://www.aozora.gr.jp/cards/000057/card43276.html",
+      "referenceOnly": true
+    }
+  ],
+  "n1-k-1038": [
+    {
+      "type": "kun",
+      "reading": "さいわい",
+      "word": "倖い",
+      "wordReading": "さいわい",
+      "gloss": "good fortune (uncommon spelling)",
+      "source": "https://www.aozora.gr.jp/cards/000040/card42689.html",
+      "referenceOnly": true
+    }
+  ],
+  "n1-k-971": [
+    {
+      "type": "kun",
+      "reading": "つづまやか",
+      "word": "倹",
+      "wordReading": "つづまやか",
+      "gloss": "frugal or modest (literary)",
+      "source": "https://www.aozora.gr.jp/cards/000296/card43029.html",
+      "referenceOnly": true
+    }
+  ],
+  "n1-k-167": [
+    {
+      "type": "kun",
+      "reading": "もようす",
+      "word": "催す",
+      "wordReading": "もようす",
+      "gloss": "to hold an event (uncommon reading)",
+      "source": "https://www.aozora.gr.jp/cards/000077/card1323.html",
+      "referenceOnly": true
+    }
+  ],
+  "n1-k-998": [
+    {
+      "type": "on",
+      "reading": "かい",
+      "word": "凱歌",
+      "wordReading": "かいが",
+      "gloss": "a song of victory (uncommon reading)",
+      "source": "https://www.aozora.gr.jp/cards/000005/card53194.html",
+      "referenceOnly": true
+    }
+  ],
+  "n1-k-725": [
+    {
+      "type": "kun",
+      "reading": "あまる",
+      "word": "剰る",
+      "wordReading": "あまる",
+      "gloss": "to be left over (uncommon spelling)",
+      "source": "https://www.aozora.gr.jp/cards/000076/card1282.html",
+      "referenceOnly": true
+    }
+  ],
+  "n1-k-358": [
+    {
+      "type": "on",
+      "reading": "けん",
+      "word": "勧賞",
+      "wordReading": "けんじょう",
+      "gloss": "an award for service or merit (historical)",
+      "source": "https://www.aozora.gr.jp/cards/000283/card4323.html",
+      "referenceOnly": true
+    }
+  ],
+  "n1-k-333": [
+    {
+      "type": "kun",
+      "reading": "しりぞく",
+      "word": "却く",
+      "wordReading": "しりぞく",
+      "gloss": "to withdraw (uncommon spelling)",
+      "source": "https://www.aozora.gr.jp/cards/000051/card1452.html",
+      "referenceOnly": true
+    }
+  ],
+  "n1-k-766": [
+    {
+      "type": "kun",
+      "reading": "ついず",
+      "word": "叙ず",
+      "wordReading": "ついず",
+      "gloss": "to recount (classical)",
+      "source": "https://www.aozora.gr.jp/cards/001369/card51204.html",
+      "referenceOnly": true
+    }
+  ],
+  "n1-k-1106": [
+    {
+      "type": "kun",
+      "reading": "つつく",
+      "word": "啄く",
+      "wordReading": "つつく",
+      "gloss": "to peck (uncommon spelling)",
+      "source": "https://www.aozora.gr.jp/cards/000076/card52342.html",
+      "referenceOnly": true
+    }
+  ],
+  "n1-k-1017": [
+    {
+      "type": "kun",
+      "reading": "たかい",
+      "word": "喬い",
+      "wordReading": "たかい",
+      "gloss": "high or tall (uncommon spelling)",
+      "source": "https://www.aozora.gr.jp/cards/000074/card42292.html",
+      "referenceOnly": true
+    }
+  ],
+  "n1-k-497": [
+    {
+      "type": "kun",
+      "reading": "つちくれ",
+      "word": "塊",
+      "wordReading": "つちくれ",
+      "gloss": "a clod of earth (uncommon reading)",
+      "source": "https://www.aozora.gr.jp/cards/000038/card42199.html",
+      "referenceOnly": true
+    }
+  ],
+  "n1-k-172": [
+    {
+      "type": "kun",
+      "reading": "やぶる",
+      "word": "壊る",
+      "wordReading": "やぶる",
+      "gloss": "to break or destroy (uncommon spelling)",
+      "source": "https://www.aozora.gr.jp/cards/000034/card55507.html",
+      "referenceOnly": true
+    }
+  ],
+  "n1-k-717": [
+    {
+      "type": "kun",
+      "reading": "つち",
+      "word": "壌",
+      "wordReading": "つち",
+      "gloss": "earth or soil (uncommon reading)",
+      "source": "https://www.aozora.gr.jp/cards/000091/card522.html",
+      "referenceOnly": true
+    }
+  ],
+  "n1-k-155": [
+    {
+      "type": "kun",
+      "reading": "あやしい",
+      "word": "奇しい",
+      "wordReading": "あやしい",
+      "gloss": "strange or mysterious (uncommon spelling)",
+      "source": "https://www.aozora.gr.jp/cards/000038/card336.html",
+      "referenceOnly": true
+    }
+  ],
+  "n1-k-513": [
+    {
+      "type": "kun",
+      "reading": "いく",
+      "word": "嫁く",
+      "wordReading": "いく",
+      "gloss": "to marry into another household (historical)",
+      "source": "https://www.aozora.gr.jp/cards/001155/card43598.html",
+      "referenceOnly": true
+    },
+    {
+      "type": "kun",
+      "reading": "ゆく",
+      "word": "嫁く",
+      "wordReading": "ゆく",
+      "gloss": "to marry into another household (historical)",
+      "source": "https://www.aozora.gr.jp/cards/000050/card3652.html",
+      "referenceOnly": true
+    }
+  ],
+  "n1-k-503": [
+    {
+      "type": "kun",
+      "reading": "むすめ",
+      "word": "嬢",
+      "wordReading": "むすめ",
+      "gloss": "a daughter or young woman (uncommon reading)",
+      "source": "https://www.aozora.gr.jp/cards/000050/card1087.html",
+      "referenceOnly": true
+    }
+  ],
+  "n1-k-1173": [
+    {
+      "type": "kun",
+      "reading": "ゆるす",
+      "word": "宥す",
+      "wordReading": "ゆるす",
+      "gloss": "to pardon or forgive (uncommon spelling)",
+      "source": "https://www.aozora.gr.jp/cards/000076/card58398.html",
+      "referenceOnly": true
+    }
+  ],
+  "n1-k-711": [
+    {
+      "type": "kun",
+      "reading": "ゆるやか",
+      "word": "寛やか",
+      "wordReading": "ゆるやか",
+      "gloss": "gentle or relaxed (uncommon spelling)",
+      "source": "https://www.aozora.gr.jp/cards/000051/card1439.html",
+      "referenceOnly": true
+    }
+  ],
+  "n1-k-68": [
+    {
+      "type": "kun",
+      "reading": "つぶさに",
+      "word": "審に",
+      "wordReading": "つぶさに",
+      "gloss": "closely or in detail (uncommon spelling)",
+      "source": "https://www.aozora.gr.jp/cards/000051/card60584.html",
+      "referenceOnly": true
+    }
+  ],
+  "n1-k-113": [
+    {
+      "type": "kun",
+      "reading": "さかん",
+      "word": "少属",
+      "wordReading": "しょうさかん",
+      "gloss": "a junior government clerk (historical)",
+      "source": "https://www.aozora.gr.jp/cards/000129/card2058.html",
+      "referenceOnly": true
+    }
+  ],
+  "n1-k-850": [
+    {
+      "type": "kun",
+      "reading": "はざま",
+      "word": "峡",
+      "wordReading": "はざま",
+      "gloss": "a narrow ravine (uncommon reading)",
+      "source": "https://www.aozora.gr.jp/cards/000023/card199.html",
+      "referenceOnly": true
+    }
+  ],
+  "n1-k-631": [
+    {
+      "type": "kun",
+      "reading": "ね",
+      "word": "高峰",
+      "wordReading": "たかね",
+      "gloss": "a high peak (uncommon reading)",
+      "source": "https://www.aozora.gr.jp/cards/000038/card42207.html",
+      "referenceOnly": true
+    }
+  ],
+  "n1-k-260": [
+    {
+      "type": "kun",
+      "reading": "とばり",
+      "word": "幕",
+      "wordReading": "とばり",
+      "gloss": "a curtain or drape (literary reading)",
+      "source": "https://www.aozora.gr.jp/cards/000067/card53542.html",
+      "referenceOnly": true
+    }
+  ],
+  "n1-k-530": [
+    {
+      "type": "kun",
+      "reading": "ふかい",
+      "word": "幽い",
+      "wordReading": "ふかい",
+      "gloss": "deep or secluded (uncommon spelling)",
+      "source": "https://www.aozora.gr.jp/cards/000158/card4657.html",
+      "referenceOnly": true
+    }
+  ],
+  "n1-k-1202": [
+    {
+      "type": "kun",
+      "reading": "ほうき",
+      "word": "彗星",
+      "wordReading": "ほうきぼし",
+      "gloss": "a comet (literary reading)",
+      "source": "https://www.aozora.gr.jp/cards/000050/card3655.html",
+      "referenceOnly": true
+    }
+  ],
+  "n1-k-210": [
+    {
+      "type": "kun",
+      "reading": "さしわたし",
+      "word": "径",
+      "wordReading": "さしわたし",
+      "gloss": "the distance across or diameter (literary reading)",
+      "source": "https://www.aozora.gr.jp/cards/000148/card761.html",
+      "referenceOnly": true
+    }
+  ],
+  "n1-k-1192": [
+    {
+      "type": "kun",
+      "reading": "あわれむ",
+      "word": "怜れむ",
+      "wordReading": "あわれむ",
+      "gloss": "to feel pity (uncommon spelling)",
+      "source": "https://www.aozora.gr.jp/cards/000093/card2537.html",
+      "referenceOnly": true
+    }
+  ],
+  "n1-k-1076": [
+    {
+      "type": "kun",
+      "reading": "ゆるす",
+      "word": "恕す",
+      "wordReading": "ゆるす",
+      "gloss": "to forgive (uncommon spelling)",
+      "source": "https://www.aozora.gr.jp/cards/000006/card58810.html",
+      "referenceOnly": true
+    }
+  ],
+  "n1-k-238": [
+    {
+      "type": "kun",
+      "reading": "ひろめる",
+      "word": "拡める",
+      "wordReading": "ひろめる",
+      "gloss": "to spread something (uncommon spelling)",
+      "source": "https://www.aozora.gr.jp/cards/001097/card42923.html",
+      "referenceOnly": true
+    },
+    {
+      "type": "on",
+      "reading": "こう",
+      "word": "拡張",
+      "wordReading": "こうちょう",
+      "gloss": "expansion or extension (historical reading)",
+      "source": "https://www.aozora.gr.jp/cards/000129/card2522.html",
+      "referenceOnly": true
+    }
+  ],
+  "n1-k-427": [
+    {
+      "type": "kun",
+      "reading": "うごく",
+      "word": "揺く",
+      "wordReading": "うごく",
+      "gloss": "to move or shake (uncommon spelling)",
+      "source": "https://www.aozora.gr.jp/cards/000006/card3310.html",
+      "referenceOnly": true
+    }
+  ],
+  "n1-k-428": [
+    {
+      "type": "kun",
+      "reading": "ものいみ",
+      "word": "斎",
+      "wordReading": "ものいみ",
+      "gloss": "ritual abstinence or purification (historical)",
+      "source": "https://www.aozora.gr.jp/cards/000129/card2051.html",
+      "referenceOnly": true
+    }
+  ],
+  "n1-k-799": [
+    {
+      "type": "kun",
+      "reading": "あさ",
+      "word": "旦",
+      "wordReading": "あさ",
+      "gloss": "morning (classical reading)",
+      "source": "https://www.aozora.gr.jp/cards/000051/card60584.html",
+      "referenceOnly": true
+    },
+    {
+      "type": "kun",
+      "reading": "あした",
+      "word": "旦",
+      "wordReading": "あした",
+      "gloss": "dawn or morning (classical)",
+      "source": "https://www.aozora.gr.jp/cards/000019/card4376.html",
+      "referenceOnly": true
+    }
+  ],
+  "n1-k-1041": [
+    {
+      "type": "kun",
+      "reading": "たかい",
+      "word": "昂い",
+      "wordReading": "たかい",
+      "gloss": "high or elevated (uncommon spelling)",
+      "source": "https://www.aozora.gr.jp/cards/000148/card56923.html",
+      "referenceOnly": true
+    }
+  ],
+  "n1-k-798": [
+    {
+      "type": "kun",
+      "reading": "さかん",
+      "word": "昌",
+      "wordReading": "さかん",
+      "gloss": "prosperous or flourishing (classical)",
+      "source": "https://www.aozora.gr.jp/cards/000158/card1507.html",
+      "referenceOnly": true
+    }
+  ],
+  "n1-k-36": [
+    {
+      "type": "kun",
+      "reading": "この",
+      "word": "是時",
+      "wordReading": "このとき",
+      "gloss": "at this time (classical spelling)",
+      "source": "https://www.aozora.gr.jp/cards/000019/card4376.html",
+      "referenceOnly": true
+    }
+  ],
+  "n1-k-1205": [
+    {
+      "type": "kun",
+      "reading": "あさ",
+      "word": "晨方",
+      "wordReading": "あさがた",
+      "gloss": "early morning (uncommon spelling)",
+      "source": "https://www.aozora.gr.jp/cards/001296/card47296.html",
+      "referenceOnly": true
+    },
+    {
+      "type": "kun",
+      "reading": "あした",
+      "word": "晨",
+      "wordReading": "あした",
+      "gloss": "dawn or morning (classical)",
+      "source": "https://www.aozora.gr.jp/cards/000037/card1419.html",
+      "referenceOnly": true
+    }
+  ],
+  "n1-k-901": [
+    {
+      "type": "kun",
+      "reading": "さとる",
+      "word": "暁る",
+      "wordReading": "さとる",
+      "gloss": "to understand or realize (uncommon spelling)",
+      "source": "https://www.aozora.gr.jp/cards/000091/card522.html",
+      "referenceOnly": true
+    }
+  ],
+  "n1-k-69": [
+    {
+      "type": "kun",
+      "reading": "えだ",
+      "word": "条",
+      "wordReading": "えだ",
+      "gloss": "a branch (classical)",
+      "source": "https://www.aozora.gr.jp/cards/000158/card1503.html",
+      "referenceOnly": true
+    }
+  ],
+  "n1-k-1194": [
+    {
+      "type": "kun",
+      "reading": "たかどの",
+      "word": "楼",
+      "wordReading": "たかどの",
+      "gloss": "a tower or tall building (literary reading)",
+      "source": "https://www.aozora.gr.jp/cards/000050/card3312.html",
+      "referenceOnly": true
+    }
+  ],
+  "n1-k-752": [
+    {
+      "type": "kun",
+      "reading": "てすり",
+      "word": "欄",
+      "wordReading": "てすり",
+      "gloss": "a handrail or railing (uncommon reading)",
+      "source": "https://www.aozora.gr.jp/cards/000019/card4376.html",
+      "referenceOnly": true
+    }
+  ],
+  "n1-k-1021": [
+    {
+      "type": "kun",
+      "reading": "よろこび",
+      "word": "欣び",
+      "wordReading": "よろこび",
+      "gloss": "delight or joy (uncommon spelling)",
+      "source": "https://www.aozora.gr.jp/cards/000083/card1101.html",
+      "referenceOnly": true
+    }
+  ],
+  "n1-k-1010": [
+    {
+      "type": "kun",
+      "reading": "つよい",
+      "word": "毅い",
+      "wordReading": "つよい",
+      "gloss": "strong or resolute (uncommon spelling)",
+      "source": "https://www.aozora.gr.jp/cards/001157/card47224.html",
+      "referenceOnly": true
+    }
+  ],
+  "n1-k-701": [
+    {
+      "type": "kun",
+      "reading": "しずむ",
+      "word": "没む",
+      "wordReading": "しずむ",
+      "gloss": "to sink (uncommon spelling)",
+      "source": "https://www.aozora.gr.jp/cards/000093/card526.html",
+      "referenceOnly": true
+    }
+  ],
+  "n1-k-469": [
+    {
+      "type": "kun",
+      "reading": "いろり",
+      "word": "炉端",
+      "wordReading": "いろりばた",
+      "gloss": "the edge of a traditional hearth (uncommon spelling)",
+      "source": "https://www.aozora.gr.jp/cards/000246/card59950.html",
+      "referenceOnly": true
+    }
+  ],
+  "n1-k-279": [
+    {
+      "type": "kun",
+      "reading": "つくる",
+      "word": "為る",
+      "wordReading": "つくる",
+      "gloss": "to make or create (classical)",
+      "source": "https://www.aozora.gr.jp/cards/000051/card1452.html",
+      "referenceOnly": true
+    }
+  ],
+  "n1-k-1055": [
+    {
+      "type": "kun",
+      "reading": "あきらか",
+      "word": "燦らか",
+      "wordReading": "あきらか",
+      "gloss": "bright or clear (uncommon spelling)",
+      "source": "https://www.aozora.gr.jp/cards/000863/card49595.html",
+      "referenceOnly": true
+    },
+    {
+      "type": "kun",
+      "reading": "さんたる",
+      "word": "燦たる",
+      "wordReading": "さんたる",
+      "gloss": "brilliant or radiant (literary)",
+      "source": "https://www.aozora.gr.jp/cards/000050/card4635.html",
+      "referenceOnly": true
+    }
+  ],
+  "n1-k-1216": [
+    {
+      "type": "kun",
+      "reading": "かがやく",
+      "word": "燿く",
+      "wordReading": "かがやく",
+      "gloss": "to shine (uncommon spelling)",
+      "source": "https://www.aozora.gr.jp/cards/000296/card1864.html",
+      "referenceOnly": true
+    }
+  ],
+  "n1-k-1060": [
+    {
+      "type": "kun",
+      "reading": "その",
+      "word": "爾時",
+      "wordReading": "そのとき",
+      "gloss": "at that time (classical spelling)",
+      "source": "https://www.aozora.gr.jp/cards/000019/card4376.html",
+      "referenceOnly": true
+    }
+  ],
+  "n1-k-387": [
+    {
+      "type": "kun",
+      "reading": "いけにえ",
+      "word": "犠",
+      "wordReading": "いけにえ",
+      "gloss": "a sacrifice or offering (uncommon reading)",
+      "source": "https://www.aozora.gr.jp/cards/000050/card3312.html",
+      "referenceOnly": true
+    }
+  ],
+  "n1-k-295": [
+    {
+      "type": "kun",
+      "reading": "たてまつる",
+      "word": "献る",
+      "wordReading": "たてまつる",
+      "gloss": "to present or offer respectfully (classical)",
+      "source": "https://www.aozora.gr.jp/cards/000093/card1916.html",
+      "referenceOnly": true
+    }
+  ],
+  "n1-k-667": [
+    {
+      "type": "kun",
+      "reading": "くろい",
+      "word": "玄い",
+      "wordReading": "くろい",
+      "gloss": "black or dark (uncommon spelling)",
+      "source": "https://www.aozora.gr.jp/cards/000134/card46182.html",
+      "referenceOnly": true
+    }
+  ],
+  "n1-k-905": [
+    {
+      "type": "kun",
+      "reading": "しるし",
+      "word": "瑞",
+      "wordReading": "しるし",
+      "gloss": "an auspicious sign (classical)",
+      "source": "https://www.aozora.gr.jp/cards/001518/card51731.html",
+      "referenceOnly": true
+    }
+  ],
+  "n1-k-768": [
+    {
+      "type": "kun",
+      "reading": "おろか",
+      "word": "痴者",
+      "wordReading": "おろかもの",
+      "gloss": "a foolish person (literary reading)",
+      "source": "https://www.aozora.gr.jp/cards/001346/card50145.html",
+      "referenceOnly": true
+    }
+  ],
+  "n1-k-1218": [
+    {
+      "type": "kun",
+      "reading": "しろい",
+      "word": "皓い",
+      "wordReading": "しろい",
+      "gloss": "bright white (uncommon spelling)",
+      "source": "https://www.aozora.gr.jp/cards/000094/card882.html",
+      "referenceOnly": true
+    }
+  ],
+  "n1-k-569": [
+    {
+      "type": "kun",
+      "reading": "あきらか",
+      "word": "瞭",
+      "wordReading": "あきらか",
+      "gloss": "clear or plain (uncommon reading)",
+      "source": "https://www.aozora.gr.jp/cards/000961/card4820.html",
+      "referenceOnly": true
+    }
+  ],
+  "n1-k-43": [
+    {
+      "type": "kun",
+      "reading": "ゆずる",
+      "word": "禅る",
+      "wordReading": "ゆずる",
+      "gloss": "to abdicate or hand over the throne (classical)",
+      "source": "https://www.aozora.gr.jp/cards/001562/card52418.html",
+      "referenceOnly": true
+    }
+  ],
+  "n1-k-231": [
+    {
+      "type": "kun",
+      "reading": "かくす",
+      "word": "秘す",
+      "wordReading": "かくす",
+      "gloss": "to keep secret or conceal (uncommon reading)",
+      "source": "https://www.aozora.gr.jp/cards/000050/card1087.html",
+      "referenceOnly": true
+    }
+  ],
+  "n1-k-1186": [
+    {
+      "type": "kun",
+      "reading": "かど",
+      "word": "稜",
+      "wordReading": "かど",
+      "gloss": "an edge or corner (uncommon reading)",
+      "source": "https://www.aozora.gr.jp/cards/000023/card1703.html",
+      "referenceOnly": true
+    }
+  ],
+  "n1-k-715": [
+    {
+      "type": "kun",
+      "reading": "わら",
+      "word": "稿",
+      "wordReading": "わら",
+      "gloss": "straw (classical reading)",
+      "source": "https://www.aozora.gr.jp/cards/001930/card58400.html",
+      "referenceOnly": true
+    }
+  ],
+  "n1-k-876": [
+    {
+      "type": "kun",
+      "reading": "ぬすむ",
+      "word": "窃む",
+      "wordReading": "ぬすむ",
+      "gloss": "to steal (uncommon spelling)",
+      "source": "https://www.aozora.gr.jp/cards/000006/card1869.html",
+      "referenceOnly": true
+    }
+  ],
+  "n1-k-1064": [
+    {
+      "type": "kun",
+      "reading": "うすぎぬ",
+      "word": "紗",
+      "wordReading": "うすぎぬ",
+      "gloss": "thin silk gauze (literary reading)",
+      "source": "https://www.aozora.gr.jp/cards/000019/card4376.html",
+      "referenceOnly": true
+    }
+  ],
+  "n1-k-1033": [
+    {
+      "type": "kun",
+      "reading": "いと",
+      "word": "絃",
+      "wordReading": "いと",
+      "gloss": "a string of a musical instrument (uncommon reading)",
+      "source": "https://www.aozora.gr.jp/cards/000011/card899.html",
+      "referenceOnly": true
+    }
+  ],
+  "n1-k-1221": [
+    {
+      "type": "kun",
+      "reading": "いと",
+      "word": "綸",
+      "wordReading": "いと",
+      "gloss": "a silk thread or fishing line (literary reading)",
+      "source": "https://www.aozora.gr.jp/cards/000023/card50115.html",
+      "referenceOnly": true
+    }
+  ],
+  "n1-k-1179": [
+    {
+      "type": "kun",
+      "reading": "ひかり",
+      "word": "耀",
+      "wordReading": "ひかり",
+      "gloss": "radiance or light (uncommon reading)",
+      "source": "https://www.aozora.gr.jp/cards/000311/card15958.html",
+      "referenceOnly": true
+    }
+  ],
+  "n1-k-1171": [
+    {
+      "type": "kun",
+      "reading": "か",
+      "word": "非耶",
+      "wordReading": "ひか",
+      "gloss": "is it not so? (classical question)",
+      "source": "https://www.aozora.gr.jp/cards/000051/card4331.html",
+      "referenceOnly": true
+    }
+  ],
+  "n1-k-270": [
+    {
+      "type": "kun",
+      "reading": "やどる",
+      "word": "舎る",
+      "wordReading": "やどる",
+      "gloss": "to lodge or stay overnight (classical)",
+      "source": "https://www.aozora.gr.jp/cards/000129/card2058.html",
+      "referenceOnly": true
+    }
+  ],
+  "n1-k-744": [
+    {
+      "type": "kun",
+      "reading": "おごそか",
+      "word": "荘か",
+      "wordReading": "おごそか",
+      "gloss": "solemn or dignified (uncommon spelling)",
+      "source": "https://www.aozora.gr.jp/cards/000134/card46181.html",
+      "referenceOnly": true
+    }
+  ],
+  "n1-k-1049": [
+    {
+      "type": "on",
+      "reading": "しゃ",
+      "word": "裟婆",
+      "wordReading": "しゃば",
+      "gloss": "the earthly world (historical variant spelling)",
+      "source": "https://www.aozora.gr.jp/cards/000290/card45670.html",
+      "referenceOnly": true
+    }
+  ],
+  "n1-k-1225": [
+    {
+      "type": "kun",
+      "reading": "はかる",
+      "word": "詢る",
+      "wordReading": "はかる",
+      "gloss": "to consult or ask for advice (uncommon spelling)",
+      "source": "https://www.aozora.gr.jp/cards/000634/card49693.html",
+      "referenceOnly": true
+    }
+  ],
+  "n1-k-1176": [
+    {
+      "type": "kun",
+      "reading": "むら",
+      "word": "邑",
+      "wordReading": "むら",
+      "gloss": "a village (uncommon reading)",
+      "source": "https://www.aozora.gr.jp/cards/000035/card279.html",
+      "referenceOnly": true
+    }
+  ],
+  "n1-k-806": [
+    {
+      "type": "kun",
+      "reading": "なに",
+      "word": "那物",
+      "wordReading": "なにもの",
+      "gloss": "what thing? (classical spelling)",
+      "source": "https://www.aozora.gr.jp/cards/000148/card776.html",
+      "referenceOnly": true
+    }
+  ],
+  "n1-k-149": [
+    {
+      "type": "kun",
+      "reading": "おとこ",
+      "word": "郎",
+      "wordReading": "おとこ",
+      "gloss": "a man (classical reading)",
+      "source": "https://www.aozora.gr.jp/cards/001750/card55858.html",
+      "referenceOnly": true
+    }
+  ],
+  "n1-k-1050": [
+    {
+      "type": "kun",
+      "reading": "とる",
+      "word": "采る",
+      "wordReading": "とる",
+      "gloss": "to take or choose (uncommon spelling)",
+      "source": "https://www.aozora.gr.jp/cards/000019/card4376.html",
+      "referenceOnly": true
+    }
+  ],
+  "n1-k-315": [
+    {
+      "type": "kun",
+      "reading": "あらそう",
+      "word": "闘う",
+      "wordReading": "あらそう",
+      "gloss": "to contend or fight (uncommon reading)",
+      "source": "https://www.aozora.gr.jp/cards/001562/card33224.html",
+      "referenceOnly": true
+    }
+  ],
+  "n1-k-1229": [
+    {
+      "type": "kun",
+      "reading": "たたえる",
+      "word": "頌える",
+      "wordReading": "たたえる",
+      "gloss": "to praise or celebrate (uncommon spelling)",
+      "source": "https://www.aozora.gr.jp/cards/000042/card60974.html",
+      "referenceOnly": true
+    }
+  ],
+  "n1-k-1142": [
+    {
+      "type": "kun",
+      "reading": "わかつ",
+      "word": "頒つ",
+      "wordReading": "わかつ",
+      "gloss": "to divide or distribute (uncommon spelling)",
+      "source": "https://www.aozora.gr.jp/cards/000035/card289.html",
+      "referenceOnly": true
+    }
+  ],
+  "n1-k-708": [
+    {
+      "type": "on",
+      "reading": "そう",
+      "word": "颯然",
+      "wordReading": "そうぜん",
+      "gloss": "swiftly or with the sound of wind (literary)",
+      "source": "https://www.aozora.gr.jp/cards/000051/card59829.html",
+      "referenceOnly": true
+    }
+  ],
+  "n1-k-719": [
+    {
+      "type": "kun",
+      "reading": "のぼる",
+      "word": "騰る",
+      "wordReading": "のぼる",
+      "gloss": "to rise or soar (uncommon spelling)",
+      "source": "https://www.aozora.gr.jp/cards/000050/card43467.html",
+      "referenceOnly": true
+    }
+  ],
+  "n1-k-997": [
+    {
+      "type": "kun",
+      "reading": "かしら",
+      "word": "魁",
+      "wordReading": "かしら",
+      "gloss": "a leader or chief (uncommon reading)",
+      "source": "https://www.aozora.gr.jp/cards/001369/card51204.html",
+      "referenceOnly": true
+    }
+  ],
+  "n1-k-519": [
+    {
+      "type": "kun",
+      "reading": "あつめる",
+      "word": "鳩める",
+      "wordReading": "あつめる",
+      "gloss": "to collect or gather (uncommon spelling)",
+      "source": "https://www.aozora.gr.jp/cards/001670/card54668.html",
+      "referenceOnly": true
+    }
+  ],
+  "n1-k-890": [
+    {
+      "type": "kun",
+      "reading": "たのむ",
+      "word": "嘱む",
+      "wordReading": "たのむ",
+      "gloss": "to ask or entrust (uncommon spelling)",
+      "source": "https://www.aozora.gr.jp/cards/000023/card199.html",
+      "referenceOnly": true
+    }
+  ],
+  "n1-k-728": [
+    {
+      "type": "kun",
+      "reading": "いたむ",
+      "word": "惨む",
+      "wordReading": "いたむ",
+      "gloss": "to grieve or feel distress (uncommon spelling)",
+      "source": "https://www.aozora.gr.jp/cards/000956/card46645.html",
+      "referenceOnly": true
+    }
+  ],
+  "n2-k-260": [
+    {
+      "type": "kun",
+      "reading": "おろがむ",
+      "word": "拝む",
+      "wordReading": "おろがむ",
+      "gloss": "to bow down in worship (classical reading)",
+      "source": "https://www.aozora.gr.jp/cards/001562/card52430.html",
+      "referenceOnly": true
+    }
+  ],
+  "n1-k-1087": [
+    {
+      "type": "kun",
+      "reading": "すすむ",
+      "word": "晋む",
+      "wordReading": "すすむ",
+      "gloss": "to move forward (uncommon spelling)",
+      "source": "https://www.aozora.gr.jp/cards/001369/card51204.html",
+      "referenceOnly": true
+    }
+  ],
+  "n1-k-1128": [
+    {
+      "type": "kun",
+      "reading": "ふさぐ",
+      "word": "杜ぐ",
+      "wordReading": "ふさぐ",
+      "gloss": "to shut or block (uncommon spelling)",
+      "source": "https://www.aozora.gr.jp/cards/001369/card51204.html",
+      "referenceOnly": true
+    }
+  ],
+  "n1-k-1213": [
+    {
+      "type": "kun",
+      "reading": "くちそそぐ",
+      "word": "漱ぐ",
+      "wordReading": "くちそそぐ",
+      "gloss": "to rinse one's mouth (literary reading)",
+      "source": "https://www.aozora.gr.jp/cards/000091/card522.html",
+      "referenceOnly": true
+    }
+  ],
+  "n1-k-967": [
+    {
+      "type": "kun",
+      "reading": "すすむ",
+      "word": "漸む",
+      "wordReading": "すすむ",
+      "gloss": "to advance gradually (uncommon spelling)",
+      "source": "https://www.aozora.gr.jp/cards/001879/card58111.html",
+      "referenceOnly": true
+    }
+  ],
+  "n1-k-1048": [
+    {
+      "type": "kun",
+      "reading": "みがく",
+      "word": "瑳く",
+      "wordReading": "みがく",
+      "gloss": "to polish (uncommon spelling)",
+      "source": "https://www.aozora.gr.jp/cards/000093/card2536.html",
+      "referenceOnly": true
+    }
+  ],
+  "n2-k-344": [
+    {
+      "type": "kun",
+      "reading": "かさなる",
+      "word": "畳なる",
+      "wordReading": "かさなる",
+      "gloss": "to overlap or pile up (uncommon spelling)",
+      "source": "https://www.aozora.gr.jp/cards/000129/card45225.html",
+      "referenceOnly": true
+    }
+  ],
+  "n1-k-1175": [
+    {
+      "type": "kun",
+      "reading": "たすける",
+      "word": "祐ける",
+      "wordReading": "たすける",
+      "gloss": "to help or aid (uncommon spelling)",
+      "source": "https://www.aozora.gr.jp/cards/000051/card2709.html",
+      "referenceOnly": true
+    }
+  ],
+  "n1-k-342": [
+    {
+      "type": "kun",
+      "reading": "あげる",
+      "word": "称げる",
+      "wordReading": "あげる",
+      "gloss": "to raise or put forward (uncommon spelling)",
+      "source": "https://www.aozora.gr.jp/cards/000989/card353.html",
+      "referenceOnly": true
+    }
+  ],
+  "n1-k-1071": [
+    {
+      "type": "kun",
+      "reading": "おわる",
+      "word": "竣る",
+      "wordReading": "おわる",
+      "gloss": "to be completed (uncommon spelling)",
+      "source": "https://www.aozora.gr.jp/cards/000129/card2058.html",
+      "referenceOnly": true
+    }
+  ],
+  "n2-k-244": [
+    {
+      "type": "kun",
+      "reading": "えらぶ",
+      "word": "簡ぶ",
+      "wordReading": "えらぶ",
+      "gloss": "to choose or select (uncommon spelling)",
+      "source": "https://www.aozora.gr.jp/cards/000129/card2084.html",
+      "referenceOnly": true
+    }
+  ],
+  "n1-k-1102": [
+    {
+      "type": "kun",
+      "reading": "すべる",
+      "word": "綜べる",
+      "wordReading": "すべる",
+      "gloss": "to bring together or unify (uncommon spelling)",
+      "source": "https://www.aozora.gr.jp/cards/000119/card1737.html",
+      "referenceOnly": true
+    }
+  ],
+  "n1-k-1222": [
+    {
+      "type": "kun",
+      "reading": "おさめる",
+      "word": "脩める",
+      "wordReading": "おさめる",
+      "gloss": "to study and master (uncommon spelling)",
+      "source": "https://www.aozora.gr.jp/cards/000296/card47293.html",
+      "referenceOnly": true
+    }
+  ],
+  "n1-k-396": [
+    {
+      "type": "kun",
+      "reading": "とうす",
+      "word": "透す",
+      "wordReading": "とうす",
+      "gloss": "to let through or see through (uncommon spelling)",
+      "source": "https://www.aozora.gr.jp/cards/000077/card449.html",
+      "referenceOnly": true
+    }
+  ],
+  "n1-k-662": [
+    {
+      "type": "kun",
+      "reading": "すてる",
+      "word": "釈てる",
+      "wordReading": "すてる",
+      "gloss": "to abandon or cast aside (uncommon spelling)",
+      "source": "https://www.aozora.gr.jp/cards/000119/card1738.html",
+      "referenceOnly": true
+    },
+    {
+      "type": "kun",
+      "reading": "ゆるす",
+      "word": "釈す",
+      "wordReading": "ゆるす",
+      "gloss": "to release or pardon (uncommon spelling)",
+      "source": "https://www.aozora.gr.jp/cards/000051/card1452.html",
+      "referenceOnly": true
+    }
+  ],
+  "n1-k-252": [
+    {
+      "type": "kun",
+      "reading": "したがう",
+      "word": "隷う",
+      "wordReading": "したがう",
+      "gloss": "to serve or be subordinate to (uncommon spelling)",
+      "source": "https://www.aozora.gr.jp/cards/000093/card2537.html",
+      "referenceOnly": true
+    }
+  ],
+  "n1-k-695": [
+    {
+      "type": "kun",
+      "reading": "もちいる",
+      "word": "須いる",
+      "wordReading": "もちいる",
+      "gloss": "to use or employ (uncommon spelling)",
+      "source": "https://www.aozora.gr.jp/cards/000129/card2079.html",
+      "referenceOnly": true
+    }
+  ],
+  "n1-k-1054": [
+    {
+      "type": "on",
+      "reading": "こう",
+      "word": "九皐",
+      "wordReading": "きゅうこう",
+      "gloss": "a deep marsh (classical)",
+      "source": "https://www.kanjipedia.jp/kotoba/0001361800",
+      "referenceOnly": true
+    },
+    {
+      "type": "kun",
+      "reading": "さつき",
+      "word": "皐月",
+      "wordReading": "さつき",
+      "gloss": "the fifth month of the traditional lunar calendar, or the Satsuki azalea",
+      "source": "https://www.kanjipedia.jp/kotoba/0002263900"
+    }
+  ],
+  "n1-k-1072": [
+    {
+      "type": "on",
+      "reading": "しゅん",
+      "word": "尭風舜雨",
+      "wordReading": "ぎょうふうしゅんう",
+      "gloss": "an era of peace under benevolent rule (classical idiom)",
+      "source": "https://www.kanjipedia.jp/kotoba/0001562500",
+      "referenceOnly": true
+    }
+  ],
+  "n1-k-1146": [
+    {
+      "type": "on",
+      "reading": "ひゅう",
+      "word": "彪蔚",
+      "wordReading": "ひゅううつ",
+      "gloss": "brightly or intricately patterned (literary)",
+      "source": "https://www.kanjipedia.jp/kanji/0005927000",
+      "referenceOnly": true
+    },
+    {
+      "type": "on",
+      "reading": "ひょう",
+      "word": "彪",
+      "wordReading": "ひょう",
+      "gloss": "a tiger's markings (literary reading)",
+      "source": "https://www.aozora.gr.jp/cards/000093/card526.html",
+      "referenceOnly": true
+    }
+  ],
+  "n1-k-1201": [
+    {
+      "type": "on",
+      "reading": "りょう",
+      "word": "崚層",
+      "wordReading": "りょうそう",
+      "gloss": "towering and rugged, as mountains (literary)",
+      "source": "https://www.kanjipedia.jp/kanji/0007163000",
+      "referenceOnly": true
+    }
+  ],
+  "n1-k-1206": [
+    {
+      "type": "on",
+      "reading": "せい",
+      "word": "李晟",
+      "wordReading": "りせい",
+      "gloss": "Li Sheng, a Tang dynasty general",
+      "source": "https://www.library.metro.tokyo.lg.jp/collection/features/catalog/special_acquisition/index/eda/index.html",
+      "referenceOnly": true
+    }
+  ],
+  "n1-k-1227": [
+    {
+      "type": "on",
+      "reading": "きゅう",
+      "word": "赳赳",
+      "wordReading": "きゅうきゅう",
+      "gloss": "bold and valiant (classical)",
+      "source": "https://kotobank.jp/word/%E8%B5%B3%E8%B5%B3-2028748",
+      "referenceOnly": true
+    }
+  ],
+  "n2-k-190": [
+    {
+      "type": "on",
+      "reading": "しょう",
+      "word": "引接",
+      "wordReading": "いんじょう",
+      "gloss": "Amida Buddha guiding a person to the Pure Land (Buddhism)",
+      "source": "https://jodoshuzensho.jp/daijiten/index.php/%E5%BC%95%E6%8E%A5",
+      "referenceOnly": true
+    }
+  ],
+  "n2-k-105": [
+    {
+      "type": "on",
+      "reading": "ばい",
+      "word": "枚",
+      "wordReading": "ばい",
+      "gloss": "a historical mouthpiece used to prevent speaking",
+      "source": "https://kotobank.jp/word/%E6%9E%9A-598357",
+      "referenceOnly": true
+    }
+  ],
+  "n2-k-112": [
+    {
+      "type": "on",
+      "reading": "れっき",
+      "word": "歴とした",
+      "wordReading": "れっきとした",
+      "gloss": "unmistakable, well-established, or respectable",
+      "source": "https://kotobank.jp/word/%E6%AD%B4%E3%81%A8%E3%81%97%E3%81%9F-3139481",
+      "referenceOnly": true
+    }
+  ],
+  "n1-k-773": [
+    {
+      "type": "on",
+      "reading": "せん",
+      "word": "茜草",
+      "wordReading": "せんそう",
+      "gloss": "madder root as an herbal material",
+      "source": "https://ethmed.toyama-wakan.net/Search/View/28958",
+      "referenceOnly": true
+    }
+  ],
+  "n1-k-981": [
+    {
+      "type": "kun",
+      "reading": "まことに",
+      "word": "允に",
+      "wordReading": "まことに",
+      "gloss": "truly or indeed (classical spelling)",
+      "source": "https://www.aozora.gr.jp/cards/001099/card46996.html",
+      "referenceOnly": true
+    }
+  ],
+  "n1-k-583": [
+    {
+      "type": "kun",
+      "reading": "つく",
+      "word": "尽く",
+      "wordReading": "つく",
+      "gloss": "to run out or be exhausted (classical form)",
+      "source": "https://www.aozora.gr.jp/cards/000005/card53194.html",
+      "referenceOnly": true
+    }
+  ],
+  "n1-k-1137": [
+    {
+      "type": "on",
+      "reading": "なん",
+      "word": "楠公",
+      "wordReading": "なんこう",
+      "gloss": "Lord Kusunoki (historical title)",
+      "source": "https://www.aozora.gr.jp/cards/000038/card1055.html",
+      "referenceOnly": true
+    }
+  ],
+  "n1-k-354": [
+    {
+      "type": "on",
+      "reading": "しゅう",
+      "word": "渋面",
+      "wordReading": "しゅうめん",
+      "gloss": "a frown or sour expression (uncommon reading)",
+      "source": "https://www.aozora.gr.jp/cards/000148/card773.html",
+      "referenceOnly": true
+    }
+  ],
+  "n1-k-1195": [
+    {
+      "type": "kun",
+      "reading": "ふち",
+      "word": "禄",
+      "wordReading": "ふち",
+      "gloss": "a stipend or allowance (historical reading)",
+      "source": "https://www.aozora.gr.jp/cards/000525/card3507.html",
+      "referenceOnly": true
+    }
+  ],
+  "n1-k-1141": [
+    {
+      "type": "kun",
+      "reading": "はじめる",
+      "word": "肇める",
+      "wordReading": "はじめる",
+      "gloss": "to begin (uncommon spelling)",
+      "source": "https://www.aozora.gr.jp/cards/001870/card57496.html",
+      "referenceOnly": true
+    },
+    {
+      "type": "on",
+      "reading": "じょう",
+      "word": "僧肇",
+      "wordReading": "そうじょう",
+      "gloss": "Sengzhao, a Chinese Buddhist monk and philosopher",
+      "source": "https://www.aozora.gr.jp/cards/000269/card1543.html",
+      "referenceOnly": true
+    }
+  ],
+  "n1-k-1026": [
+    {
+      "type": "kun",
+      "reading": "おもんぱかる",
+      "word": "虞る",
+      "wordReading": "おもんぱかる",
+      "gloss": "to consider or give careful thought to (classical)",
+      "source": "https://www.aozora.gr.jp/cards/001331/card48284.html",
+      "referenceOnly": true
     }
   ]
 }

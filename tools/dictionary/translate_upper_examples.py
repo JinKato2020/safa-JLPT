@@ -72,7 +72,7 @@ def main():
     for target, group in grammar.items():
         master = masters[target]
         targets[f"{target}:0"] = group, "baseTr", master["exampleJa"], master["exampleEn"]
-        for index, ex in enumerate(group["extra"], 1):
+        for index, ex in enumerate(group.get("extra", ()), 1):
             targets[f"{target}:{index}"] = ex, "tr", ex["ja"], ex["en"]
     needed = {language: {target: {"ja": plain(ja), "en": en}
                          for target, (record, field, ja, en) in targets.items() if not record.get(field, {}).get(language)}

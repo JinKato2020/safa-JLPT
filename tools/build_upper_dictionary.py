@@ -5,6 +5,7 @@ from collections import Counter
 import json
 from pathlib import Path
 import re
+import unicodedata
 
 
 ROOT = Path(__file__).resolve().parents[1]
@@ -43,11 +44,15 @@ def kana(text):
                    for c in text.strip() if c not in ".-")
 
 
-def on_in_word(char, reading, word, word_reading):
+def on_in_word(char, reading, word, word_reading, *, attested_voicing=False):
     variants = [reading]
     # 湿気（しっき）のように音読みの末尾が促音に変わる例も受け入れる。
     if len(reading) > 1 and reading[-1] in "きくちつ":
         variants.append(reading[:-1] + "っ")
+    if attested_voicing and reading and char in word[1:]:
+        voiced = unicodedata.normalize("NFC", reading[0] + "\u3099")
+        if len(voiced) == 1:
+            variants.append(voiced + reading[1:])
     if word == char:
         return word_reading in variants
     if word.startswith(char) and any(word_reading.startswith(variant) for variant in variants):
@@ -58,9 +63,11 @@ def on_in_word(char, reading, word, word_reading):
     return char in word[1:-1] and any(variant in word_reading[1:-1] for variant in variants)
 
 
-def kanji_examples(rows, vocab):
+def kanji_examples(rows, vocab, *, use_jmdict=True):
     source = read(DATA / "dict" / "kanjiExamplesMulti.json")
     manual = read(EDITORIAL / "upper_kanji_examples.json")
+    jmdict_path = EDITORIAL / "upper_kanji_jmdict_examples.json"
+    jmdict = read(jmdict_path) if use_jmdict and jmdict_path.is_file() else {}
     vocabulary = {}
     for word in vocab:
         vocabulary.setdefault((word["word"], kana(word["reading"])), word)
@@ -72,6 +79,7 @@ def kanji_examples(rows, vocab):
         target, char = row["id"], row["char"]
         level = row["level"]
         overrides = {}
+        dictionary_matches = {(ex["type"], kana(ex["reading"])): ex for ex in jmdict.get(target, [])}
         for example in manual.get(target, []):
             key = (example["type"], kana(example["reading"]))
             if key in overrides:
@@ -97,7 +105,8 @@ def kanji_examples(rows, vocab):
                 example = overrides.pop(key, None)
                 if example:
                     if not (char in example["word"] and
-                            (on_in_word(char, rd, example["word"], kana(example["wordReading"])) if kind == "on"
+                            (on_in_word(char, rd, example["word"], kana(example["wordReading"]),
+                                        attested_voicing=bool(example.get("source"))) if kind == "on"
                              else rd in kana(example["wordReading"])) and example.get("gloss")):
                         raise ValueError(f"校閲用の漢字例語の読みを確認してください {target} {key}")
                 else:
@@ -105,6 +114,8 @@ def kanji_examples(rows, vocab):
                                     if kana(candidate["reading"]) == rd and acceptable(candidate)), None)
                     if not example and kind == "kun" and vocab_example:
                         example = {"word": spell, "wordReading": rd, "gloss": vocab_example["meaning"]}
+                    if not example:
+                        example = dictionary_matches.get(key)
                 exemplars[key] = example
                 if example:
                     matched = vocabulary.get((example["word"], kana(example["wordReading"])))
@@ -112,6 +123,7 @@ def kanji_examples(rows, vocab):
                     result.setdefault(target, {}).setdefault(kind, {})[rd] = {
                         "word": example["word"], "reading": example["wordReading"],
                         "gloss": example.get("gloss", matched["meaning"] if matched else ""),
+                        **({"referenceOnly": True} if example.get("referenceOnly") else {}),
                     }
         if overrides:
             raise ValueError(f"漢字正本に無い読みの例語があります {target} {sorted(overrides)}")
@@ -120,20 +132,58 @@ def kanji_examples(rows, vocab):
     return result
 
 
+def study_kanji(rows, examples):
+    """出典付きの表外用例は校閲データに残し、学習カードは普段使う読みを優先する。"""
+    published_rows, published_examples = [], {}
+    for row in rows:
+        target = row["id"]
+        pairs = [(kind, rd, ex) for kind in ("on", "kun")
+                 for rd, ex in examples.get(target, {}).get(kind, {}).items()]
+        study_pairs = [(kind, rd, ex) for kind, rd, ex in pairs if not ex.get("referenceOnly")]
+        # 特殊な字にも、空欄を避けるため辞書で確認された代表の一例を残す。
+        for kind, rd, ex in study_pairs or pairs[:1]:
+            published_examples.setdefault(target, {}).setdefault(kind, {})[rd] = {
+                k: ex[k] for k in ("word", "reading", "gloss")
+            }
+        published_rows.append({
+            **row, **{kind: "、".join(dict.fromkeys(raw.strip() for raw in re.split("[、,]", row[kind])
+                                                   if kana(raw) in published_examples.get(target, {}).get(kind, {})))
+                      for kind in ("on", "kun")},
+        })
+    for level in ("N2", "N1"):
+        displayed_readings = sum(len(ex) for row in published_rows if row["level"] == level
+                                 for ex in published_examples.get(row["id"], {}).values())
+        print(f"{level} 学習カードに載せる読み {displayed_readings}件")
+    return published_rows, published_examples
+
+
 def grammar_examples(rows):
     source = read(EDITORIAL / "upper_grammar_examples.json")
     by_id = {row["id"]: row for row in rows}
     for target, group in source.items():
         base = by_id.get(target)
-        extras = group["extra"]
-        if not base or len(extras) != 2:
+        if not base or ("baseJa" in group) != ("baseEn" in group):
+            raise ValueError(f"辞書の文法正本と基本例文の対訳を確認してください {target}")
+        if "baseJa" in group:
+            base.update(exampleJa=group["baseJa"], exampleEn=group["baseEn"])
+    sentence_owner = {plain(row["exampleJa"]).strip(): row["id"] for row in rows}
+    for target, group in source.items():
+        base = by_id.get(target)
+        extras = group.get("extra", [])
+        if not base or len(extras) not in (0, 2):
             raise ValueError(f"文法正本と基本1文＋追加2文を確認してください {target}")
         entries = [{"ja": base["exampleJa"], "en": base["exampleEn"],
                     "target": group["baseTarget"], "pattern": group["basePattern"]}, *extras]
-        if (len({plain(ex["ja"]) for ex in entries}) != 3 or len({ex["pattern"] for ex in entries}) != 3
+        if (len({plain(ex["ja"]) for ex in entries}) != len(entries)
+                or len({ex["pattern"] for ex in entries}) != len(entries)
                 or any(not all(ex[k].strip() for k in ("ja", "en", "target", "pattern"))
                        or ex["target"] not in plain(ex["ja"]) for ex in entries)):
             raise ValueError(f"異なるパターンの3例文と対象表現を確認してください {target}")
+        for example in extras:
+            sentence = plain(example["ja"]).strip()
+            if sentence in sentence_owner:
+                raise ValueError(f"文法例文が別の例文と重複しています {target} / {sentence_owner[sentence]}")
+            sentence_owner[sentence] = target
     return source
 
 
@@ -182,14 +232,20 @@ def build():
                 or example["target"] not in plain(example["ja"])):
             raise ValueError(f"語彙例文または対象表現を確認してください {target}")
     upper["examples"] = examples
-    upper["kanjiExamples"] = kanji_examples(upper["kanji"], core["vocab"] + upper["vocab"])
+    kanji_with_examples = kanji_examples(upper["kanji"], core["vocab"] + upper["vocab"])
+    upper["kanji"], upper["kanjiExamples"] = study_kanji(upper["kanji"], kanji_with_examples)
     upper["grammarExamples"] = grammar_examples(upper["grammar"])
     upper["supplemental"] = {kind: list(rows.values()) for kind, rows in supplemental.items()}
     for kind in SOURCES:
         print(kind, dict(Counter(row["level"] for row in upper[kind])))
     print(f"N1・N2の問題参照 {count}箇所・{len(unique)}種類を照合。語彙例文 {len(examples)}件。"
           f"既存アプリに未収録の参照項目 {sum(map(len, supplemental.values()))}件")
-    print(f"文法3例文 {len(upper['grammarExamples'])}項目")
+    grammar_complete = {target for target, group in upper["grammarExamples"].items() if group.get("extra")}
+    print(f"文法3例文 {len(grammar_complete)}項目")
+    for level in ("N2", "N1"):
+        for kind, complete in (("vocab", examples), ("grammar", grammar_complete)):
+            referenced = {row["id"] for row in upper[kind] if row["level"] == level and row["id"] in unique}
+            print(f"{level} 出題済みの{SOURCES[kind]}で例文がそろった項目 {len(referenced.intersection(complete))}/{len(referenced)}")
     return upper
 
 

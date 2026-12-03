@@ -24,7 +24,7 @@ test('upper dictionary uses the problem masters and remains separate from practi
   assert.match(UPPER_VOCAB_EXAMPLES['n2-v-465'].ja, /官庁（かんちょう）/);
 });
 
-test('advanced kanji gives one example per paired reading without using another character’s reading', () => {
+test('advanced kanji cards display learning readings with one matching example each', () => {
   const rows = dictionaryKanjiCard('仰')!.readings;
   assert.equal(rows.filter(r => r.type === 'kun' && r.reading === 'おっしゃる').length, 1);
   assert.equal(rows.find(r => r.type === 'on' && r.reading === 'ぎょう')?.examples[0]?.word, '仰天');
@@ -32,8 +32,24 @@ test('advanced kanji gives one example per paired reading without using another 
   assert.ok(!dictionaryKanjiCard('承')!.readings.find(r => r.reading === 'うける')?.examples.some(ex => ex.word === '了承'));
   assert.ok(!dictionaryKanjiCard('滞')!.readings.find(r => r.reading === 'てい')?.examples.some(ex => ex.word === '停滞'));
   assert.equal(dictionaryKanjiCard('併')!.readings.find(r => r.reading === 'へい')?.examples[0]?.word, '併用');
+  assert.deepEqual(dictionaryKanjiCard('県')!.readings.map(r => r.reading), ['けん']);
+  assert.deepEqual(dictionaryKanjiCard('齢')!.readings.map(r => r.reading), ['れい']);
+  assert.equal(DICTIONARY_KANJI.find(item => item.char === '齢')?.kun, '');
+  assert.equal(dictionaryKanjiCard('崚')!.readings[0]?.examples[0]?.word, '崚層');
   for (const item of DICTIONARY_KANJI.filter(k => k.level === 'N1' || k.level === 'N2')) {
-    assert.ok(dictionaryKanjiCard(item.char)!.readings.every(r => r.examples.length <= 1));
+    const {readings} = dictionaryKanjiCard(item.char)!;
+    assert.ok(readings.length > 0, item.char);
+    assert.ok(readings.every(r => r.examples.length === 1), item.char);
+  }
+});
+
+test('every N1 and N2 vocabulary card has a Japanese example and its English translation', () => {
+  for (const item of DICTIONARY_VOCAB) {
+    if (item.level !== 'N1' && item.level !== 'N2') continue;
+    const example = UPPER_VOCAB_EXAMPLES[item.id];
+    assert.ok(example?.ja.trim() && example.en?.trim() && example.target?.trim(), item.id);
+    const sentence = example.ja.replace(/（[ぁ-ゖァ-ヺー・]+）/g, '');
+    assert.ok(sentence.includes(example.target), item.id);
   }
 });
 
@@ -42,6 +58,7 @@ test('upgraded grammar cards give a base example and two additional uses under t
   assert.ok(entry?.type === 'grammar');
   const {baseTarget, extra} = UPPER_GRAMMAR_EXAMPLES[entry.id];
   assert.match(entry.exampleJa, new RegExp(baseTarget));
+  assert.ok(extra);
   assert.deepEqual(extra.map(ex => ex.target), ['いかんによらず', 'いかんを問わず']);
 });
 
