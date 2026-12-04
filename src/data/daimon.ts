@@ -143,18 +143,24 @@ function split(all: string[], mode: 'all' | 'learn' | 'exam'): string[] {
   if (mode === 'all') return all;
   return all.filter((_, i) => (i % EXAM_EVERY === EXAM_EVERY - 1) === (mode === 'exam'));
 }
+function passageMetricIds(level: Level): string[] {
+  return passageGrammarSetsFor(level).flatMap((set) => set.questions
+    .filter((q) => !q.metricExcluded && !METRIC_EXCLUDED_POINTS.has(q.pointId ?? ''))
+    .map((q) => q.id));
+}
 /** ある級・大問の学習ユニットid列。item系=`<itemId>#<daimon>`、bank系=bank id。mode=all/learn(学習)/exam(模試専用)。
  *  context/grammar_form は item系＋バンク併用、usage/order は純バンク、passage_grammar はセット(passageGrammar.json)設問id。 */
 export function daimonUnitIds(level: Level, daimon: Daimon, mode: 'all' | 'learn' | 'exam' = 'all'): string[] {
   if (isUpperLevel(level)) {
     if (mode === 'exam') return [];
-    if (daimon === 'passage_grammar') return passageGrammarSetsFor(level).flatMap((set) => set.questions.map((q) => q.id));
+    // N2・N1も指標対象外の点（照応の空所 n2-g-194 等）は母数から除外。出題はセットで継続。
+    if (daimon === 'passage_grammar') return passageMetricIds(level);
     return UPPER_BY_DAIMON.get(`${level}:${daimon}`) ?? [];
   }
   // 文章の文法=BANKから除外済(Task 5)。母数/リング/カバー率は passageGrammar.json の全設問idを分母にする
   // (PassageGrammarScreen+PassageSetPlayerが quizAnswer(q.id,...) を記録=同じ状態キー空間に乗る)。
   // 文章の文法=設問idを母数に。ただし指標対象外の点(本文非依存の活用ドリル)は分母から除外(出題自体はセットで継続)。
-  if (daimon === 'passage_grammar') return split(passageGrammarSetsFor(level).flatMap((s) => s.questions.filter((q) => !METRIC_EXCLUDED_POINTS.has((q as { pointId?: string }).pointId ?? '')).map((q) => q.id)), mode);
+  if (daimon === 'passage_grammar') return split(passageMetricIds(level), mode);
   const items = eligibleItems(level, daimon).map((it) => `${it.id}#${daimon}`);
   const fmt = DAIMON_FORMAT[daimon];
   const all = fmt === 'bank'

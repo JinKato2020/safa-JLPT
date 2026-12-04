@@ -3,6 +3,18 @@
 // 対応: ふりがな「基（ふり）」保持 ・ 変化系(活用語尾の連続かな) ・ A〜B型(離れた複数部分) ・ 1文字対象。
 export interface Segment { text: string; hit: boolean; }
 
+/** 読解の傍線部は、本文にそのまま存在する文字列だけを下線にする。 */
+export function exactHighlightHits(text: string, targets: readonly string[]): boolean[] {
+  const hits = Array<boolean>(text.length).fill(false);
+  for (const target of targets) {
+    if (!target) continue;
+    for (let start = text.indexOf(target); start >= 0; start = text.indexOf(target, start + target.length)) {
+      hits.fill(true, start, start + target.length);
+    }
+  }
+  return hits;
+}
+
 export function highlightSegments(exampleJa: string, point: string): Segment[] {
   const units: { base: string; disp: string }[] = [];
   const re = /(.)（[^）]*）|([\s\S])/gu; // 「基（ふり）」1組 または 1文字

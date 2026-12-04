@@ -72,6 +72,7 @@ export default function PassageSetPlayer({ set, isLast, onNext, onGraded, mock }
   const revealed = allAnswered && !mock; // 練習=全問回答で採点表示＆ロック / 模試=「次へ」までロックしない(選び直し可)
   // 模試中は正誤・解説・訳を出さない(採点記録はする)。最後に「解答・解説」でまとめて表示。
   const showFeedback = revealed;
+  const pointers = set.kind === 'reading' ? set.questions.flatMap((q) => q.pointer ? [q.pointer] : []) : [];
   const l1 = meaningL1(state.settings); // 母語コード。大問対訳を l1 でピック(無ければ英語)
   const trans = pickTr(l1, PASSAGE_TRANS[set.id]); // 本文ごとの訳(無ければundefined)
   const qtr = (qid: string) => pickTr(l1, Q_TRANS[qid]); // 設問・選択肢の訳(内容理解のみ・設問id→その言語の{q,choices})
@@ -104,7 +105,7 @@ export default function PassageSetPlayer({ set, isLast, onNext, onGraded, mock }
           {p.format ? <Text style={s.fmtTag}>{p.format}</Text> : null}
           {p.title ? <RubyText text={p.title} style={s.passageTitle} rubyStyle={s.rubyS} rubyGate={rubyGate} /> : null}
           <View style={s.passageBodyWrap}>
-            {p.body.split('\n').map((line, i) => (line ? <RubyText key={i} text={line} style={s.passageBody} rubyStyle={s.rubyS} rubyGate={rubyGate} /> : <View key={i} style={s.blankLine} />))}
+            {p.body.split('\n').map((line, i) => (line ? <RubyText key={i} text={line} style={s.passageBody} rubyStyle={s.rubyS} rubyGate={rubyGate} exactTargets={pointers} hitStyle={s.passageUnderline} /> : <View key={i} style={s.blankLine} />))}
           </View>
           {showFeedback && showTrans && trans?.[pi] ? <Text style={s.transTxt}>{trans[pi]}</Text> : null}
         </StudyPrompt>
@@ -161,6 +162,7 @@ const makeStyles = (c: ThemeColors) => StyleSheet.create({
   passageTitle: { fontSize: ty.h2, fontWeight: '800', color: c.ink },
   passageBodyWrap: { gap: 2 },
   passageBody: { fontSize: ty.body, color: c.ink2, lineHeight: 26 },
+  passageUnderline: { textDecorationLine: 'underline' },
   blankLine: { height: spacing.sm },
   rubyS: { fontSize: 10, color: c.mute },
   transTxt: { fontSize: ty.small, color: c.ink2, lineHeight: 22, marginTop: spacing.sm, paddingTop: spacing.sm, borderTopWidth: 1, borderTopColor: c.line },

@@ -34,7 +34,11 @@ test('追加の文章の文法と語形成を級別に出題できる', () => {
         assert.equal(question.blankNo, index + 1, question.id);
         assert.ok(set.passages[0].body.includes('【' + question.blankNo + '】'), question.id);
         assert.equal(new Set(question.choices).size, 4, question.id);
-        assert.equal(dictionaryItemById(question.pointId ?? '')?.type, 'grammar', question.id);
+        if (question.metricExcluded) {
+          assert.equal(question.pointId, undefined, question.id);
+        } else {
+          assert.equal(dictionaryItemById(question.pointId ?? '')?.type, 'grammar', question.id);
+        }
       }
       const answers = new Map(set.questions.map((q) => [q.id, q.choices[q.answerIndex]]));
       for (const item of presentPassageQuestions(set)) {

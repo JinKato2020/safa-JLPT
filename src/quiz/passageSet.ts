@@ -31,7 +31,7 @@ export interface Figure {
 }
 export interface PassageBlock { title?: string; body: string; format?: string }
 export interface StudyTargets { targetId?: string; vocabId?: string; studyVocabIds?: string[]; evidence?: string[] }
-export interface SetQuestion extends StudyTargets { id: string; q?: string; blankNo?: number; sourceIndices?: number[]; choices: string[]; answerIndex: number; pointId?: string; explain?: string }
+export interface SetQuestion extends StudyTargets { id: string; q?: string; blankNo?: number; sourceIndices?: number[]; choices: string[]; answerIndex: number; pointId?: string; metricExcluded?: boolean; pointer?: string; explain?: string }
 export interface PassageGrade { id: string; correct: boolean; picked: number }
 export interface PassageSet {
   id: string;
