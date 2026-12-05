@@ -1,7 +1,8 @@
-// app/src/data/content/ota.ts — Pagesから変更/新規ファイルを逐次DLして端末キャッシュへ。読込はキャッシュ優先。
+// R2から変更・新規の教材を逐次ダウンロードして端末キャッシュへ保存する。
 // SDK54 は expo-file-system/legacy を使う([expo-fs-legacy-sdk54] default importの新APIは無反応の罠)。
 import * as FileSystem from 'expo-file-system/legacy';
 import { diffManifest } from './otaDiff';
+import { practiceLevelForPath, readPracticeFile } from './practiceContent';
 import bundledManifest from '../../../content/_manifest.json';
 
 const BASE = 'https://jlpt.safa-lang.com/content/';
@@ -9,6 +10,7 @@ const DIR = FileSystem.cacheDirectory + 'content/';
 const SHA_PATH = DIR + '_shas.json';
 const BUNDLE_TAG_PATH = DIR + '_bundle.tag';
 const enc = (p: string) => encodeURIComponent(p); // パス→安全なローカル名(セグメントの'_'も壊さない)
+const supportsPath = (path: string) => !path.startsWith('practice/') || Boolean(practiceLevelForPath(path));
 
 // バンドル同梱コンテンツの識別子(全file→shaから決定的に算出)。アプリ更新でバンドルが変わると値が変わる。
 // これが変わったら「端末の古いOTAキャッシュは新バンドルより古い可能性」=そのキャッシュで新バンドルを上書きしない。
@@ -65,18 +67,20 @@ export async function checkContentUpdate(): Promise<number> {
     const timer = setTimeout(() => ctrl.abort(), 5000);
     let remote: { files: Record<string, { sha256: string }> };
     try {
-      remote = JSON.parse(await (await fetch(BASE + '_manifest.json', { signal: ctrl.signal })).text());
+      const response = await fetch(BASE + '_manifest.json', { signal: ctrl.signal, cache: 'no-cache' });
+      if (!response.ok) return 0;
+      remote = await response.json();
     } finally { clearTimeout(timer); }
-    return diffManifest(remote, await effectiveShas(cachedShas)).length;
+    return diffManifest(remote, await effectiveShas(cachedShas)).filter(supportsPath).length;
   } catch { return 0; }
 }
 
 /** 1ファイルをタイムアウト付きで取得(res.ok以外/失敗はnull)。Androidで通信が固まっても全体を止めない。 */
-async function fetchTextTO(url: string, ms: number): Promise<string | null> {
+async function fetchTextTO(url: string, ms: number, cache?: RequestCache): Promise<string | null> {
   const ctrl = new AbortController();
   const timer = setTimeout(() => ctrl.abort(), ms);
   try {
-    const res = await fetch(url, { signal: ctrl.signal });
+    const res = await fetch(url, { signal: ctrl.signal, cache });
     return res.ok ? await res.text() : null;
   } catch { return null; } finally { clearTimeout(timer); }
 }
@@ -101,16 +105,19 @@ export async function syncContent(): Promise<number> {
       await FileSystem.makeDirectoryAsync(DIR, { intermediates: true }).catch(() => {});
       cachedShas = await readJson<Record<string, string>>(SHA_PATH, {});
     }
-    const manifestText = await fetchTextTO(BASE + '_manifest.json', 8000);
+    const manifestText = await fetchTextTO(BASE + '_manifest.json', 8000, 'no-cache');
     if (!manifestText) return 0; // manifest取得不可(オフライン等)→無害に終了
     const remote = JSON.parse(manifestText) as { files: Record<string, { sha256: string }> };
-    const todo = diffManifest(remote, await effectiveShas(cachedShas));
+    const todo = diffManifest(remote, await effectiveShas(cachedShas)).filter(supportsPath);
     let n = 0, sinceSave = 0;
     for (const p of todo) { // 逐次(順次)=帯域を独占しない
-      let text = await fetchTextTO(BASE + p, 15000);
-      if (text === null) text = await fetchTextTO(BASE + p, 15000); // 1回だけリトライ
+      const url = BASE + p + '?sha=' + encodeURIComponent(remote.files[p].sha256);
+      let text = await fetchTextTO(url, 15000);
+      if (text === null) text = await fetchTextTO(url, 15000); // 1回だけリトライ
       if (text === null) continue; // 個別失敗はスキップ(次回再取得)
       try {
+        const parsed = JSON.parse(text);
+        if (practiceLevelForPath(p)) readPracticeFile(p, parsed);
         await FileSystem.writeAsStringAsync(DIR + enc(p), text);
         cachedShas[p] = remote.files[p].sha256;
         n++; sinceSave++;

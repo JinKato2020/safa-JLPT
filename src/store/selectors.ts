@@ -2,6 +2,7 @@
 import { computeReadiness, effectiveP, type Category, type Level, type SectionInput } from '../engine/engine';
 import { examOf } from '../engine/examProfile';
 import { ringItemIdsFor, allItemIdsFor, jftItemIdsFor, allJftItemIdsFor, JFT_BANDS, META, KANJI, VOCAB, GRAMMAR, VOCAB_FREQ, readingIdsBySub, listeningIdsBySub } from '../data';
+import { DICTIONARY_KANJI } from '../data/dictView';
 import { JLPT_BLUEPRINT, JFT_BLUEPRINT, DOKKAI_BLUEPRINT, CHOUKAI_BLUEPRINT, DAIMON_BLUEPRINT, type Daimon } from '../data/examBlueprint';
 import { mojiDaimons, BUNPOU_DAIMON, daimonUnitIds, bankLevelOf, METRIC_EXCLUDED_POINTS } from '../data/daimon';
 import { hasKanji } from '../quiz/quiz';
@@ -454,7 +455,6 @@ export function coverageBars(state: AppState, now: number): { key: 'kanji' | 'vo
   //  ※書き取り(write)は「練習ツール」＝面に非計上(手書き産出は難度が高く到達が遅い。ユーザー方針2026-08-26)。
   //  ※文脈が出る語彙問題(漢字読み/表記ほか)は語彙IDに計上し、字には配らない(旧「習得語の含有字を回収」は撤去)。
   //  作れない面は分母から除外。校のように意味を出しにくい字は mean を、類似字が無い字は form を要求しない(=平均から外す)。
-  const kanjiCharSet = new Set(KANJI.filter((k) => k.type === 'kanji').map((k) => k.char));
   const KANJI_FACETS: Facet[] = ['read', 'mean', 'listen', 'form'];
   const KFLAGS = kanjiFacetFlags as Record<string, { meaningClear?: boolean }>;
   const KSIM = kanjiSimilar as Record<string, { similar?: string[]; formMakeable?: boolean }>;
@@ -471,8 +471,6 @@ export function coverageBars(state: AppState, now: number): { key: 'kanji' | 'vo
     }
     return n > 0 && sum / n >= 0.6; // 受験済み(作れる)面の平均。未受験の面はスキップ。
   };
-  const masteredKanjiChars = new Set<string>();
-  for (const ch of kanjiCharSet) if (kanjiLearned(ch)) masteredKanjiChars.add(ch);
 
   // 語彙カバー率(習得語→含有字の回収はしない＝文脈で当てた分を漢字に計上しない)
   const VOCAB_FACETS: Facet[] = ['mean', 'read', 'write', 'listen'];
@@ -484,9 +482,9 @@ export function coverageBars(state: AppState, now: number): { key: 'kanji' | 'vo
 
   // 漢字カバー率(字1字・in-scope)
   let kLearned = 0, kTotal = 0;
-  for (const k of KANJI) {
+  for (const k of jft ? KANJI : DICTIONARY_KANJI) {
     if (k.type !== 'kanji' || !inScope(k.level)) continue;
-    kTotal++; if (masteredKanjiChars.has(k.char)) kLearned++;
+    kTotal++; if (kanjiLearned(k.char)) kLearned++;
   }
 
   // 文法カバー率(文法面・in-scope)。指標対象外の点(本文非依存の活用ドリル)は分母・分子から除外。

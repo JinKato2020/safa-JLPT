@@ -1,11 +1,13 @@
 """作問正本からアプリのN1・N2辞書を生成し、問題からの参照を検査する。"""
 
 import argparse
-from collections import Counter
+from collections import Counter, defaultdict
+import gzip
 import json
 from pathlib import Path
 import re
 import unicodedata
+from xml.etree import ElementTree
 
 
 ROOT = Path(__file__).resolve().parents[1]
@@ -17,6 +19,11 @@ CORE = {"vocab": "shared/vocab.json", "kanji": "dict/kanji.json", "grammar": "sh
 REF_TYPES = {"vocabId": "vocab", "kanjiId": "kanji", "pointId": "grammar", "targetId": None}
 EDITORIAL = ROOT / "tools" / "dictionary"
 RUBY = re.compile(r"（[ぁ-ゖァ-ヺー・]+）")
+SUPPLEMENTAL_KANJI_EXAMPLES = {
+    "n5-k-x1": [{"type": "on", "reading": "ふん", "word": "五分", "wordReading": "ごふん", "gloss": "five minutes"}],
+    "n4-k-x1": [{"type": "kun", "reading": "ない", "word": "無い", "wordReading": "ない", "gloss": "to be absent"}],
+    "n3-k-x3": [{"type": "kun", "reading": "まと", "word": "的", "wordReading": "まと", "gloss": "target"}],
+}
 
 
 def read(path):
@@ -74,6 +81,9 @@ def kanji_examples(rows, vocab, *, use_jmdict=True):
     known = {row["id"] for row in rows}
     if set(manual) - known:
         raise ValueError(f"漢字例語の正本IDがありません {sorted(set(manual) - known)}")
+    for target, examples in SUPPLEMENTAL_KANJI_EXAMPLES.items():
+        if target in known:
+            manual[target] = [*manual.get(target, []), *examples]
     result, totals, paired = {}, Counter(), Counter()
     for row in rows:
         target, char = row["id"], row["char"]
@@ -157,6 +167,42 @@ def study_kanji(rows, examples):
     return published_rows, published_examples
 
 
+def kanji_quiz_constraints(rows, examples):
+    """補正漢字の出題から、別の正しい読みと同音語の字を除くための索引。"""
+    added = {row["char"]: row["id"] for row in rows if "-k-x" in row["id"]}
+    reference = read(ROOT / "dict" / "ja-kanji.json")
+    other_readings = {
+        row["char"]: sorted({kana(reading) for reading in row["on"] + row["kun"]})
+        for row in reference if row["char"] in added
+    }
+    audio_readings = {
+        kana(example["reading"])
+        for target in added.values()
+        for group in examples.get(target, {}).values()
+        for example in group.values()
+    }
+    chars = {row["char"] for row in rows}
+    chars.update(row["char"] for row in read(DATA / CORE["kanji"]))
+    homophone_chars = defaultdict(set)
+    with gzip.open(ROOT / "data-build" / "dict" / "JMdict_e.gz") as dictionary:
+        for _, entry in ElementTree.iterparse(dictionary, events=["end"]):
+            if entry.tag != "entry":
+                continue
+            spellings = {element.text for element in entry.findall("k_ele/keb") if element.text}
+            for reading in entry.findall("r_ele"):
+                value = kana(reading.findtext("reb", ""))
+                if value not in audio_readings or reading.find("re_nokanji") is not None:
+                    continue
+                restricted = {element.text for element in reading.findall("re_restr")}
+                for spelling in spellings & restricted if restricted else spellings:
+                    homophone_chars[value].update(set(spelling) & chars)
+            entry.clear()
+    return {
+        "otherReadings": other_readings,
+        "homophoneChars": {key: "".join(sorted(value)) for key, value in sorted(homophone_chars.items())},
+    }
+
+
 def grammar_examples(rows):
     source = read(EDITORIAL / "upper_grammar_examples.json")
     by_id = {row["id"]: row for row in rows}
@@ -189,6 +235,7 @@ def grammar_examples(rows):
 
 def build():
     upper, core, all_ids = {}, {}, {}
+    supplemental = {kind: {} for kind in SOURCES}
     for kind, name in SOURCES.items():
         core[kind] = read(DATA / CORE[kind])
         rows = read(MASTER / f"{name}_N5-N1.json")
@@ -199,20 +246,24 @@ def build():
             all_ids[target] = row
         upper[kind] = [row for row in rows if row["level"] in ("N2", "N1")]
         lower_ids = {row["id"] for row in core[kind]}
+        if kind == "kanji":
+            supplemental[kind] = {row["id"]: row for row in rows
+                                  if row["level"] in ("N5", "N4", "N3") and row["id"] not in lower_ids}
         required = {"vocab": ("word", "reading", "meaning"), "kanji": ("char", "meaning", "strokes"),
                     "grammar": ("point", "meaning", "exampleJa", "exampleEn")}[kind]
         for row in upper[kind]:
+            number = r"(?:x[1-9]\d*|\d+)" if kind == "kanji" else r"\d+"
             if (row["id"] in lower_ids or
-                    not re.fullmatch(fr'{row["level"].lower()}-{kind[0]}-[0-9]+', row["id"]) or
+                    not re.fullmatch(fr'{row["level"].lower()}-{kind[0]}-{number}', row["id"]) or
                     not all(row.get(field) for field in required)):
                 raise ValueError(f"辞書項目に不備があります {row['id']}")
 
-    chars = [row["char"] for row in core["kanji"] + upper["kanji"]]
+    extra_kanji = list(supplemental["kanji"].values())
+    chars = [row["char"] for row in core["kanji"] + upper["kanji"] + extra_kanji]
     if len(chars) != len(set(chars)):
         raise ValueError("漢字正本と既存アプリに同じ字の重複があります")
     app_ids = {row["id"] for kind in SOURCES for row in core[kind] + upper[kind]}
     count, unique, missing = 0, set(), set()
-    supplemental = {kind: {} for kind in SOURCES}
     for path in sorted((ROOT / "content" / "problems").rglob("*N[12].json")):
         for field, target in references(read(path)):
             count += 1
@@ -232,14 +283,18 @@ def build():
                 or example["target"] not in plain(example["ja"])):
             raise ValueError(f"語彙例文または対象表現を確認してください {target}")
     upper["examples"] = examples
-    kanji_with_examples = kanji_examples(upper["kanji"], core["vocab"] + upper["vocab"])
-    upper["kanji"], upper["kanjiExamples"] = study_kanji(upper["kanji"], kanji_with_examples)
+    study_rows = upper["kanji"] + list(supplemental["kanji"].values())
+    kanji_with_examples = kanji_examples(study_rows, core["vocab"] + upper["vocab"])
+    published_kanji, upper["kanjiExamples"] = study_kanji(study_rows, kanji_with_examples)
+    upper["kanjiQuizConstraints"] = kanji_quiz_constraints(published_kanji, upper["kanjiExamples"])
+    upper["kanji"] = [row for row in published_kanji if row["level"] in ("N2", "N1")]
+    supplemental["kanji"] = {row["id"]: row for row in published_kanji if row["level"] in ("N5", "N4", "N3")}
     upper["grammarExamples"] = grammar_examples(upper["grammar"])
     upper["supplemental"] = {kind: list(rows.values()) for kind, rows in supplemental.items()}
     for kind in SOURCES:
         print(kind, dict(Counter(row["level"] for row in upper[kind])))
     print(f"N1・N2の問題参照 {count}箇所・{len(unique)}種類を照合。語彙例文 {len(examples)}件。"
-          f"既存アプリに未収録の参照項目 {sum(map(len, supplemental.values()))}件")
+          f"下位級の補正・参照項目 {sum(map(len, supplemental.values()))}件")
     grammar_complete = {target for target, group in upper["grammarExamples"].items() if group.get("extra")}
     print(f"文法3例文 {len(grammar_complete)}項目")
     for level in ("N2", "N1"):

@@ -1,15 +1,18 @@
-import { KANJI, cardFaceReadings, formatKanjiReading, meaningIn } from '../data';
+import { KANJI_RAW_READINGS, meaningIn } from '../data';
+import { KANJI_QUIZ_OTHER_READINGS } from '../data/dictView';
 import flags from '../data/words/kanjiFacets.json';
-import reps from '../data/words/kanjiDrillReps.json';
 import similar from '../data/words/kanjiSimilar.json';
 import { effectiveP, type ItemState, type Level } from '../engine/engine';
 import { makeFormQuestion } from '../kanji/kanjiForm';
 import { makeRecognitionQuestion } from '../kanji/kanjiRecognition';
+import { kanjiPracticeReadings } from '../kanji/kanjiPractice';
 import { buildKanjiQuiz, buildVocabQuiz, type LQItem, type LQQuestion } from '../listening/listeningQuiz';
+import { kanjiListeningPool } from '../listening/kanjiListening';
 import { facetsForUnit } from '../review/facetMap';
 import type { MasterySlice } from '../review/facetMastery';
 import type { SaveRef } from '../store/state';
 import { levelListFor } from '../words/levelList';
+import type { KanjiItem } from '../data';
 import { buildDrill, type DrillKind, type DrillProblem } from './wordDrill';
 
 export type PracticeChoice = {
@@ -42,16 +45,17 @@ export function practiceCandidates(
   const word = (kind: Exclude<DrillKind, 'mixed'>) =>
     buildDrill(kind, level, 5, Math.floor(rng() * 0xffff) + 1, priority)[0];
 
-  const kanji = KANJI.filter(k => k.type === 'kanji' && k.level === level).map(k => ({
+  const kanji = (levelListFor('kanji', level) as KanjiItem[]).map(k => ({
     id: k.id, char: k.char,
     meaning: meaningIn(k.char, l1) ?? k.meaning ?? '',
     meaningClear: (flags as Record<string, { meaningClear?: boolean }>)[k.char]?.meaningClear ?? false,
-    readings: cardFaceReadings(k.char, level).map(r => ({ ...r, display: formatKanjiReading(k.char, r.reading, r.type) })),
+    readings: kanjiPracticeReadings(k.char, level),
+    otherReadings: [
+      ...[KANJI_RAW_READINGS[k.char]?.on ?? k.on, KANJI_RAW_READINGS[k.char]?.kun ?? k.kun].flatMap(value => value.split(/[、,]/)),
+      ...(KANJI_QUIZ_OTHER_READINGS[k.char] ?? []),
+    ],
   }));
-  const kanjiAudio = kanji.flatMap(k => {
-    const rep = (reps as Record<string, { level: string; bound: boolean; word: string; reading: string }>)[k.char];
-    return rep?.reading ? [{ ...rep, id: k.id, char: k.char }] : [];
-  });
+  const kanjiAudio = kanjiListeningPool(level);
   const vocabAudio = (levelListFor('vocab', level) as LQItem[])
     .filter(v => v.reading && v.word !== 'では' && !/[～~]/.test(v.word));
   const refFor = (id: string): SaveRef => ({ type: 'kanji', id });
@@ -82,10 +86,10 @@ export function practiceCandidates(
   focusChar = mean?.prompt;
 
   const listen = (kind: 'kanji' | 'vocab') => {
-    const wrap = (audio: LQQuestion, ref: SaveRef): PracticeChoice => ({
+    const wrap = (audio: LQQuestion | undefined, ref: SaveRef): PracticeChoice | null => audio ? ({
       ...audio, kind: 'practiceChoice', itemId: audio.answerId, instruction: `listening2.prompt_${kind}`,
       audio, ref, feedback: audio.audioReading,
-    });
+    }) : null;
     return kind === 'kanji'
       ? choose(kanjiAudio, k => k.char, k => wrap(buildKanjiQuiz([k], kanjiAudio, rng)[0], refFor(k.id)), k => k.char === focusChar)
       : choose(vocabAudio, v => v.id, v => wrap(buildVocabQuiz([v], vocabAudio, rng)[0], { type: 'vocab', id: v.id }));

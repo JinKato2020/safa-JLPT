@@ -472,6 +472,7 @@
   "profile.title": "设置",
   "passage.blankLabel": "{n}",
   "passage.grade": "核对答案",
+  "passage.answered_progress": "已作答 {done}/{total}",
   "passage.hint": "请回答所有问题。",
   "passage.showTrans": "查看译文",
   "passage.hideTrans": "隐藏译文",

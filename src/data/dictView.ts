@@ -5,6 +5,7 @@ import {
   type VocabItem, type KanjiItem, type GrammarItem,
 } from '.';
 import upper from './dict/upperDictionary.json';
+import { PRACTICE_ADDITIONS } from './content/practiceCatalog';
 import type { SharedDict } from './dict/dictRemote';
 
 type DictionaryLevel = 'N5' | 'N4' | 'N3' | 'N2' | 'N1' | '';
@@ -13,15 +14,18 @@ export type DictionaryKanji = Omit<KanjiItem, 'level'> & { level: DictionaryLeve
 export type DictionaryGrammar = Omit<GrammarItem, 'level'> & { level: DictionaryLevel };
 export type DictionaryItem = DictionaryVocab | DictionaryKanji | DictionaryGrammar;
 
-export const DICTIONARY_VOCAB = [...VOCAB, ...upper.supplemental.vocab, ...upper.vocab] as DictionaryVocab[];
-export const DICTIONARY_KANJI = [...KANJI, ...upper.supplemental.kanji, ...upper.kanji] as DictionaryKanji[];
-export const DICTIONARY_GRAMMAR = [...GRAMMAR, ...upper.supplemental.grammar, ...upper.grammar] as DictionaryGrammar[];
+export const DICTIONARY_VOCAB = [...VOCAB, ...upper.supplemental.vocab, ...upper.vocab, ...PRACTICE_ADDITIONS.vocab] as DictionaryVocab[];
+export const DICTIONARY_KANJI = [...KANJI, ...upper.supplemental.kanji, ...upper.kanji, ...PRACTICE_ADDITIONS.kanji] as DictionaryKanji[];
+export const DICTIONARY_GRAMMAR = [...GRAMMAR, ...upper.supplemental.grammar, ...upper.grammar, ...PRACTICE_ADDITIONS.grammar] as DictionaryGrammar[];
 type UpperExample = { ja:string; en:string; target:string; tr?:Record<string,string> };
 type UpperGrammarExamples = { baseTarget:string; baseTr?:Record<string,string>; extra?:UpperExample[] };
 export const UPPER_VOCAB_EXAMPLES = upper.examples as Record<string, UpperExample>;
 export const UPPER_GRAMMAR_EXAMPLES = upper.grammarExamples as Record<string, UpperGrammarExamples>;
+export const KANJI_QUIZ_OTHER_READINGS: Readonly<Record<string, readonly string[]>> = upper.kanjiQuizConstraints.otherReadings;
+export const KANJI_QUIZ_HOMOPHONES: Readonly<Record<string, string>> = upper.kanjiQuizConstraints.homophoneChars;
 const UPPER_KANJI_EXAMPLES = upper.kanjiExamples as Record<string, Partial<Record<'on' | 'kun',
   Record<string, {word:string; reading:string; gloss:string}>>>>;
+const practiceKanjiExamples = new Map(PRACTICE_ADDITIONS.kanji.map(({ id, examples }) => [id, examples]));
 
 const wordKey = (word: string, reading: string) => `${word}|${reading}`;
 const vocabByPair = new Map<string, DictionaryVocab>();
@@ -96,7 +100,7 @@ export function dictionaryKanjiCard(char: string): KanjiCard | undefined {
   const item = dictionaryKanjiByChar(char);
   if (!item) return undefined;
   const exampleData = KANJI_EXAMPLE_MULTI[char];
-  const curated = UPPER_KANJI_EXAMPLES[item.id];
+  const curated = practiceKanjiExamples.get(item.id) ?? UPPER_KANJI_EXAMPLES[item.id];
   const upperLevel = item.level === 'N2' || item.level === 'N1';
   return {
     level:item.level, glossShort:item.meaning, glossFull:item.meaning,

@@ -2,7 +2,7 @@ import assert from 'node:assert/strict';
 import { test } from 'node:test';
 import { contextStudyRefs, distinctStudyRefs, mistakeStudyRefs, passageStudyAttempts } from './answerStudy';
 import { dictionaryItemById, DICTIONARY_VOCAB } from './dictView';
-import { readingToSet, type PassageSet } from '../quiz/passageSet';
+import { presentPassageSet, readingToSet, type PassageSet } from '../quiz/passageSet';
 
 const word = { type: 'vocab' as const, id: 'n1-v-1321' };
 const grammar = { type: 'grammar' as const, id: 'n2-g-38' };
@@ -51,4 +51,17 @@ test('passage grammar studies the linked grammar point', () => {
     questions: [{ id: 'grammar-q', pointId: grammar.id, choices: ['A', 'B'], answerIndex: 0 }],
   };
   assert.deepEqual(passageStudyAttempts(set, [{ id: 'grammar-q', correct: true, picked: 0 }])[0].studyRefs, [grammar]);
+});
+
+test('passage grammar review keeps the original blank number and the displayed correct choice', () => {
+  const set = presentPassageSet({
+    id: 'grammar', level: 'N3', kind: 'passage_grammar', passages: [{ body: '提出は【5】。会議は【6】。' }],
+    questions: [
+      { id: 'grammar-q5', blankNo: 5, choices: ['昨日まで', '今日まで'], answerIndex: 1 },
+      { id: 'grammar-q6', blankNo: 6, choices: ['予定どおり', '延期'], answerIndex: 0 },
+    ],
+  });
+  const review = passageStudyAttempts(set, set.questions.map((q) => ({ id: q.id, correct: true, picked: q.answerIndex })));
+  assert.deepEqual(review.map((q) => q.blankNo), [5, 6]);
+  assert.deepEqual(review.map((q) => q.choices[q.answerIndex]), ['今日まで', '予定どおり']);
 });

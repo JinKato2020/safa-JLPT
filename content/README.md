@@ -23,3 +23,21 @@
 | `hatsuwa` | 聴解 発話表現 |
 | `sokuji` | 聴解 即時応答 |
 | `tougou_choukai` | N2・N1 聴解 統合理解 |
+
+## OTA で追加する
+
+GitHub Actions の **JLPT 教材配信 (R2 / OTA)** を `main` から実行すると、影響する教材ファイルの目録が再生成されます。音声と掲載対象の教材が先に配信され、最後に目録が更新されます。アプリは起動中に差分を取得し、次の起動で反映します。
+
+- **試験問題**は `problems/` の大問・級別ファイルに追加します。N1・N2は掲載する問題IDを `tools/content/upperReleasedIds.json` に登録します。既存の出題条件、IDの紐付け、通常練習と模試の区分に合わせて追加してください。
+- **練習問題**は `practice/v1_N5.json` ～ `practice/v1_N1.json` に、追加したい教材を級ごとに記入します。指定できる配列は `vocab`、`grammar`、`kanji` です。既存の問題形式が各配列を出題元として使用します。すでに配信した追加項目は同じファイルに残してください。
+- **音声付き問題**の聴解音声は `assets/audio/<問題ID>.m4a`、語彙音声は `assets/audio/vocab/<語彙ID>.mp3` に置きます。語彙・漢字の聞き取りは既存の端末読み上げも使用できます。
+
+練習教材ファイルには `schema: 1` とファイル名に対応する `level` を指定します。IDは `n2-v-12345`、`n2-g-12345`、`n2-k-12345` のように、級と種類が分かる未使用の番号を使います。
+
+| 配列 | 必須項目 | 追加できる出題用データ |
+|---|---|---|
+| `vocab` | `id`, `word`, `reading`, `meaning` | `example: {ja, en?}`、品詞などの `tags` |
+| `grammar` | `id`, `point`, `meaning`, `exampleJa` | `exampleEn`、文法パズル用の `blank: {target, reading}`。`target` は例文に一度だけ含めます。 |
+| `kanji` | `id`, `char`, `on`, `kun`, `meaning`, `strokes` | `examples` に音・訓の種別、ひらがなの読み、`{word, reading, gloss}` の順で例語を登録できます。書き取りには日本字形の `strokeData: {strokes, medians}` を使います。 |
+
+漢字の追加教材は、リスト → 書き取り → 読み → 聞き取りの順で作成・確認します。まず対象級の漢字リストを確定します。次に書き取り用の日本字形と筆順、読みの一意性、聞き取り用の代表例と同音の誤答除外を確認します。リストへの掲載と各形式での出題の可否は別々に判定します。`node --import tsx tools/content/rebuild.ts` で、追加ファイルの形式、級、ID・漢字の重複を確認できます。

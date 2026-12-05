@@ -8,13 +8,15 @@ import { useT } from '../i18n';
 
 export type NextKind = 'next' | 'result' | 'finish';
 
-export default function AnswerFooter({ correct, onNext, nextKind = 'next', answerHint, study = false, label }: {
+export default function AnswerFooter({ correct, onNext, nextKind = 'next', answerHint, study = false, label, progressLabel, disabled = false }: {
   correct?: boolean;      // 正誤(true=正解)。省略時は正誤を出さず「次へ」ボタンのみ(セット型=複数問一括の画面用)
   onNext: () => void;     // 次へ/結果へ
   nextKind?: NextKind;    // ボタン文言: next=次へ / result=結果を見る / finish=終わる
   answerHint?: string;    // 任意: 「答え ◯◯」等を正誤の下に小さく
   study?: boolean;        // 書斎の紙面と緑のボタン。模試などは従来の配色を維持。
   label?: string;         // 予習からテストへ進む場合も、同じ操作バーで表示する。
+  progressLabel?: string;
+  disabled?: boolean;
 }) {
   const c = useStudyColors(study);
   const simple = useSimpleMode();
@@ -23,10 +25,10 @@ export default function AnswerFooter({ correct, onNext, nextKind = 'next', answe
   const t = useT();
   const s = makeStyles(c);
   const nextLabel = label ?? (nextKind === 'result' ? t('answer.result') : nextKind === 'finish' ? t('answer.finish') : t('answer.next'));
-  const soloBtn = correct === undefined; // 正誤なし=ボタン全幅
+  const soloBtn = correct === undefined && !progressLabel;
   return (
     <View style={s.footer}>
-      {!soloBtn && (
+      {correct !== undefined && (
         <View style={s.left}>
           {companion && <Image source={require('../../assets/shop/companion/shiba1.png')} style={s.companion} resizeMode="contain" accessible={false} accessibilityElementsHidden importantForAccessibility="no" />}
           <View style={s.judgement}>
@@ -35,7 +37,11 @@ export default function AnswerFooter({ correct, onNext, nextKind = 'next', answe
           </View>
         </View>
       )}
-      <Pressable accessibilityRole="button" style={[s.cta, soloBtn && s.ctaFull]} onPress={onNext} hitSlop={6}><Text style={s.ctaTxt}>{nextLabel}</Text></Pressable>
+      {progressLabel ? <Text accessibilityLiveRegion="polite" style={s.progress}>{progressLabel}</Text> : null}
+      <Pressable accessibilityRole="button" accessibilityState={{ disabled }} disabled={disabled}
+        style={[s.cta, soloBtn && s.ctaFull, disabled && s.ctaDisabled]} onPress={onNext} hitSlop={6}>
+        <Text style={s.ctaTxt}>{nextLabel}</Text>
+      </Pressable>
     </View>
   );
 }
@@ -47,8 +53,10 @@ const makeStyles = (c: ThemeColors) => StyleSheet.create({
   ok: { color: c.green },
   ng: { color: c.red },
   hint: { fontSize: ty.small, color: c.mute },
+  progress: { flexGrow: 1, fontSize: ty.small, color: c.ink2 },
   cta: { backgroundColor: c.blue, borderRadius: radius.md, maxWidth: '100%', minHeight: 48, paddingVertical: spacing.md, paddingHorizontal: spacing.lg, alignItems: 'center', justifyContent: 'center' },
   ctaFull: { flex: 1 },
+  ctaDisabled: { opacity: 0.5 },
   ctaTxt: { color: '#fff', fontSize: ty.h2, fontWeight: '800' },
   judgement: { flex: 1, gap: 2 },
   companion: { width: 40, height: 46 },

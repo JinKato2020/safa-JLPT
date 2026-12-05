@@ -3,6 +3,7 @@
 import vocab from '../data/shared/vocab.json';
 import kanjiExampleAudio from '../data/dict/kanjiExampleAudio.json';
 import upper from '../data/dict/upperDictionary.json';
+import { PRACTICE_ADDITIONS } from '../data/content/practiceCatalog';
 
 const INDEX = new Map<string, string>();
 for (const v of vocab as { id: string; word: string; reading: string }[]) {
@@ -14,7 +15,7 @@ for (const e of kanjiExampleAudio as { id: string; word: string; reading: string
   const key = `${e.word}|${e.reading}`;
   if (!INDEX.has(key)) INDEX.set(key, e.id);
 }
-for (const v of upper.vocab) {
+for (const v of [...upper.vocab, ...PRACTICE_ADDITIONS.vocab]) {
   const key = `${v.word}|${v.reading}`;
   if (!INDEX.has(key)) INDEX.set(key, v.id);
 }

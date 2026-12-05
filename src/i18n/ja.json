@@ -510,6 +510,7 @@
   "profile.title": "設定",
   "passage.blankLabel": "{n}",
   "passage.grade": "答え合わせ",
+  "passage.answered_progress": "回答済み {done}/{total}",
   "passage.hint": "すべての問に答えてください。",
   "passage.showTrans": "翻訳を見る",
   "passage.hideTrans": "翻訳を隠す",

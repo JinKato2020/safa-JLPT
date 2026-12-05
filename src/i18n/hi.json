@@ -477,6 +477,7 @@
   "profile.title": "सेटिंग्स",
   "passage.blankLabel": "{n}",
   "passage.grade": "उत्तर जांचें",
+  "passage.answered_progress": "उत्तर दिए {done}/{total}",
   "passage.hint": "कृपया सभी प्रश्नों का उत्तर दें।",
   "passage.showTrans": "अनुवाद देखें",
   "passage.hideTrans": "अनुवाद छिपाएँ",

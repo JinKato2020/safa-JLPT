@@ -472,6 +472,7 @@
   "profile.title": "সেটিংস",
   "passage.blankLabel": "{n}",
   "passage.grade": "উত্তর চেক করুন",
+  "passage.answered_progress": "উত্তর দেওয়া হয়েছে {done}/{total}",
   "passage.hint": "সব প্রশ্নের উত্তর দিন।",
   "passage.showTrans": "অনুবাদ দেখুন",
   "passage.hideTrans": "অনুবাদ লুকান",

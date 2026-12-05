@@ -2,7 +2,7 @@ import StudyLayout from '../components/StudyLayout';
 import StudyChoiceList from '../components/StudyChoiceList';
 import StudyPrompt, { StudyInstruction } from '../components/StudyPrompt';
 // 漢字認識テスト(モーダル)。字を単独提示→意味/読みを4択(文脈文なし)。設計正本=段階B①。
-// 音声なし。結果は char の mean/read 面へ計上(quizAnswer の answerId=`${char}#krecog_*`→facetMap)。
+// 読みは解答後に例語と読み上げを表示。結果は char の mean/read 面へ計上する。
 import { useMemo, useState, useEffect } from 'react';
 import { View, Text, Pressable, StyleSheet, ScrollView } from 'react-native';
 import { SafeAreaView } from 'react-native-safe-area-context';
@@ -15,9 +15,14 @@ import type { SaveRef } from '../store/state';
 import { progressSnapshot } from '../store/selectors';
 import AfterStudyReward from '../components/AfterStudyReward';
 import AnswerFooter from '../components/AnswerFooter';
+import KanjiAnswerExample from '../components/KanjiAnswerExample';
 import { walletPoints } from '../store/wallet';
 import { resolveStudiedWords } from '../data/studiedWords';
-import { KANJI, cardFaceReadings, meaningIn, formatKanjiReading } from '../data';
+import { KANJI, KANJI_RAW_READINGS, meaningIn } from '../data';
+import { DICTIONARY_KANJI, KANJI_QUIZ_OTHER_READINGS } from '../data/dictView';
+import { hiraganaReading, kanjiPracticeReadings } from '../kanji/kanjiPractice';
+import { useStudyAudio } from '../data/useStudyAudio';
+import { vocabIdForWord } from '../words/vocabIndex';
 import kanjiFacetFlags from '../data/words/kanjiFacets.json';
 import { buildKanjiRecognitionQuiz, type KRItem } from '../kanji/kanjiRecognition';
 import type { RootStackParamList } from '../navigation/types';
@@ -42,6 +47,7 @@ export default function KanjiRecognitionScreen() {
   const c = useStudyColors();
   const t = useT();
   const s = useMemo(() => makeStyles(c), [c]);
+  const audio = useStudyAudio();
   const l1 = meaningL1(state.settings);
   const level = state.settings.level;
   const jft = (state.settings.targetExam ?? 'jlpt') === 'jft';
@@ -51,11 +57,16 @@ export default function KanjiRecognitionScreen() {
   const { questions, charOf } = useMemo(() => {
     const pool: KRItem[] = [];
     const charById = new Map<string, string>(); // kanji.json id ← char(私の単語帳保存用)
-    for (const k of KANJI) {
+    for (const k of mode === 'read' && !jft ? DICTIONARY_KANJI : KANJI) {
       if (k.type !== 'kanji' || !inScope(k.level)) continue;
       const meaning = (l1 && l1 !== 'en' ? meaningIn(k.char, l1) : undefined) ?? k.meaning ?? '';
-      const readings = cardFaceReadings(k.char, level).map((r) => ({ type: r.type, reading: r.reading, display: formatKanjiReading(k.char, r.reading, r.type) }));
-      pool.push({ char: k.char, meaning, meaningClear: FLAGS[k.char]?.meaningClear ?? false, readings });
+      const readings = kanjiPracticeReadings(k.char, level);
+      const raw = KANJI_RAW_READINGS[k.char] ?? k;
+      const otherReadings = [
+        ...[raw.on, raw.kun].flatMap((value) => (value ?? '').split(/[、,]/)),
+        ...(KANJI_QUIZ_OTHER_READINGS[k.char] ?? []),
+      ];
+      pool.push({ char: k.char, meaning, meaningClear: FLAGS[k.char]?.meaningClear ?? false, readings, otherReadings });
       charById.set(k.char, k.id);
     }
     const qs = buildKanjiRecognitionQuiz(pool, COUNT, Math.random, mode);
@@ -105,6 +116,10 @@ export default function KanjiRecognitionScreen() {
 
   const q = questions[idx];
   const reveal = picked !== null;
+  const example = reveal && q.kind === 'read' ? kanjiPracticeReadings(q.char, level)
+    .find((reading) => reading.display === q.choices[q.answerIndex])?.examples[0] : undefined;
+  const reviewReading = reveal && q.kind === 'read'
+    ? example?.reading ?? hiraganaReading(q.choices[q.answerIndex].replace(/[()（）]/g, '')) : '';
   const onPick = (i: number) => {
     if (picked !== null) return;
     setPicked(i);
@@ -114,14 +129,24 @@ export default function KanjiRecognitionScreen() {
     const id = charOf.get(q.char);
     if (id) setStudiedRefs((prev) => [...prev, { ref: { type: 'kanji', id }, correct: ok }]);
   };
-  const advance = () => { if (idx + 1 >= questions.length) { setPhase('done'); return; } setIdx((i) => i + 1); setPicked(null); };
+  const advance = () => {
+    void audio.stop();
+    if (idx + 1 >= questions.length) { setPhase('done'); return; }
+    setIdx((i) => i + 1);
+    setPicked(null);
+  };
 
   return (
     <StudyLayout title={t(q.kind === 'mean' ? 'cards.kanji_mean' : 'cards.kanji_read')} current={idx + 1} total={questions.length} onClose={() => nav.goBack()}
       footer={picked !== null ? <AnswerFooter study correct={picked === q.answerIndex} onNext={advance} nextKind={idx + 1 >= questions.length ? 'finish' : 'next'} /> : null}>
         <StudyInstruction>{t(q.kind === 'mean' ? 'krecog.prompt_mean' : 'krecog.prompt_read')}</StudyInstruction>
         <StudyPrompt style={{ alignItems: 'center' }}><Text style={s.bigChar}>{q.char}</Text></StudyPrompt>
-        <StudyChoiceList choices={q.choices} selectedIndex={picked} answerIndex={q.answerIndex} revealed={picked !== null} onSelect={onPick} />
+        <StudyChoiceList choices={q.choices} selectedIndex={picked} answerIndex={q.answerIndex} revealed={reveal} onSelect={onPick} />
+        {reveal && q.kind === 'read' && (
+          <KanjiAnswerExample word={example?.word ?? q.char} reading={reviewReading}
+            onOpen={() => nav.navigate('KanjiDetail', { char: q.char })}
+            onPlay={() => { void audio.play(reviewReading, example ? vocabIdForWord(example.word, reviewReading) : null); }} />
+        )}
     </StudyLayout>
   );
 }

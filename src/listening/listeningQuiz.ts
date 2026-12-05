@@ -2,7 +2,10 @@
 import { vocabIdForWord } from '../words/vocabIndex';
 
 export type LQItem = { id: string; word: string; reading: string; meaning: string };
-export type KanjiRep = { id: string; char: string; level: string; bound: boolean; word: string; reading: string };
+export type KanjiRep = {
+  id: string; char: string; level: string; bound: boolean; word: string; reading: string;
+  sameSoundChars?: ReadonlySet<string>;
+};
 export type LQQuestion = {
   answerId: string;
   audioVocabId: string | null; // mp3再生用(あればplayVocab、無ければTTS)
@@ -71,27 +74,26 @@ export function buildVocabQuiz(items: LQItem[], pool: LQItem[], rng: () => numbe
   });
 }
 
-/** 漢字ダミー: 同レベル・正解と同じ reading を除外(同音で当たらない事故防止)・近い字からランダム。不足は補充。 */
+/** 同じ級の字から、読み上げる語や既知の同音語に含まれる字を除いて選ぶ。 */
 export function nearKanjiDistractors(correct: KanjiRep, pool: KanjiRep[], count: number, rng: () => number): KanjiRep[] {
-  const cand = pool.filter((p) => p.id !== correct.id && p.char !== correct.char && p.reading !== correct.reading);
-  const chosen = shuffle(cand, rng).slice(0, count);
-  if (chosen.length < count) {
-    // 最終手段: 同音読み除外を緩めて補充(id/char重複のみ避ける)。現行データでは到達しない想定だがプール枯渇時の防御。
-    const have = new Set(chosen.map((x) => x.id).concat(correct.id));
-    for (const f of shuffle(pool.filter((p) => !have.has(p.id) && p.char !== correct.char), rng)) {
-      if (chosen.length >= count) break;
-      chosen.push(f);
-      have.add(f.id);
-    }
-  }
-  return chosen.slice(0, count);
+  const candidates = pool.filter((item) => item.level === correct.level && item.char !== correct.char
+    && item.reading !== correct.reading && !correct.word.includes(item.char)
+    && !correct.sameSoundChars?.has(item.char));
+  return shuffle(candidates, rng).slice(0, count);
 }
 
-export function buildKanjiQuiz(items: KanjiRep[], pool: KanjiRep[], rng: () => number): LQQuestion[] {
-  return items.map((it) => {
-    const options = shuffle([it, ...nearKanjiDistractors(it, pool, 3, rng)], rng);
+export function buildKanjiQuiz(
+  items: KanjiRep[], pool: KanjiRep[], rng: () => number, count = items.length,
+): LQQuestion[] {
+  const questions: LQQuestion[] = [];
+  for (const it of items) {
+    if (questions.length >= count) break;
+    if (!it.reading.trim()) continue;
+    const distractors = nearKanjiDistractors(it, pool, 3, rng);
+    if (distractors.length < 3) continue;
+    const options = shuffle([it, ...distractors], rng);
     const audioVocabId = it.bound || !it.word ? null : vocabIdForWord(it.word, it.reading);
-    return {
+    questions.push({
       // 面別マスタリーは char をキーに listen 面へ計上する(段階B②)。
       // 旧: it.id(=n5-k-1)だと facetMap が char と一致せず listen が記録されずカバー率に反映されなかった。
       answerId: it.char,
@@ -100,6 +102,7 @@ export function buildKanjiQuiz(items: KanjiRep[], pool: KanjiRep[], rng: () => n
       audioChar: it.char,
       choices: options.map((o) => o.char),
       answerIndex: options.findIndex((o) => o.id === it.id),
-    };
-  });
+    });
+  }
+  return questions;
 }

@@ -1,7 +1,26 @@
 import { test } from 'node:test';
 import assert from 'node:assert/strict';
-import { pickItems, nearDistractors, buildVocabQuiz, buildKanjiQuiz, type LQItem, type KanjiRep } from './listeningQuiz.ts';
+import { pickItems, nearDistractors, nearKanjiDistractors, buildVocabQuiz, buildKanjiQuiz, type LQItem, type KanjiRep } from './listeningQuiz.ts';
 import { facetsForUnit } from '../review/facetMap.ts';
+import { kanjiListeningPool } from './kanjiListening.ts';
+import { kanjiListFor } from '../kakitori/list.ts';
+
+test('全級の全字が聞き取りに出題でき、音声の語の別字や同音語を誤答にしない', () => {
+  for (const level of ['N5', 'N4', 'N3', 'N2', 'N1'] as const) {
+    const pool = kanjiListeningPool(level);
+    assert.deepEqual(pool.map((item) => item.char), kanjiListFor(level));
+    const quiz = buildKanjiQuiz(pool, pool, seq([0.1, 0.7, 0.4, 0.9]));
+    assert.equal(quiz.length, pool.length, level);
+    for (const [i, question] of quiz.entries()) {
+      const item = pool[i];
+      assert.equal(question.choices[question.answerIndex], item.char);
+      assert.match(question.audioReading, /^[ぁ-ゖー]+$/);
+      assert.equal(new Set(question.choices).size, 4);
+      assert.ok(question.choices.every((char) => char === item.char
+        || (!item.word.includes(char) && !item.sameSoundChars?.has(char))));
+    }
+  }
+});
 
 const rng0 = () => 0;
 const seq = (a: number[]) => { let i = 0; return () => a[i++ % a.length]; };
@@ -95,6 +114,20 @@ test('buildKanjiQuiz: 拘束字は音読みが audioReading・audioVocabId は n
   const qs = buildKanjiQuiz([KP[5]], KP, rng0); // 校(こう)
   assert.equal(qs[0].audioReading, 'こう');
   assert.equal(qs[0].audioVocabId, null);
+});
+test('「じょうぶ」を聞く設問から同音語「上部」の字を除く', () => {
+  const pool = kanjiListeningPool('N5');
+  const target = pool.find((item) => item.char === '丈')!;
+  assert.equal(target.reading, 'じょうぶ');
+  assert.ok(pool.some((item) => item.char === '上'));
+  assert.ok(target.sameSoundChars?.has('上'));
+  const candidates = nearKanjiDistractors(target, pool, pool.length, rng0);
+  assert.ok(!candidates.some((item) => item.char === '上'));
+});
+test('音声用の読みが空の字を飛ばしても、後続から予定の問題数を出す', () => {
+  const unusable = { ...KP[0], reading: '' };
+  const quiz = buildKanjiQuiz([unusable, KP[1]], KP, rng0, 1);
+  assert.deepEqual(quiz.map((q) => q.answerId), ['水']);
 });
 // 段階B②の結線: answerId=char で listen 面(char キー)へ計上される。旧 it.id(n5-k-*)だと facet が空でカバー率に反映されなかった。
 test('buildKanjiQuiz: answerId=char で listen 面へ計上(段階B②)', () => {

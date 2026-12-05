@@ -2,17 +2,19 @@
 import { test } from 'node:test';
 import assert from 'node:assert/strict';
 import { kanjiListFor, kanjiInfo } from './list.ts';
+import { hasCharData } from './charData.ts';
 
 test('級別件数(実測)', () => {
-  assert.equal(kanjiListFor('N5').length, 79);
-  assert.equal(kanjiListFor('N4').length, 166);
-  assert.equal(kanjiListFor('N3').length, 367);
+  assert.equal(kanjiListFor('N5').length, 82);
+  assert.equal(kanjiListFor('N4').length, 168);
+  assert.equal(kanjiListFor('N3').length, 377);
+  assert.equal(kanjiListFor('N2').length, 388);
+  assert.equal(kanjiListFor('N1').length, 1254);
 });
-test('各級は一意', () => {
-  for (const lv of ['N5', 'N4', 'N3'] as const) {
-    const a = kanjiListFor(lv);
-    assert.equal(new Set(a).size, a.length);
-  }
+test('全級で書き取りの出題字が一意で、同梱のお手本がある', () => {
+  const chars = (['N5', 'N4', 'N3', 'N2', 'N1'] as const).flatMap(kanjiListFor);
+  assert.equal(new Set(chars).size, chars.length);
+  assert.deepEqual(chars.filter((char) => !hasCharData(char)), []);
 });
 test('既知字を含む', () => {
   assert.ok(kanjiListFor('N5').includes('日'));

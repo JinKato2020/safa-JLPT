@@ -12,7 +12,7 @@ export default function BootGate() {
     let alive = true;
     (async () => {
       try {
-        // 起動時はキャッシュ済み(手動更新でDL済み)のcontentを適用するだけ。自動(裏)DLは廃止=設定の手動更新のみ。
+        // 前回の起動中にダウンロードした教材を適用してから App を読み込む。
         const { loadCachedFiles } = await import('./data/content/ota');
         const cached = await loadCachedFiles();
         if (Object.keys(cached).length) {

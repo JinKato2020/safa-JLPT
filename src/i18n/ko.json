@@ -472,6 +472,7 @@
   "profile.title": "설정",
   "passage.blankLabel": "{n}",
   "passage.grade": "정답 확인",
+  "passage.answered_progress": "응답 완료 {done}/{total}",
   "passage.hint": "모든 문제에 답해주세요.",
   "passage.showTrans": "번역 보기",
   "passage.hideTrans": "번역 숨기기",

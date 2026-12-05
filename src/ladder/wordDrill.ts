@@ -4,13 +4,12 @@
 //               ※文の並べ替えは日本語の語順自由で答えが一意にならないため廃止。文法語の綴りは一意=堅牢。
 //  ・gMeaning  文法: 文法点の意味を4択(受容)。itemId=<gId>#gmeaning → 文法カバー率。
 // 出題順は SRS(state.items の忘却/未習を優先)。専門用語はUIに出さない。タイルは約8個(ダミー多め)。
-import vocab from '../data/shared/vocab.json';
-import grammar from '../data/shared/grammar.json';
 import grammarDrillBlank from '../data/shared/grammarDrillBlank.json';
 import vocabExamplesAi from '../data/dict/vocabExamplesAi.json';
 import vocabProduceOverride from '../data/shared/vocabProduceOverride.json';
 import upper from '../data/dict/upperDictionary.json';
-const VOCAB_EXAMPLE: Record<string, { ja?: string }> = { ...vocabExamplesAi, ...upper.examples };
+import { PRACTICE_ADDITIONS, PRACTICE_VOCAB, PRACTICE_GRAMMAR, PRACTICE_VOCAB_EXAMPLES } from '../data/content/practiceCatalog';
+const VOCAB_EXAMPLE: Record<string, { ja?: string }> = { ...vocabExamplesAi, ...upper.examples, ...PRACTICE_VOCAB_EXAMPLES };
 // 産出(語彙パズル)の上書き。機械的な～除去では正しい産出形にならない語(いくら～ても→いくら/～おわる→おわり)用。
 const PRODUCE_OVERRIDE = (vocabProduceOverride as { items: Record<string, { reading: string; example: string }> }).items;
 import { grammarMeaningProblem, vocabMeaningProblem, vocabReadingProblem, vocabWritingProblem } from './wordTabProblems';
@@ -30,9 +29,9 @@ export type DrillProblem =
   | { kind: 'vWriting'; itemId: string; prompt: string; reading: string; choices: string[]; answerIndex: number };
 
 type V = { id: string; level: string; word: string; reading: string; meaning: string };
-const VOCAB = [...vocab, ...upper.vocab] as V[];
+const VOCAB: V[] = PRACTICE_VOCAB;
 type G = { id: string; level: string; point: string; meaning: string; exampleJa?: string };
-const GRAMMAR = [...grammar, ...upper.grammar] as G[];
+const GRAMMAR: G[] = PRACTICE_GRAMMAR;
 
 const TARGET_TILES = 8; // タイル総数の目安(答えのモーラ＋ダミー)
 
@@ -116,7 +115,10 @@ export function produceEligible(level: string): V[] {
 // ── 文法 産出(例文の空所に文法語をかなタイルで作る) ─────────
 const isKana = (s: string) => /^[ぁ-ゖァ-ヶーん]+$/.test(s);
 // 文法点のクリーンなかな表層形(だけ/ちゃいけない 等)。複数形は先頭、〜や記号は除去。
-const DRILL_BLANK = grammarDrillBlank as Record<string, { target: string; reading: string }>;
+const DRILL_BLANK: Record<string, { target: string; reading: string }> = {
+  ...grammarDrillBlank,
+  ...Object.fromEntries(PRACTICE_ADDITIONS.grammar.flatMap(({ id, blank }) => blank ? [[id, blank] as const] : [])),
+};
 // 漢字（かな）→ かな で純かな読みを得る(#2: 漢字を含む文法点の読みタイル用)。
 const toKanaReading = (s: string): string =>
   s.replace(/[一-龥々〆ヶ]+（([ぁ-ゖァ-ヶー]+)）/g, '$1').replace(/（[^）]*）/g, '');

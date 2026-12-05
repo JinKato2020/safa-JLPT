@@ -23,6 +23,7 @@ export interface StudiedQuestion {
   furiTarget?: string;
   noTargetRuby?: boolean;
   passage?: string;    // 読解の本文(見出し＋段落)
+  blankNo?: number;    // 文章の文法の本文と対応する空欄番号
   script?: string;     // 聴解の台本(話者ターンは全角空白区切り)
   clipTitle?: string;  // 聴解クリップの見出し
   question: string;

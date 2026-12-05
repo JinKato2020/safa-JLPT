@@ -100,6 +100,7 @@ export function passageStudyAttempts(set: PassageSet, graded: readonly PassageGr
     if (!question) return [];
     return [{
       itemId: question.id, passage, question: question.q ?? '', choices: question.choices,
+        ...(question.blankNo != null ? { blankNo: question.blankNo } : {}),
       answerIndex: question.answerIndex, explain: question.explain, label: question.q || set.passages[0]?.title,
       correct: result.correct, picked: result.picked, studyRefs: passageStudyRefs(set, question),
     }];

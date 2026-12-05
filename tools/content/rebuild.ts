@@ -5,6 +5,8 @@ import { readFileSync, writeFileSync, mkdirSync, readdirSync, statSync } from 'n
 import { join } from 'node:path';
 import { buildManifest } from './manifest.ts';
 import { buildUpperRelease } from './buildUpperRelease.ts';
+import { loadPracticeCatalog, practiceLevelForPath, readPracticeFile } from '../../src/data/content/practiceContent.ts';
+import { PRACTICE_BASELINE } from '../../src/data/content/practiceBaseline.ts';
 
 const OUT = 'content';
 function walk(dir: string): string[] {
@@ -15,6 +17,7 @@ function walk(dir: string): string[] {
 function main() {
   buildUpperRelease();
   const files: Record<string, { text: string; count: number }> = {};
+  const practice: Record<string, unknown> = {};
   for (const abs of walk(OUT)) {
     const rel = abs.slice(OUT.length + 1).split('\\').join('/');
     if (rel === '_manifest.json') continue;
@@ -24,12 +27,18 @@ function main() {
       const j = JSON.parse(text);
       // 上級の試作を含む正本はここで除外し、採用済みIDだけを upper/released.json に収録する。
       if (rel.startsWith('problems/') && ['N2', 'N1'].includes(j.level)) continue;
-      count = rel === 'upper/released.json'
+      if (rel.startsWith('practice/')) {
+        if (!practiceLevelForPath(rel)) throw new Error(`${rel}: practice/v1_N1.json ～ v1_N5.json を使用してください`);
+        practice[rel] = j;
+        const { vocab, grammar, kanji } = readPracticeFile(rel, j);
+        count = vocab.length + grammar.length + kanji.length;
+      } else count = rel === 'upper/released.json'
         ? j.files.reduce((n: number, f: { items: unknown[] }) => n + f.items.length, 0)
         : Array.isArray(j.items) ? j.items.length : (j.items ? Object.keys(j.items).length : 0);
     }
     files[rel] = { text, count };
   }
+  loadPracticeCatalog(practice, PRACTICE_BASELINE, (error) => { throw error; });
   const jsonPaths = Object.keys(files).filter((p) => p.endsWith('.json')).sort();
   const barrel = '// 自動生成(rebuild.ts / build_content.ts)。手で編集しない。content/ の全JSONを静的importする。\n'
     + jsonPaths.map((p, i) => `import f${i} from '../../../content/${p}';`).join('\n')

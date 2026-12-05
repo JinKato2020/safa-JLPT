@@ -27,6 +27,7 @@ import kanjiCards from './words/kanjiCards.json';
 // (起動時にエントリ index.ts が setContentFiles でキャッシュを注入してから本モジュールが読まれる。)
 import { getContentFiles } from './content/source';
 import { rehydrateBanks } from './content/rehydrate';
+import { PRACTICE_VOCAB_EXAMPLES } from './content/practiceCatalog';
 const _R = rehydrateBanks(getContentFiles() as Record<string, any>); // eslint-disable-line @typescript-eslint/no-explicit-any
 import { isUpperLevel, type Category, type Level } from '../engine/engine';
 import type { PassageSet, StudyTargets } from '../quiz/passageSet';
@@ -155,7 +156,7 @@ export interface VocabExample { ja: string; en?: string; }
 // 辞書タブの例文(ja/en)は「同梱 vocabExamplesAi.json = 初期値」＋「OTA配信の content/lexicon/example_* に ja/en があれば上書き」。
 //   ＝例文の日本語/英語はビルド無し(OTA=publish-content.ps1)で修正・配信できる。母語訳(ne等)は exampleIn を参照。
 export const VOCAB_EXAMPLE: Record<string, VocabExample> = (() => {
-  const base = vocabExamplesAi as Record<string, VocabExample>;
+  const base: Record<string, VocabExample> = { ...vocabExamplesAi, ...PRACTICE_VOCAB_EXAMPLES };
   const out: Record<string, VocabExample> = {};
   const ids = new Set<string>([...Object.keys(base), ..._R.EXAMPLE_L10N ? Object.keys(_R.EXAMPLE_L10N) : []]);
   for (const id of ids) {

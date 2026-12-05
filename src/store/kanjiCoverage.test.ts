@@ -6,9 +6,10 @@ import test from 'node:test';
 import assert from 'node:assert/strict';
 import { coverageBars } from './selectors.ts';
 import { recordFacet } from '../review/facetMastery.ts';
-import type { FacetTarget, Facet } from '../review/facetMap.ts';
+import { facetsForUnit, type FacetTarget, type Facet } from '../review/facetMap.ts';
 import type { MasterySlice } from '../review/facetMastery.ts';
 import { KANJI, VOCAB } from '../data';
+import { kanjiListFor } from '../kakitori/list.ts';
 import type { AppState } from './state';
 
 const NOW = 1_700_000_000_000;
@@ -26,9 +27,20 @@ const drill = (m: MasterySlice, targets: FacetTarget[], reps: number): MasterySl
 
 test('母数=N5の漢字数・初期状態のカバーは0', () => {
   const bar = kanjiBar({});
-  const n5count = KANJI.filter((k) => k.type === 'kanji' && k.level === 'N5').length;
+  const n5count = kanjiListFor('N5').length;
   assert.equal(bar.total, n5count);
   assert.equal(bar.learned, 0);
+});
+
+test('上位級の読みと聞き取りの結果を、現在の級の漢字カバー率に数える', () => {
+  for (const level of ['N2', 'N1'] as const) {
+    const [listen, read] = kanjiListFor(level);
+    const practice = drill({}, [...facetsForUnit(listen), ...facetsForUnit(read + '#krecog_read')], 8);
+    const state = { ...mkState(practice), settings: { ...mkState(practice).settings, level } };
+    const bar = coverageBars(state, NOW).find((entry) => entry.key === 'kanji');
+    assert.equal(bar?.total, kanjiListFor(level).length);
+    assert.equal(bar?.learned, 2);
+  }
 });
 
 test('① 語彙を覚えても、含まれる漢字は自動で覚えた扱いにならない(文脈回収の撤去)', () => {

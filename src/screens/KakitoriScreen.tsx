@@ -1,30 +1,27 @@
-// 漢字書き取り(級別・3ステップ)。描画/採点/書き順はエンジンWebView(HanziWriter同梱)に委譲。
-// フロー: 各字を なぞり(外形+アニメ)→見ながら書く→見ないで書く の3段。前進は全て手動[次へ]
-//   (自動前進しない=本人のペース。見ないでは[次へ]まで何度でも書き直せる)。[スキップ]で字ごと飛ばし。
+// 級別の書き取りは問題から始め、字ごとに採点と任意のお手本を表示する。
 import { useEffect, useMemo, useRef, useState } from 'react';
 import { View, Text, Pressable, StyleSheet, ActivityIndicator, Platform, ScrollView, useWindowDimensions } from 'react-native';
 import { SafeAreaView } from 'react-native-safe-area-context';
 import { useNavigation, useRoute, type RouteProp } from '@react-navigation/native';
 import { WebView, type WebViewMessageEvent } from 'react-native-webview';
-import * as Speech from 'expo-speech';
 import * as Haptics from 'expo-haptics';
-import { Audio } from 'expo-av';
 import { Ionicons } from '@expo/vector-icons';
 import { spacing, radius, type as ty, type ThemeColors } from '../theme';
 import { useStudyColors, studyPaper, StudySceneBanner } from '../components/StudyPresentation';
 import { useAppState, useAppActions } from '../store/store';
 import { kanjiListFor, kanjiInfo } from '../kakitori/list';
 import { kakitoriReadingLine } from '../kakitori/prompt';
+import { kanjiPracticeReadings, kanjiPracticeRepresentative } from '../kanji/kanjiPractice';
 import { meaningIn } from '../data';
+import { dictionaryItemById } from '../data/dictView';
 import { romajiOf, KANA_ROWS, kanaRowChars } from '../words/kana';
 import { buildEngineHtml } from '../kakitori/engineHtml';
-import { fetchCharData } from '../kakitori/charData';
+import { fetchCharData, hasCharData } from '../kakitori/charData';
 import { scoreForMistakes } from '../kakitori/scoring';
 import { kakitoriDueToday } from '../kakitori/srs';
 import { kakitoriDrillQueue } from '../kakitori/queue';
 import levelReadings from '../data/dict/kanjiLevelReadings.json';
-import kanjiDrillReps from '../data/words/kanjiDrillReps.json';
-import { playVocab, playKanjiRep } from '../data/vocabAudio';
+import { useStudyAudio } from '../data/useStudyAudio';
 import { vocabIdForWord } from '../words/vocabIndex';
 import type { RootStackParamList } from '../navigation/types';
 import type { Level } from '../engine/engine';
@@ -34,13 +31,17 @@ import LimitReachedSheet from '../pro/LimitReachedSheet';
 import { sendEvent } from '../telemetry/telemetry';
 
 const STEP_KEYS = ['kakitori.step_trace', 'kakitori.step_guided', 'kakitori.step_recall'];
-const SET_SIZE = 5; // 1セット=5字。5字を練習(3段)→同じ5字をヒント無しテスト→セッション終了。
+const SET_SIZE = 5;
 const KOME_SIDE = 64; // お手本の米マスセルの一辺(px)。
 
-function exampleWord(char: string): string {
+function exampleWord(char: string, level: Level): string {
   const arr = (levelReadings as unknown as Record<string, Array<{ examples?: [string, string][] }>>)[char];
   const ex = arr?.find((r) => r.examples && r.examples.length)?.examples?.[0];
-  return ex ? `${ex[0]}（${ex[1]}）` : '';
+  if (!ex) {
+    const rep = kanjiPracticeRepresentative(char, level);
+    return rep?.word ? rep.word + '（' + rep.reading + '）' : '';
+  }
+  return ex[0] + '（' + ex[1] + '）';
 }
 function dayOf(now: number): string { const d = new Date(now); const m = String(d.getMonth() + 1).padStart(2, '0'); const day = String(d.getDate()).padStart(2, '0'); return `${d.getFullYear()}-${m}-${day}`; }
 
@@ -89,72 +90,91 @@ export default function KakitoriScreen() {
     if (singleChar) return [singleChar];
     // 仮名=選んだ行の文字だけ。漢字=級別リストをSRSキューで先頭5字ずつ。
     if (isKana) return kanaRowChars(script as 'hiragana' | 'katakana', rowKey);
-    const source = kanjiListFor(level);
-    if (mode === 'review') { const d = kakitoriDueToday(state.kakitori, dayOf(Date.now())); return (d.length ? d : source).slice(0, SET_SIZE); }
+    const source = kanjiListFor(level).filter(hasCharData);
+    if (mode === 'review') {
+      const inLevel = new Set(source);
+      const due = kakitoriDueToday(state.kakitori, dayOf(Date.now())).filter((ch) => inLevel.has(ch));
+      return (due.length ? due : source).slice(0, SET_SIZE);
+    }
     return kakitoriDrillQueue(state.kakitori, source, dayOf(Date.now())).slice(0, SET_SIZE);
   }, [mode, level, script, rowKey]);
 
   const grid = 'kome' as const; // お手本/キャンバスとも米マスに固定(選択UIは廃止・ユーザー要望)。
   const speed = state.settings.kakitoriSpeed ?? 'normal';
-  const sound = state.settings.kakitoriSound ?? true;
-  const [free] = useState(!!singleChar); // 自由練習は単字(辞書から)のみ。ドリル画面はドリル固定(トグル廃止)。
-  // 自由練習内の3モード選択(なぞり/見て書く/見ないで書く)。採点/前進には関与しない=セッション内stateのみ。
+  const audio = useStudyAudio();
+  const free = Boolean(singleChar);
   const [freeStep, setFreeStepState] = useState(0);
   const readyRef = useRef(false);
-
+  const canvasRef = useRef({ attempt: 0, canGrade: false });
+  const completedCount = useRef(0);
+  const ended = useRef(false);
   const [idx, setIdx] = useState(0);
-  // 2ターン制: 学習ターン(5字を1字ずつ「なぞり/見て書く」から選んで練習)→テストターン(同じ5字を見ずに書いて採点)。
-  const [turn, setTurn] = useState<'learn' | 'test'>('learn');
-  const [learnMode, setLearnMode] = useState(0); // 学習ターンの書き方: 0=なぞり / 1=手本を見て書く(スイッチ)。
+  const [feedback, setFeedback] = useState<number | 'model' | null>(null);
+  const [showingModel, setShowingModel] = useState(false);
   const [loading, setLoading] = useState(true);
   const [error, setError] = useState(false);
 
-  const done = !free && turn === 'test' && idx >= chars.length; // テスト5字完了で終了(自由練習は終了しない)。
+  const done = !free && idx >= chars.length;
   const char = idx < chars.length ? chars[idx] : '';
   const info = char ? kanjiInfo(char) : undefined;
-  const reading = isKana ? romajiOf(char) : kakitoriReadingLine(char);
+  const rep = !isKana && !free && char ? kanjiPracticeRepresentative(char, level) : undefined;
+  const maskedWord = rep?.word.includes(char) ? rep.word.split(char).join('□') : undefined;
+  const reading = isKana ? romajiOf(char) :
+    maskedWord && rep && feedback === null ? maskedWord + '（' + rep.reading + '）' : kakitoriReadingLine(char);
+  const l1 = meaningL1(state.settings);
+  const exampleId = rep?.word ? vocabIdForWord(rep.word, rep.reading) : null;
+  const exampleGloss = maskedWord && rep && rep.word !== char
+    ? (exampleId ? meaningIn(exampleId, l1) || dictionaryItemById(exampleId)?.meaning : undefined)
+      || kanjiPracticeReadings(char, level).flatMap((row) => row.examples)
+        .find((row) => row.word === rep.word && row.reading === rep.reading)?.gloss
+    : undefined;
   const meaning = isKana ? t(script === 'hiragana' ? 'common.hiragana' : 'common.katakana')
-    : meaningIn(char, meaningL1(state.settings)) || info?.meaning || '';
-  // 実効ステップ(WebViewへ渡す): 自由練習=freeStep / 学習ターン=選択中の書き方 / テストターン=見ないで(2)。
-  const effStep = free ? freeStep : (turn === 'learn' ? learnMode : 2);
+    : exampleGloss || meaningIn(char, l1) || info?.meaning || '';
+  const effStep = free ? freeStep : showingModel ? 0 : 2;
+  const practice = free || showingModel;
+  const answerVisible = free ? effStep !== 2 : feedback !== null;
+  const example = !isKana && answerVisible
+    ? rep?.word ? rep.word + '（' + rep.reading + '）' : exampleWord(char, level)
+    : '';
   const stars = char ? (state.kakitori?.[char]?.stars ?? 0) : 0;
 
-  const inject = (code: string) => { webRef.current?.injectJavaScript(`try{${code}}catch(e){window.ReactNativeWebView&&window.ReactNativeWebView.postMessage(JSON.stringify({type:'error',msg:String(e)}))}; true;`); };
+  const inject = (code: string, attempt = canvasRef.current.attempt) => {
+    webRef.current?.injectJavaScript(`try{${code}}catch(e){window.ReactNativeWebView&&window.ReactNativeWebView.postMessage(JSON.stringify({type:'error',attempt:${attempt}}))}; true;`);
+  };
 
   // 書き切ったら少し見せてから青線を自動クリア＝同じ段の練習を続けられる(自動前進はしない/ユーザー要望)。
   const resetTimer = useRef<ReturnType<typeof setTimeout> | null>(null);
   const cancelReset = () => { if (resetTimer.current) { clearTimeout(resetTimer.current); resetTimer.current = null; } };
   const scheduleReset = () => { cancelReset(); resetTimer.current = setTimeout(() => { resetTimer.current = null; if (readyRef.current) inject('KW.clear()'); }, 700); };
-  useEffect(() => cancelReset, []);
+  useEffect(() => () => {
+    cancelReset();
+    readyRef.current = false;
+    canvasRef.current.attempt++;
+  }, []);
 
   // 指定字をロード→現モードで開始。字形データはRNが取得しWebViewへ注入。
-  const loadChar = async (ch: string, st: number) => {
+  const loadChar = async (ch: string, st: number, drawFreely: boolean) => {
     if (!ch || !readyRef.current) return;
     cancelReset(); // 別の字/段へ移る時は保留中の自動クリアを取り消す(次字を消さない)。
+    const attempt = canvasRef.current.attempt + 1;
+    canvasRef.current = { attempt, canGrade: !drawFreely && feedback === null };
     setLoading(true); setError(false);
     try {
       const data = await fetchCharData(ch);
-      inject(`KW.setColors(${JSON.stringify({ stroke: c.ink, outline: c.line, grid: c.mute, highlight: c.green })}); KW.setGrid(${JSON.stringify(grid)}); KW.setSpeed(${JSON.stringify(speed)}); KW.load(${JSON.stringify(ch)}, ${JSON.stringify(data)});`);
-      if (free) inject(`KW.setFreeStep(${st})`); else inject(`KW.setStep(${st})`);
+      if (canvasRef.current.attempt !== attempt) return;
+      const setup = `KW.setColors(${JSON.stringify({ stroke: c.ink, outline: c.line, grid: c.mute, highlight: c.green })}); KW.setGrid(${JSON.stringify(grid)}); KW.setSpeed(${JSON.stringify(speed)}); KW.load(${JSON.stringify(ch)}, ${JSON.stringify(data)});`;
+      const start = drawFreely ? 'KW.setFreeStep' : 'KW.setStep';
+      inject(`${setup}${start}(${st},${attempt});`, attempt);
+    } catch {
+      if (canvasRef.current.attempt !== attempt) return;
       setLoading(false);
-    } catch { setLoading(false); setError(true); }
+      setError(true);
+    }
   };
 
-  useEffect(() => { if (readyRef.current && !done) loadChar(char, effStep); }, [grid, speed, free, freeStep]);
-  // 仮名: 行を切り替えたら先頭字・学習ターンのなぞりから。
-  useEffect(() => {
-    if (singleChar || !isKana) return;
-    setIdx(0); setTurn('learn'); setLearnMode(0);
-    if (readyRef.current && chars.length) loadChar(chars[0], 0);
-    // eslint-disable-next-line react-hooks/exhaustive-deps
-  }, [rowKey]);
-
-  useEffect(() => { Audio.setAudioModeAsync({ playsInSilentModeIOS: true }).catch(() => {}); }, []);
+  useEffect(() => { if (readyRef.current && !done) void loadChar(char, effStep, practice); }, [char, effStep, practice, speed]);
 
   const speakReading = (ch: string): string => {
-    // 発話は curated 代表(自然)読みを優先。雨→あめ(×ウ「う」)。全612件がひらがな自然読みで音読み単発を回避。
-    const rep = (kanjiDrillReps as Record<string, { reading: string }>)[ch]?.reading;
-    if (rep) return rep;
     const r = kakitoriReadingLine(ch);
     if (r) return r.split('・')[0].replace(/[（）]/g, '');
     const info = kanjiInfo(ch);            // 読み欠けは kanji.json の音/訓 先頭へフォールバック
@@ -163,48 +183,54 @@ export default function KakitoriScreen() {
     return on || kun || '';
   };
   // 音声は「漢字聞き取り」と同一: playVocab(配信mp3) → playKanjiRep(kanji/<字>.mp3) → TTSフォールバック(自然読み)。
-  const speak = (ch: string, opts?: { manual?: boolean }) => {
-    if (!opts?.manual && !sound) return;   // 自動読み上げのみ設定に従う。手動🎧は常時
-    const rep = (kanjiDrillReps as Record<string, { word: string; reading: string }>)[ch];
-    const reading = rep?.reading || speakReading(ch);
-    const vocabId = rep?.word && rep?.reading ? vocabIdForWord(rep.word, rep.reading) : null;
-    const fallback = () => { if (reading) Speech.speak(reading, { language: 'ja-JP' }); };
-    Speech.stop();
-    if (vocabId) playVocab(vocabId).then((ok) => { if (!ok) fallback(); });
-    else playKanjiRep(ch).then((ok) => { if (!ok) fallback(); });
+  const speak = () => {
+    if (isKana) { void audio.play(char); return; }
+    const spokenExample = rep ?? kanjiPracticeRepresentative(char, level);
+    const vocabId = spokenExample ? vocabIdForWord(spokenExample.word, spokenExample.reading) : null;
+    void audio.play(spokenExample?.reading || speakReading(char), vocabId, char);
   };
 
-  // 前進は全て手動([次へ]/[スキップ])。
-  // 学習ターン: 選んだ書き方(なぞり/見て書く)で1字ずつ練習→[次へ]で次字。5字終わったらテストターンへ。
-  // テストターン: 見ずに1字ずつ書いて採点→[次へ]で次字。5字終わったら done。
+  const leaveChar = () => {
+    void audio.stop();
+    cancelReset();
+    canvasRef.current = { attempt: canvasRef.current.attempt + 1, canGrade: false };
+    setFeedback(null);
+    setShowingModel(false);
+    setLoading(true);
+  };
   const advance = () => {
-    if (free) return;
-    if (turn === 'learn') {
-      if (idx + 1 < chars.length) { setIdx(idx + 1); loadChar(chars[idx + 1], learnMode); }
-      else { setTurn('test'); setIdx(0); loadChar(chars[0], 2); } // 学習5字完了 → 見ずにテストへ
-      return;
-    }
-    if (idx + 1 < chars.length) { setIdx(idx + 1); loadChar(chars[idx + 1], 2); }
-    else {
-      setIdx(chars.length); // テスト5字完了 → done画面へ
-      if (chars.length > 0 && state.settings.telemetry !== false) {
-        void sendEvent('session_complete', { mode: 'kakitori', scored: chars.length, sessionId: route.key }, level);
+    if (free || ended.current) return;
+    leaveChar();
+    setIdx(idx + 1);
+    if (idx + 1 === chars.length) {
+      ended.current = true;
+      if (completedCount.current && state.settings.telemetry !== false) {
+        void sendEvent('session_complete', { mode: 'kakitori', scored: completedCount.current, sessionId: route.key }, level);
       }
     }
   };
-  const skipChar = () => { if (!free) advance(); }; // スキップ=このターンの次の字へ
-  // 自由練習: 3モード(なぞり/見て/見ないで)を直接選ぶ。学習ターン: なぞり↔見て書くのスイッチ。
-  const goStep = (i: number) => {
-    if (free) { setFreeStepState(i); return; }
-    if (done || turn !== 'learn') return; // テストターンは見ずに固定=切替不可
-    setLearnMode(i);
-    if (readyRef.current) loadChar(char, i);
+  const chooseKanaRow = (key: string) => {
+    if (key === rowKey) return;
+    leaveChar();
+    completedCount.current = 0;
+    setIdx(0);
+    setRowKey(key);
+  };
+  const showModel = () => {
+    if (loading || error || !readyRef.current) return;
+    if (practice) { inject('KW.showAnswer()'); return; }
+    canvasRef.current.canGrade = false;
+    setFeedback((value) => value ?? 'model');
+    setShowingModel(true);
   };
 
   const onMessage = (e: WebViewMessageEvent) => {
-    let m: { type?: string; mistakes?: number };
+    let m: { type?: string; mistakes?: number; attempt?: number };
     try { m = JSON.parse(e.nativeEvent.data); } catch { return; }
-    if (m.type === 'ready') { readyRef.current = true; if (!done) loadChar(char, effStep); return; }
+    if (m.type === 'ready') { readyRef.current = true; if (!done) void loadChar(char, effStep, practice); return; }
+    if (m.attempt !== canvasRef.current.attempt) return;
+    if (m.type === 'started') { setLoading(false); return; }
+    if (m.type === 'error') { setLoading(false); setError(true); return; }
     if (m.type === 'mistake') { Haptics.impactAsync(Haptics.ImpactFeedbackStyle.Light).catch(() => {}); return; }
     // 自由練習(なぞり/見て書く/見ないで)の完了: 記録も前進もせず、青線だけ自動リセット＝続けて練習可。
     if (m.type === 'freeComplete') {
@@ -213,17 +239,13 @@ export default function KakitoriScreen() {
       return;
     }
     if (m.type === 'complete') {
-      if (free) return;
-      // テストターン(見ずに書く)の完成だけを採点・記録=SRSスケジュール＋write面(step3)へ底上げ。
-      // 学習ターン(なぞり/見て書く)は練習なので記録しない(何度でも書き直せる)。前進は[次へ]で本人が選ぶ。
-      if (turn === 'test') {
-        const score = scoreForMistakes(m.mistakes ?? 0);
-        recordKakitori(char, 3, score, { skipped: false, now: Date.now() });
-      }
+      if (!canvasRef.current.canGrade || !char) return;
+      canvasRef.current.canGrade = false;
+      const score = scoreForMistakes(m.mistakes ?? 0);
+      completedCount.current++;
+      setFeedback(score);
+      recordKakitori(char, 3, score, { skipped: false, now: Date.now() });
       Haptics.notificationAsync(Haptics.NotificationFeedbackType.Success).catch(() => {});
-      // 書き切ったら少し見せてから青線を自動クリア＝続けて練習できる。
-      scheduleReset();
-      // 完了後の自動発音は行わない(ユーザー要望)。読み上げは手動🎧のみ。
     }
   };
 
@@ -259,7 +281,7 @@ export default function KakitoriScreen() {
         {isKana && !singleChar && (
           <ScrollView horizontal showsHorizontalScrollIndicator={false} contentContainerStyle={s.rowSel}>
             {KANA_ROWS.map((r) => (
-              <Pressable key={r.key} onPress={() => setRowKey(r.key)} style={[s.rowChip, rowKey === r.key && s.rowChipOn]}>
+              <Pressable key={r.key} onPress={() => chooseKanaRow(r.key)} style={[s.rowChip, rowKey === r.key && s.rowChipOn]}>
                 <Text style={[s.rowChipTxt, rowKey === r.key && s.rowChipTxtOn]}>{r.label}</Text>
               </Pressable>
             ))}
@@ -271,45 +293,27 @@ export default function KakitoriScreen() {
               <View testID="kakitori-reading" style={s.infoReadings}>
                 {reading.split('・').map((part, i) => <Text key={i} style={s.infoReading}>{i > 0 ? '・' : ''}{part}</Text>)}
               </View>
-              <Pressable accessibilityRole="button" accessibilityLabel={t('worddrill.listen')} style={s.audioButton}
-                onPress={() => (isKana ? (Speech.stop(), Speech.speak(char, { language: 'ja-JP' })) : speak(char, { manual: true }))}>
+              <Pressable accessibilityRole="button" accessibilityLabel={t('worddrill.listen')} style={s.audioButton} onPress={speak}>
                 <Ionicons name="headset-outline" size={26} color={c.blue} />
               </Pressable>
             </View>
             <View style={s.infoRow}>
-              {/* 見ないで書く段では字形を隠す。読みと意味はヒントとして常に残す。 */}
-              <KomeCell ch={effStep === 2 ? '？' : char} s={s} />
-              <Text testID="kakitori-meaning" style={s.infoMeaning}>{meaning}</Text>
+              <KomeCell ch={answerVisible ? char : '？'} s={s} />
+              <Text testID="kakitori-meaning" style={s.infoMeaning}>{!answerVisible && char ? meaning.split(char).join('□') : meaning}</Text>
             </View>
-            {!isKana && !!exampleWord(char) && effStep !== 2 && <Text style={s.infoExample}>{t('kakitori.model')}: {exampleWord(char)}</Text>}
+            {example !== '' && <Text style={s.infoExample}>{example}</Text>}
+            {typeof feedback === 'number' && <Text testID="kakitori-score" accessibilityLiveRegion="polite" style={s.score}>{t('kakitori.score', { n: feedback })}</Text>}
           </View>
         </View>
 
-        {/* 自由練習=3モード直接選択。ドリル/仮名=2ターン制。学習ターンは「なぞり/見て書く」をスイッチで選び、
-            テストターンは見ずに書く固定。 */}
-        {free ? (
+        {free && (
           <View style={s.dots}>
             {[0, 1, 2].map((i) => (
-              <Pressable key={i} style={s.dotWrap} onPress={() => goStep(i)} hitSlop={6}>
+              <Pressable key={i} style={s.dotWrap} onPress={() => setFreeStepState(i)} hitSlop={6}>
                 <View style={[s.dot, i === effStep && s.dotOn]} />
                 <Text style={[s.dotLabel, i === effStep && s.dotLabelOn]}>{t(STEP_KEYS[i])}</Text>
               </Pressable>
             ))}
-          </View>
-        ) : turn === 'learn' ? (
-          <View style={s.turnBox}>
-            <Text style={s.turnLabel}>① {t('kakitori.turn_learn')}　{idx + 1} / {chars.length}</Text>
-            <View style={s.switchRow}>
-              {[0, 1].map((i) => (
-                <Pressable key={i} style={[s.switchBtn, i === learnMode && s.switchBtnOn]} onPress={() => goStep(i)}>
-                  <Text style={[s.switchTxt, i === learnMode && s.switchTxtOn]}>{t(STEP_KEYS[i])}</Text>
-                </Pressable>
-              ))}
-            </View>
-          </View>
-        ) : (
-          <View style={s.turnBox}>
-            <Text style={s.turnLabelTest}>② {t('kakitori.turn_test')}・{t('kakitori.step_recall')}　{idx + 1} / {chars.length}</Text>
           </View>
         )}
 
@@ -318,23 +322,32 @@ export default function KakitoriScreen() {
             style={s.web} scrollEnabled={false} javaScriptEnabled domStorageEnabled />
           {loading && <View style={s.loader}><ActivityIndicator color={c.blue} /><Text style={s.loaderTxt}>{t('kakitori.loading_char')}</Text></View>}
           {error && <View style={s.loader}><Text style={s.loaderTxt}>{t('kakitori.load_error')}</Text>
-            <Pressable style={s.doneBtn} onPress={() => loadChar(char, effStep)}><Text style={s.doneBtnTxt}>{t('kakitori.retry')}</Text></Pressable></View>}
+            <Pressable style={s.doneBtn} onPress={() => { void loadChar(char, effStep, practice); }}><Text style={s.doneBtnTxt}>{t('kakitori.retry')}</Text></Pressable></View>}
         </View>
 
-        {/* お手本を見る/クリア。米マスグリッドは常時(選択UIは廃止)。仮名の見て書く/見ないでランダムも廃止=上の見出しタップで切替。 */}
-        <View style={s.toolbar}>
-          {/* お手本はヒント。見ないで(step2)では隠してヒント無しにする。 */}
-          {effStep !== 2 && (
-            <Pressable onPress={() => { if (readyRef.current) inject('KW.showAnswer()'); }} style={s.tool}><Text style={s.toolTxt}>↻ {t('kakitori.show_model')}</Text></Pressable>
-          )}
-          <Pressable onPress={() => { if (readyRef.current) inject('KW.clear()'); }} style={s.tool}><Text style={s.toolTxt}>{t('kakitori.clear')}</Text></Pressable>
-        </View>
+        {(practice || feedback === null) && (
+          <View style={s.toolbar}>
+            {free && effStep !== 2 && (
+              <Pressable accessibilityRole="button" onPress={showModel} style={s.tool}><Text style={s.toolTxt}>{t('kakitori.show_model')}</Text></Pressable>
+            )}
+            <Pressable accessibilityRole="button" onPress={() => { void loadChar(char, effStep, practice); }} style={s.tool}><Text style={s.toolTxt}>{t('kakitori.clear')}</Text></Pressable>
+          </View>
+        )}
 
       </ScrollView>
       {!free && (
         <View style={s.actions}>
-          <Pressable accessibilityRole="button" style={[s.actBtn, s.actGhost]} onPress={skipChar}><Text style={s.actGhostTxt}>{t('kakitori.skip')}</Text></Pressable>
-          <Pressable testID="kakitori-next-fixed" accessibilityRole="button" style={[s.actBtn, s.actPrimary]} onPress={advance}><Text style={s.actPrimaryTxt}>{(turn === 'learn' && idx + 1 >= chars.length) ? t('kakitori.to_test') : t('kakitori.next')} →</Text></Pressable>
+          {feedback === null && <Pressable accessibilityRole="button" style={[s.actBtn, s.actGhost]} onPress={advance}>
+            <Text style={s.actGhostTxt}>{t('kakitori.skip')}</Text>
+          </Pressable>}
+          <Pressable accessibilityRole="button" accessibilityState={{ disabled: loading || error }} disabled={loading || error}
+            style={[s.actBtn, s.actGhost, (loading || error) && s.actDisabled]} onPress={showModel}>
+            <Text style={s.actGhostTxt}>{t('kakitori.show_model')}</Text>
+          </Pressable>
+          <Pressable testID="kakitori-next-fixed" accessibilityRole="button" accessibilityState={{ disabled: feedback === null }}
+            disabled={feedback === null} style={[s.actBtn, s.actPrimary, feedback === null && s.actDisabled]} onPress={advance}>
+            <Text style={s.actPrimaryTxt}>{t(idx + 1 === chars.length ? 'answer.finish' : 'kakitori.next')}</Text>
+          </Pressable>
         </View>
       )}
     </SafeAreaView>
@@ -373,27 +386,20 @@ const makeStyles = (c: ThemeColors) => StyleSheet.create({
   infoReading: { fontSize: 20, lineHeight: 29, fontWeight: '800', color: c.blueDark },
   infoMeaning: { flex: 1, fontSize: 17, lineHeight: 25, fontWeight: '700', color: c.ink },
   infoExample: { fontSize: ty.small, lineHeight: 18, color: c.mute },
+  score: { fontSize: ty.body, fontWeight: '800', color: c.green },
   dots: { flexDirection: 'row', justifyContent: 'center', gap: spacing.xl, marginTop: spacing.md },
   dotWrap: { alignItems: 'center', gap: 4 }, dot: { width: 12, height: 12, borderRadius: 6, backgroundColor: c.line },
   dotOn: { backgroundColor: c.blue }, dotLabel: { fontSize: ty.small, color: c.mute }, dotLabelOn: { color: c.blue, fontWeight: '800' },
-  // 2ターン制の見出し＋学習ターンの書き方スイッチ(なぞり/見て書く)。
-  turnBox: { alignItems: 'center', gap: spacing.sm, marginTop: spacing.md },
-  turnLabel: { fontSize: ty.body, fontWeight: '800', color: c.ink },
-  turnLabelTest: { fontSize: ty.body, fontWeight: '800', color: c.blue },
-  switchRow: { flexDirection: 'row', gap: spacing.sm, backgroundColor: c.bgSoft, borderRadius: radius.pill, padding: 3, borderWidth: 1, borderColor: c.line },
-  switchBtn: { paddingVertical: 8, paddingHorizontal: spacing.lg, borderRadius: radius.pill },
-  switchBtnOn: { backgroundColor: c.blue },
-  switchTxt: { fontSize: ty.small, fontWeight: '800', color: c.ink2 },
-  switchTxtOn: { color: '#fff' },
   canvas: { alignSelf: 'center', borderRadius: radius.lg, borderWidth: 1, borderColor: c.line, backgroundColor: c.surface, overflow: 'hidden', marginTop: spacing.md },
   web: { flex: 1, backgroundColor: 'transparent' },
   loader: { ...StyleSheet.absoluteFillObject, alignItems: 'center', justifyContent: 'center', gap: spacing.sm, backgroundColor: c.surface },
   loaderTxt: { fontSize: ty.small, color: c.mute },
   toolbar: { flexDirection: 'row', justifyContent: 'center', flexWrap: 'wrap', gap: spacing.sm, marginTop: spacing.md, paddingHorizontal: spacing.lg },
   tool: { paddingVertical: spacing.xs, paddingHorizontal: spacing.md, borderRadius: radius.md, backgroundColor: c.bgSoft, borderWidth: 1, borderColor: c.line },
-  toolOn: { backgroundColor: c.blue, borderColor: c.blue }, toolTxt: { fontSize: ty.small, fontWeight: '700', color: c.ink }, toolTxtOn: { color: '#fff' },
+  toolTxt: { fontSize: ty.small, fontWeight: '700', color: c.ink },
   actions: { flexDirection: 'row', gap: spacing.sm, paddingHorizontal: spacing.lg, paddingVertical: spacing.sm, borderTopWidth: 1, borderTopColor: c.line, backgroundColor: c.surface },
   actBtn: { flex: 1, minHeight: 48, paddingVertical: spacing.sm, paddingHorizontal: spacing.sm, borderRadius: radius.md, alignItems: 'center', justifyContent: 'center' },
   actGhost: { backgroundColor: c.bgSoft, borderWidth: 1, borderColor: c.line }, actGhostTxt: { textAlign: 'center', fontSize: ty.body, fontWeight: '800', color: c.mute },
   actPrimary: { flex: 2, backgroundColor: c.blue }, actPrimaryTxt: { textAlign: 'center', fontSize: ty.body, fontWeight: '800', color: '#fff' },
+  actDisabled: { opacity: 0.5 },
 });

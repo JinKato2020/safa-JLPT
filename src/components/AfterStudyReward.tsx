@@ -266,7 +266,11 @@ export default function AfterStudyReward({ words = [], reviewByRef, reviewList, 
                 size={18}
                 color={rq.correct === false ? c.red : rq.correct === true ? c.green : c.mute}
               />
-              <Text style={s.qrowLabel} numberOfLines={1}>{rq.label || rq.question || rq.prompt || t('reward.q_n', { n: i + 1 })}</Text>
+              <Text style={s.qrowLabel} numberOfLines={1}>
+                {rq.blankNo != null
+                  ? [t('reward.q_n', { n: rq.blankNo }), rq.label].filter(Boolean).join(' · ')
+                  : rq.label || rq.question || rq.prompt || t('reward.q_n', { n: i + 1 })}
+              </Text>
               <Ionicons name="chevron-forward" size={18} color={c.faint} />
             </Pressable>
           ))}

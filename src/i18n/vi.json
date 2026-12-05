@@ -472,6 +472,7 @@
   "profile.title": "Cài đặt",
   "passage.blankLabel": "{n}",
   "passage.grade": "Kiểm tra đáp án",
+  "passage.answered_progress": "Đã trả lời {done}/{total}",
   "passage.hint": "Vui lòng trả lời tất cả các câu hỏi.",
   "passage.showTrans": "Xem bản dịch",
   "passage.hideTrans": "Ẩn bản dịch",

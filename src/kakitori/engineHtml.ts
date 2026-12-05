@@ -16,7 +16,7 @@ export function buildEngineHtml(): string {
 <div id="wrap"><svg id="grid"></svg><div id="t"></div></div>
 <script>${HANZI_WRITER_JS}</script>
 <script>
-var writer=null, curChar=null, curData=null, curStep=0, free=false;
+var writer=null, curChar=null, curData=null, curStep=0, curAttempt=0, free=false;
 var COLORS={stroke:'#2f7bf6',outline:'#cbd5e1',grid:'#94a3b8',highlight:'#22c55e'};
 var SPEED={slow:0.5,normal:1,fast:2}, DELAY={slow:320,normal:180,fast:90}, speed='normal';
 function post(o){if(window.ReactNativeWebView)window.ReactNativeWebView.postMessage(JSON.stringify(o));}
@@ -42,6 +42,7 @@ KW.setGrid=function(kind){window._grid=kind;drawGrid(kind);};
 KW.setSpeed=function(s){speed=s;};
 KW.load=function(char,dataJson){curChar=char;curData=typeof dataJson==='string'?JSON.parse(dataJson):dataJson;post({type:'loaded',char:char});};
 function make(opts){
+  if(writer&&writer.cancelQuiz)writer.cancelQuiz();
   document.getElementById('t').innerHTML='';
   var S=size();
   return HanziWriter.create('t',curChar,Object.assign({
@@ -51,8 +52,8 @@ function make(opts){
     charDataLoader:function(c,onComplete){onComplete(curData);}
   },opts));
 }
-KW.setStep=function(step){
-  curStep=step;free=false;
+KW.setStep=function(step,attempt){
+  curStep=step;curAttempt=attempt;free=false;
   var showOutline=(step===0);
   var len=(step===2?1.0:(step===1?1.2:1.4));
   writer=make({showCharacter:false,showOutline:showOutline,leniency:len});
@@ -60,20 +61,20 @@ KW.setStep=function(step){
   writer.quiz({
     showHintAfterMisses: step===0?1:(step===1?3:999),
     highlightOnComplete:true,
-    onMistake:function(s){post({type:'mistake',stroke:s.strokeNum});},
-    onComplete:function(s){post({type:'complete',mistakes:s.totalMistakes});}
+    onMistake:function(s){post({type:'mistake',stroke:s.strokeNum,attempt:attempt});},
+    onComplete:function(s){post({type:'complete',mistakes:s.totalMistakes,attempt:attempt});}
   });
-  post({type:'started',step:step});
+  post({type:'started',step:step,attempt:attempt});
 };
 KW.setFree=function(on){
   free=on;
   // on: enter free practice(採点/前進なし・なぞり相当の既定). off: caller(RN)が続けて KW.setStep(...) で再初期化する契約。
   if(on){writer=make({showCharacter:false,showOutline:true,leniency:2.0});writer.quiz({showHintAfterMisses:1,highlightOnComplete:false});post({type:'started',step:-1});}
 };
-KW.setFreeStep=function(step){
+KW.setFreeStep=function(step,attempt){
   // 自由練習内のモード選択(なぞり/見て書く/見ないで書く)。setStepと同じ外形/ゴースト/leniencyだが
-  // onComplete/onMistakeを登録しない=採点イベントをpostしない(前進/記録が起きない契約)。
-  curStep=step;free=true;
+  // 完了時は自由練習用のイベントだけを返す。採点や前進には使わない。
+  curStep=step;curAttempt=attempt;free=true;
   var showOutline=(step===0);
   var len=(step===2?1.0:(step===1?1.2:1.4));
   writer=make({showCharacter:false,showOutline:showOutline,leniency:len});
@@ -81,13 +82,13 @@ KW.setFreeStep=function(step){
   writer.quiz({
     showHintAfterMisses: step===0?1:(step===1?3:999),
     highlightOnComplete:true,
-    onComplete:function(s){post({type:'freeComplete'});}
+    onComplete:function(s){post({type:'freeComplete',attempt:attempt});}
   });
-  post({type:'started',step:-1});
+  post({type:'started',step:-1,attempt:attempt});
 };
 KW.animate=function(){if(writer)writer.animateCharacter();};
 KW.showAnswer=function(){if(!writer)return;writer.showOutline();writer.animateCharacter();};
-KW.clear=function(){if(writer&&writer.cancelQuiz){writer.cancelQuiz();} if(free){KW.setFreeStep(curStep);} else {KW.setStep(curStep);}};
+KW.clear=function(){if(free){KW.setFreeStep(curStep,curAttempt);} else {KW.setStep(curStep,curAttempt);}};
 window.KW=KW;
 // あ/ぬ等「自分の線が交差する」筆画で、交差から先が途切れる(最後まで筆が続かない)問題の"本命"対策。
 // HanziWriter は中心線を stroke-dasharray="L,L" で伸ばして描く(L=内部計算の線長)が、path に

@@ -5,7 +5,7 @@
     tools\publish-content.ps1 -NoCommit                                  # commit済み・配信だけ
     tools\publish-content.ps1 -Message "..." -DryRun                     # 検証まで（push しない）
 
-  使う場面: 問題の本文/設問/選択肢/解説やその翻訳＝content JSON を変えた時。
+  使う場面: 試験問題、練習素材 (content/practice/)、解説・翻訳などの content JSON を変えた時。
             端末は起動時に R2 の _manifest.json を見て差分DL→次回起動で反映（ビルド不要）。
 
   やること: manifest再生成 → content検証 → commit → push → 教材配信ワークフローを起動。
@@ -51,6 +51,7 @@ $tests = @(
   'tools/content/validate.test.ts'
   'src/data/content/rehydrate.test.ts'
   'src/data/content/otaDiff.test.ts'
+  'src/data/content/practiceContent.test.ts'
   'src/data/content/explainTransPolicy.test.ts'
   'src/data/exam/passageTransNe.test.ts'
 )

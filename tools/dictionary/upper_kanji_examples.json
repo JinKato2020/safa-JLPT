@@ -3233,5 +3233,701 @@
       "source": "https://www.aozora.gr.jp/cards/001331/card48284.html",
       "referenceOnly": true
     }
+  ],
+  "n5-k-x3": [
+    {
+      "type": "on",
+      "reading": "じょう",
+      "word": "丈夫",
+      "wordReading": "じょうぶ",
+      "gloss": "strong, solid, durable",
+      "source": "語彙正本"
+    }
+  ],
+  "n2-k-x1": [
+    {
+      "type": "kun",
+      "reading": "もうける",
+      "word": "儲ける",
+      "wordReading": "もうける",
+      "gloss": "to earn, to have (bear, beget) a child",
+      "source": "語彙正本"
+    },
+    {
+      "type": "kun",
+      "reading": "もうかる",
+      "word": "儲かる",
+      "wordReading": "もうかる",
+      "gloss": "to be profitable, to yield a profit",
+      "source": "語彙正本"
+    }
+  ],
+  "n2-k-x2": [
+    {
+      "type": "kun",
+      "reading": "すごい",
+      "word": "凄い",
+      "wordReading": "すごい",
+      "gloss": "terrific, great",
+      "source": "語彙正本"
+    }
+  ],
+  "n2-k-x3": [
+    {
+      "type": "kun",
+      "reading": "そる",
+      "word": "剃る",
+      "wordReading": "そる",
+      "gloss": "to shave",
+      "source": "語彙正本"
+    }
+  ],
+  "n2-k-x4": [
+    {
+      "type": "kun",
+      "reading": "むく",
+      "word": "剥く",
+      "wordReading": "むく",
+      "gloss": "to peel, to skin",
+      "source": "語彙正本"
+    },
+    {
+      "type": "kun",
+      "reading": "はがす",
+      "word": "剥がす",
+      "wordReading": "はがす",
+      "gloss": "to tear off, to peel off, to rip off",
+      "source": "語彙正本"
+    }
+  ],
+  "n2-k-x5": [
+    {
+      "type": "kun",
+      "reading": "におう",
+      "word": "匂う",
+      "wordReading": "におう",
+      "gloss": "to be fragrant, to smell",
+      "source": "語彙正本"
+    },
+    {
+      "type": "kun",
+      "reading": "におい",
+      "word": "匂い",
+      "wordReading": "におい",
+      "gloss": "odor, smell",
+      "source": "語彙正本"
+    }
+  ],
+  "n2-k-x6": [
+    {
+      "type": "kun",
+      "reading": "つる",
+      "word": "吊る",
+      "wordReading": "つる",
+      "gloss": "to hang",
+      "source": "語彙正本"
+    },
+    {
+      "type": "kun",
+      "reading": "つるす",
+      "word": "吊す",
+      "wordReading": "つるす",
+      "gloss": "to hang",
+      "source": "語彙正本"
+    }
+  ],
+  "n1-k-x1": [
+    {
+      "type": "kun",
+      "reading": "あきれる",
+      "word": "呆れる",
+      "wordReading": "あきれる",
+      "gloss": "to be shocked, to be appalled",
+      "source": "語彙正本"
+    }
+  ],
+  "n1-k-x2": [
+    {
+      "type": "kun",
+      "reading": "うそ",
+      "word": "嘘",
+      "wordReading": "うそ",
+      "gloss": "lie",
+      "source": "語彙正本"
+    }
+  ],
+  "n1-k-x3": [
+    {
+      "type": "kun",
+      "reading": "かむ",
+      "word": "噛む",
+      "wordReading": "かむ",
+      "gloss": "to bite, to chew",
+      "source": "語彙正本"
+    }
+  ],
+  "n4-k-x2": [
+    {
+      "type": "on",
+      "reading": "ぼう",
+      "word": "寝坊",
+      "wordReading": "ねぼう",
+      "gloss": "sleeping in late",
+      "source": "語彙正本"
+    }
+  ],
+  "n2-k-x7": [
+    {
+      "type": "kun",
+      "reading": "ふさぐ",
+      "word": "塞ぐ",
+      "wordReading": "ふさぐ",
+      "gloss": "to stuff, to close up, to block (up)",
+      "source": "語彙正本"
+    }
+  ],
+  "n2-k-x8": [
+    {
+      "type": "kun",
+      "reading": "ごみ",
+      "word": "塵",
+      "wordReading": "ごみ",
+      "gloss": "garbage, litter",
+      "source": "語彙正本"
+    },
+    {
+      "type": "kun",
+      "reading": "ちり",
+      "word": "塵紙",
+      "wordReading": "ちりがみ",
+      "gloss": "tissue paper, toilet paper",
+      "source": "語彙正本"
+    }
+  ],
+  "n1-k-x4": [
+    {
+      "type": "on",
+      "reading": "と",
+      "word": "嫉妬",
+      "wordReading": "しっと",
+      "gloss": "jealousy",
+      "source": "語彙正本"
+    },
+    {
+      "type": "kun",
+      "reading": "ねたむ",
+      "word": "妬む",
+      "wordReading": "ねたむ",
+      "gloss": "to be jealous, to be envious",
+      "source": "語彙正本"
+    }
+  ],
+  "n2-k-x9": [
+    {
+      "type": "kun",
+      "reading": "あてる",
+      "word": "宛てる",
+      "wordReading": "あてる",
+      "gloss": "to address, to put",
+      "source": "語彙正本"
+    }
+  ],
+  "n2-k-x10": [
+    {
+      "type": "kun",
+      "reading": "くず",
+      "word": "屑",
+      "wordReading": "くず",
+      "gloss": "waste, scrap",
+      "source": "語彙正本"
+    }
+  ],
+  "n1-k-x5": [
+    {
+      "type": "on",
+      "reading": "きん",
+      "word": "雑巾",
+      "wordReading": "ぞうきん",
+      "gloss": "house-cloth, dust cloth",
+      "source": "語彙正本"
+    }
+  ],
+  "n1-k-x6": [
+    {
+      "type": "kun",
+      "reading": "たるむ",
+      "word": "弛む",
+      "wordReading": "たるむ",
+      "gloss": "to slacken, to loosen, to relax",
+      "source": "語彙正本"
+    }
+  ],
+  "n1-k-x7": [
+    {
+      "type": "on",
+      "reading": "きょう",
+      "word": "卑怯",
+      "wordReading": "ひきょう",
+      "gloss": "cowardice, meanness, unfairness",
+      "source": "語彙正本"
+    },
+    {
+      "type": "kun",
+      "reading": "おびえる",
+      "word": "怯える",
+      "wordReading": "おびえる",
+      "gloss": "to become frightened",
+      "source": "語彙正本"
+    }
+  ],
+  "n2-k-x11": [
+    {
+      "type": "kun",
+      "reading": "あわてる",
+      "word": "慌てる",
+      "wordReading": "あわてる",
+      "gloss": "to become confused、to panic",
+      "source": "語彙正本"
+    },
+    {
+      "type": "kun",
+      "reading": "あわただしい",
+      "word": "慌ただしい",
+      "wordReading": "あわただしい",
+      "gloss": "busy, hurried",
+      "source": "語彙正本"
+    }
+  ],
+  "n2-k-x12": [
+    {
+      "type": "kun",
+      "reading": "ふく",
+      "word": "拭く",
+      "wordReading": "ふく",
+      "gloss": "to wipe, to dry",
+      "source": "語彙正本"
+    }
+  ],
+  "n1-k-x8": [
+    {
+      "type": "kun",
+      "reading": "ねじれる",
+      "word": "捩れる",
+      "wordReading": "ねじれる",
+      "gloss": "twist, strain",
+      "source": "語彙正本"
+    },
+    {
+      "type": "kun",
+      "reading": "ねじる",
+      "word": "捩る",
+      "wordReading": "ねじる",
+      "gloss": "to twist",
+      "source": "語彙正本"
+    }
+  ],
+  "n1-k-x9": [
+    {
+      "type": "kun",
+      "reading": "かく",
+      "word": "掻く",
+      "wordReading": "かく",
+      "gloss": "to scratch",
+      "source": "語彙正本"
+    }
+  ],
+  "n3-k-x4": [
+    {
+      "type": "kun",
+      "reading": "そろえる",
+      "word": "揃える",
+      "wordReading": "そろえる",
+      "gloss": "to put things in order, to arrange",
+      "source": "語彙正本"
+    },
+    {
+      "type": "kun",
+      "reading": "そろう",
+      "word": "揃う",
+      "wordReading": "そろう",
+      "gloss": "to become complete, to be equal",
+      "source": "語彙正本"
+    }
+  ],
+  "n2-k-x13": [
+    {
+      "type": "on",
+      "reading": "しゃ",
+      "word": "お洒落",
+      "wordReading": "おしゃれ",
+      "gloss": "smartly dressed, fashion-conscious",
+      "source": "語彙正本"
+    }
+  ],
+  "n3-k-x5": [
+    {
+      "type": "kun",
+      "reading": "たまる",
+      "word": "溜まる",
+      "wordReading": "たまる",
+      "gloss": "to collect, to gather, to accumulate",
+      "source": "語彙正本"
+    },
+    {
+      "type": "kun",
+      "reading": "ためる",
+      "word": "溜める",
+      "wordReading": "ためる",
+      "gloss": "to accumulate, to collect",
+      "source": "語彙正本"
+    }
+  ],
+  "n2-k-x14": [
+    {
+      "type": "kun",
+      "reading": "つぶす",
+      "word": "潰す",
+      "wordReading": "つぶす",
+      "gloss": "to smash, to waste",
+      "source": "語彙正本"
+    },
+    {
+      "type": "kun",
+      "reading": "つぶれる",
+      "word": "潰れる",
+      "wordReading": "つぶれる",
+      "gloss": "to be smashed, to go bankrupt",
+      "source": "語彙正本"
+    }
+  ],
+  "n3-k-x6": [
+    {
+      "type": "kun",
+      "reading": "ぬれる",
+      "word": "濡れる",
+      "wordReading": "ぬれる",
+      "gloss": "to get wet",
+      "source": "語彙正本"
+    },
+    {
+      "type": "kun",
+      "reading": "ぬらす",
+      "word": "濡らす",
+      "wordReading": "ぬらす",
+      "gloss": "to wet, to soak",
+      "source": "語彙正本"
+    }
+  ],
+  "n2-k-x15": [
+    {
+      "type": "kun",
+      "reading": "いる",
+      "word": "炒る",
+      "wordReading": "いる",
+      "gloss": "to parch, to roast",
+      "source": "語彙正本"
+    },
+    {
+      "type": "kun",
+      "reading": "いためる",
+      "word": "炒める",
+      "wordReading": "いためる",
+      "gloss": "to stir-fry",
+      "source": "語彙正本"
+    }
+  ],
+  "n1-k-x10": [
+    {
+      "type": "kun",
+      "reading": "たく",
+      "word": "焚く",
+      "wordReading": "たく",
+      "gloss": "to burn, to kindle, to build a fire",
+      "source": "語彙正本"
+    }
+  ],
+  "n2-k-x16": [
+    {
+      "type": "kun",
+      "reading": "ねらう",
+      "word": "狙う",
+      "wordReading": "ねらう",
+      "gloss": "to aim at",
+      "source": "語彙正本"
+    },
+    {
+      "type": "kun",
+      "reading": "ねらい",
+      "word": "狙い",
+      "wordReading": "ねらい",
+      "gloss": "aim",
+      "source": "語彙正本"
+    }
+  ],
+  "n2-k-x17": [
+    {
+      "type": "on",
+      "reading": "が",
+      "word": "煉瓦",
+      "wordReading": "れんが",
+      "gloss": "brick",
+      "source": "語彙正本"
+    },
+    {
+      "type": "kun",
+      "reading": "かわら",
+      "word": "瓦",
+      "wordReading": "かわら",
+      "gloss": "roof tile",
+      "source": "語彙正本"
+    }
+  ],
+  "n3-k-x7": [
+    {
+      "type": "on",
+      "reading": "わん",
+      "word": "茶碗",
+      "wordReading": "ちゃわん",
+      "gloss": "rice bowl",
+      "source": "語彙正本"
+    }
+  ],
+  "n1-k-x11": [
+    {
+      "type": "on",
+      "reading": "けい",
+      "word": "稽古",
+      "wordReading": "けいこ",
+      "gloss": "practice, training, study",
+      "source": "語彙正本"
+    }
+  ],
+  "n1-k-x12": [
+    {
+      "type": "kun",
+      "reading": "かご",
+      "word": "籠",
+      "wordReading": "かご",
+      "gloss": "basket, cage",
+      "source": "語彙正本"
+    },
+    {
+      "type": "kun",
+      "reading": "こもる",
+      "word": "籠もる",
+      "wordReading": "こもる",
+      "gloss": "to seclude oneself, to be confined in",
+      "source": "語彙正本"
+    }
+  ],
+  "n3-k-x8": [
+    {
+      "type": "kun",
+      "reading": "つなぐ",
+      "word": "繋ぐ",
+      "wordReading": "つなぐ",
+      "gloss": "to tie, to fasten, to connect",
+      "source": "語彙正本"
+    }
+  ],
+  "n1-k-x13": [
+    {
+      "type": "kun",
+      "reading": "まとめる",
+      "word": "纏める",
+      "wordReading": "まとめる",
+      "gloss": "to put in order, to collect, to bring to a conclusion",
+      "source": "語彙正本"
+    }
+  ],
+  "n2-k-x18": [
+    {
+      "type": "kun",
+      "reading": "うらやむ",
+      "word": "羨む",
+      "wordReading": "うらやむ",
+      "gloss": "to envy",
+      "source": "語彙正本"
+    }
+  ],
+  "n1-k-x14": [
+    {
+      "type": "kun",
+      "reading": "しなびる",
+      "word": "萎びる",
+      "wordReading": "しなびる",
+      "gloss": "to shrivel, to fade",
+      "source": "語彙正本"
+    },
+    {
+      "type": "kun",
+      "reading": "しぼむ",
+      "word": "萎む",
+      "wordReading": "しぼむ",
+      "gloss": "to wither (of flowers, dreams, etc.), to wilt",
+      "source": "語彙正本"
+    }
+  ],
+  "n1-k-x15": [
+    {
+      "type": "kun",
+      "reading": "わびる",
+      "word": "詫びる",
+      "wordReading": "わびる",
+      "gloss": "to apologize",
+      "source": "語彙正本"
+    }
+  ],
+  "n1-k-x16": [
+    {
+      "type": "kun",
+      "reading": "あきらめる",
+      "word": "諦める",
+      "wordReading": "あきらめる",
+      "gloss": "to give up, to abandon",
+      "source": "語彙正本"
+    }
+  ],
+  "n2-k-x19": [
+    {
+      "type": "kun",
+      "reading": "なぞ",
+      "word": "謎",
+      "wordReading": "なぞ",
+      "gloss": "riddle, puzzle, enigma",
+      "source": "語彙正本"
+    }
+  ],
+  "n1-k-x17": [
+    {
+      "type": "kun",
+      "reading": "かける",
+      "word": "賭ける",
+      "wordReading": "かける",
+      "gloss": "to bet, to risk, to gamble",
+      "source": "語彙正本"
+    },
+    {
+      "type": "kun",
+      "reading": "かけ",
+      "word": "賭",
+      "wordReading": "かけ",
+      "gloss": "betting, gambling, a gamble",
+      "source": "語彙正本"
+    }
+  ],
+  "n1-k-x18": [
+    {
+      "type": "kun",
+      "reading": "ける",
+      "word": "蹴る",
+      "wordReading": "ける",
+      "gloss": "to kick",
+      "source": "語彙正本"
+    }
+  ],
+  "n1-k-x19": [
+    {
+      "type": "kun",
+      "reading": "しつける",
+      "word": "躾ける",
+      "wordReading": "しつける",
+      "gloss": "to discipline, to teach manners",
+      "source": "語彙正本"
+    },
+    {
+      "type": "kun",
+      "reading": "しつけ",
+      "word": "躾",
+      "wordReading": "しつけ",
+      "gloss": "discipline, training",
+      "source": "語彙正本"
+    }
+  ],
+  "n1-k-x20": [
+    {
+      "type": "kun",
+      "reading": "たどる",
+      "word": "辿る",
+      "wordReading": "たどる",
+      "gloss": "to follow (road, to pursue (course), to follow up",
+      "source": "語彙正本"
+    }
+  ],
+  "n1-k-x21": [
+    {
+      "type": "on",
+      "reading": "り",
+      "word": "郷里",
+      "wordReading": "きょうり",
+      "gloss": "birth-place, home town",
+      "source": "語彙正本"
+    },
+    {
+      "type": "kun",
+      "reading": "さと",
+      "word": "古里",
+      "wordReading": "ふるさと",
+      "gloss": "home town, birthplace",
+      "source": "語彙正本"
+    }
+  ],
+  "n2-k-x20": [
+    {
+      "type": "kun",
+      "reading": "さび",
+      "word": "錆",
+      "wordReading": "さび",
+      "gloss": "rust (color)",
+      "source": "語彙正本"
+    }
+  ],
+  "n1-k-x22": [
+    {
+      "type": "kun",
+      "reading": "やみ",
+      "word": "闇",
+      "wordReading": "やみ",
+      "gloss": "darkness, shady, illegal",
+      "source": "語彙正本"
+    }
+  ],
+  "n2-k-x21": [
+    {
+      "type": "kun",
+      "reading": "すき",
+      "word": "隙",
+      "wordReading": "すき",
+      "gloss": "unguarded moment, chance",
+      "source": "語彙正本"
+    }
+  ],
+  "n3-k-x9": [
+    {
+      "type": "kun",
+      "reading": "ごろ",
+      "word": "この頃",
+      "wordReading": "このごろ",
+      "gloss": "these days, nowadays",
+      "source": "語彙正本"
+    }
+  ],
+  "n3-k-x10": [
+    {
+      "type": "kun",
+      "reading": "なれる",
+      "word": "馴れる",
+      "wordReading": "なれる",
+      "gloss": "to become domesticated, to become tame",
+      "source": "語彙正本"
+    },
+    {
+      "type": "kun",
+      "reading": "ならす",
+      "word": "馴らす",
+      "wordReading": "ならす",
+      "gloss": "to domesticate, to tame",
+      "source": "語彙正本"
+    }
   ]
 }

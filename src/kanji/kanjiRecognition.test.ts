@@ -4,7 +4,40 @@ import test from 'node:test';
 import assert from 'node:assert/strict';
 import { KANJI, cardFaceReadings } from '../data';
 import kanjiFacetFlags from '../data/words/kanjiFacets.json';
-import { buildKanjiRecognitionQuiz, pickAnswerReading, type KRItem } from './kanjiRecognition.ts';
+import { buildKanjiRecognitionQuiz, makeRecognitionQuestion, pickAnswerReading, type KRItem } from './kanjiRecognition.ts';
+import { kanjiPracticeReadings } from './kanjiPractice.ts';
+import { kanjiListFor } from '../kakitori/list.ts';
+import { KANJI_QUIZ_OTHER_READINGS } from '../data/dictView.ts';
+
+test('練習リスト全級の全字で読みの四択が成立する', () => {
+  for (const level of ['N5', 'N4', 'N3', 'N2', 'N1'] as const) {
+    const pool = kanjiListFor(level).map((char) => ({
+      char, meaning: '', meaningClear: false, readings: kanjiPracticeReadings(char, level),
+      otherReadings: [...(KANJI_QUIZ_OTHER_READINGS[char] ?? [])],
+    }));
+    const quiz = buildKanjiRecognitionQuiz(pool, pool.length, rng(32), 'read');
+    assert.equal(quiz.length, pool.length, level);
+    assert.ok(quiz.every((q) => q.kind === 'read' && new Set(q.choices).size === 4), level);
+  }
+  assert.ok(kanjiPracticeReadings('鮮', 'N1').some((row) => row.display === 'あざ（やか）'
+    && row.examples.some((example) => example.word === '鮮やか')));
+});
+
+test('補正漢字の読みでは、カードに出ない読みも誤答から除く', () => {
+  const item: KRItem = {
+    char: '繋', meaning: '', meaningClear: false, readings: kanjiPracticeReadings('繋', 'N3'),
+    otherReadings: [...KANJI_QUIZ_OTHER_READINGS['繋']],
+  };
+  const alternatives: KRItem[] = [
+    ['掛', 'かける', 'か（ける）'], ['休', 'やすむ'], ['歌', 'うたう'], ['歩', 'あるく'],
+  ].map(([char, reading, display]) => ({
+    char, meaning: '', meaningClear: false, readings: [{ type: 'kun', reading, display }],
+  }));
+  const question = makeRecognitionQuestion(item, [item, ...alternatives], () => 0.999, 'read');
+  assert.ok(question);
+  assert.deepEqual(question.choices, ['つな（ぐ）', 'やすむ', 'うたう', 'あるく']);
+  assert.equal(makeRecognitionQuestion(item, [item, ...alternatives.slice(0, 3)], () => 0.999, 'read'), null);
+});
 
 const FLAGS = kanjiFacetFlags as Record<string, { meaningClear?: boolean }>;
 // 決定的rng(mulberry32)。テストの再現性のため Math.random を使わない。

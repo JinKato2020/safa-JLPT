@@ -1,6 +1,7 @@
 import levelReadings from '../data/dict/kanjiLevelReadings.json';
 import kanjiDrillReps from '../data/words/kanjiDrillReps.json';
 import { kanjiInfo } from './list';
+import { kanjiPracticeReadings } from '../kanji/kanjiPractice';
 
 type Reading = { reading: string; type: 'on' | 'kun'; examples?: [string, string][] };
 const READINGS = levelReadings as unknown as Record<string, Reading[]>;
@@ -17,7 +18,12 @@ function exampleOkuri(char: string, stem: string, word: string, reading: string)
 /** 書き取りのヒント。読み上げと同じ代表語を優先し、訓読みの送り仮名を省略しない。 */
 export function kakitoriReadingLine(char: string): string {
   const rep = REPS[char];
-  return (READINGS[char] ?? []).slice(0, 3).map(({ reading, type, examples }) => {
+  const legacy = READINGS[char];
+  if (!legacy?.length) {
+    return kanjiPracticeReadings(char, kanjiInfo(char)?.level ?? '')
+      .slice(0, 3).map((row) => row.display).join('・');
+  }
+  return legacy.slice(0, 3).map(({ reading, type, examples }) => {
     if (type === 'on') return reading.replace(/[ぁ-ゖ]/g, (c) => String.fromCharCode(c.charCodeAt(0) + 0x60));
     let okuri = rep ? exampleOkuri(char, reading, rep.word, rep.reading) : undefined;
     if (!okuri) {

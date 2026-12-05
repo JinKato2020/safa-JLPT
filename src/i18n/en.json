@@ -503,6 +503,7 @@
   "profile.title": "Settings",
   "passage.blankLabel": "No.{n}",
   "passage.grade": "Check answers",
+  "passage.answered_progress": "Answered {done}/{total}",
   "passage.hint": "Answer all questions.",
   "passage.showTrans": "Show translation",
   "passage.hideTrans": "Hide translation",

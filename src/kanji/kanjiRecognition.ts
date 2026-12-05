@@ -13,6 +13,7 @@ export interface KRItem {
   meaning: string;      // 表示用の意味(母語 or glossShort・呼び出し側で解決済み)
   meaningClear: boolean; // 単独提示で意味を問える字か(kanjiFacets.meaningClear)
   readings: KRReading[]; // 自レベル以下の読み(cardFaceReadings 由来・on/kun)
+  otherReadings?: string[];
 }
 export interface KRQuestion {
   char: string;
@@ -25,6 +26,7 @@ export interface KRQuestion {
 const hiraToKata = (s: string): string => s.replace(/[ぁ-ゖ]/g, (ch) => String.fromCharCode(ch.charCodeAt(0) + 0x60));
 // 読みの表示: display(送り仮名付きの整形形)が有ればそれを使う。無ければ簡易整形(音=カタカナ/訓=ひらがなstem)。
 const showReading = (r: KRReading): string => r.display ?? (r.type === 'on' ? hiraToKata(r.reading) : r.reading);
+const readingKey = (text: string): string => hiraToKata(text.trim().replace(/[()（）.\-]/g, ''));
 
 function shuffle<T>(arr: T[], rng: () => number): T[] {
   const a = arr.slice();
@@ -65,7 +67,7 @@ function meaningDistractors(it: KRItem, pool: KRItem[], count: number, rng: () =
 
 /** 読みの誤答=他字の同種読み(音/訓を揃える)。答えと同音・その字の全読みは除外(設計②)。 */
 function readingDistractors(it: KRItem, answer: KRReading, pool: KRItem[], count: number, rng: () => number): string[] {
-  const ban = new Set<string>(it.readings.map((r) => showReading(r))); // その字の全読み(表示形)を誤答から除外=二重正解防止
+  const ban = new Set([...it.readings.map(showReading), ...(it.otherReadings ?? [])].map(readingKey));
   const collect = (sameType: boolean): string[] => {
     const seen = new Set<string>([...ban]);
     const out: string[] = [];
@@ -74,8 +76,9 @@ function readingDistractors(it: KRItem, answer: KRReading, pool: KRItem[], count
       for (const r of p.readings) {
         if (sameType && r.type !== answer.type) continue;
         const disp = showReading(r);
-        if (seen.has(disp)) continue; // 同音(同一表示文字列)は入れない
-        seen.add(disp); out.push(disp);
+        const key = readingKey(disp);
+        if (seen.has(key)) continue;
+        seen.add(key); out.push(disp);
         if (out.length >= count) return out;
       }
     }
@@ -83,7 +86,8 @@ function readingDistractors(it: KRItem, answer: KRReading, pool: KRItem[], count
   };
   const same = collect(true);
   if (same.length >= count) return same;
-  const relaxed = collect(false).filter((d) => !same.includes(d)); // 同種で足りなければ字種混在も許容
+  const used = new Set(same.map(readingKey));
+  const relaxed = collect(false).filter((d) => !used.has(readingKey(d))); // 同種で足りなければ字種混在も許容
   return [...same, ...relaxed].slice(0, count);
 }
 
@@ -102,7 +106,9 @@ export function makeRecognitionQuestion(it: KRItem, pool: KRItem[], rng: () => n
     return { char: it.char, kind, answerId: `${it.char}#krecog_mean`, choices: options, answerIndex: options.indexOf(it.meaning) };
   }
   const correct = showReading(ans!);
-  const options = shuffle([correct, ...readingDistractors(it, ans!, pool, 3, rng)], rng);
+  const distractors = readingDistractors(it, ans!, pool, 3, rng);
+  if (distractors.length < 3) return null;
+  const options = shuffle([correct, ...distractors], rng);
   return { char: it.char, kind, answerId: `${it.char}#krecog_read`, choices: options, answerIndex: options.indexOf(correct) };
 }
 

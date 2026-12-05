@@ -8,12 +8,12 @@ import { DICT_EXT_VOCAB, DICT_EXT_KANJI } from '.';
 import { vocabIdForWord } from '../words/vocabIndex';
 import { levelListFor } from '../words/levelList';
 
-test('upper dictionary uses the problem masters and remains separate from practice lists', () => {
-  for (const [level, vocab, kanji, grammar] of [['N2', 1907, 367, 195], ['N1', 2700, 1232, 251]] as const) {
+test('the upper dictionary and practice lists use the same master IDs', () => {
+  for (const [level, vocab, kanji, grammar] of [['N2', 1907, 388, 195], ['N1', 2700, 1254, 251]] as const) {
     assert.equal(DICTIONARY_VOCAB.filter(item => item.level === level).length, vocab);
     assert.equal(DICTIONARY_KANJI.filter(item => item.level === level).length, kanji);
     assert.equal(DICTIONARY_GRAMMAR.filter(item => item.level === level).length, grammar);
-    assert.equal(levelListFor('vocab', level).length, 0);
+    assert.equal(levelListFor('kanji', level).length, kanji);
   }
   for (const id of ['n2-v-465', 'n1-v-1335', 'n2-k-1', 'n2-g-38', 'n4-g-x1']) {
     assert.equal(dictionaryItemById(id)?.id, id);
@@ -22,6 +22,16 @@ test('upper dictionary uses the problem masters and remains separate from practi
   assert.equal(dictionaryItemById(DICT_EXT_KANJI[0].id)?.type, 'kanji');
   assert.equal(vocabIdForWord('官庁', 'かんちょう'), 'n2-v-465');
   assert.match(UPPER_VOCAB_EXAMPLES['n2-v-465'].ja, /官庁（かんちょう）/);
+});
+
+test('supplemental kanji resolve to their grade, stable ID, and common examples', () => {
+  assert.equal(dictionaryItemById('n5-k-x2')?.level, 'N5');
+  assert.deepEqual(dictionaryKanjiCard('誰')?.readings.map((line) => line.reading), ['だれ']);
+  assert.equal(dictionaryKanjiCard('分')?.readings.find((line) => line.reading === 'ふん')?.examples[0]?.word, '五分');
+  assert.equal(dictionaryKanjiCard('無')?.readings.find((line) => line.reading === 'ない')?.examples[0]?.word, '無い');
+  assert.equal(dictionaryKanjiCard('丈')?.level, 'N5');
+  assert.equal(dictionaryKanjiCard('頃')?.readings.find((line) => line.reading === 'ごろ')?.examples[0]?.word, 'この頃');
+  assert.equal(dictionaryKanjiCard('椅')?.level || '', '');
 });
 
 test('advanced kanji cards display learning readings with one matching example each', () => {

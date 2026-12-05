@@ -389,12 +389,12 @@ export default function BrowseScreen() {
           sections={studySections(kubun, studyResults).map((sec) => ({ ...sec, key: sec.catId }))}
           keyExtractor={(item) => item.id}
           renderItem={renderItem}
-          renderSectionHeader={({ section }) => (
+          renderSectionHeader={({ section }) => section.label ? (
             <View style={s.catHeaderWrap}>
               {section.umbrella ? <Text style={s.catUmbrella}>{t('cat.' + section.umbrella)}</Text> : null}
               <Text style={s.catHeader}>{t('cat.' + section.catId)}</Text>
             </View>
-          )}
+          ) : null}
           ListHeaderComponent={<StudySceneBanner inset={spacing.md} />}
           stickySectionHeadersEnabled={false}
           initialNumToRender={20}

@@ -472,6 +472,7 @@
   "profile.title": "ဆက်တင်များ",
   "passage.blankLabel": "{n}",
   "passage.grade": "အဖြေစစ်ဆေးရန်",
+  "passage.answered_progress": "ဖြေပြီး {done}/{total}",
   "passage.hint": "မေးခွန်းအားလုံးကို ဖြေပါ။",
   "passage.showTrans": "ဘာသာပြန်ကြည့်ရန်",
   "passage.hideTrans": "ဘာသာပြန်ဝှက်ရန်",

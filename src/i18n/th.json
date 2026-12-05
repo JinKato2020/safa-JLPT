@@ -472,6 +472,7 @@
   "profile.title": "การตั้งค่า",
   "passage.blankLabel": "{n}",
   "passage.grade": "ตรวจคำตอบ",
+  "passage.answered_progress": "ตอบแล้ว {done}/{total}",
   "passage.hint": "กรุณาตอบคำถามทุกข้อ",
   "passage.showTrans": "แสดงคำแปล",
   "passage.hideTrans": "ซ่อนคำแปล",

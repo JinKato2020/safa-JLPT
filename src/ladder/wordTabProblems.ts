@@ -1,8 +1,6 @@
 // 単語タブの受容MC問題(4択)を実データ+distractorから組む。設計書 §2.1, §3.5。
 // 産出系(かなタイル/完全並べ替え/書き取り)は別形式のため別モジュール。
-import vocab from '../data/shared/vocab.json';
-import grammar from '../data/shared/grammar.json';
-import upper from '../data/dict/upperDictionary.json';
+import { PRACTICE_VOCAB as VOCAB, PRACTICE_GRAMMAR as GRAMMAR } from '../data/content/practiceCatalog';
 import kanjiCards from '../data/words/kanjiCards.json';
 import kanjiFacets from '../data/words/kanjiFacets.json';
 import { Facet } from './mastery';
@@ -28,10 +26,6 @@ function place(answer: string, distractors: string[], seed: number): { choices: 
   return { choices, answerIndex: choices.indexOf(answer) };
 }
 
-type V = { id: string; level: string; word: string; reading: string; meaning: string };
-const VOCAB = [...vocab, ...upper.vocab] as V[];
-type G = { id: string; level: string; point: string; meaning: string };
-const GRAMMAR = [...grammar, ...upper.grammar] as G[];
 const KANJI = kanjiCards as Record<string, { level: string; glossShort: string }>;
 const FACETS = kanjiFacets as Record<string, { meaningClear: boolean }>;
 

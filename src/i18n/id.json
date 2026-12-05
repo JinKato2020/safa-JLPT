@@ -472,6 +472,7 @@
   "profile.title": "Pengaturan",
   "passage.blankLabel": "{n}",
   "passage.grade": "Periksa Jawaban",
+  "passage.answered_progress": "Terjawab {done}/{total}",
   "passage.hint": "Harap jawab semua pertanyaan.",
   "passage.showTrans": "Lihat Terjemahan",
   "passage.hideTrans": "Sembunyikan Terjemahan",
