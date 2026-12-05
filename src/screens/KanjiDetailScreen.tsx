@@ -128,7 +128,8 @@ export default function KanjiDetailScreen() {
 
         {hasCharData(char) && <Pressable
           style={s.cta}
-          onPress={() => nav.navigate('Kakitori', { char })}
+          accessibilityRole="button"
+          onPress={() => nav.push('Kakitori', { char })}
         >
           <Text style={s.ctaTxt}>{t('kanjiDetail.practice')}</Text>
         </Pressable>}

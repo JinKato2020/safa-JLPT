@@ -390,6 +390,7 @@ export interface ListeningItem {
   choiceOrder?: 'fixed' | 'shared' | 'shuffle';
   id: string; level: Level; category: 'choukai'; type: 'listening';
   title: string; script: string; questions: PassageQuestion[];
+  vocabNotes?: { id: string; gloss: Record<string, string> }[]; // 回答前に任意で確認する、場面に即した語注。
   qtype?: string; // 公式型ラベル: 課題理解/ポイント理解/概要理解/発話表現/即時応答 等(任意)
   subtype?: ListeningSubtype; // 小区分の明示指定(データ正本)。無ければ qtype→台本構造で推定。
   illust?: string; // 発話表現など: イラストのキー(listeningImage.illustSource でDL)。

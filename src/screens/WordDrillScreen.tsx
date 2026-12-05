@@ -209,6 +209,10 @@ export default function WordDrillScreen() {
         {(p.kind === 'gMeaning' || p.kind === 'vMeaning' || p.kind === 'vReading' || p.kind === 'vWriting') && (
           <MeaningView p={p} sel={sel} setSel={setSel} judged={judged} record={record} s={s} />
         )}
+        {(p.kind === 'vMeaning' || p.kind === 'vReading' || p.kind === 'vWriting' || p.kind === 'vProduce') && judged !== null && (
+          <AnswerStudyPanel key={p.itemId} refs={[{ type: 'vocab', id: p.itemId.split('#')[0] }]}
+            incorrect={!judged} />
+        )}
     </StudyLayout>
   );
 }
@@ -327,16 +331,6 @@ function MeaningView({ p, sel, setSel, judged, record, s }: {
         <View style={s.exampleBox}>
           <RubyText text={p.example} target={p.hit} style={s.exampleTxt} hitStyle={s.exampleHit} rubyStyle={s.exampleRuby} center />
         </View>
-      )}
-      {/* 採点後の補足: 意味認識→読み・読み認識→意味・表記認識(かたち)→読み を出して面を結びつける。 */}
-      {p.kind === 'vMeaning' && judged !== null && (
-        <Text style={s.answerHint}>{p.reading}</Text>
-      )}
-      {p.kind === 'vReading' && judged !== null && (
-        <Text style={s.answerHint}>{p.meaning}</Text>
-      )}
-      {p.kind === 'vWriting' && judged !== null && (
-        <Text style={s.answerHint}>{p.reading}</Text>
       )}
       <StudyChoiceList choices={p.choices} selectedIndex={sel} answerIndex={p.answerIndex} revealed={judged !== null} onSelect={tap} />
     </>

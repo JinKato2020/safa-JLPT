@@ -520,7 +520,10 @@ function Root() {
             <RootStack.Screen name="Reading" component={ReadingScreen} options={{ presentation: 'card' }} />
             <RootStack.Screen name="PassageGrammar" component={PassageGrammarScreen} options={{ presentation: 'card' }} />
             <RootStack.Screen name="Listening" component={ListeningScreen} options={{ presentation: 'card' }} />
-            <RootStack.Screen name="Kakitori" component={KakitoriScreen} options={{ presentation: 'card' }} />
+            <RootStack.Screen name="Kakitori" component={KakitoriScreen} options={({ route }) => ({
+              // 漢字詳細のモーダル内から開く単字練習は、その手前に全画面で重ねる。
+              presentation: route.params?.char ? 'fullScreenModal' : 'card',
+            })} />
             <RootStack.Screen name="ListeningQuiz" component={ListeningQuizScreen} options={{ presentation: 'card' }} />
             <RootStack.Screen name="KanjiRecognition" component={KanjiRecognitionScreen} options={{ presentation: 'card' }} />
             <RootStack.Screen name="KanjiForm" component={KanjiFormScreen} options={{ presentation: 'card' }} />

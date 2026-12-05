@@ -1,6 +1,9 @@
 // 単語タブの受容MC問題(4択)を実データ+distractorから組む。設計書 §2.1, §3.5。
 // 産出系(かなタイル/完全並べ替え/書き取り)は別形式のため別モジュール。
-import { PRACTICE_VOCAB as VOCAB, PRACTICE_GRAMMAR as GRAMMAR } from '../data/content/practiceCatalog';
+import { PRACTICE_GRAMMAR as GRAMMAR } from '../data/content/practiceCatalog';
+import { JLPT_LEVELS } from '../engine/engine';
+import { vocabListFor } from '../words/levelList';
+import { normalizeKanaLookup as hiragana } from '../words/kana';
 import kanjiCards from '../data/words/kanjiCards.json';
 import kanjiFacets from '../data/words/kanjiFacets.json';
 import { Facet } from './mastery';
@@ -29,46 +32,90 @@ function place(answer: string, distractors: string[], seed: number): { choices: 
 const KANJI = kanjiCards as Record<string, { level: string; glossShort: string }>;
 const FACETS = kanjiFacets as Record<string, { meaningClear: boolean }>;
 
+const kanaOnly = /^[ぁ-ゖー]+$/;
+const kanji = /[\p{Unified_Ideograph}々〆〇]/u;
+const japanese = /[\p{Script=Han}\p{Script=Hiragana}\p{Script=Katakana}]/u;
+/** 辞書の用例で日本語の答えが見えてしまう部分を除き、意味の手がかりを残す。 */
+export function vocabMeaningClue(meaning: string): string {
+  return meaning.replace(/[（(][^()（）]*[）)]/g, (note) => japanese.test(note) ? '' : note)
+    .split(';').map((part) => part.trim()).filter((part) => part && !japanese.test(part)).join('; ');
+}
+const glossKeys = (meaning: string) => meaning.toLowerCase().replace(/\([^()]*\)/g, '')
+  .split(/[,;]/).map((part) => part.trim().replace(/^to\s+/, '')).filter(Boolean);
+const recognitions = JLPT_LEVELS.flatMap(vocabListFor).map((item) => ({
+  ...item, spelling: item.word.normalize('NFKC'), kana: hiragana(item.reading), senses: glossKeys(item.meaning),
+}));
+const recognitionById = new Map(recognitions.map((item) => [item.id, item]));
+const recognitionByLevel = new Map(JLPT_LEVELS.map((level) => [level, recognitions.filter((item) => item.level === level)]));
+const sensesBySpelling = new Map<string, Set<string>>();
+const readingsBySpelling = new Map<string, Set<string>>();
+for (const item of recognitions) {
+  const senses = sensesBySpelling.get(item.spelling) ?? new Set<string>();
+  for (const sense of item.senses) senses.add(sense);
+  sensesBySpelling.set(item.spelling, senses);
+  const readings = readingsBySpelling.get(item.spelling) ?? new Set<string>();
+  readings.add(item.kana);
+  readingsBySpelling.set(item.spelling, readings);
+}
+
 // 語彙 音→意(受容): 🔊読み → 意味を4択。ダミー=同レベル・同品詞の意味。
 export function vocabMeaningProblem(vId: string, seed = 1, n = 3): McProblem | null {
-  const v = VOCAB.find((x) => x.id === vId);
-  if (!v) return null;
-  const pool: Candidate<string>[] = VOCAB
-    .filter((x) => x.level === v.level && x.meaning !== v.meaning)
+  const v = recognitionById.get(vId);
+  if (!v?.meaning.trim()) return null;
+  const senses = sensesBySpelling.get(v.spelling);
+  const pool = (recognitionByLevel.get(v.level) ?? [])
+    .filter((x) => x.spelling !== v.spelling && x.meaning.trim() && x.meaning !== v.meaning
+      && !x.senses.some((sense) => senses?.has(sense)))
     .map((x) => ({ key: x.meaning, bucket: inferPos(x.meaning), item: x.meaning }));
   const distractors = pickSimilar(v.meaning, inferPos(v.meaning), pool, n, seed);
+  if (distractors.length < n) return null;
   return { itemId: v.id, facet: 'meaning', promptKind: 'audio', prompt: v.reading, ...place(v.meaning, distractors, seed) };
 }
 
-// 語彙 読み認識(受容): 語(表記) → 読みを4択。かな語(word===reading)は表記=答えのため出題不可。
-//   ダミー=同レベルの別語の読み。モーラ数(粗い長さ)が同じ読みを優先=紛らわしさ。全て純かな。
+// 語彙 読み認識(受容): 漢字を含む語 → 読みを4択。別の読みがある同じ表記は単語単体の出題から外す。
 export function vocabReadingProblem(vId: string, seed = 1, n = 3): McProblem | null {
-  const v = VOCAB.find((x) => x.id === vId);
-  if (!v || v.word === v.reading) return null; // かな語=表記が答えそのもの
-  const isKana = (r: string) => /^[ぁ-ゖー]+$/.test(r);
-  if (!isKana(v.reading)) return null;
-  const len = (r: string) => [...r].length;
-  const pool: Candidate<string>[] = VOCAB
-    .filter((x) => x.level === v.level && x.reading !== v.reading && isKana(x.reading))
-    .map((x) => ({ key: x.reading, bucket: String(len(x.reading)), item: x.reading }));
-  const distractors = pickSimilar(v.reading, String(len(v.reading)), pool, n, seed);
+  const v = recognitionById.get(vId);
+  if (!v || !kanji.test(v.word) || !kanaOnly.test(v.kana)
+    || readingsBySpelling.get(v.spelling)?.size !== 1) return null;
+  const readings = (recognitionByLevel.get(v.level) ?? [])
+    .filter((x) => x.kana !== v.kana && kanaOnly.test(x.kana));
+  const spelling = hiragana(v.spelling);
+  const prefix = spelling.match(/^[ぁ-ゖー]+/)?.[0] ?? '';
+  const suffix = spelling.match(/[ぁ-ゖー]+$/)?.[0] ?? '';
+  const matching = readings.filter(({ kana }) => kana.startsWith(prefix) && kana.endsWith(suffix));
+  const candidates = new Set(matching.map(({ kana }) => kana)).size >= n ? matching : readings;
+  const pool = candidates.map(({ kana }) => ({ key: kana, bucket: String(kana.length), item: kana }));
+  const distractors = pickSimilar(v.kana, String(v.kana.length), pool, n, seed);
   if (distractors.length < n) return null; // ダミー不足=出題しない(4択を割らない)
-  return { itemId: v.id, facet: 'on', promptKind: 'kanji', prompt: v.word, ...place(v.reading, distractors, seed) };
+  return { itemId: v.id, facet: 'on', promptKind: 'kanji', prompt: v.word, ...place(v.kana, distractors, seed) };
 }
 
-// 語彙 表記認識(受容・かたち): 意味 → 正しい漢字表記の単語を4択。文脈なし＝表記大問より難しい。
-//   漢字を含む語のみ(かな語は綴りが無い)。ダミー=同レベルの別漢字語の表記で、同音異字(同じ読み・別表記)を最優先
-//   ＝綴りの弁別になる。プロンプト=意味(語を一意特定・読みだけだと暑い/熱い/厚い等の同音異字で非一意になるため)。
+// 語彙 表記認識: 意味 → 正しい漢字表記の単語を4択。
 export function vocabWritingProblem(vId: string, seed = 1, n = 3): McProblem | null {
-  const v = VOCAB.find((x) => x.id === vId);
-  if (!v || v.word === v.reading || !/[一-龥々〆ヶ]/.test(v.word)) return null; // かな語/漢字なし=綴りが無い
-  const pool: Candidate<string>[] = VOCAB
-    .filter((x) => x.level === v.level && x.id !== v.id && x.word !== v.word && x.meaning !== v.meaning
-      && /[一-龥々〆ヶ]/.test(x.word) && !/[～~]/.test(x.word)) // 束縛形態素(～付き)はダミーに使わない
-    .map((x) => ({ key: x.word, bucket: x.reading === v.reading ? 'homophone' : 'other', item: x.word }));
-  const distractors = pickSimilar(v.word, 'homophone', pool, n, seed); // 同音異字を優先
+  const v = recognitionById.get(vId);
+  if (!v || !kanji.test(v.spelling) || /[～~]/.test(v.word)) return null;
+  // 「傘を差す」など、辞書の注記で表記が見えてしまう部分を外す。
+  const prompt = vocabMeaningClue(v.meaning);
+  if (!prompt) return null;
+  const senses = sensesBySpelling.get(v.spelling) ?? new Set<string>();
+  const peers = (recognitionByLevel.get(v.level) ?? [])
+    .filter((x) => x.spelling !== v.spelling && kanji.test(x.spelling) && !/[～~]/.test(x.word)
+      && x.meaning !== v.meaning && ![...(sensesBySpelling.get(x.spelling) ?? [])].some((sense) => senses.has(sense)));
+  const letters = new Set(Array.from(v.spelling).filter((char) => kanji.test(char)));
+  const candidates: Candidate<string>[] = peers.map((x) => ({
+    key: x.spelling, item: x.word,
+    bucket: Array.from(x.spelling).some((char) => letters.has(char)) ||
+      (x.spelling.length === v.spelling.length && (x.kana[0] === v.kana[0] || x.kana.at(-1) === v.kana.at(-1)))
+      ? 'similar' : 'other',
+  }));
+  const homophoneKeys = new Set(peers.filter((x) => x.kana === v.kana).map((x) => x.spelling));
+  const homophones = candidates.filter((x) => homophoneKeys.has(x.key));
+  const near = candidates.filter((x) => !homophoneKeys.has(x.key));
+  const first = n > 0 ? pickSimilar(v.spelling, 'similar', homophones, 1, seed) : [];
+  const others = n > first.length ? pickSimilar(v.spelling, 'similar', near, n - first.length, seed + 1) : [];
+  const distractors = [...first, ...others];
   if (distractors.length < n) return null; // ダミー不足=出題しない(4択を割らない)
-  return { itemId: v.id, facet: 'kanji_write', promptKind: 'grammar', prompt: v.meaning, ...place(v.word, distractors, seed) };
+  return { itemId: v.id, facet: 'kanji_write', promptKind: 'grammar', prompt, ...place(v.word, distractors, seed) };
 }
 
 // 漢字 意味(受容・明快字のみ): 字 → 意味を4択。ダミー=同レベルの別字の意味。

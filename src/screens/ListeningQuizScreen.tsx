@@ -19,10 +19,8 @@ import AnswerStudyPanel from '../components/AnswerStudyPanel';
 import KanjiAnswerExample from '../components/KanjiAnswerExample';
 import { walletPoints } from '../store/wallet';
 import { resolveStudiedWords } from '../data/studiedWords';
-import { levelListFor } from '../words/levelList';
-import { meaningIn } from '../data';
 import { useStudyAudio } from '../data/useStudyAudio';
-import { pickItems, buildVocabQuiz, buildKanjiQuiz, type LQItem } from '../listening/listeningQuiz';
+import { pickItems, buildVocabQuiz, buildKanjiQuiz, vocabListeningPool } from '../listening/listeningQuiz';
 import { kanjiListeningPool } from '../listening/kanjiListening';
 import type { RootStackParamList } from '../navigation/types';
 import { useT, meaningL1 } from '../i18n';
@@ -51,16 +49,13 @@ export default function ListeningQuizScreen() {
 
   const { questions, kanjiAnswers } = useMemo(() => {
     if (kind === 'vocab') {
-      const pool: LQItem[] = (levelListFor('vocab', level) as { id: string; word: string; reading: string; meaning: string }[])
-        .filter((v) => Boolean(v.reading?.trim()) && !/[～~]/.test(v.word) && v.word !== 'では')
-        .map((v) => ({ id: v.id, word: v.word, reading: v.reading, meaning: (l1 && l1 !== 'en' ? meaningIn(v.id, l1) : undefined) ?? v.meaning }));
-      const items = pickItems(pool, COUNT, Math.random);
-      return { questions: buildVocabQuiz(items, pool, Math.random), kanjiAnswers: undefined };
+      const pool = vocabListeningPool(level);
+      return { questions: buildVocabQuiz(pickItems(pool, pool.length, Math.random), pool, Math.random, COUNT), kanjiAnswers: undefined };
     }
     const pool = kanjiListeningPool(level);
     const questions = buildKanjiQuiz(pickItems(pool, pool.length, Math.random), pool, Math.random, COUNT);
     return { questions, kanjiAnswers: new Map(pool.map((item) => [item.char, item])) };
-  }, [kind, level, l1]);
+  }, [kind, level]);
 
   const [done, setDone] = useState(false);
   const [idx, setIdx] = useState(0);

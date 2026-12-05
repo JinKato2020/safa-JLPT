@@ -1,9 +1,11 @@
 import { test } from 'node:test';
 import assert from 'node:assert/strict';
-import { pickItems, nearDistractors, nearKanjiDistractors, buildVocabQuiz, buildKanjiQuiz, type LQItem, type KanjiRep } from './listeningQuiz.ts';
+import { pickItems, nearDistractors, nearKanjiDistractors, buildVocabQuiz, buildKanjiQuiz, vocabListeningPool, type LQItem, type KanjiRep } from './listeningQuiz.ts';
 import { facetsForUnit } from '../review/facetMap.ts';
 import { kanjiListeningPool } from './kanjiListening.ts';
 import { kanjiListFor } from '../kakitori/list.ts';
+import { vocabListFor } from '../words/levelList.ts';
+import { normalizeKanaLookup } from '../words/kana.ts';
 
 test('全級の全字が聞き取りに出題でき、音声の語の別字や同音語を誤答にしない', () => {
   for (const level of ['N5', 'N4', 'N3', 'N2', 'N1'] as const) {
@@ -78,17 +80,52 @@ test('nearDistractors: backfillでも意味重複を選ばない(小プールで
   assert.equal(new Set(meanings).size, meanings.length); // 誤答同士も重複なし
   assert.ok(!meanings.includes('company')); // 正解の意味と重複しない
 });
-test('buildVocabQuiz: backfillが発生する小プールでも4択の単語labelが全て distinct', () => {
+test('buildVocabQuiz: 誤答が3つ揃わない場合は出題を飛ばす', () => {
   const pool: LQItem[] = [
     { id: 'c0', word: '会社', reading: 'かいしゃ', meaning: 'company' },
     { id: 'x1', word: '桜', reading: 'さくら', meaning: 'cherry' },
     { id: 'x2', word: '海', reading: 'うみ', meaning: 'dup' },
     { id: 'x3', word: '山', reading: 'やま', meaning: 'dup' },
   ];
-  const qs = buildVocabQuiz([pool[0]], pool, rng0);
-  const q = qs[0];
-  assert.equal(new Set(q.choices).size, q.choices.length);
-  assert.equal(q.choices[q.answerIndex], '会社');
+  assert.deepEqual(buildVocabQuiz([pool[0]], pool, rng0), []);
+});
+
+test('聞き取りは片仮名の同音語と、別の辞書項目で同じ音になる表記を除く', () => {
+  const correct: LQItem = { id: 'correct', word: '更生', reading: 'こうせい', meaning: 'rehabilitation' };
+  const pool: LQItem[] = [
+    ...VP,
+    { id: 'kana', word: 'コウセイ', reading: 'コウセイ', meaning: 'Kousei' },
+    { id: 'other', word: '公正', reading: 'こうしょう', meaning: 'fairness', readingsForWord: new Set(['こうしょう', 'こうせい']) },
+    { id: 'alt1', word: '後世', reading: 'こうせい', meaning: 'posterity' },
+    { id: 'alt2', word: '後世', reading: 'ごせ', meaning: 'afterlife' },
+  ];
+  const [q] = buildVocabQuiz([correct], pool, rng0);
+  assert.equal(q.choices.length, 4);
+  for (const word of ['コウセイ', '公正', '後世']) assert.ok(!q.choices.includes(word), word);
+});
+
+test('N2・N1の聞き取りは同じ辞書の音声IDで、重複しない四択を10問作る', () => {
+  for (const level of ['N2', 'N1'] as const) {
+    const pool = vocabListeningPool(level);
+    const byId = new Map(vocabListFor(level).map((v) => [v.id, v]));
+    const byWord = new Map(pool.map((v) => [v.word, v]));
+    const rng = seq([0.16, 0.73, 0.41, 0.56, 0.91, 0.32]);
+    const batch = buildVocabQuiz([{ ...pool[0], reading: '' }, ...pickItems(pool, pool.length, rng)], pool, rng, 10);
+    assert.equal(batch.length, 10, level);
+    assert.equal(new Set(batch.map((q) => normalizeKanaLookup(q.audioReading))).size, 10);
+    for (const q of batch) {
+      const target = byId.get(q.answerId);
+      assert.ok(target);
+      assert.equal(q.audioVocabId, target.id);
+      assert.equal(q.choices[q.answerIndex], target.word);
+      assert.equal(new Set(q.choices).size, 4);
+      for (const [index, word] of q.choices.entries()) {
+        const item = byWord.get(word);
+        assert.ok(item);
+        if (index !== q.answerIndex) assert.ok(!item.readingsForWord?.has(normalizeKanaLookup(q.audioReading)));
+      }
+    }
+  }
 });
 
 const KP: KanjiRep[] = [

@@ -5,9 +5,7 @@ import { SafeAreaView } from 'react-native-safe-area-context';
 import { useNavigation, useRoute } from '@react-navigation/native';
 import type { NativeStackNavigationProp } from '@react-navigation/native-stack';
 import { Ionicons } from '@expo/vector-icons';
-import * as Speech from 'expo-speech';
-import { Audio } from 'expo-av';
-import { playVocab } from '../data/vocabAudio';
+import { useStudyAudio } from '../data/useStudyAudio';
 import type { DictStackParamList, RootStackParamList, WordsStackParamList } from '../navigation/types';
 import { spacing, radius, type as ty, shadow, type ThemeColors } from '../theme';
 import { useStudyColors, studyPaper, StudySceneBanner } from '../components/StudyPresentation';
@@ -26,7 +24,7 @@ import { highlightSegments } from '../quiz/highlight';
 import RubyText from '../components/RubyText';
 import { rubyForWord } from '../kakitori/furigana';
 import Dropdown from '../components/Dropdown';
-import { levelListFor } from '../words/levelList';
+import { levelListFor, searchVocabList } from '../words/levelList';
 import { hasGrammarNote } from '../data/grammarNotes';
 import { studySections } from '../words/sections';
 
@@ -73,6 +71,7 @@ export default function BrowseScreen() {
   // 辞書は常にルビ表示(引くためのツールなので、レベル適応ゲートを免除して全漢字にルビ)。
   const rubyGate = (_run?: string) => true;
   const nav = useNavigation<Nav>();
+  const audio = useStudyAudio();
   const c = useStudyColors();
   const s = useMemo(() => makeStyles(c), [c]);
   const now = Date.now();
@@ -87,10 +86,9 @@ export default function BrowseScreen() {
   const study = params.mode === 'study';
   const { entryId } = params;
   const [kubun] = useState<Kubun>(params.view ?? 'vocab');
+  const studyVocab = study && kubun === 'vocab';
   const [level, setLevel] = useState<string>(settings.level); // 'all' または N5..N1
   const [query, setQuery] = useState('');
-
-  useEffect(() => { Audio.setAudioModeAsync({ playsInSilentModeIOS: true }).catch(() => {}); }, []);
 
   // 共有辞書(単一ソース=Pages配信)を取得＋キャッシュ。読めるまでは同梱データで表示(オフラインfallback)。
   const [shared, setShared] = useState<SharedDict | null>(null);
@@ -107,6 +105,8 @@ export default function BrowseScreen() {
   const sVocab = useMemo(() => (!study && kubun === 'vocab' && shared ? sharedVocabItems(shared) : null), [shared, study, kubun]);
   const sKanji = useMemo(() => (!study && kubun === 'kanji' && shared ? sharedKanjiItems(shared) : null), [shared, study, kubun]);
   const studyResults = useMemo(() => study ? levelListFor(kubun, settings.level) : [], [study, kubun, settings.level]);
+  const filteredStudy = useMemo(() => studyVocab ? searchVocabList(studyResults, query, l1) : studyResults,
+    [studyVocab, studyResults, query, l1]);
   const src = useMemo<DictionaryItem[]>(
     () =>
       study
@@ -127,7 +127,7 @@ export default function BrowseScreen() {
   const effLevel = level === 'all' || availLevels.includes(level) ? level : 'all';
 
   const results = useMemo(() => {
-    if (study) return src; // 既に当該レベルのコアのみ・検索なし
+    if (study) return filteredStudy;
     if (entryId) {
       const entry = src.find((item) => item.id === entryId)
         ?? dictionaryItemById(entryId);
@@ -139,8 +139,17 @@ export default function BrowseScreen() {
         : src.filter((i) => i.level === effLevel);
     const q = query.trim().toLowerCase();
     return q ? byLevel.filter((i) => haystack(i).includes(q)) : byLevel;
-  }, [src, effLevel, query, study, entryId, kubun]);
+  }, [src, effLevel, query, study, filteredStudy, entryId, kubun]);
   const browseList = !study && !entryId;
+  const sections = useMemo(() => study
+    ? studySections(kubun, filteredStudy).map((sec) => ({ ...sec, key: sec.catId })) : [],
+  [study, kubun, filteredStudy]);
+  const resultCount = study ? sections.reduce((count, section) => count + section.data.length, 0) : results.length;
+  const searchField = (
+    <TextInput style={s.search} value={query} onChangeText={setQuery}
+      placeholder={t('browse.searchPlaceholder')} placeholderTextColor={c.faint}
+      accessibilityLabel={t('browse.searchPlaceholder')} autoCorrect={false} />
+  );
 
   const statusMark = (item: DictionaryItem) => {
     const st = items[item.id];
@@ -194,11 +203,6 @@ export default function BrowseScreen() {
   };
 
   const renderItem = ({ item }: { item: DictionaryItem }) => {
-    const playWord = (id: string, reading: string) => {
-      playVocab(id).then((ok) => {
-        if (!ok && reading) Speech.speak(reading, { language: 'ja-JP' });
-      });
-    };
     // 参考表示の単語ID(漢字は詳細/保存と同じ kanji.json id に統一)。長い時は末尾省略・コピー可。
     const refId = item.type === 'kanji' ? (dictionaryKanjiByChar(item.char)?.id ?? item.id) : item.id;
     const idNode = <Text style={s.idText} selectable numberOfLines={1}>ID: {refId}</Text>;
@@ -241,7 +245,7 @@ export default function BrowseScreen() {
                 <Pressable
                   style={s.cornerBtn}
                   hitSlop={10}
-                  onPress={() => playWord(item.id, item.reading)}
+                  onPress={() => { void audio.play(item.reading, item.id); }}
                   accessibilityLabel={t('browse.play_a11y', { word: item.word })}
                 >
                   <Ionicons name="play" size={20} color={c.mute} />
@@ -351,19 +355,11 @@ export default function BrowseScreen() {
             <Text style={s.close}>{study ? '←' : '×'}</Text>
           </Pressable>
         ) : <View style={{ width: 30 }} />}
-        {browseList && (
-          <TextInput
-            style={s.search}
-            value={query}
-            onChangeText={setQuery}
-            placeholder={t('browse.searchPlaceholder')}
-            placeholderTextColor={c.faint}
-            autoCorrect={false}
-          />
-        )}
-        {!browseList && <Text style={s.title}>{t(KUBUN.find((k) => k.key === kubun)!.labelKey)}</Text>}
+        {browseList && searchField}
+        {!browseList && <Text style={s.title}>{t(studyVocab ? 'cards.vocab_list' : KUBUN.find((k) => k.key === kubun)!.labelKey)}</Text>}
         {!browseList && <View style={{ width: 30 }} />}
       </View>
+      {studyVocab && <View style={s.studySearch}>{searchField}</View>}
 
       {/* レベル変更のプルダウン(全＝N5→N1ソート / 各級＝その級のみ)＋ 右に「今どの区分の一覧か」を明示。 */}
       {browseList && (
@@ -381,18 +377,18 @@ export default function BrowseScreen() {
         </View>
       )}
 
-      {!entryId && <Text style={s.count}>{t('browse.count', { n: results.length })}</Text>}
+      {!entryId && <Text style={s.count}>{t('browse.count', { n: resultCount })}</Text>}
 
       {study ? (
         <SectionList
           key={`sec-${kubun}-${settings.level}`}
-          sections={studySections(kubun, studyResults).map((sec) => ({ ...sec, key: sec.catId }))}
+          sections={sections}
           keyExtractor={(item) => item.id}
           renderItem={renderItem}
           renderSectionHeader={({ section }) => section.label ? (
             <View style={s.catHeaderWrap}>
               {section.umbrella ? <Text style={s.catUmbrella}>{t('cat.' + section.umbrella)}</Text> : null}
-              <Text style={s.catHeader}>{t('cat.' + section.catId)}</Text>
+              <Text style={s.catHeader}>{section.kanaHeading ? section.label : t('cat.' + section.catId)}</Text>
             </View>
           ) : null}
           ListHeaderComponent={<StudySceneBanner inset={spacing.md} />}
@@ -438,6 +434,7 @@ const makeStyles = (c: ThemeColors) => StyleSheet.create({
     fontSize: ty.body,
     color: c.ink,
   },
+  studySearch: { flexDirection: 'row', paddingHorizontal: spacing.md },
   filters: { flexDirection: 'row', gap: spacing.sm, paddingHorizontal: spacing.md, flexWrap: 'wrap' },
   filters2: { marginTop: spacing.sm },
   filtersRow: { alignItems: 'center', flexWrap: 'nowrap' },

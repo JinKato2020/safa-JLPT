@@ -11180,5 +11180,1242 @@ const RADICAL_LESSONS = [
       "ja": "銀・鉄・銅で材料を覚え、針で道具へ広げよう。銅の同のように、右側から音読みを考えられる例もあります。最後は単語の読みで確かめます。",
       "en": "Learn materials through 銀, 鉄 and 銅, then an object through 針. Sometimes the right side, such as 同 in 銅, suggests an on-reading. Confirm it in the word."
     }
+  },
+  {
+    "id": "n2-language",
+    "level": "N2",
+    "title": "言＝ことば",
+    "english": "WORDS AND SPEECH",
+    "name": "ごんべん",
+    "image": "sakura-radical-n4-speech.png",
+    "radical": {
+      "ja": "訓・誌・講の左にある「言」を探しましょう。",
+      "en": "Look for 言 on the left of 訓, 誌 and 講."
+    },
+    "insight": {
+      "ja": "この三字は、それぞれ違う形でことばに関わります。",
+      "en": "These three kanji relate to language in different ways."
+    },
+    "transfer": {
+      "ja": "訓練・雑誌・講演を声に出して読み、それぞれの意味を思い出しましょう。",
+      "en": "Read 訓練, 雑誌 and 講演 aloud and recall what each word means."
+    },
+    "cards": [
+      {
+        "char": "訓",
+        "parts": [
+          [
+            "言",
+            "ことば",
+            "words",
+            "meaning"
+          ],
+          [
+            "川",
+            "形のまとまり",
+            "shape part",
+            "shape"
+          ]
+        ],
+        "reading": "クン",
+        "meaning": {
+          "ja": "訓練",
+          "en": "training"
+        },
+        "story": {
+          "ja": "教わった手順を何度も練習する場面を思い浮かべましょう。",
+          "en": "Picture someone repeatedly practising the steps they were taught."
+        },
+        "kind": "memory",
+        "word": [
+          "訓練",
+          "くんれん",
+          "training"
+        ]
+      },
+      {
+        "char": "誌",
+        "parts": [
+          [
+            "言",
+            "ことば",
+            "words",
+            "meaning"
+          ],
+          [
+            "志",
+            "形のまとまり",
+            "shape part",
+            "shape"
+          ]
+        ],
+        "reading": "シ",
+        "meaning": {
+          "ja": "雑誌",
+          "en": "magazine"
+        },
+        "story": {
+          "ja": "記事を集めた雑誌のページを思い浮かべましょう。",
+          "en": "Picture the pages of a magazine filled with articles."
+        },
+        "kind": "memory",
+        "word": [
+          "雑誌",
+          "ざっし",
+          "magazine"
+        ]
+      },
+      {
+        "char": "講",
+        "parts": [
+          [
+            "言",
+            "ことば",
+            "words",
+            "meaning"
+          ],
+          [
+            "冓",
+            "形のまとまり",
+            "shape part",
+            "shape"
+          ]
+        ],
+        "reading": "コウ",
+        "meaning": {
+          "ja": "講演",
+          "en": "lecture"
+        },
+        "story": {
+          "ja": "人前で話す人と、それを聞く人たちを思い浮かべましょう。",
+          "en": "Picture a speaker addressing an audience."
+        },
+        "kind": "memory",
+        "word": [
+          "講演",
+          "こうえん",
+          "lecture"
+        ]
+      }
+    ],
+    "words": [
+      [
+        "訓練",
+        "くんれん",
+        "training"
+      ],
+      [
+        "雑誌",
+        "ざっし",
+        "magazine"
+      ],
+      [
+        "講演",
+        "こうえん",
+        "lecture"
+      ]
+    ]
+  },
+  {
+    "id": "n1-metalwork",
+    "level": "N1",
+    "title": "金＝金属",
+    "english": "METAL",
+    "name": "かねへん",
+    "image": "shiba-radical-workshop.png",
+    "radical": {
+      "ja": "鋳・鋼・錠の左にある「金」を探しましょう。",
+      "en": "Look for 金 on the left of 鋳, 鋼 and 錠."
+    },
+    "insight": {
+      "ja": "鋳造は加工の方法、鉄鋼は材料、手錠は道具です。",
+      "en": "Casting is a process, iron and steel are materials, and handcuffs are a tool."
+    },
+    "transfer": {
+      "ja": "金へんに気づいたら、加工の方法・材料・道具のどれを指すか、単語で確かめましょう。",
+      "en": "When you see 金 on the left, use the word to decide whether it refers to a process, a material, or a tool."
+    },
+    "cards": [
+      {
+        "char": "鋳",
+        "parts": [
+          [
+            "金",
+            "金属",
+            "metal",
+            "meaning"
+          ],
+          [
+            "寿",
+            "形のまとまり",
+            "shape part",
+            "shape"
+          ]
+        ],
+        "reading": "チュウ",
+        "meaning": {
+          "ja": "鋳造",
+          "en": "metal casting"
+        },
+        "story": {
+          "ja": "溶けた金属を型に流し込む場面を思い浮かべましょう。",
+          "en": "Picture molten metal flowing into a mould."
+        },
+        "kind": "memory",
+        "word": [
+          "鋳造",
+          "ちゅうぞう",
+          "metal casting"
+        ]
+      },
+      {
+        "char": "鋼",
+        "parts": [
+          [
+            "金",
+            "金属",
+            "metal",
+            "meaning"
+          ],
+          [
+            "岡",
+            "形のまとまり",
+            "shape part",
+            "shape"
+          ]
+        ],
+        "reading": "コウ",
+        "meaning": {
+          "ja": "鉄鋼",
+          "en": "iron and steel"
+        },
+        "story": {
+          "ja": "建物を支える鉄骨を思い浮かべましょう。",
+          "en": "Picture the steel frame that supports a building."
+        },
+        "kind": "memory",
+        "word": [
+          "鉄鋼",
+          "てっこう",
+          "iron and steel"
+        ]
+      },
+      {
+        "char": "錠",
+        "parts": [
+          [
+            "金",
+            "金属",
+            "metal",
+            "meaning"
+          ],
+          [
+            "定",
+            "形のまとまり",
+            "shape part",
+            "shape"
+          ]
+        ],
+        "reading": "ジョウ",
+        "meaning": {
+          "ja": "手錠",
+          "en": "handcuffs"
+        },
+        "story": {
+          "ja": "手首の周りで留まる金属の輪を思い浮かべましょう。",
+          "en": "Picture metal rings that lock around the wrists."
+        },
+        "kind": "memory",
+        "word": [
+          "手錠",
+          "てじょう",
+          "handcuffs"
+        ]
+      }
+    ],
+    "words": [
+      [
+        "鋳造",
+        "ちゅうぞう",
+        "metal casting"
+      ],
+      [
+        "鉄鋼",
+        "てっこう",
+        "iron and steel"
+      ],
+      [
+        "手錠",
+        "てじょう",
+        "handcuffs"
+      ]
+    ]
+  },
+  {
+    "id": "n2-water",
+    "level": "N2",
+    "title": "氵＝水",
+    "english": "WATER",
+    "name": "さんずい",
+    "image": "sakura-radical-n4-water.png",
+    "radical": {
+      "ja": "水（みず）が左では氵。この部分が「水に関係する」という意味の手がかりです。これを意符（いふ）と呼びます。",
+      "en": "水 becomes 氵 on the left. It gives a water-related meaning clue. A meaning-bearing part is called an 意符 (semantic component)."
+    },
+    "insight": {
+      "ja": "氵を見つけたら、水の中・水を使う動作・水の粒を思い浮かべましょう。",
+      "en": "Use 氵 to picture something in water, an action using water, or a drop of water."
+    },
+    "cards": [
+      {
+        "char": "沈",
+        "parts": [
+          [
+            "氵",
+            "水",
+            "water",
+            "meaning"
+          ],
+          [
+            "冘",
+            "形のまとまり",
+            "shape part",
+            "shape"
+          ]
+        ],
+        "reading": "チン・しず（む）",
+        "meaning": {
+          "ja": "沈む",
+          "en": "to sink"
+        },
+        "story": {
+          "ja": "小石が水面から底へ落ちていく様子を思い浮かべましょう。",
+          "en": "Picture a pebble sinking from the surface to the bottom."
+        },
+        "kind": "memory",
+        "word": [
+          "沈む",
+          "しずむ",
+          "to sink"
+        ]
+      },
+      {
+        "char": "浴",
+        "parts": [
+          [
+            "氵",
+            "水",
+            "water",
+            "meaning"
+          ],
+          [
+            "谷",
+            "形のまとまり",
+            "shape part",
+            "shape"
+          ]
+        ],
+        "reading": "ヨク・あ（びる）",
+        "meaning": {
+          "ja": "入浴",
+          "en": "taking a bath"
+        },
+        "story": {
+          "ja": "冷えた体を温めるために、お風呂に入る場面を思い浮かべましょう。",
+          "en": "Picture getting into a bath to warm up."
+        },
+        "kind": "memory",
+        "word": [
+          "入浴",
+          "にゅうよく",
+          "taking a bath"
+        ]
+      },
+      {
+        "char": "滴",
+        "parts": [
+          [
+            "氵",
+            "水",
+            "water",
+            "meaning"
+          ],
+          [
+            "啇",
+            "形のまとまり",
+            "shape part",
+            "shape"
+          ]
+        ],
+        "reading": "テキ・しずく",
+        "meaning": {
+          "ja": "水滴",
+          "en": "a drop of water"
+        },
+        "story": {
+          "ja": "冷たいコップの外側に、水の粒が一つ付いているところを思い浮かべましょう。",
+          "en": "Picture a drop of water on the outside of a cold glass."
+        },
+        "kind": "memory",
+        "word": [
+          "水滴",
+          "すいてき",
+          "a drop of water"
+        ]
+      }
+    ],
+    "words": [
+      [
+        "沈む",
+        "しずむ",
+        "to sink"
+      ],
+      [
+        "入浴",
+        "にゅうよく",
+        "taking a bath"
+      ],
+      [
+        "水滴",
+        "すいてき",
+        "a drop of water"
+      ]
+    ],
+    "transfer": {
+      "ja": "沈むは下へ動くこと、入浴はお風呂に入ること、水滴は小さな水の粒です。氵を見つけたら、単語全体の意味を確かめましょう。",
+      "en": "沈む is movement downward, 入浴 is taking a bath, and 水滴 is a drop of water. Use the whole word to confirm the meaning."
+    }
+  },
+  {
+    "id": "n2-hand",
+    "level": "N2",
+    "title": "扌＝手",
+    "english": "HAND / ACTION",
+    "name": "てへん",
+    "image": "sakura-radical-n4-hand.png",
+    "radical": {
+      "ja": "手（て）が左に入ると扌。手を使う動作の仲間をまとめて覚えられます。",
+      "en": "手 becomes 扌 on the left. Learn actions done with your hands as a family."
+    },
+    "insight": {
+      "ja": "扌に注目して、取り替える手・土を掘る手・物を挟む手を思い浮かべましょう。",
+      "en": "Use 扌 to picture hands swapping something, digging, or holding something between two sides."
+    },
+    "cards": [
+      {
+        "char": "換",
+        "parts": [
+          [
+            "扌",
+            "手",
+            "hand",
+            "meaning"
+          ],
+          [
+            "奐",
+            "形のまとまり",
+            "shape part",
+            "shape"
+          ]
+        ],
+        "reading": "カン・か（える）",
+        "meaning": {
+          "ja": "交換",
+          "en": "an exchange"
+        },
+        "story": {
+          "ja": "二人が手に持っている切手を一枚ずつ取り替える場面を思い浮かべましょう。",
+          "en": "Picture two people swapping the stamps they are holding."
+        },
+        "kind": "memory",
+        "word": [
+          "交換",
+          "こうかん",
+          "an exchange"
+        ]
+      },
+      {
+        "char": "掘",
+        "parts": [
+          [
+            "扌",
+            "手",
+            "hand",
+            "meaning"
+          ],
+          [
+            "屈",
+            "形のまとまり",
+            "shape part",
+            "shape"
+          ]
+        ],
+        "reading": "クツ・ほ（る）",
+        "meaning": {
+          "ja": "掘る",
+          "en": "to dig"
+        },
+        "story": {
+          "ja": "花を植えるために、手に持ったシャベルで土に穴を作る場面を思い浮かべましょう。",
+          "en": "Picture using a shovel to make a hole for a flower."
+        },
+        "kind": "memory",
+        "word": [
+          "掘る",
+          "ほる",
+          "to dig"
+        ]
+      },
+      {
+        "char": "挟",
+        "parts": [
+          [
+            "扌",
+            "手",
+            "hand",
+            "meaning"
+          ],
+          [
+            "夹",
+            "形のまとまり",
+            "shape part",
+            "shape"
+          ]
+        ],
+        "reading": "キョウ・はさ（む）",
+        "meaning": {
+          "ja": "挟む",
+          "en": "to put between"
+        },
+        "story": {
+          "ja": "あとで開けるように、本のページの間にしおりを挟む場面を思い浮かべましょう。",
+          "en": "Picture placing a bookmark between the pages so you can find your place later."
+        },
+        "kind": "memory",
+        "word": [
+          "挟む",
+          "はさむ",
+          "to put between"
+        ]
+      }
+    ],
+    "words": [
+      [
+        "交換",
+        "こうかん",
+        "an exchange"
+      ],
+      [
+        "掘る",
+        "ほる",
+        "to dig"
+      ],
+      [
+        "挟む",
+        "はさむ",
+        "to put between"
+      ]
+    ],
+    "transfer": {
+      "ja": "三語のうち、二つの物を取り替えるときの語はどれですか。口に出して確かめましょう。",
+      "en": "Which of the three words means swapping two things? Say it aloud to check."
+    }
+  },
+  {
+    "id": "n2-thread",
+    "level": "N2",
+    "title": "糸＝いと・つながり",
+    "english": "THREAD / CONNECTION",
+    "name": "いとへん",
+    "image": "sakura-radical-n4-thread.png",
+    "radical": {
+      "ja": "糸は、まゆから取り出した細い糸を、より合わせた形がもとです。昔の字の中に、糸を作る手仕事が残っています。いとへんを見たら、糸・布・結びつきを思い浮かべましょう。",
+      "en": "糸 began as a picture of fine silk strands drawn from a cocoon and twisted together. The shape preserves a trace of making thread by hand. As a component, 糸 can lead you to thread, cloth and connections."
+    },
+    "radicalSource": "https://www.kanjipedia.jp/kanji/0002735800",
+    "insight": {
+      "ja": "糸を見つけたら、糸で作るもの・糸がからむ様子・糸の材料を考えましょう。",
+      "en": "Use 糸 to think of something made with yarn, yarn getting tangled, or the material it comes from."
+    },
+    "cards": [
+      {
+        "char": "編",
+        "parts": [
+          [
+            "糸",
+            "糸",
+            "thread",
+            "meaning"
+          ],
+          [
+            "扁",
+            "形のまとまり",
+            "shape part",
+            "shape"
+          ]
+        ],
+        "reading": "ヘン・あ（む）",
+        "meaning": {
+          "ja": "編む",
+          "en": "to knit"
+        },
+        "story": {
+          "ja": "毛糸の輪を一つずつつなぎ、マフラーを作る場面を思い浮かべましょう。",
+          "en": "Picture making a scarf by linking loops of yarn."
+        },
+        "kind": "memory",
+        "word": [
+          "編む",
+          "あむ",
+          "to knit"
+        ]
+      },
+      {
+        "char": "絡",
+        "parts": [
+          [
+            "糸",
+            "糸",
+            "thread",
+            "meaning"
+          ],
+          [
+            "各",
+            "形のまとまり",
+            "shape part",
+            "shape"
+          ]
+        ],
+        "reading": "ラク・から（まる）",
+        "meaning": {
+          "ja": "絡まる",
+          "en": "to get tangled"
+        },
+        "story": {
+          "ja": "箱から糸を取り出すと、何本も引っかかって一緒に出てくる場面を思い浮かべましょう。",
+          "en": "Picture pulling out one piece of yarn and finding it tangled with several others."
+        },
+        "kind": "memory",
+        "word": [
+          "絡まる",
+          "からまる",
+          "to get tangled"
+        ]
+      },
+      {
+        "char": "綿",
+        "parts": [
+          [
+            "糸",
+            "糸",
+            "thread",
+            "meaning"
+          ],
+          [
+            "帛",
+            "形のまとまり",
+            "shape part",
+            "shape"
+          ]
+        ],
+        "reading": "メン・わた",
+        "meaning": {
+          "ja": "綿",
+          "en": "cotton fibre"
+        },
+        "story": {
+          "ja": "布を作る前の、ふわふわした白い綿に触れる場面を思い浮かべましょう。",
+          "en": "Picture touching soft white cotton before it is made into cloth."
+        },
+        "kind": "memory",
+        "word": [
+          "綿",
+          "わた",
+          "cotton fibre"
+        ]
+      }
+    ],
+    "words": [
+      [
+        "編む",
+        "あむ",
+        "to knit"
+      ],
+      [
+        "絡まる",
+        "からまる",
+        "to get tangled"
+      ],
+      [
+        "綿",
+        "わた",
+        "cotton fibre"
+      ]
+    ],
+    "transfer": {
+      "ja": "綿は材料です。その糸は絡まることもあり、編むと布になります。三語を流れで覚えましょう。",
+      "en": "Cotton is a material. Its yarn can get tangled, and knitting turns it into fabric. Remember the three words in that order."
+    }
+  },
+  {
+    "id": "n3-eye",
+    "level": "N3",
+    "title": "目＝見ること",
+    "english": "EYE / SIGHT",
+    "name": "め",
+    "image": "sakura-radical-n3-body.png",
+    "radical": {
+      "ja": "「目」は、人の目の形からできた漢字です。漢字の中では、目や見ることに関わる意味の手がかりになります。",
+      "en": "目 began as a picture of an eye. As a component, it can suggest a meaning related to eyes or seeing."
+    },
+    "radicalSource": "https://www.kanjipedia.jp/kanji/0006740200",
+    "insight": {
+      "ja": "「眠」の左の「目」は意味、右の「民」は音の手がかりです。",
+      "en": "In 眠, 目 on the left gives a meaning clue and 民 on the right gives a sound clue."
+    },
+    "cards": [
+      {
+        "char": "目",
+        "parts": [],
+        "reading": "モク・め",
+        "meaning": {
+          "ja": "目",
+          "en": "eye"
+        },
+        "story": {
+          "ja": "昔の字では目が横向きに描かれ、今の「目」は縦向きになっています。",
+          "en": "The early form pictured an eye horizontally. The modern 目 is upright."
+        },
+        "kind": "origin",
+        "source": "https://www.kanjipedia.jp/kanji/0006740200",
+        "word": [
+          "目",
+          "め",
+          "eye"
+        ]
+      },
+      {
+        "char": "眠",
+        "parts": [
+          [
+            "目",
+            "目",
+            "eye",
+            "meaning"
+          ],
+          [
+            "民",
+            "音の手がかり",
+            "sound clue",
+            "sound"
+          ]
+        ],
+        "reading": "ミン・ねむ（る）",
+        "meaning": {
+          "ja": "眠る",
+          "en": "to sleep"
+        },
+        "story": {
+          "ja": "眠るとき、目を閉じます。「眠」と「民」には、どちらにも「ミン」という音読みがあります。",
+          "en": "We close our eyes when we sleep. Both 眠 and 民 have the on-reading ミン."
+        },
+        "kind": "structure",
+        "source": "https://www.kanjipedia.jp/kanji/0006633100/",
+        "word": [
+          "眠る",
+          "ねむる",
+          "to sleep"
+        ]
+      }
+    ],
+    "words": [
+      [
+        "目",
+        "め",
+        "eye"
+      ],
+      [
+        "眠る",
+        "ねむる",
+        "to sleep"
+      ],
+      [
+        "安眠",
+        "あんみん",
+        "sound sleep"
+      ]
+    ],
+    "transfer": {
+      "ja": "「眠る（ねむる）」では訓読み、「安眠（あんみん）」では音読みが使われます。",
+      "en": "眠る（ねむる） uses the kun-reading, and 安眠（あんみん） uses the on-reading."
+    }
+  },
+  {
+    "id": "n2-eye",
+    "level": "N2",
+    "title": "目＝見ること",
+    "english": "EYE / SIGHT",
+    "name": "め",
+    "image": "sakura-radical-n3-body.png",
+    "radical": {
+      "ja": "「目」は、人の目の形からできた漢字です。漢字の中では、目や見ることに関わる意味の手がかりになります。",
+      "en": "目 began as a picture of an eye. As a component, it can suggest a meaning related to eyes or seeing."
+    },
+    "radicalSource": "https://www.kanjipedia.jp/kanji/0006740200",
+    "insight": {
+      "ja": "「省」では、目でよく見ることが、自分の行動を振り返る意味につながります。",
+      "en": "In 省, looking closely is linked to looking back on your own actions."
+    },
+    "cards": [
+      {
+        "char": "省",
+        "parts": [
+          [
+            "少",
+            "形のまとまり",
+            "shape part",
+            "shape"
+          ],
+          [
+            "目",
+            "目",
+            "eye",
+            "meaning"
+          ]
+        ],
+        "reading": "セイ・ショウ・かえり（みる）・はぶ（く）",
+        "meaning": {
+          "ja": "振り返ってよく考える",
+          "en": "to look back and reflect"
+        },
+        "story": {
+          "ja": "字源の一説では、下の「目」が意味を表し、昔の上の部分「生」が音を表しました。今の上の形は「少」です。",
+          "en": "In one account of its origin, 目 below gave the meaning, and the earlier upper part 生 gave the sound. The upper part now looks like 少."
+        },
+        "kind": "structure",
+        "source": "https://www.kanjipedia.jp/kanji/0003878800",
+        "word": [
+          "反省",
+          "はんせい",
+          "reflection on one’s actions"
+        ]
+      }
+    ],
+    "words": [
+      [
+        "反省",
+        "はんせい",
+        "reflection on one’s actions"
+      ]
+    ],
+    "transfer": {
+      "ja": "「反省（はんせい）」の「省」は、自分がしたことを振り返って考える意味です。",
+      "en": "In 反省（はんせい）, 省 means looking back and thinking about what you did."
+    }
+  },
+  {
+    "id": "n1-eye",
+    "level": "N1",
+    "title": "目＝見ること",
+    "english": "EYE / SIGHT",
+    "name": "めへん",
+    "image": "sakura-radical-n3-body.png",
+    "radical": {
+      "ja": "瞳・瞬・眺の左には目があります。目の部分や、ものを見る動作を考える手がかりです。",
+      "en": "目 is on the left of 瞳, 瞬 and 眺. It can point to a part of the eye or an action involving sight."
+    },
+    "insight": {
+      "ja": "瞳は目の一部。瞬間はとても短い時間。眺望は見渡したときの景色です。",
+      "en": "瞳 is part of the eye, 瞬間 is a very short time, and 眺望 is the view you see when you look out."
+    },
+    "cards": [
+      {
+        "char": "瞳",
+        "parts": [
+          [
+            "目",
+            "目",
+            "eye",
+            "meaning"
+          ],
+          [
+            "童",
+            "形のまとまり",
+            "shape part",
+            "shape"
+          ]
+        ],
+        "reading": "ドウ・ひとみ",
+        "meaning": {
+          "ja": "瞳",
+          "en": "pupil of the eye"
+        },
+        "story": {
+          "ja": "鏡を見て、目の中央にある黒い部分に注目しましょう。",
+          "en": "Look in a mirror and notice the dark centre of the eye."
+        },
+        "kind": "memory",
+        "word": [
+          "瞳",
+          "ひとみ",
+          "pupil of the eye"
+        ]
+      },
+      {
+        "char": "瞬",
+        "parts": [
+          [
+            "目",
+            "目",
+            "eye",
+            "meaning"
+          ],
+          [
+            "舜",
+            "形のまとまり",
+            "shape part",
+            "shape"
+          ]
+        ],
+        "reading": "シュン・またた（く）",
+        "meaning": {
+          "ja": "瞬間",
+          "en": "a brief moment"
+        },
+        "story": {
+          "ja": "まばたき一回ほどの短い時間を思い浮かべましょう。",
+          "en": "Picture a span of time as short as a blink."
+        },
+        "kind": "memory",
+        "word": [
+          "瞬間",
+          "しゅんかん",
+          "a brief moment"
+        ]
+      },
+      {
+        "char": "眺",
+        "parts": [
+          [
+            "目",
+            "目",
+            "eye",
+            "meaning"
+          ],
+          [
+            "兆",
+            "形のまとまり",
+            "shape part",
+            "shape"
+          ]
+        ],
+        "reading": "チョウ・なが（める）",
+        "meaning": {
+          "ja": "眺望",
+          "en": "a view from a place"
+        },
+        "story": {
+          "ja": "展望台から、町や遠くの山まで見渡せる場面を思い浮かべましょう。",
+          "en": "Picture looking out from an observation deck over the town and distant mountains."
+        },
+        "kind": "memory",
+        "word": [
+          "眺望",
+          "ちょうぼう",
+          "a view from a place"
+        ]
+      }
+    ],
+    "words": [
+      [
+        "瞳",
+        "ひとみ",
+        "pupil of the eye"
+      ],
+      [
+        "瞬間",
+        "しゅんかん",
+        "a brief moment"
+      ],
+      [
+        "眺望",
+        "ちょうぼう",
+        "a view from a place"
+      ]
+    ],
+    "transfer": {
+      "ja": "目へんに気づいたら、目の一部・時間・景色のどれを指すか、単語ごとに確かめましょう。",
+      "en": "When you see 目 on the left, use the word to tell whether it refers to a part of the eye, a length of time, or a view."
+    }
+  },
+  {
+    "id": "n1-shell",
+    "level": "N1",
+    "title": "貝＝お金・財産",
+    "english": "MONEY / VALUE",
+    "name": "かい・かいへん",
+    "image": "sakura-radical-n3-shell.png",
+    "radical": {
+      "ja": "購・賠・賃には貝があります。支払うお金の目的を見分ける手がかりにしましょう。",
+      "en": "購, 賠 and 賃 contain 貝. Use it as a clue to look for the purpose of a payment."
+    },
+    "insight": {
+      "ja": "物を買うお金、損害を埋め合わせるお金、働いた対価を区別しましょう。",
+      "en": "Distinguish money for buying something, covering a loss, and paying for work."
+    },
+    "cards": [
+      {
+        "char": "購",
+        "parts": [
+          [
+            "貝",
+            "貝",
+            "shell",
+            "meaning"
+          ],
+          [
+            "冓",
+            "形のまとまり",
+            "shape part",
+            "shape"
+          ]
+        ],
+        "reading": "コウ",
+        "meaning": {
+          "ja": "購入",
+          "en": "a purchase"
+        },
+        "story": {
+          "ja": "レジで代金を払って商品を受け取る場面を思い浮かべましょう。",
+          "en": "Picture paying at a checkout and receiving what you bought."
+        },
+        "kind": "memory",
+        "word": [
+          "購入",
+          "こうにゅう",
+          "a purchase"
+        ]
+      },
+      {
+        "char": "賠",
+        "parts": [
+          [
+            "貝",
+            "貝",
+            "shell",
+            "meaning"
+          ],
+          [
+            "咅",
+            "形のまとまり",
+            "shape part",
+            "shape"
+          ]
+        ],
+        "reading": "バイ",
+        "meaning": {
+          "ja": "賠償",
+          "en": "compensation for a loss"
+        },
+        "story": {
+          "ja": "他人の物を壊して、修理にかかった費用を負担する場面を思い浮かべましょう。",
+          "en": "Picture paying for repairs after breaking someone else's property."
+        },
+        "kind": "memory",
+        "word": [
+          "賠償",
+          "ばいしょう",
+          "compensation for a loss"
+        ]
+      },
+      {
+        "char": "賃",
+        "parts": [
+          [
+            "任",
+            "形のまとまり",
+            "shape part",
+            "shape"
+          ],
+          [
+            "貝",
+            "貝",
+            "shell",
+            "meaning"
+          ]
+        ],
+        "reading": "チン",
+        "meaning": {
+          "ja": "賃金",
+          "en": "wages"
+        },
+        "story": {
+          "ja": "働いた時間に応じてお金を受け取る場面を思い浮かべましょう。",
+          "en": "Picture being paid for the hours you worked."
+        },
+        "kind": "memory",
+        "word": [
+          "賃金",
+          "ちんぎん",
+          "wages"
+        ]
+      }
+    ],
+    "words": [
+      [
+        "購入",
+        "こうにゅう",
+        "a purchase"
+      ],
+      [
+        "賠償",
+        "ばいしょう",
+        "compensation for a loss"
+      ],
+      [
+        "賃金",
+        "ちんぎん",
+        "wages"
+      ]
+    ],
+    "transfer": {
+      "ja": "店で商品を買うときは購入。損害を埋め合わせるときは賠償。仕事の対価は賃金です。",
+      "en": "Use 購入 for buying something, 賠償 for making up for a loss, and 賃金 for pay earned through work."
+    }
+  },
+  {
+    "id": "n1-road",
+    "level": "N1",
+    "title": "辶＝道・移動",
+    "english": "PATH / MOVEMENT",
+    "name": "しんにょう",
+    "image": "sakura-radical-n3-road.png",
+    "radical": {
+      "ja": "辶は、道を行くことや移動の手がかり。左から下へ、道のように回り込みます。",
+      "en": "辶 points to travel or movement. It wraps around the left and bottom like a path."
+    },
+    "insight": {
+      "ja": "危険から離れる、移動の途中で危険に遭う、進むのを妨げる、の三つを見分けましょう。",
+      "en": "Distinguish moving away from danger, running into danger on the way, and blocking something from moving."
+    },
+    "cards": [
+      {
+        "char": "避",
+        "parts": [
+          [
+            "辶",
+            "道・移動",
+            "movement",
+            "meaning"
+          ],
+          [
+            "辟",
+            "形のまとまり",
+            "shape part",
+            "shape"
+          ]
+        ],
+        "reading": "ヒ・さ（ける）",
+        "meaning": {
+          "ja": "避難",
+          "en": "evacuation to safety"
+        },
+        "story": {
+          "ja": "大雨で川の水が増え、安全な場所へ移る場面を思い浮かべましょう。",
+          "en": "Picture moving to safety when heavy rain makes a river rise."
+        },
+        "kind": "memory",
+        "word": [
+          "避難",
+          "ひなん",
+          "evacuation to safety"
+        ]
+      },
+      {
+        "char": "遭",
+        "parts": [
+          [
+            "辶",
+            "道・移動",
+            "movement",
+            "meaning"
+          ],
+          [
+            "曹",
+            "形のまとまり",
+            "shape part",
+            "shape"
+          ]
+        ],
+        "reading": "ソウ・あ（う）",
+        "meaning": {
+          "ja": "遭難",
+          "en": "getting into danger"
+        },
+        "story": {
+          "ja": "山で道を失い、自力では下りられずに助けを待つ場面を思い浮かべましょう。",
+          "en": "Picture getting lost in the mountains and waiting for help to get down."
+        },
+        "kind": "memory",
+        "word": [
+          "遭難",
+          "そうなん",
+          "getting into danger"
+        ]
+      },
+      {
+        "char": "遮",
+        "parts": [
+          [
+            "辶",
+            "道・移動",
+            "movement",
+            "meaning"
+          ],
+          [
+            "庶",
+            "形のまとまり",
+            "shape part",
+            "shape"
+          ]
+        ],
+        "reading": "シャ・さえぎ（る）",
+        "meaning": {
+          "ja": "遮る",
+          "en": "to block the way"
+        },
+        "story": {
+          "ja": "倒れた木が道をふさいで、先へ進めなくなる場面を思い浮かべましょう。",
+          "en": "Picture a fallen tree blocking the path ahead."
+        },
+        "kind": "memory",
+        "word": [
+          "遮る",
+          "さえぎる",
+          "to block the way"
+        ]
+      }
+    ],
+    "words": [
+      [
+        "避難",
+        "ひなん",
+        "evacuation to safety"
+      ],
+      [
+        "遭難",
+        "そうなん",
+        "getting into danger"
+      ],
+      [
+        "遮る",
+        "さえぎる",
+        "to block the way"
+      ]
+    ],
+    "transfer": {
+      "ja": "避難は安全な場所へ移る行動です。遭難は山や海などで危険な状況に陥ることです。場面を思い浮かべて区別しましょう。",
+      "en": "避難 means moving to safety. 遭難 means getting into danger in a place such as the mountains or at sea. Picture the two situations to tell them apart."
+    }
   }
 ];

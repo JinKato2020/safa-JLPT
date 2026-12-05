@@ -30,8 +30,8 @@ function main() {
       if (rel.startsWith('practice/')) {
         if (!practiceLevelForPath(rel)) throw new Error(`${rel}: practice/v1_N1.json ～ v1_N5.json を使用してください`);
         practice[rel] = j;
-        const { vocab, grammar, kanji } = readPracticeFile(rel, j);
-        count = vocab.length + grammar.length + kanji.length;
+        const { vocab, grammar, kanji, forms } = readPracticeFile(rel, j);
+        count = vocab.length + grammar.length + kanji.length + forms.length;
       } else count = rel === 'upper/released.json'
         ? j.files.reduce((n: number, f: { items: unknown[] }) => n + f.items.length, 0)
         : Array.isArray(j.items) ? j.items.length : (j.items ? Object.keys(j.items).length : 0);

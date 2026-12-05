@@ -10,11 +10,11 @@ import { InfoSearchFigure } from './InfoSearchFigure';
 import { rubyNeeded } from '../data';
 import { useAppState, useAppActions } from '../store/store';
 import { gradeSet, type PassageGrade, type PassageSet, type Figure } from '../quiz/passageSet';
-import { distinctStudyRefs, passageStudyRefs } from '../data/answerStudy';
-import AnswerStudyPanel from './AnswerStudyPanel';
+import { distinctStudyRefs, passageStudyRefs, passageVocabNotes } from '../data/answerStudy';
+import AnswerStudyPanel, { VocabularyNotesPanel } from './AnswerStudyPanel';
 import { PASSAGE_TRANS, Q_TRANS } from '../data';
 import { useSimpleMode, spacing, radius, type as ty, type ThemeColors } from '../theme';
-import { useT, meaningL1, pickTr } from '../i18n';
+import { useT, meaningL1, pickTr, useUiLang } from '../i18n';
 import AnswerFooter from './AnswerFooter';
 import { isUpperLevel } from '../engine/engine';
 
@@ -49,6 +49,9 @@ export default function PassageSetPlayer({ set, isLast, onNext, onGraded, mock }
   const showFeedback = revealed;
   const pointers = set.kind === 'reading' ? set.questions.flatMap((q) => q.pointer ? [q.pointer] : []) : [];
   const l1 = meaningL1(state.settings); // 母語コード。大問対訳を l1 でピック(無ければ英語)
+  const uiLang = useUiLang();
+  const notesLang = uiLang === 'ja' ? 'ja' : l1;
+  const vocabNotes = useMemo(() => !mock && set.kind === 'reading' ? passageVocabNotes(set, notesLang) : [], [mock, set, notesLang]);
   const trans = pickTr(l1, PASSAGE_TRANS[set.id]); // 本文ごとの訳(無ければundefined)
   const qtr = (qid: string) => pickTr(l1, Q_TRANS[qid]); // 設問・選択肢の訳(内容理解のみ・設問id→その言語の{q,choices})
   const hasTrans = !!trans || set.questions.some((q) => qtr(q.id)); // 訳トグルを出すか
@@ -104,6 +107,8 @@ export default function PassageSetPlayer({ set, isLast, onNext, onGraded, mock }
           <Text style={s.transBtnTxt}>{showTrans ? t('passage.hideTrans') : t('passage.showTrans')}</Text>
         </Pressable>
       ) : null}
+
+      {!revealed && <VocabularyNotesPanel key={set.id} notes={vocabNotes} />}
 
       {set.questions.map((q, qi) => {
         const picked = answers[qi];

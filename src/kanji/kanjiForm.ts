@@ -35,7 +35,16 @@ export function makeFormQuestion(it: KFItem, rng: () => number): KFQuestion | nu
 /** 形の弁別テストの1セッション(count問)。各字1問・似た字が3つ揃う字だけ出題。 */
 export function buildKanjiFormQuiz(pool: KFItem[], count: number, rng: () => number): KFQuestion[] {
   const out: KFQuestion[] = [];
+  const repeated: KFItem[] = [];
+  const families = new Set<string>();
   for (const it of shuffle(pool, rng)) {
+    if (out.length >= count) break;
+    const family = [...new Set([it.char, ...it.similar])].sort().join('');
+    if (families.has(family)) { repeated.push(it); continue; }
+    const q = makeFormQuestion(it, rng);
+    if (q) { out.push(q); families.add(family); }
+  }
+  for (const it of repeated) {
     if (out.length >= count) break;
     const q = makeFormQuestion(it, rng);
     if (q) out.push(q);

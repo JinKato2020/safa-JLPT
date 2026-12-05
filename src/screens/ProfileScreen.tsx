@@ -12,7 +12,7 @@ import { useAppState, useAppActions } from '../store/store';
 import { scheduleDailyReminder, cancelReminder } from '../store/notifications';
 import { dayStr, daysBetween } from '../store/state';
 import { META } from '../data';
-import { JLPT_LEVELS, type Level } from '../engine/engine';
+import { isUpperLevel, JLPT_LEVELS } from '../engine/engine';
 import type { ThemeMode } from '../store/state';
 import { useT, UI_LANGS, useUiLang, meaningLangFor } from '../i18n';
 import { legalUrl } from '../config/legal';
@@ -33,6 +33,7 @@ const pad2 = (n: number) => String(n).padStart(2, '0');
 
 export default function ProfileScreen() {
   const t = useT();
+  const newLevelLabel = t('profile.newLevel');
   const uiLang = useUiLang();
   const state = useAppState();
   const { setSettings, reset } = useAppActions();
@@ -100,12 +101,21 @@ export default function ProfileScreen() {
         <View style={s.card}>
           {/* JLPTの目標レベル(目標試験の選択はJLPTのみ実装のため廃止) */}
           <Text style={s.setLbl}>{t('profile.targetLevel')}</Text>
-          <View style={s.chipWrap}>
-            {JLPT_LEVELS.map((lv) => (
-              <Pressable key={lv} onPress={() => setSettings({ level: lv })} style={[s.chip, state.settings.level === lv && s.chipOn]}>
-                <Text style={[s.chipTxt, state.settings.level === lv && s.chipTxtOn]}>{lv}</Text>
-              </Pressable>
-            ))}
+          <View style={s.levelOptions}>
+            {JLPT_LEVELS.map((lv) => {
+              const isNew = isUpperLevel(lv);
+              const selected = state.settings.level === lv;
+              return (
+                <View key={lv} style={s.levelOption}>
+                  {isNew && <Text style={s.levelNew} accessible={false} importantForAccessibility="no">{newLevelLabel}</Text>}
+                  <Pressable onPress={() => setSettings({ level: lv })} accessibilityRole="button"
+                    accessibilityState={{ selected }} accessibilityLabel={isNew ? `${lv}, ${newLevelLabel}` : lv}
+                    style={[s.chip, s.levelChip, selected && s.chipOn]}>
+                    <Text style={[s.chipTxt, selected && s.chipTxtOn]}>{lv}</Text>
+                  </Pressable>
+                </View>
+              );
+            })}
           </View>
 
           <Text style={s.setLbl}>{t('profile.nativeLang')}</Text>
@@ -536,6 +546,10 @@ const makeStyles = (c: ThemeColors) =>
     setLbl: { fontSize: ty.small, fontWeight: '700', color: c.ink2, marginTop: spacing.sm, marginBottom: spacing.xs },
     chipRow: { flexDirection: 'row', gap: spacing.sm },
     chipWrap: { flexDirection: 'row', flexWrap: 'wrap', gap: spacing.sm },
+    levelOptions: { flexDirection: 'row', flexWrap: 'wrap', alignItems: 'flex-end', gap: spacing.xs },
+    levelOption: { flexGrow: 1, minWidth: 44, gap: 2 },
+    levelNew: { color: c.blueDark, fontSize: ty.tiny, fontWeight: '700', textAlign: 'center' },
+    levelChip: { minHeight: 44, paddingHorizontal: spacing.xs, alignItems: 'center', justifyContent: 'center' },
     chip: {
       paddingVertical: spacing.sm, paddingHorizontal: spacing.md, borderRadius: radius.pill,
       borderWidth: 1, borderColor: c.line, backgroundColor: c.surface,

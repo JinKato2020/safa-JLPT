@@ -1,4 +1,5 @@
 import { DICTIONARY_VOCAB, dictionaryItemById } from './dictView';
+import { meaningIn, type ListeningItem } from '.';
 import type { SaveRef } from '../store/state';
 import type { PassageGrade, PassageSet, SetQuestion } from '../quiz/passageSet';
 import type { StudiedQuestion } from './studiedWords';
@@ -28,7 +29,7 @@ function sameScript(a: string, b: string) {
   return [KANJI, KATAKANA, HIRAGANA].some((script) => script.test(a) && script.test(b));
 }
 
-function contextualVocabulary(text: string, level: string) {
+function* vocabularyHits(text: string) {
   if (!vocabularyByInitial.size) {
     for (const item of DICTIONARY_VOCAB) {
       if (item.word.length < 2 || !/^[\u3400-\u9fff々ぁ-ゖァ-ヺー]+$/.test(item.word)) continue;
@@ -43,25 +44,86 @@ function contextualVocabulary(text: string, level: string) {
     }
   }
   const normalized = plain(text);
-  const results: Vocabulary[] = [];
   for (let index = 0; index < normalized.length; index++) {
     const left = normalized[index - 1] ?? '';
     const hits = (vocabularyByInitial.get(normalized[index]) ?? []).filter((item) => {
-      if (!/^N[1-5]$/.test(item.level) || Number(item.level[1]) < Number(level[1])) return false;
       if (!normalized.startsWith(item.word, index)) return false;
-      if (readingsByWord.get(item.word)?.size !== 1) return false;
       const right = normalized[index + item.word.length] ?? '';
       return !sameScript(item.word[0], left) && !sameScript(item.word[item.word.length - 1], right);
     });
-    hits.sort((a, b) => b.word.length - a.word.length || Number(a.level[1]) - Number(b.level[1]));
-    if (hits.length) results.push(hits[0]);
+    if (hits.length) yield hits;
+  }
+}
+
+const vocabKey = ({ word, reading }: Vocabulary) => word + '|' + reading;
+
+function vocabularyFromText(text: string) {
+  const ruby = new Map<string, Set<string>>();
+  for (const [, word, reading] of text.matchAll(/([\u3400-\u9fff々]+)[（(]([ぁ-ゖー]+)[）)]/g)) {
+    const values = ruby.get(word) ?? new Set<string>();
+    values.add(reading);
+    ruby.set(word, values);
+  }
+  const results: Vocabulary[] = [];
+  for (const hits of vocabularyHits(text)) {
+    const longest = Math.max(...hits.map(({ word }) => word.length));
+    const byReading = new Map<string, Vocabulary>();
+    for (const item of hits) {
+      if (!item.level || item.word.length !== longest) continue;
+      const knownRuby = ruby.get(item.word);
+      if (knownRuby ? !knownRuby.has(item.reading) : readingsByWord.get(item.word)?.size !== 1) continue;
+      const prior = byReading.get(item.reading);
+      if (!prior || Number(item.level[1]) > Number(prior.level[1])) byReading.set(item.reading, item);
+    }
+    results.push(...byReading.values());
   }
   return results;
 }
 
+export type VocabNote = { id: string; word: string; reading: string; level: string; meaning: string };
+type NoteQuestion = { q?: string; choices: readonly string[] };
+type AuthoredNotes = NonNullable<ListeningItem['vocabNotes']>;
+
+function aboveLevelVocabNotes(level: string, texts: readonly string[], lang: string, authored: AuthoredNotes = []): VocabNote[] {
+  if (!/^N[2-5]$/.test(level)) return [];
+  const overrides = new Map(authored.map(({ id, gloss }) => [id, gloss]));
+  const notes = new Map<string, VocabNote>();
+  const add = (item: Vocabulary) => {
+    if (!item.level || Number(item.level[1]) >= Number(level[1])) return;
+    const gloss = overrides.get(item.id);
+    const meaning = gloss?.[lang] || meaningIn(item.id, lang) || gloss?.en || item.meaning;
+    if (!meaning) return;
+    notes.set(vocabKey(item), { id: item.id, word: item.word, reading: item.reading, level: item.level, meaning });
+  };
+  for (const text of texts) for (const item of vocabularyFromText(text)) add(item);
+  for (const id of overrides.keys()) {
+    const item = dictionaryItemById(id);
+    if (item?.type === 'vocab') add(item);
+  }
+  return [...notes.values()].sort((a, b) => a.reading.localeCompare(b.reading, 'ja') || a.word.localeCompare(b.word, 'ja'));
+}
+
+function questionTexts(questions: readonly NoteQuestion[]): string[] {
+  return questions.flatMap(({ q, choices }) => [q ?? '', ...choices]);
+}
+
+export function listeningVocabNotes(clip: Pick<ListeningItem, 'level' | 'script' | 'questions' | 'vocabNotes'>, lang: string) {
+  return aboveLevelVocabNotes(clip.level, [clip.script, ...questionTexts(clip.questions)], lang, clip.vocabNotes);
+}
+
+export function passageVocabNotes(set: PassageSet, lang: string) {
+  return aboveLevelVocabNotes(set.level, [
+    ...set.passages.flatMap(({ title, body }) => [title ?? '', body]),
+    JSON.stringify(set.figure ?? set.table ?? ''),
+    ...questionTexts(set.questions),
+  ], lang);
+}
+
+const speakerLabels = new Set(['男の人', '女の人', '男性', '女性', '話し手', '聞き手', '話者']);
+
 export function contextStudyRefs(question: {
   pointId?: string; targetId?: string; vocabId?: string; studyVocabIds?: readonly string[];
-  q?: string; choices: readonly string[]; answerIndex: number; evidence?: readonly string[];
+  choices: readonly string[]; answerIndex: number; evidence?: readonly string[];
 }, context: string, level: string): SaveRef[] {
   const target = question.pointId ?? question.vocabId ?? question.targetId;
   const explicit: SaveRef[] = [...(question.studyVocabIds ?? [])].map((id) => ({ type: 'vocab', id }));
@@ -70,18 +132,18 @@ export function contextStudyRefs(question: {
   const resolved = distinctStudyRefs(explicit);
   if (resolved.length) return resolved.slice(0, 3);
 
-  const bodyWords = contextualVocabulary(context, level);
-  const inBody = new Set(bodyWords.map((item) => item.word));
-  const cues = contextualVocabulary(
-    [...(question.evidence ?? []), question.choices[question.answerIndex], question.q].filter(Boolean).join('。'), level,
-  );
+  // 設問の話者ラベルや本文中の周辺語で埋めず、正答・根拠と本文の双方で使われる語だけを選ぶ。
+  const inBody = new Set(vocabularyFromText(context).map(vocabKey));
   const words = new Map<string, Vocabulary>();
-  bodyWords.sort((a, b) => Number(a.level[1]) - Number(b.level[1]) || b.word.length - a.word.length);
-  for (const item of [...cues.filter((word) => inBody.has(word.word)), ...bodyWords]) {
-    if (!words.has(item.word)) words.set(item.word, item);
-    if (words.size === 3) break;
+  for (const text of [...(question.evidence ?? []), question.choices[question.answerIndex] ?? '']) {
+    for (const item of vocabularyFromText(text)) {
+      const key = vocabKey(item);
+      if (inBody.has(key) && !speakerLabels.has(item.word) && !words.has(key)) words.set(key, item);
+    }
   }
-  return [...words.values()].map((item) => ({ type: 'vocab', id: item.id }));
+  const belowLevel = (item: Vocabulary) => Number(item.level[1]) > Number(level[1]);
+  return [...words.values()].sort((a, b) => Number(belowLevel(a)) - Number(belowLevel(b))).slice(0, 3)
+    .map((item) => ({ type: 'vocab', id: item.id }));
 }
 
 export function passageStudyRefs(set: PassageSet, question: SetQuestion) {

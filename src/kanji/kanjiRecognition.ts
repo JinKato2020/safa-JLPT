@@ -50,19 +50,20 @@ export function pickAnswerReading(it: KRItem): KRReading | null {
 
 /** 意味の誤答=同レベル他字の意味(meaningClear優先・重複意味除外)。 */
 function meaningDistractors(it: KRItem, pool: KRItem[], count: number, rng: () => number): string[] {
-  const take = (cands: KRItem[]): string[] => {
-    const seen = new Set<string>([it.meaning]);
-    const out: string[] = [];
-    for (const p of shuffle(cands, rng)) {
-      if (p.char === it.char || !p.meaning || seen.has(p.meaning)) continue;
-      seen.add(p.meaning); out.push(p.meaning);
-      if (out.length >= count) break;
-    }
-    return out;
-  };
-  const chosen = take(pool.filter((p) => p.meaningClear));
-  if (chosen.length >= count) return chosen;
-  return [...chosen, ...take(pool).filter((m) => !chosen.includes(m))].slice(0, count); // 不足時は制約緩和
+  const senseKeys = (meaning: string) => meaning.normalize('NFKC').toLowerCase()
+    .replace(/\([^)]*\)/g, '').split(/[,;、；／/]/u)
+    .map((sense) => sense.trim().replace(/^to\s+/, '').replace(/[.。]$/, '').trim()).filter(Boolean);
+  const seen = new Set(senseKeys(it.meaning));
+  const out: string[] = [];
+  const candidates = shuffle(pool.filter((item) => item.meaningClear && item.char !== it.char), rng);
+  for (const candidate of candidates) {
+    const keys = senseKeys(candidate.meaning);
+    if (!keys.length || keys.some((key) => seen.has(key))) continue;
+    keys.forEach((key) => seen.add(key));
+    out.push(candidate.meaning);
+    if (out.length === count) break;
+  }
+  return out;
 }
 
 /** 読みの誤答=他字の同種読み(音/訓を揃える)。答えと同音・その字の全読みは除外(設計②)。 */
@@ -102,7 +103,9 @@ export function makeRecognitionQuestion(it: KRItem, pool: KRItem[], rng: () => n
   const kind = kinds[Math.floor(rng() * kinds.length) % kinds.length];
 
   if (kind === 'mean') {
-    const options = shuffle([it.meaning, ...meaningDistractors(it, pool, 3, rng)], rng);
+    const distractors = meaningDistractors(it, pool, 3, rng);
+    if (distractors.length < 3) return null;
+    const options = shuffle([it.meaning, ...distractors], rng);
     return { char: it.char, kind, answerId: `${it.char}#krecog_mean`, choices: options, answerIndex: options.indexOf(it.meaning) };
   }
   const correct = showReading(ans!);

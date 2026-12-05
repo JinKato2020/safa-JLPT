@@ -66,3 +66,7 @@ export function kanaRowChars(script: 'hiragana' | 'katakana', rowKey: string): s
   if (!row) return [];
   return [...(script === 'katakana' ? row.k : row.h)];
 }
+
+export function normalizeKanaLookup(text: string): string {
+  return text.normalize('NFKC').replace(/[ァ-ヶ]/g, (char) => String.fromCharCode(char.charCodeAt(0) - 0x60));
+}

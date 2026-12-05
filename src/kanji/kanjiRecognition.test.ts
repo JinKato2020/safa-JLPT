@@ -5,9 +5,9 @@ import assert from 'node:assert/strict';
 import { KANJI, cardFaceReadings } from '../data';
 import kanjiFacetFlags from '../data/words/kanjiFacets.json';
 import { buildKanjiRecognitionQuiz, makeRecognitionQuestion, pickAnswerReading, type KRItem } from './kanjiRecognition.ts';
-import { kanjiPracticeReadings } from './kanjiPractice.ts';
+import { kanjiMeaningAllowed, kanjiPracticeReadings } from './kanjiPractice.ts';
 import { kanjiListFor } from '../kakitori/list.ts';
-import { KANJI_QUIZ_OTHER_READINGS } from '../data/dictView.ts';
+import { DICTIONARY_KANJI, KANJI_QUIZ_OTHER_READINGS } from '../data/dictView.ts';
 
 test('練習リスト全級の全字で読みの四択が成立する', () => {
   for (const level of ['N5', 'N4', 'N3', 'N2', 'N1'] as const) {
@@ -21,6 +21,31 @@ test('練習リスト全級の全字で読みの四択が成立する', () => {
   }
   assert.ok(kanjiPracticeReadings('鮮', 'N1').some((row) => row.display === 'あざ（やか）'
     && row.examples.some((example) => example.word === '鮮やか')));
+});
+
+test('上級の辞書の全字から四択の意味問題を出題できる', () => {
+  for (const level of ['N2', 'N1']) {
+    const pool = DICTIONARY_KANJI.filter((k) => k.level === level).map((k) => ({
+      char: k.char, meaning: k.meaning, meaningClear: kanjiMeaningAllowed(k.char, k.meaning), readings: [],
+    }));
+    const questions = buildKanjiRecognitionQuiz(pool, pool.length, rng(22), 'mean');
+    assert.equal(questions.length, pool.length, level);
+    const answers = new Map(pool.map(({ char, meaning }) => [char, meaning]));
+    for (const q of questions) {
+      assert.equal(new Set(q.choices).size, 4, q.char);
+      assert.equal(q.choices[q.answerIndex], answers.get(q.char), q.char);
+    }
+  }
+});
+
+test('意味の一部が重複する訳は誤答にしない', () => {
+  const pool = ['to reject; refusal', 'refusal, decline', 'jump', 'wait', 'stamp'].map((meaning, index) => ({
+    char: String(index), meaning, meaningClear: true, readings: [],
+  }));
+  const question = makeRecognitionQuestion(pool[0], pool, () => 0.99, 'mean');
+  assert.ok(question);
+  assert.deepEqual(question.choices, ['to reject; refusal', 'jump', 'wait', 'stamp']);
+  assert.equal(makeRecognitionQuestion(pool[0], pool.slice(0, -1), () => 0.99, 'mean'), null);
 });
 
 test('補正漢字の読みでは、カードに出ない読みも誤答から除く', () => {

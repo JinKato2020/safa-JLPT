@@ -8,8 +8,8 @@ import { mojiDaimons, BUNPOU_DAIMON, daimonUnitIds, bankLevelOf, METRIC_EXCLUDED
 import { hasKanji } from '../quiz/quiz';
 import { facetsForUnit, type Facet } from '../review/facetMap';
 import { facetEffectiveP } from '../review/facetMastery';
-import kanjiFacetFlags from '../data/words/kanjiFacets.json';
-import kanjiSimilar from '../data/words/kanjiSimilar.json';
+import { kanjiMeaningAllowed } from '../kanji/kanjiPractice';
+import { kanjiFormDistractors } from '../kanji/kanjiPracticeForm';
 import { itemP as ladderItemP, expectedScore as ladderExpectedScore, type DaimonExpectation, type ScoreEstimate } from '../ladder/passRate';
 import { type Level as LadderLevel } from '../ladder/facets';
 import type { AppState, GrowthPoint } from './state';
@@ -456,16 +456,11 @@ export function coverageBars(state: AppState, now: number): { key: 'kanji' | 'vo
   //  ※文脈が出る語彙問題(漢字読み/表記ほか)は語彙IDに計上し、字には配らない(旧「習得語の含有字を回収」は撤去)。
   //  作れない面は分母から除外。校のように意味を出しにくい字は mean を、類似字が無い字は form を要求しない(=平均から外す)。
   const KANJI_FACETS: Facet[] = ['read', 'mean', 'listen', 'form'];
-  const KFLAGS = kanjiFacetFlags as Record<string, { meaningClear?: boolean }>;
-  const KSIM = kanjiSimilar as Record<string, { similar?: string[]; formMakeable?: boolean }>;
-  const facetMakeable = (ch: string, f: Facet): boolean =>
-    f === 'mean' ? (KFLAGS[ch]?.meaningClear ?? true) // mean は meaningClear のみ
-      : f === 'form' ? (KSIM[ch]?.formMakeable ?? false) // form は似た字セットが揃う字のみ
-      : true; // read/listen は全字で作れる
-  const kanjiLearned = (ch: string): boolean => {
+  const kanjiLearned = (ch: string, meaning: string): boolean => {
     let sum = 0, n = 0;
     for (const f of KANJI_FACETS) {
-      if (!facetMakeable(ch, f)) continue; // 作れない面は分母に入れない
+      if (f === 'mean' && !kanjiMeaningAllowed(ch, meaning)) continue;
+      if (f === 'form' && (kanjiFormDistractors(ch)?.length ?? 0) < 3) continue;
       const p = facetEffectiveP(m, ch, f, now);
       if (p !== null) { sum += p; n++; }
     }
@@ -484,7 +479,7 @@ export function coverageBars(state: AppState, now: number): { key: 'kanji' | 'vo
   let kLearned = 0, kTotal = 0;
   for (const k of jft ? KANJI : DICTIONARY_KANJI) {
     if (k.type !== 'kanji' || !inScope(k.level)) continue;
-    kTotal++; if (kanjiLearned(k.char)) kLearned++;
+    kTotal++; if (kanjiLearned(k.char, k.meaning)) kLearned++;
   }
 
   // 文法カバー率(文法面・in-scope)。指標対象外の点(本文非依存の活用ドリル)は分母・分子から除外。

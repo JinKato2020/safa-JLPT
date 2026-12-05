@@ -8,6 +8,57 @@ function lessonHtml(level = 'N4', language = 'en') {
   .replace('/*APP_LESSON_CONFIG*/ {}',JSON.stringify({language,level,completed:{}}))
   .replace('<head>','<head><script>window.sent=[];window.ReactNativeWebView={postMessage:s=>sent.push(JSON.parse(s))};</script>');
 }
+
+test('each higher level retains every earlier family, kanji and example word', () => {
+ const vm = require('node:vm');
+ const preview = path.join(__dirname, '../docs/previews');
+ const input = ['radicals-lessons.js', 'radicals-additions.js'].map(name => fs.readFileSync(path.join(preview, name), 'utf8'));
+ const renderer = fs.readFileSync(path.join(preview, 'radicals-n5.js'), 'utf8');
+ const lessons = vm.runInNewContext([...input, renderer.slice(0, renderer.indexOf('const appLesson')), 'lessons'].join('\n'));
+ assert.equal(new Set(lessons.map(lesson => lesson.id)).size, lessons.length);
+ let prior = new Map();
+ for (const level of ['N5', 'N4', 'N3', 'N2', 'N1']) {
+  const byFamily = new Map(lessons.filter(lesson => lesson.level === level).map(lesson => [lesson.family, lesson]));
+  for (const [family, before] of prior) {
+   const current = byFamily.get(family);
+   assert.ok(current, `${level}: ${family}`);
+   const currentChars = new Set(current.cards.map(card => card.char));
+   const currentWords = new Set(current.words.map(word => word.slice(0, 2).join('|')));
+   assert.equal(currentChars.size, current.cards.length, current.id);
+   for (const card of before.cards) {
+    assert.ok(currentChars.has(card.char), `${current.id}: ${card.char}`);
+    assert.ok(!current.newChars.has(card.char), `${current.id}: ${card.char} is review`);
+   }
+   for (const word of before.words) assert.ok(currentWords.has(word.slice(0, 2).join('|')), `${current.id}: ${word[0]}`);
+  }
+  if (level === 'N4') {
+   assert.equal(byFamily.get('雨').newChars.size, 0);
+   assert.ok(!byFamily.has('目'));
+  }
+  if (level === 'N3') {
+   const eye = byFamily.get('目');
+   assert.equal(eye.id, 'n3-eye');
+   assert.deepEqual([...eye.newChars], ['目', '眠']);
+   assert.ok(eye.cards.find(card => card.char === '眠').parts.some(([glyph,,,role]) => glyph === '民' && role === 'sound'));
+   assert.ok(eye.words.some(([word, reading]) => word === '安眠' && reading === 'あんみん'));
+  }
+  if (level === 'N2') {
+   assert.ok(byFamily.get('田').newChars.has('畳'));
+   const eye = byFamily.get('目');
+   assert.equal(eye.id, 'n2-eye');
+   assert.deepEqual([...eye.newChars], ['省']);
+   assert.equal(eye.cards.find(card => card.char === '省').parts.find(([glyph]) => glyph === '少')[3], 'shape');
+  }
+  if (level === 'N1') {
+   assert.ok(byFamily.get('口').newChars.has('嘆'));
+   assert.ok(byFamily.get('雨').newChars.has('霧'));
+   assert.ok(byFamily.get('心').newChars.has('慎'));
+   assert.ok(byFamily.get('心').cards.some(card => card.char === '悩'));
+  }
+  prior = byFamily;
+ }
+});
+
 test('expanded offline course renders every lesson with native dictionary-audio/progress events', async()=>{
  const browser=await launch({executablePath:process.env.JLPT_TEST_CHROME,headless:true});
  try{const page=await browser.newPage(),errors=[];page.on('pageerror',e=>errors.push(String(e)));
@@ -15,7 +66,7 @@ test('expanded offline course renders every lesson with native dictionary-audio/
  page.on('request',r=>r.url().startsWith('data:')?r.continue():r.abort());
  await page.goto('about:blank');await page.setContent(lessonHtml(),{waitUntil:'load'});
  assert.equal(await page.evaluate(()=>currentLevel),'N4');
- for(const level of ['N5','N4','N3']) {
+ for(const level of ['N5','N4','N3','N2','N1']) {
  await page.goto('about:blank');await page.setContent(lessonHtml(level),{waitUntil:'load'});
  assert.equal((await page.$$('.level-tab')).length,0);
  assert.equal(await page.$('.level-tabs'),null);
@@ -68,26 +119,39 @@ test('all 12 locales show the expected lesson and language without a language sw
   page.on('pageerror', error => errors.push(String(error)));
   await page.setViewport({width:320,height:700});
   const locales = ['ja','en','ne','id','vi','my','ko','zh','zh2','bn','th','hi'];
-  for (const [level, id] of [['N5','human'],['N4','n4-water'],['N3','n3-feelings']]) {
+  const byLevel = [
+   ['N5', ['human']], ['N4', ['n4-water']], ['N3', ['n3-feelings', 'n3-eye']],
+   ['N2', ['n2-language', 'n2-water', 'n2-hand', 'n2-thread', 'n2-review-mouth', 'n2-eye']],
+   ['N1', ['n1-metalwork', 'n1-eye', 'n1-shell', 'n1-road', 'n1-review-field', 'n1-review-n4-heart']],
+  ];
+  for (const [level, ids] of byLevel) {
    for (const lang of locales) {
     await page.goto('about:blank');
     await page.setContent(lessonHtml(level, lang),{waitUntil:'load'});
     const langAttr = {zh:'zh-Hans',zh2:'zh-Hant'}[lang] || lang;
     assert.equal(await page.$eval('html', node => node.lang), langAttr);
     assert.equal(await page.$('#language'), null);
-    await page.evaluate(id => location.hash = id, id);
-    await page.waitForFunction(id => current?.id === id, {}, id);
-    const result = await page.evaluate(() => ({
-     expected: language === 'ja' ? current.insight.ja : (RADICAL_LOCALES[language]?.[current.insight.en] ?? current.insight.en),
-     original: current.insight.en,
-     language: document.querySelector('.hero-insight p').lang,
-     actual: document.querySelector('.hero-insight p').textContent,
-     fits: document.documentElement.scrollWidth <= innerWidth,
-    }));
-    assert.equal(result.actual, result.expected, lang + '/' + level);
-    assert.equal(result.language, langAttr);
-    if (lang !== 'ja' && lang !== 'en') assert.notEqual(result.actual, result.original);
-    assert(result.fits, lang + '/' + level + ' fits 320 px');
+    for (const id of ids) {
+     await page.evaluate(id => location.hash = id, id);
+     await page.waitForFunction(id => current?.id === id, {}, id);
+     const result = await page.evaluate(() => ({
+      expected: language === 'ja' ? current.insight.ja : (RADICAL_LOCALES[language]?.[current.insight.en] ?? current.insight.en),
+      original: current.insight.en,
+      language: document.querySelector('.hero-insight p').lang,
+      actual: document.querySelector('.hero-insight p').textContent,
+      wordGloss: document.querySelector('.card-example .word-meaning').textContent,
+      expectedGloss: RADICAL_LOCALES[language]?.[current.cards[0].word[2]] ?? current.cards[0].word[2],
+      groups: [...document.querySelectorAll('#kanji h3')].map(node => node.textContent),
+      fits: document.documentElement.scrollWidth <= innerWidth,
+     }));
+     const label = lang + '/' + id;
+     assert.equal(result.actual, result.expected, label);
+     assert.equal(result.wordGloss, result.expectedGloss, label);
+     assert.equal(result.language, langAttr);
+     if (id.includes('-review-')) assert.equal(result.groups.length, 2, label);
+     if (lang !== 'ja' && lang !== 'en') assert.notEqual(result.actual, result.original, label);
+     assert(result.fits, label + ' fits 320 px');
+    }
    }
   }
   assert.deepEqual(errors,[]);
@@ -122,6 +186,10 @@ test('expanded family data has sourced examples and the same exact audio mapping
   const key=entry.word+'|'+entry.reading;if(!dictionary.has(key))dictionary.set(key,entry.id);
  }
  if(dictionary.has('終る|おわる')&&!dictionary.has('終わる|おわる'))dictionary.set('終わる|おわる',dictionary.get('終る|おわる'));
+ for (const entry of require('../src/data/dict/upperDictionary.json').vocab) {
+  const key = entry.word + '|' + entry.reading;
+  if (!dictionary.has(key)) dictionary.set(key, entry.id);
+ }
  for(const l of lessons){
   assert.equal(new Set(l.cards.map(c=>c.char)).size,l.cards.length,l.id);
   assert(fs.existsSync(path.join(__dirname,'../docs/previews/assets',l.image)),l.image);
@@ -134,4 +202,19 @@ test('expanded family data has sourced examples and the same exact audio mapping
  }
 });
 
-test('targets and example words stay within the app kanji level',()=>{const vm=require('node:vm');const lessons=vm.runInNewContext(fs.readFileSync(path.join(__dirname,'../docs/previews/radicals-lessons.js'),'utf8')+';RADICAL_LESSONS');const levels=require('../src/data/dict/kanjiJlptLevel.json').items;for(const l of lessons)for(const text of [...l.cards.map(c=>c.char),...l.words.map(w=>w[0])])for(const char of text.match(/\p{Script=Han}/gu)||[])assert(levels[char]&&Number(levels[char].slice(1))>=Number(l.level.slice(1)),l.id+' '+char);});
+test('targets and example words stay within the app kanji level', () => {
+ const vm = require('node:vm');
+ const lessons = vm.runInNewContext(fs.readFileSync(path.join(__dirname, '../docs/previews/radicals-lessons.js'), 'utf8') + ';RADICAL_LESSONS');
+ const legacy = require('../src/data/dict/kanjiJlptLevel.json').items;
+ const upper = require('../src/data/dict/upperDictionary.json');
+ const withUpper = { ...legacy, ...Object.fromEntries([...upper.kanji, ...upper.supplemental.kanji].map(row => [row.char, row.level])) };
+ for (const level of ['N1', 'N2']) assert(lessons.some(lesson => lesson.level === level));
+ for (const lesson of lessons) {
+  const levels = ['N1', 'N2'].includes(lesson.level) ? withUpper : legacy;
+  for (const text of [...lesson.cards.map(card => card.char), ...lesson.words.map(word => word[0])]) {
+   for (const char of text.match(/\p{Script=Han}/gu) || []) {
+    assert(levels[char] && Number(levels[char].slice(1)) >= Number(lesson.level.slice(1)), lesson.id + ' ' + char);
+   }
+  }
+ }
+});

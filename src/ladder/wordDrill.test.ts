@@ -1,6 +1,8 @@
 import { test } from 'node:test';
 import assert from 'node:assert/strict';
 import { buildDrill, produceEligible, buildEligible, meaningEligible, toMorae } from './wordDrill';
+import { vocabListFor } from '../words/levelList';
+import { normalizeKanaLookup } from '../words/kana';
 
 test('toMorae: 拗音/長音は結合・促音は独立', () => {
   assert.deepEqual(toMorae('きゃく'), ['きゃ', 'く']);
@@ -90,6 +92,37 @@ test('buildDrill vReading: 語→読み4択・漢字語のみ・itemId=#vrecog_r
   }
 });
 
+test('N2・N1は意味と読みの10問を同級のリストIDから作る', () => {
+  for (const level of ['N2', 'N1']) {
+    const list = vocabListFor(level);
+    const byId = new Map(list.map((item) => [item.id, item]));
+    for (const kind of ['vMeaning', 'vReading'] as const) {
+      const batch = buildDrill(kind, level, 10, 2026, () => 0);
+      assert.equal(batch.length, 10);
+      assert.equal(new Set(batch.map((p) => p.prompt)).size, 10);
+      for (const p of batch) {
+        const item = byId.get(p.itemId.split('#')[0]);
+        assert.ok(item, p.itemId);
+        assert.ok(p.kind === 'vMeaning' || p.kind === 'vReading');
+        assert.equal(p.prompt, item.word);
+        assert.equal(new Set(p.choices).size, 4);
+        const answer = p.kind === 'vMeaning' ? item.meaning : item.reading.replace(/[ァ-ヶ]/g, (char) =>
+          String.fromCharCode(char.charCodeAt(0) - 0x60));
+        assert.equal(p.choices[p.answerIndex], answer);
+      }
+    }
+  }
+});
+
+test('複数の読みがある紅葉とかな語を飛ばしても、残りの語から10問そろえる', () => {
+  const cannotAsk = vocabListFor('N2').filter(({ word }) => word === '紅葉' || word === 'ごと');
+  assert.ok(cannotAsk.length > 0);
+  const blocked = new Set(cannotAsk.map(({ id }) => `${id}#vrecog_read`));
+  const result = buildDrill('vReading', 'N2', 10, 4, (id) => blocked.has(id) ? 0 : 1);
+  assert.equal(result.length, 10);
+  assert.ok(result.every(({ itemId }) => !blocked.has(itemId)));
+});
+
 test('buildDrill vWriting(かたち): 意味→漢字表記4択・漢字語のみ・itemId=#vrecog_write・選択肢は漢字語', () => {
   const ps = buildDrill('vWriting', 'N5', 8, 42);
   assert.ok(ps.length > 0, 'vWriting空');
@@ -102,5 +135,61 @@ test('buildDrill vWriting(かたち): 意味→漢字表記4択・漢字語の�
     assert.ok(p.prompt.length > 0 && p.reading.length > 0, 'prompt(意味)とreading(採点後表示)あり');
     // 全選択肢が漢字を含む語(表記の4択)。正解も漢字語。
     for (const ch of p.choices) assert.ok(/[一-龥々〆ヶ]/.test(ch), `表記選択肢が漢字語: ${ch}`);
+  }
+});
+
+test('N2・N1の表記は同級の辞書IDから10問作り、かな語が優先されても補充する', () => {
+  for (const level of ['N2', 'N1']) {
+    const byId = new Map(vocabListFor(level).map((item) => [item.id, item]));
+    const batch = buildDrill('vWriting', level, 10, 19, (id) => {
+      const word = byId.get(id.split('#')[0])?.word ?? '';
+      return /\p{Unified_Ideograph}/u.test(word) ? 1 : 0;
+    });
+    assert.equal(batch.length, 10, level);
+    for (const p of batch) {
+      assert.equal(p.kind, 'vWriting');
+      if (p.kind !== 'vWriting') continue;
+      assert.ok(p.itemId.endsWith('#vrecog_write'));
+      const target = byId.get(p.itemId.split('#')[0]);
+      assert.ok(target);
+      assert.equal(new Set(p.choices).size, 4);
+      assert.equal(p.choices[p.answerIndex], target.word);
+      assert.ok(!p.prompt.includes(target.word));
+    }
+  }
+});
+
+test('N2の活用例文とN1のルビ付き例文は対象語だけ隠し、答えの仮名を表示しない', () => {
+  for (const [level, id, word, reading] of [
+    ['N2', 'n2-v-2', '差す', 'さす'],
+    ['N1', 'n1-v-1', '現像', 'げんぞう'],
+    ['N2', 'n2-v-1888', 'ローマ字', 'ローマじ'],
+  ]) {
+    const [p] = buildDrill('vProduce', level, 1, 42, (unit) => unit === id + '#produce' ? 0 : 1);
+    assert.equal(p.kind, 'vProduce');
+    if (p.kind !== 'vProduce') continue;
+    assert.equal(p.itemId, id + '#produce');
+    assert.equal(p.reading, reading);
+    assert.equal(p.answer.join(''), reading);
+    assert.match(p.example ?? '', /〔　　〕/);
+    assert.ok(!p.example?.includes(word));
+    assert.ok(!normalizeKanaLookup(p.example ?? '').includes(normalizeKanaLookup(reading)));
+    assert.ok(!p.prompt.includes(word));
+    const tiles = p.tiles.slice();
+    for (const mora of p.answer) {
+      const index = tiles.indexOf(mora);
+      assert.ok(index >= 0, `${id}: ${mora}`);
+      tiles.splice(index, 1);
+    }
+    assert.ok(tiles.length >= 2);
+  }
+});
+
+test('N2・N1のパズルは不適格な語が先に来ても10問を正本から出題する', () => {
+  for (const level of ['N2', 'N1']) {
+    const ids = new Set(produceEligible(level).map(({ id }) => id + '#produce'));
+    const batch = buildDrill('vProduce', level, 10, 18, (id) => ids.has(id) ? 1 : 0);
+    assert.equal(batch.length, 10, level);
+    assert.ok(batch.every((q) => q.kind === 'vProduce' && ids.has(q.itemId)));
   }
 });

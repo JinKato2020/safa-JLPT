@@ -18,8 +18,9 @@ import AfterStudyReward from '../components/AfterStudyReward';
 import AnswerFooter from '../components/AnswerFooter';
 import { walletPoints } from '../store/wallet';
 import { resolveStudiedWords } from '../data/studiedWords';
-import { KANJI, cardFaceReadings, meaningIn, formatKanjiReading } from '../data';
-import kanjiSimilar from '../data/words/kanjiSimilar.json';
+import { KANJI } from '../data';
+import { DICTIONARY_KANJI } from '../data/dictView';
+import { kanjiPracticeForm } from '../kanji/kanjiPracticeForm';
 import { buildKanjiFormQuiz, type KFItem } from '../kanji/kanjiForm';
 import type { RootStackParamList } from '../navigation/types';
 import { useT, meaningL1 } from '../i18n';
@@ -28,7 +29,6 @@ import LimitReachedSheet from '../pro/LimitReachedSheet';
 
 type Nav = NativeStackNavigationProp<RootStackParamList>;
 const COUNT = 10;
-const KSIM = kanjiSimilar as Record<string, { similar?: string[]; formMakeable?: boolean }>;
 
 export default function KanjiFormScreen() {
   const nav = useNavigation<Nav>();
@@ -49,18 +49,11 @@ export default function KanjiFormScreen() {
   const { questions, charOf } = useMemo(() => {
     const pool: KFItem[] = [];
     const charById = new Map<string, string>();
-    for (const k of KANJI) {
-      if (k.type !== 'kanji' || !inScope(k.level)) continue;
-      const sim = KSIM[k.char];
-      if (!sim?.formMakeable || !(sim.similar?.length)) continue;
-      const meaning = (l1 && l1 !== 'en' ? meaningIn(k.char, l1) : undefined) ?? k.meaning ?? '';
-      // 手がかりの読み=訓を優先(送り仮名付きで分かりやすく)、無ければ一般的な音読み。
-      const rs = cardFaceReadings(k.char, level);
-      const kuns = rs.filter((r) => r.type === 'kun').sort((a, b) => b.reading.length - a.reading.length);
-      const pick = kuns[0] ?? rs.find((r) => r.type === 'on') ?? rs[0];
-      const rd = pick ? formatKanjiReading(k.char, pick.reading, pick.type) : '';
-      const hint = rd ? `${meaning}　${rd}` : meaning; // 読みに（送り仮名）が入るので二重括弧を避け全角スペース区切り
-      pool.push({ char: k.char, hint, similar: sim.similar! });
+    for (const k of jft ? KANJI : DICTIONARY_KANJI) {
+      if (!k.level || !inScope(k.level)) continue;
+      const candidate = kanjiPracticeForm(k, l1);
+      if (!candidate) continue;
+      pool.push(candidate);
       charById.set(k.char, k.id);
     }
     const qs = buildKanjiFormQuiz(pool, COUNT, Math.random);

@@ -19,6 +19,11 @@ LOCALES = {'ne':'Nepali', 'id':'Indonesian', 'vi':'Vietnamese', 'my':'Burmese',
 MODEL = 'gemini-3.1-flash-lite'
 
 
+def course_additions():
+    data = (PREVIEW / 'radicals-additions.js').read_text(encoding='utf-8-sig')
+    return json.loads(data.split('const RADICAL_ADDITIONS =', 1)[1].strip().removesuffix(';'))
+
+
 def course_strings():
     """English strings identify translation units. Use Japanese as the source where available."""
     data = (PREVIEW / 'radicals-lessons.js').read_text(encoding='utf-8-sig')
@@ -42,6 +47,10 @@ def course_strings():
                 add(en, ja)
         for _, _, meaning in lesson['words']:
             add(meaning)
+    for families in course_additions().values():
+        for cards in families.values():
+            for _, _, _, _, ja, en in cards:
+                add(en, ja)
     ui = (PREVIEW / 'radicals-n5.js').read_text(encoding='utf-8-sig')
     quoted = r"'(?:[^'\\]|\\.)*'"
     for pattern in (

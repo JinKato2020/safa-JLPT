@@ -7,6 +7,7 @@ import { dictionaryItemById, UPPER_GRAMMAR_EXAMPLES, UPPER_VOCAB_EXAMPLES } from
 import { playVocab, stopVocab } from '../data/vocabAudio';
 import { meaningL1, useT } from '../i18n';
 import { isInMyList, type SaveRef } from '../store/state';
+import type { VocabNote } from '../data/answerStudy';
 import { useAppActions, useAppState } from '../store/store';
 import { spacing } from '../theme';
 import RubyText from './RubyText';
@@ -56,7 +57,12 @@ function StudyEntry({ itemRef, openExample, beforeAudio, study }: {
     <View style={[styles.entry, { borderColor: c.bgSoft }]}>
       <View style={styles.row}>
         <View style={styles.text}>
-          <RubyText text={word} style={[styles.word, { color: c.ink }]} />
+          <View style={styles.term}>
+            <RubyText text={word} style={[styles.word, { color: c.ink }]} />
+            {item.type === 'vocab' && item.level
+              ? <Text style={[styles.level, { color: c.mute }]}>{item.level}</Text>
+              : null}
+          </View>
           {reading ? <Text style={{ color: c.mute }}>{reading}</Text> : null}
           <Text style={{ color: c.ink2 }}>{meaning}</Text>
         </View>
@@ -101,6 +107,28 @@ export default function AnswerStudyPanel({ refs, incorrect = false, beforeAudio,
   );
 }
 
+export function VocabularyNotesPanel({ notes }: { notes: readonly VocabNote[] }) {
+  const [expanded, setExpanded] = useState(false);
+  const t = useT();
+  const c = useStudyColors();
+  if (!notes.length) return null;
+  return (
+    <View style={[studyPaper(c), styles.panel]}>
+      <Pressable accessibilityRole="button" accessibilityState={{ expanded }}
+        onPress={() => setExpanded((value) => !value)} style={styles.exampleToggle}>
+        <Text style={[styles.heading, styles.text, { color: c.blue }]}>{t('study.vocab_notes')}</Text>
+        <Ionicons name={expanded ? 'chevron-up' : 'chevron-down'} size={16} color={c.blue} />
+      </Pressable>
+      {expanded && notes.map(({ id, word, reading, level, meaning }) => (
+        <View key={id} style={[styles.entry, { borderColor: c.bgSoft }]}>
+          <Text style={[styles.heading, { color: c.ink }]}>{word}（{reading}） · {level}</Text>
+          <Text style={{ color: c.ink2 }}>{meaning}</Text>
+        </View>
+      ))}
+    </View>
+  );
+}
+
 export function MistakeStudyPanel({ refs, study = true, initiallyOpen = false }: {
   refs: readonly SaveRef[]; study?: boolean; initiallyOpen?: boolean;
 }) {
@@ -128,7 +156,9 @@ const styles = StyleSheet.create({
   entry: { borderTopWidth: StyleSheet.hairlineWidth, paddingTop: spacing.sm },
   row: { flexDirection: 'row', alignItems: 'flex-start', gap: spacing.xs },
   text: { flex: 1, gap: 2 },
+  term: { flexDirection: 'row', alignItems: 'baseline', flexWrap: 'wrap', columnGap: spacing.sm },
   word: { fontSize: 19, fontWeight: '700' },
+  level: { fontSize: 12, fontWeight: '700' },
   icon: { width: 44, minHeight: 44, alignItems: 'center', justifyContent: 'center' },
   exampleToggle: { flexDirection: 'row', alignItems: 'center', gap: spacing.xs, minHeight: 44 },
   example: { fontSize: 15, lineHeight: 24, marginBottom: spacing.xs },

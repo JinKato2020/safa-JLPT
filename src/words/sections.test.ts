@@ -22,3 +22,20 @@ test('vocab N5: 移管24語を除き全itemがセクションに含まれる', (
   assert.ok(flat.length > 0);
   assert.ok(flat.length <= items.length); // 移管語ぶん減る可能性
 });
+
+test('N2・N1の語彙リストは未分類の語もすべて表示する', () => {
+  for (const level of ['N2', 'N1']) {
+    const items = levelListFor('vocab', level);
+    const sections = studySections('vocab', items);
+    const displayed = sections.flatMap(({ data }) => data);
+    assert.ok(items.length > 0, level);
+    assert.deepEqual(displayed.map(({ id }) => id).sort(), items.map(({ id }) => id).sort(), level);
+    assert.deepEqual(sections.map(({ label }) => label), ['あ行', 'か行', 'さ行', 'た行', 'な行', 'は行', 'ま行', 'や行', 'ら行', 'わ行']);
+  }
+  const n1 = studySections('vocab', levelListFor('vocab', 'N1'));
+  const header = (word: string) => n1.find(({ data }) => data.some((item) => item.type === 'vocab' && item.word === word))?.label;
+  assert.equal(header('現像'), 'か行');
+  const n2 = studySections('vocab', levelListFor('vocab', 'N2'));
+  assert.ok(n2.find(({ label }) => label === 'ら行')?.data.some((item) => item.type === 'vocab' && item.word === 'ローマ字'));
+  assert.ok(n2.find(({ label }) => label === 'た行')?.data.some((item) => item.type === 'vocab' && item.word === 'っぽい'));
+});

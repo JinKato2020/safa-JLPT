@@ -20,10 +20,9 @@ import { walletPoints } from '../store/wallet';
 import { resolveStudiedWords } from '../data/studiedWords';
 import { KANJI, KANJI_RAW_READINGS, meaningIn } from '../data';
 import { DICTIONARY_KANJI, KANJI_QUIZ_OTHER_READINGS } from '../data/dictView';
-import { hiraganaReading, kanjiPracticeReadings } from '../kanji/kanjiPractice';
+import { hiraganaReading, kanjiMeaningAllowed, kanjiPracticeReadings } from '../kanji/kanjiPractice';
 import { useStudyAudio } from '../data/useStudyAudio';
 import { vocabIdForWord } from '../words/vocabIndex';
-import kanjiFacetFlags from '../data/words/kanjiFacets.json';
 import { buildKanjiRecognitionQuiz, type KRItem } from '../kanji/kanjiRecognition';
 import type { RootStackParamList } from '../navigation/types';
 import { useT, meaningL1 } from '../i18n';
@@ -32,7 +31,6 @@ import LimitReachedSheet from '../pro/LimitReachedSheet';
 
 type Nav = NativeStackNavigationProp<RootStackParamList>;
 const COUNT = 10;
-const FLAGS = kanjiFacetFlags as Record<string, { meaningClear?: boolean }>;
 
 export default function KanjiRecognitionScreen() {
   const nav = useNavigation<Nav>();
@@ -57,7 +55,7 @@ export default function KanjiRecognitionScreen() {
   const { questions, charOf } = useMemo(() => {
     const pool: KRItem[] = [];
     const charById = new Map<string, string>(); // kanji.json id ← char(私の単語帳保存用)
-    for (const k of mode === 'read' && !jft ? DICTIONARY_KANJI : KANJI) {
+    for (const k of jft ? KANJI : DICTIONARY_KANJI) {
       if (k.type !== 'kanji' || !inScope(k.level)) continue;
       const meaning = (l1 && l1 !== 'en' ? meaningIn(k.char, l1) : undefined) ?? k.meaning ?? '';
       const readings = kanjiPracticeReadings(k.char, level);
@@ -66,7 +64,7 @@ export default function KanjiRecognitionScreen() {
         ...[raw.on, raw.kun].flatMap((value) => (value ?? '').split(/[、,]/)),
         ...(KANJI_QUIZ_OTHER_READINGS[k.char] ?? []),
       ];
-      pool.push({ char: k.char, meaning, meaningClear: FLAGS[k.char]?.meaningClear ?? false, readings, otherReadings });
+      pool.push({ char: k.char, meaning, meaningClear: kanjiMeaningAllowed(k.char, meaning), readings, otherReadings });
       charById.set(k.char, k.id);
     }
     const qs = buildKanjiRecognitionQuiz(pool, COUNT, Math.random, mode);

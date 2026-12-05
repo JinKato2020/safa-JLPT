@@ -8,11 +8,13 @@ import grammarDrillBlank from '../data/shared/grammarDrillBlank.json';
 import vocabExamplesAi from '../data/dict/vocabExamplesAi.json';
 import vocabProduceOverride from '../data/shared/vocabProduceOverride.json';
 import upper from '../data/dict/upperDictionary.json';
-import { PRACTICE_ADDITIONS, PRACTICE_VOCAB, PRACTICE_GRAMMAR, PRACTICE_VOCAB_EXAMPLES } from '../data/content/practiceCatalog';
-const VOCAB_EXAMPLE: Record<string, { ja?: string }> = { ...vocabExamplesAi, ...upper.examples, ...PRACTICE_VOCAB_EXAMPLES };
+import { vocabListFor } from '../words/levelList';
+import { normalizeKanaLookup } from '../words/kana';
+import { PRACTICE_ADDITIONS, PRACTICE_GRAMMAR, PRACTICE_VOCAB_EXAMPLES } from '../data/content/practiceCatalog';
+const VOCAB_EXAMPLE: Record<string, { ja?: string; target?: string }> = { ...vocabExamplesAi, ...upper.examples, ...PRACTICE_VOCAB_EXAMPLES };
 // 産出(語彙パズル)の上書き。機械的な～除去では正しい産出形にならない語(いくら～ても→いくら/～おわる→おわり)用。
 const PRODUCE_OVERRIDE = (vocabProduceOverride as { items: Record<string, { reading: string; example: string }> }).items;
-import { grammarMeaningProblem, vocabMeaningProblem, vocabReadingProblem, vocabWritingProblem } from './wordTabProblems';
+import { grammarMeaningProblem, vocabMeaningClue, vocabMeaningProblem, vocabReadingProblem, vocabWritingProblem } from './wordTabProblems';
 import { mulberry32 } from './rng';
 
 export type DrillKind = 'vProduce' | 'gBuild' | 'gMeaning' | 'vMeaning' | 'vReading' | 'vWriting' | 'mixed';
@@ -29,14 +31,13 @@ export type DrillProblem =
   | { kind: 'vWriting'; itemId: string; prompt: string; reading: string; choices: string[]; answerIndex: number };
 
 type V = { id: string; level: string; word: string; reading: string; meaning: string };
-const VOCAB: V[] = PRACTICE_VOCAB;
 type G = { id: string; level: string; point: string; meaning: string; exampleJa?: string };
 const GRAMMAR: G[] = PRACTICE_GRAMMAR;
 
 const TARGET_TILES = 8; // タイル総数の目安(答えのモーラ＋ダミー)
 
 // 拗音・小書き・長音は直前のかなに結合して1タイル(モーラ)にする。促音「っ」は独立タイルのまま。
-const COMBINE = new Set(['ゃ', 'ゅ', 'ょ', 'ぁ', 'ぃ', 'ぅ', 'ぇ', 'ぉ', 'ゎ', 'ー', 'ャ', 'ュ', 'ョ', 'ァ', 'ィ', 'ゥ', 'ェ', 'ォ']);
+const COMBINE = new Set(['ゃ', 'ゅ', 'ょ', 'ぁ', 'ぃ', 'ぅ', 'ぇ', 'ぉ', 'ゎ', 'ー', 'ャ', 'ュ', 'ョ', 'ァ', 'ィ', 'ゥ', 'ェ', 'ォ', 'ヮ']);
 export function toMorae(reading: string): string[] {
   const out: string[] = [];
   for (const ch of reading) {
@@ -61,7 +62,9 @@ function shuffle<T>(arr: T[], seed: number): T[] {
 function buildTiles(answer: string[], seed: number): string[] {
   const inAns = new Set(answer);
   const distractCount = Math.max(2, TARGET_TILES - answer.length);
-  const src = answer.some(isKatakana) ? KATAKANA_POOL : KANA_POOL;
+  const hasKatakana = answer.some(isKatakana);
+  const hasHiragana = answer.some((part) => /[ぁ-ゖ]/.test(part));
+  const src = hasKatakana && hasHiragana ? [...KANA_POOL, ...KATAKANA_POOL] : hasKatakana ? KATAKANA_POOL : KANA_POOL;
   const pool = shuffle(src.filter((k) => !inAns.has(k)), seed);
   const distractors = pool.slice(0, distractCount);
   return shuffle([...answer, ...distractors], seed ^ 0x9e3779b9);
@@ -69,47 +72,31 @@ function buildTiles(answer: string[], seed: number): string[] {
 
 // ── 語彙 産出(意味→かな) ────────────────────────────────
 // 接辞(～付き)は ～ を外した形で作問する(ユーザー方針: 接辞は～を外して例文の中でパズル化)。
-const stripWave = (s: string) => s.replace(/[～~]/g, '');
-const producedForm = (v: V): { word: string; reading: string } =>
-  /[～~]/.test(v.word) ? { word: stripWave(v.word), reading: stripWave(v.reading) } : { word: v.word, reading: v.reading };
+const stripWave = (s: string) => s.replace(/[～~〜]/g, '');
+type VocabPuzzle = Omit<Extract<DrillProblem, { kind: 'vProduce' }>, 'tiles'>;
 
-function vProduce(v: V, seed: number): DrillProblem {
-  const ov = PRODUCE_OVERRIDE[v.id]; // 上書きがあれば その読み/例文で作問
-  const { word, reading } = producedForm(v); // 接辞は～除去後の語/読みで作問
-  const ansReading = ov ? ov.reading : reading;
-  const answer = toMorae(ansReading);
-  // ヒント=単語(漢字表記)。ただし かな語(word===reading)は hint が答えそのものになるので出さない(意味だけで想起)。
-  const hint = word !== reading ? word : undefined;
-  // 対象語を隠した例文(文脈ヒント)。例文に産出形が出現する時のみ空所〔　　〕に置換。
-  const exJa = ov ? ov.example : VOCAB_EXAMPLE[v.id]?.ja;
-  const blank = ov ? ov.reading : word;
-  const example = exJa && exJa.includes(blank) ? exJa.replace(blank, '〔　　〕') : undefined;
-  return { kind: 'vProduce', itemId: `${v.id}#produce`, prompt: v.meaning, hint, example, reading: ansReading, answer, tiles: buildTiles(answer, seed) };
+function prepareVocabPuzzle(v: V): VocabPuzzle | null {
+  const ov = PRODUCE_OVERRIDE[v.id];
+  const word = stripWave(v.word).trim();
+  const reading = (ov?.reading ?? stripWave(v.reading)).trim().normalize('NFKC');
+  const prompt = vocabMeaningClue(v.meaning);
+  if (!word || !prompt || !/^[ぁ-ゖァ-ヶー]+$/.test(reading)) return null;
+  const answer = toMorae(reading);
+  if (answer.length < 2 || answer.length > 8) return null;
+  // 上位辞書の target は例文中の活用形も指定できる。外す部分のルビも先に落とす。
+  const source = VOCAB_EXAMPLE[v.id];
+  const sentence = strip(ov?.example ?? source?.ja ?? '');
+  const blank = ov?.reading ?? source?.target ?? word;
+  const masked = blank && sentence.includes(blank) ? sentence.split(blank).join('〔　　〕') : '';
+  const example = masked && !masked.includes(word) && !normalizeKanaLookup(masked).includes(normalizeKanaLookup(reading))
+    ? masked : undefined;
+  if ((ov || word !== v.word) && !example) return null;
+  const hint = !ov && normalizeKanaLookup(word) !== normalizeKanaLookup(reading) ? word : undefined;
+  return { kind: 'vProduce', itemId: `${v.id}#produce`, prompt, hint, example, reading, answer };
 }
+
 export function produceEligible(level: string): V[] {
-  // 読みは純ひらがな or 純カタカナ(外来語=カタカナタイルで組む)。2〜8モーラ(一生懸命等の長語も可)。
-  // 接辞(～)は ～ を外した語/読みで判定し、かつ例文にその語が出て空所化できる時だけ採用(例文なし=失格スタブを出さない)。
-  return VOCAB.filter((v) => {
-    if (v.level !== level) return false;
-    const ov = PRODUCE_OVERRIDE[v.id];
-    if (ov) { // 上書き語=その読みが純かな2〜8モーラで、例文に含まれること
-      const r = ov.reading;
-      if (!(/^[ぁ-ゖー]+$/.test(r) || /^[ァ-ヶー]+$/.test(r))) return false;
-      const m = toMorae(r).length;
-      return m >= 2 && m <= 8 && !!ov.example && ov.example.includes(r);
-    }
-    const affix = /[～~]/.test(v.word);
-    const { word, reading } = producedForm(v);
-    if (!word) return false;
-    if (!(/^[ぁ-ゖー]+$/.test(reading) || /^[ァ-ヶー]+$/.test(reading))) return false;
-    const m = toMorae(reading).length;
-    if (m < 2 || m > 8) return false;
-    if (affix) {
-      const ex = VOCAB_EXAMPLE[v.id]?.ja;
-      if (!ex || !ex.includes(word)) return false; // 接辞は例文必須(空所化できること)
-    }
-    return true;
-  });
+  return vocabListFor(level).filter((v) => prepareVocabPuzzle(v) !== null);
 }
 
 // ── 文法 産出(例文の空所に文法語をかなタイルで作る) ─────────
@@ -188,48 +175,43 @@ export function buildDrill(kind: DrillKind, level: string, count = 10, seed = 1,
     return mixed.slice(0, count);
   }
   if (kind === 'vProduce') {
-    const pool = orderBySrs(produceEligible(level), (v) => `${v.id}#produce`, itemsState, seed);
-    return pool.slice(0, count).map((v, i) => vProduce(v, seed + i * 7919));
+    const pool = orderBySrs(vocabListFor(level), (v) => `${v.id}#produce`, itemsState, seed);
+    const problems: DrillProblem[] = [];
+    const words = new Set<string>();
+    for (const v of pool) {
+      if (problems.length >= count) break;
+      if (words.has(v.word)) continue;
+      const p = prepareVocabPuzzle(v);
+      if (!p) continue;
+      problems.push({ ...p, tiles: buildTiles(p.answer, seed + problems.length * 7919) });
+      words.add(v.word);
+    }
+    return problems;
   }
   if (kind === 'gBuild') {
     const pool = orderBySrs(buildEligible(level), (s) => `${s.g.id}#gbuild`, itemsState, seed);
     return pool.slice(0, count).map((s, i) => gBuild(s, seed + i * 7919));
   }
-  if (kind === 'vMeaning') {
-    // 全語対象(意味は全語にある)。SRSで未習/低習得を優先。itemId=<vocabId>#vrecog_mean → mean面。
-    const pool = orderBySrs(VOCAB.filter((v) => v.level === level), (v) => `${v.id}#vrecog_mean`, itemsState, seed);
-    return pool.slice(0, count)
-      .map((v, i): DrillProblem | null => {
-        const p = vocabMeaningProblem(v.id, seed + i * 7919);
-        if (!p) return null;
-        // prompt=語の表記(文脈なし)。意味の4択は vocabMeaningProblem 由来(同レベル・同品詞ダミー)。
-        return { kind: 'vMeaning' as const, itemId: `${v.id}#vrecog_mean`, prompt: v.word, reading: v.reading, choices: p.choices, answerIndex: p.answerIndex };
-      })
-      .filter((x): x is Extract<DrillProblem, { kind: 'vMeaning' }> => x !== null);
-  }
-  if (kind === 'vReading') {
-    // 漢字を含む語のみ(かな語は表記=答え)。SRSで未習/低習得を優先。itemId=<vocabId>#vrecog_read → read面。
-    const pool = orderBySrs(VOCAB.filter((v) => v.level === level && v.word !== v.reading), (v) => `${v.id}#vrecog_read`, itemsState, seed);
-    return pool.slice(0, count)
-      .map((v, i): DrillProblem | null => {
-        const p = vocabReadingProblem(v.id, seed + i * 7919);
-        if (!p) return null;
-        // prompt=語の表記(ルビ無しで提示)。読みの4択は vocabReadingProblem 由来(同レベル・近モーラ長ダミー)。
-        return { kind: 'vReading' as const, itemId: `${v.id}#vrecog_read`, prompt: v.word, meaning: v.meaning, choices: p.choices, answerIndex: p.answerIndex };
-      })
-      .filter((x): x is Extract<DrillProblem, { kind: 'vReading' }> => x !== null);
-  }
-  if (kind === 'vWriting') {
-    // 漢字を含む語のみ(かな語は綴りが無い)。意味→漢字表記を4択。itemId=<vocabId>#vrecog_write → write面。
-    const pool = orderBySrs(VOCAB.filter((v) => v.level === level && v.word !== v.reading), (v) => `${v.id}#vrecog_write`, itemsState, seed);
-    return pool.slice(0, count)
-      .map((v, i): DrillProblem | null => {
-        const p = vocabWritingProblem(v.id, seed + i * 7919);
-        if (!p) return null;
-        // prompt=意味(語を一意特定)。漢字表記の4択は vocabWritingProblem 由来(同音異字を優先)。
-        return { kind: 'vWriting' as const, itemId: `${v.id}#vrecog_write`, prompt: v.meaning, reading: v.reading, choices: p.choices, answerIndex: p.answerIndex };
-      })
-      .filter((x): x is Extract<DrillProblem, { kind: 'vWriting' }> => x !== null);
+  if (kind === 'vMeaning' || kind === 'vReading' || kind === 'vWriting') {
+    const formats = {
+      vMeaning: ['#vrecog_mean', vocabMeaningProblem],
+      vReading: ['#vrecog_read', vocabReadingProblem],
+      vWriting: ['#vrecog_write', vocabWritingProblem],
+    } as const;
+    const [unit, makeProblem] = formats[kind];
+    const pool = orderBySrs(vocabListFor(level), (v) => v.id + unit, itemsState, seed);
+    const problems: DrillProblem[] = [];
+    const usedWords = new Set<string>();
+    for (const v of pool) {
+      if (problems.length >= count) break;
+      if (usedWords.has(v.word)) continue;
+      const p = makeProblem(v.id, seed + problems.length * 7919);
+      if (!p) continue;
+      const item = { itemId: v.id + unit, prompt: kind === 'vWriting' ? p.prompt : v.word, choices: p.choices, answerIndex: p.answerIndex };
+      problems.push(kind === 'vReading' ? { ...item, kind, meaning: v.meaning } : { ...item, kind, reading: v.reading });
+      usedWords.add(v.word);
+    }
+    return problems;
   }
   const pool = orderBySrs(meaningEligible(level), (g) => `${g.id}#gmeaning`, itemsState, seed);
   return pool.slice(0, count)

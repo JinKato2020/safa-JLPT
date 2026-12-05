@@ -7,7 +7,9 @@ type ReadingExamples = Partial<Record<'on' | 'kun', Record<string, PracticeExamp
 type PracticeVocab = VocabItem & { example?: { ja: string; en?: string } };
 type PracticeGrammar = GrammarItem & { blank?: { target: string; reading: string } };
 type PracticeKanji = KanjiItem & { examples?: ReadingExamples; strokeData?: StrokeData };
-type PracticeCatalog = { vocab: PracticeVocab[]; grammar: PracticeGrammar[]; kanji: PracticeKanji[] };
+type PracticeForm = { char: string; level: Level; similar: string[] };
+type PracticeCatalog = { vocab: PracticeVocab[]; grammar: PracticeGrammar[]; kanji: PracticeKanji[]; forms: PracticeForm[] };
+const emptyCatalog = (): PracticeCatalog => ({ vocab: [], grammar: [], kanji: [], forms: [] });
 
 export function practiceLevelForPath(path: string): Level | undefined {
   return JLPT_LEVELS.find((level) => path === `practice/v1_${level}.json`);
@@ -18,6 +20,7 @@ const row = (value: unknown): value is Row => Boolean(value && typeof value === 
 const nonempty = (value: unknown): value is string => typeof value === 'string' && value.trim().length > 0;
 const kana = (value: unknown): value is string => nonempty(value) && /^[ぁ-ゖァ-ヶー]+$/.test(value);
 const strings = (values: unknown): values is string[] => Array.isArray(values) && values.every((value) => typeof value === 'string');
+const isKanji = (value: unknown): value is string => nonempty(value) && /^\p{Unified_Ideograph}$/u.test(value);
 
 function validStrokeData(value: unknown, count: unknown): value is StrokeData {
   return row(value) && strings(value.strokes) && value.strokes.length === count && value.strokes.length > 0
@@ -41,7 +44,7 @@ function validExamples(value: unknown, item: Row): boolean {
 export function readPracticeFile(path: string, value: unknown): PracticeCatalog {
   const level = practiceLevelForPath(path);
   if (!level || !row(value) || value.schema !== 1 || value.level !== level) throw new Error(`${path}: ファイル名とschema・級を確認してください`);
-  const catalog: PracticeCatalog = { vocab: [], grammar: [], kanji: [] };
+  const catalog = emptyCatalog();
   const ids = new Set<string>();
   const chars = new Set<string>();
   for (const kind of ['vocab', 'grammar', 'kanji'] as const) {
@@ -70,7 +73,7 @@ export function readPracticeFile(path: string, value: unknown): PracticeCatalog 
           romaji: typeof item.romaji === 'string' ? item.romaji : '',
           exampleEn: typeof item.exampleEn === 'string' ? item.exampleEn : '' } as PracticeGrammar);
       } else {
-        if (!nonempty(item.char) || !/^\p{Unified_Ideograph}$/u.test(item.char) || chars.has(item.char)
+        if (!isKanji(item.char) || chars.has(item.char)
           || typeof item.on !== 'string' || typeof item.kun !== 'string' || !(item.on || item.kun).trim()
           || typeof item.strokes !== 'number' || !Number.isInteger(item.strokes) || item.strokes < 1
           || (item.examples !== undefined && !validExamples(item.examples, item))
@@ -80,31 +83,53 @@ export function readPracticeFile(path: string, value: unknown): PracticeCatalog 
       }
     }
   }
+  const forms = value.forms ?? {};
+  if (!row(forms)) throw new Error(`${path}: forms は対象字から誤答候補への対応を指定してください`);
+  for (const [char, similar] of Object.entries(forms)) {
+    if (!isKanji(char) || !Array.isArray(similar) || similar.length < 3 || !similar.every(isKanji)
+      || similar.includes(char) || new Set(similar).size !== similar.length) throw new Error(`${path}: ${char} の似た漢字を確認してください`);
+    catalog.forms.push({ char, level, similar });
+  }
   return catalog;
 }
 
-export function loadPracticeCatalog(files: Record<string, unknown>, baseline: Iterable<{ id: string; char?: string }>,
+export function loadPracticeCatalog(files: Record<string, unknown>, baseline: Iterable<{ id: string; char?: string; level?: string }>,
   onInvalid: (error: unknown) => void = () => {}): PracticeCatalog {
-  const catalog: PracticeCatalog = { vocab: [], grammar: [], kanji: [] };
+  const catalog = emptyCatalog();
   const ids = new Set<string>();
-  const chars = new Set<string>();
-  for (const { id, char } of baseline) {
+  const chars = new Map<string, string>();
+  const pendingForms: PracticeForm[] = [];
+  for (const { id, char, level } of baseline) {
     ids.add(id);
-    if (char) chars.add(char);
+    if (char) chars.set(char, level ?? '');
   }
   for (const [path, file] of Object.entries(files).sort(([a], [b]) => a.localeCompare(b))) {
     if (!practiceLevelForPath(path)) continue;
     try {
-      const { vocab, grammar, kanji } = readPracticeFile(path, file);
+      const { vocab, grammar, kanji, forms } = readPracticeFile(path, file);
       const rows = [...vocab, ...grammar, ...kanji];
       const conflict = rows.find((item) => ids.has(item.id) || (item.type === 'kanji' && chars.has(item.char)));
       if (conflict) throw new Error(`${path}: 既存教材と重複する ${conflict.id}`);
       for (const item of rows) ids.add(item.id);
-      for (const item of kanji) chars.add(item.char);
+      for (const item of kanji) chars.set(item.char, item.level);
       catalog.vocab.push(...vocab);
       catalog.grammar.push(...grammar);
       catalog.kanji.push(...kanji);
+      pendingForms.push(...forms);
     } catch (error) { onInvalid(error); }
+  }
+  for (const form of pendingForms) {
+    const rank = JLPT_LEVELS.indexOf(form.level);
+    const outOfLevel = form.similar.find((char) => {
+      const candidateLevel = chars.get(char) as Level | undefined;
+      const index = candidateLevel ? JLPT_LEVELS.indexOf(candidateLevel) : -1;
+      return index < 0 || index > rank;
+    });
+    if (chars.get(form.char) !== form.level || outOfLevel) {
+      onInvalid(new Error(`${form.level}: ${form.char} の対象級または誤答候補 ${outOfLevel ?? ''} を確認してください`));
+      continue;
+    }
+    catalog.forms.push(form);
   }
   return catalog;
 }

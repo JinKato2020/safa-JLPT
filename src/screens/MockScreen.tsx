@@ -151,7 +151,7 @@ function stepQuestionIds(it: MockItem): { id: string; section: Sec; label: strin
 function mockStudyRefs(item: MockItem, level: Level): SaveRef[] {
   if (item.saveRef) return distinctStudyRefs([item.saveRef]);
   if (item.kind !== 'listening') return [];
-  return contextStudyRefs({ ...item.studyTargets, q: item.question,
+  return contextStudyRefs({ ...item.studyTargets,
     choices: item.choices, answerIndex: item.answerIndex }, item.script ?? '', level);
 }
 

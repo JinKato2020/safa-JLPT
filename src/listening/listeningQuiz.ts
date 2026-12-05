@@ -1,7 +1,10 @@
 // 聞き取りドリルの出題生成(純関数)。rng注入でテスト可能・毎回ダミーと順が変わる。
 import { vocabIdForWord } from '../words/vocabIndex';
+import { JLPT_LEVELS } from '../engine/engine';
+import { normalizeKanaLookup } from '../words/kana';
+import { vocabListFor } from '../words/levelList';
 
-export type LQItem = { id: string; word: string; reading: string; meaning: string };
+export type LQItem = { id: string; word: string; reading: string; meaning: string; readingsForWord?: ReadonlySet<string> };
 export type KanjiRep = {
   id: string; char: string; level: string; bound: boolean; word: string; reading: string;
   sameSoundChars?: ReadonlySet<string>;
@@ -27,51 +30,87 @@ export function pickItems<T extends { id: string }>(pool: T[], count: number, rn
   return shuffle(pool, rng).slice(0, Math.min(count, pool.length));
 }
 
+const readingKey = (reading: string | undefined | null) => normalizeKanaLookup(reading?.trim() ?? '');
+const spellingKey = (word: string) => word.normalize('NFKC').trim();
+
+const vocabularyByLevel = new Map(JLPT_LEVELS.map((level) => [level, vocabListFor(level)]));
+const readingsBySpelling = new Map<string, Set<string>>();
+for (const items of vocabularyByLevel.values()) for (const item of items) {
+  const spelling = spellingKey(item.word);
+  const readings = readingsBySpelling.get(spelling) ?? new Set<string>();
+  readings.add(readingKey(item.reading));
+  readingsBySpelling.set(spelling, readings);
+}
+
+/** 語彙リストの同じ級から、単独で読み上げられる語を取り出す。 */
+export function vocabListeningPool(level: (typeof JLPT_LEVELS)[number]): LQItem[] {
+  return (vocabularyByLevel.get(level) ?? []).flatMap((item) => {
+    if (!/^[ぁ-ゖー]+$/.test(readingKey(item.reading)) || /[～~〜]/.test(item.word) || item.word === 'では') return [];
+    return [{ ...item, readingsForWord: readingsBySpelling.get(spellingKey(item.word)) }];
+  });
+}
+
 /** 語彙ダミー: 共通漢字>読み長/かな一致 でスコアし近いプールから。不足は補充。 */
 export function nearDistractors(correct: LQItem, pool: LQItem[], count: number, rng: () => number): LQItem[] {
-  // 一部の語彙は reading が null/欠損(かな見出し語 等)。ガード無しで .length/[0] を触ると
-  // 生成が throw → ルート防波堤で全画面クラッシュするため、必ず空文字にフォールバックする。
-  const ck = kanjiSet(correct.word); const cr = correct.reading ?? '';
-  // 単語4択(音声→書かれた単語を選ぶ)なので、答えと同じ読み(同音語)は誤答に入れない=音声で正解が割れないため。
+  const ck = kanjiSet(correct.word);
+  const cr = readingKey(correct.reading);
+  const correctWord = spellingKey(correct.word);
+  if (!cr) return [];
+  // 同じ表記に登録された別の読みも調べ、正解の音で読める選択肢を全て除く。
+  const conflicting = new Set(pool.filter((p) => readingKey(p.reading) === cr || p.readingsForWord?.has(cr))
+    .map((p) => spellingKey(p.word)));
   const scored = pool
-    .filter((p) => p.id !== correct.id && p.word !== correct.word && p.meaning !== correct.meaning && (p.reading ?? '') !== cr)
-    .map((p) => {
-      const pr = p.reading ?? '';
+    .map((p) => ({ p, word: spellingKey(p.word), reading: readingKey(p.reading) }))
+    .filter(({ p, word, reading }) => p.id !== correct.id && word !== correctWord
+      && reading && !conflicting.has(word) && p.meaning !== correct.meaning)
+    .map((candidate) => {
+      const { p, reading: pr } = candidate;
       let s = 0; for (const k of kanjiSet(p.word)) if (ck.has(k)) s += 3;
       if (pr.length === cr.length) s += 1;
       if (pr[0] === cr[0] || pr[pr.length - 1] === cr[cr.length - 1]) s += 1;
-      return { p, s };
+      return { ...candidate, score: s };
     });
-  const near = scored.filter((x) => x.s > 0).sort((a, b) => b.s - a.s).slice(0, 20).map((x) => x.p);
-  const chosen = shuffle(near, rng).slice(0, count);
-  if (chosen.length < count) {
-    const haveIds = new Set(chosen.map((x) => x.id).concat(correct.id));
-    const haveMeanings = new Set(chosen.map((x) => x.meaning).concat(correct.meaning));
-    const haveReadings = new Set(chosen.map((x) => x.reading ?? '').concat(cr)); // 同音語(答えと同じ読み)をbackfillでも入れない
-    for (const f of shuffle(pool.filter((p) => !haveIds.has(p.id)), rng)) {
-      if (chosen.length >= count) break;
-      if (haveMeanings.has(f.meaning)) continue; // 意味重複はスコアリングの誤答扱いになるため必ず除外
-      if (haveReadings.has(f.reading ?? '')) continue; // 同音重複を除外(単語4択で音声とダブらせない)
-      chosen.push(f);
-      haveIds.add(f.id);
-      haveMeanings.add(f.meaning);
-      haveReadings.add(f.reading ?? '');
-    }
+  scored.sort((a, b) => b.score - a.score);
+  const boundary = Math.min(20, scored.filter(({ score }) => score > 0).length);
+  const candidates = [...shuffle(scored.slice(0, boundary), rng), ...shuffle(scored.slice(boundary), rng)];
+  const chosen: LQItem[] = [];
+  const words = new Set<string>();
+  const meanings = new Set<string>();
+  const readings = new Set<string>();
+  for (const { p, word, reading } of candidates) {
+    if (chosen.length >= count) break;
+    if (words.has(word) || meanings.has(p.meaning) || readings.has(reading)) continue;
+    chosen.push(p);
+    words.add(word);
+    meanings.add(p.meaning);
+    readings.add(reading);
   }
-  return chosen.slice(0, count);
+  return chosen;
 }
 
-export function buildVocabQuiz(items: LQItem[], pool: LQItem[], rng: () => number): LQQuestion[] {
-  return items.map((it) => {
-    const options = shuffle([it, ...nearDistractors(it, pool, 3, rng)], rng);
-    return {
+export function buildVocabQuiz(items: LQItem[], pool: LQItem[], rng: () => number, count = items.length): LQQuestion[] {
+  const questions: LQQuestion[] = [];
+  const words = new Set<string>();
+  const readings = new Set<string>();
+  for (const it of items) {
+    if (questions.length >= count) break;
+    const word = spellingKey(it.word);
+    const reading = readingKey(it.reading);
+    if (!word || !reading || words.has(word) || readings.has(reading)) continue;
+    const distractors = nearDistractors(it, pool, 3, rng);
+    if (distractors.length < 3) continue;
+    const options = shuffle([it, ...distractors], rng);
+    questions.push({
       answerId: it.id,
-      audioVocabId: it.id, // 語彙は全て mp3 あり
+      audioVocabId: it.id, // 同じ辞書IDの録音を優先。取得できない場合は端末で読み上げる。
       audioReading: it.reading,
-      choices: options.map((o) => o.word), // 音声(読み)を聞いて「書かれた単語」を選ぶ(旧: 意味の4択)
+      choices: options.map((o) => o.word),
       answerIndex: options.findIndex((o) => o.id === it.id),
-    };
-  });
+    });
+    words.add(word);
+    readings.add(reading);
+  }
+  return questions;
 }
 
 /** 同じ級の字から、読み上げる語や既知の同音語に含まれる字を除いて選ぶ。 */

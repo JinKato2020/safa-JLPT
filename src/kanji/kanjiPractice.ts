@@ -1,10 +1,16 @@
 import { cardFaceReadings, formatKanjiReading, type KanjiCardLine } from '../data';
 import { dictionaryKanjiByChar, dictionaryKanjiCard } from '../data/dictView';
+import flags from '../data/words/kanjiFacets.json';
 import reps from '../data/words/kanjiDrillReps.json';
 
 type PracticeReading = KanjiCardLine & { display: string };
 type Representative = { bound: boolean; word: string; reading: string };
 const legacyReps: Record<string, Representative> = reps;
+const meaningFlags: Record<string, { meaningClear: boolean }> = flags;
+
+export function kanjiMeaningAllowed(char: string, meaning: string): boolean {
+  return Boolean(meaning.trim()) && (meaningFlags[char]?.meaningClear ?? true);
+}
 
 export function hiraganaReading(text: string): string {
   return text.replace(/[ァ-ヶ]/g, (kana) => String.fromCharCode(kana.charCodeAt(0) - 0x60));

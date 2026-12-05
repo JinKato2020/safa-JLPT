@@ -13,13 +13,13 @@ import { Audio, type AVPlaybackStatus } from 'expo-av';
 import * as Speech from 'expo-speech';
 import { spacing, radius, type as ty, type ThemeColors } from '../theme';
 import { useAppState, useAppActions } from '../store/store';
-import { useT, meaningL1, pickTr } from '../i18n';
+import { useT, meaningL1, pickTr, useUiLang } from '../i18n';
 import { progressSnapshot } from '../store/selectors';
 import AfterStudyReward from '../components/AfterStudyReward';
 import type { StudiedQuestion } from '../data/studiedWords';
 import AnswerFooter from '../components/AnswerFooter';
-import AnswerStudyPanel from '../components/AnswerStudyPanel';
-import { contextStudyRefs, distinctStudyRefs } from '../data/answerStudy';
+import AnswerStudyPanel, { VocabularyNotesPanel } from '../components/AnswerStudyPanel';
+import { contextStudyRefs, distinctStudyRefs, listeningVocabNotes } from '../data/answerStudy';
 import { walletPoints } from '../store/wallet';
 
 import DevIdPicker from '../components/DevIdPicker';
@@ -115,6 +115,9 @@ export default function ListeningScreen() {
   }, [idx, steps]);
 
   const step = steps[idx];
+  const uiLang = useUiLang();
+  const notesLang = uiLang === 'ja' ? 'ja' : meaningL1(state.settings);
+  const vocabNotes = useMemo(() => step ? listeningVocabNotes(step, notesLang) : [], [step, notesLang]);
 
   const stopSound = async () => {
     playGen.current++; // 進行中の再生(まだsoundRefに入っていない読込中のものも含む)を無効化
@@ -373,6 +376,8 @@ export default function ListeningScreen() {
             </>
           )}
         </StudyPrompt>
+
+        {!revealed && <VocabularyNotesPanel key={step.id + ':' + idx} notes={vocabNotes} />}
 
         {usesDeviceVoice && <Text style={s.hint}>{t(speechError ? 'listening.device_voice_error' : 'listening.device_voice')}</Text>}
         {answeredCount === 0 ? <Text style={s.hint}>{t(isHatsuwa ? 'listening.hint_hatsuwa' : step.audio || usesDeviceVoice ? 'listening.hint' : 'listening.dev_text')}</Text> : null}

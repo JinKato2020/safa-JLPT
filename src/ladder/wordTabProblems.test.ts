@@ -1,7 +1,8 @@
 import { test } from 'node:test';
 import assert from 'node:assert/strict';
 import vocab from '../data/shared/vocab.json';
-import { vocabMeaningProblem, kanjiMeaningProblem, grammarMeaningProblem } from './wordTabProblems.ts';
+import { vocabMeaningProblem, vocabReadingProblem, vocabWritingProblem, kanjiMeaningProblem, grammarMeaningProblem } from './wordTabProblems.ts';
+import { vocabListFor } from '../words/levelList';
 
 function checkMc(p: any, expectAnswer: string) {
   assert.ok(p, 'problem built');
@@ -38,4 +39,32 @@ test('grammar meaning problem uses the point as prompt', () => {
 
 test('deterministic for a given seed', () => {
   assert.deepEqual(vocabMeaningProblem('n5-v-634', 9), vocabMeaningProblem('n5-v-634', 9));
+});
+
+test('同じ表記の別語義は誤答にせず、別の読みのある語は読み問題にしない', () => {
+  const variants = vocabListFor('N2').filter(({ word }) => word === '紅葉');
+  assert.ok(variants.length > 1);
+  for (const v of variants) {
+    const p = vocabMeaningProblem(v.id, 3);
+    checkMc(p, v.meaning);
+    assert.ok(p?.choices.every((choice, i) => i === p.answerIndex || variants.every(({ meaning }) => choice !== meaning)));
+    assert.equal(vocabReadingProblem(v.id, 3), null);
+  }
+  const mixed = vocabListFor('N2').find(({ word }) => word === 'ローマ字');
+  assert.ok(mixed);
+  checkMc(vocabReadingProblem(mixed.id, 3), 'ろーまじ');
+});
+
+test('N2・N1の表記は語句の見えてしまう注記と同義の表記を除き、同音と他の誤答を組み合わせる', () => {
+  const umbrella = vocabWritingProblem('n2-v-2', 4);
+  checkMc(umbrella, '差す');
+  assert.equal(umbrella?.prompt, 'to hold up or open an umbrella');
+  for (const seed of [1, 14, 42]) {
+    const p = vocabWritingProblem('n1-v-1624', seed);
+    checkMc(p, '耐える');
+    assert.ok(!p?.choices.includes('堪える'));
+    const preference = vocabWritingProblem('n1-v-1164', seed);
+    checkMc(preference, '嗜好');
+    assert.equal(preference?.choices.filter((choice) => ['志向', '思考', '施行'].includes(choice)).length, 1);
+  }
 });

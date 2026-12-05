@@ -21,7 +21,20 @@ test('異なる級、重複ID、不整合の例語・筆順を検出する', () 
   const errors: unknown[] = [];
   const result = loadPracticeCatalog({ [practicePath]: practice }, [{ id: vocab.id }], (error) => errors.push(error));
   assert.equal(errors.length, 1);
-  assert.deepEqual(result, { vocab: [], grammar: [], kanji: [] });
+  assert.deepEqual(result, { vocab: [], grammar: [], kanji: [], forms: [] });
+});
+
+test('似た漢字の対象級、誤答の重複と上位級の混入を検出する', () => {
+  assert.throws(() => readPracticeFile(practicePath, { ...practice, forms: { 駐: ['住', '住', '柱'] } }), /似た漢字/);
+  const files = { [practicePath]: { schema: 1, level: 'N2', forms: { 駐: ['住', '注', '柱'] } } };
+  const entries = [
+    { id: 'n2-k-1', level: 'N2', char: '駐' }, { id: 'n4-k-1', level: 'N4', char: '住' },
+    { id: 'n4-k-2', level: 'N4', char: '注' }, { id: 'n1-k-1', level: 'N1', char: '柱' },
+  ];
+  assert.throws(() => loadPracticeCatalog(files, entries, (err) => { throw err; }), /柱/);
+  assert.equal(loadPracticeCatalog(files, entries).forms.length, 0);
+  entries[3].level = 'N2';
+  assert.equal(loadPracticeCatalog(files, entries).forms.length, 1);
 });
 
 test('同じビルドにOTA差分を適用すると、試験と練習の出題元に追加される', async () => {
@@ -46,6 +59,7 @@ test('同じビルドにOTA差分を適用すると、試験と練習の出題�
   assert.equal(dictionaryItemById(vocab.id)?.id, vocab.id);
   assert.equal(VOCAB_EXAMPLE[vocab.id]?.ja, vocab.example.ja);
   const priority = (id: string) => id.startsWith(vocab.id + '#') || id.startsWith(grammar.id + '#') ? 0 : 1;
+  assert.equal(buildDrill('vMeaning', 'N2', 1, 1, priority)[0]?.itemId, `${vocab.id}#vrecog_mean`);
   assert.equal(buildDrill('vReading', 'N2', 1, 1, priority)[0]?.itemId, `${vocab.id}#vrecog_read`);
   assert.equal(buildDrill('gBuild', 'N2', 1, 1, priority)[0]?.itemId, `${grammar.id}#gbuild`);
   assert.ok(kanjiListFor('N2').includes(kanji.char));
