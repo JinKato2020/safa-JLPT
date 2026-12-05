@@ -213,6 +213,10 @@ export default function WordDrillScreen() {
           <AnswerStudyPanel key={p.itemId} refs={[{ type: 'vocab', id: p.itemId.split('#')[0] }]}
             incorrect={!judged} />
         )}
+        {(p.kind === 'gMeaning' || p.kind === 'gBuild') && judged !== null && (
+          <AnswerStudyPanel key={p.itemId} refs={[{ type: 'grammar', id: p.itemId.split('#')[0] }]}
+            incorrect={!judged} />
+        )}
     </StudyLayout>
   );
 }

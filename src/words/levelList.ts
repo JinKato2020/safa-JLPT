@@ -1,6 +1,6 @@
 // 単語タブ(自レベル学習)用: コアデータの当該レベルのみを返す純関数。拡張辞書(DICT_EXT)は含めない。
 import { VOCAB, GRAMMAR, meaningIn } from '../data';
-import type { KanjiItem, StudyItem, VocabItem } from '../data';
+import type { GrammarItem, KanjiItem, StudyItem, VocabItem } from '../data';
 import { DICTIONARY_KANJI } from '../data/dictView';
 import { PRACTICE_ADDITIONS } from '../data/content/practiceCatalog';
 import { normalizeKanaLookup } from './kana';
@@ -17,13 +17,22 @@ export function vocabListFor(level: string): VocabItem[] {
   return list.filter(({ word }) => !marker.test(word) || !plain.has(word.replace(/[～~]/g, '')));
 }
 
-export function searchVocabList(items: StudyItem[], query: string, lang: string): StudyItem[] {
-  const term = normalizeKanaLookup(query).trim().toLowerCase();
+export function grammarListFor(level: string): GrammarItem[] {
+  const source = level === 'N1' || level === 'N2' ? upper.grammar as GrammarItem[] : GRAMMAR;
+  return [...source, ...PRACTICE_ADDITIONS.grammar].filter((item) => item.level === level);
+}
+
+export function searchStudyList(items: StudyItem[], query: string, lang: string): StudyItem[] {
+  const normalize = (text: string) => normalizeKanaLookup(text.replace(/[（(][ぁ-ゖァ-ヶー]+[）)]/g, '')).toLowerCase();
+  const term = normalize(query).trim();
   if (!term) return items;
-  if (/^n[1-5]-v-\d+$/.test(term)) return items.filter((item) => item.type === 'vocab' && item.id === term);
-  return items.filter((item) => item.type === 'vocab' && [
-    item.word, item.reading, item.meaning, meaningIn(item.id, lang) ?? '', item.id,
-  ].some((field) => normalizeKanaLookup(field).toLowerCase().includes(term)));
+  if (/^n[1-5]-[vg]-\d+$/.test(term)) return items.filter((item) => item.id === term);
+  return items.filter((item) => {
+    if (item.type === 'kanji') return false;
+    const forms = item.type === 'vocab' ? [item.word, item.reading] : [item.point, item.romaji];
+    return [...forms, item.meaning, meaningIn(item.id, lang) ?? '', item.id]
+      .some((field) => normalize(field).includes(term));
+  });
 }
 
 /** kubun の当該 level のコア項目(安定順=元データ順)。
@@ -32,7 +41,5 @@ export function levelListFor(kubun: Kubun, level: string): StudyItem[] {
   if (kubun === 'kanji') {
     return DICTIONARY_KANJI.filter((item): item is KanjiItem => item.level !== '' && item.level === level);
   }
-  if (kubun === 'vocab') return vocabListFor(level);
-  const src: StudyItem[] = level === 'N1' || level === 'N2' ? upper.grammar as StudyItem[] : GRAMMAR;
-  return [...src, ...PRACTICE_ADDITIONS.grammar].filter((item) => item.level === level);
+  return kubun === 'vocab' ? vocabListFor(level) : grammarListFor(level);
 }

@@ -8,13 +8,18 @@ import grammarDrillBlank from '../data/shared/grammarDrillBlank.json';
 import vocabExamplesAi from '../data/dict/vocabExamplesAi.json';
 import vocabProduceOverride from '../data/shared/vocabProduceOverride.json';
 import upper from '../data/dict/upperDictionary.json';
-import { vocabListFor } from '../words/levelList';
+import { grammarListFor, vocabListFor } from '../words/levelList';
 import { normalizeKanaLookup } from '../words/kana';
-import { PRACTICE_ADDITIONS, PRACTICE_GRAMMAR, PRACTICE_VOCAB_EXAMPLES } from '../data/content/practiceCatalog';
+import { PRACTICE_ADDITIONS, PRACTICE_VOCAB_EXAMPLES } from '../data/content/practiceCatalog';
+import { UPPER_GRAMMAR_EXAMPLES } from '../data/dictView';
+import type { GrammarItem } from '../data';
 const VOCAB_EXAMPLE: Record<string, { ja?: string; target?: string }> = { ...vocabExamplesAi, ...upper.examples, ...PRACTICE_VOCAB_EXAMPLES };
 // 産出(語彙パズル)の上書き。機械的な～除去では正しい産出形にならない語(いくら～ても→いくら/～おわる→おわり)用。
 const PRODUCE_OVERRIDE = (vocabProduceOverride as { items: Record<string, { reading: string; example: string }> }).items;
-import { grammarMeaningProblem, vocabMeaningClue, vocabMeaningProblem, vocabReadingProblem, vocabWritingProblem } from './wordTabProblems';
+import {
+  grammarMeaningProblem, grammarPracticeForms, grammarPracticeMeaning, stripGrammarRuby,
+  vocabMeaningClue, vocabMeaningProblem, vocabReadingProblem, vocabWritingProblem,
+} from './wordTabProblems';
 import { mulberry32 } from './rng';
 
 export type DrillKind = 'vProduce' | 'gBuild' | 'gMeaning' | 'vMeaning' | 'vReading' | 'vWriting' | 'mixed';
@@ -31,9 +36,6 @@ export type DrillProblem =
   | { kind: 'vWriting'; itemId: string; prompt: string; reading: string; choices: string[]; answerIndex: number };
 
 type V = { id: string; level: string; word: string; reading: string; meaning: string };
-type G = { id: string; level: string; point: string; meaning: string; exampleJa?: string };
-const GRAMMAR: G[] = PRACTICE_GRAMMAR;
-
 const TARGET_TILES = 8; // タイル総数の目安(答えのモーラ＋ダミー)
 
 // 拗音・小書き・長音は直前のかなに結合して1タイル(モーラ)にする。促音「っ」は独立タイルのまま。
@@ -115,13 +117,10 @@ const onceIn = (ex: string, s: string): boolean => {
   return i >= 0 && ex.indexOf(s, i + s.length) < 0;
 };
 type Blank = { target: string; reading: string }; // target=例文中の空所にする連続部分 / reading=純かな
-// 例文のどこを空所にし、答えは何読みか。優先: ①手当て済み活用形/漢字点(grammarDrillBlank)
-//   ②かな表層がそのまま1回出る(既存) ③ふりがな込みトークンが1回出る漢字点(#2)。無ければ null。
-function resolveBlank(g: G): Blank | null {
+// 下位級の例文で、かな表層またはルビ付きの表記が一度だけ現れる場合に使う。
+function resolveBlank(g: GrammarItem): Blank | null {
   const ex = g.exampleJa;
   if (!ex) return null;
-  const ov = DRILL_BLANK[g.id]; // #3: 活用形/表記ずれを手当て
-  if (ov && onceIn(ex, ov.target) && isKana(ov.reading) && toMorae(ov.reading).length >= 2 && toMorae(ov.reading).length <= 8) return ov;
   const kana = strip(g.point).split(/[・／/、,]/)[0].replace(/[〜～\s　]/g, ''); // 既存: かな表層
   if (kana && isKana(kana) && kana.length >= 2 && kana.length <= 8 && onceIn(ex, kana)) return { target: kana, reading: kana };
   const token = g.point.split(/[・／/、,]/)[0].replace(/[〜～\s　]/g, ''); // #2: ふりがな込みトークン(漢字含む)
@@ -131,25 +130,72 @@ function resolveBlank(g: G): Blank | null {
   }
   return null;
 }
-export function buildEligible(level: string): { g: G; blank: Blank }[] {
-  const out: { g: G; blank: Blank }[] = [];
-  for (const g of GRAMMAR) {
-    if (g.level !== level || !g.exampleJa) continue;
-    const blank = resolveBlank(g);
-    if (blank) out.push({ g, blank });
+type GrammarPuzzle = { g: GrammarItem; blank: Blank; prompt: string };
+
+/** 空所の範囲は例文の文字列と完全一致させ、付属するルビを空所の外に残さない。 */
+function annotatedBlank(example: string, target: string): Pick<GrammarPuzzle, 'blank' | 'prompt'> | null {
+  const tokens = [...example.matchAll(/([\p{Unified_Ideograph}々〆〇ヶ]+)[（(]([ぁ-ゖァ-ヶー]+)[）)]|([\s\S])/gu)]
+    .map(([raw, base, reading]) => ({ raw, base: base ?? raw, reading: reading ?? raw }));
+  const surface = tokens.map(({ base }) => base).join('');
+  if (!onceIn(surface, target)) return null;
+  const start = surface.indexOf(target);
+  const end = start + target.length;
+  let offset = 0;
+  const boundaries = [0];
+  for (const { base } of tokens) {
+    offset += base.length;
+    boundaries.push(offset);
   }
-  return out;
+  const first = boundaries.indexOf(start);
+  const last = boundaries.indexOf(end);
+  if (first < 0 || last < 0) return null;
+  const reading = tokens.slice(first, last).map((token) => token.reading).join('');
+  if (!isKana(reading) || toMorae(reading).length < 2 || toMorae(reading).length > 8) return null;
+  const collected = (from: number, to?: number) => tokens.slice(from, to).map(({ raw }) => raw).join('');
+  const prompt = collected(0, first) + '〔　　〕' + collected(last);
+  return { blank: { target, reading }, prompt };
 }
-function gBuild(src: { g: G; blank: Blank }, seed: number): DrillProblem {
+
+function upperGrammarPuzzle(g: GrammarItem): Pick<GrammarPuzzle, 'blank' | 'prompt'> | null {
+  const lesson = UPPER_GRAMMAR_EXAMPLES[g.id];
+  const examples = [{ ja: g.exampleJa, target: lesson?.baseTarget }, ...(lesson?.extra ?? [])];
+  const forms = grammarPracticeForms(g.point).sort((a, b) => b.length - a.length);
+  for (const { ja, target } of examples) {
+    const highlighted = stripGrammarRuby(target ?? ja);
+    for (const form of forms) {
+      if (!highlighted.includes(form)) continue;
+      const puzzle = annotatedBlank(ja, form);
+      if (puzzle) return puzzle;
+    }
+  }
+  return null;
+}
+
+export function buildEligible(level: string): GrammarPuzzle[] {
+  return grammarListFor(level).flatMap((g) => {
+    if (!g.exampleJa || !grammarPracticeMeaning(g.id)) return [];
+    const override = DRILL_BLANK[g.id];
+    if (override && onceIn(g.exampleJa, override.target) && isKana(override.reading)
+      && toMorae(override.reading).length >= 2 && toMorae(override.reading).length <= 8) {
+      return [{ g, blank: override, prompt: g.exampleJa.replace(override.target, '〔　　〕') }];
+    }
+    if (g.level === 'N2' || g.level === 'N1') {
+      const puzzle = upperGrammarPuzzle(g);
+      return puzzle ? [{ g, ...puzzle }] : [];
+    }
+    const blank = resolveBlank(g);
+    return blank ? [{ g, blank, prompt: g.exampleJa.replace(blank.target, '〔　　〕') }] : [];
+  });
+}
+function gBuild(src: GrammarPuzzle, seed: number): DrillProblem {
   const answer = toMorae(src.blank.reading);
-  // 例文中の文法語を空所〔　〕に(ふりがな付きのまま最初の1箇所を置換)。
-  const prompt = (src.g.exampleJa as string).replace(src.blank.target, '〔　　〕');
-  return { kind: 'gBuild', itemId: `${src.g.id}#gbuild`, prompt, hint: src.g.meaning, reading: src.blank.reading, answer, tiles: buildTiles(answer, seed) };
+  return { kind: 'gBuild', itemId: `${src.g.id}#gbuild`, prompt: src.prompt,
+    hint: grammarPracticeMeaning(src.g.id), reading: src.blank.reading, answer, tiles: buildTiles(answer, seed) };
 }
 
 // ── 文法 意味(受容4択) ──────────────────────────────────
-export function meaningEligible(level: string): G[] {
-  return GRAMMAR.filter((g) => g.level === level && !!g.meaning);
+export function meaningEligible(level: string): GrammarItem[] {
+  return grammarListFor(level).filter((g) => Boolean(grammarPracticeMeaning(g.id)));
 }
 
 // SRS優先度: 未習(state無し)を最優先、次に p(習得度)が低い順。state未提供なら seed シャッフル。
@@ -214,12 +260,14 @@ export function buildDrill(kind: DrillKind, level: string, count = 10, seed = 1,
     return problems;
   }
   const pool = orderBySrs(meaningEligible(level), (g) => `${g.id}#gmeaning`, itemsState, seed);
-  return pool.slice(0, count)
-    .map((g, i): DrillProblem | null => {
-      const p = grammarMeaningProblem(g.id, seed + i * 7919);
-      if (!p) return null;
-      // 例文＋対象文法点(下線用)を併設=意味だけでは判別しづらいため用例で示す。
-      return { kind: 'gMeaning' as const, itemId: `${g.id}#gmeaning`, prompt: p.prompt, choices: p.choices, answerIndex: p.answerIndex, example: g.exampleJa, hit: g.point };
-    })
-    .filter((x): x is Extract<DrillProblem, { kind: 'gMeaning' }> => x !== null);
+  const questions: DrillProblem[] = [];
+  for (const g of pool) {
+    if (questions.length >= count) break;
+    const p = grammarMeaningProblem(g.id, seed + questions.length * 7919);
+    if (!p) continue;
+    const hit = UPPER_GRAMMAR_EXAMPLES[g.id]?.baseTarget ?? g.point;
+    questions.push({ kind: 'gMeaning', itemId: `${g.id}#gmeaning`, prompt: p.prompt,
+      choices: p.choices, answerIndex: p.answerIndex, example: g.exampleJa, hit });
+  }
+  return questions;
 }

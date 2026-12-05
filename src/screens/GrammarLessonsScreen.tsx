@@ -6,8 +6,9 @@ import type { NativeStackNavigationProp } from '@react-navigation/native-stack';
 import { Ionicons } from '@expo/vector-icons';
 import RubyText from '../components/RubyText';
 import { StudySceneBanner, studyPaper, useStudyColors } from '../components/StudyPresentation';
-import { GRAMMAR, meaningIn, rubyNeeded } from '../data';
+import { meaningIn, rubyNeeded } from '../data';
 import { hasGrammarNote } from '../data/grammarNotes';
+import { grammarListFor } from '../words/levelList';
 import { meaningL1, useT } from '../i18n';
 import type { RootStackParamList } from '../navigation/types';
 import { useAppState } from '../store/store';
@@ -23,7 +24,7 @@ export default function GrammarLessonsScreen() {
   const language = meaningL1(settings);
   const rubyGate = (run: string) => rubyNeeded(run, level);
   const lessons = useMemo(
-    () => GRAMMAR.filter(item => item.level === level && hasGrammarNote(item.id)),
+    () => grammarListFor(level).filter(item => hasGrammarNote(item.id)),
     [level],
   );
 

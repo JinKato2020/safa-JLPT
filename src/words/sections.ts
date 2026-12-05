@@ -10,15 +10,14 @@ import grammarCat from '../data/dict/grammarCategory.json';
 type StudySection = CatSection<StudyItem> & { kanaHeading?: true };
 
 export function studySections(kubun: Kubun, items: StudyItem[]): StudySection[] {
-  if (kubun === 'kanji') {
-    const sections = groupByCategory(items, kanjiCat as Record<string, string>, (i) => i.type === 'kanji' ? i.char : i.id, 'kanji');
+  if (kubun !== 'vocab') {
+    const categories = kubun === 'kanji' ? kanjiCat : grammarCat;
+    const sections = groupByCategory(items, categories as Record<string, string>, (i) => i.type === 'kanji' ? i.char : i.id, kubun);
     const categorized = new Set(sections.flatMap((section) => section.data.map((item) => item.id)));
     const remaining = items.filter((item) => !categorized.has(item.id));
     if (remaining.length) sections.push({ catId: 'uncategorized', label: '', data: remaining });
     return sections;
   }
-  if (kubun === 'grammar')
-    return groupByCategory(items, grammarCat as Record<string, string>, (i) => i.id, 'grammar');
   const sections = groupByCategory(items, vocabCat as Record<string, string>, (i) => i.id, 'vocab');
   const categorized = new Set(sections.flatMap((section) => section.data.map((item) => item.id)));
   // 下位級のカテゴリ外には文法へ移管した語がある。上位級の未分類の正本語はリストに載せる。

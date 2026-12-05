@@ -4,7 +4,8 @@
 #        + src/data/grammarNoteIds.json(解説がある点のID一覧＝ボタン表示判定・同梱)
 #  配信 = deploy-pages が web/grammar-notes を _site/grammar-notes へコピー(R2/github.io)。端末は開いた時だけ取得。
 #  サイトの解説を更新したら再実行→コミット→push(配信はビルド不要)。
-#  使い方: python tools/import_grammar_notes.py [--site ../app_website]
+#  N2・N1 は tools/dictionary/upper_grammar_lessons.json の個別解説とアプリ辞書の正本例文から生成。
+#  使い方: python tools/import_grammar_notes.py [--site ../app_website] [--upper-only]
 import json, re, sys
 from pathlib import Path
 
@@ -92,6 +93,51 @@ def note_for(src, lang):
     return zh_deep(out) if lang == 'zh' else out
 
 
+def upper_notes():
+    dictionary = json.loads((ROOT / 'src/data/dict/upperDictionary.json').read_text(encoding='utf-8'))
+    lessons = json.loads((ROOT / 'tools/dictionary/upper_grammar_lessons.json').read_text(encoding='utf-8'))
+    grammar = dictionary['grammar']
+    app_ids = {g['id'] for g in grammar}
+    if app_ids != lessons.keys() or len(grammar) != len(app_ids):
+        raise ValueError(f'上位級の文法IDを確認してください: {app_ids ^ lessons.keys()}')
+    notes = {}
+    for g in grammar:
+        gid = g['id']
+        lesson = lessons[gid]
+        if not all(lesson[field].strip() for field in ('form', 'summary', 'usage', 'usageEn')):
+            raise ValueError(f'{gid}: 接続・意味・日英の使い分けを確認してください')
+        detail = dictionary['grammarExamples'][gid]
+        examples = [dict(ja=g['exampleJa'], en=g['exampleEn'], target=detail['baseTarget']), *detail['extra']]
+        if len(examples) != 3 or len({ex['ja'] for ex in examples}) != 3:
+            raise ValueError(f'{gid}: 異なる例文が3つ必要です')
+        for ex in examples:
+            plain = re.sub(r'（[ぁ-ゖァ-ヶー]+）', '', ex['ja'])
+            if not ex['en'].strip() or not ex['target'] or ex['target'] not in plain:
+                raise ValueError(f'{gid}: 例文と学習箇所を確認してください: {plain}')
+        # 一文全体が対象の反復構文では、前半を手がかりとして残す。
+        first = re.sub(r'（[ぁ-ゖァ-ヶー]+）', '', examples[0]['ja'])
+        target = examples[0]['target']
+        if not re.search(r'[一-龯ぁ-んァ-ヶ]', first.replace(target, '', 1)):
+            target = target.rsplit('、', 1)[-1]
+        cloze = first.replace(target, '（　）', 1)
+        if not re.search(r'[一-龯ぁ-んァ-ヶ]', cloze):
+            raise ValueError(f'{gid}: 空所の手がかりを確認してください')
+        for lang in ('ja', 'en'):
+            ja = lang == 'ja'
+            notes[lang, gid] = {
+                'id': gid,
+                'title': re.sub(r'(?<=[一-龯々])（[ぁ-ゖァ-ヶー]+）', '', g['point']),
+                'summary': lesson['summary'] if ja else g['meaning'],
+                'patterns': [{'form': lesson['form']}],
+                'body': [{'h': '例文1の空所に入る形は？' if ja else 'Complete the sentence, then check example 1.',
+                          'p': cloze}],
+                'examples': [{'ja': ex['ja'], 'target': ex['target'], **({} if ja else {'tr': ex['en']})}
+                             for ex in examples],
+                'pitfalls': [lesson['usage'] if ja else lesson['usageEn']],
+            }
+    return notes
+
+
 def main():
     site = ROOT.parent / 'app_website'
     if '--site' in sys.argv:
@@ -99,23 +145,29 @@ def main():
     src_dir = site / 'src' / 'data' / 'grammar'
     app_ids = {g['id'] for g in json.loads((ROOT / 'src/data/shared/grammar.json').read_text(encoding='utf-8'))}
     out_dir = ROOT / 'web' / 'grammar-notes'
-    for old in out_dir.rglob('*.json'):
-        old.unlink()  # 消えた点の幽霊ファイルを残さない(フォルダは他プロセスが掴むと消せないのでファイルだけ消す)
-    ids = []
-    srcs = [json.loads(f.read_text(encoding='utf-8')) for f in sorted(src_dir.glob('*.json'))]
-    srcs = [d for d in srcs if d.get('slug') in app_ids]  # サイト独自の入門ページ等はアプリに無い点なので取り込まない
-    build_zh_fix(srcs)
-    for src in srcs:
-        ids.append(src['slug'])
-        for lang in LANGS:
-            p = out_dir / lang / f"{src['slug']}.json"
-            p.parent.mkdir(parents=True, exist_ok=True)
-            p.write_text(json.dumps(note_for(src, lang), ensure_ascii=False, separators=(',', ':')), encoding='utf-8')
-    ids.sort()
-    (ROOT / 'src/data/grammarNoteIds.json').write_text(json.dumps(ids, ensure_ascii=False) + '\n', encoding='utf-8')
-    size = sum(p.stat().st_size for p in out_dir.rglob('*.json'))
-    missing = sorted(app_ids - set(ids))
-    print(f'取り込み {len(ids)}点 × {len(LANGS)}言語 = {len(ids) * len(LANGS)}ファイル / {size / 1e6:.1f}MB / 解説なし {len(missing)}点 {missing[:5]}')
+    notes = upper_notes()
+    upper_only = '--upper-only' in sys.argv
+    if not upper_only:
+        srcs = [json.loads(f.read_text(encoding='utf-8')) for f in sorted(src_dir.glob('*.json'))]
+        srcs = [d for d in srcs if d.get('slug') in app_ids]
+        if not srcs:
+            raise SystemExit(f'下位級の教材が見つかりません: {src_dir}')
+        build_zh_fix(srcs)
+        for src in srcs:
+            for lang in LANGS:
+                notes[lang, src['slug']] = note_for(src, lang)
+    for (lang, gid), note in notes.items():
+        p = out_dir / lang / f'{gid}.json'
+        p.parent.mkdir(parents=True, exist_ok=True)
+        p.write_text(json.dumps(note, ensure_ascii=False, separators=(',', ':')), encoding='utf-8')
+    for p in out_dir.glob('*/*.json'):
+        if upper_only and not p.stem.startswith(('n1-g-', 'n2-g-')):
+            continue
+        if (p.parent.name, p.stem) not in notes:
+            p.unlink()
+    ids = sorted(p.stem for p in (out_dir / 'ja').glob('*.json'))
+    (ROOT / 'src/data/grammarNoteIds.json').write_bytes((json.dumps(ids, ensure_ascii=False) + '\n').encode('utf-8'))
+    print(f'教材ID {len(ids)}点 / 今回の生成 {len(notes)}ファイル')
 
 
 if __name__ == '__main__':

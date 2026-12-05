@@ -1,5 +1,5 @@
 // 文法の「くわしい解説」(モーダル)。文法リスト(単語タブ)・文法辞書(辞書タブ)の文法カードから開く(同じ BrowseScreen)。
-// 中身はサイト(app_website)の解説を tools/import_grammar_notes.py で取り込んだもの。表示言語で取得(grammarNotes.ts)。
+// 級別の教材を表示言語で取得する。配信用データの生成は tools/import_grammar_notes.py。
 import { useEffect, useMemo, useState } from 'react';
 import { View, Text, Pressable, StyleSheet, ScrollView, ActivityIndicator } from 'react-native';
 import { SafeAreaView } from 'react-native-safe-area-context';
@@ -72,7 +72,8 @@ export default function GrammarNoteScreen() {
               {section(t('grammarNote.examples'))}
               {note.examples.map((e, i) => (
                 <View key={i} style={s.item}>
-                  <RubyText text={e.ja} style={s.exJa} rubyStyle={s.exRuby} />
+                  <RubyText text={e.ja} exactTargets={e.target ? [e.target] : undefined}
+                    style={s.exJa} hitStyle={s.target} rubyStyle={s.exRuby} />
                   {!!e.romaji && <Text style={s.romaji}>{e.romaji}</Text>}
                   {!!e.tr && <Text style={s.sub}>{e.tr}</Text>}
                   {!!e.note && <Text style={s.exNote}>{e.note}</Text>}
@@ -113,6 +114,7 @@ const makeStyles = (c: ThemeColors) => StyleSheet.create({
   h: { fontSize: ty.body, fontWeight: '800', color: c.ink },
   p: { fontSize: ty.body, color: c.ink2, lineHeight: 24 },
   exJa: { fontSize: ty.body, color: c.ink },
+  target: { textDecorationLine: 'underline', fontWeight: '700' },
   exRuby: { fontSize: 10, lineHeight: 12, color: c.faint, textAlign: 'center' },
   romaji: { fontSize: ty.small, color: c.faint },
   exNote: { fontSize: ty.small, color: c.faint, fontStyle: 'italic' },

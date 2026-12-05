@@ -24,7 +24,7 @@ import { highlightSegments } from '../quiz/highlight';
 import RubyText from '../components/RubyText';
 import { rubyForWord } from '../kakitori/furigana';
 import Dropdown from '../components/Dropdown';
-import { levelListFor, searchVocabList } from '../words/levelList';
+import { levelListFor, searchStudyList } from '../words/levelList';
 import { hasGrammarNote } from '../data/grammarNotes';
 import { studySections } from '../words/sections';
 
@@ -86,7 +86,8 @@ export default function BrowseScreen() {
   const study = params.mode === 'study';
   const { entryId } = params;
   const [kubun] = useState<Kubun>(params.view ?? 'vocab');
-  const studyVocab = study && kubun === 'vocab';
+  const searchableStudy = study && kubun !== 'kanji';
+  const studyTitle = kubun === 'vocab' ? 'cards.vocab_list' : 'cards.grammar_list';
   const [level, setLevel] = useState<string>(settings.level); // 'all' または N5..N1
   const [query, setQuery] = useState('');
 
@@ -105,8 +106,8 @@ export default function BrowseScreen() {
   const sVocab = useMemo(() => (!study && kubun === 'vocab' && shared ? sharedVocabItems(shared) : null), [shared, study, kubun]);
   const sKanji = useMemo(() => (!study && kubun === 'kanji' && shared ? sharedKanjiItems(shared) : null), [shared, study, kubun]);
   const studyResults = useMemo(() => study ? levelListFor(kubun, settings.level) : [], [study, kubun, settings.level]);
-  const filteredStudy = useMemo(() => studyVocab ? searchVocabList(studyResults, query, l1) : studyResults,
-    [studyVocab, studyResults, query, l1]);
+  const filteredStudy = useMemo(() => searchableStudy ? searchStudyList(studyResults, query, l1) : studyResults,
+    [searchableStudy, studyResults, query, l1]);
   const src = useMemo<DictionaryItem[]>(
     () =>
       study
@@ -356,10 +357,10 @@ export default function BrowseScreen() {
           </Pressable>
         ) : <View style={{ width: 30 }} />}
         {browseList && searchField}
-        {!browseList && <Text style={s.title}>{t(studyVocab ? 'cards.vocab_list' : KUBUN.find((k) => k.key === kubun)!.labelKey)}</Text>}
+        {!browseList && <Text style={s.title}>{t(searchableStudy ? studyTitle : KUBUN.find((k) => k.key === kubun)!.labelKey)}</Text>}
         {!browseList && <View style={{ width: 30 }} />}
       </View>
-      {studyVocab && <View style={s.studySearch}>{searchField}</View>}
+      {searchableStudy && <View style={s.studySearch}>{searchField}</View>}
 
       {/* レベル変更のプルダウン(全＝N5→N1ソート / 各級＝その級のみ)＋ 右に「今どの区分の一覧か」を明示。 */}
       {browseList && (

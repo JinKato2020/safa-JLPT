@@ -1,7 +1,8 @@
 import { test } from 'node:test';
 import assert from 'node:assert/strict';
 import { buildDrill, produceEligible, buildEligible, meaningEligible, toMorae } from './wordDrill';
-import { vocabListFor } from '../words/levelList';
+import { grammarListFor, vocabListFor } from '../words/levelList';
+import { grammarPracticeMeaning, stripGrammarRuby } from './wordTabProblems';
 import { normalizeKanaLookup } from '../words/kana';
 
 test('toMorae: 拗音/長音は結合・促音は独立', () => {
@@ -41,6 +42,47 @@ test('gMeaning: 4択で answerIndex が範囲内・itemId は #gmeaning', () => 
   assert.equal(p.choices.length, 4);
   assert.ok(p.answerIndex >= 0 && p.answerIndex < 4);
   assert.ok(p.itemId.endsWith('#gmeaning'));
+});
+
+test('N2・N1の全文法点が正本IDと用例付きの意味4択に結びつく', () => {
+  for (const [level, count] of [['N2', 195], ['N1', 251]] as const) {
+    const list = grammarListFor(level);
+    const byId = new Map(list.map((g) => [g.id, g]));
+    const glosses = new Set(list.map(({ id }) => grammarPracticeMeaning(id)));
+    const problems = buildDrill('gMeaning', level, list.length, 24);
+    assert.equal(problems.length, count, level);
+    assert.equal(new Set(problems.map(({ itemId }) => itemId)).size, count);
+    for (const p of problems) {
+      assert.equal(p.kind, 'gMeaning');
+      if (p.kind !== 'gMeaning') continue;
+      const id = p.itemId.split('#')[0];
+      const g = byId.get(id);
+      assert.ok(g);
+      assert.equal(p.example, g.exampleJa);
+      assert.ok(stripGrammarRuby(p.example).includes(p.hit ?? g.point), id);
+      assert.equal(new Set(p.choices).size, 4);
+      assert.ok(p.choices.every((choice) => glosses.has(choice) && !/[\p{Script=Han}\p{Script=Hiragana}\p{Script=Katakana}]/u.test(choice)));
+      assert.equal(p.choices[p.answerIndex], grammarPracticeMeaning(id));
+    }
+  }
+});
+
+test('N2・N1の文法パズルで、活用形とルビ付きの対象を1か所だけ空所にする', () => {
+  for (const [level, id, answer, remaining] of [
+    ['N2', 'n2-g-36', 'かいがあって', '試合'],
+    ['N2', 'n2-g-7', 'ちっとも', '覚（おぼ）えられない'],
+    ['N1', 'n1-g-1', 'あえて', '難（むずか）しい'],
+    ['N1', 'n1-g-108', 'にひきかえ', '無口（むくち）'],
+  ]) {
+    const [p] = buildDrill('gBuild', level, 1, 7, (idForSrs) => idForSrs === id + '#gbuild' ? 0 : 1);
+    assert.equal(p.kind, 'gBuild');
+    if (p.kind !== 'gBuild') continue;
+    assert.equal(p.itemId, id + '#gbuild');
+    assert.equal(p.prompt.split('〔　　〕').length, 2);
+    assert.ok(p.prompt.includes(remaining), id);
+    assert.ok(!p.prompt.includes(answer), id);
+    assert.equal(p.answer.join(''), answer);
+  }
 });
 
 test('eligible: N5〜N3 は問題があり、コンテンツ外レベルは空', () => {

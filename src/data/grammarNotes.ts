@@ -1,4 +1,4 @@
-// 文法の「くわしい解説」(サイト app_website の解説を取り込んだもの)の取得層。
+// 文法の「くわしい解説」(N5〜N3はサイトの教材、N2・N1はアプリ辞書に対応する教材)の取得層。
 //  ・正本生成 = tools/import_grammar_notes.py → web/grammar-notes/<lang>/<id>.json。deploy-pages が配信。
 //  ・同梱は「解説がある点のID一覧」だけ(ボタン表示判定)。本文は開いた時に1点×1言語だけ取得(数KB)。
 //  ・オンライン時は毎回取得して端末に保存＝サイト更新が即反映。オフライン時は保存済みを表示。
@@ -15,7 +15,7 @@ export interface GrammarNote {
   summary: string;
   patterns: { form: string; gloss?: string }[];
   body: { h: string; p: string }[];
-  examples: { ja: string; romaji?: string; tr?: string; note?: string }[];
+  examples: { ja: string; target?: string; romaji?: string; tr?: string; note?: string }[];
   pitfalls: string[];
 }
 
@@ -44,7 +44,9 @@ async function fetchJson(url: string, ms = 8000): Promise<GrammarNote> {
 
 /** 解説を取得(表示言語。対応外は en)。取得も保存済みも無ければ null。 */
 export async function loadGrammarNote(id: string, uiLang: string): Promise<GrammarNote | null> {
-  const lang = LANGS.has(uiLang) ? uiLang : 'en';
+  // 上位級の教材本文は現在日英版。キャッシュも実際に表示する言語で共有する。
+  const hasTranslation = LANGS.has(uiLang) && (!/^n[12]-g-/.test(id) || ['ja', 'en'].includes(uiLang));
+  const lang = hasTranslation ? uiLang : 'en';
   const key = `${lang}/${id}`;
   const hit = mem.get(key);
   if (hit) return hit;

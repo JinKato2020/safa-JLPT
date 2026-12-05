@@ -1,11 +1,11 @@
 // 単語タブの受容MC問題(4択)を実データ+distractorから組む。設計書 §2.1, §3.5。
 // 産出系(かなタイル/完全並べ替え/書き取り)は別形式のため別モジュール。
-import { PRACTICE_GRAMMAR as GRAMMAR } from '../data/content/practiceCatalog';
 import { JLPT_LEVELS } from '../engine/engine';
-import { vocabListFor } from '../words/levelList';
+import { grammarListFor, vocabListFor } from '../words/levelList';
 import { normalizeKanaLookup as hiragana } from '../words/kana';
 import kanjiCards from '../data/words/kanjiCards.json';
 import kanjiFacets from '../data/words/kanjiFacets.json';
+import grammarCategories from '../data/dict/grammarCategory.json';
 import { Facet } from './mastery';
 import { Candidate, inferPos, pickSimilar } from './distractor';
 import { mulberry32 } from './rng';
@@ -56,6 +56,38 @@ for (const item of recognitions) {
   const readings = readingsBySpelling.get(item.spelling) ?? new Set<string>();
   readings.add(item.kana);
   readingsBySpelling.set(item.spelling, readings);
+}
+
+export const stripGrammarRuby = (text: string) => text.replace(/[（(][ぁ-ゖァ-ヶー]+[）)]/g, '');
+
+export function grammarPracticeForms(point: string): string[] {
+  return stripGrammarRuby(point).replace(/[（(][^()（）]*[）)]/g, '')
+    .split(/[／/・、,]/).map((form) => form.trim().replace(/^[～〜~]+|[～〜~]+$/g, '').trim())
+    .filter((form) => form && !/[～〜~\s]/.test(form));
+}
+
+// 辞書に接続式や日本語の引用が混ざる項目は、例文の用法を短く示す。
+const grammarClueOverrides: Readonly<Record<string, string>> = {
+  'n2-g-21': 'showing signs of a feeling in appearance or behavior',
+  'n2-g-55': 'one case would be understandable, but the actual case goes too far',
+  'n1-g-71': 'it goes without saying that something is true or necessary',
+  'n1-g-105': 'repeat the same verb to stress intensity or duration',
+  'n1-g-128': 'too unpleasant or painful to bear',
+  'n1-g-205': 'every single one, with emphasis on the whole group',
+  'n1-g-207': 'throughout the whole of a particular period',
+  'n1-g-229': 'do something completely or exhaustively',
+  'n1-g-230': 'alternate between two actions',
+};
+const grammarCategory: Readonly<Record<string, string>> = grammarCategories;
+const grammarByLevel = new Map(JLPT_LEVELS.map((level) => [level, grammarListFor(level).map((g) => {
+  const upper = level === 'N2' || level === 'N1';
+  const clue = upper ? grammarClueOverrides[g.id] ?? vocabMeaningClue(g.meaning) : g.meaning;
+  return { ...g, clue, forms: grammarPracticeForms(g.point), senses: glossKeys(clue) };
+})]));
+const grammarById = new Map([...grammarByLevel.values()].flatMap((items) => items.map((item) => [item.id, item] as const)));
+
+export function grammarPracticeMeaning(id: string): string | undefined {
+  return grammarById.get(id)?.clue;
 }
 
 // 語彙 音→意(受容): 🔊読み → 意味を4択。ダミー=同レベル・同品詞の意味。
@@ -131,11 +163,18 @@ export function kanjiMeaningProblem(ch: string, seed = 1, n = 3): McProblem | nu
 
 // 文法 意味(受容・意味が言える点): 文法点 → 意味を4択。ダミー=同レベルの別文法点の意味。
 export function grammarMeaningProblem(gId: string, seed = 1, n = 3): McProblem | null {
-  const g = GRAMMAR.find((x) => x.id === gId);
-  if (!g) return null;
-  const pool: Candidate<string>[] = GRAMMAR
-    .filter((x) => x.level === g.level && x.meaning !== g.meaning)
-    .map((x) => ({ key: x.meaning, bucket: 'other', item: x.meaning }));
-  const distractors = pickSimilar(g.meaning, 'other', pool, n, seed);
-  return { itemId: g.id, facet: 'g_meaning', promptKind: 'grammar', prompt: g.point, ...place(g.meaning, distractors, seed) };
+  const g = grammarById.get(gId);
+  if (!g?.clue.trim()) return null;
+  const upper = g.level === 'N2' || g.level === 'N1';
+  const eligible = (grammarByLevel.get(g.level) ?? []).filter((x) => x.clue.trim() && x.clue !== g.clue
+    && !x.forms.some((form) => g.forms.includes(form)) && !x.senses.some((sense) => g.senses.includes(sense)));
+  const distinctFunctions = upper && grammarCategory[g.id] ? eligible.filter((x) => grammarCategory[x.id] !== grammarCategory[g.id]) : eligible;
+  const source = new Set(distinctFunctions.map((x) => x.clue)).size >= n ? distinctFunctions : eligible;
+  const pool: Candidate<string>[] = source.map((x) => ({
+    key: x.clue, item: x.clue,
+    bucket: x.clue.length >= g.clue.length * 0.65 && x.clue.length <= g.clue.length * 1.5 ? 'close' : 'other',
+  }));
+  const distractors = pickSimilar(g.clue, 'close', pool, n, seed);
+  if (distractors.length < n) return null;
+  return { itemId: g.id, facet: 'g_meaning', promptKind: 'grammar', prompt: g.point, ...place(g.clue, distractors, seed) };
 }

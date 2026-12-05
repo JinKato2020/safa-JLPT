@@ -1,6 +1,6 @@
 import { test } from 'node:test';
 import assert from 'node:assert/strict';
-import { levelListFor, searchVocabList } from './levelList.ts';
+import { levelListFor, searchStudyList } from './levelList.ts';
 
 test('漢字リストはN5〜N1の正本の全字を、重複なしで級別に返す', () => {
   const counts = { N5: 82, N4: 168, N3: 377, N2: 388, N1: 1254 };
@@ -44,8 +44,17 @@ test('vocab: ～付きは素の基語があれば重複除外(前/～前)', () =
 test('設定級の語彙を表記、かな、意味、辞書IDから探せる', () => {
   const n1 = levelListFor('vocab', 'N1');
   for (const query of ['現像', 'げんぞう', 'ｹﾞﾝｿﾞｳ', 'developing (film)', 'N1-V-1']) {
-    assert.ok(searchVocabList(n1, query, 'en').some(({ id }) => id === 'n1-v-1'), query);
+    assert.ok(searchStudyList(n1, query, 'en').some(({ id }) => id === 'n1-v-1'), query);
   }
-  assert.deepEqual(searchVocabList(n1, 'N1-V-1', 'en').map(({ id }) => id), ['n1-v-1']);
-  assert.deepEqual(searchVocabList(levelListFor('vocab', 'N2'), 'げんぞう', 'en'), []);
+  assert.deepEqual(searchStudyList(n1, 'N1-V-1', 'en').map(({ id }) => id), ['n1-v-1']);
+  assert.deepEqual(searchStudyList(levelListFor('vocab', 'N2'), 'げんぞう', 'en'), []);
+});
+
+test('設定級の文法をルビを除いた表記、ローマ字、意味、辞書IDで検索する', () => {
+  const n1 = levelListFor('grammar', 'N1');
+  for (const query of ['敢えて', 'aete', 'deliberately', 'N1-G-1']) {
+    assert.ok(searchStudyList(n1, query, 'en').some(({ id }) => id === 'n1-g-1'), query);
+  }
+  assert.deepEqual(searchStudyList(n1, 'n1-g-1', 'en').map(({ id }) => id), ['n1-g-1']);
+  assert.deepEqual(searchStudyList(levelListFor('grammar', 'N2'), 'n1-g-1', 'en'), []);
 });
