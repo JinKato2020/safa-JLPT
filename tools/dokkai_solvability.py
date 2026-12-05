@@ -1,5 +1,5 @@
 # -*- coding: utf-8 -*-
-"""読解(内容理解 短/中/長・情報検索)の攻略耐性・品質を機械集計する恒久ツール。
+"""読解(内容理解 短/中/長・統合理解・主張理解・情報検索)の攻略耐性・品質を機械集計する恒久ツール。
 聴解の daimon_solvability.py に相当する読解版。作問データは content/problems/dokkai/*.json。
 
 測るパラメータ(本文を読まずに解けてしまう=攻略される穴を機械で検出):
@@ -13,7 +13,7 @@
   ⑧ 在庫/回     : 設問数 ÷ 公式出題数 = 本番何回分の非重複ストックか。
 
 公式基準(09_読解.md 冒頭表):
-  字数目標 / 出題数(1回) を DAIMON に格納。字数帯は目標×[0.6,1.5]を許容(下限/上限)。
+  字数目標 / 出題数(1回) を SPEC に格納。字数帯は通常目標の60〜150%。N1・N2短文・中文・統合理解・主張理解は85〜115%。
 使い方: python tools/dokkai_solvability.py [--examples]
 """
 import json, os, re, sys, glob, statistics
@@ -26,22 +26,31 @@ BASE = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 DDIR = os.path.join(BASE, 'content', 'problems', 'dokkai')
 
 # 大問キー -> (表示名, 公式字数目標, 公式出題数/回)  ※字数目標は級別
-# ファイル名: naiyou_tan_{Lv} / naiyou_chu_{Lv} / choubun_{Lv} / joho_{Lv}
+# ファイル名: naiyou_tan_{Lv} / naiyou_chu_{Lv} / choubun_{Lv} / shuchou_{Lv} / joho_{Lv}
 SPEC = {
-    'naiyou_tan': ('内容理解短', {'N5': 80, 'N4': 150, 'N3': 175}, {'N5': 3, 'N4': 4, 'N3': 4}),
-    'naiyou_chu': ('内容理解中', {'N5': 250, 'N4': 450, 'N3': 350}, {'N5': 2, 'N4': 4, 'N3': 6}),
-    'choubun':    ('内容理解長', {'N3': 550}, {'N3': 4}),
+    # 公式参考/JLPT出題傾向_N5N4N3.xlsx の N2!E15・H15 と N1!E13・H13。
+    'naiyou_tan': ('内容理解短', {'N5': 80, 'N4': 150, 'N3': 175, 'N2': 200, 'N1': 200},
+                   {'N5': 3, 'N4': 4, 'N3': 4, 'N2': 5, 'N1': 4}),
+    # 同じ出題傾向表の N2!E16・H16 と N1!E14・H14。
+    'naiyou_chu': ('内容理解中', {'N5': 250, 'N4': 450, 'N3': 350, 'N2': 500, 'N1': 500},
+                   {'N5': 2, 'N4': 4, 'N3': 6, 'N2': 9, 'N1': 9}),
+    # N1!E15・H15。N3の既存基準は従来どおり。
+    'choubun':    ('内容理解長', {'N3': 550, 'N1': 1000}, {'N3': 4, 'N1': 4}),
+    'tougou_dokkai': ('統合理解', {'N2': 600, 'N1': 600}, {'N2': 2, 'N1': 3}),
+    # 同じ出題傾向表の N2!E18・H18 と N1!E17・H17。
+    'shuchou':    ('主張理解長', {'N2': 900, 'N1': 1000}, {'N2': 3, 'N1': 4}),
     'joho':       ('情報検索',   {'N5': 250, 'N4': 400, 'N3': 600}, {'N5': 1, 'N4': 2, 'N3': 2}),
 }
 
 # 1本文あたりの設問数(公式固定・09_読解.md)。番人=設問数がこれと不一致なら fail。
-SPEC_QN = {'naiyou_tan': {'N5': 1, 'N4': 1, 'N3': 1},
-           'naiyou_chu': {'N5': 2, 'N4': 4, 'N3': 3},
-           'choubun':    {'N3': 4}}
+SPEC_QN = {'naiyou_tan': {'N5': 1, 'N4': 1, 'N3': 1, 'N2': 1, 'N1': 1},
+           'naiyou_chu': {'N5': 2, 'N4': 4, 'N3': 3, 'N2': 3, 'N1': 3},
+           'choubun':    {'N3': 4, 'N1': 4}, 'shuchou': {'N2': 3, 'N1': 4}}
 # 指示語同定が公式仕様に含まれる大問(中文=全級 N5/N4/N3・長文N3)。必須ゲート(全本文に指示語問題1問以上)。
 # ※中N5も公式もんだい5の指示内容問に相当するため必須(2026-08-20 追加・従来はWARN扱いだった)。短文は指示語を要件としない。
 SHIJI_REQ = {'naiyou_chu': ('N5', 'N4', 'N3'), 'choubun': ('N3',)}
-NAME2DAIMON = {'内容理解短': 'naiyou_tan', '内容理解中': 'naiyou_chu', '内容理解長': 'choubun', '情報検索': 'joho'}
+NAME2DAIMON = {definition[0]: daimon for daimon, definition in SPEC.items()}
+UPPER_READING_LENGTHS = {'naiyou_tan', 'naiyou_chu', 'choubun', 'tougou_dokkai', 'shuchou'}
 
 def strip_ruby(s):
     return re.sub(r'（[^）]*）', '', s or '')
@@ -82,8 +91,9 @@ def main():
     check = '--check' in sys.argv   # 番人: 最長%>35 or 語彙マッチ%>45 の大問があれば exit 1
     seen_bodies = defaultdict(list)   # norm_body -> ids (bank-wide dup)
     rows = []
+    shape_errors = []
     for daimon, (name, chars, counts) in SPEC.items():
-        for lv in ('N5', 'N4', 'N3'):
+        for lv in chars:
             f = os.path.join(DDIR, f'{daimon}_{lv}.json')
             if not os.path.exists(f): continue
             d = json.load(open(f, encoding='utf-8'))
@@ -91,11 +101,20 @@ def main():
             nq = 0; longest = 0; verbat = 0; lexmatch = 0; dupchoice = 0
             lens = []; qtypes = Counter(); i18n_miss = 0; body_dup = 0
             for it in items:
-                bl = body_len(it.get('body', ''))
+                body = it.get('body', '')
+                bl = body_len(re.sub(r'^[AB]　','',body,flags=re.M)) if daimon == 'tougou_dokkai' else body_len(body)
                 bg_body = content_bigrams(it.get('body', ''))
                 nb = norm_body(it.get('body', ''))
                 seen_bodies[nb].append(it['id'])
-                for q in (it.get('questions') or []):
+                questions = it.get('questions') or []
+                if (daimon == 'shuchou' or (daimon == 'choubun' and lv == 'N1')) and len(questions) != SPEC_QN[daimon][lv]:
+                    shape_errors.append(f"{it['id']}: 設問数 {len(questions)}≠{SPEC_QN[daimon][lv]}")
+                if daimon == 'tougou_dokkai':
+                    # 旧N1の公式例準拠の二問セットも練習バンクに残す。
+                    accepted = {2, 3} if lv == 'N1' else {2}
+                    if len(questions) not in accepted or not all(re.search(rf'^{mark}　\S',body,re.M) for mark in 'AB'):
+                        shape_errors.append(f"{it['id']}: 統合理解のA・B見出しまたは設問数を確認")
+                for q in questions:
                     nq += 1
                     lens.append(bl)
                     ch = q.get('choices') or []
@@ -115,11 +134,17 @@ def main():
                     # 選択肢翻訳の有無(en) : i18n.en.choices が無ければ欠落とみなす
                     if not (isinstance(i, dict) and i.get('en')): i18n_miss += 1
             tgt = chars.get(lv)
-            lo = int(tgt * 0.6) if tgt else 0; hi = int(tgt * 1.5) if tgt else 0
+            if daimon in UPPER_READING_LENGTHS and lv in ('N2', 'N1'):
+                lo, hi = (85*tgt+99)//100, 115*tgt//100
+            else:
+                lo, hi = (60*tgt//100, 150*tgt//100) if tgt else (0, 0)
             out_short = sum(1 for x in lens if tgt and x < lo)
             out_long = sum(1 for x in lens if tgt and x > hi)
             per = counts.get(lv)
             stock = f'{nq/per:.0f}回分' if per else '—'
+            if daimon == 'tougou_dokkai':
+                sets = sum(len(it.get('questions', ())) == per for it in items)
+                stock = f'{sets}回分'
             med = int(statistics.median(lens)) if lens else 0
             mn = min(lens) if lens else 0; mx = max(lens) if lens else 0
             qt = ' '.join(f'{k}{v}' for k, v in qtypes.most_common())
@@ -130,7 +155,7 @@ def main():
     if check:
         # 情報検索(joho)は本文=図版で bigram一致が構造的に高いため攻略耐性は対象外(joho_figure_check.py側)
         LONG_MAX, LEX_MAX = 35, 45
-        viol = []; warn = []
+        viol = shape_errors; warn = []
         for (name, lv, npass, nq, med, mn, mx, tgt, lo, hi, os_, ol, lng, vb, lx, dc, i18n, stock, qt) in rows:
             if not nq: continue
             daimon = NAME2DAIMON.get(name)
@@ -139,7 +164,9 @@ def main():
                 lp = 100 * lng // nq; xp = 100 * lx // nq
                 if lp > LONG_MAX: viol.append(f'{name}{lv}: 最長={lp}%>{LONG_MAX}')
                 if xp > LEX_MAX: viol.append(f'{name}{lv}: 語彙マッチ={xp}%>{LEX_MAX}')
-                if (os_ + ol) > 0: warn.append(f'{name}{lv}: 字数帯外 短{os_}/長{ol}')
+                if (os_ + ol) > 0:
+                    issues = viol if daimon in UPPER_READING_LENGTHS and lv in ('N2', 'N1') else warn
+                    issues.append(f'{name}{lv}: 字数帯外 短{os_}/長{ol}')
             # 設問数/本文 固定(全大問)
             spec = SPEC_QN.get(daimon, {}).get(lv)
             if spec and nq != npass * spec:

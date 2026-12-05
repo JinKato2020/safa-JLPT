@@ -3,6 +3,7 @@ import assert from 'node:assert/strict';
 import { READING as reading } from '../data'; // 旧 exam/reading.json 相当(rehydrate由来)
 import { readingToSet, presentPassageSet, gradeSet, type SetQuestion } from './passageSet';
 import { presentListeningQuestions, shuffleChoices } from './choiceOrder';
+import { exactHighlightHits } from './highlight';
 
 test('表示位置から正本の選択肢、正答、対訳を同じ順列で引ける', () => {
   const original = ['同じ表示', '同じ表示', '別の肢'];
@@ -13,11 +14,13 @@ test('表示位置から正本の選択肢、正答、対訳を同じ順列で�
 });
 
 test('読解の図表も出題時に並べ、同じセットで採点・見直しできる', () => {
-  const q = { id: 'q', q: '問い', choices: ['甲', '乙', '丙'], answerIndex: 2 };
+  const q = { id: 'q', q: '問い', choices: ['甲', '乙', '丙'], answerIndex: 2,
+    notes: ['誤答1：対象外', '誤答2：時期が違う', '正答：条件に合う'] };
   const set = readingToSet({ id: 'p', level: 'N3', figure: {}, questions: [q] });
   const exam = presentPassageSet(set);
   const shown = exam.questions[0];
   assert.equal(shown.choices[shown.answerIndex], '丙');
+  assert.equal(shown.explain, '条件に合う');
   assert.equal(gradeSet([shown.answerIndex], exam.questions).correctCount, 1);
   assert.equal(shown.sourceIndices?.[shown.answerIndex], 2);
   assert.deepEqual(set.questions[0].choices, ['甲', '乙', '丙']);
@@ -48,6 +51,14 @@ test('readingToSet は passage+questions を保持', () => {
   assert.equal(set.questions.length, p.questions.length);
   assert.equal(set.questions[0].id, p.questions[0].id);
   assert.equal(set.questions[0].answerIndex, p.questions[0].answerIndex);
+});
+
+test('読解の傍線は本文と完全に一致する指示表現だけに付く', () => {
+  const line = 'その場合と、その条件の違い。';
+  const q = { id: 'q', pointer: 'その条件', choices: ['甲', '乙'], answerIndex: 0 };
+  const set = readingToSet({ id: 'p', level: 'N2', body: line, questions: [q] });
+  const hits = exactHighlightHits(set.passages[0].body, [set.questions[0].pointer!, 'その時']);
+  assert.equal(line.split('').filter((_, index) => hits[index]).join(''), 'その条件');
 });
 
 test('gradeSet: 未回答ありは allAnswered=false', () => {

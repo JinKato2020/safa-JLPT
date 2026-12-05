@@ -60,6 +60,7 @@ export default function QuestionReviewScreen() {
 
         {/* 問題文＋選択肢 */}
         <View style={s.card}>
+          {q.blankNo != null ? <Text style={s.cardLabel}>{t('reward.q_n', { n: q.blankNo })}</Text> : null}
           {q.furi ? (
             <RubyText text={q.furi} target={q.furiTarget} style={s.stem} hitStyle={s.hit} rubyStyle={s.ruby} rubyGate={rubyGate} noRubyOnHit={q.noTargetRuby} />
           ) : q.example && q.example.length ? (

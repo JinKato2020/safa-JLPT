@@ -4,7 +4,7 @@
 import { View, Text, StyleSheet, type TextStyle, type StyleProp } from 'react-native';
 // 基底テキストは親の大きな lineHeight を引き継ぐと、グリフが行ボックス中央に来て
 // ルビとの間が空き「ルビが高い位置に浮く」。ルビ列では lineHeight を fontSize に詰めて真上に寄せる。
-import { highlightHits } from '../quiz/highlight';
+import { exactHighlightHits, highlightHits } from '../quiz/highlight';
 
 // ふりがな区切りは全角（）・半角()の両方を受ける(sentenceFuri等はkuroshiro既定の半角、文法データは全角)。
 // 第1群=漢字群＋読み(ルビ表示)。第2群=カタカナ群＋かな読み=カタカナに不要なひらがなルビは出さない(読みを捨てて素のカタカナだけ表示)。第3群=その他1文字。
@@ -29,10 +29,11 @@ function parseCells(text: string): Cell[] {
 }
 
 export default function RubyText({
-  text, target, style, hitStyle, rubyStyle, center, rubyGate, noRubyOnHit,
+  text, target, exactTargets, style, hitStyle, rubyStyle, center, rubyGate, noRubyOnHit,
 }: {
   text: string;
   target?: string;
+  exactTargets?: readonly string[];
   style?: StyleProp<TextStyle>; // 本文(漢字/かな)の文字スタイル
   hitStyle?: StyleProp<TextStyle>; // 下線部のスタイル
   rubyStyle?: StyleProp<TextStyle>; // ルビ(小さいかな)のスタイル
@@ -62,7 +63,7 @@ export default function RubyText({
   const rubyFs = typeof rubyFlat?.fontSize === 'number' ? rubyFlat.fontSize : 9;
   const rubyLh = Math.max(typeof rubyFlat?.lineHeight === 'number' ? rubyFlat.lineHeight : 0, Math.ceil(rubyFs * 1.25));
   const plain = cells.map((c) => c.base).join('');
-  const hits = target ? highlightHits(plain, target) : [];
+  const hits = exactTargets?.length ? exactHighlightHits(plain, exactTargets) : target ? highlightHits(plain, target) : [];
   let off = 0;
   for (const c of cells) {
     // セル内を「対象文字/非対象文字」の連続ランに分割。多字1ルビセル(江戸時代 等)でも

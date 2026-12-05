@@ -1,71 +1,30 @@
-import StudyChoiceList from './StudyChoiceList';
-import AnswerFooter from './AnswerFooter';
-import AnswerStudyPanel from './AnswerStudyPanel';
-import type { SaveRef } from '../store/state';
-import { StudySceneBanner, useStudyColors } from './StudyPresentation';
-// 情報検索(joho)の図表主体プレイヤー。N5/N4/N3 共通。画像を使わず軽量な figure データを
+import { useStudyColors } from './StudyPresentation';
+// 情報検索(joho)の資料を、画像を使わず figure データから
 // ネイティブ描画。公式3型に対応: route=経路図 / card=ポスター表 / notice=掲示板 / table=グリッド。
 // 見た目は「掲示物風」＝和紙色の紙＋画びょう＋印刷罫の表＋※お知らせ枠(2026-08-21改修)。
 //   紙(figureCard=keiji)はダークでも紙色で固定＝実物の掲示に寄せる。周囲UI(設問/選択肢/解説)はテーマ追従。
-// 選択肢タップで即採点→解説→「次へ」。全テキストは RubyText＋レベルゲート(同級以上のみルビ)。
-import { useRef, useState } from 'react';
 import { View, Text, ScrollView, StyleSheet } from 'react-native';
 import RubyText from './RubyText';
 import { type Figure, type FigureBlock, type FigureTable } from '../quiz/passageSet';
-import { useSimpleMode, spacing, radius, type as ty, type ThemeColors } from '../theme';
-import { useT } from '../i18n';
+import { spacing, radius, type as ty, type ThemeColors } from '../theme';
 
 type Props = {
-  level: import('../engine/engine').Level;
   title: string;
   situation: string;
-  figure?: Figure;
-  question: string;
-  choices: string[];
-  answer: number; // 正解の choices index
-  explain: string;
+  figure: Figure;
   rubyGate: (run: string) => boolean;
-  isLast: boolean;
-  mock?: boolean; // 模試中は正誤・解説を出さない(採点記録はする)。
-  studyRefs?: readonly SaveRef[];
-  onGraded: (correct: boolean, picked: number) => void; // 初回の選択で1回だけ発火
-  onNext: () => void;
+  study: boolean;
 };
 
-export function InfoSearchFigure(props: Props) {
-  const { title, situation, figure, question, choices, answer, explain, rubyGate, isLast, mock, onGraded, onNext } = props;
-  const c = useStudyColors(!props.mock);
-  const simple = useSimpleMode();
-  const showBanner = !mock && !simple;
+export function InfoSearchFigure({ title, situation, figure, rubyGate, study }: Props) {
+  const c = useStudyColors(study);
   const s = makeStyles(c);
-  const t = useT();
-  const [picked, setPicked] = useState<number | null>(null);
-  const graded = useRef(false);
-  const revealed = picked !== null;        // 選択済み(=「次へ」を出す)
-  const locked = revealed && !mock;        // 練習=選択で即ロック / 模試=「次へ」まで選び直せる
-  const showFeedback = locked;             // 模試中は正誤・解説を隠す
   const R = (text: string, style: any, opts?: { ruby?: any; center?: boolean; key?: number | string }) => (
     <RubyText key={opts?.key} text={text} style={style} rubyStyle={opts?.ruby ?? s.ruby} rubyGate={rubyGate} center={opts?.center} />
   );
   // 紙(掲示物)の上に載るテキストはルビも紙用の濃い色にする(テーマ既定だとダークで見えなくなる)。
   const RP = (text: string, style: any, opts?: { center?: boolean; key?: number | string }) =>
     R(text, style, { ruby: s.rubyPaper, center: opts?.center, key: opts?.key });
-
-  const pick = (idx: number) => {
-    if (graded.current) return; // 練習は選択で確定。模試は「次へ」まで選び直せる。
-    setPicked(idx);
-    if (!mock) {
-      graded.current = true;
-      onGraded(idx === answer, idx);
-    }
-  };
-  const handleNext = () => {
-    if (mock && picked !== null && !graded.current) {
-      graded.current = true;
-      onGraded(picked === answer, picked);
-    }
-    onNext();
-  };
 
   // notice(お知らせ)は ※ の点線枠で。決め手はここに埋まる＝自分で読んで気づく設計。
   const renderNotice = (b: FigureBlock, key: number) => (
@@ -171,9 +130,7 @@ export function InfoSearchFigure(props: Props) {
   const legacyTables = figure?.tables ?? [];
 
   return (
-    <View style={{ flex: 1 }}>
-    <ScrollView contentContainerStyle={[s.body, showBanner && s.bodyWithBanner]}>
-      {showBanner && <StudySceneBanner />}
+    <View style={s.document}>
       {title ? R(title, s.title) : null}
 
       {situation ? (
@@ -204,26 +161,6 @@ export function InfoSearchFigure(props: Props) {
         {figure?.footer ? RP(figure.footer, s.footer) : null}
       </View>
 
-      {question ? R(question, s.question) : null}
-
-      <StudyChoiceList study={!mock} choices={choices} selectedIndex={picked} answerIndex={answer}
-        revealed={showFeedback} disabled={locked} onSelect={pick} renderChoice={(ch, _index, textStyle) => R(ch, textStyle)} />
-
-      {revealed ? (
-        <>
-          {showFeedback && explain ? (
-            <View style={s.explainCard}>
-              {explain.split('\n').map((line, i) => (line ? R(line, s.explainText, { key: i }) : <View key={i} style={s.gap} />))}
-            </View>
-          ) : null}
-
-        </>
-      ) : (
-        <Text style={s.hint}>{t('passage.hint')}</Text>
-      )}
-      {showFeedback && <AnswerStudyPanel refs={props.studyRefs ?? []} incorrect={picked !== answer} />}
-    </ScrollView>
-    {revealed && <AnswerFooter study={!mock} onNext={handleNext} nextKind={isLast ? 'result' : 'next'} />}
     </View>
   );
 }
@@ -233,8 +170,7 @@ const PAPER = '#f5efe0', PAPER2 = '#efe7d3', INK_P = '#282219', SUB_P = '#6f6553
   FAINT_P = '#9a8d70', RULE_P = '#c8bc9e', RULE2_P = '#7a6f56', BAND_P = '#243c5a', STAMP_P = '#b0432c';
 
 const makeStyles = (c: ThemeColors) => StyleSheet.create({
-  bodyWithBanner: { paddingTop: 0 },
-  body: { paddingHorizontal: spacing.lg, paddingTop: spacing.lg, paddingBottom: spacing.lg, gap: spacing.md },
+  document: { gap: spacing.md },
   title: { fontSize: ty.h2, fontWeight: '800', color: c.ink },
   ruby: { fontSize: 10, color: c.mute },
   rubyPaper: { fontSize: 10, color: SUB_P },
@@ -310,8 +246,4 @@ const makeStyles = (c: ThemeColors) => StyleSheet.create({
   noteText: { fontSize: ty.small, color: FAINT_P, lineHeight: 22 },
   footer: { fontSize: ty.tiny, color: FAINT_P, textAlign: 'right', marginTop: spacing.xs },
 
-  question: { fontSize: ty.body, fontWeight: '700', color: c.ink, marginTop: spacing.xs },
-  explainCard: { backgroundColor: c.bgSoft, borderRadius: radius.md, borderWidth: 1, borderColor: c.line, padding: spacing.md, gap: 2 },
-  explainText: { fontSize: ty.small, color: c.ink2, lineHeight: 24 },
-  hint: { fontSize: ty.tiny, color: c.faint, textAlign: 'center' },
 });

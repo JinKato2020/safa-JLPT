@@ -1,9 +1,7 @@
 import StudyChoiceList from './StudyChoiceList';
 import StudyPrompt from './StudyPrompt';
 import { StudySceneBanner, useStudyColors, useStudyScroll } from './StudyPresentation';
-// 1文章＋全設問を一括提示→各問回答(正誤は出さない)→全問回答で一括採点(色付け)＋quizAnswer記録→「次へ」待機。
-// 読解・文章の文法・模試で共用。ルビは同級以上のみ(rubyNeeded)。解説なし。pointIdある問は＋my単語帳。
-// テーブル型(情報検索)は別コンポーネントにルーティング。
+// 読解と文章の文法は本文と全設問をまとめて提示する。複数問の練習は答え合わせで一括採点する。
 import { useEffect, useMemo, useRef, useState } from 'react';
 import { View, Text, Pressable, ScrollView, StyleSheet } from 'react-native';
 
@@ -11,7 +9,7 @@ import RubyText from './RubyText';
 import { InfoSearchFigure } from './InfoSearchFigure';
 import { rubyNeeded } from '../data';
 import { useAppState, useAppActions } from '../store/store';
-import { type PassageGrade, type PassageSet, type Figure } from '../quiz/passageSet';
+import { gradeSet, type PassageGrade, type PassageSet, type Figure } from '../quiz/passageSet';
 import { distinctStudyRefs, passageStudyRefs } from '../data/answerStudy';
 import AnswerStudyPanel from './AnswerStudyPanel';
 import { PASSAGE_TRANS, Q_TRANS } from '../data';
@@ -37,41 +35,19 @@ export default function PassageSetPlayer({ set, isLast, onNext, onGraded, mock }
   const t = useT();
   const rubyGate = (run: string) => rubyNeeded(run, state.settings.level);
   const [answers, setAnswers] = useState<(number | null)[]>(() => set.questions.map(() => null));
+  const [checked, setChecked] = useState(false);
   const recorded = useRef(false);
+  const firstQuestionY = useRef(0);
   const [showTrans, setShowTrans] = useState(false);
 
-  // 情報検索(図表主体)問題か判別。新形式は figure、旧形式は table を持つ。
-  const isInfoSearch = !!set.figure || (!!set.table && set.table.length > 0);
-
-  // 情報検索は全級 InfoSearchFigure へルーティング(N5/N4/N3 共通・画像なしの軽量図表描画)。
-  if (isInfoSearch) {
-    const q0 = set.questions[0];
-    const fig: Figure = set.figure ?? tableToFigure(set.table!);
-    return (
-      <InfoSearchFigure
-        level={set.level}
-        title={set.passages[0]?.title ?? ''}
-        situation={isUpperLevel(set.level) && set.figure?.blocks ? '' : (set.passages[0]?.body ?? '')}
-        figure={fig}
-        question={q0?.q ?? ''}
-        choices={q0?.choices ?? []}
-        answer={q0?.answerIndex ?? 0}
-        explain={q0?.explain ?? ''}
-        rubyGate={rubyGate}
-        isLast={isLast}
-        mock={mock}
-        studyRefs={!mock && q0 ? passageStudyRefs(set, q0) : []}
-        onGraded={(correct, picked) => { if (q0) { quizAnswer(q0.id, correct); onGraded?.([{ id: q0.id, correct, picked }]); } }}
-        onNext={onNext}
-      />
-    );
-  }
-
-  // 全問回答したら答え合わせ(採点)。※模試中は自動採点せず「次へ」で確定する(それまで何度でも選び直せる)。
-  const allAnswered = answers.length > 0 && answers.every((a) => a !== null);
-  const revealed = allAnswered && !mock; // 練習=全問回答で採点表示＆ロック / 模試=「次へ」までロックしない(選び直し可)
+  const figure = set.figure ?? (set.table?.length ? tableToFigure(set.table) : undefined);
+  const progress = gradeSet(answers, set.questions);
+  const answeredCount = answers.filter((answer) => answer !== null).length;
+  const explicitCheck = !mock && set.questions.length > 1;
+  const revealed = !mock && (explicitCheck ? checked : progress.allAnswered);
   // 模試中は正誤・解説・訳を出さない(採点記録はする)。最後に「解答・解説」でまとめて表示。
   const showFeedback = revealed;
+  const pointers = set.kind === 'reading' ? set.questions.flatMap((q) => q.pointer ? [q.pointer] : []) : [];
   const l1 = meaningL1(state.settings); // 母語コード。大問対訳を l1 でピック(無ければ英語)
   const trans = pickTr(l1, PASSAGE_TRANS[set.id]); // 本文ごとの訳(無ければundefined)
   const qtr = (qid: string) => pickTr(l1, Q_TRANS[qid]); // 設問・選択肢の訳(内容理解のみ・設問id→その言語の{q,choices})
@@ -79,15 +55,23 @@ export default function PassageSetPlayer({ set, isLast, onNext, onGraded, mock }
 
   // 一括採点＝各設問の正誤を1回だけ記録（冪等）。呼び出し元(模試等)の集計も同時に1回だけ発火。
   const gradeAndRecord = () => {
-    if (recorded.current) return;
+    if (!progress.allAnswered || recorded.current) return;
     recorded.current = true;
-    const results = set.questions.map((q, i) => answers[i] === q.answerIndex);
-    set.questions.forEach((q, i) => quizAnswer(q.id, results[i]));
-    onGraded?.(set.questions.map((q, i) => ({ id: q.id, correct: results[i], picked: answers[i]! })));
+    set.questions.forEach((q, i) => quizAnswer(q.id, progress.correct[i]));
+    onGraded?.(set.questions.map((q, i) => ({ id: q.id, correct: progress.correct[i], picked: answers[i]! })));
   };
-  // 練習: 全問回答した瞬間に自動採点(採点後ロック・色付け)。模試は revealed=false ゆえ発火せず、確定は「次へ」で。
-  useEffect(() => { if (revealed) gradeAndRecord(); }, [revealed]); // eslint-disable-line react-hooks/exhaustive-deps
-  const handleNext = () => { gradeAndRecord(); onNext(); }; // 模試も練習も「次へ」で確実に採点(冪等)してから進む
+  useEffect(() => { if (revealed && !explicitCheck) gradeAndRecord(); }, [revealed]); // eslint-disable-line react-hooks/exhaustive-deps
+
+  const handleNext = () => {
+    if (!progress.allAnswered) return;
+    gradeAndRecord();
+    if (explicitCheck && !revealed) {
+      setChecked(true);
+      scrollRef.current?.scrollTo({ y: firstQuestionY.current, animated: true });
+      return;
+    }
+    onNext();
+  };
 
   // 採点(全問回答)前はいつでも選び直せる（間違いに後から気付いた時のため／再タップで別の選択肢に変更）。採点後は変更不可。
   const pick = (qi: number, choiceIdx: number) => {
@@ -99,12 +83,17 @@ export default function PassageSetPlayer({ set, isLast, onNext, onGraded, mock }
     <View style={{ flex: 1 }}>
     <ScrollView ref={scrollRef} contentContainerStyle={[s.body, showBanner && s.bodyWithBanner]}>
       {showBanner && <StudySceneBanner />}
-      {set.passages.map((p, pi) => (
+      {figure ? (
+        <InfoSearchFigure
+          title={set.passages[0]?.title ?? ''}
+          situation={isUpperLevel(set.level) && set.figure?.blocks?.length ? '' : (set.passages[0]?.body ?? '')}
+          figure={figure} rubyGate={rubyGate} study={!mock} />
+      ) : set.passages.map((p, pi) => (
         <StudyPrompt key={pi} study={!mock}>
           {p.format ? <Text style={s.fmtTag}>{p.format}</Text> : null}
           {p.title ? <RubyText text={p.title} style={s.passageTitle} rubyStyle={s.rubyS} rubyGate={rubyGate} /> : null}
           <View style={s.passageBodyWrap}>
-            {p.body.split('\n').map((line, i) => (line ? <RubyText key={i} text={line} style={s.passageBody} rubyStyle={s.rubyS} rubyGate={rubyGate} /> : <View key={i} style={s.blankLine} />))}
+            {p.body.split('\n').map((line, i) => (line ? <RubyText key={i} text={line} style={s.passageBody} rubyStyle={s.rubyS} rubyGate={rubyGate} exactTargets={pointers} hitStyle={s.passageUnderline} /> : <View key={i} style={s.blankLine} />))}
           </View>
           {showFeedback && showTrans && trans?.[pi] ? <Text style={s.transTxt}>{trans[pi]}</Text> : null}
         </StudyPrompt>
@@ -119,8 +108,11 @@ export default function PassageSetPlayer({ set, isLast, onNext, onGraded, mock }
       {set.questions.map((q, qi) => {
         const picked = answers[qi];
         return (
-          <View key={q.id} style={s.qBlock}>
-            <Text style={s.qLabel}>{q.blankNo != null ? t('passage.blankLabel', { n: q.blankNo }) : t('passage.qLabel', { n: qi + 1 })}</Text>
+          <View key={q.id} style={s.qBlock}
+            onLayout={qi === 0 && explicitCheck ? (event) => { firstQuestionY.current = event.nativeEvent.layout.y; } : undefined}>
+            {(!figure || set.questions.length > 1) && (
+              <Text style={s.qLabel}>{q.blankNo != null ? t('passage.blankLabel', { n: q.blankNo }) : t('passage.qLabel', { n: qi + 1 })}</Text>
+            )}
             {q.q ? <RubyText text={q.q} style={s.qText} rubyStyle={s.rubyS} rubyGate={rubyGate} /> : null}
             {showFeedback && showTrans && qtr(q.id)?.q ? <Text style={s.qTrans}>{qtr(q.id)!.q}</Text> : null}
             <StudyChoiceList study={!mock} choices={q.choices} selectedIndex={picked}
@@ -147,9 +139,14 @@ export default function PassageSetPlayer({ set, isLast, onNext, onGraded, mock }
         ].flatMap((q) => passageStudyRefs(set, q))).slice(0, set.kind === 'reading' ? 3 : undefined)}
           incorrect={set.questions.some((q, i) => answers[i] !== q.answerIndex)} />
       )}
-      {!allAnswered && <Text style={s.hint}>{t('passage.hint')}</Text>}
+      {!progress.allAnswered && !explicitCheck && <Text style={s.hint}>{t('passage.hint')}</Text>}
     </ScrollView>
-    {allAnswered && <AnswerFooter study={!mock} onNext={handleNext} nextKind={isLast ? 'result' : 'next'} />}
+    {explicitCheck && !revealed ? (
+      <AnswerFooter study onNext={handleNext} label={t('passage.grade')} disabled={!progress.allAnswered}
+        progressLabel={t('passage.answered_progress', { done: answeredCount, total: set.questions.length })} />
+    ) : progress.allAnswered ? (
+      <AnswerFooter study={!mock} onNext={handleNext} nextKind={isLast ? 'result' : 'next'} />
+    ) : null}
     </View>
   );
 }
@@ -161,6 +158,7 @@ const makeStyles = (c: ThemeColors) => StyleSheet.create({
   passageTitle: { fontSize: ty.h2, fontWeight: '800', color: c.ink },
   passageBodyWrap: { gap: 2 },
   passageBody: { fontSize: ty.body, color: c.ink2, lineHeight: 26 },
+  passageUnderline: { textDecorationLine: 'underline' },
   blankLine: { height: spacing.sm },
   rubyS: { fontSize: 10, color: c.mute },
   transTxt: { fontSize: ty.small, color: c.ink2, lineHeight: 22, marginTop: spacing.sm, paddingTop: spacing.sm, borderTopWidth: 1, borderTopColor: c.line },

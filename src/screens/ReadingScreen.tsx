@@ -18,7 +18,7 @@ import type { StudiedQuestion } from '../data/studiedWords';
 import DevIdPicker from '../components/DevIdPicker';
 import { readingItemsFor, readingItemsForSub } from '../data';
 import PassageSetPlayer from '../components/PassageSetPlayer';
-import { presentPassageQuestions, readingToSet, studyPassageKey, type PassageSet } from '../quiz/passageSet';
+import { presentPassageSet, readingToSet, type PassageSet } from '../quiz/passageSet';
 import type { RootStackParamList } from '../navigation/types';
 import { sample } from '../quiz/quiz';
 import { effectiveP } from '../engine/engine';
@@ -48,7 +48,7 @@ export default function ReadingScreen() {
     const needy = all.filter((p) => p.questions.some((q) => { const st = state.items[q.id]; return !st || effectiveP(st, now) < 0.6; }));
     const rest = all.filter((p) => !needy.includes(p));
     const passages = [...sample(needy, SESSION_PASSAGES), ...sample(rest, SESSION_PASSAGES)].slice(0, SESSION_PASSAGES);
-    return passages.flatMap((p) => presentPassageQuestions(readingToSet(p)));
+    return passages.map((p) => presentPassageSet(readingToSet(p)));
   });
   const [idx, setIdx] = useState(0);
   const [reviewList, setReviewList] = useState<StudiedQuestion[]>([]);
@@ -61,12 +61,12 @@ export default function ReadingScreen() {
   // 【開発用】同じ大問(小区分 sub。無い時=読解全体)の全問へジャンプ。開発ビルド or バージョン7回タップで解禁した端末のみ。
   const devTools = __DEV__ || state.settings.devToolsUnlocked === true;
   const devSets = useMemo(
-    () => (devTools ? (sub ? readingItemsForSub(state.settings.level, sub) : readingItemsFor(state.settings.level)).flatMap((p) => presentPassageQuestions(readingToSet(p))) : []),
+    () => (devTools ? (sub ? readingItemsForSub(state.settings.level, sub) : readingItemsFor(state.settings.level)).map((p) => presentPassageSet(readingToSet(p))) : []),
     [devTools, sub, state.settings.level],
   );
-  const devIds = useMemo(() => devSets.map(studyPassageKey), [devSets]);
+  const devIds = useMemo(() => devSets.map((st) => st.id), [devSets]);
   const jumpTo = (id: string) => {
-    const pos = devSets.findIndex((st) => studyPassageKey(st) === id);
+    const pos = devSets.findIndex((st) => st.id === id);
     if (pos < 0) return;
     setSets(devSets);
     setIdx(pos);
@@ -101,9 +101,9 @@ export default function ReadingScreen() {
   }
 
   return (
-    <StudyLayout scrollable={false} current={idx + 1} total={sets.length} title={route.params?.title} id={studyPassageKey(set)} onClose={() => nav.goBack()} onPressId={devTools ? () => setPickerOpen(true) : undefined} onReport={() => (nav.navigate as (n: string, p?: Record<string, unknown>) => void)('BugReport', { itemId: studyPassageKey(set), level: state.settings.level, daimon: route.params?.title, screen: 'Reading' })} reportA11y={t('bug.report')} >
-      {devTools ? <DevIdPicker visible={pickerOpen} ids={devIds} currentId={studyPassageKey(set)} onPick={jumpTo} onClose={() => setPickerOpen(false)} /> : null}
-      <PassageSetPlayer key={studyPassageKey(set)} set={set} isLast={idx + 1 >= sets.length} onNext={() => setIdx((i) => i + 1)}
+    <StudyLayout scrollable={false} current={idx + 1} total={sets.length} title={route.params?.title} id={set.id} onClose={() => nav.goBack()} onPressId={devTools ? () => setPickerOpen(true) : undefined} onReport={() => (nav.navigate as (n: string, p?: Record<string, unknown>) => void)('BugReport', { itemId: set.id, level: state.settings.level, daimon: route.params?.title, screen: 'Reading' })} reportA11y={t('bug.report')} >
+      {devTools ? <DevIdPicker visible={pickerOpen} ids={devIds} currentId={set.id} onPick={jumpTo} onClose={() => setPickerOpen(false)} /> : null}
+      <PassageSetPlayer key={set.id} set={set} isLast={idx + 1 >= sets.length} onNext={() => setIdx((i) => i + 1)}
         onGraded={(results) => setReviewList((list) => [...list, ...passageStudyAttempts(set, results)])} />
     </StudyLayout>
   );

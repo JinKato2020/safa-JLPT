@@ -33,7 +33,11 @@ test('各セット: 設問5・空欄対応・pointId解決・4択・N5は2文', 
       assert.equal(q.choices.length, 4, `${s.id}:${q.blankNo} 4択`);
       assert.equal(new Set(q.choices).size, q.choices.length, `${s.id}:${q.blankNo} 選択肢重複`);
       assert.ok(q.answerIndex >= 0 && q.answerIndex < q.choices.length);
-      assert.ok(q.pointId && gids.has(q.pointId), `${s.id}:${q.blankNo} pointId`);
+      if (q.metricExcluded) {
+        assert.equal(q.pointId, undefined, `${s.id}:${q.blankNo} 指標対象外の空欄`);
+      } else {
+        assert.ok(q.pointId && gids.has(q.pointId), `${s.id}:${q.blankNo} pointId`);
+      }
     }
   }
 });

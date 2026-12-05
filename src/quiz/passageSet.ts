@@ -31,7 +31,7 @@ export interface Figure {
 }
 export interface PassageBlock { title?: string; body: string; format?: string }
 export interface StudyTargets { targetId?: string; vocabId?: string; studyVocabIds?: string[]; evidence?: string[] }
-export interface SetQuestion extends StudyTargets { id: string; q?: string; blankNo?: number; sourceIndices?: number[]; choices: string[]; answerIndex: number; pointId?: string; explain?: string }
+export interface SetQuestion extends StudyTargets { id: string; q?: string; blankNo?: number; sourceIndices?: number[]; choices: string[]; answerIndex: number; pointId?: string; metricExcluded?: boolean; pointer?: string; explain?: string; notes?: readonly string[] }
 export interface PassageGrade { id: string; correct: boolean; picked: number }
 export interface PassageSet {
   id: string;
@@ -95,18 +95,14 @@ export function readingToSet(p: ReadingRaw): PassageSet {
 
 /** 出題時に一度だけ並べ替え、このセットを採点と見直しにも使う。 */
 export function presentPassageSet(set: PassageSet): PassageSet {
-  return { ...set, questions: set.questions.map((q) => ({ ...q, ...shuffleChoices(q.choices, q.answerIndex) })) };
-}
-
-export function presentPassageQuestions(set: PassageSet): PassageSet[] {
-  const presented = presentPassageSet(set);
-  return isUpperLevel(set.level)
-    ? presented.questions.map((question) => ({ ...presented, questions: [question] }))
-    : [presented];
-}
-
-export function studyPassageKey(set: PassageSet): string {
-  return isUpperLevel(set.level) ? set.questions[0]?.id ?? set.id : set.id;
+  return {
+    ...set,
+    questions: set.questions.map((q) => {
+      const note = q.notes?.[q.answerIndex];
+      const explain = q.explain || (note?.startsWith('正答：') ? note.slice('正答：'.length).trim() : undefined);
+      return { ...q, ...(explain ? { explain } : {}), ...shuffleChoices(q.choices, q.answerIndex) };
+    }),
+  };
 }
 
 /** 一括採点。answers[i]=選択index or null。全問回答済みで allAnswered。 */

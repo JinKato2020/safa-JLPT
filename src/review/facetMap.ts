@@ -1,7 +1,8 @@
 // 面別マスタリー統合復習 — ユニットid/大問/書き取り → 面(facet) 写像。
 // 設計: docs/superpowers/specs/2026-08-01-unified-facet-review-design.md §3。
 // 苦手度は単語×面(read/write/mean/listen/grammar)に一本化する。ここは「どのキーがどの面か」の唯一の正本。
-import { KNOWLEDGE_BANK, GRAMMAR, VOCAB, KANJI, UPPER_CHOICE_BANK, passageGrammarSetsFor } from '../data';
+import { KNOWLEDGE_BANK, GRAMMAR, VOCAB, UPPER_CHOICE_BANK, passageGrammarSetsFor } from '../data';
+import { DICTIONARY_KANJI } from '../data/dictView';
 import { JLPT_LEVELS } from '../engine/engine';
 
 // facet(面): read=読み / write=表記(語彙)・書き取りは面に非計上(練習) / mean=意味 / listen=聞き取り /
@@ -67,7 +68,7 @@ const PASSAGE_Q_IDS = new Set<string>(
 );
 // 素id(語彙/漢字/文法の生id)判定用。bare id がこれらなら「一度触れた学習項目」＝聞き取り/私の単語帳由来。
 const VOCAB_IDS = new Set<string>(VOCAB.map((v) => v.id));
-const KANJI_IDS = new Set<string>(KANJI.map((k) => k.char));
+const KANJI_IDS = new Set(DICTIONARY_KANJI.map((k) => k.char));
 const GRAMMAR_IDS = new Set<string>(GRAMMAR.map((g) => g.id));
 
 /**

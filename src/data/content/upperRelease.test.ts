@@ -8,7 +8,8 @@ import { LISTENING_SUBTYPES, READING_SUBTYPES, listeningItemsForSub, passageGram
 import { daimonUnitIds, daimonsWithUnits, questionForUnit } from '../daimon';
 import { dictionaryItemById } from '../dictView';
 import { listeningUtterances } from '../../listening/utterances';
-import { presentPassageQuestions, readingToSet, studyPassageKey } from '../../quiz/passageSet';
+import { presentListeningClip } from '../../listening/presentation';
+import { gradeSet, presentPassageSet, readingToSet } from '../../quiz/passageSet';
 import { buildExamMix } from '../../ladder/examMix';
 import { INITIAL_STATE } from '../../store/state';
 import { expectedScoreFor } from '../../store/selectors';
@@ -34,13 +35,21 @@ test('追加の文章の文法と語形成を級別に出題できる', () => {
         assert.equal(question.blankNo, index + 1, question.id);
         assert.ok(set.passages[0].body.includes('【' + question.blankNo + '】'), question.id);
         assert.equal(new Set(question.choices).size, 4, question.id);
-        assert.equal(dictionaryItemById(question.pointId ?? '')?.type, 'grammar', question.id);
+        if (question.metricExcluded) {
+          assert.equal(question.pointId, undefined, question.id);
+        } else {
+          assert.equal(dictionaryItemById(question.pointId ?? '')?.type, 'grammar', question.id);
+        }
       }
       const answers = new Map(set.questions.map((q) => [q.id, q.choices[q.answerIndex]]));
-      for (const item of presentPassageQuestions(set)) {
-        const question = item.questions[0];
+      const presented = presentPassageSet(set);
+      assert.deepEqual(presented.questions.map((q) => q.id), set.questions.map((q) => q.id));
+      for (const question of presented.questions) {
         assert.equal(question.choices[question.answerIndex], answers.get(question.id), question.id);
       }
+      const correctChoices = presented.questions.map((q) => q.answerIndex);
+      assert.equal(gradeSet([...correctChoices.slice(0, -1), null], presented.questions).allAnswered, false);
+      assert.equal(gradeSet(correctChoices, presented.questions).correctCount, 5);
     }
   }
   const formation = UPPER_CHOICE_BANK.filter((item) => item.daimon === 'word_formation' && added.has(item.id));
@@ -117,29 +126,41 @@ test('上級の四択は保存時の順番によらずシャッフルし、正�
   }
 });
 
-test('上級の読解・文章の文法は文章と表を保持し、小問ごとに出題する', () => {
+test('上級の読解は本文と図表を保持し、設問順のまま一括採点する', () => {
   const source = readingItemsForSub('N1', 'joho').find((item) => item.body.includes('|'));
   assert.ok(source);
-  const set = readingToSet(source);
-  const single = presentPassageQuestions(set);
+  const set = presentPassageSet(readingToSet(source));
   assert.ok(set.figure?.blocks?.some((b) => b.type === 'table'));
-  assert.deepEqual(single.map(studyPassageKey), source.questions.map((q) => q.id));
-  for (const item of single) {
-    assert.equal(item.questions.length, 1);
-    assert.equal(item.passages[0].body, source.body);
-  }
-  for (const set of passageGrammarSetsFor('N2')) {
-    assert.equal(presentPassageQuestions(set).length, set.questions.length);
-  }
+  assert.equal(set.id, source.id);
+  assert.equal(set.passages[0].body, source.body);
+  assert.ok(set.questions.length > 1);
+  assert.deepEqual(set.questions.map((q) => q.id), source.questions.map((q) => q.id));
+  const answers = set.questions.map((q) => q.answerIndex);
+  assert.equal(gradeSet([null, ...answers.slice(1)], set.questions).allAnswered, false);
+  assert.equal(gradeSet(answers, set.questions).correctCount, source.questions.length);
 });
 
 test('聴解の読み上げで番号と選択肢がずれない', () => {
-  const clip = listeningItemsForSub('N2', 'sokuji')[0];
+  const source = listeningItemsForSub('N2', 'sokuji')[0];
+  const clip = presentListeningClip(source, () => 0);
   const options = clip.questions[0].choices;
+  assert.deepEqual(options, source.questions[0].choices);
   const lines = listeningUtterances(clip);
   assert.deepEqual(lines.slice(-options.length).map((line) => line.text), options.map((choice, i) => `${i + 1}。 ${choice}`));
   assert.notEqual(lines[0].speaker, lines.at(-1)?.speaker);
   const grouped = listeningItemsForSub('N2', 'tougou_choukai').find((clip) => clip.choiceOrder === 'shared');
   assert.ok(grouped);
-  assert.deepEqual(listeningUtterances(grouped).slice(-grouped.questions.length).map((item) => item.text), grouped.questions.map((q) => q.q));
+  const presented = presentListeningClip(grouped, () => 0);
+  assert.equal(presented.id, grouped.id);
+  assert.equal(presented.script, grouped.script);
+  assert.equal(presented.questions.length, 2);
+  assert.deepEqual(presented.questions.map((q) => q.id), grouped.questions.map((q) => q.id));
+  assert.deepEqual(presented.questions[0].choices, presented.questions[1].choices);
+  assert.deepEqual(presented.questions.map((q) => q.choices[q.answerIndex]), grouped.questions.map((q) => q.choices[q.answerIndex]));
+  const answers = presented.questions.map((q) => q.answerIndex);
+  assert.equal(gradeSet([null, answers[1]], presented.questions).allAnswered, false);
+  assert.equal(gradeSet(answers, presented.questions).correctCount, 2);
+  const spoken = listeningUtterances(presented).map((line) => line.text);
+  assert.deepEqual(spoken.slice(-2), grouped.questions.map((q) => q.q));
+  assert.equal(spoken.length, grouped.script.split('\n').filter(Boolean).length + 2);
 });
