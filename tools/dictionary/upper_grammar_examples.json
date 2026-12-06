@@ -83,7 +83,7 @@
         "target": "にほかならない",
         "pattern": "行為の本質を指摘",
         "ja": "その値上（ねあ）げは便乗（びんじょう）にほかならない。",
-        "en": "That price rise is nothing other than opportunism."
+        "en": "That price increase is pure opportunism."
       },
       {
         "target": "からにほかならない",
@@ -327,7 +327,7 @@
         "target": "恐らく",
         "pattern": "残された証拠から過去を推定",
         "ja": "焼け跡（やけあと）から見（み）て、恐（おそ）らく漏電（ろうでん）だ。",
-        "en": "Judging by the burn marks, it was probably an electrical leak."
+        "en": "Judging by the burn marks, it was probably caused by a leakage of electrical current."
       },
       {
         "target": "恐らく",
@@ -427,7 +427,7 @@
         "target": "喜んでばかりはいられない",
         "pattern": "良い知らせの後に対策が必要",
         "ja": "売（う）れたが、喜（よろこ）んでばかりはいられない。",
-        "en": "It sold well, but we can't just sit back and celebrate."
+        "en": "The product sold, but we can't just sit back and celebrate."
       }
     ],
     "baseJa": "時間（じかん）がない。泣（な）いてばかりはいられない。",
@@ -637,7 +637,7 @@
         "target": "ようでは",
         "pattern": "基礎が不十分だと先に進めない",
         "ja": "名前（なまえ）も言（い）えないようでは、話（はなし）が進（すす）まない。",
-        "en": "We can't move the conversation along if you won't even give your name."
+        "en": "We can't get the conversation going if you can't even say your name."
       }
     ],
     "baseJa": "約束（やくそく）を忘（わす）れるようでは、任（まか）せられない。",
@@ -1311,7 +1311,7 @@
         "target": "の極み",
         "pattern": "悔いの強さを述べる",
         "ja": "最後（さいご）の一（いち）球（きゅう）を落（お）とし、痛恨（つうこん）の極（きわ）みだ。",
-        "en": "Dropping that last ball is a source of bitter regret."
+        "en": "Dropping the very last ball was utterly regrettable."
       },
       {
         "target": "の極み",
@@ -1377,7 +1377,7 @@
         "target": "ぶる",
         "pattern": "名詞・仲間に見せる態度",
         "ja": "彼（かれ）は私（わたくし）の前（まえ）で先輩（せんぱい）ぶる。",
-        "en": "He acts like my senior when I'm around."
+        "en": "When I'm around, he puts on the airs of a senior colleague."
       }
     ],
     "baseJa": "知（し）らないのに、専門（せんもん）家（か）ぶった。",
@@ -1391,7 +1391,7 @@
         "target": "ではあるまいし",
         "pattern": "非現実的な期待をたしなめる",
         "ja": "魔法（まほう）ではあるまいし、一（いち）晩（ばん）では治（なお）らない。",
-        "en": "It's hardly magic. You won't be well overnight."
+        "en": "This isn't magic; you won't get better overnight."
       },
       {
         "target": "わけではあるまいし",
@@ -1441,7 +1441,7 @@
       }
     ],
     "baseJa": "交渉（こうしょう）いかんでは、計画（けいかく）を見直（みなお）す。",
-    "baseEn": "Depending on the negotiations, we'll review the plan."
+    "baseEn": "We may reconsider the plan, depending on how the negotiations go."
   },
   "n1-g-41": {
     "baseTarget": "言わずもがな",
@@ -1771,7 +1771,7 @@
         "target": "反面",
         "pattern": "動詞辞書形・働き方の両面",
         "ja": "家（いえ）で働（はたら）ける反面（はんめん）、人（ひと）に会（あ）う機会（きかい）が減（へ）る。",
-        "en": "Working from home means fewer chances to meet people."
+        "en": "I can work from home, but the downside is that I have fewer chances to meet people."
       }
     ]
   },
@@ -1903,7 +1903,7 @@
         "target": "を皮切りに",
         "pattern": "一人の発言が続く発言を促す",
         "ja": "彼（かれ）の質問（しつもん）を皮切（かわき）りに、次々（つぎつぎ）と手（て）が挙（あ）がった。",
-        "en": "His question was the first of many as hands went up around the room."
+        "en": "His question set things in motion, and one hand after another went up."
       },
       {
         "target": "を皮切りとして",
@@ -1983,13 +1983,13 @@
     "extra": [
       {
         "ja": "失敗（しっぱい）したことで、逆（ぎゃく）に自信（じしん）がついた。",
-        "en": "Because I failed, I conversely gained confidence.",
+        "en": "Oddly enough, failing made me more confident.",
         "target": "逆に",
         "pattern": "視点の転換"
       },
       {
         "ja": "節約（せつやく）しようとして、逆（ぎゃく）に高（たか）くついた。",
-        "en": "Trying to save money ended up costing more instead.",
+        "en": "I tried to save money, but it ended up costing me more.",
         "target": "逆に",
         "pattern": "意図と反対の結果"
       }
@@ -2078,7 +2078,7 @@
   "n2-g-32": {
     "baseTarget": "かのように",
     "basePattern": "知識を持つように振る舞う",
-    "baseJa": "彼（かれ）は全（すべ）て知（し）っているかのように話（はな）した。",
+    "baseJa": "彼（かれ）は、まるで全（すべ）て知（し）っているかのように話（はな）した。",
     "baseEn": "He spoke as if he knew it all.",
     "extra": [
       {
@@ -2139,7 +2139,7 @@
     "baseTarget": "ちなみに",
     "basePattern": "営業日について補足",
     "baseJa": "集合（しゅうごう）は九（きゅう）時（じ）。ちなみに、駅前（えきまえ）だよ。",
-    "baseEn": "We meet at nine. By the way, it's in front of the station.",
+    "baseEn": "We're meeting at nine. By the way, the meeting point is in front of the station.",
     "extra": [
       {
         "ja": "駅（えき）まで五（ご）分（ふん）だよ。ちなみに、近（ちか）くにバス停（てい）もある。",
@@ -2149,7 +2149,7 @@
       },
       {
         "ja": "締め切（しめき）りは明日（あす）です。ちなみに、形式（けいしき）は自由（じゆう）です。",
-        "en": "The deadline is tomorrow. Incidentally, the format is free.",
+        "en": "The deadline is tomorrow. By the way, you can use any format.",
         "target": "ちなみに",
         "pattern": "詳細条件の提示"
       }
@@ -2163,7 +2163,7 @@
     "extra": [
       {
         "ja": "薬（くすり）を飲（の）んでも、ちっとも熱（ねつ）が下（さ）がらない。",
-        "en": "Even after taking medicine, the fever doesn't go down at all.",
+        "en": "The fever hasn't gone down at all, even after taking medicine.",
         "target": "ちっとも熱が下がらない",
         "pattern": "効果が全くない状態"
       },
@@ -2199,7 +2199,7 @@
     "baseTarget": "しただけに",
     "basePattern": "原因による感情の強調",
     "baseJa": "努力（どりょく）しただけに、負（ま）けた悔（くや）しさは大（おお）きい。",
-    "baseEn": "Precisely because I worked so hard, the frustration of losing is great.",
+    "baseEn": "After working so hard, I felt all the more frustrated about losing.",
     "extra": [
       {
         "ja": "専門（せんもん）家（か）であるだけに、説明（せつめい）がとても分（わ）かりやすい。",
@@ -2209,7 +2209,7 @@
       },
       {
         "ja": "親友（しんゆう）だっただけに、裏切（うらぎ）られたショックは強（つよ）い。",
-        "en": "Precisely because we were best friends, the shock of the betrayal is strong.",
+        "en": "The betrayal hit me all the harder because we had been best friends.",
         "target": "だっただけに",
         "pattern": "関係性による衝撃の増幅"
       }
@@ -2263,7 +2263,7 @@
     "extra": [
       {
         "ja": "嵐（あらし）が来（き）ていて、釣（つ）りどころではない。",
-        "en": "There's a storm coming, so fishing is out of the question.",
+        "en": "There's a storm, so fishing is out of the question.",
         "target": "釣りどころではない",
         "pattern": "状況的に不可能な事柄"
       },
@@ -2398,7 +2398,7 @@
   "n2-g-96": {
     "basePattern": "事情があっても連絡は可能",
     "baseJa": "急（いそ）いでいたにせよ、連絡（れんらく）はできたはずだ。",
-    "baseEn": "Even if you were in a hurry, you could have called.",
+    "baseEn": "Even if you were in a hurry, you could have let me know.",
     "baseTarget": "にせよ",
     "extra": [
       {
@@ -2429,7 +2429,7 @@
       },
       {
         "ja": "工事（こうじ）を契機（けいき）に、町（まち）に店（みせ）が増（ふ）えた。",
-        "en": "The construction work marked the start of an increase in shops.",
+        "en": "The number of shops in town started to grow after the construction work.",
         "target": "を契機に",
         "pattern": "地域の変化のきっかけ"
       }
@@ -2489,7 +2489,7 @@
       },
       {
         "ja": "お金（かね）が足（た）りず、買（か）えないところだった。",
-        "en": "I nearly couldn't buy it because I was short of money.",
+        "en": "I was short of money and almost couldn't buy it.",
         "target": "ところだった",
         "pattern": "否定形で失敗しかける"
       }
@@ -2618,7 +2618,7 @@
   "n2-g-128": {
     "basePattern": "大雨による危険",
     "baseJa": "大雨（おおあめ）で、川（かわ）があふれる恐（おそ）れがある。",
-    "baseEn": "There is a risk the river could overflow in the heavy rain.",
+    "baseEn": "Heavy rain could cause the river to overflow.",
     "baseTarget": "恐れがある",
     "extra": [
       {
@@ -2643,7 +2643,7 @@
     "extra": [
       {
         "ja": "店（みせ）が閉（し）まり、客（きゃく）は減（へ）るばかりだった。",
-        "en": "As shops shut, customer numbers kept falling.",
+        "en": "The shop closed, and customer numbers kept falling.",
         "target": "減るばかりだった",
         "pattern": "過去の減少"
       },
@@ -2689,7 +2689,7 @@
       },
       {
         "ja": "働（はたら）く一方（いっぽう）で、毎晩（まいばん）日本（にっぽん）語（ご）を学（まな）んでいる。",
-        "en": "I work and study Japanese every evening.",
+        "en": "Alongside my job, I study Japanese every evening.",
         "target": "一方で",
         "pattern": "二つの活動を並行"
       }
@@ -2809,7 +2809,7 @@
       },
       {
         "ja": "古（ふる）い制度（せいど）は変（か）わるべくして変（か）わった。",
-        "en": "The old system changed as it inevitably had to.",
+        "en": "The old system changed, as it was bound to.",
         "target": "変わるべくして変わった",
         "pattern": "社会の変化"
       }
@@ -3003,7 +3003,7 @@
     "extra": [
       {
         "ja": "このミスは注意（ちゅうい）だけでは済（す）まない。",
-        "en": "A warning alone won't settle this mistake.",
+        "en": "A warning alone isn't enough to deal with this mistake.",
         "target": "では済まない",
         "pattern": "処分を求める"
       },
@@ -3109,7 +3109,7 @@
       },
       {
         "ja": "駅（えき）まで送（おく）るがてら、切符（きっぷ）を買（か）ってくる。",
-        "en": "I'll buy my ticket while taking you to the station.",
+        "en": "I'll pick up a ticket when I take you to the station.",
         "target": "がてら",
         "pattern": "送り届けるついでに用事"
       }
@@ -3189,7 +3189,7 @@
       },
       {
         "ja": "雨（あめ）で帰（かえ）れず、かえってゆっくり話（はな）せた。",
-        "en": "The rain kept us there, which gave us more time to talk.",
+        "en": "We couldn't go home because of the rain, but it actually gave us more time to talk.",
         "target": "かえって",
         "pattern": "困った状況が利点になる"
       }
@@ -3323,7 +3323,7 @@
     "extra": [
       {
         "ja": "一人（ひとり）で、どんなに寂（さび）しかったことか。",
-        "en": "Just think how lonely she must have been all alone.",
+        "en": "How lonely it was to be all alone!",
         "target": "ことか",
         "pattern": "他人の気持ちを思う"
       },
@@ -3357,7 +3357,7 @@
   },
   "n2-g-47": {
     "baseJa": "疲（つか）れた日（ひ）は、早（はや）く休（やす）むことだ。",
-    "baseEn": "When you're tired, you should rest early.",
+    "baseEn": "On days when you're tired, you should get some rest early.",
     "baseTarget": "ことだ",
     "basePattern": "体調への助言",
     "extra": [
@@ -3449,7 +3449,7 @@
       },
       {
         "ja": "感（かん）じるままに、絵（え）を描（えが）いてください。",
-        "en": "Please draw as you feel.",
+        "en": "Let your feelings guide you as you draw.",
         "target": "ままに",
         "pattern": "感覚に任せる"
       }
@@ -3469,7 +3469,7 @@
       },
       {
         "ja": "雨（あめ）もかまわず、外（そと）で遊（あそ）んでいる。",
-        "en": "They're playing outside even in the rain.",
+        "en": "They're playing outside without letting the rain bother them.",
         "target": "もかまわず",
         "pattern": "悪天候を気にしない"
       }
@@ -3663,7 +3663,7 @@
     "extra": [
       {
         "ja": "帰国（きこく）に際（さい）して、先生（せんせい）にお礼（れい）を言（い）った。",
-        "en": "On returning home, I thanked my teacher before leaving.",
+        "en": "Before returning to my home country, I thanked my teacher.",
         "target": "に際して",
         "pattern": "帰国の区切り"
       },
@@ -3678,7 +3678,7 @@
   "n2-g-97": {
     "basePattern": "行動の有無にかかわらず連絡",
     "baseJa": "行（い）くにしろ行（い）かないにしろ、連絡（れんらく）して。",
-    "baseEn": "Let me know whether you go or not.",
+    "baseEn": "Let me know either way: whether you decide to go or not.",
     "baseTarget": "にしろ行かないにしろ",
     "extra": [
       {
@@ -3698,7 +3698,7 @@
   "n2-g-98": {
     "basePattern": "親の気持ち",
     "baseJa": "親（おや）にすれば、子（こ）どもの留学（りゅうがく）は心配（しんぱい）だ。",
-    "baseEn": "For a parent, a child studying abroad is worrying.",
+    "baseEn": "It's natural for parents to worry when their child studies abroad.",
     "baseTarget": "にすれば",
     "extra": [
       {
@@ -3918,12 +3918,12 @@
   "n2-g-140": {
     "basePattern": "冬でも寒すぎる",
     "baseJa": "冬（ふゆ）だ。それにしても今日（きょう）は寒（さむ）い。",
-    "baseEn": "It's winter. Even so, it's cold today.",
+    "baseEn": "It's winter, but even for winter, it's unusually cold today.",
     "baseTarget": "それにしても",
     "extra": [
       {
         "ja": "初（はじ）めてか。それにしても上手（じょうず）だね。",
-        "en": "It's your first time? You're very good all the same.",
+        "en": "It's your first time? You're remarkably good for a first attempt.",
         "target": "それにしても",
         "pattern": "感心する"
       },
@@ -4178,7 +4178,7 @@
   "n2-g-174": {
     "basePattern": "笑顔から安堵を推測",
     "baseJa": "笑（わら）っているところを見（み）ると、安心（あんしん）したらしい。",
-    "baseEn": "Judging by her smile, she seems to be relieved.",
+    "baseEn": "Judging by the way she's laughing, she seems to be relieved.",
     "baseTarget": "ところを見ると",
     "extra": [
       {
@@ -4258,7 +4258,7 @@
   "n2-g-184": {
     "basePattern": "長時間眠る様子から疲れを推測",
     "baseJa": "よほど疲（つか）れたのか、一（いち）日（にち）中（ちゅう）寝（ね）ていた。",
-    "baseEn": "She must have been exhausted. She slept all day.",
+    "baseEn": "Perhaps she was exhausted: she slept all day.",
     "baseTarget": "よほど",
     "extra": [
       {
@@ -4389,7 +4389,7 @@
       },
       {
         "ja": "仕事（しごと）を休（やす）むほどのことではないよ。",
-        "en": "It's nothing serious enough to take time off work.",
+        "en": "It's not serious enough to take time off work.",
         "target": "ほどのことではない",
         "pattern": "休むほど深刻ではない"
       }
@@ -4409,7 +4409,7 @@
       },
       {
         "ja": "何（なん）もしないより、失敗（しっぱい）するほうがましだ。",
-        "en": "I'd rather try and fail than do nothing.",
+        "en": "Even failing would be better than doing nothing.",
         "target": "ほうがましだ",
         "pattern": "失敗を選ぶ"
       }
@@ -4549,7 +4549,7 @@
       },
       {
         "ja": "本人（ほんにん）であるか否（いな）かを、書類（しょるい）で確（たし）かめる。",
-        "en": "We'll use documents to check whether it really is that person.",
+        "en": "We'll verify the person's identity using their documents.",
         "target": "か否か",
         "pattern": "同一人物かの確認"
       }
@@ -4563,7 +4563,7 @@
     "extra": [
       {
         "ja": "急（いそ）ぐべきかといえば、まだ早（はや）い。",
-        "en": "If you ask whether we should hurry, it's still too soon.",
+        "en": "Should we act right away? It's still too soon.",
         "target": "かといえば",
         "pattern": "かといえばで時期を問う"
       },
@@ -4903,13 +4903,13 @@
     "extra": [
       {
         "ja": "並（なら）ぶくらいなら、別（べつ）の店（みせ）に行（い）こう。",
-        "en": "Let's go somewhere else rather than waiting in line.",
+        "en": "Let's go to another shop rather than wait in line.",
         "target": "くらいなら",
         "pattern": "苦手な状況を避ける"
       },
       {
         "ja": "黙（だま）っているくらいなら、反対（はんたい）しよう。",
-        "en": "Let's object rather than staying silent.",
+        "en": "Let's speak up rather than stay silent.",
         "target": "くらいなら",
         "pattern": "妥協せず意思表示"
       }
@@ -5118,7 +5118,7 @@
   "n1-g-83": {
     "basePattern": "辞退の扱い",
     "baseJa": "連絡（れんらく）がなければ、辞退（じたい）したものとする。",
-    "baseEn": "If we don't hear from you, we'll assume you've withdrawn.",
+    "baseEn": "If you do not contact us, you will be deemed to have withdrawn.",
     "baseTarget": "ものとする",
     "extra": [
       {
@@ -5163,7 +5163,7 @@
     "extra": [
       {
         "ja": "夢（ゆめ）をかなえんがために、故郷（こきょう）を出（で）た。",
-        "en": "I left my hometown to pursue my dream.",
+        "en": "I left my hometown to make my dream come true.",
         "target": "かなえんがために",
         "pattern": "個人的な目的"
       },
@@ -5198,7 +5198,7 @@
   "n1-g-88": {
     "basePattern": "毎日より少ない頻度",
     "baseJa": "毎日（まいにち）とは言（い）わないまでも、週（しゅう）一（いち）回（かい）は歩（ある）こう。",
-    "baseEn": "We don't have to walk daily, but let's go once a week.",
+    "baseEn": "Even if we don't walk every day, let's go at least once a week.",
     "baseTarget": "ないまでも",
     "extra": [
       {
@@ -5258,7 +5258,7 @@
   "n1-g-91": {
     "basePattern": "雪の可能性",
     "baseJa": "雪（ゆき）が降（ふ）らないとも限（かぎ）らない。",
-    "baseEn": "It's possible that it might snow.",
+    "baseEn": "It might snow.",
     "baseTarget": "ないとも限らない",
     "extra": [
       {
@@ -5377,8 +5377,8 @@
   },
   "n1-g-100": {
     "basePattern": "帰宅してすぐ移動",
-    "baseJa": "父（ちち）は帰（かえ）るなり、自分（じぶん）の部屋（へや）へ行（い）った。",
-    "baseEn": "Father went to his room as soon as he got home.",
+    "baseJa": "父（ちち）は帰（かえ）るなり、泣き出（なきだ）した。",
+    "baseEn": "Father burst into tears as soon as he got home.",
     "baseTarget": "帰るなり",
     "extra": [
       {
@@ -5398,7 +5398,7 @@
   "n1-g-101": {
     "basePattern": "経験に見合う工夫",
     "baseJa": "新人（しんじん）なりに考（かんが）えて、計画（けいかく）を立（た）てた。",
-    "baseEn": "As a newcomer, I gave it thought and made a plan in my own way.",
+    "baseEn": "As a newcomer, I thought it over and came up with my own plan.",
     "baseTarget": "新人なりに",
     "extra": [
       {
@@ -5523,7 +5523,7 @@
     "extra": [
       {
         "ja": "傷（きず）が悪化（あっか）して、手術（しゅじゅつ）するに至（いた）った。",
-        "en": "The wound worsened until surgery became necessary.",
+        "en": "The wound got worse, and I ended up having surgery.",
         "target": "手術するに至った",
         "pattern": "動詞で段階の到達"
       },
@@ -5569,7 +5569,7 @@
       },
       {
         "ja": "古（ふる）い橋（はし）に至（いた）っては、通行（つうこう）止（と）めだ。",
-        "en": "The old bridge, for its part, has had to close to traffic.",
+        "en": "The old bridge is an even more extreme case: it's closed to traffic.",
         "target": "に至っては",
         "pattern": "最も影響を受けた場所"
       }
@@ -5663,7 +5663,7 @@
     "extra": [
       {
         "ja": "名前（なまえ）にまつわる思い出（おもいで）を聞（き）いた。",
-        "en": "I heard a memory associated with the name.",
+        "en": "Someone shared a memory associated with the name.",
         "target": "にまつわる",
         "pattern": "名前に関する思い出"
       },
@@ -5809,7 +5809,7 @@
       },
       {
         "ja": "過去（かこ）の記録（きろく）に照（て）らして、誤（あやま）りだと分（わ）かる。",
-        "en": "Compared with past records, it's clearly an error.",
+        "en": "Checking it against past records shows that it's an error.",
         "target": "に照らして",
         "pattern": "過去のデータで判断"
       }
@@ -5878,7 +5878,7 @@
   "n1-g-135": {
     "basePattern": "今年がさらに暑い",
     "baseJa": "今年（ことし）の夏（なつ）は例年（れいねん）にも増（ま）して暑（あつ）い。",
-    "baseEn": "This summer is hotter than usual.",
+    "baseEn": "This summer is even hotter than usual.",
     "baseTarget": "にも増して",
     "extra": [
       {
@@ -5903,7 +5903,7 @@
     "extra": [
       {
         "ja": "初（はじ）めての失敗（しっぱい）を恥（は）じるには当（あ）たらない。",
-        "en": "There's no reason to be ashamed of failing the first time.",
+        "en": "There's no reason to be ashamed of failing on your first attempt.",
         "target": "には当たらない",
         "pattern": "自責の必要なし"
       },
@@ -5958,7 +5958,7 @@
   "n1-g-142": {
     "basePattern": "寒さを誇張",
     "baseJa": "寒（さむ）いのなんのって、手（て）が動（うご）かない。",
-    "baseEn": "It was so cold I couldn't move my hands.",
+    "baseEn": "It's so cold I can't move my hands.",
     "baseTarget": "のなんのって",
     "extra": [
       {
@@ -5969,7 +5969,7 @@
       },
       {
         "ja": "あの店（みせ）は混（こ）むのなんのって、列（れつ）ができる。",
-        "en": "That place gets so crowded people line up outside.",
+        "en": "That place gets so crowded that people have to line up.",
         "target": "のなんのって",
         "pattern": "動詞を使い混雑を強調"
       }
@@ -6203,7 +6203,7 @@
     "extra": [
       {
         "ja": "移転（いてん）先（さき）はこの町（まち）をおいてほかにない。",
-        "en": "No other town is as suitable for the move as this one.",
+        "en": "This is the only town that would be suitable for the move.",
         "target": "をおいてほかにない",
         "pattern": "選べる場所は一つ"
       },
@@ -6303,7 +6303,7 @@
     "extra": [
       {
         "ja": "初（はつ）舞台（ぶたい）で、心細（こころぼそ）い思（おも）いをした。",
-        "en": "I felt all alone on my first stage appearance.",
+        "en": "I felt nervous and alone the first time I went on stage.",
         "target": "心細い思いをした",
         "pattern": "初めての場での心細さ"
       },
@@ -6423,7 +6423,7 @@
     "extra": [
       {
         "ja": "この金額（きんがく）では、続（つづ）ける術（じゅつ）がない。",
-        "en": "With this much money, there's no way to keep going.",
+        "en": "There is no way to keep going on this budget.",
         "target": "術がない",
         "pattern": "資金的な手段がない"
       },
@@ -6629,7 +6629,7 @@
       },
       {
         "ja": "親（おや）たる者（もの）には、子（こ）を守（まも）る責任（せきにん）がある。",
-        "en": "Anyone who is a parent has a duty to protect their child.",
+        "en": "Parents have a duty to protect their children.",
         "target": "たる者",
         "pattern": "親の役割"
       }
@@ -6657,8 +6657,8 @@
   },
   "n1-g-187": {
     "basePattern": "犬を飼って習慣が変わる",
-    "baseJa": "犬（いぬ）を飼（か）ってからというもの、早起（はやお）きだ。",
-    "baseEn": "Ever since I got a dog, I've been getting up early.",
+    "baseJa": "犬（いぬ）を飼（か）ってからというもの、毎朝（まいあさ）早（はや）く起（お）きるようになった。",
+    "baseEn": "Ever since I got a dog, I've been getting up early every morning.",
     "baseTarget": "てからというもの",
     "extra": [
       {
@@ -6998,7 +6998,7 @@
   "n1-g-209": {
     "basePattern": "全面が泥で汚れる",
     "baseJa": "顔（かお）といわず手（て）といわず、泥（どろ）だらけだ。",
-    "baseEn": "They're covered in mud, from their face to their hands.",
+    "baseEn": "They're covered in mud all over, face, hands and everything.",
     "baseTarget": "といわず手といわず",
     "extra": [
       {
@@ -7169,7 +7169,7 @@
       },
       {
         "ja": "待（ま）つともなく待（ま）つうちに、夜（よる）になった。",
-        "en": "As I waited without really expecting anything, night fell.",
+        "en": "Night fell as I went on waiting without quite meaning to.",
         "target": "待つともなく待つ",
         "pattern": "はっきりした意図なく待つ"
       }
@@ -7298,7 +7298,7 @@
   "n1-g-227": {
     "basePattern": "車の新旧に大差",
     "baseJa": "昔（むかし）の車（くるま）とは比（くら）べものにならない。",
-    "baseEn": "It's beyond comparison with the cars of the past.",
+    "baseEn": "It's in a completely different league from the cars of the past.",
     "baseTarget": "とは比べものにならない",
     "extra": [
       {
@@ -7309,7 +7309,7 @@
       },
       {
         "ja": "今（いま）の速（はや）さは去年（きょねん）とは比（くら）べものにならない。",
-        "en": "The speed now is beyond comparison with last year's.",
+        "en": "The speed now is on an entirely different level from last year's.",
         "target": "とは比べものにならない",
         "pattern": "改善の幅を強調"
       }
@@ -7358,7 +7358,7 @@
   "n1-g-231": {
     "basePattern": "理解したと繰り返す",
     "baseJa": "もう、分（わ）かったってば。",
-    "baseEn": "I said I get it already!",
+    "baseEn": "I said I get it!",
     "baseTarget": "ってば",
     "extra": [
       {
@@ -7478,7 +7478,7 @@
   "n1-g-238": {
     "basePattern": "悪いことが重なる",
     "baseJa": "雨（あめ）は降（ふ）るわ財布（さいふ）はなくすわで、散々（さんざん）だ。",
-    "baseEn": "It rained, I lost my wallet, and it was all a mess.",
+    "baseEn": "Between the rain and losing my wallet, it was a miserable day.",
     "baseTarget": "わ財布はなくすわで",
     "extra": [
       {
@@ -7618,7 +7618,7 @@
   "n1-g-250": {
     "basePattern": "言葉がなくても伝わる",
     "baseJa": "言（い）わずとも、気持（きも）ちは伝（つた）わった。",
-    "baseEn": "Even without words, I understood how they felt.",
+    "baseEn": "The feeling came across without a word being said.",
     "baseTarget": "言わずとも",
     "extra": [
       {
@@ -8189,7 +8189,7 @@
       },
       {
         "ja": "値段（ねだん）次第（しだい）では、二（ふた）つ買（か）う。",
-        "en": "Depending on the price, I'll buy two.",
+        "en": "If the price is right, I'll buy two.",
         "target": "次第では",
         "pattern": "条件付きで購入"
       }
@@ -8657,7 +8657,7 @@
       },
       {
         "ja": "何（なん）度（ど）も呼（よ）ばれてはかなわない。",
-        "en": "I can't stand being called over again and again.",
+        "en": "It'd be a real nuisance if they kept calling me over.",
         "target": "てはかなわない",
         "pattern": "繰り返される行動に困る"
       }
@@ -8669,7 +8669,7 @@
     "extra": [
       {
         "ja": "次（つぎ）は必（かなら）ず、私（わたくし）が勝（か）ってみせる。",
-        "en": "Next time, I'll show you I can win.",
+        "en": "Next time I'll be the one to win, just you watch.",
         "target": "勝ってみせる",
         "pattern": "競争で勝つ決意"
       },
@@ -8747,7 +8747,7 @@
       },
       {
         "ja": "声（こえ）が出（で）ず、呼（よ）ぼうにも呼（よ）べなかった。",
-        "en": "I'd lost my voice and couldn't call out even though I tried.",
+        "en": "I'd lost my voice, so I couldn't call out even though I wanted to.",
         "target": "呼ぼうにも呼べなかった",
         "pattern": "身体上の制約"
       }

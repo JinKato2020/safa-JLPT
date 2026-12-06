@@ -292,6 +292,7 @@
   "listening2.start_btn": "เริ่มฟัง",
   "listening2.prompt_vocab": "ฟังเสียงแล้วเลือกคำศัพท์",
   "listening2.prompt_kanji": "ฟังเสียงแล้วเลือกคันจิ",
+  "listening2.prompt_kanji_word": "ฟังคำแล้วเลือกคันจิที่อยู่ในคำนั้น",
   "listening2.again": "🔊 อีกครั้ง",
   "listening2.correct": "ถูกต้อง",
   "listening2.wrong": "ไม่ถูกต้อง",

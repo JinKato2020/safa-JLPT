@@ -1,7 +1,9 @@
 import assert from 'node:assert/strict';
 import { test } from 'node:test';
 import { newItemState } from '../engine/engine';
+import { meaningIn } from '../data';
 import { buildPracticeMix, practiceCandidates, practicePriority } from './practiceMix';
+import { grammarMeaningProblem, vocabMeaningProblem, vocabWritingProblem } from './wordTabProblems';
 
 const NOW = 1_800_000_000_000;
 function random() {
@@ -16,7 +18,7 @@ test('each JLPT level has eleven formats, with the same kanji practiced from thr
     assert.equal(mix.length, 11);
     const choices = mix.filter(q => q.kind === 'practiceChoice');
     assert.deepEqual(choices.map(q => q.instruction), [
-      'krecog.prompt_mean', 'krecog.prompt_read', 'listening2.prompt_kanji',
+      'krecog.prompt_mean', 'krecog.prompt_read', choices[2].audio?.audioWord ? 'listening2.prompt_kanji_word' : 'listening2.prompt_kanji',
       'listening2.prompt_vocab', 'kform.prompt',
     ]);
     assert.equal(choices[0].ref.id, choices[1].ref.id);
@@ -38,4 +40,25 @@ test('a due facet on another kanji takes priority over the paired kanji', () => 
   assert.ok(scheduled.some(q => q.itemId === char + '#krecog_read'));
   assert.ok(practicePriority({}, '水#krecog_read', NOW, due) < practicePriority({}, '水#krecog_read', NOW));
   assert.ok(practicePriority({ 水: { read: { ...due, dueAt: NOW + 1000 } } }, '水#krecog_read', NOW) > 1);
+});
+
+test('practice uses the selected language for meaning questions and keeps Japanese spelling answers', () => {
+  for (const lang of ['en', 'ne', 'bn', 'id', 'ko', 'my', 'th', 'vi', 'zh', 'zh2', 'hi']) {
+    const vocab = vocabMeaningProblem('n5-v-2', 1, 3, lang);
+    const grammar = grammarMeaningProblem('n5-g-1', 1, 3, lang);
+    const writing = vocabWritingProblem('n5-v-2', 1, 3, lang);
+    assert.ok(vocab && grammar && writing, lang);
+    for (const problem of [vocab, grammar, writing]) {
+      assert.equal(new Set(problem.choices).size, 4, lang);
+    }
+    assert.equal(vocab.choices[vocab.answerIndex], meaningIn('n5-v-2', lang) ?? 'to meet, to see', lang);
+    if (lang !== 'en') {
+      assert.equal(grammar.choices[grammar.answerIndex], meaningIn('n5-g-1', lang), lang);
+      assert.equal(writing.prompt, meaningIn('n5-v-2', lang), lang);
+    }
+    assert.equal(writing.choices[writing.answerIndex], '会う', lang);
+  }
+  const chinese = vocabWritingProblem('n5-v-54', 1, 3, 'zh');
+  assert.ok(chinese);
+  assert.ok(!chinese.prompt.includes(chinese.choices[chinese.answerIndex]));
 });

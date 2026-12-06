@@ -51,10 +51,10 @@ test('buildKanjiFormQuiz: 作れる字だけ・上限count', () => {
 test('上級の似た漢字は10問開始でき、同じ組み合わせより別の組み合わせを優先する', () => {
   const ranks = new Map<string, number>(JLPT_LEVELS.map((level, index) => [level, index]));
   const levels = new Map(DICTIONARY_KANJI.map((item) => [item.char, item.level]));
-  for (const [level, expected] of [['N2', 14], ['N1', 22]] as const) {
+  for (const level of ['N2', 'N1'] as const) {
     const pool = DICTIONARY_KANJI.filter((item) => item.level === level)
       .map((item) => kanjiPracticeForm(item, 'en')).filter((item) => item !== null);
-    assert.equal(pool.length, expected);
+    assert.ok(pool.length >= 10, level);
     const rank = ranks.get(level)!;
     const questions = buildKanjiFormQuiz(pool, 10, mkRng(7));
     assert.equal(questions.length, 10);

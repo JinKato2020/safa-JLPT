@@ -10,6 +10,7 @@ import { facetsForUnit, type FacetTarget, type Facet } from '../review/facetMap.
 import type { MasterySlice } from '../review/facetMastery.ts';
 import { KANJI, VOCAB } from '../data';
 import { kanjiListFor } from '../kakitori/list.ts';
+import { kanjiPracticeEligible } from '../kanji/kanjiPractice.ts';
 import type { AppState } from './state';
 
 const NOW = 1_700_000_000_000;
@@ -38,7 +39,7 @@ test('上位級の読みと聞き取りの結果を、現在の級の漢字カ�
     const practice = drill({}, [...facetsForUnit(listen), ...facetsForUnit(read + '#krecog_read')], 8);
     const state = { ...mkState(practice), settings: { ...mkState(practice).settings, level } };
     const bar = coverageBars(state, NOW).find((entry) => entry.key === 'kanji');
-    assert.equal(bar?.total, kanjiListFor(level).length);
+    assert.equal(bar?.total, kanjiListFor(level).filter(char => kanjiPracticeEligible(char, level)).length);
     assert.equal(bar?.learned, 2);
   }
 });

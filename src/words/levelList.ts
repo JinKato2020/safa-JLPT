@@ -8,10 +8,20 @@ import upper from '../data/dict/upperDictionary.json';
 
 export type Kubun = 'kanji' | 'vocab' | 'grammar';
 
+const vocabKey = ({ word, reading, meaning }: VocabItem) => [word.replace(/[～〜~]/g, ''), normalizeKanaLookup(reading),
+  meaning.normalize('NFKC').toLowerCase().replace(/\s+/g, ' ').trim()].join('|');
+const practiceVocabulary = [...VOCAB, ...upper.vocab as VocabItem[], ...PRACTICE_ADDITIONS.vocab];
+const practiceLevels = ['N5', 'N4', 'N3', 'N2', 'N1'];
+const firstVocabLevel = new Map<string, string>();
+for (const level of practiceLevels) for (const item of practiceVocabulary) {
+  if (item.level === level && !firstVocabLevel.has(vocabKey(item))) firstVocabLevel.set(vocabKey(item), level);
+}
+
 /** 語彙リストと練習問題で共用する級別の正本。 */
 export function vocabListFor(level: string): VocabItem[] {
-  const source = level === 'N1' || level === 'N2' ? upper.vocab as VocabItem[] : VOCAB;
-  const list = [...source, ...PRACTICE_ADDITIONS.vocab].filter((item) => item.level === level);
+  // 出題・保存済みの参照IDは辞書に残し、上級の練習では既習語を重ねて出さない。
+  const list = practiceVocabulary.filter((item) => item.level === level && item.id !== 'n2-v-407'
+    && (!(level === 'N1' || level === 'N2') || firstVocabLevel.get(vocabKey(item)) === level));
   const marker = /[～~]/;
   const plain = new Set(list.filter(({ word }) => !marker.test(word)).map(({ word }) => word));
   return list.filter(({ word }) => !marker.test(word) || !plain.has(word.replace(/[～~]/g, '')));

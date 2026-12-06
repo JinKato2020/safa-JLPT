@@ -305,6 +305,7 @@
   "listening2.start_btn": "सुनाइ सुरु गर्नुहोस्",
   "listening2.prompt_vocab": "सुनेर शब्द छान्नुहोस्",
   "listening2.prompt_kanji": "आवाज सुनेर कान्जी छानौं",
+  "listening2.prompt_kanji_word": "शब्द सुन्नुहोस् र त्यसमा प्रयोग भएको कान्जी छान्नुहोस्।",
   "listening2.again": "🔊 फेरि",
   "listening2.correct": "सही",
   "listening2.wrong": "गलत",

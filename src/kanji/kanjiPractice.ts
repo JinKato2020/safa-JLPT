@@ -1,7 +1,8 @@
-import { cardFaceReadings, formatKanjiReading, type KanjiCardLine } from '../data';
-import { dictionaryKanjiByChar, dictionaryKanjiCard } from '../data/dictView';
+import { cardFaceReadings, formatKanjiReading, KANJI_RAW_READINGS, type KanjiCardLine } from '../data';
+import { dictionaryKanjiByChar, dictionaryKanjiCard, KANJI_QUIZ_OTHER_READINGS } from '../data/dictView';
 import flags from '../data/words/kanjiFacets.json';
 import reps from '../data/words/kanjiDrillReps.json';
+import joyo from '../data/dict/joyoReadings.json';
 
 type PracticeReading = KanjiCardLine & { display: string };
 type Representative = { bound: boolean; word: string; reading: string };
@@ -16,6 +17,20 @@ export function hiraganaReading(text: string): string {
   return text.replace(/[ァ-ヶ]/g, (kana) => String.fromCharCode(kana.charCodeAt(0) - 0x60));
 }
 
+// 文化庁「常用漢字表の音訓索引」。参考辞書の表外読みは誤答判定用に別途使う。
+const joyoReadings: Record<string, string[]> = joyo;
+const upperPractice = (level: string) => level === 'N1' || level === 'N2';
+export function kanjiPracticeEligible(char: string, level: string): boolean {
+  return !upperPractice(level) || Boolean(joyoReadings[char]);
+}
+
+export function knownKanjiReadings(char: string): string[] {
+  const raw = KANJI_RAW_READINGS[char] ?? dictionaryKanjiByChar(char);
+  const readings = [...(joyoReadings[char] ?? []), ...(KANJI_QUIZ_OTHER_READINGS[char] ?? []),
+    ...[raw?.on, raw?.kun].flatMap((part) => part?.split(/[、,]/) ?? [])];
+  return [...new Set(readings.map((value) => hiraganaReading(value.trim()).replace(/[.\-]/g, '')).filter(Boolean))];
+}
+
 /** 練習にはその級で学ぶ、辞書カードと同じ読み・例語を使う。 */
 export function kanjiPracticeReadings(char: string, level: string): PracticeReading[] {
   const legacy = cardFaceReadings(char, level);
@@ -24,7 +39,9 @@ export function kanjiPracticeReadings(char: string, level: string): PracticeRead
   const item = dictionaryKanjiByChar(char);
   if (!item?.level) return [];
   const kun = (item.kun ?? '').split(/[、,]/).map((raw) => hiraganaReading(raw.trim().replace(/-/g, '')));
-  return (dictionaryKanjiCard(char)?.readings ?? []).map((row) => {
+  const common = new Set((joyoReadings[char] ?? []).map(hiraganaReading));
+  return (dictionaryKanjiCard(char)?.readings ?? [])
+    .filter((row) => row.reading !== 'めくら' && (!upperPractice(level) || common.has(row.reading))).map((row) => {
     let display = formatKanjiReading(char, row.reading, row.type);
     if (row.type === 'kun') {
       const marked = kun.find((raw) => raw.includes('.') && raw.replace(/\./g, '') === row.reading);

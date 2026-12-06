@@ -13,6 +13,7 @@ export type LQQuestion = {
   answerId: string;
   audioVocabId: string | null; // mp3再生用(あればplayVocab、無ければTTS)
   audioReading: string;        // TTS用の読み
+  audioWord?: string;          // 熟語を聞かせる漢字問題の答え合わせに使う。
   audioChar?: string;          // 漢字ドリル専用: kanji mp3再生用(audioVocabId無い時のフォールバック元)
   choices: string[];
   answerIndex: number;
@@ -55,6 +56,8 @@ export function nearDistractors(correct: LQItem, pool: LQItem[], count: number, 
   const ck = kanjiSet(correct.word);
   const cr = readingKey(correct.reading);
   const correctWord = spellingKey(correct.word);
+  const kanaScript = (word: string) => /^[ァ-ヶー]+$/.test(word) ? 'kata' : /^[ぁ-ゖー]+$/.test(word) ? 'hira' : 'mixed';
+  const script = kanaScript(correctWord);
   if (!cr) return [];
   // 同じ表記に登録された別の読みも調べ、正解の音で読める選択肢を全て除く。
   const conflicting = new Set(pool.filter((p) => readingKey(p.reading) === cr || p.readingsForWord?.has(cr))
@@ -62,7 +65,9 @@ export function nearDistractors(correct: LQItem, pool: LQItem[], count: number, 
   const scored = pool
     .map((p) => ({ p, word: spellingKey(p.word), reading: readingKey(p.reading) }))
     .filter(({ p, word, reading }) => p.id !== correct.id && word !== correctWord
-      && reading && !conflicting.has(word) && p.meaning !== correct.meaning)
+      && reading && !conflicting.has(word) && p.meaning !== correct.meaning
+      && (script === 'mixed' || kanaScript(word) === script)
+      && (correctWord.length < 2 || !/^\p{Unified_Ideograph}$/u.test(word)) && !/[～〜~]/.test(word))
     .map((candidate) => {
       const { p, reading: pr } = candidate;
       let s = 0; for (const k of kanjiSet(p.word)) if (ck.has(k)) s += 3;
@@ -116,7 +121,7 @@ export function buildVocabQuiz(items: LQItem[], pool: LQItem[], rng: () => numbe
 /** 同じ級の字から、読み上げる語や既知の同音語に含まれる字を除いて選ぶ。 */
 export function nearKanjiDistractors(correct: KanjiRep, pool: KanjiRep[], count: number, rng: () => number): KanjiRep[] {
   const candidates = pool.filter((item) => item.level === correct.level && item.char !== correct.char
-    && item.reading !== correct.reading && !correct.word.includes(item.char)
+    && readingKey(item.reading) !== readingKey(correct.reading) && !correct.word.includes(item.char)
     && !correct.sameSoundChars?.has(item.char));
   return shuffle(candidates, rng).slice(0, count);
 }
@@ -138,6 +143,7 @@ export function buildKanjiQuiz(
       answerId: it.char,
       audioVocabId,
       audioReading: it.reading,
+      audioWord: !it.bound && it.word && it.word !== it.char ? it.word : undefined,
       audioChar: it.char,
       choices: options.map((o) => o.char),
       answerIndex: options.findIndex((o) => o.id === it.id),

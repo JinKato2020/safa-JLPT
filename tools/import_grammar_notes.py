@@ -11,6 +11,27 @@ from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
 LANGS = ['ja', 'en', 'ne', 'bn', 'id', 'ko', 'my', 'th', 'vi', 'zh', 'zh2', 'hi']
+UPPER_EXERCISE_TITLE = {
+    'ja': '例文1の空所に入る形は？',
+    'en': 'Complete the sentence, then check example 1.',
+    'ne': 'खाली ठाउँ भर्नुहोस्, त्यसपछि उदाहरण १ हेर्नुहोस्।',
+    'bn': 'শূন্যস্থান পূরণ করে ১ নম্বর উদাহরণটি দেখুন।',
+    'id': 'Isi bagian yang kosong, lalu periksa contoh 1.',
+    'ko': '빈칸을 채운 뒤 예문 1을 확인하세요.',
+    'my': 'ကွက်လပ်ကို ဖြည့်ပြီး ဥပမာ ၁ ကို ကြည့်ပါ။',
+    'th': 'เติมคำในช่องว่าง แล้วดูตัวอย่างที่ 1',
+    'vi': 'Điền vào chỗ trống rồi xem ví dụ 1.',
+    'zh': '先填空，再查看例句1。',
+    'zh2': '先填空，再查看例句 1。',
+    'hi': 'खाली जगह भरें, फिर उदाहरण 1 देखें।',
+}
+
+
+def optional_items(path):
+    if not path.is_file():
+        return {}
+    content = json.loads(path.read_text(encoding='utf-8'))
+    return content.get('items', content)
 
 
 def pick(d, lang):
@@ -97,6 +118,15 @@ def upper_notes():
     dictionary = json.loads((ROOT / 'src/data/dict/upperDictionary.json').read_text(encoding='utf-8'))
     lessons = json.loads((ROOT / 'tools/dictionary/upper_grammar_lessons.json').read_text(encoding='utf-8'))
     grammar = dictionary['grammar']
+    lexicon = ROOT / 'content' / 'lexicon'
+    translations = {
+        level: (
+            optional_items(lexicon / f'meaning_{level}.json'),
+            optional_items(lexicon / f'example_{level}.json'),
+            optional_items(ROOT / 'tools' / 'dictionary' / f'upper_grammar_usage_{level}.json'),
+        )
+        for level in ('N1', 'N2')
+    }
     app_ids = {g['id'] for g in grammar}
     if app_ids != lessons.keys() or len(grammar) != len(app_ids):
         raise ValueError(f'上位級の文法IDを確認してください: {app_ids ^ lessons.keys()}')
@@ -122,18 +152,34 @@ def upper_notes():
         cloze = first.replace(target, '（　）', 1)
         if not re.search(r'[一-龯ぁ-んァ-ヶ]', cloze):
             raise ValueError(f'{gid}: 空所の手がかりを確認してください')
-        for lang in ('ja', 'en'):
+        meanings, localized_examples, usages = translations[g['level']]
+        for lang in LANGS:
             ja = lang == 'ja'
+            if lang in ('ja', 'en'):
+                summary = lesson['summary'] if ja else g['meaning']
+                usage = lesson['usage'] if ja else lesson['usageEn']
+                translated = ['' if ja else ex['en'] for ex in examples]
+            else:
+                summary = meanings.get(gid, {}).get(lang)
+                usage = usages.get(gid, {}).get(lang)
+                translated = [
+                    (detail.get('baseTr', {}) if index == 0 else ex.get('tr', {})).get(lang)
+                    or localized_examples.get(gid if index == 0 else f'{gid}:{index}', {}).get(lang)
+                    for index, ex in enumerate(examples)
+                ]
+                if not (summary and usage and all(translated)):
+                    continue
+                if any(re.search(r'</?[a-z][^<>]*>', value, re.I) for value in (summary, usage, *translated)):
+                    raise ValueError(f'{gid}/{lang}: 文法教材の訳にHTMLタグが残っています')
             notes[lang, gid] = {
                 'id': gid,
                 'title': re.sub(r'(?<=[一-龯々])（[ぁ-ゖァ-ヶー]+）', '', g['point']),
-                'summary': lesson['summary'] if ja else g['meaning'],
+                'summary': summary,
                 'patterns': [{'form': lesson['form']}],
-                'body': [{'h': '例文1の空所に入る形は？' if ja else 'Complete the sentence, then check example 1.',
-                          'p': cloze}],
-                'examples': [{'ja': ex['ja'], 'target': ex['target'], **({} if ja else {'tr': ex['en']})}
-                             for ex in examples],
-                'pitfalls': [lesson['usage'] if ja else lesson['usageEn']],
+                'body': [{'h': UPPER_EXERCISE_TITLE[lang], 'p': cloze}],
+                'examples': [{'ja': ex['ja'], 'target': ex['target'], **({'tr': tr} if tr else {})}
+                             for ex, tr in zip(examples, translated, strict=True)],
+                'pitfalls': [usage],
             }
     return notes
 

@@ -8,7 +8,7 @@ import { mojiDaimons, BUNPOU_DAIMON, daimonUnitIds, bankLevelOf, METRIC_EXCLUDED
 import { hasKanji } from '../quiz/quiz';
 import { facetsForUnit, type Facet } from '../review/facetMap';
 import { facetEffectiveP } from '../review/facetMastery';
-import { kanjiMeaningAllowed } from '../kanji/kanjiPractice';
+import { kanjiMeaningAllowed, kanjiPracticeEligible } from '../kanji/kanjiPractice';
 import { kanjiFormDistractors } from '../kanji/kanjiPracticeForm';
 import { itemP as ladderItemP, expectedScore as ladderExpectedScore, type DaimonExpectation, type ScoreEstimate } from '../ladder/passRate';
 import { type Level as LadderLevel } from '../ladder/facets';
@@ -478,7 +478,7 @@ export function coverageBars(state: AppState, now: number): { key: 'kanji' | 'vo
   // 漢字カバー率(字1字・in-scope)
   let kLearned = 0, kTotal = 0;
   for (const k of jft ? KANJI : DICTIONARY_KANJI) {
-    if (k.type !== 'kanji' || !inScope(k.level)) continue;
+    if (k.type !== 'kanji' || !inScope(k.level) || !kanjiPracticeEligible(k.char, k.level)) continue;
     kTotal++; if (kanjiLearned(k.char, k.meaning)) kLearned++;
   }
 

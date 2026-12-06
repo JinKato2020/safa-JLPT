@@ -6987,19 +6987,19 @@
     "certainty": "clear"
    }
   ],
-  "N4-V-Y-0476": [
+  "N4-V-Y-0572": [
    {
-    "repl": "声（こえ）",
+    "repl": "電車（でんしゃ）",
     "type": "近接",
     "certainty": "clear"
    },
    {
-    "repl": "におい",
+    "repl": "かばん",
     "type": "選択",
     "certainty": "clear"
    },
    {
-    "repl": "景色（けしき）",
+    "repl": "信号（しんごう）",
     "type": "選択",
     "certainty": "clear"
    }
@@ -14131,18 +14131,21 @@
     "type": "別義"
    }
   ],
-  "N3-V-Y-0495": [
+  "N3-V-Y-1501": [
    {
-    "repl": "量",
-    "type": "近接"
+    "repl": "かばん",
+    "type": "選択",
+    "certainty": "clear"
    },
    {
-    "repl": "番号",
-    "type": "別義"
+    "repl": "前者（ぜんしゃ）",
+    "type": "近接",
+    "certainty": "clear"
    },
    {
-    "repl": "数字",
-    "type": "近接"
+    "repl": "両方（りょうほう）",
+    "type": "近接",
+    "certainty": "clear"
    }
   ],
   "N3-V-Y-0496": [

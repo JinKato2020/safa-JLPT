@@ -20,7 +20,7 @@ import { walletPoints } from '../store/wallet';
 import { resolveStudiedWords } from '../data/studiedWords';
 import { KANJI, KANJI_RAW_READINGS, meaningIn } from '../data';
 import { DICTIONARY_KANJI, KANJI_QUIZ_OTHER_READINGS } from '../data/dictView';
-import { hiraganaReading, kanjiMeaningAllowed, kanjiPracticeReadings } from '../kanji/kanjiPractice';
+import { hiraganaReading, kanjiMeaningAllowed, kanjiPracticeEligible, kanjiPracticeReadings } from '../kanji/kanjiPractice';
 import { useStudyAudio } from '../data/useStudyAudio';
 import { vocabIdForWord } from '../words/vocabIndex';
 import { buildKanjiRecognitionQuiz, type KRItem } from '../kanji/kanjiRecognition';
@@ -56,7 +56,7 @@ export default function KanjiRecognitionScreen() {
     const pool: KRItem[] = [];
     const charById = new Map<string, string>(); // kanji.json id ← char(私の単語帳保存用)
     for (const k of jft ? KANJI : DICTIONARY_KANJI) {
-      if (k.type !== 'kanji' || !inScope(k.level)) continue;
+      if (k.type !== 'kanji' || !inScope(k.level) || !kanjiPracticeEligible(k.char, k.level)) continue;
       const meaning = (l1 && l1 !== 'en' ? meaningIn(k.char, l1) : undefined) ?? k.meaning ?? '';
       const readings = kanjiPracticeReadings(k.char, level);
       const raw = KANJI_RAW_READINGS[k.char] ?? k;

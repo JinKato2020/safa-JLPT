@@ -10,7 +10,7 @@ import { spacing, radius, type as ty, type ThemeColors } from '../theme';
 import { useStudyColors, studyPaper, StudySceneBanner } from '../components/StudyPresentation';
 import { useAppState, useAppActions } from '../store/store';
 import { isInMyList } from '../store/state';
-import { meaningIn, readingAboveUserLevel } from '../data';
+import { kanjiGlossIn, meaningIn, readingAboveUserLevel } from '../data';
 import type { KanjiCard } from '../data';
 import { dictionaryKanjiByChar, dictionaryKanjiCard } from '../data/dictView';
 import { useT, meaningL1 } from '../i18n';
@@ -83,17 +83,20 @@ export default function KanjiDetailScreen() {
         <Text style={s.readGloss} numberOfLines={2}>{r.gloss}</Text>
       </View>
       <View style={s.readExamples}>
-        {r.examples.map((e, j) => (
-          <View key={j} style={s.readPair}>
-            <Pressable style={s.exPlay} hitSlop={8} onPress={() => playExample(e.word, e.reading)}>
-              <Ionicons name="play" size={16} color={c.mute} />
-            </Pressable>
-            <View style={s.rubyWord}>
-              <RubyText text={e.furiWord} style={s.readWord} rubyStyle={s.readRuby} />
+        {r.examples.map((e, j) => {
+          const gloss = kanjiGlossIn(e.word, l1, e.reading) ?? e.gloss;
+          return (
+            <View key={j} style={s.readPair}>
+              <Pressable style={s.exPlay} hitSlop={8} onPress={() => playExample(e.word, e.reading)}>
+                <Ionicons name="play" size={16} color={c.mute} />
+              </Pressable>
+              <View style={s.rubyWord}>
+                <RubyText text={e.furiWord} style={s.readWord} rubyStyle={s.readRuby} />
+              </View>
+              {!!gloss && <Text style={s.exGloss} numberOfLines={1}>{gloss}</Text>}
             </View>
-            {!!e.gloss && <Text style={s.exGloss} numberOfLines={1}>{e.gloss}</Text>}
-          </View>
-        ))}
+          );
+        })}
       </View>
     </View>
   );
@@ -122,7 +125,7 @@ export default function KanjiDetailScreen() {
           <View style={s.readingsBox}>
             {readings.map((r, i) => readingRow(r, i))}
           </View>
-        ) : (
+        ) : info?.level !== 'N1' && info?.level !== 'N2' && (
           <Text style={s.noData}>{t('kanjiDetail.noReadings')}</Text>
         )}
 

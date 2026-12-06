@@ -63,7 +63,7 @@ export default function WordDrillScreen() {
     if (kind === 'examMix') return buildExamMix(level, state, now);
     if (kind === 'weaknessMix') return buildWeaknessMix(level, l1, state, now);
     if (kind === 'practiceMix') return buildPracticeMix(level, l1, state.mastery ?? {}, now, state.items);
-    return buildDrill(kind, level, 10, seed, state.items);
+    return buildDrill(kind, level, 10, seed, state.items, l1);
   });
 
   const [i, setI] = useState(0);

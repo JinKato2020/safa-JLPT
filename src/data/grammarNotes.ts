@@ -42,11 +42,7 @@ async function fetchJson(url: string, ms = 8000): Promise<GrammarNote> {
   } finally { clearTimeout(timer); }
 }
 
-/** 解説を取得(表示言語。対応外は en)。取得も保存済みも無ければ null。 */
-export async function loadGrammarNote(id: string, uiLang: string): Promise<GrammarNote | null> {
-  // 上位級の教材本文は現在日英版。キャッシュも実際に表示する言語で共有する。
-  const hasTranslation = LANGS.has(uiLang) && (!/^n[12]-g-/.test(id) || ['ja', 'en'].includes(uiLang));
-  const lang = hasTranslation ? uiLang : 'en';
+async function loadInLanguage(id: string, lang: string): Promise<GrammarNote | null> {
   const key = `${lang}/${id}`;
   const hit = mem.get(key);
   if (hit) return hit;
@@ -69,4 +65,10 @@ export async function loadGrammarNote(id: string, uiLang: string): Promise<Gramm
       return note;
     } catch { return null; }
   }
+}
+
+/** 指定言語の配信・端末保存を先に確認する。英語の代用は別の言語でキャッシュする。 */
+export async function loadGrammarNote(id: string, uiLang: string): Promise<GrammarNote | null> {
+  const lang = LANGS.has(uiLang) ? uiLang : 'en';
+  return await loadInLanguage(id, lang) ?? (lang === 'en' ? null : loadInLanguage(id, 'en'));
 }

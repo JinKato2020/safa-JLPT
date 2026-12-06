@@ -1,6 +1,7 @@
 // 単語タブの受容MC問題(4択)を実データ+distractorから組む。設計書 §2.1, §3.5。
 // 産出系(かなタイル/完全並べ替え/書き取り)は別形式のため別モジュール。
 import { JLPT_LEVELS } from '../engine/engine';
+import { meaningIn } from '../data';
 import { grammarListFor, vocabListFor } from '../words/levelList';
 import { normalizeKanaLookup as hiragana } from '../words/kana';
 import kanjiCards from '../data/words/kanjiCards.json';
@@ -9,6 +10,7 @@ import grammarCategories from '../data/dict/grammarCategory.json';
 import { Facet } from './mastery';
 import { Candidate, inferPos, pickSimilar } from './distractor';
 import { mulberry32 } from './rng';
+import joyoReadings from '../data/dict/joyoReadings.json';
 
 export interface McProblem {
   itemId: string;
@@ -35,16 +37,73 @@ const FACETS = kanjiFacets as Record<string, { meaningClear: boolean }>;
 const kanaOnly = /^[ぁ-ゖー]+$/;
 const kanji = /[\p{Unified_Ideograph}々〆〇]/u;
 const japanese = /[\p{Script=Han}\p{Script=Hiragana}\p{Script=Katakana}]/u;
+const misleadingPeers = [
+  ['巧み', '巧妙'], ['大工', '職人'], ['人目', '一目'], ['一体', '身', '身体'],
+  ['少ない', '少し', '小さい'], ['外部', '外'], ['乗換', '乗り換え'], ['出会い', '出合い'],
+];
+const unsuitableVocab = new Set(['めくら', '盲']);
 /** 辞書の用例で日本語の答えが見えてしまう部分を除き、意味の手がかりを残す。 */
 export function vocabMeaningClue(meaning: string): string {
   return meaning.replace(/[（(][^()（）]*[）)]/g, (note) => japanese.test(note) ? '' : note)
     .split(';').map((part) => part.trim()).filter((part) => part && !japanese.test(part)).join('; ');
 }
-const glossKeys = (meaning: string) => meaning.toLowerCase().replace(/\([^()]*\)/g, '')
-  .split(/[,;]/).map((part) => part.trim().replace(/^to\s+/, '')).filter(Boolean);
+function localizedClue(id: string, lang: string): string | undefined {
+  if (lang === 'en') return undefined;
+  return meaningIn(id, lang)?.trim() || undefined;
+}
+
+/** A translated spelling hint may contain the Japanese answer verbatim, especially in Chinese. */
+export function practiceVocabClue(
+  vocab: { id: string; word: string; reading: string; meaning: string }, lang: string,
+): string {
+  const clue = localizedClue(vocab.id, lang);
+  if (clue) {
+    const normalized = clue.normalize('NFKC');
+    const answerForms = [vocab.word, vocab.reading]
+      .map((form) => form.normalize('NFKC').replace(/[～〜~]/g, '').trim()).filter(Boolean);
+    if (!answerForms.some((form) => normalized.includes(form))) return clue;
+  }
+  return vocabMeaningClue(vocab.meaning);
+}
+
+const meaningKey = (text: string): string => text.normalize('NFKC').trim().toLowerCase().replace(/\s+/g, ' ');
+function meaningChoices<T extends { id: string }>(
+  lang: string, target: T, peers: T[], english: (item: T) => string,
+  bucket: (item: T) => string, n: number, seed: number,
+): Pick<McProblem, 'choices' | 'answerIndex'> | null {
+  const choose = (meaning: (item: T) => string | undefined, localized = false) => {
+    const answer = meaning(target);
+    if (!answer) return null;
+    const key = localized ? meaningKey(answer) : answer;
+    const senses = new Set(glossKeys(key));
+    const pool: Candidate<string>[] = [];
+    for (const item of peers) {
+      const value = meaning(item);
+      if (!value) continue;
+      const candidateKey = localized ? meaningKey(value) : value;
+      if (key === candidateKey || glossKeys(candidateKey).some((sense) => senses.has(sense))) continue;
+      pool.push({ key: candidateKey, item: value, bucket: bucket(item) });
+    }
+    const options = pickSimilar(key, bucket(target), pool, n, seed);
+    return options.length === n ? place(answer, options, seed) : null;
+  };
+  if (lang !== 'en') {
+    const localized = choose((item) => localizedClue(item.id, lang), true);
+    if (localized) return localized;
+  }
+  return choose(english);
+}
+const glossKeys = (meaning: string) => meaningKey(meaning).replace(/\([^()]*\)/g, '')
+  .split(/[,;、，；]/u).map((part) => part.trim().replace(/^(?:to|a|an|the)\s+/, '')).filter(Boolean);
 const recognitions = JLPT_LEVELS.flatMap(vocabListFor).map((item) => ({
   ...item, spelling: item.word.normalize('NFKC'), kana: hiragana(item.reading), senses: glossKeys(item.meaning),
+  spellingStem: item.word.normalize('NFKC').replace(/[ぁ-ゖァ-ヶー]/g, ''),
 }));
+type RecognitionWord = typeof recognitions[number];
+const conflictsInMeaning = (a: RecognitionWord, b: RecognitionWord) =>
+  a.spelling === b.spelling || misleadingPeers.some((words) => words.includes(a.word) && words.includes(b.word));
+const joyoSpelling = (word: string) => Array.from(word).every((char) =>
+  !kanji.test(char) || char in joyoReadings || char === '々');
 const recognitionById = new Map(recognitions.map((item) => [item.id, item]));
 const recognitionByLevel = new Map(JLPT_LEVELS.map((level) => [level, recognitions.filter((item) => item.level === level)]));
 const sensesBySpelling = new Map<string, Set<string>>();
@@ -86,22 +145,20 @@ const grammarByLevel = new Map(JLPT_LEVELS.map((level) => [level, grammarListFor
 })]));
 const grammarById = new Map([...grammarByLevel.values()].flatMap((items) => items.map((item) => [item.id, item] as const)));
 
-export function grammarPracticeMeaning(id: string): string | undefined {
-  return grammarById.get(id)?.clue;
+export function grammarPracticeMeaning(id: string, lang = 'en'): string | undefined {
+  return localizedClue(id, lang) ?? grammarById.get(id)?.clue;
 }
 
 // 語彙 音→意(受容): 🔊読み → 意味を4択。ダミー=同レベル・同品詞の意味。
-export function vocabMeaningProblem(vId: string, seed = 1, n = 3): McProblem | null {
+export function vocabMeaningProblem(vId: string, seed = 1, n = 3, lang = 'en'): McProblem | null {
   const v = recognitionById.get(vId);
   if (!v?.meaning.trim()) return null;
   const senses = sensesBySpelling.get(v.spelling);
   const pool = (recognitionByLevel.get(v.level) ?? [])
-    .filter((x) => x.spelling !== v.spelling && x.meaning.trim() && x.meaning !== v.meaning
-      && !x.senses.some((sense) => senses?.has(sense)))
-    .map((x) => ({ key: x.meaning, bucket: inferPos(x.meaning), item: x.meaning }));
-  const distractors = pickSimilar(v.meaning, inferPos(v.meaning), pool, n, seed);
-  if (distractors.length < n) return null;
-  return { itemId: v.id, facet: 'meaning', promptKind: 'audio', prompt: v.reading, ...place(v.meaning, distractors, seed) };
+    .filter((x) => !conflictsInMeaning(v, x) && !unsuitableVocab.has(x.word) && x.meaning.trim() && x.meaning !== v.meaning
+      && !x.senses.some((sense) => senses?.has(sense)));
+  const options = meaningChoices(lang, v, pool, (x) => x.meaning, (x) => inferPos(x.meaning), n, seed);
+  return options && { itemId: v.id, facet: 'meaning', promptKind: 'audio', prompt: v.reading, ...options };
 }
 
 // 語彙 読み認識(受容): 漢字を含む語 → 読みを4択。別の読みがある同じ表記は単語単体の出題から外す。
@@ -110,7 +167,8 @@ export function vocabReadingProblem(vId: string, seed = 1, n = 3): McProblem | n
   if (!v || !kanji.test(v.word) || !kanaOnly.test(v.kana)
     || readingsBySpelling.get(v.spelling)?.size !== 1) return null;
   const readings = (recognitionByLevel.get(v.level) ?? [])
-    .filter((x) => x.kana !== v.kana && kanaOnly.test(x.kana));
+    .filter((x) => x.kana !== v.kana && kanaOnly.test(x.kana) && !unsuitableVocab.has(x.word)
+      && (!/^[ァ-ヶー]+$/.test(x.word) || /^[ァ-ヶー]+$/.test(v.word)));
   const spelling = hiragana(v.spelling);
   const prefix = spelling.match(/^[ぁ-ゖー]+/)?.[0] ?? '';
   const suffix = spelling.match(/[ぁ-ゖー]+$/)?.[0] ?? '';
@@ -123,16 +181,21 @@ export function vocabReadingProblem(vId: string, seed = 1, n = 3): McProblem | n
 }
 
 // 語彙 表記認識: 意味 → 正しい漢字表記の単語を4択。
-export function vocabWritingProblem(vId: string, seed = 1, n = 3): McProblem | null {
+export function vocabWritingProblem(vId: string, seed = 1, n = 3, lang = 'en'): McProblem | null {
   const v = recognitionById.get(vId);
-  if (!v || !kanji.test(v.spelling) || /[～~]/.test(v.word)) return null;
+  if (!v || !kanji.test(v.spelling) || /[～~〜]/.test(v.word) || !joyoSpelling(v.spelling)
+    || unsuitableVocab.has(v.word)) return null;
   // 「傘を差す」など、辞書の注記で表記が見えてしまう部分を外す。
-  const prompt = vocabMeaningClue(v.meaning);
+  const prompt = practiceVocabClue(v, lang);
   if (!prompt) return null;
   const senses = sensesBySpelling.get(v.spelling) ?? new Set<string>();
+  const displayedSenses = new Set(glossKeys(prompt));
   const peers = (recognitionByLevel.get(v.level) ?? [])
-    .filter((x) => x.spelling !== v.spelling && kanji.test(x.spelling) && !/[～~]/.test(x.word)
-      && x.meaning !== v.meaning && ![...(sensesBySpelling.get(x.spelling) ?? [])].some((sense) => senses.has(sense)));
+    .filter((x) => !conflictsInMeaning(v, x) && !unsuitableVocab.has(x.word)
+      && kanji.test(x.spelling) && joyoSpelling(x.spelling) && !/[～~〜]/.test(x.word)
+      && !(x.kana === v.kana && x.spellingStem === v.spellingStem)
+      && ![...(sensesBySpelling.get(x.spelling) ?? [])].some((sense) => senses.has(sense))
+      && (lang === 'en' || !glossKeys(practiceVocabClue(x, lang)).some((sense) => displayedSenses.has(sense))));
   const letters = new Set(Array.from(v.spelling).filter((char) => kanji.test(char)));
   const candidates: Candidate<string>[] = peers.map((x) => ({
     key: x.spelling, item: x.word,
@@ -162,19 +225,19 @@ export function kanjiMeaningProblem(ch: string, seed = 1, n = 3): McProblem | nu
 }
 
 // 文法 意味(受容・意味が言える点): 文法点 → 意味を4択。ダミー=同レベルの別文法点の意味。
-export function grammarMeaningProblem(gId: string, seed = 1, n = 3): McProblem | null {
+export function grammarMeaningProblem(gId: string, seed = 1, n = 3, lang = 'en'): McProblem | null {
   const g = grammarById.get(gId);
   if (!g?.clue.trim()) return null;
   const upper = g.level === 'N2' || g.level === 'N1';
   const eligible = (grammarByLevel.get(g.level) ?? []).filter((x) => x.clue.trim() && x.clue !== g.clue
-    && !x.forms.some((form) => g.forms.includes(form)) && !x.senses.some((sense) => g.senses.includes(sense)));
+    && !x.forms.some((form) => g.forms.some((own) => own === form || (
+      Math.min(own.length, form.length) >= 2 && (own.startsWith(form) || form.startsWith(own)))))
+    && !x.senses.some((sense) => g.senses.includes(sense)));
   const distinctFunctions = upper && grammarCategory[g.id] ? eligible.filter((x) => grammarCategory[x.id] !== grammarCategory[g.id]) : eligible;
   const source = new Set(distinctFunctions.map((x) => x.clue)).size >= n ? distinctFunctions : eligible;
-  const pool: Candidate<string>[] = source.map((x) => ({
-    key: x.clue, item: x.clue,
-    bucket: x.clue.length >= g.clue.length * 0.65 && x.clue.length <= g.clue.length * 1.5 ? 'close' : 'other',
-  }));
-  const distractors = pickSimilar(g.clue, 'close', pool, n, seed);
-  if (distractors.length < n) return null;
-  return { itemId: g.id, facet: 'g_meaning', promptKind: 'grammar', prompt: g.point, ...place(g.clue, distractors, seed) };
+  const options = meaningChoices(lang, g, source, (x) => x.clue,
+    (x) => x.clue.length >= g.clue.length * 0.65 && x.clue.length <= g.clue.length * 1.5 ? 'close' : 'other',
+    n, seed);
+  const prompt = g.id === 'n2-g-133' ? '動詞のます形（「ます」を除く）＋ 次第（しだい）' : g.point;
+  return options && { itemId: g.id, facet: 'g_meaning', promptKind: 'grammar', prompt, ...options };
 }

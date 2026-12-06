@@ -292,6 +292,7 @@
   "listening2.start_btn": "듣기 시작",
   "listening2.prompt_vocab": "음성을 듣고 단어 선택",
   "listening2.prompt_kanji": "음성을 듣고 한자 선택",
+  "listening2.prompt_kanji_word": "단어를 듣고 그 단어에 쓰인 한자를 고르세요.",
   "listening2.again": "🔊 다시 듣기",
   "listening2.correct": "정답",
   "listening2.wrong": "오답",

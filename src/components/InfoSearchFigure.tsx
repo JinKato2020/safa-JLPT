@@ -1,11 +1,12 @@
 import { useStudyColors } from './StudyPresentation';
+import type { ReactElement } from 'react';
 // 情報検索(joho)の資料を、画像を使わず figure データから
-// ネイティブ描画。公式3型に対応: route=経路図 / card=ポスター表 / notice=掲示板 / table=グリッド。
+// ネイティブ描画。経路、条件分岐、案内、注意書き、表を組み合わせられる。
 // 見た目は「掲示物風」＝和紙色の紙＋画びょう＋印刷罫の表＋※お知らせ枠(2026-08-21改修)。
 //   紙(figureCard=keiji)はダークでも紙色で固定＝実物の掲示に寄せる。周囲UI(設問/選択肢/解説)はテーマ追従。
 import { View, Text, ScrollView, StyleSheet } from 'react-native';
 import RubyText from './RubyText';
-import { type Figure, type FigureBlock, type FigureTable } from '../quiz/passageSet';
+import { type Figure, type FigureBlock, type FigureFlowNode, type FigureTable } from '../quiz/passageSet';
 import { spacing, radius, type as ty, type ThemeColors } from '../theme';
 
 type Props = {
@@ -38,6 +39,30 @@ export function InfoSearchFigure({ title, situation, figure, rubyGate, study }: 
       ))}
     </View>
   );
+
+  const renderFlow = (node: FigureFlowNode): ReactElement => {
+    if ('outcome' in node) {
+      return (
+        <View style={s.flowOutcome}>
+          {RP(node.outcome, s.stepText)}
+          {node.detail ? RP(node.detail, s.blockNote) : null}
+        </View>
+      );
+    }
+    return (
+      <View style={s.flowTree}>
+        <View style={s.stepBox}>{RP(node.prompt, s.stepText)}</View>
+        <View style={s.flowBranches}>
+          {node.branches.map(({ label, next }, i) => (
+            <View key={i} style={s.flowBranch}>
+              {RP(label + ' →', s.flowLabel)}
+              <View style={s.flowNext}>{renderFlow(next)}</View>
+            </View>
+          ))}
+        </View>
+      </View>
+    );
+  };
 
   // 1ブロックを描画。type ごとに存在するフィールドだけ出す。notice は専用の点線枠。
   const renderBlock = (b: FigureBlock, key: number) => {
@@ -73,6 +98,8 @@ export function InfoSearchFigure({ title, situation, figure, rubyGate, study }: 
           ))}
         </View>
       ) : null}
+
+      {b.type === 'flow' && b.flow ? renderFlow(b.flow) : null}
 
       {b.fields && b.fields.length > 0 ? (
         <View style={s.fields}>
@@ -208,6 +235,12 @@ const makeStyles = (c: ThemeColors) => StyleSheet.create({
   edge: { alignItems: 'center', paddingVertical: 2 },
   edgeArrow: { fontSize: ty.small, color: SUB_P, lineHeight: 16 },
   edgeLabel: { fontSize: ty.tiny, color: SUB_P },
+  flowTree: { gap: spacing.xs },
+  flowBranches: { gap: spacing.xs, borderLeftWidth: 2, borderColor: RULE_P, marginLeft: 4, paddingLeft: 5 },
+  flowBranch: { flexDirection: 'row', alignItems: 'flex-start', gap: 4 },
+  flowLabel: { color: BAND_P, fontSize: ty.tiny, fontWeight: '700', paddingTop: 4, flexShrink: 0 },
+  flowNext: { flex: 1, minWidth: 0 },
+  flowOutcome: { borderWidth: 1, borderColor: RULE_P, borderRadius: radius.sm, padding: spacing.xs },
 
   // card: key:value 行
   fields: { gap: 4, marginTop: 2 },

@@ -1,5 +1,5 @@
-import { DICTIONARY_KANJI, DICTIONARY_VOCAB, KANJI_QUIZ_HOMOPHONES, KANJI_QUIZ_OTHER_READINGS } from '../data/dictView';
-import { hiraganaReading, kanjiPracticeReadings, kanjiPracticeRepresentative } from '../kanji/kanjiPractice';
+import { DICTIONARY_KANJI, DICTIONARY_VOCAB, KANJI_QUIZ_HOMOPHONES } from '../data/dictView';
+import { hiraganaReading, kanjiPracticeEligible, kanjiPracticeReadings, kanjiPracticeRepresentative, knownKanjiReadings } from '../kanji/kanjiPractice';
 import type { KanjiRep } from './listeningQuiz';
 
 /** 同音語の表記や別の正しい読みを持つ字が、同じ設問の選択肢に並ばないようにする。 */
@@ -16,9 +16,9 @@ export function kanjiListeningPool(level: string): KanjiRep[] {
   }
   for (const [reading, chars] of Object.entries(KANJI_QUIZ_HOMOPHONES)) addSpelling(reading, chars);
   const items = DICTIONARY_KANJI.flatMap(({ char, id, level: grade }) => {
-    if (grade !== level) return [];
+    if (grade !== level || !kanjiPracticeEligible(char, level)) return [];
     const readings = kanjiPracticeReadings(char, level);
-    for (const reading of KANJI_QUIZ_OTHER_READINGS[char] ?? []) addSpelling(reading, char);
+    for (const reading of knownKanjiReadings(char)) addSpelling(reading, char);
     for (const row of readings) {
       addSpelling(row.reading, char);
       for (const example of row.examples) addSpelling(example.reading, example.word);

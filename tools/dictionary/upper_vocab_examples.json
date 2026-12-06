@@ -1548,19 +1548,19 @@
   },
   "n2-v-308": {
     "ja": "大声（おおごえ）で脅（おど）かすのはやめて。",
-    "en": "Stop trying to scare me by shouting.",
+    "en": "Stop trying to frighten me by shouting.",
     "target": "脅かす",
     "tr": {
-      "ne": "ठूलो स्वरमा कराएर मलाई तर्साउन छोड।",
-      "id": "Berhentilah menakut-nakuti saya dengan berteriak.",
-      "bn": "চিৎকার করে আমাকে ভয় দেখানো বন্ধ করো।",
-      "ko": "큰 소리로 소리쳐서 겁주지 마.",
-      "my": "အော်ပြီး လန့်အောင်လုပ်တာ ရပ်လိုက်ပါ။",
-      "th": "เลิกตะโกนให้ฉันตกใจได้แล้ว",
-      "vi": "Đừng hét to để dọa tôi nữa.",
-      "zh": "别再大喊大叫吓我了。",
-      "zh2": "別再大喊大叫嚇我了。",
-      "hi": "चिल्लाकर मुझे डराना बंद करो।"
+      "ne": "ठूलो स्वरले तर्साउन बन्द गर्नुहोस्।",
+      "id": "Jangan menakut-nakuti saya dengan berteriak.",
+      "bn": "বড় গলায় চিৎকার করে ভয় দেখানো বন্ধ করুন।",
+      "ko": "큰소리로 겁주는 건 그만둬.",
+      "my": "ကျယ်လောင်စွာအော်ဟောက်ပြီး ခြိမ်းခြောက်တာကို ရပ်လိုက်ပါ။",
+      "th": "เลิกขู่ด้วยการตะโกนเสียงดังได้แล้ว",
+      "vi": "Đừng dọa tôi bằng cách la hét nữa.",
+      "zh": "别大声嚷嚷来吓唬我。",
+      "zh2": "別大聲嚷嚷來嚇唬我。",
+      "hi": "जोर से चिल्लाकर डराना बंद करो।"
     }
   },
   "n2-v-309": {
@@ -3796,8 +3796,8 @@
     "target": "自衛"
   },
   "n2-v-753": {
-    "ja": "塩辛（しおから）いスープを飲（の）む。",
-    "en": "I drink a salty soup.",
+    "ja": "ご飯（はん）に塩辛（しおから）をのせる。",
+    "en": "I put shiokara, salted fermented seafood, on my rice.",
     "target": "塩辛"
   },
   "n2-v-754": {
@@ -5157,7 +5157,7 @@
   },
   "n2-v-1025": {
     "ja": "瓶（びん）の栓（せん）を抜（ぬ）く。",
-    "en": "Pull out the stopper of the bottle.",
+    "en": "I pull the stopper out of the bottle.",
     "target": "栓"
   },
   "n2-v-1026": {
@@ -5369,7 +5369,7 @@
   },
   "n2-v-1065": {
     "ja": "気温（きおん）の測定（そくてい）を行（おこな）う。",
-    "en": "We perform a measurement of the temperature.",
+    "en": "We measure the air temperature.",
     "target": "測定"
   },
   "n2-v-1066": {
@@ -5468,8 +5468,8 @@
     "target": "存じております"
   },
   "n2-v-1085": {
-    "ja": "お役（やく）に立（た）てることを存（ぞん）じます。",
-    "en": "I hope to be of use to you.",
+    "ja": "お役（やく）に立（た）つかと存（ぞん）じます。",
+    "en": "I believe this may be of use to you.",
     "target": "存じ"
   },
   "n2-v-1086": {
@@ -5558,8 +5558,8 @@
     "target": "大分"
   },
   "n2-v-1103": {
-    "ja": "庭（にわ）に大（おお）きな大木（たいぼく）がある。",
-    "en": "There is a large tree in the garden.",
+    "ja": "庭（にわ）に大木（たいぼく）がある。",
+    "en": "A large tree stands in the garden.",
     "target": "大木"
   },
   "n2-v-1104": {
@@ -5659,7 +5659,7 @@
   },
   "n2-v-1123": {
     "ja": "駅（えき）の前（まえ）にビルが建（た）つ。",
-    "en": "A building will be built in front of the station.",
+    "en": "A building is going up in front of the station.",
     "target": "建つ"
   },
   "n2-v-1124": {
@@ -5891,7 +5891,7 @@
   },
   "n2-v-1167": {
     "ja": "来月（らいげつ）の中旬（ちゅうじゅん）に帰（かえ）る。",
-    "en": "I will return in the middle of next month.",
+    "en": "I'll be back between the 11th and 20th of next month.",
     "target": "中旬"
   },
   "n2-v-1168": {
@@ -6516,7 +6516,7 @@
   },
   "n2-v-1292": {
     "ja": "新聞（しんぶん）に投書（とうしょ）を書（か）く。",
-    "en": "Write a letter to the editor in the newspaper.",
+    "en": "I write a letter to the editor of the newspaper.",
     "target": "投書"
   },
   "n2-v-1293": {
@@ -6892,8 +6892,8 @@
     "target": "何とも"
   },
   "n2-v-1365": {
-    "ja": "背（せ）番号（ばんごう）のナンバーを確認（かくにん）する。",
-    "en": "I check the jersey number.",
+    "ja": "車（くるま）のナンバーを確認（かくにん）する。",
+    "en": "I check the car's license plate number.",
     "target": "ナンバー"
   },
   "n2-v-1366": {
@@ -7232,7 +7232,7 @@
     "target": "はじめまして"
   },
   "n2-v-1433": {
-    "ja": "彼（かれ）は斜（はす）に構（かま）えて写真（しゃしん）に写（うつ）った。",
+    "ja": "彼（かれ）は斜（はす）に立（た）って写真（しゃしん）に写（うつ）った。",
     "en": "He posed at an angle for the photo.",
     "target": "斜",
     "tr": {
@@ -7885,7 +7885,7 @@
   },
   "n2-v-1561": {
     "ja": "耳（みみ）を指（ゆび）で塞（ふさ）ぐ。",
-    "en": "I block my ears with my fingers.",
+    "en": "I plug my ears with my fingers.",
     "target": "塞ぐ"
   },
   "n2-v-1562": {
@@ -7942,7 +7942,7 @@
   },
   "n2-v-1570": {
     "ja": "鍋（なべ）の蓋（ふた）を閉（し）めてください。",
-    "en": "Please close the lid of the pot.",
+    "en": "Please put the lid on the pot.",
     "target": "蓋"
   },
   "n2-v-1571": {
@@ -8387,7 +8387,7 @@
   },
   "n2-v-1659": {
     "ja": "お盆（ぼん）に親戚（しんせき）が集（あつ）まる。",
-    "en": "Relatives gather during the Festival of the Dead.",
+    "en": "Relatives get together during Obon, the festival honoring ancestors.",
     "target": "盆"
   },
   "n2-v-1660": {
@@ -9084,7 +9084,7 @@
   },
   "n2-v-1796": {
     "ja": "彼（かれ）は役所（やくしょ）で働（はたら）く役人（やくにん）だ。",
-    "en": "He is a government official working at the office.",
+    "en": "He's a public official who works in a government office.",
     "target": "役人"
   },
   "n2-v-1797": {
@@ -9169,12 +9169,12 @@
   },
   "n2-v-1813": {
     "ja": "書類（しょるい）を郵送（ゆうそう）で送（おく）る。",
-    "en": "Send documents by mailing.",
+    "en": "Send documents by mail.",
     "target": "郵送"
   },
   "n2-v-1814": {
     "ja": "突然（とつぜん）、夕立（ゆうだち）が降（ふ）ってきた。",
-    "en": "Suddenly, a sudden evening shower fell.",
+    "en": "Suddenly, an evening shower started to fall.",
     "target": "夕立"
   },
   "n2-v-1815": {
@@ -9394,7 +9394,7 @@
   },
   "n2-v-1858": {
     "ja": "新聞（しんぶん）の広告（こうこく）欄（らん）を見（み）る。",
-    "en": "Look at the advertisement column in the newspaper.",
+    "en": "I look at the advertising section of the newspaper.",
     "target": "欄"
   },
   "n2-v-1859": {
@@ -10815,7 +10815,7 @@
   },
   "n1-v-228": {
     "ja": "産婦人科（さんふじんか）を受診（じゅしん）する。",
-    "en": "Visit the maternity and gynecology department.",
+    "en": "I see a doctor in the obstetrics and gynecology department.",
     "target": "産婦人科"
   },
   "n1-v-229": {
@@ -10945,7 +10945,7 @@
   },
   "n1-v-254": {
     "ja": "けがらわしい噂（うわさ）が流（なが）れた。",
-    "en": "An unfair rumor spread.",
+    "en": "A vile rumor began to circulate.",
     "target": "けがらわしい"
   },
   "n1-v-255": {
@@ -10995,7 +10995,7 @@
   },
   "n1-v-264": {
     "ja": "年度（ねんど）末（まつ）に決算（けっさん）を行（おこな）う。",
-    "en": "We settle the accounts at the end of the fiscal year.",
+    "en": "We close the books at the end of the fiscal year.",
     "target": "決算"
   },
   "n1-v-265": {
@@ -11545,7 +11545,7 @@
   },
   "n1-v-374": {
     "ja": "商品（しょうひん）の取扱（とりあつかい）いに注意（ちゅうい）する。",
-    "en": "Be careful with the handling of the product.",
+    "en": "Be careful with how you handle the product.",
     "target": "取扱"
   },
   "n1-v-375": {
@@ -11570,7 +11570,7 @@
   },
   "n1-v-379": {
     "ja": "警察（けいさつ）の取締（とりしま）りが厳（きび）しくなる。",
-    "en": "Police supervision will become stricter.",
+    "en": "The police are stepping up enforcement.",
     "target": "取締り"
   },
   "n1-v-380": {
@@ -11585,7 +11585,7 @@
   },
   "n1-v-382": {
     "ja": "未払（みはら）いの金（かね）を無理（むり）に取り立（とりた）てる。",
-    "en": "I extort unpaid money by force.",
+    "en": "I use pressure to collect an unpaid debt.",
     "target": "取り立てる"
   },
   "n1-v-383": {
@@ -11715,7 +11715,7 @@
   },
   "n1-v-408": {
     "ja": "雨（あめ）ならなおさら外（そと）に出（で）たくない。",
-    "en": "If it's raining, I want to go out even less.",
+    "en": "If it's raining, I'm even less inclined to go outside.",
     "target": "なおさら"
   },
   "n1-v-409": {
@@ -11750,7 +11750,7 @@
   },
   "n1-v-415": {
     "ja": "二人（ふたり）の仲人（なこうど）を頼（たの）む。",
-    "en": "Ask someone to be a matchmaker for the two of them.",
+    "en": "We'll ask someone to act as the couple's marriage go-between.",
     "target": "仲人"
   },
   "n1-v-416": {
@@ -13318,8 +13318,8 @@
     "target": "お宮"
   },
   "n1-v-724": {
-    "ja": "赤（あか）ちゃんにおむつを替（か）える。",
-    "en": "Change a diaper for the baby.",
+    "ja": "赤（あか）ちゃんのおむつを替（か）える。",
+    "en": "I change the baby's diaper.",
     "target": "おむつ"
   },
   "n1-v-725": {
@@ -13549,7 +13549,7 @@
   },
   "n1-v-770": {
     "ja": "来年（らいねん）から税（ぜい）率（りつ）が改定（かいてい）される。",
-    "en": "The tax rate will be revised from next year.",
+    "en": "The tax rate will change starting next year.",
     "target": "改定"
   },
   "n1-v-771": {
@@ -14291,7 +14291,7 @@
   },
   "n1-v-916": {
     "ja": "サークルへの勧誘（かんゆう）を受（う）ける。",
-    "en": "Be invited to join a club.",
+    "en": "I get invited to join a club.",
     "target": "勧誘"
   },
   "n1-v-917": {
@@ -14355,9 +14355,9 @@
     "target": "規格"
   },
   "n1-v-929": {
-    "ja": "パーティーのために、ドレスを着飾（きかざ）る。",
-    "en": "I dress up in a beautiful dress for the party.",
-    "target": "着飾る"
+    "ja": "ドレスで着飾（きかざ）ってパーティーに行（い）く。",
+    "en": "I dress up in a dress and go to the party.",
+    "target": "着飾って"
   },
   "n1-v-930": {
     "ja": "隣（となり）の部屋（へや）の音（おと）が気（き）になって、気兼（きが）ねしてしまう。",
@@ -14621,7 +14621,7 @@
   },
   "n1-v-982": {
     "ja": "小説（しょうせつ）を映画（えいが）用（よう）に脚色（きゃくしょく）する。",
-    "en": "Adapt a novel for a movie.",
+    "en": "I adapt a novel for film.",
     "target": "脚色"
   },
   "n1-v-983": {
@@ -15716,7 +15716,7 @@
   },
   "n1-v-1201": {
     "ja": "諦（あきら）めの悪（わる）い人（ひと）だ。",
-    "en": "He is a person who cannot accept resignation.",
+    "en": "He doesn't give up easily.",
     "target": "諦め"
   },
   "n1-v-1202": {
@@ -15795,13 +15795,13 @@
     "target": "値"
   },
   "n1-v-1217": {
-    "ja": "努力（どりょく）は値（あたい）する。",
-    "en": "Effort is worth it.",
+    "ja": "その仕事（しごと）は努力（どりょく）に値（あたい）する。",
+    "en": "The work is worth the effort.",
     "target": "値する"
   },
   "n1-v-1218": {
     "ja": "病状（びょうじょう）が悪化（あっか）する。",
-    "en": "The medical condition worsens.",
+    "en": "The patient's condition worsens.",
     "target": "悪化"
   },
   "n1-v-1219": {
@@ -15821,7 +15821,7 @@
   },
   "n1-v-1222": {
     "ja": "仕事（しごと）の斡旋（あっせん）を受（う）ける。",
-    "en": "I receive job mediation.",
+    "en": "I get help finding a job.",
     "target": "斡旋"
   },
   "n1-v-1223": {
@@ -15831,7 +15831,7 @@
   },
   "n1-v-1224": {
     "ja": "空気（くうき）が圧迫（あっぱく）されている。",
-    "en": "The air is under pressure.",
+    "en": "The air is being pressurized.",
     "target": "圧迫"
   },
   "n1-v-1225": {
@@ -15845,7 +15845,7 @@
     "target": "圧力"
   },
   "n1-v-1227": {
-    "ja": "親（おや）の当（あ）てにするのはやめなさい。",
+    "ja": "親（おや）を当（あ）てにするのはやめなさい。",
     "en": "Stop depending on your parents.",
     "target": "当て"
   },
@@ -15886,7 +15886,7 @@
   },
   "n1-v-1235": {
     "ja": "子供（こども）が母（はは）に甘（あま）える。",
-    "en": "The child behaves like a spoiled child to his mother.",
+    "en": "The child turns to his mother for affection and attention.",
     "target": "甘える"
   },
   "n1-v-1236": {
@@ -15960,8 +15960,8 @@
     "target": "争い"
   },
   "n1-v-1250": {
-    "ja": "服装（ふくそう）を改（あらた）まる。",
-    "en": "Dress more formally.",
+    "ja": "制度（せいど）が改（あらた）まる。",
+    "en": "The system is revised.",
     "target": "改まる"
   },
   "n1-v-1251": {
@@ -16216,7 +16216,7 @@
   },
   "n1-v-1301": {
     "ja": "彼（かれ）は営業（えいぎょう）部（ぶ）の主任（しゅにん）です。",
-    "en": "He is the person in charge of the sales department.",
+    "en": "He's a supervisor in the sales department.",
     "target": "主任"
   },
   "n1-v-1302": {
@@ -17391,7 +17391,7 @@
   },
   "n1-v-1536": {
     "ja": "警備（けいび）の人数（にんずう）を、増強（ぞうきょう）する必要（ひつよう）がある。",
-    "en": "It is necessary to reinforce the number of guards.",
+    "en": "It is necessary to increase the number of security guards.",
     "target": "増強"
   },
   "n1-v-1537": {
@@ -17446,7 +17446,7 @@
   },
   "n1-v-1547": {
     "ja": "遭難（そうなん）した人（ひと）が救助（きゅうじょ）された。",
-    "en": "A person who was lost in the mountains was rescued.",
+    "en": "The person in distress was rescued.",
     "target": "遭難"
   },
   "n1-v-1548": {
@@ -17520,8 +17520,8 @@
     "target": "阻止"
   },
   "n1-v-1562": {
-    "ja": "彼（かれ）は会社（かいしゃ）を訴訟（そしょう）に訴（うった）えた。",
-    "en": "He filed a lawsuit against the company.",
+    "ja": "彼（かれ）は会社（かいしゃ）を相手（あいて）に訴訟（そしょう）を起（お）こした。",
+    "en": "He brought a lawsuit against the company.",
     "target": "訴訟"
   },
   "n1-v-1563": {
@@ -17676,7 +17676,7 @@
   },
   "n1-v-1593": {
     "ja": "二人（ふたり）の選手（せんしゅ）が対決（たいけつ）する。",
-    "en": "The two players will face each other in a showdown.",
+    "en": "The two players will face off.",
     "target": "対決"
   },
   "n1-v-1594": {
@@ -18070,8 +18070,8 @@
     "target": "弛む"
   },
   "n1-v-1672": {
-    "ja": "涙（なみだ）が頬（ほお）を垂（た）れる。",
-    "en": "Tears stream down the cheeks.",
+    "ja": "天井（てんじょう）から水（みず）が垂（た）れる。",
+    "en": "Water drips from the ceiling.",
     "target": "垂れる"
   },
   "n1-v-1673": {
@@ -18171,7 +18171,7 @@
   },
   "n1-v-1692": {
     "ja": "断面（だんめん）図（ず）を見（み）る。",
-    "en": "To look at a cross-section diagram.",
+    "en": "I look at a cross-section diagram.",
     "target": "断面"
   },
   "n1-v-1693": {
@@ -18381,7 +18381,7 @@
   },
   "n1-v-1734": {
     "ja": "聴覚（ちょうかく）に問題（もんだい）がある。",
-    "en": "There is a problem with the sense of hearing.",
+    "en": "There's a problem with my hearing.",
     "target": "聴覚"
   },
   "n1-v-1735": {
@@ -18640,9 +18640,9 @@
     "target": "突っ突い"
   },
   "n1-v-1786": {
-    "ja": "言葉遣（ことばづか）いに謹（つつし）む。",
-    "en": "Be careful with one's language.",
-    "target": "謹む"
+    "ja": "謹（つつし）んでお礼（れい）を申（もう）し上（あ）げます。",
+    "en": "I offer my sincere thanks.",
+    "target": "謹んで"
   },
   "n1-v-1787": {
     "ja": "自分（じぶん）の意見（いけん）を突っ張（つっぱ）る。",
@@ -18650,8 +18650,8 @@
     "target": "突っ張る"
   },
   "n1-v-1788": {
-    "ja": "彼（かれ）はリーダーを務（つと）まる。",
-    "en": "He is fit to be a leader.",
+    "ja": "彼（かれ）なら責任者（せきにんしゃ）が務（つと）まる。",
+    "en": "He can handle being in charge.",
     "target": "務まる"
   },
   "n1-v-1789": {
@@ -18661,7 +18661,7 @@
   },
   "n1-v-1790": {
     "ja": "努（つと）めて明（あか）るく振る舞（ふるま）う。",
-    "en": "Make an effort to act brightly.",
+    "en": "I make a point of acting cheerful.",
     "target": "努めて"
   },
   "n1-v-1791": {
@@ -18720,8 +18720,8 @@
     "target": "連なっ"
   },
   "n1-v-1802": {
-    "ja": "矢（や）が的（まと）に貫（つらぬ）く。",
-    "en": "The arrow pierces the target.",
+    "ja": "矢（や）が的（まと）を貫（つらぬ）く。",
+    "en": "The arrow goes right through the target.",
     "target": "貫く"
   },
   "n1-v-1803": {
@@ -19001,7 +19001,7 @@
   },
   "n1-v-1858": {
     "ja": "次（つぎ）の連休（れんきゅう）はどこへ行（い）く？",
-    "en": "Where will you go during the next consecutive holidays?",
+    "en": "Where are you going on your next few days off?",
     "target": "連休"
   },
   "n1-v-1859": {
@@ -19696,7 +19696,7 @@
   },
   "n1-v-1997": {
     "ja": "大学（だいがく）院（いん）で修士（しゅうし）課程（かてい）を学（まな）ぶ。",
-    "en": "I am studying in a Master's degree program at graduate school.",
+    "en": "I'm doing a master's degree at graduate school.",
     "target": "修士"
   },
   "n1-v-1998": {
@@ -19726,7 +19726,7 @@
   },
   "n1-v-2003": {
     "ja": "過去（かこ）の成功（せいこう）に執着（しゅうじゃく）するな。",
-    "en": "Do not have an attachment to past success.",
+    "en": "Don't cling to your past successes.",
     "target": "執着"
   },
   "n1-v-2004": {
@@ -19996,7 +19996,7 @@
   },
   "n1-v-2057": {
     "ja": "キャンプがブームだ。",
-    "en": "Camping is a boom.",
+    "en": "Camping is all the rage.",
     "target": "ブーム"
   },
   "n1-v-2058": {
@@ -20423,7 +20423,7 @@
   },
   "n1-v-2140": {
     "ja": "あまりの暑（あつ）さに閉口（へいこう）した。",
-    "en": "I was at a loss due to the extreme heat.",
+    "en": "I could hardly bear the extreme heat.",
     "target": "閉口"
   },
   "n1-v-2141": {
@@ -20828,7 +20828,7 @@
   },
   "n1-v-2221": {
     "ja": "干し物（ほしもの）を庭（にわ）に並（なら）べて干（ほ）す。",
-    "en": "I lay out dried food in the yard to dry.",
+    "en": "I spread the things out to dry in the yard.",
     "target": "干し物"
   },
   "n1-v-2222": {
@@ -21112,8 +21112,8 @@
     "target": "交え"
   },
   "n1-v-2278": {
-    "ja": "木（き）の下（した）の真下（ました）に座（すわ）る。",
-    "en": "I sit right under the tree.",
+    "ja": "木（き）の真下（ました）に座（すわ）る。",
+    "en": "I sit directly beneath the tree.",
     "target": "真下"
   },
   "n1-v-2279": {
@@ -21922,8 +21922,8 @@
     "target": "もめ"
   },
   "n1-v-2440": {
-    "ja": "股（もも）の間（あいだ）にボールを挟（はさ）む。",
-    "en": "I hold the ball between my thighs.",
+    "ja": "股（もも）の筋肉（きんにく）を伸（の）ばす。",
+    "en": "I stretch my thigh muscles.",
     "target": "股"
   },
   "n1-v-2441": {
@@ -21977,8 +21977,8 @@
     "target": "野外"
   },
   "n1-v-2451": {
-    "ja": "風邪（かぜ）薬（やく）を飲（の）む。",
-    "en": "Take cold medicine.",
+    "ja": "毎朝（まいあさ）欠（か）かさず服薬（ふくやく）する。",
+    "en": "I take my medication every morning without fail.",
     "target": "薬"
   },
   "n1-v-2452": {
@@ -22043,7 +22043,7 @@
   },
   "n1-v-2464": {
     "ja": "心身（しんしん）を病（や）む人（ひと）が増（ふ）えている。",
-    "en": "The number of people falling ill in mind and body is increasing.",
+    "en": "More and more people are experiencing physical and mental ill health.",
     "target": "病む"
   },
   "n1-v-2465": {
@@ -22408,7 +22408,7 @@
   },
   "n1-v-2537": {
     "ja": "通（とお）りで友人（ゆうじん）を呼び止（よびと）めた。",
-    "en": "I called out to my friend on the street.",
+    "en": "I called to my friend to stop on the street.",
     "target": "呼び止め"
   },
   "n1-v-2538": {

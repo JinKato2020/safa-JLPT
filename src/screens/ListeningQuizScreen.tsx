@@ -120,7 +120,8 @@ export default function ListeningQuizScreen() {
   return (
     <StudyLayout title={t('cards.listening')} current={idx + 1} total={questions.length} onClose={() => nav.goBack()}
       footer={picked !== null ? <AnswerFooter study correct={picked === q.answerIndex} onNext={advance} nextKind={idx + 1 >= questions.length ? 'finish' : 'next'} /> : null}>
-        <StudyInstruction>{t(kind === 'vocab' ? 'listening2.prompt_vocab' : 'listening2.prompt_kanji')}</StudyInstruction>
+        <StudyInstruction>{t(kind === 'vocab' ? 'listening2.prompt_vocab'
+          : q.audioWord ? 'listening2.prompt_kanji_word' : 'listening2.prompt_kanji')}</StudyInstruction>
         <StudyAudioButton label={t('listening.play')} onPress={() => { void audio.play(q.audioReading, q.audioVocabId, q.audioChar); }} />
         <StudyChoiceList choices={q.choices} selectedIndex={picked} answerIndex={q.answerIndex} revealed={picked !== null} onSelect={onPick} layout={kind === 'kanji' ? 'grid' : 'list'} />
         {picked !== null && kanji && (

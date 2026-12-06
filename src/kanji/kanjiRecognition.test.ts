@@ -5,27 +5,28 @@ import assert from 'node:assert/strict';
 import { KANJI, cardFaceReadings } from '../data';
 import kanjiFacetFlags from '../data/words/kanjiFacets.json';
 import { buildKanjiRecognitionQuiz, makeRecognitionQuestion, pickAnswerReading, type KRItem } from './kanjiRecognition.ts';
-import { kanjiMeaningAllowed, kanjiPracticeReadings } from './kanjiPractice.ts';
+import { kanjiMeaningAllowed, kanjiPracticeEligible, kanjiPracticeReadings } from './kanjiPractice.ts';
 import { kanjiListFor } from '../kakitori/list.ts';
 import { DICTIONARY_KANJI, KANJI_QUIZ_OTHER_READINGS } from '../data/dictView.ts';
 
-test('練習リスト全級の全字で読みの四択が成立する', () => {
+test('練習リストの学習用の読みがある字で四択が成立する', () => {
   for (const level of ['N5', 'N4', 'N3', 'N2', 'N1'] as const) {
     const pool = kanjiListFor(level).map((char) => ({
       char, meaning: '', meaningClear: false, readings: kanjiPracticeReadings(char, level),
       otherReadings: [...(KANJI_QUIZ_OTHER_READINGS[char] ?? [])],
     }));
     const quiz = buildKanjiRecognitionQuiz(pool, pool.length, rng(32), 'read');
-    assert.equal(quiz.length, pool.length, level);
+    assert.deepEqual(new Set(quiz.map((q) => q.char)),
+      new Set(pool.filter((item) => item.readings.length).map((item) => item.char)), level);
     assert.ok(quiz.every((q) => q.kind === 'read' && new Set(q.choices).size === 4), level);
   }
   assert.ok(kanjiPracticeReadings('鮮', 'N1').some((row) => row.display === 'あざ（やか）'
     && row.examples.some((example) => example.word === '鮮やか')));
 });
 
-test('上級の辞書の全字から四択の意味問題を出題できる', () => {
+test('上級の常用漢字から四択の意味問題を出題できる', () => {
   for (const level of ['N2', 'N1']) {
-    const pool = DICTIONARY_KANJI.filter((k) => k.level === level).map((k) => ({
+    const pool = DICTIONARY_KANJI.filter((k) => k.level === level && kanjiPracticeEligible(k.char, level)).map((k) => ({
       char: k.char, meaning: k.meaning, meaningClear: kanjiMeaningAllowed(k.char, k.meaning), readings: [],
     }));
     const questions = buildKanjiRecognitionQuiz(pool, pool.length, rng(22), 'mean');
@@ -36,6 +37,13 @@ test('上級の辞書の全字から四択の意味問題を出題できる', ()
       assert.equal(q.choices[q.answerIndex], answers.get(q.char), q.char);
     }
   }
+});
+
+test('上級の練習は常用音訓を使い、人名用漢字と差別的な訓を出題しない', () => {
+  assert.ok(!kanjiPracticeEligible('圭', 'N1'));
+  assert.deepEqual(kanjiPracticeReadings('条', 'N1').map(r => r.reading), ['じょう']);
+  assert.ok(!kanjiPracticeReadings('盲', 'N1').some(r => r.reading === 'めくら'));
+  assert.ok(kanjiPracticeReadings('蹴', 'N1').some(r => r.reading === 'しゅう'));
 });
 
 test('意味の一部が重複する訳は誤答にしない', () => {

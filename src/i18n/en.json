@@ -305,6 +305,7 @@
   "listening2.start_btn": "Start Listening Quiz",
   "listening2.prompt_vocab": "Listen and pick the word",
   "listening2.prompt_kanji": "Listen and pick the kanji",
+  "listening2.prompt_kanji_word": "Listen to the word and choose a kanji used in it.",
   "listening2.again": "🔊 Play Again",
   "listening2.correct": "Correct",
   "listening2.wrong": "Wrong",

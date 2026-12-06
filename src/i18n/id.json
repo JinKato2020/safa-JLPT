@@ -292,6 +292,7 @@
   "listening2.start_btn": "Mulai Mendengarkan",
   "listening2.prompt_vocab": "Dengarkan audio dan pilih kata",
   "listening2.prompt_kanji": "Dengarkan audio dan pilih kanji",
+  "listening2.prompt_kanji_word": "Dengarkan katanya dan pilih kanji yang digunakan dalam kata itu.",
   "listening2.again": "🔊 Sekali Lagi",
   "listening2.correct": "Benar",
   "listening2.wrong": "Salah",

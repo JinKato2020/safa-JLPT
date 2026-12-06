@@ -305,6 +305,7 @@
   "listening2.start_btn": "聞き取りを始める",
   "listening2.prompt_vocab": "音声を聞いて単語を選ぶ",
   "listening2.prompt_kanji": "音声を聞いて漢字を選ぼう",
+  "listening2.prompt_kanji_word": "聞こえた言葉に使われている漢字を選ぼう",
   "listening2.again": "🔊 もう一度",
   "listening2.correct": "正解",
   "listening2.wrong": "ちがう",

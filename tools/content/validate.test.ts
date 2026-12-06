@@ -1,7 +1,7 @@
 // app/tools/content/validate.test.ts
 import { test } from 'node:test';
 import assert from 'node:assert/strict';
-import { checkIdsUnique, checkLangCompleteness, checkManifest, checkOrphanLexicon } from './validate.ts';
+import { checkIdsUnique, checkLangCompleteness, checkLexiconTranslations, checkManifest, checkOrphanLexicon } from './validate.ts';
 import type { ContentFile, LexiconFile, Manifest } from './schema.ts';
 
 const f = (daimon: string, level: string, items: any[]): ContentFile => ({ schema: 1, daimon, level, languages: ['ja', 'ne'], items });
@@ -30,4 +30,14 @@ test('checkManifest: sha256不一致を検出', () => {
 test('checkOrphanLexicon: 対応idなしを検出', () => {
   const lex: LexiconFile = { schema: 1, kind: 'meaning', level: 'N4', languages: ['ne'], items: { 'n4-v-1': { ne: 'x' }, 'n4-v-999': { ne: 'y' } } };
   assert.deepEqual(checkOrphanLexicon(lex, new Set(['n4-v-1'])), ['n4-v-999']);
+});
+
+test('辞書訳は空欄、HTML、別の文字体系を検出し、和文引用とベンガル語の句点を受け入れる', () => {
+  const lex: LexiconFile = { schema: 1, kind: 'example', level: 'N2', languages: ['my', 'hi', 'bn', 'ko'], items: {
+    a: { my: '細かい လုပ်သည်။', bn: 'শেষ হয়েছে।', ko: '「次第」の 표현' },
+    b: { my: 'နူးညံ့ละเอียด', hi: 'day before yesterday' },
+    c: { bn: '', ko: '<strong>수정</strong>' },
+    d: { my: 'ေဒသဝေးရွာ' },
+  } };
+  assert.deepEqual(checkLexiconTranslations(lex).map(value => value.split(':')[0]), ['b#my', 'b#hi', 'c#bn', 'c#ko', 'd#my']);
 });

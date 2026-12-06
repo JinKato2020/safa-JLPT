@@ -292,6 +292,7 @@
   "listening2.start_btn": "開始聽力",
   "listening2.prompt_vocab": "聽音訊選單詞",
   "listening2.prompt_kanji": "聽音訊選漢字",
+  "listening2.prompt_kanji_word": "聽這個詞，選出其中使用的漢字。",
   "listening2.again": "🔊 再聽一次",
   "listening2.correct": "正確",
   "listening2.wrong": "錯誤",

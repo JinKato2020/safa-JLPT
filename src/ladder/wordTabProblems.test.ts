@@ -63,8 +63,25 @@ test('N2・N1の表記は語句の見えてしまう注記と同義の表記を�
     const p = vocabWritingProblem('n1-v-1624', seed);
     checkMc(p, '耐える');
     assert.ok(!p?.choices.includes('堪える'));
-    const preference = vocabWritingProblem('n1-v-1164', seed);
-    checkMc(preference, '嗜好');
-    assert.equal(preference?.choices.filter((choice) => ['志向', '思考', '施行'].includes(choice)).length, 1);
+    const thought = vocabWritingProblem('n1-v-1162', seed);
+    checkMc(thought, '思考');
+    assert.equal(thought?.choices.filter((choice) => ['志向', '施行'].includes(choice)).length, 1);
+    assert.equal(vocabWritingProblem('n1-v-1164', seed), null); // 「嗜」は常用外
+  }
+});
+
+test('表記と文法の誤答に別表記・類義語・接続違いの別解を混ぜない', () => {
+  for (let seed = 1; seed <= 24; seed++) {
+    for (const [id, other] of [
+      ['n2-v-1405', '乗り換え'], ['n2-v-1406', '乗換'], ['n3-v-1537', '出合い'],
+      ['n3-v-1538', '出会い'], ['n1-v-1632', '巧妙'], ['n3-v-1009', '身体'], ['n5-v-333', '少し'],
+    ]) {
+      const p = vocabWritingProblem(id, seed);
+      assert.ok(p, id);
+      assert.ok(!p.choices.includes(other), `${id}/${seed}`);
+    }
+    const grammar = grammarMeaningProblem('n2-g-133', seed);
+    assert.match(grammar?.prompt ?? '', /ます形/);
+    assert.ok(grammar?.choices.every(choice => !/^depending on/i.test(choice)));
   }
 });

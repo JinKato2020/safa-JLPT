@@ -12,7 +12,7 @@ import { useAppState, useAppActions } from '../store/store';
 import { kanjiListFor, kanjiInfo } from '../kakitori/list';
 import { kakitoriReadingLine } from '../kakitori/prompt';
 import { kanjiPracticeReadings, kanjiPracticeRepresentative } from '../kanji/kanjiPractice';
-import { meaningIn } from '../data';
+import { kanjiGlossIn, meaningIn } from '../data';
 import { dictionaryItemById } from '../data/dictView';
 import { romajiOf, KANA_ROWS, kanaRowChars } from '../words/kana';
 import { buildEngineHtml } from '../kakitori/engineHtml';
@@ -124,7 +124,8 @@ export default function KakitoriScreen() {
   const l1 = meaningL1(state.settings);
   const exampleId = rep?.word ? vocabIdForWord(rep.word, rep.reading) : null;
   const exampleGloss = maskedWord && rep && rep.word !== char
-    ? (exampleId ? meaningIn(exampleId, l1) || dictionaryItemById(exampleId)?.meaning : undefined)
+    ? kanjiGlossIn(rep.word, l1, rep.reading)
+      || (exampleId ? meaningIn(exampleId, l1) || dictionaryItemById(exampleId)?.meaning : undefined)
       || kanjiPracticeReadings(char, level).flatMap((row) => row.examples)
         .find((row) => row.word === rep.word && row.reading === rep.reading)?.gloss
     : undefined;

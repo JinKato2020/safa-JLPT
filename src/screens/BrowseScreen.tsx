@@ -48,7 +48,7 @@ const hiraToKata = (s: string): string => s.replace(/[ぁ-ゖ]/g, (ch) => String
 
 // 漢字カードの音訓＋例語(KANJI_CARDS=正データ・読みごとに高頻度例語)。表示はローカル優先(リモート辞書の羅列を使わない)。
 // 1読み=1行: [音/訓][読み][先頭例語(語全体ルビ)][例語の英訳gloss]。詳細カードと同じ情報を辞書/単語タブにも。
-interface CardLine { tag: string; label: string; furiWord: string; word: string; gloss: string; }
+interface CardLine { tag: string; label: string; furiWord: string; word: string; reading?: string; gloss: string; }
 // カード表面はレベル適応: 自分のレベル(またはその漢字のレベル)以下の読みだけ。上の読みは詳細でのみ。
 function cardReadingLines(char: string, userLevel: string): CardLine[] {
   const face = cardFaceReadings(char, userLevel);
@@ -59,6 +59,7 @@ function cardReadingLines(char: string, userLevel: string): CardLine[] {
       label: r.type === 'on' ? hiraToKata(r.reading) : r.reading,
       furiWord: ex ? rubyForWord(ex.word, ex.reading) : '',
       word: ex?.word ?? '', // 例語そのもの(母語グロスの引き当てキー)
+      reading: ex?.reading,
       gloss: ex?.gloss ?? '', // 英語の簡潔gloss(母語訳が無い時のフォールバック)
     };
   });
@@ -79,7 +80,8 @@ export default function BrowseScreen() {
   // 母語(l1)の意味。無ければ undefined(=英語表示)。
   const nm = (key: string): string | undefined => (l1 && l1 !== 'en' ? meaningIn(key, l1) : undefined);
   // 漢字カード例語(会社 等)の母語グロス。無ければ undefined(=英語glossへフォールバック)。
-  const kg = (word: string): string | undefined => (l1 && l1 !== 'en' ? kanjiGlossIn(word, l1) : undefined);
+  const kg = (word: string, reading?: string): string | undefined =>
+    l1 !== 'en' ? kanjiGlossIn(word, l1, reading) : undefined;
 
   const route = useRoute();
   const params = (route.params ?? {}) as Partial<DictStackParamList['DictList'] & WordsStackParamList['WordList']>;
@@ -228,7 +230,7 @@ export default function BrowseScreen() {
       const norm = (str?: string) => (str ? str.replace(/[（(][^）)]*[）)]/g, '').replace(/\s|　/g, '') : '');
       // 訳は母語(l1)優先。無い時だけ英訳(表示JAと同一文の時のみ)にフォールバック。二言語は併記しない。
       const en = ex?.en && ja && norm(ex.ja) === norm(ja) ? ex.en : undefined;
-      const nex = l1 && l1 !== 'en' ? (authored ? authored.tr?.[l1] : exampleIn(item.id, l1)) : undefined;
+      const nex = l1 !== 'en' ? authored?.tr?.[l1] ?? exampleIn(item.id, l1) : undefined;
       return (
         <View style={s.row}>
           <View style={s.headRow}>
@@ -282,7 +284,7 @@ export default function BrowseScreen() {
                     <RubyText text={e.furiWord} style={s.readWord} rubyStyle={s.exampleRuby} rubyGate={rubyGate} />
                   </View>
                   {/* 例語の意味は母語(l1)優先・無ければ英語gloss。二言語併記はしない。 */}
-                  {(() => { const g = kg(e.word) ?? e.gloss; return g ? <Text style={s.readGloss} numberOfLines={1}>{g}</Text> : null; })()}
+                  {(() => { const g = kg(e.word, e.reading) ?? e.gloss; return g ? <Text style={s.readGloss} numberOfLines={1}>{g}</Text> : null; })()}
                 </View>
               ))}
             </View>
@@ -330,7 +332,7 @@ export default function BrowseScreen() {
         {renderSentence(item.exampleJa, target, gex)}
         {extras ? extras.map((ex, i) => (
           <View key={i} style={s.extraExample}>
-            {renderSentence(ex.ja, ex.target, ex.tr?.[l1] ?? ex.en)}
+            {renderSentence(ex.ja, ex.target, ex.tr?.[l1] ?? exampleIn(`${item.id}:${i + 1}`, l1) ?? ex.en)}
           </View>
         )) : grammarExtraFor(item.id).map((ex, i) => (
           <View key={i} style={s.extraExample}>

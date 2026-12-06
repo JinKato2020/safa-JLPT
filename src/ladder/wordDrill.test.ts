@@ -250,7 +250,7 @@ test('N2・N1の表記は同級の辞書IDから10問作り、かな語が優先
 test('語彙パズルの空欄は、語形とルビが答えに一致する場合だけ表示する', () => {
   for (const [level, id, word, reading, showExample] of [
     ['N2', 'n2-v-2', '差す', 'さす', false],
-    ['N1', 'n1-v-1578', '反る', 'そる', false],
+    ['N3', 'n3-v-569', '反る', 'そる', false],
     ['N5', 'n5-v-616', '毎月', 'まいげつ', false],
     ['N1', 'n1-v-1', '現像', 'げんぞう', true],
     ['N2', 'n2-v-1888', 'ローマ字', 'ローマじ', true],
@@ -274,6 +274,35 @@ test('語彙パズルの空欄は、語形とルビが答えに一致する場�
       tiles.splice(index, 1);
     }
     assert.ok(tiles.length >= 2);
+  }
+});
+
+test('練習レビューで指摘された文法の別解をタイルで組めない', () => {
+  const cases = {
+    N1: { 'n1-g-25': ['や'], 'n1-g-242': ['ようが'], 'n1-g-220': ['もなれば'] },
+    N2: { 'n2-g-190': ['ようは'], 'n2-g-58': ['ままに'], 'n2-g-171': ['といって'] },
+  };
+  for (const [level, casesById] of Object.entries(cases)) {
+    const review = new Map(Object.entries(casesById));
+    for (let seed = 1; seed <= 24; seed++) {
+      const questions = buildDrill('gBuild', level, review.size, seed, unit => review.has(unit.split('#')[0]) ? 0 : 1);
+      for (const problem of questions) {
+        assert.equal(problem.kind, 'gBuild');
+        if (problem.kind !== 'gBuild') continue;
+        const alternatives = review.get(problem.itemId.split('#')[0]);
+        assert.ok(alternatives, problem.itemId);
+        for (const variant of alternatives) {
+          const available = [...problem.tiles];
+          const assembled = toMorae(variant).every(tile => {
+            const index = available.indexOf(tile);
+            if (index < 0) return false;
+            available.splice(index, 1);
+            return true;
+          });
+          assert.ok(!assembled || toMorae(variant).length !== problem.answer.length, `${problem.itemId}/${seed}/${variant}`);
+        }
+      }
+    }
   }
 });
 

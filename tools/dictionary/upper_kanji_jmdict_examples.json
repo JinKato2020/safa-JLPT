@@ -9863,13 +9863,6 @@
       "wordReading": "ます",
       "gloss": "to increase",
       "referenceOnly": true
-    },
-    {
-      "type": "on",
-      "reading": "やく",
-      "word": "利益",
-      "wordReading": "りやく",
-      "gloss": "profit"
     }
   ],
   "n1-k-243": [
@@ -10401,7 +10394,7 @@
       "reading": "じょう",
       "word": "穣",
       "wordReading": "じょう",
-      "gloss": "10^28"
+      "gloss": "Japanese large-number unit equal to 10^28"
     }
   ],
   "n1-k-876": [
@@ -11526,15 +11519,7 @@
       "gloss": "founding of a state"
     }
   ],
-  "n2-k-331": [
-    {
-      "type": "on",
-      "reading": "き",
-      "word": "美肌",
-      "wordReading": "びき",
-      "gloss": "beautiful skin"
-    }
-  ],
+  "n2-k-331": [],
   "n1-k-883": [
     {
       "type": "kun",

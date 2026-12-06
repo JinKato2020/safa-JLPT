@@ -4,13 +4,18 @@ import { pickItems, nearDistractors, nearKanjiDistractors, buildVocabQuiz, build
 import { facetsForUnit } from '../review/facetMap.ts';
 import { kanjiListeningPool } from './kanjiListening.ts';
 import { kanjiListFor } from '../kakitori/list.ts';
+import { kanjiPracticeEligible, kanjiPracticeReadings, knownKanjiReadings } from '../kanji/kanjiPractice.ts';
 import { vocabListFor } from '../words/levelList.ts';
 import { normalizeKanaLookup } from '../words/kana.ts';
 
-test('全級の全字が聞き取りに出題でき、音声の語の別字や同音語を誤答にしない', () => {
+test('学習用の読みがある字から聞き取りを出題し、音声の語の別字や同音語を誤答にしない', () => {
   for (const level of ['N5', 'N4', 'N3', 'N2', 'N1'] as const) {
     const pool = kanjiListeningPool(level);
-    assert.deepEqual(pool.map((item) => item.char), kanjiListFor(level));
+    const chars = kanjiListFor(level);
+    const eligible = level === 'N1' || level === 'N2'
+      ? chars.filter((char) => kanjiPracticeEligible(char, level) && kanjiPracticeReadings(char, level).length)
+      : chars;
+    assert.deepEqual(pool.map((item) => item.char), eligible, level);
     const quiz = buildKanjiQuiz(pool, pool, seq([0.1, 0.7, 0.4, 0.9]));
     assert.equal(quiz.length, pool.length, level);
     for (const [i, question] of quiz.entries()) {
@@ -20,6 +25,19 @@ test('全級の全字が聞き取りに出題でき、音声の語の別字や�
       assert.equal(new Set(question.choices).size, 4);
       assert.ok(question.choices.every((char) => char === item.char
         || (!item.word.includes(char) && !item.sameSoundChars?.has(char))));
+    }
+  }
+});
+
+test('計・院・景の聞き取りで、別の読み方でも同音になる字を除く', () => {
+  for (const [level, char, reading, other] of [['N4', '計', 'けい', '京'], ['N4', '院', 'いん', '飲'], ['N3', '景', 'けい', '掛']]) {
+    assert.ok(knownKanjiReadings(other).includes(reading), other);
+    const pool = kanjiListeningPool(level);
+    const target = pool.find(item => item.char === char);
+    assert.ok(target?.sameSoundChars?.has(other), char);
+    for (let seed = 1; seed <= 24; seed++) {
+      const [question] = buildKanjiQuiz([target], pool, seq([seed / 25, 0.4, 0.8, 0.3]));
+      assert.ok(question && !question.choices.includes(other), `${char}/${seed}`);
     }
   }
 });

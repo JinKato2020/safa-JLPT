@@ -35,3 +35,30 @@ export function checkManifest(manifest: Manifest, actual: Record<string, { text:
 export function checkOrphanLexicon(lex: LexiconFile, validIds: Set<string>): string[] {
   return Object.keys(lex.items).filter((k) => !validIds.has(k));
 }
+
+const translationScripts: Record<string, RegExp> = {
+  ne: /\p{Script=Devanagari}/u, hi: /\p{Script=Devanagari}/u, my: /\p{Script=Myanmar}/u,
+  bn: /\p{Script=Bengali}/u, th: /\p{Script=Thai}/u, ko: /\p{Script=Hangul}/u,
+  zh: /\p{Script=Han}/u, zh2: /\p{Script=Han}/u, id: /\p{Script=Latin}/u, vi: /\p{Script=Latin}/u,
+};
+const foreignScripts = ['ne', 'my', 'bn', 'th', 'ko'].map(lang => translationScripts[lang]);
+
+export function checkLexiconTranslations(lex: LexiconFile): string[] {
+  const problems: string[] = [];
+  for (const [id, entry] of Object.entries(lex.items)) for (const [lang, value] of Object.entries(entry)) {
+    const expected = translationScripts[lang];
+    if (!value.trim() || /<\/?[a-z][^<>]*>/i.test(value)) {
+      problems.push(`${id}#${lang}: blank or HTML tag`);
+      continue;
+    }
+    if (!expected) continue;
+    // 元の日本語表現を示す漢字・かなと、共有の句読点・ローマ字は判定から除く。
+    const letters = value.match(/\p{L}/gu)?.join('') ?? '';
+    const validMarker = lang === 'my' && value.trim() === '၏'; // ミャンマー語の所有・連体の標識
+    if ((!expected.test(letters) && !validMarker) || foreignScripts.some(script => script.source !== expected.source && script.test(letters))
+      || (lang === 'my' && /(?:^|[\s၊။(])\u1031/.test(value))) {
+      problems.push(`${id}#${lang}: unexpected script or Myanmar vowel order`);
+    }
+  }
+  return problems;
+}

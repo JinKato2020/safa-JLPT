@@ -45,12 +45,19 @@ test('advanced kanji cards display learning readings with one matching example e
   assert.deepEqual(dictionaryKanjiCard('県')!.readings.map(r => r.reading), ['けん']);
   assert.deepEqual(dictionaryKanjiCard('齢')!.readings.map(r => r.reading), ['れい']);
   assert.equal(DICTIONARY_KANJI.find(item => item.char === '齢')?.kun, '');
-  assert.equal(dictionaryKanjiCard('崚')!.readings[0]?.examples[0]?.word, '崚層');
   for (const item of DICTIONARY_KANJI.filter(k => k.level === 'N1' || k.level === 'N2')) {
     const {readings} = dictionaryKanjiCard(item.char)!;
-    assert.ok(readings.length > 0, item.char);
     assert.ok(readings.every(r => r.examples.length === 1), item.char);
   }
+});
+
+test('advanced kanji remain searchable when their only examples are rare', () => {
+  assert.deepEqual(dictionaryKanjiCard('崚')!.readings, []);
+  assert.ok(dictionaryKanjiCard('崚')!.glossShort);
+  assert.ok(!dictionaryKanjiCard('肌')!.readings.some(r => r.reading === 'き'));
+  assert.ok(!dictionaryKanjiCard('益')!.readings.some(r => r.reading === 'やく'));
+  assert.ok(dictionaryKanjiCard('益')!.readings.some(r => r.reading === 'えき'));
+  assert.equal(dictionaryKanjiCard('叫')!.readings.find(r => r.reading === 'きょう')?.examples[0]?.word, '絶叫');
 });
 
 test('every N1 and N2 vocabulary card has a Japanese example and its English translation', () => {

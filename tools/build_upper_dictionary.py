@@ -143,15 +143,20 @@ def kanji_examples(rows, vocab, *, use_jmdict=True):
 
 
 def study_kanji(rows, examples):
-    """出典付きの表外用例は校閲データに残し、学習カードは普段使う読みを優先する。"""
+    """上級の学習カードには、例語を学習用に採用できる読みだけを載せる。"""
+    excluded = set(read(EDITORIAL / "upper_kanji_excluded_examples.json"))
     published_rows, published_examples = [], {}
     for row in rows:
         target = row["id"]
         pairs = [(kind, rd, ex) for kind in ("on", "kun")
                  for rd, ex in examples.get(target, {}).get(kind, {}).items()]
         study_pairs = [(kind, rd, ex) for kind, rd, ex in pairs if not ex.get("referenceOnly")]
-        # 特殊な字にも、空欄を避けるため辞書で確認された代表の一例を残す。
-        for kind, rd, ex in study_pairs or pairs[:1]:
+        if row["level"] in ("N1", "N2"):
+            study_pairs = [(kind, rd, ex) for kind, rd, ex in study_pairs
+                           if f'{ex["word"]}|{kana(ex["reading"])}' not in excluded]
+        else:
+            study_pairs = study_pairs or pairs[:1]
+        for kind, rd, ex in study_pairs:
             published_examples.setdefault(target, {}).setdefault(kind, {})[rd] = {
                 k: ex[k] for k in ("word", "reading", "gloss")
             }
@@ -168,16 +173,17 @@ def study_kanji(rows, examples):
 
 
 def kanji_quiz_constraints(rows, examples):
-    """補正漢字の出題から、別の正しい読みと同音語の字を除くための索引。"""
-    added = {row["char"]: row["id"] for row in rows if "-k-x" in row["id"]}
+    """掲載外でも正しい読みや同音語を、上級・補正漢字の誤答から除く。"""
+    curated = {row["char"]: row["id"] for row in rows
+               if row["level"] in ("N1", "N2") or "-k-x" in row["id"]}
     reference = read(ROOT / "dict" / "ja-kanji.json")
     other_readings = {
         row["char"]: sorted({kana(reading) for reading in row["on"] + row["kun"]})
-        for row in reference if row["char"] in added
+        for row in reference if row["char"] in curated
     }
     audio_readings = {
         kana(example["reading"])
-        for target in added.values()
+        for target in curated.values()
         for group in examples.get(target, {}).values()
         for example in group.values()
     }

@@ -292,6 +292,7 @@
   "listening2.start_btn": "শোনা শুরু করুন",
   "listening2.prompt_vocab": "অডিও শুনে শব্দ নির্বাচন করুন",
   "listening2.prompt_kanji": "অডিও শুনে কাঞ্জি নির্বাচন করুন",
+  "listening2.prompt_kanji_word": "শব্দটি শুনে তাতে ব্যবহৃত কাঞ্জিটি বেছে নিন।",
   "listening2.again": "🔊 আবার",
   "listening2.correct": "সঠিক",
   "listening2.wrong": "ভুল",

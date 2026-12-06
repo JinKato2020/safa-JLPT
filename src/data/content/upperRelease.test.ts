@@ -140,6 +140,24 @@ test('上級の読解は本文と図表を保持し、設問順のまま一括�
   assert.equal(gradeSet(answers, set.questions).correctCount, source.questions.length);
 });
 
+test('N1・N2の新しい情報検索を各20回分読み込み、図表付きの二問を採点できる', () => {
+  const ids = new Set(releaseIds.infoSearchSets);
+  for (const level of ['N1', 'N2'] as const) {
+    const materials = readingItemsForSub(level, 'joho').filter((item) => ids.has(item.id));
+    assert.equal(materials.length, 20, level);
+    const sets = materials.map((item) => presentPassageSet(readingToSet(item)));
+    if (level === 'N2') {
+      assert.equal(sets.filter((set) => set.figure?.blocks?.some((block) => block.type === 'flow')).length, 4);
+    }
+    for (const set of sets) {
+      assert.ok(set.figure?.blocks?.length, set.id);
+      assert.equal(set.questions.length, DOKKAI_BLUEPRINT[level].joho, set.id);
+      assert.equal(gradeSet(set.questions.map((q) => q.answerIndex), set.questions).correctCount, 2, set.id);
+      assert.ok(set.questions.every((q) => q.explain && q.evidence?.length), set.id);
+    }
+  }
+});
+
 test('聴解の読み上げで番号と選択肢がずれない', () => {
   const source = listeningItemsForSub('N2', 'sokuji')[0];
   const clip = presentListeningClip(source, () => 0);

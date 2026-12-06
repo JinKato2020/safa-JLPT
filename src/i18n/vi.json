@@ -292,6 +292,7 @@
   "listening2.start_btn": "Bắt đầu nghe",
   "listening2.prompt_vocab": "Nghe âm thanh và chọn từ vựng",
   "listening2.prompt_kanji": "Nghe âm thanh và chọn Kanji",
+  "listening2.prompt_kanji_word": "Nghe từ rồi chọn chữ kanji có trong từ đó.",
   "listening2.again": "🔊 Nghe lại",
   "listening2.correct": "Chính xác",
   "listening2.wrong": "Sai",

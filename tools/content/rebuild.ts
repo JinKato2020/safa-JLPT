@@ -5,6 +5,7 @@ import { readFileSync, writeFileSync, mkdirSync, readdirSync, statSync } from 'n
 import { join } from 'node:path';
 import { buildManifest } from './manifest.ts';
 import { buildUpperRelease } from './buildUpperRelease.ts';
+import { checkLexiconTranslations } from './validate.ts';
 import { loadPracticeCatalog, practiceLevelForPath, readPracticeFile } from '../../src/data/content/practiceContent.ts';
 import { PRACTICE_BASELINE } from '../../src/data/content/practiceBaseline.ts';
 
@@ -25,6 +26,10 @@ function main() {
     let count = 0;
     if (rel.endsWith('.json')) {
       const j = JSON.parse(text);
+      if (/^lexicon\/(?:meaning|example|exampleGrammar|kanjigloss)_/.test(rel)) {
+        const issues = checkLexiconTranslations(j);
+        if (issues.length) throw new Error(`${rel}: ${issues.join(', ')}`);
+      }
       // 上級の試作を含む正本はここで除外し、採用済みIDだけを upper/released.json に収録する。
       if (rel.startsWith('problems/') && ['N2', 'N1'].includes(j.level)) continue;
       if (rel.startsWith('practice/')) {

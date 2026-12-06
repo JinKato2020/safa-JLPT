@@ -9,8 +9,8 @@ const examPath = 'upper/released.json';
 const vocab = { id: 'n2-v-999991', word: '模型棚', reading: 'もけいだな', meaning: 'shelf for models', example: { ja: '模型棚に船を置いた。' } };
 const grammar = { id: 'n2-g-999991', point: '～すべく', meaning: 'in order to', exampleJa: '調査すべく現地に向かった。', blank: { target: 'すべく', reading: 'すべく' } };
 const strokeData = { strokes: ['M 1 1 L 3 3 Z'], medians: [[[1, 1], [3, 3]]] };
-const kanji = { id: 'n2-k-999991', char: '鱻', on: 'セン', kun: '', meaning: 'fresh', strokes: 1,
-  examples: { on: { せん: { word: '鱻魚', reading: 'せんぎょ', gloss: 'fresh fish' } } }, strokeData };
+const kanji = { id: 'n2-k-999991', char: '曖', on: 'アイ', kun: '', meaning: 'vague', strokes: 1,
+  examples: { on: { あい: { word: '曖昧', reading: 'あいまい', gloss: 'vague' } } }, strokeData };
 const practice = { schema: 1, level: 'N2', vocab: [vocab], grammar: [grammar], kanji: [kanji] };
 
 test('異なる級、重複ID、不整合の例語・筆順を検出する', () => {
@@ -64,8 +64,8 @@ test('同じビルドにOTA差分を適用すると、試験と練習の出題�
   assert.equal(buildDrill('gBuild', 'N2', 1, 1, priority)[0]?.itemId, `${grammar.id}#gbuild`);
   assert.ok(kanjiListFor('N2').includes(kanji.char));
   assert.deepEqual(JSON.parse(await fetchCharData(kanji.char)), strokeData);
-  assert.equal(kanjiPracticeReadings(kanji.char, 'N2')[0]?.examples[0]?.reading, 'せんぎょ');
-  assert.equal(kanjiListeningPool('N2').find((item) => item.char === kanji.char)?.reading, 'せんぎょ');
+  assert.equal(kanjiPracticeReadings(kanji.char, 'N2')[0]?.examples[0]?.reading, 'あいまい');
+  assert.equal(kanjiListeningPool('N2').find((item) => item.char === kanji.char)?.reading, 'あいまい');
   assert.ok(daimonUnitIds('N2', 'kanji_read', 'learn').includes('N2-ota-fixture'));
   const q = questionForUnit('N2-ota-fixture', () => 0.5);
   assert.equal(q?.choices[q.answerIndex], 'もけいだな');

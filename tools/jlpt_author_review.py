@@ -120,15 +120,29 @@ def check_solution(block, visible, orders, result):
 
 def review(block, command):
     packet, orders = review_packet(block)
+    dialogue_instruction = ()
+    listening_instruction = ()
     if "-L" in block["id"]:
         # The spoken section is the evidence. The introduction may describe the setting.
         visible = "\n".join(line for line in block["body"].splitlines() if not line.startswith("案内："))
+        listening_instruction = (
+            "短い肢にした結果、「最初に」「全員」「一部」「担当者」などの範囲や順序が曖昧になり、"
+            "別の肢も同じ行動を表していないか確かめてください。即時応答は、直接の返事だけでなく、"
+            "丁寧な訂正・婉曲な返事・引き継ぎの一手として自然に成立する別肢も検討してください。",
+        )
+        if block.get("話し言葉配分", {}).get("対話"):
+            dialogue_instruction = (
+                "会話の短い発話が直前の発言に応じているか、会話を前に進めるかも読んでください。"
+                "相づちの水増し、説明の朗読になっている箇所、最後の確認の一言だけで解ける箇所は「指摘」に書いてください。",
+            )
     else:
         visible = block["body"]
     result = ask(command, "\n".join((
         "JLPTの原稿を受験者として解く独立校閲です。正答表や執筆側の説明はありません。",
         "文面・発話から一意に成立する肢を選んでください。成立する別解、根拠不足、場面にない前提、"
         "本文を使わずに解ける手掛かり、複数問で同じ判断を問う箇所は必ず「指摘」に書いてください。",
+        *listening_instruction,
+        *dialogue_instruction,
         "決められないときは「選んだ肢」をnullにします。理由を埋めるための推測は避けてください。",
         "選んだ肢と誤答の根拠は意味を判断できる長さ（4字以上）の連続した原文を引用します。"
         "案内、設問、選択肢は引用元に含めません。",

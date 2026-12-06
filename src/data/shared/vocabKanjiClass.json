@@ -18560,10 +18560,7 @@
    }
   },
   "n3-v-1414": {
-   "class": "kana_only",
-   "beyondKanji": [
-    "唯"
-   ]
+   "class": "kana"
   },
   "n3-v-1415": {
    "class": "kana"

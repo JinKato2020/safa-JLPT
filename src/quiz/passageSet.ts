@@ -6,15 +6,19 @@ import { isUpperLevel, type Level } from '../engine/engine';
 export interface FigureTable { caption?: string; columns: string[]; rows: string[][] }
 export interface FigureBadge { label?: string; value: string }
 export interface FigureField { label: string; value: string }
+export type FigureFlowNode =
+  | { prompt: string; branches: { label: string; next: FigureFlowNode }[] }
+  | { outcome: string; detail?: string };
 // 情報検索の1ブロック(縦カードで描画)。type ごとに使うフィールドだけ持つ(未使用は省略)。
-// route=経路図(N5型)/card=ポスターの1オプション(N4型)/notice=掲示板の1お知らせ(N3型)/table=グリッド。
+// route=一本道の手順、flow=条件の分岐、card=案内、notice=注意書き、table=表。
 export interface FigureBlock {
-  type: 'route' | 'card' | 'notice' | 'table';
+  type: 'route' | 'card' | 'notice' | 'table' | 'flow';
   title?: string;          // ルート名/オプション名/イベント名/お知らせ見出し
   source?: string;         // notice: ＜〜より＞ の出所
   badges?: FigureBadge[];  // 要点チップ(route の 時間/お金 など)
   steps?: string[];        // route: 経路の各地点(順番)。edges で連結表示
   edges?: string[];        // route: steps 間の移動(例「バス 45分」)。長さ = steps.length-1
+  flow?: FigureFlowNode;   // flow: 条件と分岐先、または到達する候補
   fields?: FigureField[];  // card: 曜日/時間/料金/予約 等の key:value 行
   lines?: string[];        // notice: 本文の各行(プローズ)
   table?: FigureTable;     // table: グリッド1枚

@@ -4,7 +4,7 @@ import { effectiveP, type ItemState, type Level } from '../engine/engine';
 import { makeFormQuestion } from '../kanji/kanjiForm';
 import { kanjiPracticeForm } from '../kanji/kanjiPracticeForm';
 import { makeRecognitionQuestion } from '../kanji/kanjiRecognition';
-import { kanjiMeaningAllowed, kanjiPracticeReadings } from '../kanji/kanjiPractice';
+import { kanjiMeaningAllowed, kanjiPracticeEligible, kanjiPracticeReadings } from '../kanji/kanjiPractice';
 import { buildKanjiQuiz, buildVocabQuiz, vocabListeningPool, type LQQuestion } from '../listening/listeningQuiz';
 import { kanjiListeningPool } from '../listening/kanjiListening';
 import { facetsForUnit } from '../review/facetMap';
@@ -42,9 +42,9 @@ export function practiceCandidates(
 ): PracticeProblem[] {
   const priority = (id: string) => practicePriority(mastery, id, now, items[id]);
   const word = (kind: Exclude<DrillKind, 'mixed'>) =>
-    buildDrill(kind, level, 5, Math.floor(rng() * 0xffff) + 1, priority)[0];
+    buildDrill(kind, level, 5, Math.floor(rng() * 0xffff) + 1, priority, l1)[0];
 
-  const kanjiItems = levelListFor('kanji', level) as KanjiItem[];
+  const kanjiItems = (levelListFor('kanji', level) as KanjiItem[]).filter(k => kanjiPracticeEligible(k.char, level));
   const kanji = kanjiItems.map(k => {
     const meaning = meaningIn(k.char, l1) ?? k.meaning ?? '';
     return {
@@ -89,8 +89,9 @@ export function practiceCandidates(
 
   const listen = (kind: 'kanji' | 'vocab') => {
     const wrap = (audio: LQQuestion | undefined, ref: SaveRef): PracticeChoice | null => audio ? ({
-      ...audio, kind: 'practiceChoice', itemId: audio.answerId, instruction: `listening2.prompt_${kind}`,
-      audio, ref, feedback: audio.audioReading,
+      ...audio, kind: 'practiceChoice', itemId: audio.answerId,
+      instruction: audio.audioWord ? 'listening2.prompt_kanji_word' : `listening2.prompt_${kind}`,
+      audio, ref, feedback: audio.audioWord ? `${audio.audioWord}（${audio.audioReading}）` : audio.audioReading,
     }) : null;
     return kind === 'kanji'
       ? choose(kanjiAudio, k => k.char, k => wrap(buildKanjiQuiz([k], kanjiAudio, rng)[0], refFor(k.id)), k => k.char === focusChar)

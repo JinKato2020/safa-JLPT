@@ -50,6 +50,16 @@ class BlindReviewTest(unittest.TestCase):
                 author.review(self.block, ["fixture"])
         ask.assert_called_once()
 
+    def test_listening_review_checks_dialogue_without_disclosing_the_assignment(self):
+        self.block["id"] = "N2-L2xx"
+        self.block["話し言葉配分"] = {"対話": True, "決め手の発話": 4}
+        del self.block["questions"][0]["readingReview"]
+        with patch.object(author, "ask", return_value=self.solution(1, "終盤の確認だけで答えが分かる")) as ask:
+            with self.assertRaisesRegex(ValueError, "終盤の確認だけで答えが分かる"):
+                author.review(self.block, ["fixture"])
+        self.assertIn("相づちの水増し", ask.call_args.args[1])
+        self.assertNotIn("決め手の発話", ask.call_args.args[1])
+
     def test_last_paragraph_that_gives_away_answer_rejects(self):
         only_correct = [self.order.index(1) + 1]
         with patch.object(author, "ask", side_effect=[self.solution(), {"残る肢": only_correct, "理由": "条件がすべてある"}]):
