@@ -12,6 +12,11 @@
 create index if not exists tel_event_anon on public.tel_event (anon_id);
 create index if not exists tel_mock_anon  on public.tel_mock  (anon_id);
 
+-- 概要・地域別集計は、端末ごとに最後にログインしたアカウントを取得する。
+create index if not exists tel_snapshot_latest_account_by_anon
+  on public.tel_snapshot (anon_id, created_at desc) include (account_id)
+  where account_id is not null;
+
 -- 統計情報を更新して、プランナに新しい索引を使わせる。
 analyze public.tel_event;
 analyze public.tel_mock;

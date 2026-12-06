@@ -15,6 +15,16 @@ test('each higher level retains every earlier family, kanji and example word', (
  const input = ['radicals-lessons.js', 'radicals-additions.js'].map(name => fs.readFileSync(path.join(preview, name), 'utf8'));
  const renderer = fs.readFileSync(path.join(preview, 'radicals-n5.js'), 'utf8');
  const lessons = vm.runInNewContext([...input, renderer.slice(0, renderer.indexOf('const appLesson')), 'lessons'].join('\n'));
+ const audioSource = fs.readFileSync(path.join(preview, 'radicals-audio.js'), 'utf8');
+ const audio = vm.runInNewContext(audioSource + ';RADICAL_AUDIO_IDS');
+ const audioDirectory = path.join(__dirname, '../assets/audio/vocab');
+ for (const lesson of lessons) {
+  const examples = [...lesson.words, ...lesson.cards.flatMap(card => card.word ? [card.word] : [])];
+  for (const [word, reading] of examples) {
+   const id = audio[`${word}|${reading}`];
+   assert.ok(id && fs.existsSync(path.join(audioDirectory, `${id}.mp3`)), `${lesson.id}: ${word}（${reading}）`);
+  }
+ }
  assert.equal(new Set(lessons.map(lesson => lesson.id)).size, lessons.length);
  let prior = new Map();
  for (const level of ['N5', 'N4', 'N3', 'N2', 'N1']) {

@@ -1,0 +1,1058 @@
+{
+  "as_of": "2026-11-06",
+  "cohort": "2026-10-09 through 2026-11-05 (first observed, not confirmed installations)",
+  "notes": [
+    "Counts exclude known developer identities where indicated by scope.",
+    "First-seen counts and RevenueCat customer IDs are not store downloads.",
+    "D1/D7 exact-day and D7-or-later metrics are distinct.",
+    "Zero-use one-snapshot iOS identities may include telemetry identity noise."
+  ],
+  "results": {
+    "funnel": [
+      {
+        "result": {
+          "asof": "2026-11-06",
+          "counts": [
+            {
+              "scope": "all_observed_28d",
+              "paywall": 12,
+              "answered": 48,
+              "completed": 39,
+              "registered": 43,
+              "d1_eligible": 169,
+              "d7_eligible": 125,
+              "study_screen": 66,
+              "account_screen": 61,
+              "observed_people": 172,
+              "onboarding_event": 95,
+              "reminder_enabled": 0,
+              "d1_exact_returned": 24,
+              "d7_exact_returned": 5,
+              "d7_or_later_returned": 9,
+              "visible_in_dashboard": 62,
+              "onboarding_or_profile": 97,
+              "returned_on_other_day": 33,
+              "completed_on_multiple_days": 8,
+              "active_last_7d_including_today": 55,
+              "median_first_answer_receipt_delay_sec": 396
+            },
+            {
+              "scope": "all_time_excluding_known_developers",
+              "paywall": 25,
+              "answered": 68,
+              "completed": 57,
+              "registered": 67,
+              "d1_eligible": 292,
+              "d7_eligible": 248,
+              "study_screen": 89,
+              "account_screen": 85,
+              "observed_people": 300,
+              "onboarding_event": 136,
+              "reminder_enabled": 1,
+              "d1_exact_returned": 33,
+              "d7_exact_returned": 11,
+              "d7_or_later_returned": 25,
+              "visible_in_dashboard": 93,
+              "onboarding_or_profile": 140,
+              "returned_on_other_day": 57,
+              "completed_on_multiple_days": 17,
+              "active_last_7d_including_today": 63,
+              "median_first_answer_receipt_delay_sec": 399
+            },
+            {
+              "scope": "excluding_known_developers_28d",
+              "paywall": 12,
+              "answered": 48,
+              "completed": 39,
+              "registered": 43,
+              "d1_eligible": 169,
+              "d7_eligible": 125,
+              "study_screen": 66,
+              "account_screen": 61,
+              "observed_people": 172,
+              "onboarding_event": 95,
+              "reminder_enabled": 0,
+              "d1_exact_returned": 24,
+              "d7_exact_returned": 5,
+              "d7_or_later_returned": 9,
+              "visible_in_dashboard": 62,
+              "onboarding_or_profile": 97,
+              "returned_on_other_day": 33,
+              "completed_on_multiple_days": 8,
+              "active_last_7d_including_today": 55,
+              "median_first_answer_receipt_delay_sec": 396
+            }
+          ],
+          "segments": [
+            {
+              "people": 82,
+              "segment": "1.1.0",
+              "answered": 16,
+              "completed": 15,
+              "dimension": "first_version",
+              "onboarded": 44,
+              "repeat_days": 11
+            },
+            {
+              "people": 29,
+              "segment": "1.2.4",
+              "answered": 11,
+              "completed": 7,
+              "dimension": "first_version",
+              "onboarded": 20,
+              "repeat_days": 5
+            },
+            {
+              "people": 19,
+              "segment": "1.1.75",
+              "answered": 6,
+              "completed": 6,
+              "dimension": "first_version",
+              "onboarded": 9,
+              "repeat_days": 6
+            },
+            {
+              "people": 13,
+              "segment": "1.2.2",
+              "answered": 5,
+              "completed": 3,
+              "dimension": "first_version",
+              "onboarded": 8,
+              "repeat_days": 4
+            },
+            {
+              "people": 12,
+              "segment": "1.1.78",
+              "answered": 4,
+              "completed": 3,
+              "dimension": "first_version",
+              "onboarded": 5,
+              "repeat_days": 3
+            },
+            {
+              "people": 8,
+              "segment": "1.1.80",
+              "answered": 6,
+              "completed": 5,
+              "dimension": "first_version",
+              "onboarded": 7,
+              "repeat_days": 2
+            },
+            {
+              "people": 3,
+              "segment": "1.2.1",
+              "answered": 0,
+              "completed": 0,
+              "dimension": "first_version",
+              "onboarded": 2,
+              "repeat_days": 0
+            },
+            {
+              "people": 2,
+              "segment": "1.1.77",
+              "answered": 0,
+              "completed": 0,
+              "dimension": "first_version",
+              "onboarded": 1,
+              "repeat_days": 1
+            },
+            {
+              "people": 2,
+              "segment": "1.1.79",
+              "answered": 0,
+              "completed": 0,
+              "dimension": "first_version",
+              "onboarded": 0,
+              "repeat_days": 1
+            },
+            {
+              "people": 1,
+              "segment": "1.2.3",
+              "answered": 0,
+              "completed": 0,
+              "dimension": "first_version",
+              "onboarded": 1,
+              "repeat_days": 0
+            },
+            {
+              "people": 1,
+              "segment": "1.1.76",
+              "answered": 0,
+              "completed": 0,
+              "dimension": "first_version",
+              "onboarded": 0,
+              "repeat_days": 0
+            },
+            {
+              "people": 58,
+              "segment": "",
+              "answered": 1,
+              "completed": 0,
+              "dimension": "language",
+              "onboarded": 2,
+              "repeat_days": 1
+            },
+            {
+              "people": 51,
+              "segment": "en",
+              "answered": 20,
+              "completed": 16,
+              "dimension": "language",
+              "onboarded": 41,
+              "repeat_days": 14
+            },
+            {
+              "people": 21,
+              "segment": "zh",
+              "answered": 3,
+              "completed": 2,
+              "dimension": "language",
+              "onboarded": 17,
+              "repeat_days": 3
+            },
+            {
+              "people": 13,
+              "segment": "vi",
+              "answered": 10,
+              "completed": 10,
+              "dimension": "language",
+              "onboarded": 13,
+              "repeat_days": 5
+            },
+            {
+              "people": 9,
+              "segment": "id",
+              "answered": 6,
+              "completed": 6,
+              "dimension": "language",
+              "onboarded": 9,
+              "repeat_days": 3
+            },
+            {
+              "people": 7,
+              "segment": "ja",
+              "answered": 0,
+              "completed": 0,
+              "dimension": "language",
+              "onboarded": 3,
+              "repeat_days": 0
+            },
+            {
+              "people": 4,
+              "segment": "ne",
+              "answered": 4,
+              "completed": 3,
+              "dimension": "language",
+              "onboarded": 4,
+              "repeat_days": 3
+            },
+            {
+              "people": 3,
+              "segment": "zh2",
+              "answered": 1,
+              "completed": 1,
+              "dimension": "language",
+              "onboarded": 3,
+              "repeat_days": 2
+            },
+            {
+              "people": 2,
+              "segment": "th",
+              "answered": 2,
+              "completed": 1,
+              "dimension": "language",
+              "onboarded": 2,
+              "repeat_days": 1
+            },
+            {
+              "people": 2,
+              "segment": "ko",
+              "answered": 0,
+              "completed": 0,
+              "dimension": "language",
+              "onboarded": 1,
+              "repeat_days": 1
+            },
+            {
+              "people": 1,
+              "segment": "bn",
+              "answered": 0,
+              "completed": 0,
+              "dimension": "language",
+              "onboarded": 1,
+              "repeat_days": 0
+            },
+            {
+              "people": 1,
+              "segment": "my",
+              "answered": 1,
+              "completed": 0,
+              "dimension": "language",
+              "onboarded": 1,
+              "repeat_days": 0
+            },
+            {
+              "people": 115,
+              "segment": "ios",
+              "answered": 30,
+              "completed": 27,
+              "dimension": "platform",
+              "onboarded": 47,
+              "repeat_days": 22
+            },
+            {
+              "people": 57,
+              "segment": "android",
+              "answered": 18,
+              "completed": 12,
+              "dimension": "platform",
+              "onboarded": 50,
+              "repeat_days": 11
+            }
+          ],
+          "daily_new": [
+            {
+              "people": 2,
+              "answered": 1,
+              "completed": 1,
+              "first_day": "2026-10-09",
+              "onboarded": 1
+            },
+            {
+              "people": 1,
+              "answered": 0,
+              "completed": 0,
+              "first_day": "2026-10-10",
+              "onboarded": 1
+            },
+            {
+              "people": 1,
+              "answered": 0,
+              "completed": 0,
+              "first_day": "2026-10-11",
+              "onboarded": 1
+            },
+            {
+              "people": 1,
+              "answered": 0,
+              "completed": 0,
+              "first_day": "2026-10-12",
+              "onboarded": 0
+            },
+            {
+              "people": 2,
+              "answered": 0,
+              "completed": 0,
+              "first_day": "2026-10-13",
+              "onboarded": 1
+            },
+            {
+              "people": 4,
+              "answered": 2,
+              "completed": 2,
+              "first_day": "2026-10-14",
+              "onboarded": 3
+            },
+            {
+              "people": 6,
+              "answered": 0,
+              "completed": 0,
+              "first_day": "2026-10-15",
+              "onboarded": 4
+            },
+            {
+              "people": 2,
+              "answered": 0,
+              "completed": 0,
+              "first_day": "2026-10-16",
+              "onboarded": 1
+            },
+            {
+              "people": 1,
+              "answered": 0,
+              "completed": 0,
+              "first_day": "2026-10-17",
+              "onboarded": 1
+            },
+            {
+              "people": 7,
+              "answered": 0,
+              "completed": 0,
+              "first_day": "2026-10-19",
+              "onboarded": 2
+            },
+            {
+              "people": 1,
+              "answered": 0,
+              "completed": 0,
+              "first_day": "2026-10-20",
+              "onboarded": 1
+            },
+            {
+              "people": 3,
+              "answered": 1,
+              "completed": 1,
+              "first_day": "2026-10-21",
+              "onboarded": 1
+            },
+            {
+              "people": 12,
+              "answered": 1,
+              "completed": 1,
+              "first_day": "2026-10-22",
+              "onboarded": 4
+            },
+            {
+              "people": 11,
+              "answered": 3,
+              "completed": 3,
+              "first_day": "2026-10-23",
+              "onboarded": 5
+            },
+            {
+              "people": 3,
+              "answered": 2,
+              "completed": 2,
+              "first_day": "2026-10-24",
+              "onboarded": 2
+            },
+            {
+              "people": 10,
+              "answered": 3,
+              "completed": 2,
+              "first_day": "2026-10-25",
+              "onboarded": 4
+            },
+            {
+              "people": 16,
+              "answered": 3,
+              "completed": 3,
+              "first_day": "2026-10-26",
+              "onboarded": 11
+            },
+            {
+              "people": 14,
+              "answered": 4,
+              "completed": 4,
+              "first_day": "2026-10-27",
+              "onboarded": 6
+            },
+            {
+              "people": 15,
+              "answered": 7,
+              "completed": 5,
+              "first_day": "2026-10-28",
+              "onboarded": 9
+            },
+            {
+              "people": 13,
+              "answered": 5,
+              "completed": 5,
+              "first_day": "2026-10-29",
+              "onboarded": 10
+            },
+            {
+              "people": 4,
+              "answered": 2,
+              "completed": 1,
+              "first_day": "2026-10-30",
+              "onboarded": 2
+            },
+            {
+              "people": 10,
+              "answered": 3,
+              "completed": 2,
+              "first_day": "2026-10-31",
+              "onboarded": 6
+            },
+            {
+              "people": 7,
+              "answered": 1,
+              "completed": 1,
+              "first_day": "2026-11-01",
+              "onboarded": 5
+            },
+            {
+              "people": 3,
+              "answered": 1,
+              "completed": 0,
+              "first_day": "2026-11-02",
+              "onboarded": 3
+            },
+            {
+              "people": 14,
+              "answered": 6,
+              "completed": 4,
+              "first_day": "2026-11-03",
+              "onboarded": 8
+            },
+            {
+              "people": 6,
+              "answered": 1,
+              "completed": 0,
+              "first_day": "2026-11-04",
+              "onboarded": 3
+            },
+            {
+              "people": 3,
+              "answered": 2,
+              "completed": 2,
+              "first_day": "2026-11-05",
+              "onboarded": 2
+            }
+          ],
+          "known_developer_people": 4
+        }
+      }
+    ],
+    "verify": [
+      {
+        "result": {
+          "delay": {
+            "median_setup_to_study_seconds": 36
+          },
+          "strata": [
+            {
+              "people": 54,
+              "answered": 17,
+              "platform": "android",
+              "completed": 12,
+              "onboarded": 48,
+              "screen_events": 48,
+              "language_state": "UI language recorded",
+              "changed_profile": 48,
+              "one_snapshot_only": 0,
+              "app_session_events": 54,
+              "zero_recorded_usage": 4
+            },
+            {
+              "people": 55,
+              "answered": 0,
+              "platform": "ios",
+              "completed": 0,
+              "onboarded": 0,
+              "screen_events": 0,
+              "language_state": "UI language missing",
+              "changed_profile": 0,
+              "one_snapshot_only": 55,
+              "app_session_events": 0,
+              "zero_recorded_usage": 55
+            },
+            {
+              "people": 60,
+              "answered": 30,
+              "platform": "ios",
+              "completed": 27,
+              "onboarded": 47,
+              "screen_events": 47,
+              "language_state": "UI language recorded",
+              "changed_profile": 45,
+              "one_snapshot_only": 7,
+              "app_session_events": 57,
+              "zero_recorded_usage": 11
+            },
+            {
+              "people": 3,
+              "answered": 1,
+              "platform": "android",
+              "completed": 0,
+              "onboarded": 2,
+              "screen_events": 2,
+              "language_state": "UI language missing",
+              "changed_profile": 2,
+              "one_snapshot_only": 1,
+              "app_session_events": 1,
+              "zero_recorded_usage": 2
+            }
+          ],
+          "screens": [
+            {
+              "people": 97,
+              "screen": "ホーム",
+              "visits": 592
+            },
+            {
+              "people": 69,
+              "screen": "StudyHome",
+              "visits": 509
+            },
+            {
+              "people": 61,
+              "screen": "Account",
+              "visits": 116
+            },
+            {
+              "people": 61,
+              "screen": "WordsHome",
+              "visits": 451
+            },
+            {
+              "people": 57,
+              "screen": "Quiz",
+              "visits": 291
+            },
+            {
+              "people": 50,
+              "screen": "DictHome",
+              "visits": 289
+            },
+            {
+              "people": 41,
+              "screen": "WordList",
+              "visits": 123
+            },
+            {
+              "people": 33,
+              "screen": "DictList",
+              "visits": 128
+            },
+            {
+              "people": 32,
+              "screen": "MockIntro",
+              "visits": 75
+            },
+            {
+              "people": 28,
+              "screen": "CheerInbox",
+              "visits": 38
+            },
+            {
+              "people": 28,
+              "screen": "Settings",
+              "visits": 64
+            },
+            {
+              "people": 27,
+              "screen": "AICoach",
+              "visits": 48
+            },
+            {
+              "people": 24,
+              "screen": "Shop",
+              "visits": 33
+            },
+            {
+              "people": 19,
+              "screen": "Mock",
+              "visits": 25
+            },
+            {
+              "people": 17,
+              "screen": "WordDrill",
+              "visits": 40
+            },
+            {
+              "people": 16,
+              "screen": "Listening",
+              "visits": 42
+            },
+            {
+              "people": 16,
+              "screen": "MyWords",
+              "visits": 28
+            },
+            {
+              "people": 15,
+              "screen": "KotobaTown",
+              "visits": 35
+            },
+            {
+              "people": 14,
+              "screen": "Reading",
+              "visits": 41
+            },
+            {
+              "people": 12,
+              "screen": "Paywall",
+              "visits": 17
+            },
+            {
+              "people": 11,
+              "screen": "KanjiRecognition",
+              "visits": 20
+            },
+            {
+              "people": 10,
+              "screen": "Kakitori",
+              "visits": 29
+            },
+            {
+              "people": 9,
+              "screen": "KanjiDetail",
+              "visits": 39
+            },
+            {
+              "people": 8,
+              "screen": "PosterList",
+              "visits": 20
+            },
+            {
+              "people": 7,
+              "screen": "GrammarNote",
+              "visits": 36
+            },
+            {
+              "people": 7,
+              "screen": "QuestionReview",
+              "visits": 18
+            },
+            {
+              "people": 6,
+              "screen": "PosterAudio",
+              "visits": 15
+            },
+            {
+              "people": 4,
+              "screen": "KanjiForm",
+              "visits": 6
+            },
+            {
+              "people": 4,
+              "screen": "BugReport",
+              "visits": 5
+            },
+            {
+              "people": 3,
+              "screen": "PassageGrammar",
+              "visits": 4
+            },
+            {
+              "people": 3,
+              "screen": "MockResultDetail",
+              "visits": 7
+            },
+            {
+              "people": 2,
+              "screen": "Download",
+              "visits": 2
+            },
+            {
+              "people": 2,
+              "screen": "ListeningQuiz",
+              "visits": 10
+            },
+            {
+              "people": 1,
+              "screen": "Onboarding",
+              "visits": 3
+            },
+            {
+              "people": 1,
+              "screen": "ShareCard",
+              "visits": 1
+            }
+          ],
+          "campaigns": [
+            "AC",
+            "AD",
+            "AE",
+            "AF",
+            "AG",
+            "AI",
+            "AL",
+            "AM",
+            "AN",
+            "AO",
+            "AQ",
+            "AR",
+            "AS",
+            "AT",
+            "AU",
+            "AW",
+            "AX",
+            "AZ",
+            "BA",
+            "BB",
+            "BD",
+            "BE",
+            "BF",
+            "BG",
+            "BH",
+            "BI",
+            "BJ",
+            "BL",
+            "BM",
+            "BN",
+            "BO",
+            "BQ",
+            "BR",
+            "BS",
+            "BT",
+            "BU",
+            "BV",
+            "BW",
+            "BY",
+            "BZ",
+            "CA",
+            "CC",
+            "CD",
+            "CF",
+            "CG",
+            "CH",
+            "CI",
+            "CK",
+            "CL",
+            "CM",
+            "CN",
+            "CO",
+            "CP",
+            "CQ",
+            "CR",
+            "CS",
+            "CU",
+            "CV",
+            "CW",
+            "CX",
+            "CY",
+            "CZ",
+            "DD",
+            "DE",
+            "DG",
+            "DJ",
+            "DK",
+            "DM",
+            "DO",
+            "DY",
+            "DZ",
+            "EA",
+            "EC",
+            "EE",
+            "EG",
+            "EH",
+            "ER",
+            "ES",
+            "ET",
+            "FI",
+            "FJ",
+            "FK",
+            "FM",
+            "FO",
+            "FR",
+            "FX",
+            "GA",
+            "GB",
+            "GD",
+            "GE",
+            "GF",
+            "GG",
+            "GH",
+            "GI",
+            "GL",
+            "GM",
+            "GN",
+            "GP",
+            "GQ",
+            "GR",
+            "GS",
+            "GT",
+            "GU",
+            "GW",
+            "GY",
+            "HK",
+            "HM",
+            "HN",
+            "HR",
+            "HT",
+            "HU",
+            "HV",
+            "IC",
+            "ID",
+            "IE",
+            "IL",
+            "IM",
+            "IN",
+            "IO",
+            "IQ",
+            "IR",
+            "IS",
+            "IT",
+            "JE",
+            "JM",
+            "JO",
+            "JP",
+            "KE",
+            "KG",
+            "KH",
+            "KI",
+            "KM",
+            "KN",
+            "KP",
+            "KR",
+            "KW",
+            "KY",
+            "KZ",
+            "LA",
+            "LB",
+            "LC",
+            "LI",
+            "LK",
+            "LR",
+            "LS",
+            "LT",
+            "LU",
+            "LV",
+            "LY",
+            "MA",
+            "MC",
+            "MD",
+            "ME",
+            "MF",
+            "MG",
+            "MH",
+            "MK",
+            "ML",
+            "MM",
+            "MN",
+            "MO",
+            "MP",
+            "MQ",
+            "MR",
+            "MS",
+            "MT",
+            "MU",
+            "MV",
+            "MW",
+            "MX",
+            "MY",
+            "MZ",
+            "NA",
+            "NC",
+            "NE",
+            "NF",
+            "NG",
+            "NH",
+            "NI",
+            "NL",
+            "NO",
+            "NR",
+            "NU",
+            "NZ",
+            "OM",
+            "PA",
+            "PE",
+            "PF",
+            "PG",
+            "PH",
+            "PK",
+            "PL",
+            "PM",
+            "PN",
+            "PR",
+            "PS",
+            "PT",
+            "PW",
+            "PY",
+            "QA",
+            "RE",
+            "RH",
+            "RO",
+            "RS",
+            "RU",
+            "RW",
+            "SA",
+            "SB",
+            "SC",
+            "SD",
+            "SE",
+            "SG",
+            "SH",
+            "SI",
+            "SJ",
+            "SK",
+            "SL",
+            "SM",
+            "SN",
+            "SO",
+            "SR",
+            "SS",
+            "ST",
+            "SU",
+            "SV",
+            "SX",
+            "SY",
+            "SZ",
+            "TA",
+            "TC",
+            "TD",
+            "TF",
+            "TG",
+            "TH",
+            "TJ",
+            "TK",
+            "TL",
+            "TM",
+            "TN",
+            "TO",
+            "TP",
+            "TR",
+            "TT",
+            "TV",
+            "TW",
+            "TZ",
+            "UA",
+            "UG",
+            "UK",
+            "UM",
+            "US",
+            "UY",
+            "UZ",
+            "VA",
+            "VC",
+            "VD",
+            "VE",
+            "VG",
+            "VI",
+            "VN",
+            "VU",
+            "WF",
+            "WS",
+            "XK",
+            "YD",
+            "YE",
+            "YT",
+            "YU",
+            "ZA",
+            "ZM",
+            "ZR",
+            "ZW"
+          ],
+          "retention": [
+            {
+              "d1": 12,
+              "d7": 3,
+              "scope": "completion_confirmed",
+              "d7plus": 5,
+              "people": 39,
+              "d1_base": 37,
+              "d7_base": 29,
+              "completed": 39,
+              "repeat_open": 18,
+              "completed_multiple_days": 8
+            },
+            {
+              "d1": 22,
+              "d7": 5,
+              "scope": "setup_confirmed",
+              "d7plus": 8,
+              "people": 97,
+              "d1_base": 95,
+              "d7_base": 68,
+              "completed": 39,
+              "repeat_open": 30,
+              "completed_multiple_days": 8
+            }
+          ]
+        }
+      }
+    ],
+    "identity": [
+      {
+        "single_zero_ios": 57,
+        "another_id_same_version_os_install_within_10s": 5,
+        "within_2s": 2,
+        "matched_id_has_user_activity": 5,
+        "median_gap_sec": "5.207"
+      }
+    ]
+  }
+}

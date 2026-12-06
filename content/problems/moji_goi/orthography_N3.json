@@ -285,7 +285,7 @@
     {
       "id": "N3-V-H-0024",
       "vocabId": "n3-v-436",
-      "sentence": "たなの うわ の ほこりを ふいた。",
+      "sentence": "母は寒い日にうわ着を着る。",
       "underline": "うわ",
       "answer": "上",
       "choices": [
@@ -381,13 +381,13 @@
     {
       "id": "N3-V-H-0032",
       "vocabId": "n3-v-537",
-      "sentence": "上司が最終的な判断をおろす。",
+      "sentence": "船から荷物をおろす。",
       "underline": "おろす",
-      "answer": "下す",
+      "answer": "下ろす",
       "choices": [
-        "上す",
-        "不す",
-        "丁す"
+        "上ろす",
+        "不ろす",
+        "丁ろす"
       ]
     },
     {
@@ -525,7 +525,7 @@
     {
       "id": "N3-V-H-0044",
       "vocabId": "n3-v-822",
-      "sentence": "今回の成績はクラスでげのほうだ。",
+      "sentence": "この小説はげ巻で完結する。",
       "underline": "げ",
       "answer": "下",
       "choices": [
@@ -2217,7 +2217,7 @@
     {
       "id": "N3-V-H-0185",
       "vocabId": "n3-v-540",
-      "sentence": "遠くからきれいなおんが聞こえる。",
+      "sentence": "ピアノで高おんを出す。",
       "underline": "おん",
       "answer": "音",
       "choices": [
@@ -2457,8 +2457,8 @@
     {
       "id": "N3-V-H-0205",
       "vocabId": "n3-v-726",
-      "sentence": "今日は かぜ きみ で 体が だるい。",
-      "underline": "きみ",
+      "sentence": "今日は風邪ぎみで体がだるい。",
+      "underline": "ぎみ",
       "answer": "気味",
       "choices": [
         "汽味",
@@ -5853,7 +5853,7 @@
     {
       "id": "N3-V-H-0488",
       "vocabId": "n3-v-216",
-      "sentence": "参加者のすうを紙に書いた。",
+      "sentence": "参加者すうを紙に書いた。",
       "underline": "すう",
       "answer": "数",
       "choices": [
@@ -7677,8 +7677,8 @@
     {
       "id": "N3-V-H-0640",
       "vocabId": "n3-v-569",
-      "sentence": "板が日差しでかえる。",
-      "underline": "かえる",
+      "sentence": "板が日差しでそる。",
+      "underline": "そる",
       "answer": "反る",
       "choices": [
         "友る",
@@ -8829,7 +8829,7 @@
     {
       "id": "N3-V-H-0736",
       "vocabId": "n3-v-735",
-      "sentence": "投手が 速い きゅう を 投げた。",
+      "sentence": "打者は初きゅうを見送った。",
       "underline": "きゅう",
       "answer": "球",
       "choices": [
@@ -12021,7 +12021,7 @@
     {
       "id": "N3-V-H-1002",
       "vocabId": "n3-v-1247",
-      "sentence": "水を 通す 細い かんが つまった。",
+      "sentence": "古い水道かんが詰まった。",
       "underline": "かん",
       "answer": "管",
       "choices": [
@@ -12153,7 +12153,7 @@
     {
       "id": "N3-V-H-1013",
       "vocabId": "n3-v-1268",
-      "sentence": "羊のぐんが丘を移動していく。",
+      "sentence": "山の向こうに建物ぐんが見える。",
       "underline": "ぐん",
       "answer": "群",
       "choices": [
@@ -12609,7 +12609,7 @@
     {
       "id": "N3-V-H-1051",
       "vocabId": "n3-v-1354",
-      "sentence": "この皿はたいになっている。",
+      "sentence": "この試合は三たい二で終わった。",
       "underline": "たい",
       "answer": "対",
       "choices": [
@@ -13977,7 +13977,7 @@
     {
       "id": "N3-V-H-1165",
       "vocabId": "n3-v-1595",
-      "sentence": "少し後ろにどく。",
+      "sentence": "荷物を運ぶ人が来たので、入り口からどく。",
       "underline": "どく",
       "answer": "退く",
       "choices": [
@@ -15669,8 +15669,8 @@
     {
       "id": "N3-V-H-1306",
       "vocabId": "n3-v-1885",
-      "sentence": "太鼓をぶつ。",
-      "underline": "ぶつ",
+      "sentence": "太鼓をうつ。",
+      "underline": "うつ",
       "answer": "打つ",
       "choices": [
         "払つ",
@@ -19520,9 +19520,9 @@
     },
     {
       "id": "N3-V-H-1627",
-      "vocabId": "n3-v-1414",
-      "sentence": "この店に残っているのはたったこれだけだ。",
-      "underline": "たった",
+      "vocabId": "n3-v-1403",
+      "sentence": "ただこれだけが残っている。",
+      "underline": "ただ",
       "answer": "唯",
       "choices": [
         "惟",

@@ -1,0 +1,138 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>まいにちJLPT｜学習画面プレビュー</title>
+<style>
+  * { box-sizing: border-box; }
+  body { margin: 0; padding: 22px 12px; background: #eee8dc; color: #352d25; font: 16px system-ui, sans-serif; }
+  .comparison { display: flex; flex-wrap: wrap; justify-content: center; gap: 20px; }
+  .sample { width: min(100%, 393px); }
+  h2 { font-size: 14px; margin: 0 0 8px; }
+  .phone { background: #fffaf0; min-height: 720px; overflow: hidden; border: 1px solid #dfcfb5; border-radius: 20px; }
+  .safe { height: 58px; display: flex; align-items: center; padding-inline: 24px; font: 700 15px system-ui; }
+  .header { display: grid; grid-template-columns: 44px 1fr 44px; align-items: center; padding-inline: 24px; min-height: 44px; }
+  .close { display: grid; align-items: center; width: 44px; height: 44px; color: #746554; font-size: 18px; }
+  .labels { text-align: center; }
+  .title { margin: 0; font-size: 14px; font-weight: 800; }
+  .count { display: block; font-size: 12px; font-weight: 700; color: #746554; }
+  .progress { height: 4px; background: #f1e5ce; }
+  .progress span { display: block; height: 100%; width: 10%; background: #425d44; }
+  .banner { margin: 0; border-bottom: 2px solid #dfcfb5; }
+  .crop { position: relative; overflow: hidden; height: 120px; }
+  .crop img { position: absolute; left: 0; width: 100%; display: block; }
+  .question { margin: 16px 24px 24px; font-family: "Yu Mincho", "Hiragino Mincho ProN", serif; }
+  .instruction { margin: 0 0 16px; font-size: 15px; color: #746554; }
+  .prompt { margin: 0 0 16px; text-align: center; padding: 17px 12px; background: #fffdf7; border: 1px solid #dfcfb5; border-left: 3px solid #b68b50; border-radius: 4px 12px 12px 4px; font-size: 24px; font-weight: bold; }
+  .choices { display: grid; gap: 12px; }
+  .choice { display: flex; gap: 12px; align-items: center; min-height: 54px; width: 100%; padding: 8px 12px; color: inherit; background: #fffdf7; border: 1px solid #dfcfb5; border-radius: 12px; font: inherit; text-align: left; cursor: pointer; }
+  .choice span { width: 28px; height: 28px; display: grid; place-items: center; background: #f1e5ce; border-radius: 6px; font-size: 14px; }
+  .choice.correct { background: #edf3e7; border-color: #81a177; }
+  .choice.incorrect { background: #fff0eb; border-color: #ad483d; }
+  .mode { display: flex; justify-content: center; margin-bottom: 16px; gap: 8px; }
+  .mode button { padding: 8px 14px; border: 1px solid #dfcfb5; border-radius: 10px; background: #fffdf7; color: inherit; font: inherit; cursor: pointer; }
+  .mode button[aria-pressed="true"] { background: #425d44; color: white; }
+  .learn { display: grid; gap: 8px; padding: 8px 24px 24px; }
+  .learn[hidden] { display: none; }
+  .learn-card { display: flex; gap: 8px; padding: 8px 12px; background: #fffdf7; border: 1px solid #dfcfb5; border-left: 3px solid #b68b50; border-radius: 4px 12px 12px 4px; }
+  .learn-card > span { min-width: 18px; padding-top: 3px; color: #354f38; font-size: 12px; font-weight: 800; }
+  .learn-card p { margin: 2px 0 0; font-size: 14px; }
+  .learn-card strong { font-size: 18px; }
+  .learn-card .reading { font-size: 12px; color: #746554; }
+  .start { min-height: 44px; border: 0; border-radius: 12px; background: #425d44; color: white; font: 800 14px system-ui; cursor: pointer; }
+  .answer { font-size: 14px; margin-top: 12px; }
+</style>
+</head>
+<body>
+<div class="mode" aria-label="プレビューの画面を切り替える">
+  <button type="button" data-mode="learn" aria-pressed="true">学習パート</button>
+  <button type="button" data-mode="quiz" aria-pressed="false">解答画面</button>
+</div>
+<main class="comparison" aria-label="学習画面の昼と夜の比較">
+</main>
+<template id="screen">
+  <section class="sample">
+    <h2></h2>
+    <div class="phone">
+      <div class="safe" aria-hidden="true">20:53</div>
+      <div class="header">
+        <span class="close" aria-hidden="true">×</span>
+        <div class="labels"><h3 class="title">語彙の読み</h3><span class="count">1 / 10</span></div>
+      </div>
+      <div class="progress" aria-hidden="true"><span></span></div>
+      <figure class="banner" aria-hidden="true"><div class="crop"><img alt=""></div></figure>
+      <div class="learn">
+        <button class="start" type="button">問題へ進む →</button>
+        <article class="learn-card"><span>1</span><div><strong>預ける</strong><p class="reading">あずける</p><p>受付に荷物を預ける。</p></div></article>
+        <article class="learn-card"><span>2</span><div><strong>続ける</strong><p class="reading">つづける</p><p>毎日、日本語の勉強を続ける。</p></div></article>
+        <article class="learn-card"><span>3</span><div><strong>感じる</strong><p class="reading">かんじる</p><p>朝晩は涼しく感じる。</p></div></article>
+        <article class="learn-card"><span>4</span><div><strong>強まる</strong><p class="reading">つよまる</p><p>夕方から風が強まる。</p></div></article>
+        <button class="start" type="button">問題へ進む →</button>
+      </div>
+      <div class="question" hidden>
+        <p class="instruction">この ことばの よみかたは？</p>
+        <p class="prompt">預ける</p>
+        <div class="choices">
+          <button class="choice"><span>1</span>そうぞく</button>
+          <button class="choice"><span>2</span>かんじる</button>
+          <button class="choice"><span>3</span>つよまる</button>
+          <button class="choice" data-answer><span>4</span>あずける</button>
+        </div>
+        <p class="answer" role="status" hidden></p>
+      </div>
+    </div>
+  </section>
+</template>
+<script>
+  function setMode(mode) {
+    const learning = mode === 'learn';
+    for (const button of document.querySelectorAll('[data-mode]')) {
+      button.setAttribute('aria-pressed', String(button.dataset.mode === mode));
+    }
+    for (const sample of document.querySelectorAll('.sample')) {
+      sample.querySelector('.title').textContent = learning ? '学習パート · 語彙の読み' : '語彙の読み';
+      sample.querySelector('.count').textContent = learning ? '4件の学習' : '1 / 10';
+      sample.querySelector('.progress').hidden = learning;
+      sample.querySelector('.learn').hidden = !learning;
+      sample.querySelector('.question').hidden = learning;
+    }
+  }
+  for (const button of document.querySelectorAll('[data-mode]')) {
+    button.addEventListener('click', () => setMode(button.dataset.mode));
+  }
+  // Mirrors studyBannerFrame.ts for the standard phone height.
+  for (const [period, label, faceY] of [['day', '昼', 0.485], ['night', '夜', 0.56]]) {
+    const sample = document.querySelector('#screen').content.firstElementChild.cloneNode(true);
+    sample.querySelector('h2').textContent = label;
+    const crop = sample.querySelector('.crop');
+    const img = crop.querySelector('img');
+    function positionImage() {
+      const width = crop.clientWidth;
+      const height = Math.max(120, Math.ceil(width * 0.19));
+      const imageHeight = Math.max(height, width * img.naturalHeight / img.naturalWidth);
+      crop.style.height = height + 'px';
+      img.style.height = imageHeight + 'px';
+      img.style.top = -Math.min(imageHeight - height, Math.max(0, imageHeight * faceY - height / 2)) + 'px';
+    }
+    img.addEventListener('load', positionImage);
+    img.src = '../../assets/tabs/word_bg_' + period + '.jpg';
+    new ResizeObserver(() => { if (img.naturalWidth) positionImage(); }).observe(crop);
+    const choices = [...sample.querySelectorAll('.choice')];
+    const answer = sample.querySelector('.answer');
+    for (const choice of choices) {
+      choice.addEventListener('click', () => {
+        for (const item of choices) item.classList.remove('correct', 'incorrect');
+        sample.querySelector('[data-answer]').classList.add('correct');
+        if (!choice.hasAttribute('data-answer')) choice.classList.add('incorrect');
+        answer.textContent = choice.hasAttribute('data-answer') ? '正解' : '正解は「あずける」です。';
+        answer.hidden = false;
+      });
+    }
+    for (const start of sample.querySelectorAll('.start')) start.addEventListener('click', () => setMode('quiz'));
+    document.querySelector('.comparison').append(sample);
+  }
+  setMode('learn');
+</script>
+</body>
+</html>

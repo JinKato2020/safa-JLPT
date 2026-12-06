@@ -1,0 +1,5441 @@
+{
+  "date": "2026-11-09",
+  "root": "C:\\Users\\jwpsa\\Documents\\desktop\\claude\\JLPTアプリ",
+  "status": "complete",
+  "protected_uncommitted_files": [
+    {
+      "path": "docs/supabase/dashboard.html",
+      "sha256": "d86c2e1a2867c163d29d026e3d3f87bd65c36a08f100c9db94b2094ae21fa03b"
+    },
+    {
+      "path": "memory/handoff.md",
+      "sha256": "1ef152ea71de8fab9a1823f739414a52916a9a0590e8d2d52cd8d39d19b3d09d"
+    },
+    {
+      "path": "memory/session-summary-LATEST.md",
+      "sha256": "e6379118c62dce8b36d758a75901ef6ce89aa95111640ea4f5bc56c35b701b81"
+    },
+    {
+      "path": "package.json",
+      "sha256": "7b5bdc3c23871a3377832a03e4048156cfbd66d268d8efe3afe5600f6f1fe57e"
+    },
+    {
+      "path": "src/i18n/bn.json",
+      "sha256": "4b7bd87caeac2c7e5782e260b93a2f32a135039024f4b5de1daf7e92f83bd51c"
+    },
+    {
+      "path": "src/i18n/en.json",
+      "sha256": "bc138ddc8120a283a4365828fad2293aed0af61d90d9f7a902344c04c3a9a734"
+    },
+    {
+      "path": "src/i18n/hi.json",
+      "sha256": "64d8950ff20552379025450e7474652f0403fff866cfcbda0d944839d85ebdef"
+    },
+    {
+      "path": "src/i18n/id.json",
+      "sha256": "32a9446a9778bda4d19d21baf04e002973a6ea6bcffa7286d749817c401b44c9"
+    },
+    {
+      "path": "src/i18n/ja.json",
+      "sha256": "1ca02902fb5c3feb20b0a15fca48ae7a82e8aaf76b34082218cbf89a988bce99"
+    },
+    {
+      "path": "src/i18n/ko.json",
+      "sha256": "2c5081fcbd7bafb7997f2b7680fdff09f1ca1d912103aff41f731d2d3a9759eb"
+    },
+    {
+      "path": "src/i18n/my.json",
+      "sha256": "43ca5a12c860855318180901b962fc2e087f64faa4f0e0e14dad9e98be777fad"
+    },
+    {
+      "path": "src/i18n/ne.json",
+      "sha256": "a3bc1a236f800f79c7427a82d23f610b069a3d253e0ec82a8b1f4c619b27976d"
+    },
+    {
+      "path": "src/i18n/th.json",
+      "sha256": "463e744e73743245e4af5879d2fce14e6d89712c17b4a4d24d30d821ae9c9d2e"
+    },
+    {
+      "path": "src/i18n/vi.json",
+      "sha256": "8c2bef6267244d839179ad05f9987af1048eee47e72630f682cc6b8bb6fdb0c8"
+    },
+    {
+      "path": "src/i18n/zh.json",
+      "sha256": "7d6446300d8bb9f73c8dc047196ec1abf205736c2b8b9074a037761a5fcb7341"
+    },
+    {
+      "path": "src/i18n/zh2.json",
+      "sha256": "c5c4b615b32f55d31b0e6faa4cac5a62b7e3a99f00071e5f7cb6e06c202c0647"
+    },
+    {
+      "path": "src/navigation/types.ts",
+      "sha256": "6ecd29a8b7c4d8ff79921a7b8d63ffb68cb744d9a5d4b791fd880683e829774f"
+    },
+    {
+      "path": "src/screens/HomeScreen.tsx",
+      "sha256": "202019d61d7c30a2b537cb2999aeee0ac7b3c7c2ffc9d354bf159acef7c5af4a"
+    },
+    {
+      "path": "src/screens/QuizScreen.tsx",
+      "sha256": "4ef3498ddb8d17e049903befb32a56a006e34e557715270c70e41474405db3ca"
+    },
+    {
+      "path": "src/telemetry/deviceId.ts",
+      "sha256": "b008cf060ed49e2061c5cdd3a63f5afa568f3ef981ce3c355dc161e99f0f82f5"
+    },
+    {
+      "path": "src/telemetry/telemetry.ts",
+      "sha256": "b39de77dda3f04306acb7fdb315ccc4d94a9bbfd1da930dab4b2755b0ad15f30"
+    },
+    {
+      "path": "memory/build-lifetime-inflight.md",
+      "sha256": "c5eece2424099695c22e6ac7e9bc920233575aa3dc4f276f9a7a6f64a3ca3f2b"
+    },
+    {
+      "path": "memory/dashboard-study-inflight.md",
+      "sha256": "7f641225945a274761ea0cfca148e548dea5220b55eeda34f9db80506579f77c"
+    },
+    {
+      "path": "memory/review-feedback-4days.md",
+      "sha256": "1ac2054f76aaf64f652ba2226e5feb70e80023eceab3e2d2fb95d48dc79add14"
+    },
+    {
+      "path": "memory/sakura-art-latest.md",
+      "sha256": "4dbdfdee2d1efbd89c7305834cd45839a9102633c13d4707e716fa915e604573"
+    },
+    {
+      "path": "memory/terno-ota-inflight.md",
+      "sha256": "6b72a8340d4b1558565518032e1852ff7b4d696fa95a5e5e1a7fb46c8aee7de6"
+    },
+    {
+      "path": "src/home/firstLesson.test.ts",
+      "sha256": "b362d7bd95f3d5a6e9aa3e35b84b8c94f24a14dda2c484df78785863aa70b3bd"
+    },
+    {
+      "path": "src/telemetry/cachedId.test.ts",
+      "sha256": "a490e83dcba56b34ac021e2d6c2c215df146db43ce7fcad82e8390a6821ec43a"
+    },
+    {
+      "path": "src/telemetry/cachedId.ts",
+      "sha256": "725f91d6dcd2b6afb882e05c532f6197c458b58b215b2f42ee50004ecaa10bd5"
+    }
+  ],
+  "preserved_analysis": "memory/growth-audit-2026-11-06.json",
+  "files": [
+    {
+      "path": "画像/アプリ画像/old/Gemini_Generated_Image_g1crj0g1crj0g1cr.png",
+      "bytes": 2106157,
+      "sha256": "af8bdf906657e7eed8f61282a398b27ffc9173988f8e170c43c2e4eedcbb0d20",
+      "reason": "superseded-image-backup",
+      "tracked": false
+    },
+    {
+      "path": "画像/アプリ画像/old/Gemini_Generated_Image_m2sk81m2sk81m2sk.png",
+      "bytes": 2152067,
+      "sha256": "3d4c7a371b6aec21a27a64fc37e6860fa06429ef51773080232745c47089b27a",
+      "reason": "superseded-image-backup",
+      "tracked": false
+    },
+    {
+      "path": "画像/アプリ画像/old/ショップ夜.png",
+      "bytes": 3209502,
+      "sha256": "28225e847721d05862103cc49870b68e056348da7e11ae300a132099a9f1a24f",
+      "reason": "superseded-image-backup",
+      "tracked": false
+    },
+    {
+      "path": "画像/アプリ画像/old/ショップ昼.png",
+      "bytes": 3009588,
+      "sha256": "22467cab1fc0f6829d9cd6df47f99db8f60a82e0cf76f3c7a5a90c24f474f4be",
+      "reason": "superseded-image-backup",
+      "tracked": false
+    },
+    {
+      "path": "画像/アプリ画像/old/単語タブ_夜.png",
+      "bytes": 2639576,
+      "sha256": "6fa72c83567fd3af02b0264147c9c10bd4ea34247305b49a98e6d7985cae40d1",
+      "reason": "superseded-image-backup",
+      "tracked": false
+    },
+    {
+      "path": "画像/アプリ画像/old/単語タブ_昼.PNG",
+      "bytes": 2939284,
+      "sha256": "1c3c974d9f34b6f7f4630f6f2d21ea990588a9c51de427ef60992a08fd8ce402",
+      "reason": "superseded-image-backup",
+      "tracked": false
+    },
+    {
+      "path": "画像/アプリ画像/old/書斎_05聞き取り.png",
+      "bytes": 2812533,
+      "sha256": "9c74f42b08f67d06a3d37ae8c48d20ab1b57f88b3a516591d82108a542d26ed7",
+      "reason": "superseded-image-backup",
+      "tracked": false
+    },
+    {
+      "path": "画像/アプリ画像/old/書斎_10漢字書き取り.png",
+      "bytes": 3058533,
+      "sha256": "fb0376aa19011ba09f1206e2fc108c52bda474ae210a53280cfcd17304c05a3f",
+      "reason": "superseded-image-backup",
+      "tracked": false
+    },
+    {
+      "path": "画像/アプリ画像/old/書斎_15語彙パズル.png",
+      "bytes": 3105474,
+      "sha256": "efcf988e5b1df005bad4f574d8d940d9ae4011f1e08492419e9bc0ad2db4b8ac",
+      "reason": "superseded-image-backup",
+      "tracked": false
+    },
+    {
+      "path": "画像/アプリ画像/old/書斎_20文法パズル.png",
+      "bytes": 3154119,
+      "sha256": "11fe9d55caa4d5ea9b787b40e13df935020038e25d22e6b8a28e1efbfb7795cc",
+      "reason": "superseded-image-backup",
+      "tracked": false
+    },
+    {
+      "path": "画像/アプリ画像/old/模試_上.png",
+      "bytes": 2676566,
+      "sha256": "831a9f5cc4a44c56308c8c023578f6b6ce1195b7f167cf65d4528b2ca5ad7f90",
+      "reason": "superseded-image-backup",
+      "tracked": false
+    },
+    {
+      "path": "画像/アプリ画像/old/試験タブ_夕方.png",
+      "bytes": 2845069,
+      "sha256": "fac50b7e1e7a88adad954c5bfc756710429627010fc4eb76c0a38ecc97dbfcf2",
+      "reason": "superseded-image-backup",
+      "tracked": false
+    },
+    {
+      "path": "画像/アプリ画像/old/試験タブ_夜.png",
+      "bytes": 2710213,
+      "sha256": "67b3a1b3db0f04e635798b501b09b74f4e1235bb1ebd25407fcad9468539af93",
+      "reason": "superseded-image-backup",
+      "tracked": false
+    },
+    {
+      "path": "画像/アプリ画像/old/試験タブ_昼.png",
+      "bytes": 2769224,
+      "sha256": "b6626ff4f99feeae68d5ca4b8d1249b022e5bbe8976ae2502decf8c033de63ab",
+      "reason": "superseded-image-backup",
+      "tracked": false
+    },
+    {
+      "path": "画像/アプリ画像/old/辞書タブ_夜.png",
+      "bytes": 2576571,
+      "sha256": "49876cd99a2f55edc9da199a2ae860bcf7274b92c40941eb6853b67f5e536fda",
+      "reason": "superseded-image-backup",
+      "tracked": false
+    },
+    {
+      "path": "画像/アプリ画像/old/辞書タブ_昼.PNG",
+      "bytes": 2650341,
+      "sha256": "bb71be00e0b10c430a2c073ca2e983daa8d5386fd4e1a951f63d8026bfdb6033",
+      "reason": "superseded-image-backup",
+      "tracked": false
+    },
+    {
+      "path": "画像/アプリ画像/old/分割/単語_夜.png",
+      "bytes": 371624,
+      "sha256": "bf55f592df3a12a22a282e8ce25bd4e2a78924eb56d47685bacbfba5af4e8646",
+      "reason": "superseded-image-backup",
+      "tracked": false
+    },
+    {
+      "path": "画像/アプリ画像/old/分割/単語_昼.png",
+      "bytes": 400283,
+      "sha256": "ac9aff07115ebb629cb2c3b91165f9a5750a8942f70d7611a1086333af979b42",
+      "reason": "superseded-image-backup",
+      "tracked": false
+    },
+    {
+      "path": "画像/アプリ画像/old/分割/試験_夜.png",
+      "bytes": 360846,
+      "sha256": "63803e46fa6e8736a61329c1a4ab201f6b2094d0f07e1d06f891356d6cfd023d",
+      "reason": "superseded-image-backup",
+      "tracked": false
+    },
+    {
+      "path": "画像/アプリ画像/old/分割/試験_昼.png",
+      "bytes": 376642,
+      "sha256": "796dc0247e9973f7796f2f88e29fda2f2581821c9b7ae148581c47fcf2a5738f",
+      "reason": "superseded-image-backup",
+      "tracked": false
+    },
+    {
+      "path": "画像/アプリ画像/old/分割/辞書_夜.png",
+      "bytes": 345921,
+      "sha256": "6bb64b8b65c0b12930a6381c3d05c4c66a8f84d1db2b09d8866386fd78975a0e",
+      "reason": "superseded-image-backup",
+      "tracked": false
+    },
+    {
+      "path": "画像/アプリ画像/old/分割/辞書_昼.png",
+      "bytes": 358628,
+      "sha256": "55cf34d97899ff169057050355145ee794579c4be870f7f9576d62f5c4f3133e",
+      "reason": "superseded-image-backup",
+      "tracked": false
+    },
+    {
+      "path": "画像/アプリ画像/old/書庫/book.png",
+      "bytes": 3106332,
+      "sha256": "2574942f1ccef090096963a147a49489738f3f4784d545b27d2e108ce72fc3d6",
+      "reason": "superseded-image-backup",
+      "tracked": false
+    },
+    {
+      "path": "画像/アプリ画像/old/書庫/library_stage1.png",
+      "bytes": 2216089,
+      "sha256": "3d3246dbc0cc93c3ed5c702aa434eecb10afbb914a4c4a15ad44d82eb2a9628d",
+      "reason": "superseded-image-backup",
+      "tracked": false
+    },
+    {
+      "path": "画像/アプリ画像/old/書庫/library_stage2.png",
+      "bytes": 2561198,
+      "sha256": "ab244b624c721963ee8cf1b51037a4524d983957d0fad6652f6d42e4f9e0f0de",
+      "reason": "superseded-image-backup",
+      "tracked": false
+    },
+    {
+      "path": "画像/アプリ画像/old/書庫/library_stage3.png",
+      "bytes": 2980287,
+      "sha256": "63cc5198ec0b7b4bc4cf314e95328be5c12d9b0bdf77717cebf58bbecb270938",
+      "reason": "superseded-image-backup",
+      "tracked": false
+    },
+    {
+      "path": "画像/アプリ画像/old/書庫/library_stage4.png",
+      "bytes": 3147834,
+      "sha256": "a5c33bfb76090654d0c1711f93d13f88e98a44e6b25273c760d87e3caa0ef472",
+      "reason": "superseded-image-backup",
+      "tracked": false
+    },
+    {
+      "path": "画像/アプリ画像/old/書庫/library_stage5.png",
+      "bytes": 3245160,
+      "sha256": "d90670100405f1692b22b1978172b535c308380b06863cff497d9f16726de3d2",
+      "reason": "superseded-image-backup",
+      "tracked": false
+    },
+    {
+      "path": "画像/キャラクター/old/ChatGPT Image 2026年8月6日 00_59_12 (1).png",
+      "bytes": 2249262,
+      "sha256": "8076fc6281f7cfec079f54169ad25e7f4a8c8a0e40bc36abb2b0235448551ad9",
+      "reason": "superseded-image-backup",
+      "tracked": false
+    },
+    {
+      "path": "画像/キャラクター/old/ChatGPT Image 2026年8月6日 00_59_12 (2).png",
+      "bytes": 2157672,
+      "sha256": "f6b93b0d2586c709f9fb5ecc1e37e31d71c823467bf89f57645ecd7734264f08",
+      "reason": "superseded-image-backup",
+      "tracked": false
+    },
+    {
+      "path": "画像/キャラクター/old/ChatGPT Image 2026年8月6日 00_59_13 (3).png",
+      "bytes": 2286918,
+      "sha256": "dbd3a5116788ade742646b0412834e7886abec62e3ccb19e82f0ef903e83e4f9",
+      "reason": "superseded-image-backup",
+      "tracked": false
+    },
+    {
+      "path": "画像/キャラクター/old/ChatGPT Image 2026年8月6日 00_59_13 (4).png",
+      "bytes": 2354148,
+      "sha256": "8a8b1908168044718a2f7d5af2901939f285bb359452eaf538884f0d0770f4e2",
+      "reason": "superseded-image-backup",
+      "tracked": false
+    },
+    {
+      "path": "画像/キャラクター/old/ChatGPT Image 2026年8月6日 00_59_13 (5).png",
+      "bytes": 2325900,
+      "sha256": "6a55395e68299c980654db22210ff0789a05bb1a6c8d83c42067c5decd927888",
+      "reason": "superseded-image-backup",
+      "tracked": false
+    },
+    {
+      "path": "画像/キャラクター/old/ChatGPT Image 2026年8月6日 00_59_13 (6).png",
+      "bytes": 2428565,
+      "sha256": "8b7188dd4af3ab7e01ff7bd61ee84245e33da536abc37cc8557fc446ebfcfd95",
+      "reason": "superseded-image-backup",
+      "tracked": false
+    },
+    {
+      "path": "画像/キャラクター/old/ChatGPT Image 2026年8月6日 20_43_33.png",
+      "bytes": 2674334,
+      "sha256": "f64d0997f6ddb3df99a6f02b5b95e6ec5407267279ef49d726a18aa57ed1aff0",
+      "reason": "superseded-image-backup",
+      "tracked": false
+    },
+    {
+      "path": "画像/キャラクター/old/ChatGPT Image 2026年8月6日 21_59_40.png",
+      "bytes": 2380216,
+      "sha256": "56f9ae68f22a49efddd3ebcee026d9367bab1a87035ff95b5890c1098f75166a",
+      "reason": "superseded-image-backup",
+      "tracked": false
+    },
+    {
+      "path": "画像/キャラクター/old/ChatGPT Image 2026年8月6日 22_14_40.png",
+      "bytes": 2611957,
+      "sha256": "f5c44839726720d6c19d17184b0469c0badf89e86906b0d6ea9752f51e462a96",
+      "reason": "superseded-image-backup",
+      "tracked": false
+    },
+    {
+      "path": "画像/キャラクター/old/キャラ10.png",
+      "bytes": 2186343,
+      "sha256": "19830aa04ef063eeafd4ffbc9c26c55d765104cdfd77f4252c12105d24ea3f18",
+      "reason": "superseded-image-backup",
+      "tracked": false
+    },
+    {
+      "path": "画像/キャラクター/old/キャラ10_2.png",
+      "bytes": 2377765,
+      "sha256": "d0cdd33f8a925b31b2106e18954dd58ea632853a89f3c0e037b644353ecc757b",
+      "reason": "superseded-image-backup",
+      "tracked": false
+    },
+    {
+      "path": "画像/キャラクター/old/女の子1.png",
+      "bytes": 2236034,
+      "sha256": "034538cca673c8db9b0dedcfb787cdb384dc1d193421832fbd1e5d1d22f0375d",
+      "reason": "superseded-image-backup",
+      "tracked": false
+    },
+    {
+      "path": "画像/キャラクター/old/女の子1右.png",
+      "bytes": 2070176,
+      "sha256": "c7de2c635eaece8e1fcb141e2f85afac760d413f83b567519ddb9ab6fef109f5",
+      "reason": "superseded-image-backup",
+      "tracked": false
+    },
+    {
+      "path": "画像/キャラクター/old/女の子1左.png",
+      "bytes": 2387895,
+      "sha256": "f204e10982daaf7581cc4043696c31681f2c06afcd269c4b0d80e22b2d1c1b1b",
+      "reason": "superseded-image-backup",
+      "tracked": false
+    },
+    {
+      "path": "画像/キャラクター/old/桜のキャラ.png",
+      "bytes": 254815,
+      "sha256": "d39adaf18eb58ddd06c6be4e5242a132eb11f61970127612f7c3128a06c05a55",
+      "reason": "superseded-image-backup",
+      "tracked": false
+    },
+    {
+      "path": "画像/バッジ・勲章/old/ChatGPT Image 2026年6月27日 14_51_13.png",
+      "bytes": 3399171,
+      "sha256": "5ea1fb78f8c2270b7b6e895f6ed3c6900c665b65a139f1c3344b076d8d50e383",
+      "reason": "superseded-image-backup",
+      "tracked": false
+    },
+    {
+      "path": "画像/バッジ・勲章/old/CHATGTP_動物.png",
+      "bytes": 2021743,
+      "sha256": "8b01e80b2bdca98f04364cd76efb010883c187283aa851c464350e9a58245a28",
+      "reason": "superseded-image-backup",
+      "tracked": false
+    },
+    {
+      "path": "画像/バッジ・勲章/old/CHATGTP_宝石バッジ.png",
+      "bytes": 2419958,
+      "sha256": "7060b55c86a3d7b046e4041a05f14e86a80c00c81b0f0313558c04f81db2dafa",
+      "reason": "superseded-image-backup",
+      "tracked": false
+    },
+    {
+      "path": "画像/バッジ・勲章/old/Gemini_宝石バッジ.png",
+      "bytes": 2447064,
+      "sha256": "910074a02d9f1a682564c90fc245984ae609cb76c092b19eca6a2fac600ae73f",
+      "reason": "superseded-image-backup",
+      "tracked": false
+    },
+    {
+      "path": "画像/バッジ・勲章/old/Gemini_自然と人工物.png",
+      "bytes": 2246563,
+      "sha256": "571a236310b96c4fad2cce76ebb23b9b40216a99d5c42f2cd15df06f5c4a913a",
+      "reason": "superseded-image-backup",
+      "tracked": false
+    },
+    {
+      "path": "画像/バッジ・勲章/old/gorgeous_pass_01.png",
+      "bytes": 160944,
+      "sha256": "009f12898fd17eb84ba4e56de440c9056ab097754ea9168c389e0f376e782def",
+      "reason": "superseded-image-backup",
+      "tracked": false
+    },
+    {
+      "path": "画像/バッジ・勲章/old/gorgeous_pass_02.png",
+      "bytes": 155952,
+      "sha256": "35c8cc87d5ab03bf80355513570ea2c9ec66c68424642e6660acfbec42bbf846",
+      "reason": "superseded-image-backup",
+      "tracked": false
+    },
+    {
+      "path": "画像/バッジ・勲章/old/gorgeous_pass_03.png",
+      "bytes": 170729,
+      "sha256": "374c32795e36671db05ebffa23eb66b7e8f49909091af8a42df6f9cba2a2e4fc",
+      "reason": "superseded-image-backup",
+      "tracked": false
+    },
+    {
+      "path": "画像/バッジ・勲章/old/gorgeous_pass_04.png",
+      "bytes": 162436,
+      "sha256": "d18be74454c283c8c1bf9049ebd5a84c5ae6c73a6fd56e046b6b029ba22b78ac",
+      "reason": "superseded-image-backup",
+      "tracked": false
+    },
+    {
+      "path": "画像/バッジ・勲章/old/gorgeous_pass_05.png",
+      "bytes": 167264,
+      "sha256": "cda7458faed0e6a0d2724a2566a2a9cfaa1f023be1b1f063b5708d444d44f3af",
+      "reason": "superseded-image-backup",
+      "tracked": false
+    },
+    {
+      "path": "画像/バッジ・勲章/old/gorgeous_pass_06.png",
+      "bytes": 165369,
+      "sha256": "2d2fff9b2f80e2d9ce7630b2283e943fb05b793e8ca79b49b03806650c040c7e",
+      "reason": "superseded-image-backup",
+      "tracked": false
+    },
+    {
+      "path": "画像/バッジ・勲章/old/gorgeous_pass_07.png",
+      "bytes": 152284,
+      "sha256": "730eb963937461aee13b61875a9da75e82dd09e5d0a6ed246f3a03f8a1e1519e",
+      "reason": "superseded-image-backup",
+      "tracked": false
+    },
+    {
+      "path": "画像/バッジ・勲章/old/gorgeous_pass_08.png",
+      "bytes": 171886,
+      "sha256": "c8105221a3abaaaeece5aee6546eb7ee0d23f5325a8b8f35ed63ac434d759a75",
+      "reason": "superseded-image-backup",
+      "tracked": false
+    },
+    {
+      "path": "画像/バッジ・勲章/old/gorgeous_pass_09.png",
+      "bytes": 169614,
+      "sha256": "dda21390b6206406f9b8d6899232147728b62c9220d03664b69f9754a15ab5e1",
+      "reason": "superseded-image-backup",
+      "tracked": false
+    },
+    {
+      "path": "画像/バッジ・勲章/old/gorgeous_pass_10.png",
+      "bytes": 158260,
+      "sha256": "6721d4a9e0830824a887a1108b0bef8f7d1ba197dfc08f3f4fca73df79d97618",
+      "reason": "superseded-image-backup",
+      "tracked": false
+    },
+    {
+      "path": "画像/バッジ・勲章/old/natural_cover_01.png",
+      "bytes": 72552,
+      "sha256": "f08b3f09b335bfe0a9d215b5def45f292bbc79f451f884661ff7fa71c06bbb61",
+      "reason": "superseded-image-backup",
+      "tracked": false
+    },
+    {
+      "path": "画像/バッジ・勲章/old/natural_cover_02.png",
+      "bytes": 80150,
+      "sha256": "230fbe17271353d3ce288a0ceb3038b70b58072cd2c0cf15860b1bb245f7952a",
+      "reason": "superseded-image-backup",
+      "tracked": false
+    },
+    {
+      "path": "画像/バッジ・勲章/old/natural_cover_03.png",
+      "bytes": 86100,
+      "sha256": "d04a1e8eaf5e996f5df178ed945b3027982e4bdb606dc44395dedbe58ae870d4",
+      "reason": "superseded-image-backup",
+      "tracked": false
+    },
+    {
+      "path": "画像/バッジ・勲章/old/natural_cover_04.png",
+      "bytes": 120549,
+      "sha256": "e50c8f25fc19f3b83161898ca58aae8273435959d6dd8f7fa52e70adfcc40feb",
+      "reason": "superseded-image-backup",
+      "tracked": false
+    },
+    {
+      "path": "画像/バッジ・勲章/old/natural_cover_05.png",
+      "bytes": 122655,
+      "sha256": "b0aa159294d99c283b8e433874cae240a7262229352352602e5b0e636538ce21",
+      "reason": "superseded-image-backup",
+      "tracked": false
+    },
+    {
+      "path": "画像/バッジ・勲章/old/natural_cover_06.png",
+      "bytes": 99052,
+      "sha256": "a5da1823bcf927a91b43e11b08fbcefa9baec981ee75d499e1403082a3b43a80",
+      "reason": "superseded-image-backup",
+      "tracked": false
+    },
+    {
+      "path": "画像/バッジ・勲章/old/natural_cover_07.png",
+      "bytes": 122143,
+      "sha256": "9a041ec8254e0fd76fb1130335097ab244ebbce06b47df866b1ea812a80cbe31",
+      "reason": "superseded-image-backup",
+      "tracked": false
+    },
+    {
+      "path": "画像/バッジ・勲章/old/natural_cover_08.png",
+      "bytes": 129652,
+      "sha256": "3ddfdac180db9e445873f7f13ee550431e4ef8a71792604740f0a790040a534b",
+      "reason": "superseded-image-backup",
+      "tracked": false
+    },
+    {
+      "path": "画像/バッジ・勲章/old/natural_cover_09.png",
+      "bytes": 115304,
+      "sha256": "1c546a76e4078f5705a05256d5652ea951f635d11aeb0d680b4e0e7e7c681c0b",
+      "reason": "superseded-image-backup",
+      "tracked": false
+    },
+    {
+      "path": "画像/バッジ・勲章/old/natural_cover_10.png",
+      "bytes": 144842,
+      "sha256": "6a70143fd3fe5d1d471364afe7a07c8891784c7adae41693f7a50de8538561e1",
+      "reason": "superseded-image-backup",
+      "tracked": false
+    },
+    {
+      "path": "画像/バッジ・勲章/old/natural_pass_01.png",
+      "bytes": 39081,
+      "sha256": "83fe17417d31fa3afd67c0cb57e796a81f4ef73dfd2c92f17dcf5d9fd2be67aa",
+      "reason": "superseded-image-backup",
+      "tracked": false
+    },
+    {
+      "path": "画像/バッジ・勲章/old/natural_pass_02.png",
+      "bytes": 65899,
+      "sha256": "3767702e013238158b21d3880ccf3ea16eb9085d25de747a17c3b262ae1283ab",
+      "reason": "superseded-image-backup",
+      "tracked": false
+    },
+    {
+      "path": "画像/バッジ・勲章/old/natural_pass_03.png",
+      "bytes": 91563,
+      "sha256": "fd360d46c7a83698f6da7953a52fbc55ffd6b3ace50bcbedeb56abe50e776c4f",
+      "reason": "superseded-image-backup",
+      "tracked": false
+    },
+    {
+      "path": "画像/バッジ・勲章/old/natural_pass_04.png",
+      "bytes": 125251,
+      "sha256": "a62b40654188f43a2d6d638ccec548733a9a0129f2dc36a1c5d3804e11a61557",
+      "reason": "superseded-image-backup",
+      "tracked": false
+    },
+    {
+      "path": "画像/バッジ・勲章/old/natural_pass_05.png",
+      "bytes": 72742,
+      "sha256": "fe6013238067d1bd673fa2bc0c58189454f9a5a02abdfed44cfe6592f5930b95",
+      "reason": "superseded-image-backup",
+      "tracked": false
+    },
+    {
+      "path": "画像/バッジ・勲章/old/natural_pass_06.png",
+      "bytes": 62996,
+      "sha256": "4daf138b8a91921fa28e2ef2834ec3ed105ec6eb56f0a8f7db3a5c82ca6e5f4b",
+      "reason": "superseded-image-backup",
+      "tracked": false
+    },
+    {
+      "path": "画像/バッジ・勲章/old/natural_pass_07.png",
+      "bytes": 134122,
+      "sha256": "0dfbd67c656b4de2767acbf52f0feea412f6e2f98f2e7014522c4c127d24d1ba",
+      "reason": "superseded-image-backup",
+      "tracked": false
+    },
+    {
+      "path": "画像/バッジ・勲章/old/natural_pass_08.png",
+      "bytes": 112376,
+      "sha256": "91e32c2d964c4f131c8aaa2b900bb0e148f643442ceedc99c41618031c613253",
+      "reason": "superseded-image-backup",
+      "tracked": false
+    },
+    {
+      "path": "画像/バッジ・勲章/old/natural_pass_09.png",
+      "bytes": 142904,
+      "sha256": "00db18601805ccb09f7bad4682aed8a2214803b71c7983ca0905a25be08a339e",
+      "reason": "superseded-image-backup",
+      "tracked": false
+    },
+    {
+      "path": "画像/バッジ・勲章/old/natural_pass_10.png",
+      "bytes": 172292,
+      "sha256": "7ace1c67884ca9fe3d48332ee8ace9a17b5d0aebf1ac0827b72e320015395e36",
+      "reason": "superseded-image-backup",
+      "tracked": false
+    },
+    {
+      "path": "画像/バッジ・勲章/old/成長バッジ_植物10_白プレビュー.png",
+      "bytes": 630111,
+      "sha256": "f56d0905b1899a84145749eed95c89adfa1140db1f22a8db75c4212f6044f0c4",
+      "reason": "superseded-image-backup",
+      "tracked": false
+    },
+    {
+      "path": "画像/バッジ・勲章/old/成長バッジ_植物10_透明.png",
+      "bytes": 836792,
+      "sha256": "07f1af75b0e16d74b68a216dd2d48b57f0b59e94ff4db0caa04c6874d99f84ea",
+      "reason": "superseded-image-backup",
+      "tracked": false
+    },
+    {
+      "path": "画像/バッジ・勲章/old/成長バッジ_植物10_黒プレビュー.png",
+      "bytes": 625800,
+      "sha256": "511b25e9ebb666d1ac223501b462a8c2ba0af3d91865f849cb2b0d581a276a43",
+      "reason": "superseded-image-backup",
+      "tracked": false
+    },
+    {
+      "path": "画像/会話/old/ChatGPT Image 2026年8月7日 13_41_14.png",
+      "bytes": 2322977,
+      "sha256": "4a215e2dcfa21ee77cbcf6eefcb6ed1e317bb6922eac5ee598b89b30a32d911c",
+      "reason": "superseded-image-backup",
+      "tracked": false
+    },
+    {
+      "path": "画像/会話/old/ChatGPT Image 2026年8月7日 13_53_08.png",
+      "bytes": 2644014,
+      "sha256": "81ca70c72c7eb1cedeef548ec001cf05895b4a7906f25792c39a6516400011d1",
+      "reason": "superseded-image-backup",
+      "tracked": false
+    },
+    {
+      "path": "画像/会話/old/ChatGPT Image 2026年8月7日 18_55_14.png",
+      "bytes": 1674401,
+      "sha256": "d00f79a841f452a8d9b34a1d0efc75425d2282167a02cacf125371da8c00f2eb",
+      "reason": "superseded-image-backup",
+      "tracked": false
+    },
+    {
+      "path": "画像/会話/old/csframe_dark.png",
+      "bytes": 1608146,
+      "sha256": "1a6c9d929e150830d4a44f27c91443b170d86af059218bdb783bb5d6ba743efc",
+      "reason": "superseded-image-backup",
+      "tracked": false
+    },
+    {
+      "path": "画像/会話/old/csframe_light.png",
+      "bytes": 1870501,
+      "sha256": "160a94e18943612b0c3091bdffa713c33868f76a87bd293c99cce9a8a681b723",
+      "reason": "superseded-image-backup",
+      "tracked": false
+    },
+    {
+      "path": "画像/会話/old/ステータス.png",
+      "bytes": 1486095,
+      "sha256": "43aaa67e9947fab443ae48ce2fe717f2079e858bbdb88127b81f2253da772356",
+      "reason": "superseded-image-backup",
+      "tracked": false
+    },
+    {
+      "path": "画像/会話/old/ステータス_ダーク.png",
+      "bytes": 1525112,
+      "sha256": "26fe6ba0e7a3c0c4575b605680f7a34c5be467fdf82192b5439f8370ab318c9b",
+      "reason": "superseded-image-backup",
+      "tracked": false
+    },
+    {
+      "path": "画像/会話/old/ステータス_透過.png",
+      "bytes": 1813593,
+      "sha256": "4e52a9cd86b7462f27fed077ac7c0058f4195d9888fc1035556d990d5aae6cc8",
+      "reason": "superseded-image-backup",
+      "tracked": false
+    },
+    {
+      "path": "画像/会話/old/ダイアログボックス_ダーク.png",
+      "bytes": 2155293,
+      "sha256": "0b6e64147f132ef38efacf0ee4c2d1ced07bd401674a1ab4ecfb4ea6d9e5061a",
+      "reason": "superseded-image-backup",
+      "tracked": false
+    },
+    {
+      "path": "画像/会話/old/ダイアログボックス_ライト.png",
+      "bytes": 920673,
+      "sha256": "330bee18093e9b5cf7dd0967b0f684e205dea8aec77a7fffb84b6c6e11e5081d",
+      "reason": "superseded-image-backup",
+      "tracked": false
+    },
+    {
+      "path": "画像/会話/old/会話+ステータス_ダーク.png",
+      "bytes": 1732010,
+      "sha256": "82816277ea1a742fb137bb883858cbdefb6ae8b9521bc524bce788eed2dd5b60",
+      "reason": "superseded-image-backup",
+      "tracked": false
+    },
+    {
+      "path": "画像/会話/old/会話+ステータス_ダーク_sample.png",
+      "bytes": 1744354,
+      "sha256": "a59b2bd00a72b89dda72421c4752908d49518b92418c28bdde7a98418b01bed3",
+      "reason": "superseded-image-backup",
+      "tracked": false
+    },
+    {
+      "path": "画像/会話/old/会話+ステータス_ライト.png",
+      "bytes": 887293,
+      "sha256": "4330921709fbc6cb1b36e368bf8b31e4b0f22fd924539f5052e043855f275212",
+      "reason": "superseded-image-backup",
+      "tracked": false
+    },
+    {
+      "path": "画像/会話/old/森林_夜.png",
+      "bytes": 2978430,
+      "sha256": "b9785798ab75bd27ce0525564458e7b753237a8cb20c459cda870c6e1f25f182",
+      "reason": "superseded-image-backup",
+      "tracked": false
+    },
+    {
+      "path": "画像/会話/old/森林_昼.png",
+      "bytes": 3173419,
+      "sha256": "fb198399f621cd6b9dad0db2a0b658ede86890eb81756a1ebd17600bb8314b56",
+      "reason": "superseded-image-backup",
+      "tracked": false
+    },
+    {
+      "path": "画像/会話/old/池と橋_夜.png",
+      "bytes": 2928569,
+      "sha256": "dc24a8325d88792b0064df80c23c65908ec95c8cc331768ccb8bef3229f76ed3",
+      "reason": "superseded-image-backup",
+      "tracked": false
+    },
+    {
+      "path": "画像/会話/old/池と橋_昼.png",
+      "bytes": 2949290,
+      "sha256": "d9f5648c8e110423e41529f8db88fef1828fbff914ee5ced3e4f6a20bc95c680",
+      "reason": "superseded-image-backup",
+      "tracked": false
+    },
+    {
+      "path": "画像/会話/old/町中_夜.png",
+      "bytes": 2976510,
+      "sha256": "2063a227e12b7d0d32db331fe6adf2036316c6c47413564ed7f9698c987a6253",
+      "reason": "superseded-image-backup",
+      "tracked": false
+    },
+    {
+      "path": "画像/会話/old/町中_昼.png",
+      "bytes": 3075221,
+      "sha256": "f037a59be8f36f2ccf0acd7baf406a2f66b01501748a96ac7e3a96ea62c4f0b1",
+      "reason": "superseded-image-backup",
+      "tracked": false
+    },
+    {
+      "path": "画像/キャラクター/仲間案/old/柴成長.png",
+      "bytes": 2096565,
+      "sha256": "a1cf975dba3bf1b6adec5346c02567a7bc3b62f14b0f3e6be5b9a250078a3255",
+      "reason": "superseded-image-backup",
+      "tracked": false
+    },
+    {
+      "path": "画像/申請スクショ/bn/old/1_home.png",
+      "bytes": 3359662,
+      "sha256": "6dd5bd5b015fdcbae4a2603ba873e204487e7baa983beda3ff212250047aa5d0",
+      "reason": "superseded-image-backup",
+      "tracked": false
+    },
+    {
+      "path": "画像/申請スクショ/bn/old/2_exam.png",
+      "bytes": 2800889,
+      "sha256": "969be5afcc9b0accc612cdae0c1efcbb799333d40bf297b950717c09764f29b2",
+      "reason": "superseded-image-backup",
+      "tracked": false
+    },
+    {
+      "path": "画像/申請スクショ/bn/old/3_grammar.png",
+      "bytes": 841270,
+      "sha256": "c0e50dd79426287dbd66d5c363f33091c79ba21e2f4f29506d7b2bebc1ce2f72",
+      "reason": "superseded-image-backup",
+      "tracked": false
+    },
+    {
+      "path": "画像/申請スクショ/bn/old/4_town.png",
+      "bytes": 3578242,
+      "sha256": "8c343476361735fbe4e4248ebdece0d1def550fd35afd4c7632effbbbe6e7066",
+      "reason": "superseded-image-backup",
+      "tracked": false
+    },
+    {
+      "path": "画像/申請スクショ/bn/old/5_listening.png",
+      "bytes": 969363,
+      "sha256": "acf9171d28ff55f332fb60988614b008b896ed8d83f73b48e404d9a64e3fbc1b",
+      "reason": "superseded-image-backup",
+      "tracked": false
+    },
+    {
+      "path": "画像/申請スクショ/bn/old/6_mock.png",
+      "bytes": 2113002,
+      "sha256": "c1ff31ae09ac18fc52d7979e3952f75eda95bcd61d4caa21fe3aaec75499204a",
+      "reason": "superseded-image-backup",
+      "tracked": false
+    },
+    {
+      "path": "画像/申請スクショ/bn/old/7_ai-1.png",
+      "bytes": 1128233,
+      "sha256": "c5b33703d3bf123d99438518f7d8c55b4c405da0032eee3d42ad7b9a8892e9ed",
+      "reason": "superseded-image-backup",
+      "tracked": false
+    },
+    {
+      "path": "画像/申請スクショ/bn/old/8_ai-2.png",
+      "bytes": 920235,
+      "sha256": "785b72b89e22a77cc4afb9dcb07bf2df5bf2d958cddb64537bec240e48213a2e",
+      "reason": "superseded-image-backup",
+      "tracked": false
+    },
+    {
+      "path": "画像/申請スクショ/bn/old/AI1.jpg",
+      "bytes": 175650,
+      "sha256": "197dfe6718bc8f5d92040ed8a67693458601eb7bf26f4f7075c9433e01fa2136",
+      "reason": "superseded-image-backup",
+      "tracked": false
+    },
+    {
+      "path": "画像/申請スクショ/bn/old/AI2.jpg",
+      "bytes": 143955,
+      "sha256": "2fdcbebb32916b8d68d5946e83912de6b094917803cfea88368890cf197ccdc0",
+      "reason": "superseded-image-backup",
+      "tracked": false
+    },
+    {
+      "path": "画像/申請スクショ/bn/old/S__46112774.jpg",
+      "bytes": 397347,
+      "sha256": "15bcde17049e052dcfa9dd23a24fd98e81dc6bb288226aa26600fbe035c825fa",
+      "reason": "superseded-image-backup",
+      "tracked": false
+    },
+    {
+      "path": "画像/申請スクショ/bn/old/ホーム.jpg",
+      "bytes": 457415,
+      "sha256": "cbb25cfdc93e323a90d05ae2462827d3dff26e310b8d38f4f22e56c9b193c01d",
+      "reason": "superseded-image-backup",
+      "tracked": false
+    },
+    {
+      "path": "画像/申請スクショ/bn/old/文法.jpg",
+      "bytes": 148596,
+      "sha256": "5f078b7c9fa8b5f3dc9ff132978c61afdea7016b987db1593bd6900ac6b7334a",
+      "reason": "superseded-image-backup",
+      "tracked": false
+    },
+    {
+      "path": "画像/申請スクショ/bn/old/日本語学習者の町.jpg",
+      "bytes": 497452,
+      "sha256": "c5132e21e3c5c0b74ddd13a94f06ada454e039edea69294ef19d82d010a663b1",
+      "reason": "superseded-image-backup",
+      "tracked": false
+    },
+    {
+      "path": "画像/申請スクショ/bn/old/模試.jpg",
+      "bytes": 290120,
+      "sha256": "03950dc20c6cc4b7bcbf812f62b3d582c205ac9a5b4097ba6d924f4795f23cc9",
+      "reason": "superseded-image-backup",
+      "tracked": false
+    },
+    {
+      "path": "画像/申請スクショ/bn/old/聴解.jpg",
+      "bytes": 170912,
+      "sha256": "cf706b0b5d4d512a640073bafd5de59efd13359c53c4bee71508a768a69f22bb",
+      "reason": "superseded-image-backup",
+      "tracked": false
+    },
+    {
+      "path": "画像/申請スクショ/en/old/10_town_friends.png",
+      "bytes": 2645514,
+      "sha256": "2fa43fea8934bea8250d5317bb41d3bbe0a1cadabd6c5ada79bcce0c3d611c9e",
+      "reason": "superseded-image-backup",
+      "tracked": false
+    },
+    {
+      "path": "画像/申請スクショ/en/old/AI1.jpg",
+      "bytes": 171635,
+      "sha256": "1c6d4fadbd811493f42057deea0758f2d33601903a5cce82ab8c4fd585a3953a",
+      "reason": "superseded-image-backup",
+      "tracked": false
+    },
+    {
+      "path": "画像/申請スクショ/en/old/AI2.jpg",
+      "bytes": 141121,
+      "sha256": "8052212cae339cbb186f8311a679c8b7114047fe97f0d6f9c53ea77a73c5b074",
+      "reason": "superseded-image-backup",
+      "tracked": false
+    },
+    {
+      "path": "画像/申請スクショ/en/old/AI3.jpg",
+      "bytes": 151339,
+      "sha256": "8748dd5748c0e9efacc1ebacb0eadfa939be00b0f0b9c203a9302eee08140b81",
+      "reason": "superseded-image-backup",
+      "tracked": false
+    },
+    {
+      "path": "画像/申請スクショ/en/old/feature_graphic_1024x500.jpg",
+      "bytes": 261131,
+      "sha256": "7467904d3a33b109bcd4c8f2777a9dc911d514fe75eb9d4548b2a7f580c22525",
+      "reason": "superseded-image-backup",
+      "tracked": false
+    },
+    {
+      "path": "画像/申請スクショ/en/old/feature_graphic_1024x500.png",
+      "bytes": 1058981,
+      "sha256": "3eb63c3f6438572b2f518e2230f27701cfdaed94a23beebada98b87fc34c20bf",
+      "reason": "superseded-image-backup",
+      "tracked": false
+    },
+    {
+      "path": "画像/申請スクショ/en/old/Googleフィーチャーグラフィック.png",
+      "bytes": 2951432,
+      "sha256": "8ab14092659e79a418815a12c794e993e744d9e6082bc2311ddf3ec652948ae5",
+      "reason": "superseded-image-backup",
+      "tracked": false
+    },
+    {
+      "path": "画像/申請スクショ/en/old/Googleフィーチャーグラフィック_2048x1152.png",
+      "bytes": 3612852,
+      "sha256": "59cd5f834d2c9bb479fdefcc06dfb31087c971fa88658854a5a49724bc8121b9",
+      "reason": "superseded-image-backup",
+      "tracked": false
+    },
+    {
+      "path": "画像/申請スクショ/en/old/ホーム.png",
+      "bytes": 4048739,
+      "sha256": "9ffb6a2e6de0c483c35a2c84d7d8d3092c22f64146151888ad42bbec361b3bc2",
+      "reason": "superseded-image-backup",
+      "tracked": false
+    },
+    {
+      "path": "画像/申請スクショ/en/old/会話応援.jpg",
+      "bytes": 305184,
+      "sha256": "8fea85b102cbbe86f6e4e207c4201d914a105766364f68106ccf4c62242ad4a3",
+      "reason": "superseded-image-backup",
+      "tracked": false
+    },
+    {
+      "path": "画像/申請スクショ/en/old/会話応援_1242x2688.jpg",
+      "bytes": 531761,
+      "sha256": "85476c2b4ecac24fa5c8b6e7d45e59d235a43222ba3ce8cff7bdf53321263dd6",
+      "reason": "superseded-image-backup",
+      "tracked": false
+    },
+    {
+      "path": "画像/申請スクショ/en/old/友だちリスト.jpg",
+      "bytes": 332991,
+      "sha256": "0986d9c47a74eb502414f67592786feb1c6cd870da74a49f97d06717059f6fa5",
+      "reason": "superseded-image-backup",
+      "tracked": false
+    },
+    {
+      "path": "画像/申請スクショ/en/old/合格証明書_合格.png",
+      "bytes": 2500865,
+      "sha256": "2aa980bc59b42318dae077cbab2d4e4ada315212b53a7bfe2a7d6112bac8534d",
+      "reason": "superseded-image-backup",
+      "tracked": false
+    },
+    {
+      "path": "画像/申請スクショ/en/old/合格通知.jpg",
+      "bytes": 362186,
+      "sha256": "e7b6fdb6a29c71373223b6b9108cbda7e353cf493ae5dcb3c4fedc7fc4b26373",
+      "reason": "superseded-image-backup",
+      "tracked": false
+    },
+    {
+      "path": "画像/申請スクショ/en/old/文の組み立て.png",
+      "bytes": 295940,
+      "sha256": "6b2dac3b917ab9d78d549e61a69266a53411aeeb22d640424a8091fb4bf5ddc1",
+      "reason": "superseded-image-backup",
+      "tracked": false
+    },
+    {
+      "path": "画像/申請スクショ/en/old/日本語学習者のまち.jpg",
+      "bytes": 430933,
+      "sha256": "fb95ed086731135c7b66176e00bf73cc6219586e06c6cdd265a72079f927b0b9",
+      "reason": "superseded-image-backup",
+      "tracked": false
+    },
+    {
+      "path": "画像/申請スクショ/en/old/日本語学習者の町.png",
+      "bytes": 4601420,
+      "sha256": "15bfec163a26e937b8127ee9bbfe667ebe89424cca223c2d695493eb11ace532",
+      "reason": "superseded-image-backup",
+      "tracked": false
+    },
+    {
+      "path": "画像/申請スクショ/en/old/模試.jpg",
+      "bytes": 290417,
+      "sha256": "3fb71bd2f34475f2a21cf5bad05e1fbf95118f1ee6c9b5988e92ff0b1618f414",
+      "reason": "superseded-image-backup",
+      "tracked": false
+    },
+    {
+      "path": "画像/申請スクショ/en/old/模試のイメージ.jpg",
+      "bytes": 438026,
+      "sha256": "b637d437346b2cf90762cb16bf7af164562f6bb0640c99a6d5f1a94b3fb1da0e",
+      "reason": "superseded-image-backup",
+      "tracked": false
+    },
+    {
+      "path": "画像/申請スクショ/en/old/模試の制限時間.jpg",
+      "bytes": 82693,
+      "sha256": "f15b8ccb59a196a3e268fc89882e49d672e05dd663a3f83825040c58a737dac2",
+      "reason": "superseded-image-backup",
+      "tracked": false
+    },
+    {
+      "path": "画像/申請スクショ/en/old/漢字・語彙.jpg",
+      "bytes": 130611,
+      "sha256": "3748b17fe15656f2f7dc00207271a4a323847a9df96c7571a5db5d733228d1c4",
+      "reason": "superseded-image-backup",
+      "tracked": false
+    },
+    {
+      "path": "画像/申請スクショ/en/old/漢字辞書.jpg",
+      "bytes": 155527,
+      "sha256": "d5ff973f071e054089f706ca025707851c1f53ac53f357a5ea1d40df576bbdd5",
+      "reason": "superseded-image-backup",
+      "tracked": false
+    },
+    {
+      "path": "画像/申請スクショ/en/old/私の単語帳.jpg",
+      "bytes": 90939,
+      "sha256": "0e7fcf7d0bce88b1fd5ee59a1db03f04b1a1df7a40de40174729ce00cd2dac4d",
+      "reason": "superseded-image-backup",
+      "tracked": false
+    },
+    {
+      "path": "画像/申請スクショ/en/old/聴解.jpg",
+      "bytes": 173516,
+      "sha256": "24469f05aefce79357442ccd083c3923b695555d134e5b640bbb1df4c4cabd91",
+      "reason": "superseded-image-backup",
+      "tracked": false
+    },
+    {
+      "path": "画像/申請スクショ/en/old/聴解2.jpg",
+      "bytes": 106018,
+      "sha256": "9330519f51176e3bba100b2e3bd40839eca2d072ea75884a945eb1b8a69324d9",
+      "reason": "superseded-image-backup",
+      "tracked": false
+    },
+    {
+      "path": "画像/申請スクショ/en/old/試験タブ.png",
+      "bytes": 3073231,
+      "sha256": "ed62b29b8d29429d2b4f6b2699eb3cee77adcf0ce5214a23a2c4e108e081b88e",
+      "reason": "superseded-image-backup",
+      "tracked": false
+    },
+    {
+      "path": "画像/申請スクショ/en/old/語彙辞書.jpg",
+      "bytes": 145066,
+      "sha256": "061e84e0554f252fb57b3cbfbbe56fd858ea6cfc993eb9bf5ef1edca997885cd",
+      "reason": "superseded-image-backup",
+      "tracked": false
+    },
+    {
+      "path": "画像/申請スクショ/hi/old/10_ai-2.png",
+      "bytes": 864095,
+      "sha256": "1a539740514c715c724fd4ad980671720e8cf51da339f77a9c5adac3038d25a2",
+      "reason": "superseded-image-backup",
+      "tracked": false
+    },
+    {
+      "path": "画像/申請スクショ/hi/old/1_home.png",
+      "bytes": 3350923,
+      "sha256": "8a74551f907d505fb9d80448f49c5099d59ca23e2f97b4135daea9ab6c4e83ab",
+      "reason": "superseded-image-backup",
+      "tracked": false
+    },
+    {
+      "path": "画像/申請スクショ/hi/old/2_exam.png",
+      "bytes": 2803473,
+      "sha256": "23b0d62362502a7b7206abc0db7f02dde61f60c96ea3ee32ff05a5c8d48afbac",
+      "reason": "superseded-image-backup",
+      "tracked": false
+    },
+    {
+      "path": "画像/申請スクショ/hi/old/3_grammar.png",
+      "bytes": 726501,
+      "sha256": "ccb9cc5a2693ddb3695fd5efe069b3b606ed48c5608cf5efe7330e9ead8894de",
+      "reason": "superseded-image-backup",
+      "tracked": false
+    },
+    {
+      "path": "画像/申請スクショ/hi/old/4_kanji-vocab.png",
+      "bytes": 733329,
+      "sha256": "b573a7c87c5335879034f7f3be76144e8e2945d7e135bf429346d0530b8d858a",
+      "reason": "superseded-image-backup",
+      "tracked": false
+    },
+    {
+      "path": "画像/申請スクショ/hi/old/5_town.png",
+      "bytes": 3632513,
+      "sha256": "286831306ec1bd52e72d4a3662e09ebc58850e79c4c34788fe935350638271c3",
+      "reason": "superseded-image-backup",
+      "tracked": false
+    },
+    {
+      "path": "画像/申請スクショ/hi/old/6_friends.png",
+      "bytes": 1633669,
+      "sha256": "5971a82510dccfd679c5dbca7c169f8562a0911c9fb953c90cbdf65524048a32",
+      "reason": "superseded-image-backup",
+      "tracked": false
+    },
+    {
+      "path": "画像/申請スクショ/hi/old/7_listening.png",
+      "bytes": 1073712,
+      "sha256": "7ec048fa91ca9833178b168562884faab7d98a3b285ce908c83056a5a30efb78",
+      "reason": "superseded-image-backup",
+      "tracked": false
+    },
+    {
+      "path": "画像/申請スクショ/hi/old/8_mock.png",
+      "bytes": 2102665,
+      "sha256": "dd91fb91018580c66a46705f200e9f3b912a33a5757adcd959d794959c84c45a",
+      "reason": "superseded-image-backup",
+      "tracked": false
+    },
+    {
+      "path": "画像/申請スクショ/hi/old/9_ai-1.png",
+      "bytes": 1088924,
+      "sha256": "4f36ede6ef83e483067bd0e208a09cde45d3ca8f3341d5e030e97dae250aaddc",
+      "reason": "superseded-image-backup",
+      "tracked": false
+    },
+    {
+      "path": "画像/申請スクショ/hi/old/AI1.jpg",
+      "bytes": 171763,
+      "sha256": "c5cef3068892aa1c9894d98427b052f72cf76923d893dab0360868e58f2b9387",
+      "reason": "superseded-image-backup",
+      "tracked": false
+    },
+    {
+      "path": "画像/申請スクショ/hi/old/AI2.jpg",
+      "bytes": 138120,
+      "sha256": "e0684a590a6079c9457c202f493d9fa6cbb39c14019e3b1fe363144b48164062",
+      "reason": "superseded-image-backup",
+      "tracked": false
+    },
+    {
+      "path": "画像/申請スクショ/hi/old/ホーム.jpg",
+      "bytes": 459025,
+      "sha256": "02d8b7597db6ae97aa5887a4c48e4e92ce6e581e7a860cff2df0a4b0b5850eec",
+      "reason": "superseded-image-backup",
+      "tracked": false
+    },
+    {
+      "path": "画像/申請スクショ/hi/old/会話応援.jpg",
+      "bytes": 231214,
+      "sha256": "fb21558c4928ad4b058a8853fd43b19be39a3cb12e8b0434df00db9e3f3c7d33",
+      "reason": "superseded-image-backup",
+      "tracked": false
+    },
+    {
+      "path": "画像/申請スクショ/hi/old/文法.jpg",
+      "bytes": 133994,
+      "sha256": "ff64d30844f82d89930fe2d6e1a8ce42b919372a640525e15006ca4bd7d27481",
+      "reason": "superseded-image-backup",
+      "tracked": false
+    },
+    {
+      "path": "画像/申請スクショ/hi/old/日本語学習者の町.jpg",
+      "bytes": 496458,
+      "sha256": "df38b5dc21578293f4ea803595841a77d279672f0529eb59d09b35bccf8a2f28",
+      "reason": "superseded-image-backup",
+      "tracked": false
+    },
+    {
+      "path": "画像/申請スクショ/hi/old/模試.jpg",
+      "bytes": 286173,
+      "sha256": "1dee0fd88144660172936d934730467037c2b8a7652a4f74c77b1888bffc50d0",
+      "reason": "superseded-image-backup",
+      "tracked": false
+    },
+    {
+      "path": "画像/申請スクショ/hi/old/漢字・語彙.jpg",
+      "bytes": 126508,
+      "sha256": "d5c18fffb74b241c36f38f6b34d2a88ade1bc07b0fe9045301ec5aca174131ac",
+      "reason": "superseded-image-backup",
+      "tracked": false
+    },
+    {
+      "path": "画像/申請スクショ/hi/old/聴解.jpg",
+      "bytes": 196392,
+      "sha256": "c260e64b79369fafb37d65080bb460db00bfc3b4ce0dd3a4f2afa5bd7d9db88d",
+      "reason": "superseded-image-backup",
+      "tracked": false
+    },
+    {
+      "path": "画像/申請スクショ/hi/old/試験タブ.jpg",
+      "bytes": 400510,
+      "sha256": "855ed7a37478740984658d4621066da3aa8f19dc1ec15cee483c862866051168",
+      "reason": "superseded-image-backup",
+      "tracked": false
+    },
+    {
+      "path": "画像/申請スクショ/id/old/10_friends.png",
+      "bytes": 2615480,
+      "sha256": "15e256461cced1678ca6efad0457ed30d653be0e68ee3bbb7fe0d9eaf0db857d",
+      "reason": "superseded-image-backup",
+      "tracked": false
+    },
+    {
+      "path": "画像/申請スクショ/id/old/1_home.png",
+      "bytes": 2964099,
+      "sha256": "ecbf95d58eafd69b9c209537bf519d43a88de581f2be3acb9072193fe9f5a5ef",
+      "reason": "superseded-image-backup",
+      "tracked": false
+    },
+    {
+      "path": "画像/申請スクショ/id/old/2_ai-coach.png",
+      "bytes": 977015,
+      "sha256": "0075098dd1e6d1aa070e539f50217abfdb0345df76b6f675c7a80f20ccef4f04",
+      "reason": "superseded-image-backup",
+      "tracked": false
+    },
+    {
+      "path": "画像/申請スクショ/id/old/3_ai-rank.png",
+      "bytes": 755646,
+      "sha256": "f40331cec3e811d27bcc1145cadb02bdbd92c62d960aaea1d341d065e9a7a404",
+      "reason": "superseded-image-backup",
+      "tracked": false
+    },
+    {
+      "path": "画像/申請スクショ/id/old/4_ai-progress.png",
+      "bytes": 761862,
+      "sha256": "0c47a971fda4155376fa1bb8b0202fd66b0968ada8ccb014a4d2125634553215",
+      "reason": "superseded-image-backup",
+      "tracked": false
+    },
+    {
+      "path": "画像/申請スクショ/id/old/5_exam.png",
+      "bytes": 2399627,
+      "sha256": "67c492b86ad8cc450888185f04d772be3857aed6aa5684fc7be42270c1c199f9",
+      "reason": "superseded-image-backup",
+      "tracked": false
+    },
+    {
+      "path": "画像/申請スクショ/id/old/6_quiz.png",
+      "bytes": 591843,
+      "sha256": "dede892facf7e0d4709fbcd926036b81aae15cda5733186b671b92b3166d8d29",
+      "reason": "superseded-image-backup",
+      "tracked": false
+    },
+    {
+      "path": "画像/申請スクショ/id/old/7_listening.png",
+      "bytes": 877514,
+      "sha256": "c8e6b07b46d1b7ac5f6a137f68434d80cb012b8779dc00c5d990c47107e13297",
+      "reason": "superseded-image-backup",
+      "tracked": false
+    },
+    {
+      "path": "画像/申請スクショ/id/old/8_mock.png",
+      "bytes": 1910923,
+      "sha256": "2c556eb80647f107e881596616e3496b8b5a702a18db9d35c53536eec0072747",
+      "reason": "superseded-image-backup",
+      "tracked": false
+    },
+    {
+      "path": "画像/申請スクショ/id/old/9_town.png",
+      "bytes": 3329802,
+      "sha256": "ee41230c6f7d0cae37c5e11c0b6c5e62c7683da2ee1671f13f67962705be08ff",
+      "reason": "superseded-image-backup",
+      "tracked": false
+    },
+    {
+      "path": "画像/申請スクショ/id/old/AI1.jpg",
+      "bytes": 194123,
+      "sha256": "fa7156cf85e1a22d5529ebde1921914ac28bb85aaeb24d651ab230e877d19e3d",
+      "reason": "superseded-image-backup",
+      "tracked": false
+    },
+    {
+      "path": "画像/申請スクショ/id/old/AI2.jpg",
+      "bytes": 150960,
+      "sha256": "46cdc56f94716ae6e36d7423ac01580a3baec28b513e389178aba7b9c3c04d7d",
+      "reason": "superseded-image-backup",
+      "tracked": false
+    },
+    {
+      "path": "画像/申請スクショ/id/old/AI3.jpg",
+      "bytes": 173534,
+      "sha256": "c755fc3334917bb45ba8d8ebd1eb33eca7d5c3cfeb9427b2a58d0bc210400738",
+      "reason": "superseded-image-backup",
+      "tracked": false
+    },
+    {
+      "path": "画像/申請スクショ/id/old/ホーム.jpg",
+      "bytes": 460613,
+      "sha256": "744fb78a6e48a6f7b68c055aabc5c1f01c6e62cec13d4f7afeb93617e6b9354e",
+      "reason": "superseded-image-backup",
+      "tracked": false
+    },
+    {
+      "path": "画像/申請スクショ/id/old/会話.jpg",
+      "bytes": 426012,
+      "sha256": "83fd4feb701cf29223f0c73f511d1ba34ab412c6b55c48f2324304156904a4fa",
+      "reason": "superseded-image-backup",
+      "tracked": false
+    },
+    {
+      "path": "画像/申請スクショ/id/old/文法.jpg",
+      "bytes": 395325,
+      "sha256": "b2c950b788c45bf9955b736ab53ff2f712d5aef905f38d93f55be0202970565f",
+      "reason": "superseded-image-backup",
+      "tracked": false
+    },
+    {
+      "path": "画像/申請スクショ/id/old/日本語学習者の町.jpg",
+      "bytes": 496921,
+      "sha256": "01668e6e893cb160a6da05222969b35545c53448d4bf7172a790c21e89d50b0f",
+      "reason": "superseded-image-backup",
+      "tracked": false
+    },
+    {
+      "path": "画像/申請スクショ/id/old/模試.jpg",
+      "bytes": 298515,
+      "sha256": "cb25c1d8821954ce43eca2407049102dd9f8c0c61c4d2cba78fec39389f757b3",
+      "reason": "superseded-image-backup",
+      "tracked": false
+    },
+    {
+      "path": "画像/申請スクショ/id/old/漢字・語彙.jpg",
+      "bytes": 134093,
+      "sha256": "7a70524fa4f2c275d6ff4d3cb121ff4dc2f8227515aa11f88a9186f4fcb14181",
+      "reason": "superseded-image-backup",
+      "tracked": false
+    },
+    {
+      "path": "画像/申請スクショ/id/old/聴解.jpg",
+      "bytes": 197049,
+      "sha256": "a7def1cb8e1bb42c99a116ecf0f2a756e5a4d9342619d4499d9d8e61194110b8",
+      "reason": "superseded-image-backup",
+      "tracked": false
+    },
+    {
+      "path": "画像/申請スクショ/ja/old/1_home.png",
+      "bytes": 3388091,
+      "sha256": "082d154461ae9082a49484a0064a50153e629a11d1007556178b86f2f1eaf377",
+      "reason": "superseded-image-backup",
+      "tracked": false
+    },
+    {
+      "path": "画像/申請スクショ/ja/old/2_exam.png",
+      "bytes": 2725229,
+      "sha256": "5eb71f9dd4bb60d78f8cf503e77eb187d10660e96f0234ceee3f3d2b711e1199",
+      "reason": "superseded-image-backup",
+      "tracked": false
+    },
+    {
+      "path": "画像/申請スクショ/ja/old/3_bunno.png",
+      "bytes": 501362,
+      "sha256": "d81334b23f5e9c71c0d7f0f95c0526b4ce27f6281e74d59e41828925ac7d1ae2",
+      "reason": "superseded-image-backup",
+      "tracked": false
+    },
+    {
+      "path": "画像/申請スクショ/ja/old/4_town.png",
+      "bytes": 3744274,
+      "sha256": "5082ee7deddb1e45b11cd50bb0043fd10a6366d7eb5ff94af9018b2e7ec17f26",
+      "reason": "superseded-image-backup",
+      "tracked": false
+    },
+    {
+      "path": "画像/申請スクショ/ja/old/5_mock.png",
+      "bytes": 2037581,
+      "sha256": "1cc7b6e9580a025aa920c6ad3ec0e8946de9f265277fddc00dd2e8819492cccd",
+      "reason": "superseded-image-backup",
+      "tracked": false
+    },
+    {
+      "path": "画像/申請スクショ/ja/old/6_ai-1.png",
+      "bytes": 1023843,
+      "sha256": "8d4bb990460bbfb8ae518fcdf7feaed55b0fa039c656b1621d4020c2d6c15db7",
+      "reason": "superseded-image-backup",
+      "tracked": false
+    },
+    {
+      "path": "画像/申請スクショ/ja/old/7_ai-2.png",
+      "bytes": 857504,
+      "sha256": "036e993ee3a70384689a257ef539a3221f8744f147615c181e7f55fbb49dfc00",
+      "reason": "superseded-image-backup",
+      "tracked": false
+    },
+    {
+      "path": "画像/申請スクショ/ja/old/ai-coach.jpg",
+      "bytes": 118755,
+      "sha256": "2226f3b59195b47b651f64b1db595e6368912308cb4ebca81b21ed1adff8f167",
+      "reason": "superseded-image-backup",
+      "tracked": false
+    },
+    {
+      "path": "画像/申請スクショ/ja/old/AI1.jpg",
+      "bytes": 159749,
+      "sha256": "fd05de5fe62e2ee22239db3fa5fa1911a5ec8fe7af062b3de2ea5ddd5bee506d",
+      "reason": "superseded-image-backup",
+      "tracked": false
+    },
+    {
+      "path": "画像/申請スクショ/ja/old/AI2.jpg",
+      "bytes": 132326,
+      "sha256": "e4ccf625b94903360850d0eb9fd8453ce3a0432023a9256f64de4d45412c4e89",
+      "reason": "superseded-image-backup",
+      "tracked": false
+    },
+    {
+      "path": "画像/申請スクショ/ja/old/AI3.jpg",
+      "bytes": 141480,
+      "sha256": "1671f4090c3075acd44b307b035e5df3e27895c5cf1b33373c987c96dbfe86c7",
+      "reason": "superseded-image-backup",
+      "tracked": false
+    },
+    {
+      "path": "画像/申請スクショ/ja/old/exam.jpg",
+      "bytes": 252283,
+      "sha256": "c1e3b132086ce75e1219c31263a6172c96795f67c383471ca63aba44dcd3a1c5",
+      "reason": "superseded-image-backup",
+      "tracked": false
+    },
+    {
+      "path": "画像/申請スクショ/ja/old/Googleフィーチャーグラフィック.jpg",
+      "bytes": 243741,
+      "sha256": "d497b02da9ae22ed888521b9e8131cbc1de8d5fa13933507aa26fb9b69d9ce28",
+      "reason": "superseded-image-backup",
+      "tracked": false
+    },
+    {
+      "path": "画像/申請スクショ/ja/old/home.jpg",
+      "bytes": 288038,
+      "sha256": "7fc47da5a5a35e487143763cf8db60a49890f896b252a51d7273b0cfb08771bd",
+      "reason": "superseded-image-backup",
+      "tracked": false
+    },
+    {
+      "path": "画像/申請スクショ/ja/old/kaiwa_ouen_caption_1179x2556.jpg",
+      "bytes": 425667,
+      "sha256": "5212dacfc49a654fcf9e04d03c88763ad3e48b26d5581174dc9fd346a5e6f60c",
+      "reason": "superseded-image-backup",
+      "tracked": false
+    },
+    {
+      "path": "画像/申請スクショ/ja/old/kaiwa_ouen_caption_1242x2688.jpg",
+      "bytes": 453102,
+      "sha256": "53ad9cb7b3359b43f6c9f40d59c3187edcfce434122025c91bcaa3648ec0d258",
+      "reason": "superseded-image-backup",
+      "tracked": false
+    },
+    {
+      "path": "画像/申請スクショ/ja/old/listening.jpg",
+      "bytes": 70308,
+      "sha256": "adaf7a0ca1d5a4fd416bf16954e8c3b6e05130a4c75759f5ee1d713d5ccb086a",
+      "reason": "superseded-image-backup",
+      "tracked": false
+    },
+    {
+      "path": "画像/申請スクショ/ja/old/mock.jpg",
+      "bytes": 185737,
+      "sha256": "4e55cec881e8b911d66327bf8794ab9e446bc59f82caa6e84f411147e94bdd2c",
+      "reason": "superseded-image-backup",
+      "tracked": false
+    },
+    {
+      "path": "画像/申請スクショ/ja/old/town.jpg",
+      "bytes": 313266,
+      "sha256": "a863a768d42dc14c915961ad1df39d56721b7a17d6759f34b71d2a3972d10269",
+      "reason": "superseded-image-backup",
+      "tracked": false
+    },
+    {
+      "path": "画像/申請スクショ/ja/old/ホーム.png",
+      "bytes": 4052222,
+      "sha256": "67de5b1bc8606b39eef5fa5db7a17ddc5133649c34f5b451262ece285438ad22",
+      "reason": "superseded-image-backup",
+      "tracked": false
+    },
+    {
+      "path": "画像/申請スクショ/ja/old/会話応援.jpg",
+      "bytes": 296154,
+      "sha256": "505efc46405ffd23195e120f10f50500cad6a22697ec0fad8a3112c3ec52e8f5",
+      "reason": "superseded-image-backup",
+      "tracked": false
+    },
+    {
+      "path": "画像/申請スクショ/ja/old/会話応援_1242x2688.jpg",
+      "bytes": 519194,
+      "sha256": "0f70d17053696f36699373de52a355b50882681242ed0beabdd96a44dd9fe490",
+      "reason": "superseded-image-backup",
+      "tracked": false
+    },
+    {
+      "path": "画像/申請スクショ/ja/old/文の組み立て.png",
+      "bytes": 301221,
+      "sha256": "344406517a263d4e189ebd6a46ad04bb80d13c0cd7d55d6bbf4ea29917cd594e",
+      "reason": "superseded-image-backup",
+      "tracked": false
+    },
+    {
+      "path": "画像/申請スクショ/ja/old/日本語学習者の町.png",
+      "bytes": 4651819,
+      "sha256": "f49626b75789877afd32979bbfda6c9e907575c75e73b1b46a807899197cb59c",
+      "reason": "superseded-image-backup",
+      "tracked": false
+    },
+    {
+      "path": "画像/申請スクショ/ja/old/模試.png",
+      "bytes": 2289377,
+      "sha256": "f7f21d7cef5a89751848044f71b0d6966b4e789ee341175a4c078edc7b2fe12f",
+      "reason": "superseded-image-backup",
+      "tracked": false
+    },
+    {
+      "path": "画像/申請スクショ/ja/old/聴解.png",
+      "bytes": 232232,
+      "sha256": "5bb60672b0bb41f4996f4f0cbca4a58a64020511f4485d08bc2ceb3192acb2d9",
+      "reason": "superseded-image-backup",
+      "tracked": false
+    },
+    {
+      "path": "画像/申請スクショ/ja/old/試験タブ.png",
+      "bytes": 3203436,
+      "sha256": "16422ac1436f3af6130aecf6e5629ede6decec47b6251966afa881043dc12876",
+      "reason": "superseded-image-backup",
+      "tracked": false
+    },
+    {
+      "path": "画像/申請スクショ/ko/old/10_friends.png",
+      "bytes": 2365942,
+      "sha256": "8298a7a679bc1201c34e9ccc927148e316cfa1ea675f1bc21c37779e11b8101f",
+      "reason": "superseded-image-backup",
+      "tracked": false
+    },
+    {
+      "path": "画像/申請スクショ/ko/old/1_home.png",
+      "bytes": 2919212,
+      "sha256": "260d2b0b47e3b0c442e85e511c36e5ca1a7c2a15c1549ef88541a81ed4c77ab6",
+      "reason": "superseded-image-backup",
+      "tracked": false
+    },
+    {
+      "path": "画像/申請スクショ/ko/old/2_ai-coach.png",
+      "bytes": 794859,
+      "sha256": "6a36b9830ce1aaf3ff7fd96b8bc58f56661be6f7d41bda457c29d5372622adfa",
+      "reason": "superseded-image-backup",
+      "tracked": false
+    },
+    {
+      "path": "画像/申請スクショ/ko/old/3_ai-rank.png",
+      "bytes": 662430,
+      "sha256": "0c674fd3a3314fdc30a94b4edd7f3d425c0c7912176421053242b7692df8aaa2",
+      "reason": "superseded-image-backup",
+      "tracked": false
+    },
+    {
+      "path": "画像/申請スクショ/ko/old/4_ai-progress.png",
+      "bytes": 603666,
+      "sha256": "022e5d7a586091ed56eb52ddd32a9d1d5e56243979059a890bc579397efd94be",
+      "reason": "superseded-image-backup",
+      "tracked": false
+    },
+    {
+      "path": "画像/申請スクショ/ko/old/5_exam.png",
+      "bytes": 2381338,
+      "sha256": "fac3aca8e6d7e685113addea9658b8bf3ba95e323ccd582aeffd0a26b2b08afb",
+      "reason": "superseded-image-backup",
+      "tracked": false
+    },
+    {
+      "path": "画像/申請スクショ/ko/old/6_quiz.png",
+      "bytes": 544762,
+      "sha256": "69740893ef3440d8ce1fd04c5933aa1febccc25157ad9c83c0971c4696162e03",
+      "reason": "superseded-image-backup",
+      "tracked": false
+    },
+    {
+      "path": "画像/申請スクショ/ko/old/7_listening.png",
+      "bytes": 641178,
+      "sha256": "36a9ba0364feac8c3a6804b7cf1cc2759f74fa4094c7ffd111f0367251f2ec59",
+      "reason": "superseded-image-backup",
+      "tracked": false
+    },
+    {
+      "path": "画像/申請スクショ/ko/old/8_mock.png",
+      "bytes": 1798874,
+      "sha256": "f004d71a8a05333acefba90f3405860d2c9e96fbfc4683d223a0813531f1ad8b",
+      "reason": "superseded-image-backup",
+      "tracked": false
+    },
+    {
+      "path": "画像/申請スクショ/ko/old/9_town.png",
+      "bytes": 3351412,
+      "sha256": "8ec79a793831a00db5e2e4dfbbe314a0c5ff980e33d4c31126108cdc2471a9cb",
+      "reason": "superseded-image-backup",
+      "tracked": false
+    },
+    {
+      "path": "画像/申請スクショ/ko/old/AI1.jpg",
+      "bytes": 152978,
+      "sha256": "ad0ba1772a22f940e7d4b8ccfa292be3021283793250c957137027ba1ffe134e",
+      "reason": "superseded-image-backup",
+      "tracked": false
+    },
+    {
+      "path": "画像/申請スクショ/ko/old/AI2.jpg",
+      "bytes": 130539,
+      "sha256": "052120e16b9faf8473ded8849fae4546b3c9f0f7d6e6e8f4afa51cf483a6269d",
+      "reason": "superseded-image-backup",
+      "tracked": false
+    },
+    {
+      "path": "画像/申請スクショ/ko/old/AI3.jpg",
+      "bytes": 133583,
+      "sha256": "98ea46da5fd564905a8e781c7ab9f069bef131c3a608d9f5163fe9acc5180e71",
+      "reason": "superseded-image-backup",
+      "tracked": false
+    },
+    {
+      "path": "画像/申請スクショ/ko/old/ホーム.jpg",
+      "bytes": 454476,
+      "sha256": "d9314aeb6b6d54123c0fe35e8d95880dae1aa4b21d175c185e87aceed874d486",
+      "reason": "superseded-image-backup",
+      "tracked": false
+    },
+    {
+      "path": "画像/申請スクショ/ko/old/会話.jpg",
+      "bytes": 383706,
+      "sha256": "cc46c167cd03d0fa19a7e5d106a078bba075bd01124a89796e3a8e0ad841b60f",
+      "reason": "superseded-image-backup",
+      "tracked": false
+    },
+    {
+      "path": "画像/申請スクショ/ko/old/文法.jpg",
+      "bytes": 389463,
+      "sha256": "f0e688b436cef09bc2563d0ca2a8d1b76c94426a13e03b7b57c34648648a2a13",
+      "reason": "superseded-image-backup",
+      "tracked": false
+    },
+    {
+      "path": "画像/申請スクショ/ko/old/日本語学習者の町.jpg",
+      "bytes": 501986,
+      "sha256": "76bfc3ff5785ae954a58c21973ddcfc02134a6a019482575cfa5b9f463440dc8",
+      "reason": "superseded-image-backup",
+      "tracked": false
+    },
+    {
+      "path": "画像/申請スクショ/ko/old/模試.jpg",
+      "bytes": 274667,
+      "sha256": "3982904e0d72f73b979d4c3abc190a683ed0a9065ba43f4e28a233a970482ea1",
+      "reason": "superseded-image-backup",
+      "tracked": false
+    },
+    {
+      "path": "画像/申請スクショ/ko/old/漢字・語彙.jpg",
+      "bytes": 126427,
+      "sha256": "588cf0dced56888b88509a497d4a179bf3926f5c654b73c614e09207c8f507dc",
+      "reason": "superseded-image-backup",
+      "tracked": false
+    },
+    {
+      "path": "画像/申請スクショ/ko/old/聴解.jpg",
+      "bytes": 145787,
+      "sha256": "7e5a83f2bdd328bfe9832f93348af6c193897dfef8161c3ef7ea889096d368c3",
+      "reason": "superseded-image-backup",
+      "tracked": false
+    },
+    {
+      "path": "画像/申請スクショ/my/old/1_home.png",
+      "bytes": 3399814,
+      "sha256": "8b288445b61b6fcbeefecd344ae5dce4878a992bd23dce0d051584bdd0a15d5d",
+      "reason": "superseded-image-backup",
+      "tracked": false
+    },
+    {
+      "path": "画像/申請スクショ/my/old/2_exam.png",
+      "bytes": 2732518,
+      "sha256": "ddcb828d26f68d4613852fd7371ca50a27a2c656399bff4dbf2192d3582a7077",
+      "reason": "superseded-image-backup",
+      "tracked": false
+    },
+    {
+      "path": "画像/申請スクショ/my/old/3_grammar.png",
+      "bytes": 839936,
+      "sha256": "60ff877c728d13b14dcfaf8eba2976787b38d9a3ef8999bca904dc2daa987d3e",
+      "reason": "superseded-image-backup",
+      "tracked": false
+    },
+    {
+      "path": "画像/申請スクショ/my/old/4_town.png",
+      "bytes": 3573296,
+      "sha256": "cdf0e8f4dfc41a531c56937dffee41ee5658b1c8eed5aadea366fe84610958ce",
+      "reason": "superseded-image-backup",
+      "tracked": false
+    },
+    {
+      "path": "画像/申請スクショ/my/old/5_listening.png",
+      "bytes": 1114716,
+      "sha256": "430b355ea7e6c7eb56a9c3990cedf52b8e4e18fbc8b6caa9c1e4b5f5159ae261",
+      "reason": "superseded-image-backup",
+      "tracked": false
+    },
+    {
+      "path": "画像/申請スクショ/my/old/6_mock.png",
+      "bytes": 2169691,
+      "sha256": "0f3c958e5ce72e742f98fb19631e32bb214ad27dde1f16d5a40833efe13e7c9d",
+      "reason": "superseded-image-backup",
+      "tracked": false
+    },
+    {
+      "path": "画像/申請スクショ/my/old/7_ai-1.png",
+      "bytes": 1311848,
+      "sha256": "118d7e2a9fdb8691fd1c1409dd9aea0391b4d24609d89c05581ba6ce66ef3a77",
+      "reason": "superseded-image-backup",
+      "tracked": false
+    },
+    {
+      "path": "画像/申請スクショ/my/old/8_ai-2.png",
+      "bytes": 1031950,
+      "sha256": "882e140592b060f517c9ca65c1545e5c2cff73e9cfe248709e9358ccb42b3cdb",
+      "reason": "superseded-image-backup",
+      "tracked": false
+    },
+    {
+      "path": "画像/申請スクショ/my/old/AI1.jpg",
+      "bytes": 205379,
+      "sha256": "5b8995fbe27a762d9cf1aa1b5aae285e3e58609e84fb250587a599b75b720fac",
+      "reason": "superseded-image-backup",
+      "tracked": false
+    },
+    {
+      "path": "画像/申請スクショ/my/old/AI2.jpg",
+      "bytes": 163740,
+      "sha256": "6f6f05537e6f5bc581de3e07be69b00ca6f929ffee0c52e154c154004d56dfa5",
+      "reason": "superseded-image-backup",
+      "tracked": false
+    },
+    {
+      "path": "画像/申請スクショ/my/old/ホーム.jpg",
+      "bytes": 461050,
+      "sha256": "c288f9d6cd01ae36e82fd222e235a2c208bd72c2d86fc6c63f470c68a3ffee99",
+      "reason": "superseded-image-backup",
+      "tracked": false
+    },
+    {
+      "path": "画像/申請スクショ/my/old/文法.jpg",
+      "bytes": 139523,
+      "sha256": "865bc62b11626f554d9b0715f71692afbde8601958200916d033df0cc3bcd168",
+      "reason": "superseded-image-backup",
+      "tracked": false
+    },
+    {
+      "path": "画像/申請スクショ/my/old/日本語学習者の町.jpg",
+      "bytes": 494209,
+      "sha256": "11ec273979ddc6e0b43209c110923052c35dca2394e21c8d106fa125cade29fe",
+      "reason": "superseded-image-backup",
+      "tracked": false
+    },
+    {
+      "path": "画像/申請スクショ/my/old/模試.jpg",
+      "bytes": 291973,
+      "sha256": "0dbe3e2d59f6f3b04fecb7fe19a112e2f7a048ffda4da6aef6aee582a5739f30",
+      "reason": "superseded-image-backup",
+      "tracked": false
+    },
+    {
+      "path": "画像/申請スクショ/my/old/聴解.jpg",
+      "bytes": 195853,
+      "sha256": "0e48e37f3b848a6c64b8117a3e3a63ca2096af1258f2941933c6b390a89fa2e6",
+      "reason": "superseded-image-backup",
+      "tracked": false
+    },
+    {
+      "path": "画像/申請スクショ/my/old/試験.jpg",
+      "bytes": 389804,
+      "sha256": "ecb7dab4042e7df8e635505ed341670edd536471816a779fbe2359ca698ab1c0",
+      "reason": "superseded-image-backup",
+      "tracked": false
+    },
+    {
+      "path": "画像/申請スクショ/ne/old/1_home.png",
+      "bytes": 3359270,
+      "sha256": "8907286703099bb3278ecb5eb1661f5a1d04f099f5df0a70ffee30bed1d19baa",
+      "reason": "superseded-image-backup",
+      "tracked": false
+    },
+    {
+      "path": "画像/申請スクショ/ne/old/2_exam.png",
+      "bytes": 2764850,
+      "sha256": "007fb2e55922a3af174c654f4ba649be9b2f9d71b4d88fa6c7c6386bef06ae38",
+      "reason": "superseded-image-backup",
+      "tracked": false
+    },
+    {
+      "path": "画像/申請スクショ/ne/old/3_bunno.png",
+      "bytes": 543392,
+      "sha256": "2b9b23178901c5f2f9d511245df7fc751b0528323b8b365c4f95df8f3f8e154c",
+      "reason": "superseded-image-backup",
+      "tracked": false
+    },
+    {
+      "path": "画像/申請スクショ/ne/old/4_town.png",
+      "bytes": 3650992,
+      "sha256": "a31f6bfe47577a711fd543faa3a90520fcaf92c64e168f3146a086d6c3b0fbd8",
+      "reason": "superseded-image-backup",
+      "tracked": false
+    },
+    {
+      "path": "画像/申請スクショ/ne/old/5_listening.png",
+      "bytes": 1072464,
+      "sha256": "e2b2c03379bd7808d48de3040ee7dbf0b76af94b1bc7b2e22b9a0b1d325755c7",
+      "reason": "superseded-image-backup",
+      "tracked": false
+    },
+    {
+      "path": "画像/申請スクショ/ne/old/6_mock.png",
+      "bytes": 2110073,
+      "sha256": "dbfff1746cd56bf65949227166b94559097932c5019419f9e8e5e4d761a2f95f",
+      "reason": "superseded-image-backup",
+      "tracked": false
+    },
+    {
+      "path": "画像/申請スクショ/ne/old/7_ai-1.png",
+      "bytes": 1015260,
+      "sha256": "47aed6ce2d3072cbbe66bd3ad0d68f757abf4b0579daee5c290cf674124dd629",
+      "reason": "superseded-image-backup",
+      "tracked": false
+    },
+    {
+      "path": "画像/申請スクショ/ne/old/8_ai-2.png",
+      "bytes": 840559,
+      "sha256": "7b430a506e96387145e68e0ea355cfe5ddf01ec42e7c28b57dbe5608d9fb46b4",
+      "reason": "superseded-image-backup",
+      "tracked": false
+    },
+    {
+      "path": "画像/申請スクショ/ne/old/AI1.jpg",
+      "bytes": 160724,
+      "sha256": "7272419055f099646a483188f69ece010abeb6eb69fd31de77485f3b60d1fc73",
+      "reason": "superseded-image-backup",
+      "tracked": false
+    },
+    {
+      "path": "画像/申請スクショ/ne/old/AI2.jpg",
+      "bytes": 131267,
+      "sha256": "8a5bef9352052fdb3efffc3273ca1b5d323f362e3ec2e3155260a41d01584ce4",
+      "reason": "superseded-image-backup",
+      "tracked": false
+    },
+    {
+      "path": "画像/申請スクショ/ne/old/AI3.jpg",
+      "bytes": 149906,
+      "sha256": "fa906680a1ecd5f219e9ddc02ee580dfe8588abfc123edca621b98d4de243ba1",
+      "reason": "superseded-image-backup",
+      "tracked": false
+    },
+    {
+      "path": "画像/申請スクショ/ne/old/ホーム.jpg",
+      "bytes": 460018,
+      "sha256": "54425bd38dc1967edd7d3d68de47736f34bedd376c9710a80291636be8b6fdee",
+      "reason": "superseded-image-backup",
+      "tracked": false
+    },
+    {
+      "path": "画像/申請スクショ/ne/old/会話応援.jpg",
+      "bytes": 291721,
+      "sha256": "e3906029eb8571fed443fadf70de79559209bf15e4c7a59945edae27eee25956",
+      "reason": "superseded-image-backup",
+      "tracked": false
+    },
+    {
+      "path": "画像/申請スクショ/ne/old/文の組み立て.jpg",
+      "bytes": 79890,
+      "sha256": "fdd129b225301af537ac80a1335e9cc9062a36ca56bd263a7d77d5917dd96b6a",
+      "reason": "superseded-image-backup",
+      "tracked": false
+    },
+    {
+      "path": "画像/申請スクショ/ne/old/日本語学習者の町.jpg",
+      "bytes": 495025,
+      "sha256": "d03bb080605bb0dc97b3d5d1be7ae36e0c99053f014725ef5b4b48516fb90877",
+      "reason": "superseded-image-backup",
+      "tracked": false
+    },
+    {
+      "path": "画像/申請スクショ/ne/old/模試.jpg",
+      "bytes": 293194,
+      "sha256": "9da63f508721a56d50890b4d85e19abc13326dc8de89aa81618b2f62e0d0137a",
+      "reason": "superseded-image-backup",
+      "tracked": false
+    },
+    {
+      "path": "画像/申請スクショ/ne/old/聴解.jpg",
+      "bytes": 195360,
+      "sha256": "9d3381462019458bc8852256811da977e93274e8b01879bbaa3b96dda70ce9b2",
+      "reason": "superseded-image-backup",
+      "tracked": false
+    },
+    {
+      "path": "画像/申請スクショ/ne/old/試験タブ.jpg",
+      "bytes": 395267,
+      "sha256": "948eaa1d6c57b2f9482e76233147495d9ca2dd2692113c5876cad6a0a149aad6",
+      "reason": "superseded-image-backup",
+      "tracked": false
+    },
+    {
+      "path": "画像/申請スクショ/th/old/10_friends.png",
+      "bytes": 2393420,
+      "sha256": "46b25567be6a0e228966e2168904131cb3eb3ed5e7208d255f8daf859358ceb5",
+      "reason": "superseded-image-backup",
+      "tracked": false
+    },
+    {
+      "path": "画像/申請スクショ/th/old/1_home.png",
+      "bytes": 2971495,
+      "sha256": "713f433aeb330f9648b44d757cdebc1e439da9a838194cec22a3659ca9dd7e82",
+      "reason": "superseded-image-backup",
+      "tracked": false
+    },
+    {
+      "path": "画像/申請スクショ/th/old/2_ai-coach.png",
+      "bytes": 901133,
+      "sha256": "f37ff231040d3ac5cd7373b30e16400d9c41cb51d86db86881cce8d8cc9640f0",
+      "reason": "superseded-image-backup",
+      "tracked": false
+    },
+    {
+      "path": "画像/申請スクショ/th/old/3_ai-rank.png",
+      "bytes": 800474,
+      "sha256": "561b0a61f24dc734836ff8262a00201fe22d175c0303c8d939b8354a38327a3a",
+      "reason": "superseded-image-backup",
+      "tracked": false
+    },
+    {
+      "path": "画像/申請スクショ/th/old/4_ai-progress.png",
+      "bytes": 725261,
+      "sha256": "cf2a196931b00afca5bd068ecef769981844ef44d4c35176e020cabc0f6f36dd",
+      "reason": "superseded-image-backup",
+      "tracked": false
+    },
+    {
+      "path": "画像/申請スクショ/th/old/5_exam.png",
+      "bytes": 2390740,
+      "sha256": "bb90462895d7c09640dabb23307c058f059c52ab4e06001dc3489d924d8b5e71",
+      "reason": "superseded-image-backup",
+      "tracked": false
+    },
+    {
+      "path": "画像/申請スクショ/th/old/6_quiz.png",
+      "bytes": 566379,
+      "sha256": "ac21d61e781c276de5b0698c03459eeaa072891ce67a443f31ef47d15aa0cc57",
+      "reason": "superseded-image-backup",
+      "tracked": false
+    },
+    {
+      "path": "画像/申請スクショ/th/old/7_listening.png",
+      "bytes": 675092,
+      "sha256": "a3874e0cad252389cced5d1b2909943355df34f284c67f364fe7b65728ea17d1",
+      "reason": "superseded-image-backup",
+      "tracked": false
+    },
+    {
+      "path": "画像/申請スクショ/th/old/8_mock.png",
+      "bytes": 1891711,
+      "sha256": "e98cc03c7bede0e2cceead67c551c98a86bf8b96fa3d09025471d7298ad47e81",
+      "reason": "superseded-image-backup",
+      "tracked": false
+    },
+    {
+      "path": "画像/申請スクショ/th/old/9_town.png",
+      "bytes": 3369655,
+      "sha256": "c3a058346d524fbf50714953ecf470f76d146b45291ed7b61b62a47906596043",
+      "reason": "superseded-image-backup",
+      "tracked": false
+    },
+    {
+      "path": "画像/申請スクショ/th/old/AI1.jpg",
+      "bytes": 173253,
+      "sha256": "f004be7fd362637617775771741309104135b2d2016d0acb1250c205ca0c6937",
+      "reason": "superseded-image-backup",
+      "tracked": false
+    },
+    {
+      "path": "画像/申請スクショ/th/old/AI2.jpg",
+      "bytes": 156215,
+      "sha256": "4bd07ca2b121e8370df01529f89b55c1e6e726b6b585cd5ac0923d1f82add3ce",
+      "reason": "superseded-image-backup",
+      "tracked": false
+    },
+    {
+      "path": "画像/申請スクショ/th/old/AI3.jpg",
+      "bytes": 160786,
+      "sha256": "e260aa28e867b4c4b8db38f0ef9f447383260f6e9ce5176e158757263e50ecec",
+      "reason": "superseded-image-backup",
+      "tracked": false
+    },
+    {
+      "path": "画像/申請スクショ/th/old/ホーム.jpg",
+      "bytes": 461267,
+      "sha256": "dbeb35796bf4f92e8043a6ec9125401ce7ddaf9a54ab7b50cd529482cc0936c6",
+      "reason": "superseded-image-backup",
+      "tracked": false
+    },
+    {
+      "path": "画像/申請スクショ/th/old/会話.jpg",
+      "bytes": 377651,
+      "sha256": "103445a4f2fff50641bd7a02a06e5e953f0ac314a4e3d3b3e487517f5b3f7f61",
+      "reason": "superseded-image-backup",
+      "tracked": false
+    },
+    {
+      "path": "画像/申請スクショ/th/old/文法.jpg",
+      "bytes": 393085,
+      "sha256": "a87608733a0a0d31f5db8cce8ad732ce7edf2d52adca3fde41077a4f033fa54e",
+      "reason": "superseded-image-backup",
+      "tracked": false
+    },
+    {
+      "path": "画像/申請スクショ/th/old/日本語学習者の町.jpg",
+      "bytes": 503955,
+      "sha256": "405abe254f56897adf907f4fc5f3193a8ae02baee71674d460aecb68bd87246e",
+      "reason": "superseded-image-backup",
+      "tracked": false
+    },
+    {
+      "path": "画像/申請スクショ/th/old/模試.jpg",
+      "bytes": 291430,
+      "sha256": "3e099b48437fb213c65202d68ba0f2a669fe45e0dd173188c7758e424bc611ae",
+      "reason": "superseded-image-backup",
+      "tracked": false
+    },
+    {
+      "path": "画像/申請スクショ/th/old/漢字・語彙.jpg",
+      "bytes": 131034,
+      "sha256": "3faebc8aa53a0b1f4b18be959812df13d2041ca6f66c87116830fbb9e97fe7c1",
+      "reason": "superseded-image-backup",
+      "tracked": false
+    },
+    {
+      "path": "画像/申請スクショ/th/old/聴解.jpg",
+      "bytes": 149457,
+      "sha256": "4de20e3e4e3d179729aa83e61bc70fde88abccba1df4766db837becdd73e10bf",
+      "reason": "superseded-image-backup",
+      "tracked": false
+    },
+    {
+      "path": "画像/申請スクショ/vi/old/10_friends.png",
+      "bytes": 2532431,
+      "sha256": "8f00b01aad11352b38b0f3080fb4c53c7ed35d497e26b7f0c2babd2ab5f2290f",
+      "reason": "superseded-image-backup",
+      "tracked": false
+    },
+    {
+      "path": "画像/申請スクショ/vi/old/1_home.png",
+      "bytes": 2965818,
+      "sha256": "833a7ecf5a59024a7a4627a1ef6eb1117ebcab151d3ff85d4ef4ec3f12cdaf78",
+      "reason": "superseded-image-backup",
+      "tracked": false
+    },
+    {
+      "path": "画像/申請スクショ/vi/old/2_ai-coach.png",
+      "bytes": 959507,
+      "sha256": "59ce6e45deeb9d38908065530752659ac47cc0c73ca9d640e542254ed3d356bb",
+      "reason": "superseded-image-backup",
+      "tracked": false
+    },
+    {
+      "path": "画像/申請スクショ/vi/old/3_ai-rank.png",
+      "bytes": 769271,
+      "sha256": "547521f483187e8648662a6a4bc02505863df22f995ff53e6f19ea70c4811634",
+      "reason": "superseded-image-backup",
+      "tracked": false
+    },
+    {
+      "path": "画像/申請スクショ/vi/old/4_ai-progress.png",
+      "bytes": 735970,
+      "sha256": "6e3ce2d37b5917262d8a003a2ab130173bb2449042c73af6a8d1bb1786620840",
+      "reason": "superseded-image-backup",
+      "tracked": false
+    },
+    {
+      "path": "画像/申請スクショ/vi/old/5_exam.png",
+      "bytes": 2402917,
+      "sha256": "81e26dee2d45e8af02e2633d68fabc365b07c652acdd5be85c0fa9968914a536",
+      "reason": "superseded-image-backup",
+      "tracked": false
+    },
+    {
+      "path": "画像/申請スクショ/vi/old/6_quiz.png",
+      "bytes": 599537,
+      "sha256": "789053f6081137170b9ed9c4c8fdc65a0b819255b1a5ea0fc6cb780a12f7c1eb",
+      "reason": "superseded-image-backup",
+      "tracked": false
+    },
+    {
+      "path": "画像/申請スクショ/vi/old/7_listening.png",
+      "bytes": 953132,
+      "sha256": "0650f9758bd5ec2d7785e317cb74a963365f29b9cfc4243184161c2bc2b8c23f",
+      "reason": "superseded-image-backup",
+      "tracked": false
+    },
+    {
+      "path": "画像/申請スクショ/vi/old/8_mock.png",
+      "bytes": 1891145,
+      "sha256": "8c062f16f3fa9be02680117e06e764689db92739806069f46fab489930ebe00d",
+      "reason": "superseded-image-backup",
+      "tracked": false
+    },
+    {
+      "path": "画像/申請スクショ/vi/old/9_town.png",
+      "bytes": 3296183,
+      "sha256": "85d4de53665f72f697e0f1abf9e5aa2e5949ae0573011ef742a45a485c34072e",
+      "reason": "superseded-image-backup",
+      "tracked": false
+    },
+    {
+      "path": "画像/申請スクショ/vi/old/AI1.jpg",
+      "bytes": 185921,
+      "sha256": "ed5098cddcd8313a73e7ee3f29c2bdf090cd3452cbc138ae7c12a5d347063806",
+      "reason": "superseded-image-backup",
+      "tracked": false
+    },
+    {
+      "path": "画像/申請スクショ/vi/old/AI2.jpg",
+      "bytes": 152347,
+      "sha256": "34b78241d48ea02d4206421f6ef32a39e0f7d7052b468e5894571de5700babd4",
+      "reason": "superseded-image-backup",
+      "tracked": false
+    },
+    {
+      "path": "画像/申請スクショ/vi/old/AI3.jpg",
+      "bytes": 164126,
+      "sha256": "826cd06148115a32f3623509270c790a1b7989cae131b8373235b5c7a2d58e1c",
+      "reason": "superseded-image-backup",
+      "tracked": false
+    },
+    {
+      "path": "画像/申請スクショ/vi/old/ホーム.jpg",
+      "bytes": 459861,
+      "sha256": "5df82626939080bf2cf415e7c3feef2722e4f2f83b9e20a3120b60c968799de1",
+      "reason": "superseded-image-backup",
+      "tracked": false
+    },
+    {
+      "path": "画像/申請スクショ/vi/old/会話.jpg",
+      "bytes": 414911,
+      "sha256": "90e8ec5b2f67143cdd4f5c7381c979fa969b1dad5b86cf940bb0ae8da237ef20",
+      "reason": "superseded-image-backup",
+      "tracked": false
+    },
+    {
+      "path": "画像/申請スクショ/vi/old/文法.jpg",
+      "bytes": 394658,
+      "sha256": "d17e795e0e7fa84db18ebfa746194ba910e48dbbf33fe041f7d443ab68bde0cf",
+      "reason": "superseded-image-backup",
+      "tracked": false
+    },
+    {
+      "path": "画像/申請スクショ/vi/old/日本語学習者の町.jpg",
+      "bytes": 498846,
+      "sha256": "56ffe1bf15929172346e89a153ed12e6c012abc3008c05d940d55559fed3f971",
+      "reason": "superseded-image-backup",
+      "tracked": false
+    },
+    {
+      "path": "画像/申請スクショ/vi/old/模試.jpg",
+      "bytes": 295784,
+      "sha256": "10d223236a98ff2d86d5370f3ca5f9de26066236c86991f8f6a362ca97c0941c",
+      "reason": "superseded-image-backup",
+      "tracked": false
+    },
+    {
+      "path": "画像/申請スクショ/vi/old/漢字・語彙.jpg",
+      "bytes": 138186,
+      "sha256": "9f9736c1ef26bd59bb733b2af0a14808b19b730ba537743fee5552b726e65950",
+      "reason": "superseded-image-backup",
+      "tracked": false
+    },
+    {
+      "path": "画像/申請スクショ/vi/old/聴解.jpg",
+      "bytes": 209204,
+      "sha256": "1ff75a78da7051ece343621af02ae6bc5eaebf4180c34a02ac12c57b5857257c",
+      "reason": "superseded-image-backup",
+      "tracked": false
+    },
+    {
+      "path": "画像/申請スクショ/zh/old/old/10_friends.png",
+      "bytes": 2409014,
+      "sha256": "e14ef71300e36c6f7758690eb64b432b08b99755b32d2151655fd4f29012f38e",
+      "reason": "superseded-image-backup",
+      "tracked": false
+    },
+    {
+      "path": "画像/申請スクショ/zh/old/old/1_home.png",
+      "bytes": 2941648,
+      "sha256": "49bf2e0b04bd61b04ef5213a0e4fd1ab8db4b58179b33b873fcbf4295ce84cc6",
+      "reason": "superseded-image-backup",
+      "tracked": false
+    },
+    {
+      "path": "画像/申請スクショ/zh/old/old/2_ai-coach.png",
+      "bytes": 836499,
+      "sha256": "b1b564a4692dad2457341bf9b9735033c3062ed6b0b09ed3b71c4975f402a24f",
+      "reason": "superseded-image-backup",
+      "tracked": false
+    },
+    {
+      "path": "画像/申請スクショ/zh/old/old/3_ai-rank.png",
+      "bytes": 718458,
+      "sha256": "00e8747be2452c0568a9c7dee2e79d0f58caf9616e37dbe167ba865030ca833b",
+      "reason": "superseded-image-backup",
+      "tracked": false
+    },
+    {
+      "path": "画像/申請スクショ/zh/old/old/4_ai-progress.png",
+      "bytes": 641440,
+      "sha256": "59895820f9fb433c0149991af622cec8bb6959853821180dbd8df8db0642aa6e",
+      "reason": "superseded-image-backup",
+      "tracked": false
+    },
+    {
+      "path": "画像/申請スクショ/zh/old/old/5_exam.png",
+      "bytes": 2409258,
+      "sha256": "d2ad01136832378b899e14759214bcfad98f65b7b643e2dd024e25ec0a6a0a77",
+      "reason": "superseded-image-backup",
+      "tracked": false
+    },
+    {
+      "path": "画像/申請スクショ/zh/old/old/6_quiz.png",
+      "bytes": 545786,
+      "sha256": "6c92c0e58244622e5e5c74c47359c50afc28a3f82171237ec433d94da40f042e",
+      "reason": "superseded-image-backup",
+      "tracked": false
+    },
+    {
+      "path": "画像/申請スクショ/zh/old/old/7_listening.png",
+      "bytes": 648553,
+      "sha256": "97b07d5395e09b3f15caa101c13c18ee5b14b9518ac8905151cdb6daa4f07601",
+      "reason": "superseded-image-backup",
+      "tracked": false
+    },
+    {
+      "path": "画像/申請スクショ/zh/old/old/8_mock.png",
+      "bytes": 1860953,
+      "sha256": "83691ceace24c0df2de869dfbac1b38f8588cbe5da0ce84af18b3109f03e3ed9",
+      "reason": "superseded-image-backup",
+      "tracked": false
+    },
+    {
+      "path": "画像/申請スクショ/zh/old/old/9_town.png",
+      "bytes": 3357578,
+      "sha256": "6c53932241b54674a6570dd07ec9d6ac135192b7231c4d5a2e30e3bb6a2cdb68",
+      "reason": "superseded-image-backup",
+      "tracked": false
+    },
+    {
+      "path": "画像/申請スクショ/zh/old/old/AI1.jpg",
+      "bytes": 158576,
+      "sha256": "6ac712c5cd48939e99a87a3b075ce2065df38e81fc3c5a0b8879bcf4fbf154a6",
+      "reason": "superseded-image-backup",
+      "tracked": false
+    },
+    {
+      "path": "画像/申請スクショ/zh/old/old/AI2.jpg",
+      "bytes": 138208,
+      "sha256": "30bed81e32f58e03a5b6950248f777d83e32b2004aa080e2e5b4bb5a3b4cee99",
+      "reason": "superseded-image-backup",
+      "tracked": false
+    },
+    {
+      "path": "画像/申請スクショ/zh/old/old/AI3.jpg",
+      "bytes": 140923,
+      "sha256": "5d81f8fcfaf530ce2a1940ece8083c826b9a5fffd4b2ee7d2dfee395aabbcd28",
+      "reason": "superseded-image-backup",
+      "tracked": false
+    },
+    {
+      "path": "画像/申請スクショ/zh/old/old/ホーム.jpg",
+      "bytes": 455643,
+      "sha256": "2dbf58fe333800c3b172c8b077e2aac900621ecfd2d09444910d3d969bd10921",
+      "reason": "superseded-image-backup",
+      "tracked": false
+    },
+    {
+      "path": "画像/申請スクショ/zh/old/old/会話.jpg",
+      "bytes": 386580,
+      "sha256": "58c700deb23315c850ad8d7076b800ec5cffb5215dd2186440ad354c97f0445d",
+      "reason": "superseded-image-backup",
+      "tracked": false
+    },
+    {
+      "path": "画像/申請スクショ/zh/old/old/文法.jpg",
+      "bytes": 390593,
+      "sha256": "36f6e58c6f0df9ec3d8225b26d160c63df240fe78a65bb39a56a1fbda2a5efcd",
+      "reason": "superseded-image-backup",
+      "tracked": false
+    },
+    {
+      "path": "画像/申請スクショ/zh/old/old/日本語学習者の町.jpg",
+      "bytes": 502534,
+      "sha256": "e21722f0daf94ef0bea0252289a7f64950d498b2550d898aba0d0f1691cfbae1",
+      "reason": "superseded-image-backup",
+      "tracked": false
+    },
+    {
+      "path": "画像/申請スクショ/zh/old/old/模試.jpg",
+      "bytes": 288632,
+      "sha256": "9719d688518b1a8ace25fedf392d06553be1fcc8706478e955dc180084c44313",
+      "reason": "superseded-image-backup",
+      "tracked": false
+    },
+    {
+      "path": "画像/申請スクショ/zh/old/old/漢字・語彙.jpg",
+      "bytes": 125642,
+      "sha256": "572d159dac4ccf2f3d9786bd23b46651106021e073a803c418a444da8899cbba",
+      "reason": "superseded-image-backup",
+      "tracked": false
+    },
+    {
+      "path": "画像/申請スクショ/zh/old/old/聴解.jpg",
+      "bytes": 149472,
+      "sha256": "000c8c7be8e5b99654d5905286cd56153cd2e70dfb047d13d643708e650884f1",
+      "reason": "superseded-image-backup",
+      "tracked": false
+    },
+    {
+      "path": "画像/申請スクショ/zh2/old/10_friends.png",
+      "bytes": 2367862,
+      "sha256": "8e4ec2ef7a9740439124299dad268e591e7bbebef287b95a85864a16ad5ef104",
+      "reason": "superseded-image-backup",
+      "tracked": false
+    },
+    {
+      "path": "画像/申請スクショ/zh2/old/1_home.png",
+      "bytes": 2941506,
+      "sha256": "aa4c495945a82149b0723538b6cd183bd62349150910a5c03a7e72c8886137e2",
+      "reason": "superseded-image-backup",
+      "tracked": false
+    },
+    {
+      "path": "画像/申請スクショ/zh2/old/2_ai-coach.png",
+      "bytes": 833095,
+      "sha256": "1905536e76437c368e6cd38f2dfb439e2c27b7d80856c834884058b70f6396cf",
+      "reason": "superseded-image-backup",
+      "tracked": false
+    },
+    {
+      "path": "画像/申請スクショ/zh2/old/3_ai-rank.png",
+      "bytes": 708530,
+      "sha256": "ec09515600237fdd3c64d0aa826ff39967de813a7928e1e3de94a911ff4aea58",
+      "reason": "superseded-image-backup",
+      "tracked": false
+    },
+    {
+      "path": "画像/申請スクショ/zh2/old/4_ai-progress.png",
+      "bytes": 646673,
+      "sha256": "37987d21ee50f70324848f1c6ab74bb446b1f38d0677f5485c6bc415bfd31a95",
+      "reason": "superseded-image-backup",
+      "tracked": false
+    },
+    {
+      "path": "画像/申請スクショ/zh2/old/5_exam.png",
+      "bytes": 2413042,
+      "sha256": "5a0d748585e8d73e058f1081a293fb7c62b3dca15ded4a15fab3c287d08f1b55",
+      "reason": "superseded-image-backup",
+      "tracked": false
+    },
+    {
+      "path": "画像/申請スクショ/zh2/old/6_quiz.png",
+      "bytes": 583857,
+      "sha256": "f3c66a951bd7b847cde03cc6f0d971697ddf2571f11391b7c67f8df05737fb15",
+      "reason": "superseded-image-backup",
+      "tracked": false
+    },
+    {
+      "path": "画像/申請スクショ/zh2/old/7_listening.png",
+      "bytes": 815188,
+      "sha256": "d4c4a29e81aa4104785f89808140386e6dca49a0fcfbf90e839fb8d82259ea23",
+      "reason": "superseded-image-backup",
+      "tracked": false
+    },
+    {
+      "path": "画像/申請スクショ/zh2/old/8_mock.png",
+      "bytes": 1861469,
+      "sha256": "90d603da6a84ce95062fb15233f421bb1b77a153b00cbc115cc7e7dc6f3cc86f",
+      "reason": "superseded-image-backup",
+      "tracked": false
+    },
+    {
+      "path": "画像/申請スクショ/zh2/old/9_town.png",
+      "bytes": 3360395,
+      "sha256": "d16d6a4c14146e5cdb68ffd2124b1ca4f5e014ae4e5971bde2df4ae6aeeb37bf",
+      "reason": "superseded-image-backup",
+      "tracked": false
+    },
+    {
+      "path": "画像/申請スクショ/zh2/old/AI1.jpg",
+      "bytes": 160807,
+      "sha256": "96841353becded03876e3abfacef612952799e809e2b0edd6ce11328844dbd79",
+      "reason": "superseded-image-backup",
+      "tracked": false
+    },
+    {
+      "path": "画像/申請スクショ/zh2/old/AI2.jpg",
+      "bytes": 136456,
+      "sha256": "d062c8e7b29bf3d0d5c06383da3ace64f49548e2a44e00f84855a7882678e45d",
+      "reason": "superseded-image-backup",
+      "tracked": false
+    },
+    {
+      "path": "画像/申請スクショ/zh2/old/AI3.jpg",
+      "bytes": 144032,
+      "sha256": "6bde6345f3160cd572200e80ad9b4bfec7d57477efc69ba8df1eaa1a070bb074",
+      "reason": "superseded-image-backup",
+      "tracked": false
+    },
+    {
+      "path": "画像/申請スクショ/zh2/old/ホーム.jpg",
+      "bytes": 455440,
+      "sha256": "9c6ebf5cded03f95f56afe37b6bdfadd611ff25ed2c1c10a0d4c3d357bc53bb7",
+      "reason": "superseded-image-backup",
+      "tracked": false
+    },
+    {
+      "path": "画像/申請スクショ/zh2/old/会話.jpg",
+      "bytes": 376986,
+      "sha256": "36f7ac11547867c38f29eb0bf5697b849c62b0f151f4e95aa7a2af9c9d3f1bda",
+      "reason": "superseded-image-backup",
+      "tracked": false
+    },
+    {
+      "path": "画像/申請スクショ/zh2/old/文法.jpg",
+      "bytes": 391648,
+      "sha256": "fce26e9d4b204d32bbf9cd1c42b1967000384bad25253295f9dc553e83a76a10",
+      "reason": "superseded-image-backup",
+      "tracked": false
+    },
+    {
+      "path": "画像/申請スクショ/zh2/old/日本語学習者の町.jpg",
+      "bytes": 502077,
+      "sha256": "eae3562dd7823fcbae5e6248dccbca4414c91dbe571e116bfe935a4da81eba32",
+      "reason": "superseded-image-backup",
+      "tracked": false
+    },
+    {
+      "path": "画像/申請スクショ/zh2/old/模試.jpg",
+      "bytes": 290449,
+      "sha256": "f3fdbc9e1781aa7ee4cd4edb713a70c107c459509614d25f8a6bd6e742558c65",
+      "reason": "superseded-image-backup",
+      "tracked": false
+    },
+    {
+      "path": "画像/申請スクショ/zh2/old/漢字・語彙.jpg",
+      "bytes": 134747,
+      "sha256": "6a0307a73d7c97b477e9a16cb33894a5ff849db395d0dd9c922d0f0053e4e059",
+      "reason": "superseded-image-backup",
+      "tracked": false
+    },
+    {
+      "path": "画像/申請スクショ/zh2/old/聴解.jpg",
+      "bytes": 181263,
+      "sha256": "7a90376ee3a2864f5f222fbfc20c6a40abcdf4689010b37969f10e35931f19af",
+      "reason": "superseded-image-backup",
+      "tracked": false
+    },
+    {
+      "path": "問題/聴解/パラスタ/_chirp_backup/発話/N3-C-H-001.mp3",
+      "bytes": 337580,
+      "sha256": "3f255b5c865a16772a6f10cdad07660ade80fa267d133f2485ac3df96eafa3b5",
+      "reason": "obsolete-audio-backup-or-comparison",
+      "tracked": false
+    },
+    {
+      "path": "問題/聴解/パラスタ/_chirp_backup/発話/N3-C-H-002.mp3",
+      "bytes": 354860,
+      "sha256": "769cf612926411b24aa12d0a7b965410fc8020de334ad9e7dc371e1974ca37d7",
+      "reason": "obsolete-audio-backup-or-comparison",
+      "tracked": false
+    },
+    {
+      "path": "問題/聴解/パラスタ/_chirp_backup/発話/N3-C-H-003.mp3",
+      "bytes": 270380,
+      "sha256": "7121a8d15df61f66db0702dc4a88eca037c83a8abaf6d48052581991dcf37cff",
+      "reason": "obsolete-audio-backup-or-comparison",
+      "tracked": false
+    },
+    {
+      "path": "問題/聴解/パラスタ/_chirp_backup/発話/N3-C-H-004.mp3",
+      "bytes": 308780,
+      "sha256": "be953a52392367c477dc8f8e7015375a0f6910fe256c824a9c0748ba10503873",
+      "reason": "obsolete-audio-backup-or-comparison",
+      "tracked": false
+    },
+    {
+      "path": "問題/聴解/パラスタ/_chirp_backup/発話/N3-C-H-005.mp3",
+      "bytes": 310700,
+      "sha256": "53c6f4cadc7ccab4c2dd91d55ab94a71a6fb52199bd9054dae5b3ee10e604e22",
+      "reason": "obsolete-audio-backup-or-comparison",
+      "tracked": false
+    },
+    {
+      "path": "問題/聴解/パラスタ/_chirp_backup/発話/N3-C-H-006.mp3",
+      "bytes": 298412,
+      "sha256": "9d187314c60c69715ad1387495cf9e5bbb88d775f591a125f785ab81949414d3",
+      "reason": "obsolete-audio-backup-or-comparison",
+      "tracked": false
+    },
+    {
+      "path": "問題/聴解/パラスタ/_chirp_backup/発話/N3-C-H-007.mp3",
+      "bytes": 311468,
+      "sha256": "b09d3dfe0b5c6381f0e8835b6cf23b024e1515d8b5020e394de3f4547f5cc727",
+      "reason": "obsolete-audio-backup-or-comparison",
+      "tracked": false
+    },
+    {
+      "path": "問題/聴解/パラスタ/_chirp_backup/発話/N3-C-H-008.mp3",
+      "bytes": 339116,
+      "sha256": "116f99c76eb889f51383f68cd3fe480551ca4831dd1c41b4c11e177c4c47f7e1",
+      "reason": "obsolete-audio-backup-or-comparison",
+      "tracked": false
+    },
+    {
+      "path": "問題/聴解/パラスタ/_chirp_backup/発話/N3-C-H-009.mp3",
+      "bytes": 321452,
+      "sha256": "f44243b9bded7b3d33034a9e5ac74d4d2e02e340d5a10066c59f2d2165935091",
+      "reason": "obsolete-audio-backup-or-comparison",
+      "tracked": false
+    },
+    {
+      "path": "問題/聴解/パラスタ/_chirp_backup/発話/N3-C-H-010.mp3",
+      "bytes": 315692,
+      "sha256": "54972354fa4c764f8701c4f9cf36a3ac4115eb11141a8cd16cb905ccfcc8d242",
+      "reason": "obsolete-audio-backup-or-comparison",
+      "tracked": false
+    },
+    {
+      "path": "問題/聴解/パラスタ/_chirp_backup/発話/N3-C-H-011.mp3",
+      "bytes": 386348,
+      "sha256": "9fb6c12bddfbcf816aa1fda1eb249d555e151c157da7773863e176f69a8a18f8",
+      "reason": "obsolete-audio-backup-or-comparison",
+      "tracked": false
+    },
+    {
+      "path": "問題/聴解/パラスタ/_chirp_backup/発話/N3-C-H-012.mp3",
+      "bytes": 362540,
+      "sha256": "1ff7fa75748bb2a85d0ffb78b47616689fa1ad66132645d47002c3dae08ace0e",
+      "reason": "obsolete-audio-backup-or-comparison",
+      "tracked": false
+    },
+    {
+      "path": "問題/聴解/パラスタ/_chirp_backup/発話/N3-C-H-013.mp3",
+      "bytes": 368684,
+      "sha256": "e617f24f1a7bf2f0c6f19a40d0d5e373a4f5fad269355c780a38dca9d9005070",
+      "reason": "obsolete-audio-backup-or-comparison",
+      "tracked": false
+    },
+    {
+      "path": "問題/聴解/パラスタ/_chirp_backup/発話/N3-C-H-014.mp3",
+      "bytes": 385964,
+      "sha256": "53be8d5a662b199750404fc21a4f6285f169b11ba43d88df5e2929d3ea976a69",
+      "reason": "obsolete-audio-backup-or-comparison",
+      "tracked": false
+    },
+    {
+      "path": "問題/聴解/パラスタ/_chirp_backup/発話/N3-C-H-015.mp3",
+      "bytes": 357548,
+      "sha256": "e76774cefb767e6db36157b6cec8b2414da258b88b480d9d8fcd054a06bf6d95",
+      "reason": "obsolete-audio-backup-or-comparison",
+      "tracked": false
+    },
+    {
+      "path": "問題/聴解/パラスタ/_chirp_backup/発話/N3-C-H-016.mp3",
+      "bytes": 363308,
+      "sha256": "ff68a73f2c60685f4120753f647b3a112809d022444af6d68faf2f6c59a37e1a",
+      "reason": "obsolete-audio-backup-or-comparison",
+      "tracked": false
+    },
+    {
+      "path": "問題/聴解/パラスタ/_chirp_backup/発話/N3-C-H-017.mp3",
+      "bytes": 357164,
+      "sha256": "726305c66166d6241c1f3e7fe830f6bca53ffb2a842b23e61809f5f9e25f22be",
+      "reason": "obsolete-audio-backup-or-comparison",
+      "tracked": false
+    },
+    {
+      "path": "問題/聴解/パラスタ/_chirp_backup/発話/N3-C-H-018.mp3",
+      "bytes": 352556,
+      "sha256": "0541e1f5ad00694d72faeb80beaad8fc3076829d0ff830f79ffcfc7c7ffa2522",
+      "reason": "obsolete-audio-backup-or-comparison",
+      "tracked": false
+    },
+    {
+      "path": "問題/聴解/パラスタ/_chirp_backup/発話/N3-C-H-019.mp3",
+      "bytes": 346796,
+      "sha256": "09bb07222f66b942f2388559e100fa603c5655919fe91dd2af21c480461f6066",
+      "reason": "obsolete-audio-backup-or-comparison",
+      "tracked": false
+    },
+    {
+      "path": "問題/聴解/パラスタ/_chirp_backup/発話/N3-C-H-020.mp3",
+      "bytes": 337196,
+      "sha256": "adafb2a545f4f5b97e865c31a32e24188f2fdeb030347f66edb3fc076384659a",
+      "reason": "obsolete-audio-backup-or-comparison",
+      "tracked": false
+    },
+    {
+      "path": "問題/聴解/パラスタ/_chirp_backup/発話/N4-C-H-001.mp3",
+      "bytes": 250796,
+      "sha256": "83064a1b221023df04f5ea9706056f913bc7375f7a98cf730f8cf6fd8dcfe883",
+      "reason": "obsolete-audio-backup-or-comparison",
+      "tracked": false
+    },
+    {
+      "path": "問題/聴解/パラスタ/_chirp_backup/発話/N4-C-H-002.mp3",
+      "bytes": 281900,
+      "sha256": "037845ef9bd2bc1769781e0ac640e6d430cc9d449fb104ac4ecf939007462df0",
+      "reason": "obsolete-audio-backup-or-comparison",
+      "tracked": false
+    },
+    {
+      "path": "問題/聴解/パラスタ/_chirp_backup/発話/N4-C-H-003.mp3",
+      "bytes": 272684,
+      "sha256": "e294941d128227487d243f38f8721c06e01c6d922459bc5723b30e09119e7eda",
+      "reason": "obsolete-audio-backup-or-comparison",
+      "tracked": false
+    },
+    {
+      "path": "問題/聴解/パラスタ/_chirp_backup/発話/N4-C-H-004.mp3",
+      "bytes": 281132,
+      "sha256": "8be2fe42ee40db8afe12b4b6bf490bb362ecfa54e8b72884f7bb2770c5f598c3",
+      "reason": "obsolete-audio-backup-or-comparison",
+      "tracked": false
+    },
+    {
+      "path": "問題/聴解/パラスタ/_chirp_backup/発話/N4-C-H-005.mp3",
+      "bytes": 284204,
+      "sha256": "1dfab206a6991a9828e79379361ca0bed4cfc90c97f3528b95a50a088220cdfd",
+      "reason": "obsolete-audio-backup-or-comparison",
+      "tracked": false
+    },
+    {
+      "path": "問題/聴解/パラスタ/_chirp_backup/発話/N4-C-H-006.mp3",
+      "bytes": 314924,
+      "sha256": "fc001bfe1767f483c4cf106e4d3b5e723273e39d3e51763b442786f09c75f77d",
+      "reason": "obsolete-audio-backup-or-comparison",
+      "tracked": false
+    },
+    {
+      "path": "問題/聴解/パラスタ/_chirp_backup/発話/N4-C-H-007.mp3",
+      "bytes": 281900,
+      "sha256": "b02d46e79380764e8008b8d747466807000f7d7d4927100f641f727d815f5752",
+      "reason": "obsolete-audio-backup-or-comparison",
+      "tracked": false
+    },
+    {
+      "path": "問題/聴解/パラスタ/_chirp_backup/発話/N4-C-H-008.mp3",
+      "bytes": 234284,
+      "sha256": "7a3fb92c0685de2057fa059dfc4118a8eff2fcf5d4f97a66a2cfed00f53c9044",
+      "reason": "obsolete-audio-backup-or-comparison",
+      "tracked": false
+    },
+    {
+      "path": "問題/聴解/パラスタ/_chirp_backup/発話/N4-C-H-009.mp3",
+      "bytes": 220460,
+      "sha256": "a8d26ee1f62bfcd14bc5431a73fd603c096870b32b35f40479727653bd9e0e60",
+      "reason": "obsolete-audio-backup-or-comparison",
+      "tracked": false
+    },
+    {
+      "path": "問題/聴解/パラスタ/_chirp_backup/発話/N4-C-H-010.mp3",
+      "bytes": 288044,
+      "sha256": "3dbb1be01230663d392d6f7d553d96325fdb4aa87ab946a7792abd406d106bf5",
+      "reason": "obsolete-audio-backup-or-comparison",
+      "tracked": false
+    },
+    {
+      "path": "問題/聴解/パラスタ/_chirp_backup/発話/N4-C-H-011.mp3",
+      "bytes": 311852,
+      "sha256": "305595df9042a60e4400d255f06a94e97bcaf9c6f99bfa2e6fa58a90f497192f",
+      "reason": "obsolete-audio-backup-or-comparison",
+      "tracked": false
+    },
+    {
+      "path": "問題/聴解/パラスタ/_chirp_backup/発話/N4-C-H-012.mp3",
+      "bytes": 333356,
+      "sha256": "f80017fff14d52f53e384a696b30eceb46be3672f2d15759cb51ae7e3b1a1291",
+      "reason": "obsolete-audio-backup-or-comparison",
+      "tracked": false
+    },
+    {
+      "path": "問題/聴解/パラスタ/_chirp_backup/発話/N4-C-H-013.mp3",
+      "bytes": 317612,
+      "sha256": "a55f6100c9391c0a4dad483ccff7fd212bbd406899af887dcdb0cd215fa2dfca",
+      "reason": "obsolete-audio-backup-or-comparison",
+      "tracked": false
+    },
+    {
+      "path": "問題/聴解/パラスタ/_chirp_backup/発話/N4-C-H-014.mp3",
+      "bytes": 324140,
+      "sha256": "72e4bb6567880ada2405eedbed3e3ab1bdc7a889c561718b1876456d9cc42876",
+      "reason": "obsolete-audio-backup-or-comparison",
+      "tracked": false
+    },
+    {
+      "path": "問題/聴解/パラスタ/_chirp_backup/発話/N4-C-H-015.mp3",
+      "bytes": 305708,
+      "sha256": "e4175d3bcbd844e18e7638b7529d10cdca6d769f1d27acc36a07e81672a49871",
+      "reason": "obsolete-audio-backup-or-comparison",
+      "tracked": false
+    },
+    {
+      "path": "問題/聴解/パラスタ/_chirp_backup/発話/N4-C-H-016.mp3",
+      "bytes": 306092,
+      "sha256": "01a74860cbc27b0a33d4ae6815daca47f1726c41463543ff8a0340cce8677788",
+      "reason": "obsolete-audio-backup-or-comparison",
+      "tracked": false
+    },
+    {
+      "path": "問題/聴解/パラスタ/_chirp_backup/発話/N4-C-H-017.mp3",
+      "bytes": 289196,
+      "sha256": "2573f647499ffb52b4372da0028e0b1e9c1828ae7fc0aecd2be706f5eb115d23",
+      "reason": "obsolete-audio-backup-or-comparison",
+      "tracked": false
+    },
+    {
+      "path": "問題/聴解/パラスタ/_chirp_backup/発話/N4-C-H-018.mp3",
+      "bytes": 278444,
+      "sha256": "c8f279d448d6b3d431ae0210916e037877930969f640239a8748304274367036",
+      "reason": "obsolete-audio-backup-or-comparison",
+      "tracked": false
+    },
+    {
+      "path": "問題/聴解/パラスタ/_chirp_backup/発話/N4-C-H-019.mp3",
+      "bytes": 297644,
+      "sha256": "7eaadba6f824e187392e16053610ae1ea1c871be6622cf53d213fb0af09e6889",
+      "reason": "obsolete-audio-backup-or-comparison",
+      "tracked": false
+    },
+    {
+      "path": "問題/聴解/パラスタ/_chirp_backup/発話/N4-C-H-020.mp3",
+      "bytes": 290348,
+      "sha256": "6445349a5ccaa3ef64d26123def470d89855be7613fa029292294a1f7e43e44c",
+      "reason": "obsolete-audio-backup-or-comparison",
+      "tracked": false
+    },
+    {
+      "path": "問題/聴解/パラスタ/_chirp_backup/発話/N5-C-H-001.mp3",
+      "bytes": 203564,
+      "sha256": "c1fe143a45cc29bf91f2e6864de741363c96e8b642767e61a85839355e1b95cd",
+      "reason": "obsolete-audio-backup-or-comparison",
+      "tracked": false
+    },
+    {
+      "path": "問題/聴解/パラスタ/_chirp_backup/発話/N5-C-H-002.mp3",
+      "bytes": 236204,
+      "sha256": "dc7349da708a7df87827ac04f8a8068fadaa4dec5131f16f209348cdd1032c10",
+      "reason": "obsolete-audio-backup-or-comparison",
+      "tracked": false
+    },
+    {
+      "path": "問題/聴解/パラスタ/_chirp_backup/発話/N5-C-H-003.mp3",
+      "bytes": 180908,
+      "sha256": "aad1df5780325aafbd5d4314c791719aa548b9b13771223ddf6d7327be9c91a0",
+      "reason": "obsolete-audio-backup-or-comparison",
+      "tracked": false
+    },
+    {
+      "path": "問題/聴解/パラスタ/_chirp_backup/発話/N5-C-H-004.mp3",
+      "bytes": 269228,
+      "sha256": "41aab8b3f640bb9a9505751b1d6cfaa94d543357d2fc22a1a568d57be442f59a",
+      "reason": "obsolete-audio-backup-or-comparison",
+      "tracked": false
+    },
+    {
+      "path": "問題/聴解/パラスタ/_chirp_backup/発話/N5-C-H-005.mp3",
+      "bytes": 257708,
+      "sha256": "67f70e389d607c58a90e5428bd289bc66306d005b13500beb7c29a5bb29e331c",
+      "reason": "obsolete-audio-backup-or-comparison",
+      "tracked": false
+    },
+    {
+      "path": "問題/聴解/パラスタ/_chirp_backup/発話/N5-C-H-006.mp3",
+      "bytes": 217004,
+      "sha256": "cb8d2c13a7165733fb03b956c06caf5d2a72f6a4a4913de200941c3182bace23",
+      "reason": "obsolete-audio-backup-or-comparison",
+      "tracked": false
+    },
+    {
+      "path": "問題/聴解/パラスタ/_chirp_backup/発話/N5-C-H-007.mp3",
+      "bytes": 219692,
+      "sha256": "36491a1f828e9321b8e3b23303e94e686365cf13fa1c84845ecc81e96469e2f0",
+      "reason": "obsolete-audio-backup-or-comparison",
+      "tracked": false
+    },
+    {
+      "path": "問題/聴解/パラスタ/_chirp_backup/発話/N5-C-H-008.mp3",
+      "bytes": 237740,
+      "sha256": "4a94cb9275ebc0355ffa6b15981f9f2cd7b5ddbbd34e7d444626fae44667458d",
+      "reason": "obsolete-audio-backup-or-comparison",
+      "tracked": false
+    },
+    {
+      "path": "問題/聴解/パラスタ/_chirp_backup/発話/N5-C-H-009.mp3",
+      "bytes": 243116,
+      "sha256": "540fde7c3234a8f27cb45368107a49188816250c4902e56b8ec305bb58904453",
+      "reason": "obsolete-audio-backup-or-comparison",
+      "tracked": false
+    },
+    {
+      "path": "問題/聴解/パラスタ/_chirp_backup/発話/N5-C-H-010.mp3",
+      "bytes": 252716,
+      "sha256": "0c2ca0eb10f6f4a98710bff9cb29b99659dc7a97b84a3b2b0ab945ba47a54d43",
+      "reason": "obsolete-audio-backup-or-comparison",
+      "tracked": false
+    },
+    {
+      "path": "問題/聴解/パラスタ/_chirp_backup/発話/N5-C-H-011.mp3",
+      "bytes": 208940,
+      "sha256": "46cf921e2c9f8b90e4e7ad8d4ba220a7c8b0e1346c23b35040ad1e43e39878ed",
+      "reason": "obsolete-audio-backup-or-comparison",
+      "tracked": false
+    },
+    {
+      "path": "問題/聴解/パラスタ/_chirp_backup/発話/N5-C-H-012.mp3",
+      "bytes": 263084,
+      "sha256": "c0c7fbc2be59c6268fd3aa3c7ca85a4952b66e1789368ab1608227caea98f4fd",
+      "reason": "obsolete-audio-backup-or-comparison",
+      "tracked": false
+    },
+    {
+      "path": "問題/聴解/パラスタ/_chirp_backup/発話/N5-C-H-013.mp3",
+      "bytes": 229676,
+      "sha256": "05cf5db8828b7d6c69ccaf7dacdd3d441934048ba0b3d68ded9eef7d78ba2054",
+      "reason": "obsolete-audio-backup-or-comparison",
+      "tracked": false
+    },
+    {
+      "path": "問題/聴解/パラスタ/_chirp_backup/発話/N5-C-H-014.mp3",
+      "bytes": 260396,
+      "sha256": "66c5a8308668d87d1ee8a842a62f3cdbf5a53e0ef567f3ccf1f563ae03d96866",
+      "reason": "obsolete-audio-backup-or-comparison",
+      "tracked": false
+    },
+    {
+      "path": "問題/聴解/パラスタ/_chirp_backup/発話/N5-C-H-015.mp3",
+      "bytes": 268460,
+      "sha256": "2971323659cd52ca20c29444c9a389c91d7345f250b82035f6b659b23c4172e6",
+      "reason": "obsolete-audio-backup-or-comparison",
+      "tracked": false
+    },
+    {
+      "path": "問題/聴解/パラスタ/_chirp_backup/発話/N5-C-H-016.mp3",
+      "bytes": 239660,
+      "sha256": "126a8aac48ffbef2880b45779552a4c7a8d1c89692648994ab4b3edcc2b8140e",
+      "reason": "obsolete-audio-backup-or-comparison",
+      "tracked": false
+    },
+    {
+      "path": "問題/聴解/パラスタ/_chirp_backup/発話/N5-C-H-017.mp3",
+      "bytes": 235820,
+      "sha256": "e00872c07e3bb2a0db234866f2dc300e2b9ba086c8b215e788c7e48d4597e332",
+      "reason": "obsolete-audio-backup-or-comparison",
+      "tracked": false
+    },
+    {
+      "path": "問題/聴解/パラスタ/_chirp_backup/発話/N5-C-H-018.mp3",
+      "bytes": 245420,
+      "sha256": "6ef800383c6d24ec1aca25bfdfd8e9efcc1494b2daf4f33a41cb9a39af4f4908",
+      "reason": "obsolete-audio-backup-or-comparison",
+      "tracked": false
+    },
+    {
+      "path": "問題/聴解/パラスタ/_chirp_backup/発話/N5-C-H-019.mp3",
+      "bytes": 265388,
+      "sha256": "ecfd6ce0ebad885bdc31eeda1d22d27a305323f6baea2b11611424e9fe035724",
+      "reason": "obsolete-audio-backup-or-comparison",
+      "tracked": false
+    },
+    {
+      "path": "問題/聴解/パラスタ/_chirp_backup/発話/N5-C-H-020.mp3",
+      "bytes": 231212,
+      "sha256": "5a5de23d979b186eb385557333c21be5031d06294fc59b037584dd39f0c859a4",
+      "reason": "obsolete-audio-backup-or-comparison",
+      "tracked": false
+    },
+    {
+      "path": "問題/聴解/パラスタ/_VOICEVOX _backup/対話_課題_N4-C-K-001.mp3",
+      "bytes": 607532,
+      "sha256": "b45051779e8b39a507f83cf0af77fafe25c8cdde43cfd091cc3cfc17a48a023a",
+      "reason": "obsolete-audio-backup-or-comparison",
+      "tracked": false
+    },
+    {
+      "path": "問題/聴解/パラスタ/_VOICEVOX _backup/独話_概要_N3-C-G-001.mp3",
+      "bytes": 946604,
+      "sha256": "342de0f3300f7c253a8ef651a7e8226e8769ce1ba53b5ba6fa68007b6f3c3b2a",
+      "reason": "obsolete-audio-backup-or-comparison",
+      "tracked": false
+    },
+    {
+      "path": "問題/聴解/パラスタ/_VOICEVOX _backup/テスト/TEST_gaiyou.mp3",
+      "bytes": 946604,
+      "sha256": "342de0f3300f7c253a8ef651a7e8226e8769ce1ba53b5ba6fa68007b6f3c3b2a",
+      "reason": "obsolete-audio-backup-or-comparison",
+      "tracked": false
+    },
+    {
+      "path": "問題/聴解/パラスタ/_VOICEVOX _backup/テスト/TEST_kadai.mp3",
+      "bytes": 607532,
+      "sha256": "b45051779e8b39a507f83cf0af77fafe25c8cdde43cfd091cc3cfc17a48a023a",
+      "reason": "obsolete-audio-backup-or-comparison",
+      "tracked": false
+    },
+    {
+      "path": "問題/聴解/パラスタ/_VOICEVOX _backup/声比較/VV_aieru_N5-C-H-008_segments.mp3",
+      "bytes": 220844,
+      "sha256": "36a606d0ed9877fa00961b85ddc1e506a782c77ec5605d1c09feaf505bacd7d2",
+      "reason": "obsolete-audio-backup-or-comparison",
+      "tracked": false
+    },
+    {
+      "path": "問題/聴解/パラスタ/_VOICEVOX _backup/声比較/VV_ankomon_N5-C-H-008_segments.mp3",
+      "bytes": 217772,
+      "sha256": "30b8465f15f41ed15574c12ca5d291f42561e27cae293af09a0acceb2b7aa44c",
+      "reason": "obsolete-audio-backup-or-comparison",
+      "tracked": false
+    },
+    {
+      "path": "問題/聴解/パラスタ/_VOICEVOX _backup/声比較/VV_benikohana_N5-C-H-008_segments.mp3",
+      "bytes": 193196,
+      "sha256": "a3cab897951f4999bb9258b21f3516864c1fc08af2d3aec51af4669b4da00364",
+      "reason": "obsolete-audio-backup-or-comparison",
+      "tracked": false
+    },
+    {
+      "path": "問題/聴解/パラスタ/_VOICEVOX _backup/声比較/VV_chibijii_N5-C-H-008_segments.mp3",
+      "bytes": 255404,
+      "sha256": "77e8ed620cd0bdb59fe5cc73dc8fc8a5491ce02c95b8ff4b896c97606353fd51",
+      "reason": "obsolete-audio-backup-or-comparison",
+      "tracked": false
+    },
+    {
+      "path": "問題/聴解/パラスタ/_VOICEVOX _backup/声比較/VV_chubu_N5-C-H-008_segments.mp3",
+      "bytes": 240812,
+      "sha256": "6a3139ac3dd090c25811c6f7d241ad455ae053eb335e2dae2c5a0b453496b80c",
+      "reason": "obsolete-audio-backup-or-comparison",
+      "tracked": false
+    },
+    {
+      "path": "問題/聴解/パラスタ/_VOICEVOX _backup/声比較/VV_genno_N5-C-H-008_segments.mp3",
+      "bytes": 191660,
+      "sha256": "375983f282357e25bbab79a4b5f623d8953d408749003b63f9c08fb2f3d2a48c",
+      "reason": "obsolete-audio-backup-or-comparison",
+      "tracked": false
+    },
+    {
+      "path": "問題/聴解/パラスタ/_VOICEVOX _backup/声比較/VV_hanamaru_N5-C-H-008_segments.mp3",
+      "bytes": 204332,
+      "sha256": "c085cc1a9168f137ddf2e247f6cdb732b2a444cb3adf08d81cb66f3d3a1dab14",
+      "reason": "obsolete-audio-backup-or-comparison",
+      "tracked": false
+    },
+    {
+      "path": "問題/聴解/パラスタ/_VOICEVOX _backup/声比較/VV_hau_N5-C-H-008_segments.mp3",
+      "bytes": 216620,
+      "sha256": "a2b88c1f28008e5a96408ccd68c6b789ec6375953af0a8f0e33676f613fc8fb9",
+      "reason": "obsolete-audio-backup-or-comparison",
+      "tracked": false
+    },
+    {
+      "path": "問題/聴解/パラスタ/_VOICEVOX _backup/声比較/VV_himari_N5-C-H-008_segments.mp3",
+      "bytes": 210092,
+      "sha256": "42f9a3dca67c28213767e2a4f2b12fc0d7ffe33b736c83b848c22a5d21b06d5e",
+      "reason": "obsolete-audio-backup-or-comparison",
+      "tracked": false
+    },
+    {
+      "path": "問題/聴解/パラスタ/_VOICEVOX _backup/声比較/VV_itako_N5-C-H-008_segments.mp3",
+      "bytes": 232748,
+      "sha256": "d6572d94a4da320665b06dd1b109325b6d3717da923bc91ea661f1fba524bc7c",
+      "reason": "obsolete-audio-backup-or-comparison",
+      "tracked": false
+    },
+    {
+      "path": "問題/聴解/パラスタ/_VOICEVOX _backup/声比較/VV_kenzaki_N5-C-H-008_segments.mp3",
+      "bytes": 205100,
+      "sha256": "3b78ad3189396c7110f42701a2010467928de74e5e18ad435e7a5cf2dfda5cfa",
+      "reason": "obsolete-audio-backup-or-comparison",
+      "tracked": false
+    },
+    {
+      "path": "問題/聴解/パラスタ/_VOICEVOX _backup/声比較/VV_kigashima_N5-C-H-008_segments.mp3",
+      "bytes": 208556,
+      "sha256": "f4a2402a5846df092c72675d04c12c0ce9bdb7c1374a63601bdfd816fe26f376",
+      "reason": "obsolete-audio-backup-or-comparison",
+      "tracked": false
+    },
+    {
+      "path": "問題/聴解/パラスタ/_VOICEVOX _backup/声比較/VV_kiritan_N5-C-H-008_segments.mp3",
+      "bytes": 212012,
+      "sha256": "b234e7477e5a10bd6a418ebf42f8a4d19954897bb6c59d6b15349b04950c7671",
+      "reason": "obsolete-audio-backup-or-comparison",
+      "tracked": false
+    },
+    {
+      "path": "問題/聴解/パラスタ/_VOICEVOX _backup/声比較/VV_kurosawa_N5-C-H-008_segments.mp3",
+      "bytes": 232748,
+      "sha256": "334c950b81dc48ed5d57bfe33d0f6e0714c746729bbc21fe596ae5e88eff4631",
+      "reason": "obsolete-audio-backup-or-comparison",
+      "tracked": false
+    },
+    {
+      "path": "問題/聴解/パラスタ/_VOICEVOX _backup/声比較/VV_metan_N5-C-H-008_segments.mp3",
+      "bytes": 220076,
+      "sha256": "3cd3c3ce9da84d3c76709d2307cac3c329b9b1030092d3bcd39d2cc08fb58a1f",
+      "reason": "obsolete-audio-backup-or-comparison",
+      "tracked": false
+    },
+    {
+      "path": "問題/聴解/パラスタ/_VOICEVOX _backup/声比較/VV_miko_N5-C-H-008_segments.mp3",
+      "bytes": 256940,
+      "sha256": "23946b42e16a74b572afca04436aa5caadb148f122d8fa1820d008481c7dcc52",
+      "reason": "obsolete-audio-backup-or-comparison",
+      "tracked": false
+    },
+    {
+      "path": "問題/聴解/パラスタ/_VOICEVOX _backup/声比較/VV_mochiko_N5-C-H-008_segments.mp3",
+      "bytes": 319532,
+      "sha256": "3af97e2f91d4c1612b0ec27736641e49e81b22784c5dada128f423740e994c8f",
+      "reason": "obsolete-audio-backup-or-comparison",
+      "tracked": false
+    },
+    {
+      "path": "問題/聴解/パラスタ/_VOICEVOX _backup/声比較/VV_nana_N5-C-H-008_segments.mp3",
+      "bytes": 215852,
+      "sha256": "493d3ebae43626a109f19a7945081162d8ba3a88ec67bd064a479aa387072a49",
+      "reason": "obsolete-audio-backup-or-comparison",
+      "tracked": false
+    },
+    {
+      "path": "問題/聴解/パラスタ/_VOICEVOX _backup/声比較/VV_nekoal_N5-C-H-008_segments.mp3",
+      "bytes": 205868,
+      "sha256": "aa5572bede25096fe99516d21948aa6d508d0b5501a8d94aa208614acfc1970b",
+      "reason": "obsolete-audio-backup-or-comparison",
+      "tracked": false
+    },
+    {
+      "path": "問題/聴解/パラスタ/_VOICEVOX _backup/声比較/VV_nekobi_N5-C-H-008_segments.mp3",
+      "bytes": 221996,
+      "sha256": "d9fada64cda19671894b0efec53677d9580938926579234a6bcc9e2ab4786210",
+      "reason": "obsolete-audio-backup-or-comparison",
+      "tracked": false
+    },
+    {
+      "path": "問題/聴解/パラスタ/_VOICEVOX _backup/声比較/VV_nia_N5-C-H-008_segments.mp3",
+      "bytes": 217004,
+      "sha256": "8d5f64ccf989ada668ee054f86819770ed2e0e732f5062e7a1e2419de3d20cc6",
+      "reason": "obsolete-audio-backup-or-comparison",
+      "tracked": false
+    },
+    {
+      "path": "問題/聴解/パラスタ/_VOICEVOX _backup/声比較/VV_no7ann_N5-C-H-008_segments.mp3",
+      "bytes": 202028,
+      "sha256": "55372f31985a396f399a2a403af30211b81a51b4d026267d1953dca90f02f066",
+      "reason": "obsolete-audio-backup-or-comparison",
+      "tracked": false
+    },
+    {
+      "path": "問題/聴解/パラスタ/_VOICEVOX _backup/声比較/VV_no7yomi_N5-C-H-008_segments.mp3",
+      "bytes": 258860,
+      "sha256": "2f0f6c8d2ca1791eceb60e86926d6d40df763d97c2ac0cdfddaf92512b6cef65",
+      "reason": "obsolete-audio-backup-or-comparison",
+      "tracked": false
+    },
+    {
+      "path": "問題/聴解/パラスタ/_VOICEVOX _backup/声比較/VV_rito_N5-C-H-008_segments.mp3",
+      "bytes": 213164,
+      "sha256": "8ac2916db2e42cf29a2efa0b6c29a48897603a8b8b34c5d1b66407c77e2163f0",
+      "reason": "obsolete-audio-backup-or-comparison",
+      "tracked": false
+    },
+    {
+      "path": "問題/聴解/パラスタ/_VOICEVOX _backup/声比較/VV_ritsu_N5-C-H-008_segments.mp3",
+      "bytes": 209708,
+      "sha256": "66dfcc268b6604adb20558fa08c714427d30437a17d5b35780506a39b38708e1",
+      "reason": "obsolete-audio-backup-or-comparison",
+      "tracked": false
+    },
+    {
+      "path": "問題/聴解/パラスタ/_VOICEVOX _backup/声比較/VV_ryusei_N5-C-H-008_segments.mp3",
+      "bytes": 211628,
+      "sha256": "7fbfe288e525c518fc78146f0441642ca961319a8f4cc5a3fbe448e3a52787c9",
+      "reason": "obsolete-audio-backup-or-comparison",
+      "tracked": false
+    },
+    {
+      "path": "問題/聴解/パラスタ/_VOICEVOX _backup/声比較/VV_sayo_N5-C-H-008_segments.mp3",
+      "bytes": 226220,
+      "sha256": "be042a92c9a6eb26f1eff65c432c1d469c12db930a5be860b496599bbb9f6242",
+      "reason": "obsolete-audio-backup-or-comparison",
+      "tracked": false
+    },
+    {
+      "path": "問題/聴解/パラスタ/_VOICEVOX _backup/声比較/VV_sora_N5-C-H-008_segments.mp3",
+      "bytes": 293804,
+      "sha256": "113e06173804cbe3b7c992ba8accac4d2eb53e7a1f35cf912b9717ff6aeacf6a",
+      "reason": "obsolete-audio-backup-or-comparison",
+      "tracked": false
+    },
+    {
+      "path": "問題/聴解/パラスタ/_VOICEVOX _backup/声比較/VV_suzumatsu_N5-C-H-008_segments.mp3",
+      "bytes": 220076,
+      "sha256": "136a00e3fd417ecb7e82ee682b67218c196bec7fa9cb2bb712efdbe3373d6d6c",
+      "reason": "obsolete-audio-backup-or-comparison",
+      "tracked": false
+    },
+    {
+      "path": "問題/聴解/パラスタ/_VOICEVOX _backup/声比較/VV_torataro_N5-C-H-008_segments.mp3",
+      "bytes": 215852,
+      "sha256": "ded5dbd8ada400236da9ddf26e5bd55f5afbe268d663b95824d609d7d3d88fde",
+      "reason": "obsolete-audio-backup-or-comparison",
+      "tracked": false
+    },
+    {
+      "path": "問題/聴解/パラスタ/_VOICEVOX _backup/声比較/VV_tsumugi_N5-C-H-008_segments.mp3",
+      "bytes": 212012,
+      "sha256": "68af06148f478c205bbee16952f41bab5c2f47afc076b1e62802bcf3c1993cab",
+      "reason": "obsolete-audio-backup-or-comparison",
+      "tracked": false
+    },
+    {
+      "path": "問題/聴解/パラスタ/_VOICEVOX _backup/声比較/VV_usagi_N5-C-H-008_segments.mp3",
+      "bytes": 267308,
+      "sha256": "7a258e02f58a0880d27dfbe0b638b5957519e9ea5abb8365602bb79efe79bc5f",
+      "reason": "obsolete-audio-backup-or-comparison",
+      "tracked": false
+    },
+    {
+      "path": "問題/聴解/パラスタ/_VOICEVOX _backup/声比較/VV_whitecul_N5-C-H-008_segments.mp3",
+      "bytes": 220460,
+      "sha256": "43921818d321160079cc92fb9b7b526d6a6da6d5c8bf2b29f5a4c6e130970a20",
+      "reason": "obsolete-audio-backup-or-comparison",
+      "tracked": false
+    },
+    {
+      "path": "問題/聴解/パラスタ/_VOICEVOX _backup/声比較/VV_zonko_N5-C-H-008_segments.mp3",
+      "bytes": 222380,
+      "sha256": "61cd1aa3a0a838ce5369bfa771a2ee06c9acab49aa42808c35032d0dfa5ce1a4",
+      "reason": "obsolete-audio-backup-or-comparison",
+      "tracked": false
+    },
+    {
+      "path": "問題/聴解/パラスタ/_VOICEVOX _backup/声比較/VV_zunko_N5-C-H-008_segments.mp3",
+      "bytes": 222380,
+      "sha256": "a8bcd38dde2724a036ad7d3e62d80f8cad6d5fab34f47ca04993a889da4cc842",
+      "reason": "obsolete-audio-backup-or-comparison",
+      "tracked": false
+    },
+    {
+      "path": "問題/聴解/パラスタ/_VOICEVOX _backup/_numbers/benikohana/1.wav",
+      "bytes": 15446,
+      "sha256": "7e04ebe906a76a8768a8150dc23da2e49373f0724b21115adf3de78a876ce5dc",
+      "reason": "obsolete-audio-backup-or-comparison",
+      "tracked": false
+    },
+    {
+      "path": "問題/聴解/パラスタ/_VOICEVOX _backup/_numbers/benikohana/2.wav",
+      "bytes": 11654,
+      "sha256": "c03ab7c514c3d1eb38e27aebfc6464973f91966c79bd12587cfd833f6e70680e",
+      "reason": "obsolete-audio-backup-or-comparison",
+      "tracked": false
+    },
+    {
+      "path": "問題/聴解/パラスタ/_VOICEVOX _backup/_numbers/benikohana/3.wav",
+      "bytes": 19544,
+      "sha256": "c81ab65733197ac95e38cdc694081caf2080842b8d61b83b06a18c3f02b351c8",
+      "reason": "obsolete-audio-backup-or-comparison",
+      "tracked": false
+    },
+    {
+      "path": "問題/聴解/パラスタ/_VOICEVOX _backup/_numbers/benikohana/4.wav",
+      "bytes": 17536,
+      "sha256": "75c6875cef464cafc012e2505b5ab0b5e50912a1a123e7739ee756e619b72e02",
+      "reason": "obsolete-audio-backup-or-comparison",
+      "tracked": false
+    },
+    {
+      "path": "問題/聴解/パラスタ/_VOICEVOX _backup/_numbers/genno/1.wav",
+      "bytes": 16010,
+      "sha256": "e9737764494dc21ce6ef0de2314367e47b1cc1a29a6c1d2d27623cddc2acb9ef",
+      "reason": "obsolete-audio-backup-or-comparison",
+      "tracked": false
+    },
+    {
+      "path": "問題/聴解/パラスタ/_VOICEVOX _backup/_numbers/genno/2.wav",
+      "bytes": 7894,
+      "sha256": "e311e1c3128694aaa1bf7657a81bbee4b42fbfd5710bda1d13bb2d245fda1e60",
+      "reason": "obsolete-audio-backup-or-comparison",
+      "tracked": false
+    },
+    {
+      "path": "問題/聴解/パラスタ/_VOICEVOX _backup/_numbers/genno/3.wav",
+      "bytes": 16076,
+      "sha256": "b8aee4fd5135e7cda65588032d5d8c91697a98ea356920a061e2bdd3967451f7",
+      "reason": "obsolete-audio-backup-or-comparison",
+      "tracked": false
+    },
+    {
+      "path": "問題/聴解/パラスタ/_VOICEVOX _backup/_numbers/genno/4.wav",
+      "bytes": 14904,
+      "sha256": "2f4e93477548ecf3e523621669b33483b10f46ced6b4c71192357f6954d23e65",
+      "reason": "obsolete-audio-backup-or-comparison",
+      "tracked": false
+    },
+    {
+      "path": "問題/聴解/パラスタ/_VOICEVOX _backup/_numbers/itako/1.wav",
+      "bytes": 20908,
+      "sha256": "4c595b7cedab89f686e3b1b7711c7fd620c946f9bee5f565a2938307ce9b311e",
+      "reason": "obsolete-audio-backup-or-comparison",
+      "tracked": false
+    },
+    {
+      "path": "問題/聴解/パラスタ/_VOICEVOX _backup/_numbers/itako/2.wav",
+      "bytes": 11890,
+      "sha256": "7c9d39881a9f8b19cec236293e4e6e709a23a4c4eebbd3dfa97b826be7cafdba",
+      "reason": "obsolete-audio-backup-or-comparison",
+      "tracked": false
+    },
+    {
+      "path": "問題/聴解/パラスタ/_VOICEVOX _backup/_numbers/itako/3.wav",
+      "bytes": 24820,
+      "sha256": "623708760a361b9804d14378b43b281475cc77f020d27de09f5bfa64d34f9d86",
+      "reason": "obsolete-audio-backup-or-comparison",
+      "tracked": false
+    },
+    {
+      "path": "問題/聴解/パラスタ/_VOICEVOX _backup/_numbers/itako/4.wav",
+      "bytes": 16628,
+      "sha256": "58699fa6c6ed11fdfd7bb6b47490baf95835d1e817184d6cb8c9d3e5c7d64dc3",
+      "reason": "obsolete-audio-backup-or-comparison",
+      "tracked": false
+    },
+    {
+      "path": "問題/聴解/パラスタ/_VOICEVOX _backup/_numbers/kenzaki/1.wav",
+      "bytes": 21260,
+      "sha256": "33c204506c196cbc3b3a7898d8c253fe85994a2edd5075c015d5adeb75d33d1a",
+      "reason": "obsolete-audio-backup-or-comparison",
+      "tracked": false
+    },
+    {
+      "path": "問題/聴解/パラスタ/_VOICEVOX _backup/_numbers/kenzaki/2.wav",
+      "bytes": 12716,
+      "sha256": "73d3e6c97e204109f43feefc2622acdaf511230b9ab2c937dd516cf1b72e9d43",
+      "reason": "obsolete-audio-backup-or-comparison",
+      "tracked": false
+    },
+    {
+      "path": "問題/聴解/パラスタ/_VOICEVOX _backup/_numbers/kenzaki/3.wav",
+      "bytes": 21122,
+      "sha256": "f7b6ab4f706a97878130eb67bcefc6ebade9f4128e6e2345fd5c8ae8177058d7",
+      "reason": "obsolete-audio-backup-or-comparison",
+      "tracked": false
+    },
+    {
+      "path": "問題/聴解/パラスタ/_VOICEVOX _backup/_numbers/kenzaki/4.wav",
+      "bytes": 18120,
+      "sha256": "aea6566c2f7b6655107d733c855b5ade1d8b889dc2a0cccd8c32a1ef0810dc81",
+      "reason": "obsolete-audio-backup-or-comparison",
+      "tracked": false
+    },
+    {
+      "path": "問題/聴解/パラスタ/_VOICEVOX _backup/_numbers/nia/1.wav",
+      "bytes": 16024,
+      "sha256": "4ee7d959d9de7cbd22a46c41c3752411ed563ab3fc2dc7bfb0a30aece40cdf6c",
+      "reason": "obsolete-audio-backup-or-comparison",
+      "tracked": false
+    },
+    {
+      "path": "問題/聴解/パラスタ/_VOICEVOX _backup/_numbers/nia/2.wav",
+      "bytes": 10056,
+      "sha256": "5c2d619ab450cfa1e70e797d767746a32dedb5f7cc7602c42a6b956fb997a2f6",
+      "reason": "obsolete-audio-backup-or-comparison",
+      "tracked": false
+    },
+    {
+      "path": "問題/聴解/パラスタ/_VOICEVOX _backup/_numbers/nia/3.wav",
+      "bytes": 16756,
+      "sha256": "fadb32e40e4310b624219fd743677777531429f528559be21f31544fd32bc53a",
+      "reason": "obsolete-audio-backup-or-comparison",
+      "tracked": false
+    },
+    {
+      "path": "問題/聴解/パラスタ/_VOICEVOX _backup/_numbers/nia/4.wav",
+      "bytes": 15850,
+      "sha256": "b8876f31d62faaed99fbcebb907810b79f33fce34a9e6f5c50f5e1be13891995",
+      "reason": "obsolete-audio-backup-or-comparison",
+      "tracked": false
+    },
+    {
+      "path": "問題/聴解/パラスタ/_VOICEVOX _backup/_numbers/ritsu/1.wav",
+      "bytes": 19046,
+      "sha256": "b61fac5800baed28b61c30ca7af17033a13239a7871598db19bb5199c06798e2",
+      "reason": "obsolete-audio-backup-or-comparison",
+      "tracked": false
+    },
+    {
+      "path": "問題/聴解/パラスタ/_VOICEVOX _backup/_numbers/ritsu/2.wav",
+      "bytes": 11850,
+      "sha256": "382859672d80ba474c2fcac6e417ddb0a2d8743bae3639b812c609dc7055aac4",
+      "reason": "obsolete-audio-backup-or-comparison",
+      "tracked": false
+    },
+    {
+      "path": "問題/聴解/パラスタ/_VOICEVOX _backup/_numbers/ritsu/3.wav",
+      "bytes": 19702,
+      "sha256": "64721ab311c74b0c187597eb9684c99984075619d3c7afb404b28cb14857b473",
+      "reason": "obsolete-audio-backup-or-comparison",
+      "tracked": false
+    },
+    {
+      "path": "問題/聴解/パラスタ/_VOICEVOX _backup/_numbers/ritsu/4.wav",
+      "bytes": 14144,
+      "sha256": "22151e13dfe9e9729f953292b125d3f5c7792add2d1e1d4a011f3613f37d6c1d",
+      "reason": "obsolete-audio-backup-or-comparison",
+      "tracked": false
+    },
+    {
+      "path": "問題/聴解/パラスタ/_VOICEVOX _backup/_numbers/ryusei/1.wav",
+      "bytes": 20974,
+      "sha256": "40598b52c19166b130f6fa82b254ce52d6f5bd7eec5079457ebecc6fa8c7762c",
+      "reason": "obsolete-audio-backup-or-comparison",
+      "tracked": false
+    },
+    {
+      "path": "問題/聴解/パラスタ/_VOICEVOX _backup/_numbers/ryusei/2.wav",
+      "bytes": 12752,
+      "sha256": "9c4bd4f84a573b4542311964d17014ffaa44b1d5d9ef4782b85022ac06590b6e",
+      "reason": "obsolete-audio-backup-or-comparison",
+      "tracked": false
+    },
+    {
+      "path": "問題/聴解/パラスタ/_VOICEVOX _backup/_numbers/ryusei/3.wav",
+      "bytes": 25980,
+      "sha256": "abd8722d308b0b2d8609776e5cf210909f114b518155b30d0e4f2356e095c07d",
+      "reason": "obsolete-audio-backup-or-comparison",
+      "tracked": false
+    },
+    {
+      "path": "問題/聴解/パラスタ/_VOICEVOX _backup/_numbers/ryusei/4.wav",
+      "bytes": 19750,
+      "sha256": "549142a3216da30358990d93f4f57ee702f447046f735c903a80e53caa094744",
+      "reason": "obsolete-audio-backup-or-comparison",
+      "tracked": false
+    },
+    {
+      "path": "問題/聴解/パラスタ/_VOICEVOX _backup/_numbers/torataro/1.wav",
+      "bytes": 21510,
+      "sha256": "d01c7f105276568fb2d80c67c3df25bd2e57351fc73167e1bc91b4fbfdfcc88c",
+      "reason": "obsolete-audio-backup-or-comparison",
+      "tracked": false
+    },
+    {
+      "path": "問題/聴解/パラスタ/_VOICEVOX _backup/_numbers/torataro/2.wav",
+      "bytes": 13208,
+      "sha256": "e3b40eb8cbfcfe81b20ffc1fd4c7c80719520c84aaa2bd76f7e4c3fd24e86aec",
+      "reason": "obsolete-audio-backup-or-comparison",
+      "tracked": false
+    },
+    {
+      "path": "問題/聴解/パラスタ/_VOICEVOX _backup/_numbers/torataro/3.wav",
+      "bytes": 18822,
+      "sha256": "9c4d68070f9f346565921fc7c17e6a078264f5ee3aebbae3953bab4ed4e89a9a",
+      "reason": "obsolete-audio-backup-or-comparison",
+      "tracked": false
+    },
+    {
+      "path": "問題/聴解/パラスタ/_VOICEVOX _backup/_numbers/torataro/4.wav",
+      "bytes": 15878,
+      "sha256": "19ce9d49a1c03f616d05d5a77d042bd2d6ae768663082db155a5fe934be79693",
+      "reason": "obsolete-audio-backup-or-comparison",
+      "tracked": false
+    },
+    {
+      "path": "問題/聴解/パラスタ/旧音声バックアップ_2026-07-25/N3/1_課題理解/N3-C-K-001.mp3",
+      "bytes": 545708,
+      "sha256": "4624a8e7a841f9420577a203ff6ce42d0ab53acb2c3bcb94249471b2ebc90286",
+      "reason": "obsolete-audio-backup-or-comparison",
+      "tracked": false
+    },
+    {
+      "path": "問題/聴解/パラスタ/旧音声バックアップ_2026-07-25/N3/2_ポイント理解/N3-C-P-001.mp3",
+      "bytes": 693548,
+      "sha256": "18b6c6af37b145333b36a3bece83b1cd906cae68ece6b6606f734b2e29cc1b24",
+      "reason": "obsolete-audio-backup-or-comparison",
+      "tracked": false
+    },
+    {
+      "path": "問題/聴解/パラスタ/旧音声バックアップ_2026-07-25/N3/3_概要理解/N3-C-G-001.mp3",
+      "bytes": 909356,
+      "sha256": "6cdf1ca43406e68091ac6c85cf08f30504d963227eb2764dfe9d4196ad41f72a",
+      "reason": "obsolete-audio-backup-or-comparison",
+      "tracked": false
+    },
+    {
+      "path": "問題/聴解/パラスタ/旧音声バックアップ_2026-07-25/N3/4_発話/N3-C-H-001.mp3",
+      "bytes": 337580,
+      "sha256": "3f255b5c865a16772a6f10cdad07660ade80fa267d133f2485ac3df96eafa3b5",
+      "reason": "obsolete-audio-backup-or-comparison",
+      "tracked": false
+    },
+    {
+      "path": "問題/聴解/パラスタ/旧音声バックアップ_2026-07-25/N3/4_発話/N3-C-H-002.mp3",
+      "bytes": 354860,
+      "sha256": "769cf612926411b24aa12d0a7b965410fc8020de334ad9e7dc371e1974ca37d7",
+      "reason": "obsolete-audio-backup-or-comparison",
+      "tracked": false
+    },
+    {
+      "path": "問題/聴解/パラスタ/旧音声バックアップ_2026-07-25/N3/4_発話/N3-C-H-003.mp3",
+      "bytes": 270380,
+      "sha256": "7121a8d15df61f66db0702dc4a88eca037c83a8abaf6d48052581991dcf37cff",
+      "reason": "obsolete-audio-backup-or-comparison",
+      "tracked": false
+    },
+    {
+      "path": "問題/聴解/パラスタ/旧音声バックアップ_2026-07-25/N3/4_発話/N3-C-H-004.mp3",
+      "bytes": 308780,
+      "sha256": "be953a52392367c477dc8f8e7015375a0f6910fe256c824a9c0748ba10503873",
+      "reason": "obsolete-audio-backup-or-comparison",
+      "tracked": false
+    },
+    {
+      "path": "問題/聴解/パラスタ/旧音声バックアップ_2026-07-25/N3/4_発話/N3-C-H-005.mp3",
+      "bytes": 310700,
+      "sha256": "53c6f4cadc7ccab4c2dd91d55ab94a71a6fb52199bd9054dae5b3ee10e604e22",
+      "reason": "obsolete-audio-backup-or-comparison",
+      "tracked": false
+    },
+    {
+      "path": "問題/聴解/パラスタ/旧音声バックアップ_2026-07-25/N3/4_発話/N3-C-H-006.mp3",
+      "bytes": 298412,
+      "sha256": "9d187314c60c69715ad1387495cf9e5bbb88d775f591a125f785ab81949414d3",
+      "reason": "obsolete-audio-backup-or-comparison",
+      "tracked": false
+    },
+    {
+      "path": "問題/聴解/パラスタ/旧音声バックアップ_2026-07-25/N3/4_発話/N3-C-H-007.mp3",
+      "bytes": 311468,
+      "sha256": "b09d3dfe0b5c6381f0e8835b6cf23b024e1515d8b5020e394de3f4547f5cc727",
+      "reason": "obsolete-audio-backup-or-comparison",
+      "tracked": false
+    },
+    {
+      "path": "問題/聴解/パラスタ/旧音声バックアップ_2026-07-25/N3/4_発話/N3-C-H-008.mp3",
+      "bytes": 339116,
+      "sha256": "116f99c76eb889f51383f68cd3fe480551ca4831dd1c41b4c11e177c4c47f7e1",
+      "reason": "obsolete-audio-backup-or-comparison",
+      "tracked": false
+    },
+    {
+      "path": "問題/聴解/パラスタ/旧音声バックアップ_2026-07-25/N3/4_発話/N3-C-H-009.mp3",
+      "bytes": 321452,
+      "sha256": "f44243b9bded7b3d33034a9e5ac74d4d2e02e340d5a10066c59f2d2165935091",
+      "reason": "obsolete-audio-backup-or-comparison",
+      "tracked": false
+    },
+    {
+      "path": "問題/聴解/パラスタ/旧音声バックアップ_2026-07-25/N3/4_発話/N3-C-H-010.mp3",
+      "bytes": 315692,
+      "sha256": "54972354fa4c764f8701c4f9cf36a3ac4115eb11141a8cd16cb905ccfcc8d242",
+      "reason": "obsolete-audio-backup-or-comparison",
+      "tracked": false
+    },
+    {
+      "path": "問題/聴解/パラスタ/旧音声バックアップ_2026-07-25/N3/4_発話/N3-C-H-011.mp3",
+      "bytes": 386348,
+      "sha256": "9fb6c12bddfbcf816aa1fda1eb249d555e151c157da7773863e176f69a8a18f8",
+      "reason": "obsolete-audio-backup-or-comparison",
+      "tracked": false
+    },
+    {
+      "path": "問題/聴解/パラスタ/旧音声バックアップ_2026-07-25/N3/4_発話/N3-C-H-012.mp3",
+      "bytes": 362540,
+      "sha256": "1ff7fa75748bb2a85d0ffb78b47616689fa1ad66132645d47002c3dae08ace0e",
+      "reason": "obsolete-audio-backup-or-comparison",
+      "tracked": false
+    },
+    {
+      "path": "問題/聴解/パラスタ/旧音声バックアップ_2026-07-25/N3/4_発話/N3-C-H-013.mp3",
+      "bytes": 368684,
+      "sha256": "e617f24f1a7bf2f0c6f19a40d0d5e373a4f5fad269355c780a38dca9d9005070",
+      "reason": "obsolete-audio-backup-or-comparison",
+      "tracked": false
+    },
+    {
+      "path": "問題/聴解/パラスタ/旧音声バックアップ_2026-07-25/N3/4_発話/N3-C-H-014.mp3",
+      "bytes": 385964,
+      "sha256": "53be8d5a662b199750404fc21a4f6285f169b11ba43d88df5e2929d3ea976a69",
+      "reason": "obsolete-audio-backup-or-comparison",
+      "tracked": false
+    },
+    {
+      "path": "問題/聴解/パラスタ/旧音声バックアップ_2026-07-25/N3/4_発話/N3-C-H-015.mp3",
+      "bytes": 357548,
+      "sha256": "e76774cefb767e6db36157b6cec8b2414da258b88b480d9d8fcd054a06bf6d95",
+      "reason": "obsolete-audio-backup-or-comparison",
+      "tracked": false
+    },
+    {
+      "path": "問題/聴解/パラスタ/旧音声バックアップ_2026-07-25/N3/4_発話/N3-C-H-016.mp3",
+      "bytes": 363308,
+      "sha256": "ff68a73f2c60685f4120753f647b3a112809d022444af6d68faf2f6c59a37e1a",
+      "reason": "obsolete-audio-backup-or-comparison",
+      "tracked": false
+    },
+    {
+      "path": "問題/聴解/パラスタ/旧音声バックアップ_2026-07-25/N3/4_発話/N3-C-H-017.mp3",
+      "bytes": 357164,
+      "sha256": "726305c66166d6241c1f3e7fe830f6bca53ffb2a842b23e61809f5f9e25f22be",
+      "reason": "obsolete-audio-backup-or-comparison",
+      "tracked": false
+    },
+    {
+      "path": "問題/聴解/パラスタ/旧音声バックアップ_2026-07-25/N3/4_発話/N3-C-H-018.mp3",
+      "bytes": 352556,
+      "sha256": "0541e1f5ad00694d72faeb80beaad8fc3076829d0ff830f79ffcfc7c7ffa2522",
+      "reason": "obsolete-audio-backup-or-comparison",
+      "tracked": false
+    },
+    {
+      "path": "問題/聴解/パラスタ/旧音声バックアップ_2026-07-25/N3/4_発話/N3-C-H-019.mp3",
+      "bytes": 346796,
+      "sha256": "09bb07222f66b942f2388559e100fa603c5655919fe91dd2af21c480461f6066",
+      "reason": "obsolete-audio-backup-or-comparison",
+      "tracked": false
+    },
+    {
+      "path": "問題/聴解/パラスタ/旧音声バックアップ_2026-07-25/N3/4_発話/N3-C-H-020.mp3",
+      "bytes": 337196,
+      "sha256": "adafb2a545f4f5b97e865c31a32e24188f2fdeb030347f66edb3fc076384659a",
+      "reason": "obsolete-audio-backup-or-comparison",
+      "tracked": false
+    },
+    {
+      "path": "問題/聴解/パラスタ/旧音声バックアップ_2026-07-25/N3/5_即時応答/N3-C-S-001.mp3",
+      "bytes": 235052,
+      "sha256": "4245d88a506b4f0f2b6ba8277e9f04819328cd18c1762ef76eede94facc21c8a",
+      "reason": "obsolete-audio-backup-or-comparison",
+      "tracked": false
+    },
+    {
+      "path": "問題/聴解/パラスタ/旧音声バックアップ_2026-07-25/N3/5_即時応答/N3-C-S-002.mp3",
+      "bytes": 227372,
+      "sha256": "359aff3b855eeafcc40ce0ed3955face0efe2954282d433654c8678898cacb0f",
+      "reason": "obsolete-audio-backup-or-comparison",
+      "tracked": false
+    },
+    {
+      "path": "問題/聴解/パラスタ/旧音声バックアップ_2026-07-25/N3/5_即時応答/N3-C-S-003.mp3",
+      "bytes": 254252,
+      "sha256": "d8258b7e3a37b1a86475b3917d6bac5055e8fc7e84e6e3dbd4300b083ae4ba85",
+      "reason": "obsolete-audio-backup-or-comparison",
+      "tracked": false
+    },
+    {
+      "path": "問題/聴解/パラスタ/旧音声バックアップ_2026-07-25/N3/5_即時応答/N3-C-S-004.mp3",
+      "bytes": 250796,
+      "sha256": "94247bddefbe17096aafaced0298a761d9b02456e56f7f337b18ff1b26e64ffa",
+      "reason": "obsolete-audio-backup-or-comparison",
+      "tracked": false
+    },
+    {
+      "path": "問題/聴解/パラスタ/旧音声バックアップ_2026-07-25/N3/5_即時応答/N3-C-S-005.mp3",
+      "bytes": 269228,
+      "sha256": "c95f53903c05e3f05c01eceed79510aa3bc2320cc4b07dfaefc61652ab650121",
+      "reason": "obsolete-audio-backup-or-comparison",
+      "tracked": false
+    },
+    {
+      "path": "問題/聴解/パラスタ/旧音声バックアップ_2026-07-25/N3/5_即時応答/N3-C-S-006.mp3",
+      "bytes": 240428,
+      "sha256": "3596e3724c0737aa4f803c080462662f9535d4b0fe4d56f01038146667ecdd6f",
+      "reason": "obsolete-audio-backup-or-comparison",
+      "tracked": false
+    },
+    {
+      "path": "問題/聴解/パラスタ/旧音声バックアップ_2026-07-25/N3/5_即時応答/N3-C-S-007.mp3",
+      "bytes": 203180,
+      "sha256": "8b18ac2202bca4c341fd271567954f8bff22e1ffa46cfdf0b3afae783a07913a",
+      "reason": "obsolete-audio-backup-or-comparison",
+      "tracked": false
+    },
+    {
+      "path": "問題/聴解/パラスタ/旧音声バックアップ_2026-07-25/N3/5_即時応答/N3-C-S-008.mp3",
+      "bytes": 173996,
+      "sha256": "52c2a4ce101632e1597b4546560cdc8c0fb997d10ffad16855773afff47c72c5",
+      "reason": "obsolete-audio-backup-or-comparison",
+      "tracked": false
+    },
+    {
+      "path": "問題/聴解/パラスタ/旧音声バックアップ_2026-07-25/N3/5_即時応答/N3-C-S-009.mp3",
+      "bytes": 209708,
+      "sha256": "152a0f19269cd00188294273f886d1414f2148eaf0858648adf3b89dcc613662",
+      "reason": "obsolete-audio-backup-or-comparison",
+      "tracked": false
+    },
+    {
+      "path": "問題/聴解/パラスタ/旧音声バックアップ_2026-07-25/N3/5_即時応答/N3-C-S-010.mp3",
+      "bytes": 187436,
+      "sha256": "5241e30ee21c38e6f0024ff35eebc8ea40fa5080130aea0bdd083af5d1f4928c",
+      "reason": "obsolete-audio-backup-or-comparison",
+      "tracked": false
+    },
+    {
+      "path": "問題/聴解/パラスタ/旧音声バックアップ_2026-07-25/N4/1_課題理解/N4-C-K-001.mp3",
+      "bytes": 716588,
+      "sha256": "5a3b030bd3abb400a105286ff9f000f4609deb8d577b89f293900f4a6a3b3121",
+      "reason": "obsolete-audio-backup-or-comparison",
+      "tracked": false
+    },
+    {
+      "path": "問題/聴解/パラスタ/旧音声バックアップ_2026-07-25/N4/2_ポイント理解/N4-C-P-001.mp3",
+      "bytes": 611756,
+      "sha256": "fb4b96ed609921693afeebf4638076dce80c4a3ae2afd6fb61ec7a65fe1b4bdc",
+      "reason": "obsolete-audio-backup-or-comparison",
+      "tracked": false
+    },
+    {
+      "path": "問題/聴解/パラスタ/旧音声バックアップ_2026-07-25/N4/3_発話/N4-C-H-001.mp3",
+      "bytes": 250796,
+      "sha256": "83064a1b221023df04f5ea9706056f913bc7375f7a98cf730f8cf6fd8dcfe883",
+      "reason": "obsolete-audio-backup-or-comparison",
+      "tracked": false
+    },
+    {
+      "path": "問題/聴解/パラスタ/旧音声バックアップ_2026-07-25/N4/3_発話/N4-C-H-002.mp3",
+      "bytes": 281900,
+      "sha256": "037845ef9bd2bc1769781e0ac640e6d430cc9d449fb104ac4ecf939007462df0",
+      "reason": "obsolete-audio-backup-or-comparison",
+      "tracked": false
+    },
+    {
+      "path": "問題/聴解/パラスタ/旧音声バックアップ_2026-07-25/N4/3_発話/N4-C-H-003.mp3",
+      "bytes": 272684,
+      "sha256": "e294941d128227487d243f38f8721c06e01c6d922459bc5723b30e09119e7eda",
+      "reason": "obsolete-audio-backup-or-comparison",
+      "tracked": false
+    },
+    {
+      "path": "問題/聴解/パラスタ/旧音声バックアップ_2026-07-25/N4/3_発話/N4-C-H-004.mp3",
+      "bytes": 281132,
+      "sha256": "8be2fe42ee40db8afe12b4b6bf490bb362ecfa54e8b72884f7bb2770c5f598c3",
+      "reason": "obsolete-audio-backup-or-comparison",
+      "tracked": false
+    },
+    {
+      "path": "問題/聴解/パラスタ/旧音声バックアップ_2026-07-25/N4/3_発話/N4-C-H-005.mp3",
+      "bytes": 284204,
+      "sha256": "1dfab206a6991a9828e79379361ca0bed4cfc90c97f3528b95a50a088220cdfd",
+      "reason": "obsolete-audio-backup-or-comparison",
+      "tracked": false
+    },
+    {
+      "path": "問題/聴解/パラスタ/旧音声バックアップ_2026-07-25/N4/3_発話/N4-C-H-006.mp3",
+      "bytes": 314924,
+      "sha256": "fc001bfe1767f483c4cf106e4d3b5e723273e39d3e51763b442786f09c75f77d",
+      "reason": "obsolete-audio-backup-or-comparison",
+      "tracked": false
+    },
+    {
+      "path": "問題/聴解/パラスタ/旧音声バックアップ_2026-07-25/N4/3_発話/N4-C-H-007.mp3",
+      "bytes": 281900,
+      "sha256": "b02d46e79380764e8008b8d747466807000f7d7d4927100f641f727d815f5752",
+      "reason": "obsolete-audio-backup-or-comparison",
+      "tracked": false
+    },
+    {
+      "path": "問題/聴解/パラスタ/旧音声バックアップ_2026-07-25/N4/3_発話/N4-C-H-008.mp3",
+      "bytes": 234284,
+      "sha256": "7a3fb92c0685de2057fa059dfc4118a8eff2fcf5d4f97a66a2cfed00f53c9044",
+      "reason": "obsolete-audio-backup-or-comparison",
+      "tracked": false
+    },
+    {
+      "path": "問題/聴解/パラスタ/旧音声バックアップ_2026-07-25/N4/3_発話/N4-C-H-009.mp3",
+      "bytes": 220460,
+      "sha256": "a8d26ee1f62bfcd14bc5431a73fd603c096870b32b35f40479727653bd9e0e60",
+      "reason": "obsolete-audio-backup-or-comparison",
+      "tracked": false
+    },
+    {
+      "path": "問題/聴解/パラスタ/旧音声バックアップ_2026-07-25/N4/3_発話/N4-C-H-010.mp3",
+      "bytes": 288044,
+      "sha256": "3dbb1be01230663d392d6f7d553d96325fdb4aa87ab946a7792abd406d106bf5",
+      "reason": "obsolete-audio-backup-or-comparison",
+      "tracked": false
+    },
+    {
+      "path": "問題/聴解/パラスタ/旧音声バックアップ_2026-07-25/N4/3_発話/N4-C-H-011.mp3",
+      "bytes": 311852,
+      "sha256": "305595df9042a60e4400d255f06a94e97bcaf9c6f99bfa2e6fa58a90f497192f",
+      "reason": "obsolete-audio-backup-or-comparison",
+      "tracked": false
+    },
+    {
+      "path": "問題/聴解/パラスタ/旧音声バックアップ_2026-07-25/N4/3_発話/N4-C-H-012.mp3",
+      "bytes": 333356,
+      "sha256": "f80017fff14d52f53e384a696b30eceb46be3672f2d15759cb51ae7e3b1a1291",
+      "reason": "obsolete-audio-backup-or-comparison",
+      "tracked": false
+    },
+    {
+      "path": "問題/聴解/パラスタ/旧音声バックアップ_2026-07-25/N4/3_発話/N4-C-H-013.mp3",
+      "bytes": 317612,
+      "sha256": "a55f6100c9391c0a4dad483ccff7fd212bbd406899af887dcdb0cd215fa2dfca",
+      "reason": "obsolete-audio-backup-or-comparison",
+      "tracked": false
+    },
+    {
+      "path": "問題/聴解/パラスタ/旧音声バックアップ_2026-07-25/N4/3_発話/N4-C-H-014.mp3",
+      "bytes": 324140,
+      "sha256": "72e4bb6567880ada2405eedbed3e3ab1bdc7a889c561718b1876456d9cc42876",
+      "reason": "obsolete-audio-backup-or-comparison",
+      "tracked": false
+    },
+    {
+      "path": "問題/聴解/パラスタ/旧音声バックアップ_2026-07-25/N4/3_発話/N4-C-H-015.mp3",
+      "bytes": 305708,
+      "sha256": "e4175d3bcbd844e18e7638b7529d10cdca6d769f1d27acc36a07e81672a49871",
+      "reason": "obsolete-audio-backup-or-comparison",
+      "tracked": false
+    },
+    {
+      "path": "問題/聴解/パラスタ/旧音声バックアップ_2026-07-25/N4/3_発話/N4-C-H-016.mp3",
+      "bytes": 306092,
+      "sha256": "01a74860cbc27b0a33d4ae6815daca47f1726c41463543ff8a0340cce8677788",
+      "reason": "obsolete-audio-backup-or-comparison",
+      "tracked": false
+    },
+    {
+      "path": "問題/聴解/パラスタ/旧音声バックアップ_2026-07-25/N4/3_発話/N4-C-H-017.mp3",
+      "bytes": 289196,
+      "sha256": "2573f647499ffb52b4372da0028e0b1e9c1828ae7fc0aecd2be706f5eb115d23",
+      "reason": "obsolete-audio-backup-or-comparison",
+      "tracked": false
+    },
+    {
+      "path": "問題/聴解/パラスタ/旧音声バックアップ_2026-07-25/N4/3_発話/N4-C-H-018.mp3",
+      "bytes": 278444,
+      "sha256": "c8f279d448d6b3d431ae0210916e037877930969f640239a8748304274367036",
+      "reason": "obsolete-audio-backup-or-comparison",
+      "tracked": false
+    },
+    {
+      "path": "問題/聴解/パラスタ/旧音声バックアップ_2026-07-25/N4/3_発話/N4-C-H-019.mp3",
+      "bytes": 297644,
+      "sha256": "7eaadba6f824e187392e16053610ae1ea1c871be6622cf53d213fb0af09e6889",
+      "reason": "obsolete-audio-backup-or-comparison",
+      "tracked": false
+    },
+    {
+      "path": "問題/聴解/パラスタ/旧音声バックアップ_2026-07-25/N4/3_発話/N4-C-H-020.mp3",
+      "bytes": 290348,
+      "sha256": "6445349a5ccaa3ef64d26123def470d89855be7613fa029292294a1f7e43e44c",
+      "reason": "obsolete-audio-backup-or-comparison",
+      "tracked": false
+    },
+    {
+      "path": "問題/聴解/パラスタ/旧音声バックアップ_2026-07-25/N4/4_即時応答/N4-C-S-001.mp3",
+      "bytes": 179372,
+      "sha256": "d35f7994d7d8d1c6520f55e7721d84d5690902a4ac05543f3537b086d00574e2",
+      "reason": "obsolete-audio-backup-or-comparison",
+      "tracked": false
+    },
+    {
+      "path": "問題/聴解/パラスタ/旧音声バックアップ_2026-07-25/N4/4_即時応答/N4-C-S-002.mp3",
+      "bytes": 168620,
+      "sha256": "eb1af9820e46a82984f0d3c6c3a701c870413e7738c4fffccd1320bc9d8fd802",
+      "reason": "obsolete-audio-backup-or-comparison",
+      "tracked": false
+    },
+    {
+      "path": "問題/聴解/パラスタ/旧音声バックアップ_2026-07-25/N4/4_即時応答/N4-C-S-003.mp3",
+      "bytes": 202796,
+      "sha256": "433337aad1e26b0a33c6be45107c812837b2200ecbfedbb6f18acda7dde10364",
+      "reason": "obsolete-audio-backup-or-comparison",
+      "tracked": false
+    },
+    {
+      "path": "問題/聴解/パラスタ/旧音声バックアップ_2026-07-25/N4/4_即時応答/N4-C-S-004.mp3",
+      "bytes": 214316,
+      "sha256": "3c9fa3cc7582a41462972764e4820377b8d5710b27762316c4b26e53eeb01e92",
+      "reason": "obsolete-audio-backup-or-comparison",
+      "tracked": false
+    },
+    {
+      "path": "問題/聴解/パラスタ/旧音声バックアップ_2026-07-25/N4/4_即時応答/N4-C-S-005.mp3",
+      "bytes": 219308,
+      "sha256": "2ed209f4115c169ef7d2ed6b7963f97fc1f0b9402d59f7347c5640565c0fe42e",
+      "reason": "obsolete-audio-backup-or-comparison",
+      "tracked": false
+    },
+    {
+      "path": "問題/聴解/パラスタ/旧音声バックアップ_2026-07-25/N4/4_即時応答/N4-C-S-006.mp3",
+      "bytes": 236588,
+      "sha256": "711a584d0627d09bfda3c9841e73e0170816864c2aed7704538cd8e2d47eba50",
+      "reason": "obsolete-audio-backup-or-comparison",
+      "tracked": false
+    },
+    {
+      "path": "問題/聴解/パラスタ/旧音声バックアップ_2026-07-25/N4/4_即時応答/N4-C-S-007.mp3",
+      "bytes": 177068,
+      "sha256": "00010d7f78fc1cea591af3b7ea4451163e4bbb317546080cc76a183f5987718f",
+      "reason": "obsolete-audio-backup-or-comparison",
+      "tracked": false
+    },
+    {
+      "path": "問題/聴解/パラスタ/旧音声バックアップ_2026-07-25/N4/4_即時応答/N4-C-S-008.mp3",
+      "bytes": 230060,
+      "sha256": "5a0029ba8771a50337000fe0b49460f2cd61059ff7e4a72a0ea69b4861931538",
+      "reason": "obsolete-audio-backup-or-comparison",
+      "tracked": false
+    },
+    {
+      "path": "問題/聴解/パラスタ/旧音声バックアップ_2026-07-25/N4/4_即時応答/N4-C-S-009.mp3",
+      "bytes": 222380,
+      "sha256": "fd32b8f3b10d19f3aefbc843a33bbc5b5a7659f3c27ee33ccd2b70068fb81fdc",
+      "reason": "obsolete-audio-backup-or-comparison",
+      "tracked": false
+    },
+    {
+      "path": "問題/聴解/パラスタ/旧音声バックアップ_2026-07-25/N4/4_即時応答/N4-C-S-010.mp3",
+      "bytes": 172844,
+      "sha256": "fb966a41b46ad933c95b332b8e9e5584e591b7c67ac7a5a653d2e2099dbf5f95",
+      "reason": "obsolete-audio-backup-or-comparison",
+      "tracked": false
+    },
+    {
+      "path": "問題/聴解/パラスタ/旧音声バックアップ_2026-07-25/N5/1_課題理解/N5-C-K-001.mp3",
+      "bytes": 413996,
+      "sha256": "47a38b312e360453db6690414afc1d49ecdbca981011413edab0cec56158522e",
+      "reason": "obsolete-audio-backup-or-comparison",
+      "tracked": false
+    },
+    {
+      "path": "問題/聴解/パラスタ/旧音声バックアップ_2026-07-25/N5/1_課題理解/N5-C-K-002.mp3",
+      "bytes": 397100,
+      "sha256": "58c7a46e45e5b99af6a0d7d69d73af66f75d0d8ce3beac2d6b473cb1ffe941e5",
+      "reason": "obsolete-audio-backup-or-comparison",
+      "tracked": false
+    },
+    {
+      "path": "問題/聴解/パラスタ/旧音声バックアップ_2026-07-25/N5/1_課題理解/N5-C-K-003.mp3",
+      "bytes": 394028,
+      "sha256": "5601fd637ae81ab1ffe87c531cf52cf9662d58ec5b665f15450085c6c853da32",
+      "reason": "obsolete-audio-backup-or-comparison",
+      "tracked": false
+    },
+    {
+      "path": "問題/聴解/パラスタ/旧音声バックアップ_2026-07-25/N5/1_課題理解/N5-C-K-004.mp3",
+      "bytes": 356012,
+      "sha256": "4f16c3a89ddc0e7cdd547227ded6b9533787ec09f9d4c74f2df8f9501e95e26d",
+      "reason": "obsolete-audio-backup-or-comparison",
+      "tracked": false
+    },
+    {
+      "path": "問題/聴解/パラスタ/旧音声バックアップ_2026-07-25/N5/1_課題理解/N5-C-K-005.mp3",
+      "bytes": 373292,
+      "sha256": "bd46025641fbcbc54b6c659748caa2591b94da3393855241476662ae637995f5",
+      "reason": "obsolete-audio-backup-or-comparison",
+      "tracked": false
+    },
+    {
+      "path": "問題/聴解/パラスタ/旧音声バックアップ_2026-07-25/N5/1_課題理解/N5-C-K-006.mp3",
+      "bytes": 385196,
+      "sha256": "63430cecf4dab4c08527e42a1b55869d182fa13af239de07ee1ca8d09a422a6e",
+      "reason": "obsolete-audio-backup-or-comparison",
+      "tracked": false
+    },
+    {
+      "path": "問題/聴解/パラスタ/旧音声バックアップ_2026-07-25/N5/1_課題理解/N5-C-K-007.mp3",
+      "bytes": 390572,
+      "sha256": "21c6574b13e2ea66de889620b0d24a103963cf534fa2b3e2c98900fb9170c537",
+      "reason": "obsolete-audio-backup-or-comparison",
+      "tracked": false
+    },
+    {
+      "path": "問題/聴解/パラスタ/旧音声バックアップ_2026-07-25/N5/1_課題理解/N5-C-K-008.mp3",
+      "bytes": 382124,
+      "sha256": "d288a13db27b78959254f9b849bfc4e6c3104aa6137574119247757074b77cee",
+      "reason": "obsolete-audio-backup-or-comparison",
+      "tracked": false
+    },
+    {
+      "path": "問題/聴解/パラスタ/旧音声バックアップ_2026-07-25/N5/1_課題理解/N5-C-K-009.mp3",
+      "bytes": 370988,
+      "sha256": "961c8950fe10270d8622be431256a982ad437bb84d257ac7e82e283e9d1d0468",
+      "reason": "obsolete-audio-backup-or-comparison",
+      "tracked": false
+    },
+    {
+      "path": "問題/聴解/パラスタ/旧音声バックアップ_2026-07-25/N5/1_課題理解/N5-C-K-010.mp3",
+      "bytes": 433580,
+      "sha256": "8d6ce0b4fcf565e88b89344e384d2b303376b8d4cf0218c4b448172f3ada81f9",
+      "reason": "obsolete-audio-backup-or-comparison",
+      "tracked": false
+    },
+    {
+      "path": "問題/聴解/パラスタ/旧音声バックアップ_2026-07-25/N5/1_課題理解/N5-C-K-011.mp3",
+      "bytes": 523820,
+      "sha256": "497d967be4882990a23b034d2eee7786e1d9cf4a1bfda4e77af4fe4f9d108bd1",
+      "reason": "obsolete-audio-backup-or-comparison",
+      "tracked": false
+    },
+    {
+      "path": "問題/聴解/パラスタ/旧音声バックアップ_2026-07-25/N5/2_ポイント理解/N5-C-P-001.mp3",
+      "bytes": 544556,
+      "sha256": "9a4ea13d4f213587dd809659f4efdeb74e6476445fbb69787f21e21bccc11e2d",
+      "reason": "obsolete-audio-backup-or-comparison",
+      "tracked": false
+    },
+    {
+      "path": "問題/聴解/パラスタ/旧音声バックアップ_2026-07-25/N5/2_ポイント理解/N5-C-P-002.mp3",
+      "bytes": 537644,
+      "sha256": "55412d6cd8683922cc6cc169b2204613c2253ed948233437733379934e4f264c",
+      "reason": "obsolete-audio-backup-or-comparison",
+      "tracked": false
+    },
+    {
+      "path": "問題/聴解/パラスタ/旧音声バックアップ_2026-07-25/N5/2_ポイント理解/N5-C-P-003.mp3",
+      "bytes": 556076,
+      "sha256": "f0dc7ee3a26fb8f3ccfcba45a948fa8f66a1e990b5a1ce8c768180b1054fabc9",
+      "reason": "obsolete-audio-backup-or-comparison",
+      "tracked": false
+    },
+    {
+      "path": "問題/聴解/パラスタ/旧音声バックアップ_2026-07-25/N5/2_ポイント理解/N5-C-P-004.mp3",
+      "bytes": 491948,
+      "sha256": "0af5d0aaab8b178bff87bfc3679445ef10e6ad19838bf85cd3c87ceb3a26f045",
+      "reason": "obsolete-audio-backup-or-comparison",
+      "tracked": false
+    },
+    {
+      "path": "問題/聴解/パラスタ/旧音声バックアップ_2026-07-25/N5/2_ポイント理解/N5-C-P-005.mp3",
+      "bytes": 521132,
+      "sha256": "56257fed05bc094a4d73a25f3c2a976053171f6ad003fdb794bcda532867a46a",
+      "reason": "obsolete-audio-backup-or-comparison",
+      "tracked": false
+    },
+    {
+      "path": "問題/聴解/パラスタ/旧音声バックアップ_2026-07-25/N5/2_ポイント理解/N5-C-P-006.mp3",
+      "bytes": 552236,
+      "sha256": "f823dcd0ad2ddda261839cd058d866e1c180d5f15a3e506284a625b7f54d59c8",
+      "reason": "obsolete-audio-backup-or-comparison",
+      "tracked": false
+    },
+    {
+      "path": "問題/聴解/パラスタ/旧音声バックアップ_2026-07-25/N5/2_ポイント理解/N5-C-P-007.mp3",
+      "bytes": 569516,
+      "sha256": "0df62d99f7de76e2a32fefada9803ad9efe843eee6affe1616d8b0dc773235d0",
+      "reason": "obsolete-audio-backup-or-comparison",
+      "tracked": false
+    },
+    {
+      "path": "問題/聴解/パラスタ/旧音声バックアップ_2026-07-25/N5/2_ポイント理解/N5-C-P-008.mp3",
+      "bytes": 528044,
+      "sha256": "d6223ad99625ef711a33fec79381a399b4be0cb8b5e151e3478df2a5ba7ea200",
+      "reason": "obsolete-audio-backup-or-comparison",
+      "tracked": false
+    },
+    {
+      "path": "問題/聴解/パラスタ/旧音声バックアップ_2026-07-25/N5/2_ポイント理解/N5-C-P-009.mp3",
+      "bytes": 621740,
+      "sha256": "b5ebfa173bccc622e2126b846c04b74f490084c59de18aa661ab0f8e6c24ebdd",
+      "reason": "obsolete-audio-backup-or-comparison",
+      "tracked": false
+    },
+    {
+      "path": "問題/聴解/パラスタ/旧音声バックアップ_2026-07-25/N5/2_ポイント理解/N5-C-P-010.mp3",
+      "bytes": 546092,
+      "sha256": "e75d131dbc13909787a6f45e3b74b656716d8f4c86fc830b42db1d9ae4e78728",
+      "reason": "obsolete-audio-backup-or-comparison",
+      "tracked": false
+    },
+    {
+      "path": "問題/聴解/パラスタ/旧音声バックアップ_2026-07-25/N5/3_発話/N5-C-H-001.mp3",
+      "bytes": 203564,
+      "sha256": "c1fe143a45cc29bf91f2e6864de741363c96e8b642767e61a85839355e1b95cd",
+      "reason": "obsolete-audio-backup-or-comparison",
+      "tracked": false
+    },
+    {
+      "path": "問題/聴解/パラスタ/旧音声バックアップ_2026-07-25/N5/3_発話/N5-C-H-002.mp3",
+      "bytes": 236204,
+      "sha256": "dc7349da708a7df87827ac04f8a8068fadaa4dec5131f16f209348cdd1032c10",
+      "reason": "obsolete-audio-backup-or-comparison",
+      "tracked": false
+    },
+    {
+      "path": "問題/聴解/パラスタ/旧音声バックアップ_2026-07-25/N5/3_発話/N5-C-H-003.mp3",
+      "bytes": 180908,
+      "sha256": "aad1df5780325aafbd5d4314c791719aa548b9b13771223ddf6d7327be9c91a0",
+      "reason": "obsolete-audio-backup-or-comparison",
+      "tracked": false
+    },
+    {
+      "path": "問題/聴解/パラスタ/旧音声バックアップ_2026-07-25/N5/3_発話/N5-C-H-004.mp3",
+      "bytes": 269228,
+      "sha256": "41aab8b3f640bb9a9505751b1d6cfaa94d543357d2fc22a1a568d57be442f59a",
+      "reason": "obsolete-audio-backup-or-comparison",
+      "tracked": false
+    },
+    {
+      "path": "問題/聴解/パラスタ/旧音声バックアップ_2026-07-25/N5/3_発話/N5-C-H-005.mp3",
+      "bytes": 257708,
+      "sha256": "67f70e389d607c58a90e5428bd289bc66306d005b13500beb7c29a5bb29e331c",
+      "reason": "obsolete-audio-backup-or-comparison",
+      "tracked": false
+    },
+    {
+      "path": "問題/聴解/パラスタ/旧音声バックアップ_2026-07-25/N5/3_発話/N5-C-H-006.mp3",
+      "bytes": 217004,
+      "sha256": "cb8d2c13a7165733fb03b956c06caf5d2a72f6a4a4913de200941c3182bace23",
+      "reason": "obsolete-audio-backup-or-comparison",
+      "tracked": false
+    },
+    {
+      "path": "問題/聴解/パラスタ/旧音声バックアップ_2026-07-25/N5/3_発話/N5-C-H-007.mp3",
+      "bytes": 219692,
+      "sha256": "36491a1f828e9321b8e3b23303e94e686365cf13fa1c84845ecc81e96469e2f0",
+      "reason": "obsolete-audio-backup-or-comparison",
+      "tracked": false
+    },
+    {
+      "path": "問題/聴解/パラスタ/旧音声バックアップ_2026-07-25/N5/3_発話/N5-C-H-008.mp3",
+      "bytes": 237740,
+      "sha256": "4a94cb9275ebc0355ffa6b15981f9f2cd7b5ddbbd34e7d444626fae44667458d",
+      "reason": "obsolete-audio-backup-or-comparison",
+      "tracked": false
+    },
+    {
+      "path": "問題/聴解/パラスタ/旧音声バックアップ_2026-07-25/N5/3_発話/N5-C-H-009.mp3",
+      "bytes": 243116,
+      "sha256": "540fde7c3234a8f27cb45368107a49188816250c4902e56b8ec305bb58904453",
+      "reason": "obsolete-audio-backup-or-comparison",
+      "tracked": false
+    },
+    {
+      "path": "問題/聴解/パラスタ/旧音声バックアップ_2026-07-25/N5/3_発話/N5-C-H-010.mp3",
+      "bytes": 252716,
+      "sha256": "0c2ca0eb10f6f4a98710bff9cb29b99659dc7a97b84a3b2b0ab945ba47a54d43",
+      "reason": "obsolete-audio-backup-or-comparison",
+      "tracked": false
+    },
+    {
+      "path": "問題/聴解/パラスタ/旧音声バックアップ_2026-07-25/N5/3_発話/N5-C-H-011.mp3",
+      "bytes": 208940,
+      "sha256": "46cf921e2c9f8b90e4e7ad8d4ba220a7c8b0e1346c23b35040ad1e43e39878ed",
+      "reason": "obsolete-audio-backup-or-comparison",
+      "tracked": false
+    },
+    {
+      "path": "問題/聴解/パラスタ/旧音声バックアップ_2026-07-25/N5/3_発話/N5-C-H-012.mp3",
+      "bytes": 263084,
+      "sha256": "c0c7fbc2be59c6268fd3aa3c7ca85a4952b66e1789368ab1608227caea98f4fd",
+      "reason": "obsolete-audio-backup-or-comparison",
+      "tracked": false
+    },
+    {
+      "path": "問題/聴解/パラスタ/旧音声バックアップ_2026-07-25/N5/3_発話/N5-C-H-013.mp3",
+      "bytes": 229676,
+      "sha256": "05cf5db8828b7d6c69ccaf7dacdd3d441934048ba0b3d68ded9eef7d78ba2054",
+      "reason": "obsolete-audio-backup-or-comparison",
+      "tracked": false
+    },
+    {
+      "path": "問題/聴解/パラスタ/旧音声バックアップ_2026-07-25/N5/3_発話/N5-C-H-014.mp3",
+      "bytes": 260396,
+      "sha256": "66c5a8308668d87d1ee8a842a62f3cdbf5a53e0ef567f3ccf1f563ae03d96866",
+      "reason": "obsolete-audio-backup-or-comparison",
+      "tracked": false
+    },
+    {
+      "path": "問題/聴解/パラスタ/旧音声バックアップ_2026-07-25/N5/3_発話/N5-C-H-015.mp3",
+      "bytes": 268460,
+      "sha256": "2971323659cd52ca20c29444c9a389c91d7345f250b82035f6b659b23c4172e6",
+      "reason": "obsolete-audio-backup-or-comparison",
+      "tracked": false
+    },
+    {
+      "path": "問題/聴解/パラスタ/旧音声バックアップ_2026-07-25/N5/3_発話/N5-C-H-016.mp3",
+      "bytes": 239660,
+      "sha256": "126a8aac48ffbef2880b45779552a4c7a8d1c89692648994ab4b3edcc2b8140e",
+      "reason": "obsolete-audio-backup-or-comparison",
+      "tracked": false
+    },
+    {
+      "path": "問題/聴解/パラスタ/旧音声バックアップ_2026-07-25/N5/3_発話/N5-C-H-017.mp3",
+      "bytes": 235820,
+      "sha256": "e00872c07e3bb2a0db234866f2dc300e2b9ba086c8b215e788c7e48d4597e332",
+      "reason": "obsolete-audio-backup-or-comparison",
+      "tracked": false
+    },
+    {
+      "path": "問題/聴解/パラスタ/旧音声バックアップ_2026-07-25/N5/3_発話/N5-C-H-018.mp3",
+      "bytes": 245420,
+      "sha256": "6ef800383c6d24ec1aca25bfdfd8e9efcc1494b2daf4f33a41cb9a39af4f4908",
+      "reason": "obsolete-audio-backup-or-comparison",
+      "tracked": false
+    },
+    {
+      "path": "問題/聴解/パラスタ/旧音声バックアップ_2026-07-25/N5/3_発話/N5-C-H-019.mp3",
+      "bytes": 265388,
+      "sha256": "ecfd6ce0ebad885bdc31eeda1d22d27a305323f6baea2b11611424e9fe035724",
+      "reason": "obsolete-audio-backup-or-comparison",
+      "tracked": false
+    },
+    {
+      "path": "問題/聴解/パラスタ/旧音声バックアップ_2026-07-25/N5/3_発話/N5-C-H-020.mp3",
+      "bytes": 231212,
+      "sha256": "5a5de23d979b186eb385557333c21be5031d06294fc59b037584dd39f0c859a4",
+      "reason": "obsolete-audio-backup-or-comparison",
+      "tracked": false
+    },
+    {
+      "path": "問題/聴解/パラスタ/旧音声バックアップ_2026-07-25/N5/4_即時応答/N5-C-S-001.mp3",
+      "bytes": 166700,
+      "sha256": "86a3723891322740f385b2e12d4d5b12a9438c6a227ed575e7a853bfcb100e46",
+      "reason": "obsolete-audio-backup-or-comparison",
+      "tracked": false
+    },
+    {
+      "path": "問題/聴解/パラスタ/旧音声バックアップ_2026-07-25/N5/4_即時応答/N5-C-S-002.mp3",
+      "bytes": 150188,
+      "sha256": "174917c31d45451d77db0f0252477084cb08fbe3783c61116d65490a36e14e06",
+      "reason": "obsolete-audio-backup-or-comparison",
+      "tracked": false
+    },
+    {
+      "path": "問題/聴解/パラスタ/旧音声バックアップ_2026-07-25/N5/4_即時応答/N5-C-S-003.mp3",
+      "bytes": 138284,
+      "sha256": "198935b5d57f91c5795ad96cae5e66954f0a56884a909c445f939f93e3f0e03f",
+      "reason": "obsolete-audio-backup-or-comparison",
+      "tracked": false
+    },
+    {
+      "path": "問題/聴解/パラスタ/旧音声バックアップ_2026-07-25/N5/4_即時応答/N5-C-S-004.mp3",
+      "bytes": 178220,
+      "sha256": "e64b144d858f9915114ef4906b493034714fec8bd5e7a16efb1be743b6924a58",
+      "reason": "obsolete-audio-backup-or-comparison",
+      "tracked": false
+    },
+    {
+      "path": "問題/聴解/パラスタ/旧音声バックアップ_2026-07-25/N5/4_即時応答/N5-C-S-005.mp3",
+      "bytes": 170156,
+      "sha256": "808d57f2b7ff3cb8abb33ec00a69e43b8380528a4abf86b7eb284c736c1c6005",
+      "reason": "obsolete-audio-backup-or-comparison",
+      "tracked": false
+    },
+    {
+      "path": "問題/聴解/パラスタ/旧音声バックアップ_2026-07-25/N5/4_即時応答/N5-C-S-006.mp3",
+      "bytes": 162092,
+      "sha256": "5ed7dbaba9adacaf4baa38820214400bd7d9842615a880db2c88fd2c9d0d86e9",
+      "reason": "obsolete-audio-backup-or-comparison",
+      "tracked": false
+    },
+    {
+      "path": "問題/聴解/パラスタ/旧音声バックアップ_2026-07-25/N5/4_即時応答/N5-C-S-007.mp3",
+      "bytes": 197036,
+      "sha256": "d4be0544cb5ac9bf78fc679a9d280c22ecc455cc4e909e2f75b7c5841849fcf6",
+      "reason": "obsolete-audio-backup-or-comparison",
+      "tracked": false
+    },
+    {
+      "path": "問題/聴解/パラスタ/旧音声バックアップ_2026-07-25/N5/4_即時応答/N5-C-S-008.mp3",
+      "bytes": 160940,
+      "sha256": "c90ae105286be62ff5744227603d3a38bed921ed097a4b1c267a7cd4d3cd3e5b",
+      "reason": "obsolete-audio-backup-or-comparison",
+      "tracked": false
+    },
+    {
+      "path": "問題/聴解/パラスタ/旧音声バックアップ_2026-07-25/N5/4_即時応答/N5-C-S-009.mp3",
+      "bytes": 176300,
+      "sha256": "045bb2422bebed58838cee3765a28a674aa11e8be97efa02973a65ca8688daeb",
+      "reason": "obsolete-audio-backup-or-comparison",
+      "tracked": false
+    },
+    {
+      "path": "問題/聴解/パラスタ/旧音声バックアップ_2026-07-25/N5/4_即時応答/N5-C-S-010.mp3",
+      "bytes": 174764,
+      "sha256": "2d13d61a381a183bab702ea524098531d0437a904ecf160d07319149980609b3",
+      "reason": "obsolete-audio-backup-or-comparison",
+      "tracked": false
+    },
+    {
+      "path": "問題/聴解/パラスタ/旧音声バックアップ_2026-07-25/N5/4_即時応答/N5-C-S-011.mp3",
+      "bytes": 183596,
+      "sha256": "539c0e7c248340c5acb2067732ccb93b90aba63fd94b50574f7b08d024631370",
+      "reason": "obsolete-audio-backup-or-comparison",
+      "tracked": false
+    },
+    {
+      "path": "問題/聴解/パラスタ/google_openAI 比較/N3-C-K-001_A_OpenAI.mp3",
+      "bytes": 876332,
+      "sha256": "39f508adb7ebbed4d3c9ebbe6d367aa127eb7c275574775b6f14ad809dd4ba9c",
+      "reason": "obsolete-audio-backup-or-comparison",
+      "tracked": false
+    },
+    {
+      "path": "問題/聴解/パラスタ/google_openAI 比較/N3-C-K-001_B_GeminiLeda.mp3",
+      "bytes": 700844,
+      "sha256": "be38af11389a29e3d66fa7a734e2cd2928236ee243fdf5f285c8ad42350ab142",
+      "reason": "obsolete-audio-backup-or-comparison",
+      "tracked": false
+    },
+    {
+      "path": "問題/聴解/パラスタ/google_openAI 比較/比較結果.png",
+      "bytes": 178720,
+      "sha256": "f501e84f996e1782eac9ab398a04a9ae802e9349ca9c0f1bf5a6d9acc067a3dc",
+      "reason": "obsolete-audio-backup-or-comparison",
+      "tracked": false
+    },
+    {
+      "path": "問題/聴解/パラスタ/voice/openai_alloy.mp3",
+      "bytes": 105600,
+      "sha256": "2de3c12d3f48f836b4db75405e052fd21395d31dc2d30881b9b3468bd34ded81",
+      "reason": "obsolete-audio-backup-or-comparison",
+      "tracked": false
+    },
+    {
+      "path": "問題/聴解/パラスタ/voice/openai_ash.mp3",
+      "bytes": 105600,
+      "sha256": "08fde5923c8f32e106eb72648488bf88e8e4ef21646bf297fe6e8c29a4851b45",
+      "reason": "obsolete-audio-backup-or-comparison",
+      "tracked": false
+    },
+    {
+      "path": "問題/聴解/パラスタ/voice/openai_ballad.mp3",
+      "bytes": 102528,
+      "sha256": "22d7ee4eb546513d1e8ccc46cd44ab041afaeebec5ebcade8e1eb0e744ff441a",
+      "reason": "obsolete-audio-backup-or-comparison",
+      "tracked": false
+    },
+    {
+      "path": "問題/聴解/パラスタ/voice/openai_cedar.mp3",
+      "bytes": 92928,
+      "sha256": "11295b4d2a9f495dc313d258e18eafaa783c895a5148e04b9bd707d052886d36",
+      "reason": "obsolete-audio-backup-or-comparison",
+      "tracked": false
+    },
+    {
+      "path": "問題/聴解/パラスタ/voice/openai_coral.mp3",
+      "bytes": 84096,
+      "sha256": "72727594890be7888605a2eff81101b603a3c7f6ec0ad6d5f706b7e1eb1e20c6",
+      "reason": "obsolete-audio-backup-or-comparison",
+      "tracked": false
+    },
+    {
+      "path": "問題/聴解/パラスタ/voice/openai_echo.mp3",
+      "bytes": 103296,
+      "sha256": "bc077765151b7ff704efba45ceb4160a368e5d8a6947c570ba114df6271daa4c",
+      "reason": "obsolete-audio-backup-or-comparison",
+      "tracked": false
+    },
+    {
+      "path": "問題/聴解/パラスタ/voice/openai_fable.mp3",
+      "bytes": 106368,
+      "sha256": "35ddeb751f02abdfe58056305bf1efdd302b8c06e86f64ccc30959370338bed7",
+      "reason": "obsolete-audio-backup-or-comparison",
+      "tracked": false
+    },
+    {
+      "path": "問題/聴解/パラスタ/voice/openai_marin.mp3",
+      "bytes": 93696,
+      "sha256": "880d40986d221aa99f5b3aa85eff8cd539103372bdd39ef3838089e9bd509830",
+      "reason": "obsolete-audio-backup-or-comparison",
+      "tracked": false
+    },
+    {
+      "path": "問題/聴解/パラスタ/voice/openai_nova.mp3",
+      "bytes": 91392,
+      "sha256": "36ebc04ca57b86f7a5281fd140e9285b15d49080caa004fb50eeb98139f29739",
+      "reason": "obsolete-audio-backup-or-comparison",
+      "tracked": false
+    },
+    {
+      "path": "問題/聴解/パラスタ/voice/openai_onyx.mp3",
+      "bytes": 92928,
+      "sha256": "0c9f394433a25ce115cf72bb165a89b6473bbd844cf1293ce5a8c9abd06b0ee2",
+      "reason": "obsolete-audio-backup-or-comparison",
+      "tracked": false
+    },
+    {
+      "path": "問題/聴解/パラスタ/voice/openai_sage.mp3",
+      "bytes": 95232,
+      "sha256": "3f02b7af623e0152b136e6e65d3d121edcce0edc11e642f83ee9a81cabe80da6",
+      "reason": "obsolete-audio-backup-or-comparison",
+      "tracked": false
+    },
+    {
+      "path": "問題/聴解/パラスタ/voice/openai_shimmer.mp3",
+      "bytes": 111360,
+      "sha256": "a95316211a6a8099c4634530f68e2ebbad9ed14702434d00528378d0e1c88f64",
+      "reason": "obsolete-audio-backup-or-comparison",
+      "tracked": false
+    },
+    {
+      "path": "tools/poster/_packs/poster-bn.zip",
+      "bytes": 7383232,
+      "sha256": "5faa8058129028c7c4355704aa793db754a1b6a2f67c86265a52a5be7d5386b0",
+      "reason": "reproducible-build-output-or-cache",
+      "tracked": false
+    },
+    {
+      "path": "tools/poster/_packs/poster-catalog.json",
+      "bytes": 1482,
+      "sha256": "80fc2bd7643ef3311fa62e578776ec15a6269290dc9db50cda1cd8e415ddfb13",
+      "reason": "reproducible-build-output-or-cache",
+      "tracked": false
+    },
+    {
+      "path": "tools/poster/_packs/poster-en.zip",
+      "bytes": 7089946,
+      "sha256": "5d5212d0438a7a82f377541dd7224431097a9605d7211d349d0d46256b7f83c4",
+      "reason": "reproducible-build-output-or-cache",
+      "tracked": false
+    },
+    {
+      "path": "tools/poster/_packs/poster-id.zip",
+      "bytes": 7023130,
+      "sha256": "0d6cb67d7376d6fae6420c3745a5a398960be4985844d617ddc32c5f5fd2dda9",
+      "reason": "reproducible-build-output-or-cache",
+      "tracked": false
+    },
+    {
+      "path": "tools/poster/_packs/poster-ja.zip",
+      "bytes": 4414010,
+      "sha256": "0db6da12e8e0b790bb04f8be237fbb642da2b3791dc6f296f0c4ef4fb5fcaf41",
+      "reason": "reproducible-build-output-or-cache",
+      "tracked": false
+    },
+    {
+      "path": "tools/poster/_packs/poster-ko.zip",
+      "bytes": 6785094,
+      "sha256": "117b9dfb1927e568d4354816d38b3fefcd1ae1eb2a3a395d6df4ed906e8a3728",
+      "reason": "reproducible-build-output-or-cache",
+      "tracked": false
+    },
+    {
+      "path": "tools/poster/_packs/poster-my.zip",
+      "bytes": 6734970,
+      "sha256": "c9a9a4494bd9ea705a616e519f401eca24ad5dfb2d7be0fb32b060f29a4d5a2b",
+      "reason": "reproducible-build-output-or-cache",
+      "tracked": false
+    },
+    {
+      "path": "tools/poster/_packs/poster-ne.zip",
+      "bytes": 7084382,
+      "sha256": "9869571f9779e7c22cee273e578dbd739011cf614ed2fe980eb1c571f6940126",
+      "reason": "reproducible-build-output-or-cache",
+      "tracked": false
+    },
+    {
+      "path": "tools/poster/_packs/poster-th.zip",
+      "bytes": 8847830,
+      "sha256": "f0be77189f58898334a9ae9c03ab9adc7a89a15ec73af4c963e637f531f0d40d",
+      "reason": "reproducible-build-output-or-cache",
+      "tracked": false
+    },
+    {
+      "path": "tools/poster/_packs/poster-vi.zip",
+      "bytes": 6455654,
+      "sha256": "9e060df0dcd035271ccae58495c31967687c58439a632ac9d6092d38d4848a07",
+      "reason": "reproducible-build-output-or-cache",
+      "tracked": false
+    },
+    {
+      "path": "tools/poster/_packs/poster-zh.zip",
+      "bytes": 7058618,
+      "sha256": "581bf36c748c3425e2549db1ed9b12c9264be7ce8970180a16f2ce98daa08737",
+      "reason": "reproducible-build-output-or-cache",
+      "tracked": false
+    },
+    {
+      "path": "tools/poster/_packs/poster-zh2.zip",
+      "bytes": 6613404,
+      "sha256": "6efcdc428a5a5511c570fa5efc90221b33e5b4e1ab1d6b0ff2ccf242988f7cf3",
+      "reason": "reproducible-build-output-or-cache",
+      "tracked": false
+    },
+    {
+      "path": "data-build/shots/raw/01_home.png",
+      "bytes": 301431,
+      "sha256": "a9ed5a0f3aa9ba3e7635cf4254ab08e28ecd378acf51188037e76f6c4adfdbba",
+      "reason": "reproducible-build-output-or-cache",
+      "tracked": false
+    },
+    {
+      "path": "data-build/shots/raw/02_study.png",
+      "bytes": 186081,
+      "sha256": "6619de510c691d4b7dba49b8cde0865cfde2f781f0ec983ee9583f90a3253522",
+      "reason": "reproducible-build-output-or-cache",
+      "tracked": false
+    },
+    {
+      "path": "data-build/shots/raw/03_test.png",
+      "bytes": 213970,
+      "sha256": "ea357007799561e69815cb73b77f095bc3824f051e7e14b1dc382eebc42591cc",
+      "reason": "reproducible-build-output-or-cache",
+      "tracked": false
+    },
+    {
+      "path": "data-build/shots/raw/04_dict.png",
+      "bytes": 255173,
+      "sha256": "12ef48d25ecbf86a1cb820c4859ea3a4c6fcbc9334632ab786884daac81eb2e2",
+      "reason": "reproducible-build-output-or-cache",
+      "tracked": false
+    },
+    {
+      "path": "data-build/shots/raw/05_streak.png",
+      "bytes": 264418,
+      "sha256": "99840bfd71f7e4e629b6a2473c10d0dedf65507fa37967a32fe30bdbf177c118",
+      "reason": "reproducible-build-output-or-cache",
+      "tracked": false
+    },
+    {
+      "path": "data-build/shots/raw_en/01_home.png",
+      "bytes": 286074,
+      "sha256": "ef07084c051d23dd0cae6046cda133bec81933ea4f7cd1f341b7a2ac8661d9da",
+      "reason": "reproducible-build-output-or-cache",
+      "tracked": false
+    },
+    {
+      "path": "data-build/shots/raw_en/02_study.png",
+      "bytes": 196889,
+      "sha256": "d6c6ba4d435cf62cd37ee8f5cb83824fe193265d89a811c5e3583319b1b800b5",
+      "reason": "reproducible-build-output-or-cache",
+      "tracked": false
+    },
+    {
+      "path": "data-build/shots/raw_en/03_test.png",
+      "bytes": 199982,
+      "sha256": "539c4587cd8e2e1ab799d472f0cca59ef80741748e3cad208ed6ae43f5d78aa0",
+      "reason": "reproducible-build-output-or-cache",
+      "tracked": false
+    },
+    {
+      "path": "data-build/shots/raw_en/04_dict.png",
+      "bytes": 260823,
+      "sha256": "021b084e42ec2746ec53c93a83ba093dd5419db10c2d27ba209a89c785f391b0",
+      "reason": "reproducible-build-output-or-cache",
+      "tracked": false
+    },
+    {
+      "path": "data-build/shots/raw_en/05_streak.png",
+      "bytes": 286073,
+      "sha256": "363d50a27e327e512975958e89a4abbe247ba9176f48a73be325bc757f326735",
+      "reason": "reproducible-build-output-or-cache",
+      "tracked": false
+    },
+    {
+      "path": "data-build/shots/kanji_check/kanji_ten.png",
+      "bytes": 54572,
+      "sha256": "1d5f4f7c2c23c61f5ebe5c497138c9b1df698a195064a9adfa155ea40ab4365a",
+      "reason": "reproducible-build-output-or-cache",
+      "tracked": true
+    },
+    {
+      "path": "cloudflare/.wrangler/cache/wrangler-account.json",
+      "bytes": 119,
+      "sha256": "5db7f6b98a424724e583988b1d8dac196aa3186089cdfbfaff86a03f7f54af78",
+      "reason": "reproducible-build-output-or-cache",
+      "tracked": false
+    },
+    {
+      "path": "03_漢字ID統一と帳簿ズレ_現状と提案 (1).pdf",
+      "bytes": 256404,
+      "sha256": "9047688c2bc81878fa21c2a6e2a7ca35ad6ebaf284851aeb39b451d1188df066",
+      "reason": "byte-identical-extra-copy",
+      "tracked": false
+    },
+    {
+      "path": "04_漢字ID紐づけと漢字マスタリー_設計書 (1).html",
+      "bytes": 16215,
+      "sha256": "652748c14d7516685419aa1cb64b4b7855b4bc0192e67cefcc267176d6941b6d",
+      "reason": "byte-identical-extra-copy",
+      "tracked": false
+    },
+    {
+      "path": "04_漢字ID紐づけと漢字マスタリー_設計書 (1).pdf",
+      "bytes": 380661,
+      "sha256": "39f18677e94405ca7deb96894483a2873c27e6fcd7589d0de488ea13942d16f9",
+      "reason": "byte-identical-extra-copy",
+      "tracked": false
+    },
+    {
+      "path": "日本語学習アプリの多言語ストア画面-7 (1).jpg",
+      "bytes": 537690,
+      "sha256": "b9609af65216833faae241b14bdba1513a89b0dfbe048b9c6a8c613e17bba1bb",
+      "reason": "byte-identical-extra-copy",
+      "tracked": false
+    },
+    {
+      "path": "web/schools/index (1).html",
+      "bytes": 18438,
+      "sha256": "592eb7cc76e209e458622b6926a772a3849c84233ca2899adaeb44edea15a2fc",
+      "reason": "byte-identical-extra-copy",
+      "tracked": false
+    },
+    {
+      "path": "src/components/HeroGauge.tsx",
+      "bytes": 7183,
+      "sha256": "9aec5d61d65cf96f2b03956de0b8d6188cbe6400454340b41ec42ba13f2703fb",
+      "reason": "unreferenced-replaced-source-module",
+      "tracked": true
+    },
+    {
+      "path": "src/components/HighlightedText.tsx",
+      "bytes": 664,
+      "sha256": "d74924a0497cbb5f9407162f6943fea09b21059d1b3129f742c5d26bd32d55e6",
+      "reason": "unreferenced-replaced-source-module",
+      "tracked": true
+    },
+    {
+      "path": "src/home/HomeGuide.tsx",
+      "bytes": 4606,
+      "sha256": "23d3c377f2e7957574db712549826803ea9fab28565f97e0a7272d7a68ad755a",
+      "reason": "unreferenced-replaced-source-module",
+      "tracked": true
+    },
+    {
+      "path": "src/home/MiniTrend.tsx",
+      "bytes": 1365,
+      "sha256": "bb783e4ba357e707769471cb6f809dd27354468cc9c95d031d8b42031d94d5a6",
+      "reason": "unreferenced-replaced-source-module",
+      "tracked": true
+    },
+    {
+      "path": "src/plaza/plazaClient.ts",
+      "bytes": 3549,
+      "sha256": "e0b14bae3bab493cd04abf3563d191bc1bd63c3b560906ed714a8f4d22b38a6e",
+      "reason": "unreferenced-replaced-source-module",
+      "tracked": true
+    },
+    {
+      "path": "src/screens/InventoryScreen.tsx",
+      "bytes": 10449,
+      "sha256": "1f7528f9bb005fec04ebf645b70eb08ed62d458d1bf9e93bb0d43cffd3c20527",
+      "reason": "unreferenced-replaced-source-module",
+      "tracked": true
+    },
+    {
+      "path": "src/store/locale.ts",
+      "bytes": 1145,
+      "sha256": "1b44e932f88c50ea15684b091d56974e48757ff85c1e055d64c56bc25a96bb3d",
+      "reason": "unreferenced-replaced-source-module",
+      "tracked": true
+    },
+    {
+      "path": "src/data/old/verbs.json",
+      "bytes": 9947,
+      "sha256": "7827cfb618870c6e432bbe656dc6c609d4efa87d4f6e0e0866be814cb06bb82e",
+      "reason": "unreferenced-retired-data",
+      "tracked": true
+    },
+    {
+      "path": "src/data/old/vocabLlmExamples.json",
+      "bytes": 35216,
+      "sha256": "30186b3b924c795e7696e492967c415ce9fc1fd706a21c454ab283b513dd3cd6",
+      "reason": "unreferenced-retired-data",
+      "tracked": true
+    },
+    {
+      "path": "data-build/_add_dl_i18n.js",
+      "bytes": 4951,
+      "sha256": "bb56b13e18631b400b6a17f2af636ac3c5530551a7594e9cc20e92058d89dc0a",
+      "reason": "completed-one-off-migration-for-obsolete-app-path",
+      "tracked": true
+    },
+    {
+      "path": "data-build/_add_nav.js",
+      "bytes": 754,
+      "sha256": "c3346ce2ea0889c51c2dce4657b44e37e3ac3d92070da21a7c5f51c1b006f824",
+      "reason": "completed-one-off-migration-for-obsolete-app-path",
+      "tracked": true
+    },
+    {
+      "path": "data-build/_add_reading_on.js",
+      "bytes": 1187,
+      "sha256": "5ef4de6d8564d9e459722835987d860e01e32ed6961731e39e98cc724a9469dd",
+      "reason": "completed-one-off-migration-for-obsolete-app-path",
+      "tracked": true
+    },
+    {
+      "path": "data-build/_add_telemetry_i18n.js",
+      "bytes": 4020,
+      "sha256": "cbad5d830c0d076764bfb0dfab86506f65a72a3004333bddc2cc64e990ad2df3",
+      "reason": "completed-one-off-migration-for-obsolete-app-path",
+      "tracked": true
+    },
+    {
+      "path": "data-build/_add_telemetry_privacy.js",
+      "bytes": 7620,
+      "sha256": "4bf10d21e250b240d2ccbb73246e27a5d91261e68b7c9aa7aac80621354bb675",
+      "reason": "completed-one-off-migration-for-obsolete-app-path",
+      "tracked": true
+    },
+    {
+      "path": "data-build/_inject_home_i18n.js",
+      "bytes": 3383,
+      "sha256": "d14ce5017d60ff7a9f3d9f44508316a96dd4c181f9f410bc5218940ec0359e65",
+      "reason": "completed-one-off-migration-for-obsolete-app-path",
+      "tracked": true
+    },
+    {
+      "path": "data-build/_mock_timer_i18n.js",
+      "bytes": 1644,
+      "sha256": "b21a8ed3196a9dc8cafe3e88de7f360b7696e32218cb8549c244a6564f905d60",
+      "reason": "completed-one-off-migration-for-obsolete-app-path",
+      "tracked": true
+    },
+    {
+      "path": "data-build/_append_content.py",
+      "bytes": 18498,
+      "sha256": "c45aa13c51f18a1728bdfb7176408310ebad2d228e0192a3d01870a1422e6c52",
+      "reason": "completed-one-off-migration-for-obsolete-app-path",
+      "tracked": true
+    },
+    {
+      "path": "data-build/_normalize_answers.py",
+      "bytes": 882,
+      "sha256": "fdff7d67b1e69923e2a244d35cdb8e607ef484641d15e1484c0628316d559778",
+      "reason": "completed-one-off-migration-for-obsolete-app-path",
+      "tracked": true
+    },
+    {
+      "path": "tools/out/retranslate_out.json",
+      "bytes": 25444,
+      "sha256": "f3d0bcc31d2c1a48190bc1d34a296424113a10e7f9fb8c068180c7d16720751c",
+      "reason": "generated-intermediate-or-report",
+      "tracked": false
+    },
+    {
+      "path": "tools/out/retranslate_src.json",
+      "bytes": 27488,
+      "sha256": "2b20e1c902bed97d7729b4ac06408746c52fe3d062c693ae9b3019762153ff40",
+      "reason": "generated-intermediate-or-report",
+      "tracked": false
+    },
+    {
+      "path": "tools/out/trans_stale_review.txt",
+      "bytes": 1245,
+      "sha256": "e8bfde77b3e1052a4715a43942a4ec90f3bdf7ee666dd5a1a8fe45fee4d6b0ac",
+      "reason": "generated-intermediate-or-report",
+      "tracked": false
+    },
+    {
+      "path": "tools/out/trans_staleness.csv",
+      "bytes": 391,
+      "sha256": "53e6f6efaf0702f6d4d2cba18d64af7b90186e12904a2df92c73e1316a074d8e",
+      "reason": "generated-intermediate-or-report",
+      "tracked": false
+    },
+    {
+      "path": "data-build/_examples.utf",
+      "bytes": 32581720,
+      "sha256": "467c73330c17534aa383b76c189ab30fc9209dbbc62f0c505062bb298b33e1b4",
+      "reason": "redownloadable-public-corpus-cache",
+      "tracked": false
+    },
+    {
+      "path": "memory/文章の文法.txt",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "reason": "empty-remnant",
+      "tracked": true
+    },
+    {
+      "path": "問題/聴解/_gen_N4_K_021-040.log",
+      "bytes": 1497,
+      "sha256": "1edc1d99c3a45ac9e67850255e3f17ec233912cf49d3004a0b5a6194a936959e",
+      "reason": "old-generation-log",
+      "tracked": false
+    },
+    {
+      "path": "問題/聴解/_gen_N5_kadai_021-040.log",
+      "bytes": 1557,
+      "sha256": "3a9023837ea360571ac1bc128eee50617d81124f0b9be5aad6442b7d08b245c7",
+      "reason": "old-generation-log",
+      "tracked": false
+    },
+    {
+      "path": "問題/聴解/_gen_N5_PHS_021-040.log",
+      "bytes": 3849,
+      "sha256": "85c49b9f87dd6b9a2d70a00f415b0896587a762370dad424a658a3db93749349",
+      "reason": "old-generation-log",
+      "tracked": false
+    },
+    {
+      "path": "問題/聴解/_regen021.log",
+      "bytes": 249,
+      "sha256": "447aefa8570d538ca660c30be263c0889512f75ba312f9476045c0a2a48853d7",
+      "reason": "old-generation-log",
+      "tracked": false
+    },
+    {
+      "path": "問題/聴解/_regen021_newprompt.log",
+      "bytes": 245,
+      "sha256": "23d0c4a256adad40ea10b5fff8df28fb0a68db3bd69b976ef6c174ab736a2e62",
+      "reason": "old-generation-log",
+      "tracked": false
+    },
+    {
+      "path": "問題/聴解/_regen021_prompt.log",
+      "bytes": 99,
+      "sha256": "46f06578d305e72803db5c2a80344fd8c2fd281636171b42ddd87c4c8f4abcde",
+      "reason": "old-generation-log",
+      "tracked": false
+    },
+    {
+      "path": "問題/聴解/_regen021_staff.log",
+      "bytes": 245,
+      "sha256": "0ff895a91ceddf5fc1f7ce543e0071f62c4e113ff5ca60c4d0e18e3e18f6eb13",
+      "reason": "old-generation-log",
+      "tracked": false
+    },
+    {
+      "path": "問題/聴解/_regen_028_029.log",
+      "bytes": 314,
+      "sha256": "e286a67679c0895a55610f754a0bb5823485f5f293e85b7dfa48507ba3f68046",
+      "reason": "old-generation-log",
+      "tracked": false
+    },
+    {
+      "path": "問題/聴解/_regen_N5kadai_staff.log",
+      "bytes": 1209,
+      "sha256": "e6396bb4ec8ea15c59ac111d6c8f69c7a336ec5c8c3a2d0b29caaf42b509ade4",
+      "reason": "old-generation-log",
+      "tracked": false
+    },
+    {
+      "path": "_audit_work/admin-query.mjs",
+      "bytes": 778,
+      "sha256": "d929b78d063f8040f1a20e55a983b34e1b204bc542e02a6208564f2c5325e912",
+      "reason": "completed-audit-and-generation-intermediate",
+      "tracked": false
+    },
+    {
+      "path": "_audit_work/autumn-announcement-1.1.80.json",
+      "bytes": 2108,
+      "sha256": "e4f8754c1b589cb7418537d8ff379b418e72b24403d601e578f1fece4d0c7a75",
+      "reason": "completed-audit-and-generation-intermediate",
+      "tracked": false
+    },
+    {
+      "path": "_audit_work/autumn-announcement-1.1.80.sql",
+      "bytes": 3419,
+      "sha256": "9c65a8420034c11a1ac6448864e20ff07776c4d4c9f2eaabad09f9dbc0294f20",
+      "reason": "completed-audit-and-generation-intermediate",
+      "tracked": false
+    },
+    {
+      "path": "_audit_work/autumn-smiles.json",
+      "bytes": 8463,
+      "sha256": "8ba42188be1759280e36c560dfc4b3f27c340778fcf42aa3ade25cf1cc283579",
+      "reason": "completed-audit-and-generation-intermediate",
+      "tracked": false
+    },
+    {
+      "path": "_audit_work/cleanup-candidates.json",
+      "bytes": 29489,
+      "sha256": "960712c2249b27d43b33d4ad658753dd34fdd9e19409dafc4be4cdd29d88201e",
+      "reason": "completed-audit-and-generation-intermediate",
+      "tracked": false
+    },
+    {
+      "path": "_audit_work/cleanup-duplicates.json",
+      "bytes": 844,
+      "sha256": "be63b85862c9006bad8278db62d6a7cd14b59bb93098cb15ecee017c5d677012",
+      "reason": "completed-audit-and-generation-intermediate",
+      "tracked": false
+    },
+    {
+      "path": "_audit_work/cleanup-inventory.json",
+      "bytes": 3969366,
+      "sha256": "79b0bf2f073c1f922f3bd2c835f6f7d57656e29bd3e1ccaaeedc32bbe988aa09",
+      "reason": "completed-audit-and-generation-intermediate",
+      "tracked": false
+    },
+    {
+      "path": "_audit_work/cleanup-master-duplicates.json",
+      "bytes": 2,
+      "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+      "reason": "completed-audit-and-generation-intermediate",
+      "tracked": false
+    },
+    {
+      "path": "_audit_work/dashboard-completed-pages.log",
+      "bytes": 85315,
+      "sha256": "4feac464b64d732845d03e9834b700cef96e6c8f43175e9a728240121412d429",
+      "reason": "completed-audit-and-generation-intermediate",
+      "tracked": false
+    },
+    {
+      "path": "_audit_work/dashboard-formatter-pages.log",
+      "bytes": 65454,
+      "sha256": "d0f2a8754e8e784774d4d77da48e573c6f0db8372bb5fd1eca3701d804198dc0",
+      "reason": "completed-audit-and-generation-intermediate",
+      "tracked": false
+    },
+    {
+      "path": "_audit_work/dashboard-study-pages.log",
+      "bytes": 76790,
+      "sha256": "b67bb43c685fe674451189edf6901496386f7147d1acdea999c833a7d11b7694",
+      "reason": "completed-audit-and-generation-intermediate",
+      "tracked": false
+    },
+    {
+      "path": "_audit_work/growth-event-shape.sql",
+      "bytes": 781,
+      "sha256": "9b4aa489474a59a33ffec2836d7947fac1c32644efae1b3da6a2a4c839e19d06",
+      "reason": "completed-audit-and-generation-intermediate",
+      "tracked": false
+    },
+    {
+      "path": "_audit_work/growth-funnel.json",
+      "bytes": 12120,
+      "sha256": "bbe4304cb741305d2eba7fb91795adbef194c649e0c4cd68a31c4c1a26dd42e7",
+      "reason": "completed-audit-and-generation-intermediate",
+      "tracked": false
+    },
+    {
+      "path": "_audit_work/growth-funnel.sql",
+      "bytes": 6157,
+      "sha256": "8454550c039f334583da30a8814fd92cc1721da212aad6e180be295c99486e18",
+      "reason": "completed-audit-and-generation-intermediate",
+      "tracked": false
+    },
+    {
+      "path": "_audit_work/growth-identity.json",
+      "bytes": 183,
+      "sha256": "0cd7cc1e1a4c0585775c1cd000709bf8768d8d2c49134276e638d4dd0d747d31",
+      "reason": "completed-audit-and-generation-intermediate",
+      "tracked": false
+    },
+    {
+      "path": "_audit_work/growth-identity.sql",
+      "bytes": 1695,
+      "sha256": "c46504b643dc18324f60b642d79cb482d950fff0099459d90d99351fbd74d89a",
+      "reason": "completed-audit-and-generation-intermediate",
+      "tracked": false
+    },
+    {
+      "path": "_audit_work/growth-overview.json",
+      "bytes": 9290,
+      "sha256": "a0a30ab764757e9dbbbb85ba759d1a83606d9b0e8e33d2bfa8175772a4a9779b",
+      "reason": "completed-audit-and-generation-intermediate",
+      "tracked": false
+    },
+    {
+      "path": "_audit_work/growth-overview.sql",
+      "bytes": 1389,
+      "sha256": "8d930d35cfc659dbed284c7e6e99c50f3b776620235a4c3d5469e93dbc51e223",
+      "reason": "completed-audit-and-generation-intermediate",
+      "tracked": false
+    },
+    {
+      "path": "_audit_work/growth-query.mjs",
+      "bytes": 1280,
+      "sha256": "5fef9d7eddeb069f6d2b761ed7add79e1f6a3e6dab0694b2e45c6ccadd9abc1a",
+      "reason": "completed-audit-and-generation-intermediate",
+      "tracked": false
+    },
+    {
+      "path": "_audit_work/growth-schema.sql",
+      "bytes": 287,
+      "sha256": "39bbd0ede5ceb4e0a5e23254f484114873fd0657b3a7445e0aa76c57067d25d5",
+      "reason": "completed-audit-and-generation-intermediate",
+      "tracked": false
+    },
+    {
+      "path": "_audit_work/growth-verify.json",
+      "bytes": 9632,
+      "sha256": "27091b044d2976fc23a0699a7fb75c4c6e4a1f8581e99de8a221c270d106b2ea",
+      "reason": "completed-audit-and-generation-intermediate",
+      "tracked": false
+    },
+    {
+      "path": "_audit_work/growth-verify.sql",
+      "bytes": 4591,
+      "sha256": "2458116501ac6e245cf0b678ac8c781dc547eaa4cef4b104cff866d99295cced",
+      "reason": "completed-audit-and-generation-intermediate",
+      "tracked": false
+    },
+    {
+      "path": "_audit_work/normalize-sakura-corrections.ps1",
+      "bytes": 3579,
+      "sha256": "f1b55af6acb8ef99a5b7ff5853e96e249d4bb13a988e991fee2ace64e0051f9e",
+      "reason": "completed-audit-and-generation-intermediate",
+      "tracked": false
+    },
+    {
+      "path": "_audit_work/normalize-sakura-costumes.ps1",
+      "bytes": 3524,
+      "sha256": "7f2e0c6a78849d411d91f2346df684ca46f81063234ba67400b1ed052bd978b6",
+      "reason": "completed-audit-and-generation-intermediate",
+      "tracked": false
+    },
+    {
+      "path": "_audit_work/normalize-sakura-variants.ps1",
+      "bytes": 3530,
+      "sha256": "89e8ea3280367de18b4288038393e85ab4bc12326d283f93a21a28e6fba59949",
+      "reason": "completed-audit-and-generation-intermediate",
+      "tracked": false
+    },
+    {
+      "path": "_audit_work/normalize-terno-size.ps1",
+      "bytes": 3562,
+      "sha256": "239286ce5322fd46a6f942c83896f8b070a90376b6c4b5355092e291c5e963fb",
+      "reason": "completed-audit-and-generation-intermediate",
+      "tracked": false
+    },
+    {
+      "path": "_audit_work/opening-adult-layout-preview.png",
+      "bytes": 3632861,
+      "sha256": "874955d2ab6c49b27698adb873c6ccb53e9cb6397fa814d8ba26de5b0ac85c80",
+      "reason": "completed-audit-and-generation-intermediate",
+      "tracked": false
+    },
+    {
+      "path": "_audit_work/opening-before-adult-sakura.jpg",
+      "bytes": 523849,
+      "sha256": "8cf77cbe0f0ca79ce3f37be1fc32ed7029ead39395cb504fa2ae6281a7032b3f",
+      "reason": "completed-audit-and-generation-intermediate",
+      "tracked": false
+    },
+    {
+      "path": "_audit_work/profile-backfill-before-1793118981508.json",
+      "bytes": 5516,
+      "sha256": "6eff3e8eadf764d4114b424e0db89bd01d57ea055d4cac65b3e555122bb3ec26",
+      "reason": "completed-audit-and-generation-intermediate",
+      "tracked": false
+    },
+    {
+      "path": "_audit_work/publish-autumn-announcement.mjs",
+      "bytes": 4419,
+      "sha256": "90c9d843f2155b9febb52cab6fa90d1f7360b64d491f3cc8e8a59a53f318f5c1",
+      "reason": "completed-audit-and-generation-intermediate",
+      "tracked": false
+    },
+    {
+      "path": "_audit_work/sakura-batch1.json",
+      "bytes": 6374,
+      "sha256": "8feede76e10f75463b4d5ea3e060e3b0c53aca58a8dbd6ec22d24203172439ff",
+      "reason": "completed-audit-and-generation-intermediate",
+      "tracked": false
+    },
+    {
+      "path": "_audit_work/sakura-batch1.json.normalized.json",
+      "bytes": 1856,
+      "sha256": "606b814b14125f3bad211bfd76c621781c8dfae05de789c9aef0a1816187f35d",
+      "reason": "completed-audit-and-generation-intermediate",
+      "tracked": false
+    },
+    {
+      "path": "_audit_work/sakura-batch2.json",
+      "bytes": 6987,
+      "sha256": "f498eb3230e9262c2a983fe242ab850fd08be5a60c454683d6b02a0076763903",
+      "reason": "completed-audit-and-generation-intermediate",
+      "tracked": false
+    },
+    {
+      "path": "_audit_work/sakura-batch2.json.normalized.json",
+      "bytes": 1863,
+      "sha256": "1ed1d6cf01d8ac754378eac056f8ce8595b72bdff8a172b6e67d2c3995b25e9c",
+      "reason": "completed-audit-and-generation-intermediate",
+      "tracked": false
+    },
+    {
+      "path": "_audit_work/sakura-batch3.json",
+      "bytes": 7571,
+      "sha256": "b32ef69b214c76479e4d586fae09e37ce6b3845f34241756c1b5d69785f980cd",
+      "reason": "completed-audit-and-generation-intermediate",
+      "tracked": false
+    },
+    {
+      "path": "_audit_work/sakura-batch3.json.normalized.json",
+      "bytes": 1959,
+      "sha256": "1955e9cae5a65a001a8bef7e286b4effbe7fcc9e9309e926c15df7caa3d1346f",
+      "reason": "completed-audit-and-generation-intermediate",
+      "tracked": false
+    },
+    {
+      "path": "_audit_work/sakura-cleanup-manifest.json",
+      "bytes": 15542,
+      "sha256": "74df8790a5bf811f64c7e9d717362ade33c75416c166efd0a49dffb7160c291a",
+      "reason": "completed-audit-and-generation-intermediate",
+      "tracked": false
+    },
+    {
+      "path": "_audit_work/sakura-contact-sheet.ps1",
+      "bytes": 2162,
+      "sha256": "8efc7e6ad02ee707a9ef7b68a1bbd2dad19c51c0b00949e05d213db5e7354e76",
+      "reason": "completed-audit-and-generation-intermediate",
+      "tracked": false
+    },
+    {
+      "path": "_audit_work/sakura-costume-batch1.json",
+      "bytes": 8298,
+      "sha256": "6094c864c893d7604c5aa03cc1fd3ad7b3d7089e96f62c70a05f0f6b584d3b2a",
+      "reason": "completed-audit-and-generation-intermediate",
+      "tracked": false
+    },
+    {
+      "path": "_audit_work/sakura-costume-batch1.json.normalized.json",
+      "bytes": 1885,
+      "sha256": "18956f5ba4a4fc21e206c654436575b1a0b86d3b85b6879b1b9dabd80edbcfaf",
+      "reason": "completed-audit-and-generation-intermediate",
+      "tracked": false
+    },
+    {
+      "path": "_audit_work/sakura-costume-batch2.json",
+      "bytes": 6792,
+      "sha256": "1f26670c8170a652b208de7ff7643e3a7a371f2456504c7d89153b47c69ab01d",
+      "reason": "completed-audit-and-generation-intermediate",
+      "tracked": false
+    },
+    {
+      "path": "_audit_work/sakura-costume-batch2.json.normalized.json",
+      "bytes": 1779,
+      "sha256": "d5ce518ecf29bfe37df010c822e5c61cb8388519fbce6f9fb5048a7b8a6404f6",
+      "reason": "completed-audit-and-generation-intermediate",
+      "tracked": false
+    },
+    {
+      "path": "_audit_work/sakura-costume-batch3.json",
+      "bytes": 12109,
+      "sha256": "8423d53b3e4985166088faf94e5d9e12145ae360d0a5ae7867bb270b06880822",
+      "reason": "completed-audit-and-generation-intermediate",
+      "tracked": false
+    },
+    {
+      "path": "_audit_work/sakura-costume-batch3.json.normalized.json",
+      "bytes": 1121,
+      "sha256": "f3819ab041616b3d14eb7d690b8a11df0ecebc2ffa29144ebfa50994169c8704",
+      "reason": "completed-audit-and-generation-intermediate",
+      "tracked": false
+    },
+    {
+      "path": "_audit_work/sakura-costume-contact-sheet.ps1",
+      "bytes": 2593,
+      "sha256": "c985356f2d7011f09e3949632b8beb51edbf473a01a24229a423c1b3fe04fcb4",
+      "reason": "completed-audit-and-generation-intermediate",
+      "tracked": false
+    },
+    {
+      "path": "_audit_work/sakura-costume-corrections.json",
+      "bytes": 12109,
+      "sha256": "8423d53b3e4985166088faf94e5d9e12145ae360d0a5ae7867bb270b06880822",
+      "reason": "completed-audit-and-generation-intermediate",
+      "tracked": false
+    },
+    {
+      "path": "_audit_work/sakura-costume-corrections.json.normalized.json",
+      "bytes": 1121,
+      "sha256": "f3819ab041616b3d14eb7d690b8a11df0ecebc2ffa29144ebfa50994169c8704",
+      "reason": "completed-audit-and-generation-intermediate",
+      "tracked": false
+    },
+    {
+      "path": "_audit_work/sakura-costumes-final.json",
+      "bytes": 4726,
+      "sha256": "f943b8fc8fc44353e121bb134476d0ba518d03c7de96010190d4801403e68196",
+      "reason": "completed-audit-and-generation-intermediate",
+      "tracked": false
+    },
+    {
+      "path": "_audit_work/sakura-generation-progress.json",
+      "bytes": 20627,
+      "sha256": "1ac64d3c2b523007d87ab303ccb6b00b259cc90aa68e2501f439d21e96af2ec0",
+      "reason": "completed-audit-and-generation-intermediate",
+      "tracked": false
+    },
+    {
+      "path": "_audit_work/sakura-variants-final.json",
+      "bytes": 5512,
+      "sha256": "8cf30d0bcae1cde78eaf0624158d7fbbe36b4bf73125bbbb7a87f42f6f7c2272",
+      "reason": "completed-audit-and-generation-intermediate",
+      "tracked": false
+    },
+    {
+      "path": "_audit_work/sakura-walk-progress.json",
+      "bytes": 2735,
+      "sha256": "24b26ef075cb48ed5ef7ec4961cde0d37aae75e17d51ba417988da74764ec24e",
+      "reason": "completed-audit-and-generation-intermediate",
+      "tracked": false
+    },
+    {
+      "path": "_audit_work/sakura-walking-final.json",
+      "bytes": 7496,
+      "sha256": "0c4dfd8357b2641aefa85d735b4f7c16e8e476c016216e7e4a72da8ab155f0b1",
+      "reason": "completed-audit-and-generation-intermediate",
+      "tracked": false
+    },
+    {
+      "path": "_audit_work/save-autumn-smiles.ps1",
+      "bytes": 1582,
+      "sha256": "94b6d508c7f795f733ba03abbd8765a01f2b2a9606b2ab761ec5f8b6a4d0b5c6",
+      "reason": "completed-audit-and-generation-intermediate",
+      "tracked": false
+    },
+    {
+      "path": "_audit_work/study-preflight.sql",
+      "bytes": 115,
+      "sha256": "5553e368b2da579e2876c6d5dfa6f00b676a14cf6222c3e597b184a7c7674e48",
+      "reason": "completed-audit-and-generation-intermediate",
+      "tracked": false
+    },
+    {
+      "path": "_audit_work/study-scored.sql",
+      "bytes": 146,
+      "sha256": "060e9a068953b087967826673d0f56366a77ff88f96b028eee9aa2cc5be69ffb",
+      "reason": "completed-audit-and-generation-intermediate",
+      "tracked": false
+    },
+    {
+      "path": "_audit_work/study-sessions-completed-test.sql",
+      "bytes": 3249,
+      "sha256": "649a84ae07274eaa944ee12f5810249decb9c5fcf880000fdee94c0837477dd0",
+      "reason": "completed-audit-and-generation-intermediate",
+      "tracked": false
+    },
+    {
+      "path": "_audit_work/study-sessions-db-test.sql",
+      "bytes": 4023,
+      "sha256": "ad19271b8da553a94ead8ca3000000ee2cec77fb53d0a46b5f77041c5fc97141",
+      "reason": "completed-audit-and-generation-intermediate",
+      "tracked": false
+    },
+    {
+      "path": "_audit_work/study-verification.sql",
+      "bytes": 166,
+      "sha256": "53f6fef81e714a2cf5cbf3f7291fd5d2beef50b3442e49da752beaf4d1c46ea8",
+      "reason": "completed-audit-and-generation-intermediate",
+      "tracked": false
+    },
+    {
+      "path": "_audit_work/terno-live-verified.png",
+      "bytes": 307664,
+      "sha256": "fa77c3fb6f6fe32af18f1cfa7846598bfae5db6469439e59f5ab6b8b214851f2",
+      "reason": "completed-audit-and-generation-intermediate",
+      "tracked": false
+    },
+    {
+      "path": "_audit_work/terno-size-fix.json",
+      "bytes": 2001,
+      "sha256": "415e5df3c9f9b5eb2e1d623094a7054dadeef755d496af28c7703f5a6da7b422",
+      "reason": "completed-audit-and-generation-intermediate",
+      "tracked": false
+    },
+    {
+      "path": "_audit_work/terno-size-fix.json.normalized.json",
+      "bytes": 575,
+      "sha256": "8729b71f2990671a2fa2485eaa319ca063b1aef2ef3bafdb04552c768e14d2e3",
+      "reason": "completed-audit-and-generation-intermediate",
+      "tracked": false
+    },
+    {
+      "path": "_audit_work/ios-size-3021/JLPT.ipa",
+      "bytes": 172160751,
+      "sha256": "a78384012a4acbb73a546516f371c3c8f4e244f21b7ae98a1c76a4a069b6a1be",
+      "reason": "completed-audit-and-generation-intermediate",
+      "tracked": false
+    },
+    {
+      "path": "_audit_work/ota-terno/shop/costume/philippines.png",
+      "bytes": 307664,
+      "sha256": "fa77c3fb6f6fe32af18f1cfa7846598bfae5db6469439e59f5ab6b8b214851f2",
+      "reason": "completed-audit-and-generation-intermediate",
+      "tracked": false
+    }
+  ],
+  "empty_directory_candidates": [
+    "問題/聴解/パラスタ/_VOICEVOX _backup/_numbers/benikohana",
+    "問題/聴解/パラスタ/_VOICEVOX _backup/_numbers/genno",
+    "問題/聴解/パラスタ/_VOICEVOX _backup/_numbers/itako",
+    "問題/聴解/パラスタ/_VOICEVOX _backup/_numbers/kenzaki",
+    "問題/聴解/パラスタ/_VOICEVOX _backup/_numbers/nia",
+    "問題/聴解/パラスタ/_VOICEVOX _backup/_numbers/ritsu",
+    "問題/聴解/パラスタ/_VOICEVOX _backup/_numbers/ryusei",
+    "問題/聴解/パラスタ/_VOICEVOX _backup/_numbers/torataro",
+    "問題/聴解/パラスタ/旧音声バックアップ_2026-07-25/N3/1_課題理解",
+    "問題/聴解/パラスタ/旧音声バックアップ_2026-07-25/N3/2_ポイント理解",
+    "問題/聴解/パラスタ/旧音声バックアップ_2026-07-25/N3/3_概要理解",
+    "問題/聴解/パラスタ/旧音声バックアップ_2026-07-25/N3/4_発話",
+    "問題/聴解/パラスタ/旧音声バックアップ_2026-07-25/N3/5_即時応答",
+    "問題/聴解/パラスタ/旧音声バックアップ_2026-07-25/N4/1_課題理解",
+    "問題/聴解/パラスタ/旧音声バックアップ_2026-07-25/N4/2_ポイント理解",
+    "問題/聴解/パラスタ/旧音声バックアップ_2026-07-25/N4/3_発話",
+    "問題/聴解/パラスタ/旧音声バックアップ_2026-07-25/N4/4_即時応答",
+    "問題/聴解/パラスタ/旧音声バックアップ_2026-07-25/N5/1_課題理解",
+    "問題/聴解/パラスタ/旧音声バックアップ_2026-07-25/N5/2_ポイント理解",
+    "問題/聴解/パラスタ/旧音声バックアップ_2026-07-25/N5/3_発話",
+    "問題/聴解/パラスタ/旧音声バックアップ_2026-07-25/N5/4_即時応答",
+    "問題/聴解/パラスタ/_VOICEVOX _backup/_numbers",
+    "問題/聴解/パラスタ/_VOICEVOX _backup/テスト",
+    "問題/聴解/パラスタ/_VOICEVOX _backup/声比較",
+    "問題/聴解/パラスタ/_chirp_backup/発話",
+    "問題/聴解/パラスタ/旧音声バックアップ_2026-07-25/N3",
+    "問題/聴解/パラスタ/旧音声バックアップ_2026-07-25/N4",
+    "問題/聴解/パラスタ/旧音声バックアップ_2026-07-25/N5",
+    "画像/申請スクショ/zh/old/old",
+    "_audit_work/ota-terno/shop/costume",
+    "問題/聴解/パラスタ/_VOICEVOX _backup",
+    "問題/聴解/パラスタ/_chirp_backup",
+    "問題/聴解/パラスタ/google_openAI 比較",
+    "問題/聴解/パラスタ/voice",
+    "問題/聴解/パラスタ/旧音声バックアップ_2026-07-25",
+    "画像/アプリ画像/old/分割",
+    "画像/アプリ画像/old/書庫",
+    "画像/キャラクター/仲間案/old",
+    "画像/バッジ・勲章/old/illustrations",
+    "画像/申請スクショ/bn/old",
+    "画像/申請スクショ/en/old",
+    "画像/申請スクショ/hi/old",
+    "画像/申請スクショ/id/old",
+    "画像/申請スクショ/ja/old",
+    "画像/申請スクショ/ko/old",
+    "画像/申請スクショ/my/old",
+    "画像/申請スクショ/ne/old",
+    "画像/申請スクショ/th/old",
+    "画像/申請スクショ/vi/old",
+    "画像/申請スクショ/zh/old",
+    "画像/申請スクショ/zh2/old",
+    "_audit_work/ota-terno/shop",
+    "cloudflare/.wrangler/cache",
+    "cloudflare/.wrangler/tmp",
+    "data-build/shots/kanji_check",
+    "data-build/shots/raw",
+    "data-build/shots/raw_en",
+    "src/data/old",
+    "tools/poster/_packs",
+    "画像/アプリ画像/old",
+    "画像/キャラクター/old",
+    "画像/バッジ・勲章/old",
+    "画像/会話/old",
+    "画像/申請スクショ/_tmp_store",
+    ".superpowers/sdd",
+    "_audit_work/ios-size-3021",
+    "_audit_work/ota-terno",
+    "_audit_work/sakura-costume-corrections",
+    "_audit_work/sakura-costumes-before",
+    "_audit_work/sakura-girl-variants-before",
+    "_audit_work/terno-size-before",
+    "_audit_work/terno-size-fix",
+    "cloudflare/.wrangler",
+    "data-build/_tts_tmp",
+    "data-build/_vso_tmp",
+    "_audit_work"
+  ],
+  "deleted_files": 733,
+  "deleted_bytes": 773430184,
+  "removed_directories": [
+    "問題/聴解/パラスタ/_VOICEVOX _backup/_numbers/benikohana",
+    "問題/聴解/パラスタ/_VOICEVOX _backup/_numbers/genno",
+    "問題/聴解/パラスタ/_VOICEVOX _backup/_numbers/itako",
+    "問題/聴解/パラスタ/_VOICEVOX _backup/_numbers/kenzaki",
+    "問題/聴解/パラスタ/_VOICEVOX _backup/_numbers/nia",
+    "問題/聴解/パラスタ/_VOICEVOX _backup/_numbers/ritsu",
+    "問題/聴解/パラスタ/_VOICEVOX _backup/_numbers/ryusei",
+    "問題/聴解/パラスタ/_VOICEVOX _backup/_numbers/torataro",
+    "問題/聴解/パラスタ/旧音声バックアップ_2026-07-25/N3/1_課題理解",
+    "問題/聴解/パラスタ/旧音声バックアップ_2026-07-25/N3/2_ポイント理解",
+    "問題/聴解/パラスタ/旧音声バックアップ_2026-07-25/N3/3_概要理解",
+    "問題/聴解/パラスタ/旧音声バックアップ_2026-07-25/N3/4_発話",
+    "問題/聴解/パラスタ/旧音声バックアップ_2026-07-25/N3/5_即時応答",
+    "問題/聴解/パラスタ/旧音声バックアップ_2026-07-25/N4/1_課題理解",
+    "問題/聴解/パラスタ/旧音声バックアップ_2026-07-25/N4/2_ポイント理解",
+    "問題/聴解/パラスタ/旧音声バックアップ_2026-07-25/N4/3_発話",
+    "問題/聴解/パラスタ/旧音声バックアップ_2026-07-25/N4/4_即時応答",
+    "問題/聴解/パラスタ/旧音声バックアップ_2026-07-25/N5/1_課題理解",
+    "問題/聴解/パラスタ/旧音声バックアップ_2026-07-25/N5/2_ポイント理解",
+    "問題/聴解/パラスタ/旧音声バックアップ_2026-07-25/N5/3_発話",
+    "問題/聴解/パラスタ/旧音声バックアップ_2026-07-25/N5/4_即時応答",
+    "問題/聴解/パラスタ/_VOICEVOX _backup/_numbers",
+    "問題/聴解/パラスタ/_VOICEVOX _backup/テスト",
+    "問題/聴解/パラスタ/_VOICEVOX _backup/声比較",
+    "問題/聴解/パラスタ/_chirp_backup/発話",
+    "問題/聴解/パラスタ/旧音声バックアップ_2026-07-25/N3",
+    "問題/聴解/パラスタ/旧音声バックアップ_2026-07-25/N4",
+    "問題/聴解/パラスタ/旧音声バックアップ_2026-07-25/N5",
+    "画像/申請スクショ/zh/old/old",
+    "_audit_work/ota-terno/shop/costume",
+    "問題/聴解/パラスタ/_VOICEVOX _backup",
+    "問題/聴解/パラスタ/_chirp_backup",
+    "問題/聴解/パラスタ/google_openAI 比較",
+    "問題/聴解/パラスタ/voice",
+    "問題/聴解/パラスタ/旧音声バックアップ_2026-07-25",
+    "画像/アプリ画像/old/分割",
+    "画像/アプリ画像/old/書庫",
+    "画像/キャラクター/仲間案/old",
+    "画像/バッジ・勲章/old/illustrations",
+    "画像/申請スクショ/bn/old",
+    "画像/申請スクショ/en/old",
+    "画像/申請スクショ/hi/old",
+    "画像/申請スクショ/id/old",
+    "画像/申請スクショ/ja/old",
+    "画像/申請スクショ/ko/old",
+    "画像/申請スクショ/my/old",
+    "画像/申請スクショ/ne/old",
+    "画像/申請スクショ/th/old",
+    "画像/申請スクショ/vi/old",
+    "画像/申請スクショ/zh/old",
+    "画像/申請スクショ/zh2/old",
+    "_audit_work/ota-terno/shop",
+    "cloudflare/.wrangler/cache",
+    "cloudflare/.wrangler/tmp",
+    "data-build/shots/kanji_check",
+    "data-build/shots/raw",
+    "data-build/shots/raw_en",
+    "src/data/old",
+    "tools/poster/_packs",
+    "画像/アプリ画像/old",
+    "画像/キャラクター/old",
+    "画像/バッジ・勲章/old",
+    "画像/会話/old",
+    "画像/申請スクショ/_tmp_store",
+    ".superpowers/sdd",
+    "_audit_work/ios-size-3021",
+    "_audit_work/ota-terno",
+    "_audit_work/sakura-costume-corrections",
+    "_audit_work/sakura-costumes-before",
+    "_audit_work/sakura-girl-variants-before",
+    "_audit_work/terno-size-before",
+    "_audit_work/terno-size-fix",
+    "cloudflare/.wrangler",
+    "data-build/_tts_tmp",
+    "data-build/_vso_tmp",
+    "_audit_work"
+  ],
+  "verification": {
+    "protected_uncommitted_files_unchanged": 29,
+    "deletion_targets_remaining": 0,
+    "typescript": "passed (npm run tsc)",
+    "tests": {
+      "command": "npm test",
+      "passed": 566,
+      "failed": 3,
+      "failures": [
+        "src/review/facetReducer.test.ts",
+        "src/store/mockAnswer.test.ts",
+        "src/store/updatedAt.test.ts"
+      ],
+      "cause": "esbuild cannot parse the React Native Flow import typeof syntax in node_modules/react-native/index.js:27:7",
+      "baseline": "All 20 deleted tracked files were temporarily restored byte-for-byte from HEAD. The same three tests failed with the same error; restored files were then removed again."
+    },
+    "documentation": "Removed the obsolete HighlightedText reuse suggestion from dict/integration/INTEGRATE.md."
+  },
+  "preserved_categories": [
+    "Current production assets/content and OTA resources",
+    "MP3 and M4A variants needed by existing apps",
+    "Original listening audio masters and current source audio",
+    "Official question reference PDFs and audio",
+    "All pre-existing uncommitted edits and new tests",
+    "Latest aggregate retention investigation results"
+  ]
+}

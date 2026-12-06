@@ -1068,8 +1068,8 @@
     "en": "My younger brother is six years old now, so he will be eight the year after next."
   },
   "n5-v-288": {
-    "ja": "テーブルの 上に りんごが 三つ あります。二つ 食べたので、あと 一つです。",
-    "en": "There are three apples on the table; I ate two, so there's one left."
+    "ja": "りんごは一個百円で、三個で三百円です。",
+    "en": "The apples are 100 yen each, so three cost 300 yen."
   },
   "n5-v-289": {
     "ja": "ゆうはんの あと、川の ちかくを 散歩しました。",
@@ -1208,8 +1208,8 @@
     "en": "That person is wearing a white shirt."
   },
   "n5-v-326": {
-    "ja": "あの 人は りょうりの 名人です。",
-    "en": "That person is a master cook."
+    "ja": "教室に三人います。",
+    "en": "There are three people in the classroom."
   },
   "n5-v-327": {
     "ja": "父は でんしゃの 中で 新聞を 読みます。",
@@ -2216,8 +2216,8 @@
     "en": "The ink from my ballpoint pen leaked in my bag."
   },
   "n5-v-603": {
-    "ja": "へやの 中は あついので、外で あそびましょう。",
-    "en": "It's hot inside the room, so let's play outside."
+    "ja": "この外に、質問はありますか。",
+    "en": "Do you have any other questions?"
   },
   "n5-v-604": {
     "ja": "コートの ポケットから かぎを 出しました。",
@@ -4808,7 +4808,7 @@
     "en": "Even if it's tough, I'll continue practicing until the end."
   },
   "n4-v-554": {
-    "ja": "気をつけないと、大事な物を落すよ。",
+    "ja": "気をつけないと、大事な物を落とすよ。",
     "en": "If you're not careful, you'll drop something important."
   },
   "n4-v-555": {
@@ -5020,7 +5020,7 @@
     "en": "I heard an announcement at the station that the train would arrive soon."
   },
   "n4-v-611": {
-    "ja": "テーブルの真中に、大きなケーキを置いた。",
+    "ja": "テーブルの真ん中に、大きなケーキを置いた。",
     "en": "We placed a big cake in the middle of the table."
   },
   "n4-v-612": {
@@ -5572,8 +5572,8 @@
     "en": "The sun didn't reach into the forest, so the ground was always damp."
   },
   "n3-v-84": {
-    "ja": "坂の下のほうに、小さな駅と商店街が見える。",
-    "en": "At the bottom of the hill, you can see a small station and a shopping street."
+    "ja": "夏には川の下の村に遊びに行く。",
+    "en": "In summer I visit a village downstream."
   },
   "n3-v-85": {
     "ja": "冷えこんだ夜のあと、車の窓に白い霜がついていた。",
@@ -6100,8 +6100,8 @@
     "en": "To maintain good health, getting enough sleep every day is the most important thing."
   },
   "n3-v-216": {
-    "ja": "このセールの商品は、数に限りがあります。",
-    "en": "The items in this sale are limited in quantity."
+    "ja": "紙に参加者数を記入した。",
+    "en": "I wrote the number of participants on the sheet."
   },
   "n3-v-217": {
     "ja": "合計の数字が合わないので、もう一度計算する。",
@@ -7088,8 +7088,8 @@
     "en": "I gained a lot of knowledge and experience from the people I met during my travels."
   },
   "n3-v-478": {
-    "ja": "急な予定の変更もあり得るので、連絡はこまめに確認してほしい。",
-    "en": "Please check for updates frequently, as sudden changes to the schedule are possible."
+    "ja": "大きな事故はいつでも起こり得る。",
+    "en": "A serious accident can happen at any time."
   },
   "n3-v-479": {
     "ja": "みんなで手をつないで、広場に大きな円を作った。",
@@ -8452,8 +8452,8 @@
     "en": "We conducted an evacuation drill throughout the entire building in preparation for a fire."
   },
   "n3-v-822": {
-    "ja": "この辞書の下の巻には、後半の言葉がのっている。",
-    "en": "The latter half of the words are listed in the lower volume of this dictionary."
+    "ja": "この辞書の下巻には、後半の言葉がのっている。",
+    "en": "The second half of the entries appears in the final volume of this dictionary."
   },
   "n3-v-823": {
     "ja": "この旅行の費用は、交通費と宿代を合わせて計三万円だ。",
@@ -8932,8 +8932,8 @@
     "en": "There was a hole in the bag, and the rice inside spilled onto the road."
   },
   "n3-v-942": {
-    "ja": "長く使っていない棚の上に、塵が厚く積もっていた。",
-    "en": "A thick layer of dust had accumulated on the shelf that hadn't been used for a long time."
+    "ja": "帰り道で、道に落ちていた塵を拾った。",
+    "en": "On the way home I picked up litter from the road."
   },
   "n3-v-943": {
     "ja": "今年は小麦の値段が上がり、パンも高くなった。",
@@ -9368,8 +9368,8 @@
     "en": "He is serious, but he also has a side where he's not good at speaking in front of people."
   },
   "n3-v-1056": {
-    "ja": "このまくらの中には、やわらかい綿がたっぷりつめてある。",
-    "en": "This pillow is generously filled with soft cotton."
+    "ja": "このシャツは綿でできている。",
+    "en": "This shirt is made of cotton."
   },
   "n3-v-1057": {
     "ja": "三回目の試験で、やっと自動車の免許を取ることができた。",
@@ -9416,8 +9416,8 @@
     "en": "The text in this book is small and difficult to read."
   },
   "n3-v-1068": {
-    "ja": "先生にしかられた学生は、口を一文字に結んで、下を向いた。",
-    "en": "The student who was scolded by the teacher pressed his lips into a straight line and looked down."
+    "ja": "石に古い文字が刻まれている。",
+    "en": "Old characters are carved into the stone."
   },
   "n3-v-1069": {
     "ja": "彼から返事が来ない。もしかすると、メールが届いていないのかもしれない。",
@@ -9624,8 +9624,8 @@
     "en": "This time, I will specially allow you to be late."
   },
   "n3-v-1121": {
-    "ja": "夜も更けてきたので、そろそろ帰ることにした。",
-    "en": "As the night grew late, we decided it was about time to go home."
+    "ja": "夜が明ける前に家を出た。",
+    "en": "I left home before dawn."
   },
   "n3-v-1122": {
     "ja": "漁師たちは、夜明け前の暗いうちに船を出す。",
@@ -10124,8 +10124,8 @@
     "en": "When winter comes, hunters go into the mountains to hunt deer."
   },
   "n3-v-1247": {
-    "ja": "実験では、細いガラスの管に薬品を少しずつ流し込んだ。",
-    "en": "In the experiment, the chemical was slowly poured into a thin glass tube."
+    "ja": "古い水道管を取り替えた。",
+    "en": "We replaced the old water pipe."
   },
   "n3-v-1249": {
     "ja": "早いうちに見つかれば、癌も治せる場合が多いと医者が話していた。",
@@ -12264,8 +12264,8 @@
     "en": "This new product is scheduled to be sold in stores starting next month."
   },
   "n3-v-1809": {
-    "ja": "祭りの夜、川ぞいにならんだ灯がゆらゆらとゆれていた。",
-    "en": "On the night of the festival, the lights lined up along the river swayed gently."
+    "ja": "窓に小さな灯がともっていた。",
+    "en": "A small light shone in the window."
   },
   "n3-v-1810": {
     "ja": "暑い日には、冷たいビールを飲むのが一番だ。",
@@ -12456,8 +12456,8 @@
     "en": "After a long boat trip, we safely reached the port."
   },
   "n3-v-1857": {
-    "ja": "この勝負なら、経験の多いこちらに分がありそうだ。",
-    "en": "In this match, it seems we have the advantage due to our greater experience."
+    "ja": "商品の代金を一割五分引きにした。",
+    "en": "I reduced the price of the item by fifteen percent."
   },
   "n3-v-1858": {
     "ja": "試験の結果が心配で、不安な気持ちになった。",
@@ -12568,8 +12568,8 @@
     "en": "When serving food on a plate, it looks nice to leave a little space around the rim."
   },
   "n3-v-1885": {
-    "ja": "いくら腹が立っても、人を打つのはいけないことだ。",
-    "en": "No matter how angry you are, hitting a person is wrong."
+    "ja": "夏祭りで大きな太鼓を打つ。",
+    "en": "I play a big drum at the summer festival."
   },
   "n3-v-1886": {
     "ja": "大雪で山道が不通になり、村へ荷物が届かなくなった。",
@@ -12800,8 +12800,8 @@
     "en": "The dog chased the ball I threw and ran back happily."
   },
   "n3-v-1943": {
-    "ja": "この仕事は私一人では無理なので、他の人にも手伝ってもらう。",
-    "en": "This job is impossible for me alone, so I'll have others help me."
+    "ja": "ほかの人の意見も聞こう。",
+    "en": "Let’s hear what other people think, too."
   },
   "n3-v-1944": {
     "ja": "長年この町を守ってきた消防団は、住民みんなの誇りだ。",
@@ -13452,8 +13452,8 @@
     "en": "This novel saw a sudden increase in readers after the paperback edition was released."
   },
   "n3-v-2108": {
-    "ja": "村の入り口には、この土地を開いた人々をたたえる碑が建てられている。",
-    "en": "At the entrance to the village, there is a monument erected to honor the people who pioneered this land."
+    "ja": "駅前に記念碑が建った。",
+    "en": "A monument was erected outside the station."
   },
   "n3-v-2109": {
     "ja": "家庭や学校の悩みが、少年の非行のきっかけになることもある。",
@@ -13608,8 +13608,8 @@
     "en": "I am a student."
   },
   "n5-v-715": {
-    "ja": "私が ごあんないします。",
-    "en": "I will show you the way. / I will guide you."
+    "ja": "私が担当いたします。",
+    "en": "I will be in charge."
   },
   "n4-v-24": {
     "ja": "僕は来年から高校生になる。",
@@ -13688,7 +13688,7 @@
     "en": "He was just smiling."
   },
   "n3-v-1414": {
-    "ja": "唯一人で行った。",
+    "ja": "たった一人で行った。",
     "en": "I went all by myself."
   },
   "n3-v-1449": {

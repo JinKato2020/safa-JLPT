@@ -14,7 +14,7 @@ JLPT 側で `node data-build/dict/sync-dict.mjs` 実行済なら、辞書デー�
   ```tsx
   const exMap = require('../../data/dict/ja-examples.json');
   const ex = exMap[`${v.word}|${v.reading}`];            // → {ja, en} or undefined
-  // ja の中の v.word を下線表示(簡易): split で挟む or 既存 HighlightedText 流用
+  // ja の中の v.word を下線表示(簡易): split で分け、対象語を下線付きの Text で挟む
   ```
 - **`ja-kanji-examples.json`** … 漢字の音訓 例語 `{ 漢字: {on:[{reading,word,wordReading}], kun:[…]} }`（1946字・複数読み・頻度順）。
   ```tsx

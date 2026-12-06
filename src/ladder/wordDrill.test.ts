@@ -2,6 +2,7 @@ import { test } from 'node:test';
 import assert from 'node:assert/strict';
 import { buildDrill, produceEligible, buildEligible, meaningEligible, toMorae } from './wordDrill';
 import { grammarListFor, vocabListFor } from '../words/levelList';
+import { KANJI_READ_BANK, ORTHOGRAPHY_BANK } from '../data';
 import { grammarPracticeMeaning, stripGrammarRuby } from './wordTabProblems';
 import { normalizeKanaLookup } from '../words/kana';
 
@@ -21,6 +22,51 @@ test('vProduce: 答えモーラが全てタイルに含まれ、タイルは約8
   assert.ok(p.tiles.length >= 6, 'タイルが少なすぎ(約8個の想定)');
   assert.equal(p.answer.join(''), p.reading);
   assert.ok(p.itemId.endsWith('#produce'));
+});
+
+test('N3の語彙パズルでは「弓なりに曲がる」の反るを「そる」と読む', () => {
+  const id = 'n3-v-569';
+  const item = vocabListFor('N3').find(entry => entry.id === id);
+  assert.equal(item?.word, '反る');
+  assert.equal(item?.reading, 'そる');
+  const [problem] = buildDrill('vProduce', 'N3', 1, 1, candidate => candidate === id + '#produce' ? 0 : 1);
+  assert.equal(problem?.kind, 'vProduce');
+  if (problem?.kind !== 'vProduce') return;
+  assert.equal(problem.itemId, id + '#produce');
+  assert.equal(problem.answer.join(''), 'そる');
+  assert.equal(problem.example, undefined);
+});
+
+test('語彙パズルは、見出しの読みとその意味を同じ辞書項目から出す', () => {
+  for (const [level, id, reading, meaning] of [
+    ['N2', 'n2-v-1752', 'めした', /younger or lower in rank/],
+    ['N1', 'n1-v-2429', 'もっか', /at present/],
+    ['N2', 'n2-v-1566', 'むす', /to steam/],
+    ['N3', 'n3-v-726', 'ぎみ', /showing signs/],
+    ['N3', 'n3-v-1414', 'たった', /only/],
+  ] as const) {
+    const [problem] = buildDrill('vProduce', level, 1, 1, unit => unit === id + '#produce' ? 0 : 1);
+    assert.equal(problem?.itemId, id + '#produce');
+    assert.equal(problem.kind, 'vProduce');
+    if (problem.kind !== 'vProduce') continue;
+    assert.equal(problem.answer.join(''), reading);
+    assert.match(problem.prompt, meaning);
+  }
+});
+
+test('固定問題の漢字読みと表記も、下線部に合う語形を採点する', () => {
+  const reading = KANJI_READ_BANK.find(q => q.id === 'N3-V-K-0205');
+  assert.equal(reading?.answer, 'ぎみ');
+  assert.ok(!reading?.choices.includes('ぎみ'));
+  for (const [id, kana, spelling] of [
+    ['N4-V-H-0180', 'ひろって', '拾って'],
+    ['N4-V-H-0181', 'くらべて', '比べて'],
+  ]) {
+    const item = ORTHOGRAPHY_BANK.find(q => q.id === id);
+    assert.equal(item?.underline, kana);
+    assert.equal(item?.answer, spelling);
+    assert.ok(item?.sentence.includes(kana));
+  }
 });
 
 test('gBuild: 答えの文法語モーラがタイルに含まれ、空所〔　　〕を含む例文、#gbuild を itemId に持つ', () => {
@@ -201,11 +247,14 @@ test('N2・N1の表記は同級の辞書IDから10問作り、かな語が優先
   }
 });
 
-test('N2の活用例文とN1のルビ付き例文は対象語だけ隠し、答えの仮名を表示しない', () => {
-  for (const [level, id, word, reading] of [
-    ['N2', 'n2-v-2', '差す', 'さす'],
-    ['N1', 'n1-v-1', '現像', 'げんぞう'],
-    ['N2', 'n2-v-1888', 'ローマ字', 'ローマじ'],
+test('語彙パズルの空欄は、語形とルビが答えに一致する場合だけ表示する', () => {
+  for (const [level, id, word, reading, showExample] of [
+    ['N2', 'n2-v-2', '差す', 'さす', false],
+    ['N1', 'n1-v-1578', '反る', 'そる', false],
+    ['N5', 'n5-v-616', '毎月', 'まいげつ', false],
+    ['N1', 'n1-v-1', '現像', 'げんぞう', true],
+    ['N2', 'n2-v-1888', 'ローマ字', 'ローマじ', true],
+    ['N4', 'n4-v-485', '～おわる', 'おわり', true],
   ]) {
     const [p] = buildDrill('vProduce', level, 1, 42, (unit) => unit === id + '#produce' ? 0 : 1);
     assert.equal(p.kind, 'vProduce');
@@ -213,7 +262,8 @@ test('N2の活用例文とN1のルビ付き例文は対象語だけ隠し、答�
     assert.equal(p.itemId, id + '#produce');
     assert.equal(p.reading, reading);
     assert.equal(p.answer.join(''), reading);
-    assert.match(p.example ?? '', /〔　　〕/);
+    if (showExample) assert.match(p.example ?? '', /〔　　〕/, id);
+    else assert.equal(p.example, undefined, id);
     assert.ok(!p.example?.includes(word));
     assert.ok(!normalizeKanaLookup(p.example ?? '').includes(normalizeKanaLookup(reading)));
     assert.ok(!p.prompt.includes(word));

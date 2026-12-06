@@ -2,6 +2,18 @@
 
 ## 次の一手（LIVE＝いま動いている / 次にやる）
 
+- 2026-12-03 v1.3.8 Build 3085（f7ea5295、main）。N1 2,700語・N2 1,907語の短い日英例文が全件そろった。辞書とi18nのテスト27件、型チェック、N2の語彙レベル検査が通過。iOS・Android起動 https://github.com/JinKato2020/safa-JLPT/actions/runs/47094055668 。起動まで。次は目標レベルにN1・N2を追加。
+
+- 2026-11-20 v1.3.2 Build 3072、iOS・Android 起動済み。全体テスト596件成功。https://github.com/JinKato2020/safa-JLPT/actions/runs/44684367683 （ビルド結果未確認）。
+
+- 2026-11-20 練習タブに新機能マーク付き「総合問題」を追加（11形式、漢字書き取りを除外、面別SRSで期限到来を優先）。ボードをホーム→試験問題→練習問題→書庫→その他に変更し、Supabase集計に総合問題と文法教材を追加。旧「学習カードの復習」はアプリ・ボード・集計から削除。文法教材407件のヒンディー語本文は配信済み。Pages https://github.com/JinKato2020/safa-JLPT/actions/runs/44679186190 。端末反映は次回ビルド。
+
+- 2026-11-18 v1.3.1 Build 3066 (91c530f) iOS/Android 起動済み https://github.com/JinKato2020/safa-JLPT/actions/runs/44258047327 。NoWatch。試験・練習メニューを共通のコンパクト表示にし、部首カードを新機能として強調。漢字書き取りの次へを下部に固定。部首42レッスンを12言語に対応し、English firstを削除。翻訳はAIレビュー、教材表示は12言語×3レベルをブラウザー確認、実機未確認。ビルド前テスト73通過・5スキップ、tsc 0。
+
+- 2026-11-18 v1.2.12 Build 3059 (9a55f59) iOS/Android 起動済み https://github.com/JinKato2020/safa-JLPT/actions/runs/44226806651 。NoWatch、実機未確認。読解・聴解・文章文法・情報検索と練習画面、漢字書き取り、辞書リスト・詳細、単語帳、文法解説、ポスター、問題見直しを共通デザインに。ご褒美画像維持、模試解答中に画像追加なし、カナ入口追加なし。学習パート縦一覧（通常10件、初回5件）と上下の開始ボタン、送り仮名の表示改善、部首教材の切・別と欠字修正を同梱。tsc 0、ビルド前テスト73通過/5スキップ、関連46テスト通過。 コンテンツ利用を学習メニュー単位へ統合（部首ひとまとめ、辞書・AIコーチ・私の単語帳・模試を含む、直近30日・レベル別の人数と回数）。2026-11-18 本番ビュー適用済み、29メニュー40行と権限を確認。最新版99d51dc。模試問題の表記→読み、練習問題の漢字リスト→部首→書き取りを固定し、その他は利用者数→開いた回数。新ビューv_admin_learning_content_usageを本番に適用し指定5項目・43行と権限を確認。旧ビューも既存ページ用に保持。表示テスト5件通過。最新版Pages run https://github.com/JinKato2020/safa-JLPT/actions/runs/44232702768 。 ダッシュボード0898ee1。1コンテンツ1行でN5・N4・N3の人数と回数を横比較。模試→練習→辞書→その他の固定順。新ビューv_admin_learning_content_matrixを本番に適用し38メニュー53行と権限を確認。表示テスト5件通過。Pages run https://github.com/JinKato2020/safa-JLPT/actions/runs/44238283073 。 試験・練習タブのアイコン一覧をStudyMenuCardで共通化。基本2列・48dp以上のボタン、実寸のアイコン列から使用可能範囲を確保し、極端な小画面や拡大文字のみスクロール。既存出題遷移・正答率・バッジ保持。tsc、タブ戻り4件、RN Webの320/390px日英4条件で全件表示と末尾タップ確認。未ビルド。漢字書き取り固定フッターは提案段階、部首教材は日英のみで全言語レビュー未実施。
+
+★2026-10-29＝**無料永続Proコード配布準備**: RevenueCat に JLPT_PRO_ALL(非消耗型・権利pro=全レベル解放・Offering未掲載)。ASCで同商品を審査提出済(審査待ち)・無料オファー『全レベル永続Pro_無料配布_2026』作成済(全利用資格・Sandboxコード10個は端末にSandbox欄が無く未使用)。次＝審査通過後ワンタイムコード1個で本番テスト(App Store→コードを使う→購入を復元→全レベル開くか)→カスタムコード(例JLPT2026・期限2026/12/31)→リンク https://apps.apple.com/redeem?ctx=offercodes&id=6782896670&code=CODE で配布。Android対象外。 ／ 評価・要望案内は4日間隔を維持し、学習完了画面のみへ移動済・テスト4件と型チェック通過。詳細 memory/review-feedback-4days.md。タイミング修正は3041に未収録・再ビルド待ち。
+
 ★現在地(2026-10-21b)＝**学校Pro導出型(B)＋無料キャンペーン初回告知ダイアログ(11言語)を実装し build v1.1.74(3011) both dispatch済**(run 39547251029・commit 42411a8)。**3011が“全部入り”**＝3009(キャンペーンALL対応+アプリ内レビュー)に加え、**学校(B)導出型**(学校Proを pro_untilに焼き付けずschoolFlagでライブ導出=名簿removeで即失効。新ファイル src/pro/schoolFlag.ts・school.ts・番人schoolFlag.test.ts／entitlement.tsにsource'school'分岐／SyncProvider・AccountScreenをproUntil=購入/紹介/お試しのみに分離／SQL _grant_school_pro_by_email を“pro_untilに書かない”化＋移行SQLコメント／mergeProUntil廃止)、**キャンペーン初回ダイアログ**(src/components/CampaignIntroDialog.tsx＝対象地域で初回1回「今だけ無料・将来有料・事前通知」・端末ローカル既読・App.tsxにマウント・i18n campaign.intro_title/body/ok 全11言語)、**キャンペーンSQL=7か国で実行済(2026-10-21)**(TW/JP/TH/ID/VN/KR＋**US追加**・日本含む承認済・CNは「サイト訪問の中国44はボット/IP誤判定の推定でストア配信未確認」のため最終的に除外)。**公開は3011を使う(3009は旧)。** ビルド番号=3000+commit(build.ps1 base修正済 commit 9f22ba8)。次の一手＝**① キャンペーンSQL実行済(7か国active=true・効果は3011配信後に発現)** **② 3011が学校ユーザーに行き渡ってから学校(B)移行SQL**(docs/supabase/school_teacher.sql末尾コメント・pro_until焼き付き掃除・購入は無影響/紹介お試しは共失効) **③外した先生1名の72日は個別SQL(メール要)で今すぐ可**。勝手にpush/build/SQL実行しない。
 
 ★現在地(2026-10-21)＝**上位表示戦略「(A)壁を外す＋(B)評価収集＋(C)初日離脱診断」を実装/調査(未commit/未build)**。狙い=Google Play上位化（現状28日で獲得15・7日維持率ほぼ1・掲載CVR31.65%＝入口は良いが定着が壊滅）。**(A)全世界無料化の仕組み**: `src/pro/campaignMatch.ts`(純関数`matchesCampaign`=activeRegionsに'ALL'あれば地域不問で対象/なければ端末region一致)を新設し`campaign.ts`の2判定を差替。`docs/supabase/free_pro_campaign.sql`に 'ALL' 運用コマンド(コメント)追記=SQLで`region='ALL' active=true`にすれば全端末Pro無料。番人=`src/pro/campaignMatch.test.ts`(7件pass)。**(B)アプリ内レビュー**: `src/pro/reviewPrompt.ts`新設=OS標準シート(expo-store-review・導入済)を規約準拠(全員同条件/謝礼なし/星指定なし・60日間隔・生涯3回・OS文言=翻訳不要)で。発火=全ドリル共通`components/AfterStudyReward.tsx`のsession_complete effect＋模試完了`screens/MockScreen.tsx` resultで`maybeAskForReview()`。型チェック通過。**(C)初日離脱診断(Exploreagent)**＝主因: ①未ログイン=お試し無し→初日から壁(最重要) ②QuizScreen入室だけで1回消費(回答前) ③3回制限が初日ON・出口が課金/広告/紹介のみ ④模試が初日に🔒即Paywall ⑤重いオンボ(ニックネーム必須/2秒強制待ち/町プロフィール必須級)。※(A)のALL無料化中は①〜④が自然消滅(全員Pro)→**残る本丸は⑤オンボ軽量化＋初回の価値提示**。**状況更新(2026-10-21)**: ⑤オンボ軽量化は**やらない**(ユーザー却下)。範囲は全世界→**地域限定6か国に変更**＝台湾TW/日本JP/タイTH/インドネシアID/ベトナムVN/韓国KR(**日本含む=本拠地収益停止をユーザー承認**)。`docs/supabase/free_pro_campaign.sql`を6地域insertに確定。**build v1.1.73 (3009) both をdispatch済**(run 39460770033)。※build.ps1が旧base2000のまま2009を渡しworkflowの番号不一致ガードで最初のrun(39460253193)が失敗→build.ps1をbase3000へ修正(commit 9f22ba8)し3009で再dispatch(3007<3009で番号OK)。**次の一手=build3009が配信(TestFlight審査通過→公開/Play)されたら、Supabase SQL Editorで `free_pro_campaign.sql` を実行して6地域キャンペーン有効化。ストアのサブスクは触らない(審査で必要/将来有料化用)。** 注意=SQLは必ずbuild配信後(現行本番にキャンペーン対応が無く、先に実行しても無反応)。**勝手にpush/build/SQL実行しない**。
@@ -701,23 +713,18 @@
 
 <!-- AUTO:BEGIN -->
 
-## ⚠ 会話が重くなっている（自動）
-- 🔴 文脈 22万／20万（112%）・1110往復 — まもなく強制圧縮。区切りをつけて /clear を
-- 今のモデル opus-5-5 は標準20万窓。settings.json の70万は1M窓モデル(Opus 4.8[1m])の時だけ効く
-- 続けるなら「次の一手」を1行で書いてから /clear すること（この行は解消すると自動で消える）
-
 ## 走行中の run（自動・完了通知が来ていないもの）
 - なし
 
 ## 直近24時間の変更ファイル（自動）
-- src/i18n/zh2.json
-- src/i18n/hi.json
-- src/i18n/zh.json
-- src/i18n/vi.json
-- src/i18n/th.json
-- src/i18n/my.json
-- src/i18n/ko.json
-- src/i18n/id.json
+- 問題/N2N1作問/聴解_レビュー結果.md
+- 問題/N2N1作問/聴解_全件指摘.tsv
+- memory/session-summary-LATEST.md
+- memory/handoff.md
+- memory/在庫問題数.txt
+- 問題/ChatGPT引き継ぎ_第4回.md
+- 問題/N2N1作問/作問台帳.sqlite3
+- content/upper/released.json
 
-_自動更新: 2026-10-27 15:57_
+_自動更新: 2026-12-05 00:12_
 <!-- AUTO:END -->

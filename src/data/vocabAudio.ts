@@ -18,7 +18,7 @@ const FS = FileSystemNS as unknown as {
 // キャッシュ世代。サーバーの音声を差し替えたのに端末の旧mp3が残る問題(例: 雨→「う」誤読の旧版)を解消するため、
 // この番号を上げると初回アクセス時に vocab/・kanji/ キャッシュを一掃し、正しい最新mp3を取り直す。
 // 音声を修正・再生成して配信したら必ずこの番号を +1 する。
-const AUDIO_CACHE_VERSION = 2;
+const AUDIO_CACHE_VERSION = 4;
 let cacheVersionChecked = false;
 async function ensureCacheVersion(): Promise<void> {
   if (cacheVersionChecked || !FS.documentDirectory) return;
@@ -56,7 +56,7 @@ async function ensureKanjiDir(): Promise<void> {
 }
 
 async function resolveSource(id: string): Promise<{ uri: string }> {
-  const url = vocabAudioUrl(id);
+  const url = `${vocabAudioUrl(id)}?v=${AUDIO_CACHE_VERSION}`;
   if (!CACHEABLE) return { uri: url };
   try {
     await ensureCacheVersion();

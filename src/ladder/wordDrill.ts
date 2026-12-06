@@ -5,15 +5,12 @@
 //  ・gMeaning  文法: 文法点の意味を4択(受容)。itemId=<gId>#gmeaning → 文法カバー率。
 // 出題順は SRS(state.items の忘却/未習を優先)。専門用語はUIに出さない。タイルは約8個(ダミー多め)。
 import grammarDrillBlank from '../data/shared/grammarDrillBlank.json';
-import vocabExamplesAi from '../data/dict/vocabExamplesAi.json';
 import vocabProduceOverride from '../data/shared/vocabProduceOverride.json';
-import upper from '../data/dict/upperDictionary.json';
+import { VOCAB_EXAMPLE, VOCAB_FURIGANA, type GrammarItem } from '../data';
 import { grammarListFor, vocabListFor } from '../words/levelList';
 import { normalizeKanaLookup } from '../words/kana';
-import { PRACTICE_ADDITIONS, PRACTICE_VOCAB_EXAMPLES } from '../data/content/practiceCatalog';
-import { UPPER_GRAMMAR_EXAMPLES } from '../data/dictView';
-import type { GrammarItem } from '../data';
-const VOCAB_EXAMPLE: Record<string, { ja?: string; target?: string }> = { ...vocabExamplesAi, ...upper.examples, ...PRACTICE_VOCAB_EXAMPLES };
+import { PRACTICE_ADDITIONS } from '../data/content/practiceCatalog';
+import { UPPER_GRAMMAR_EXAMPLES, UPPER_VOCAB_EXAMPLES } from '../data/dictView';
 // 産出(語彙パズル)の上書き。機械的な～除去では正しい産出形にならない語(いくら～ても→いくら/～おわる→おわり)用。
 const PRODUCE_OVERRIDE = (vocabProduceOverride as { items: Record<string, { reading: string; example: string }> }).items;
 import {
@@ -85,13 +82,18 @@ function prepareVocabPuzzle(v: V): VocabPuzzle | null {
   if (!word || !prompt || !/^[ぁ-ゖァ-ヶー]+$/.test(reading)) return null;
   const answer = toMorae(reading);
   if (answer.length < 2 || answer.length > 8) return null;
-  // 上位辞書の target は例文中の活用形も指定できる。外す部分のルビも先に落とす。
-  const source = VOCAB_EXAMPLE[v.id];
-  const sentence = strip(ov?.example ?? source?.ja ?? '');
-  const blank = ov?.reading ?? source?.target ?? word;
-  const masked = blank && sentence.includes(blank) ? sentence.split(blank).join('〔　　〕') : '';
-  const example = masked && !masked.includes(word) && !normalizeKanaLookup(masked).includes(normalizeKanaLookup(reading))
-    ? masked : undefined;
+  const source = UPPER_VOCAB_EXAMPLES[v.id];
+  const dictionaryExample = VOCAB_EXAMPLE[v.id]?.ja ?? '';
+  const ruby = VOCAB_FURIGANA[v.id];
+  const exampleWithReading = ruby && stripGrammarRuby(ruby) === stripGrammarRuby(dictionaryExample) ? ruby : dictionaryExample;
+  const target = ov?.reading ?? word;
+  // 空欄に解答がそのまま入る例文だけを出題中に表示する。活用した形は辞書の例文で確認できる。
+  const sentence = ov?.example ?? source?.ja ?? exampleWithReading;
+  const context = !ov && source && source.target !== target ? null : annotatedBlank(sentence, target);
+  const readingKey = normalizeKanaLookup(reading);
+  const example = context && normalizeKanaLookup(context.blank.reading) === readingKey
+    && !context.prompt.includes(word) && !normalizeKanaLookup(context.prompt).includes(readingKey)
+    ? context.prompt : undefined;
   if ((ov || word !== v.word) && !example) return null;
   const hint = !ov && normalizeKanaLookup(word) !== normalizeKanaLookup(reading) ? word : undefined;
   return { kind: 'vProduce', itemId: `${v.id}#produce`, prompt, hint, example, reading, answer };

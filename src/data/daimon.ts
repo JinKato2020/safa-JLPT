@@ -9,6 +9,8 @@ import { hasKanji, makeQuestion, sample, shuffleChoices, type Question, type QFo
 import { isUpperLevel, type Level } from '../engine/engine';
 import METRIC_EXCLUDED_ARR from './exam/metricExcludedPoints.json';
 import VOCAB_KANJI_CLASS from './shared/vocabKanjiClass.json';
+import { DICTIONARY_VOCAB, OFFLINE_DICTIONARY_VOCAB } from './dictView';
+import { normalizeKanaLookup } from '../words/kana';
 // 漢字読み/表記の出題級 = その語の testLevel = MAX(語彙級, 全漢字の級)。ユーザー決定(2026-08-24)=現状ベストの近似。
 // 旧JLPT基準ゆえ稀に公式より辛い(空=N4だが公式はN5等)が例外は少数で許容。範囲外(常用外=kana_only)は漢字読み/表記なし=単語のみ。
 // class=kanji(漢字級で出題)/kana_only(範囲外漢字)/kana(漢字なし)/katakana(表記のみ語彙級で)。src/data/shared/vocabKanjiClass.json。
@@ -20,22 +22,47 @@ export const METRIC_EXCLUDED_POINTS = new Set<string>(METRIC_EXCLUDED_ARR as str
 // my単語帳 saveRef 解決用の索引。
 // 文法daimon(grammar_form/order/passage_grammar)の bank.pointId → grammar.json 実在id のみ採用(欠落/不整合は無視)。
 const GRAMMAR_ID_SET = new Set(GRAMMAR.map((g) => g.id));
-// 用法(usage)の bank.stem(語。ふりがな括弧を含み得る) → vocab.json id の逆引き。同語は最初の一致を採用。
 const FURI_PAREN = /（[^）]*）/g;
 const WORD_TO_VOCAB_ID = new Map<string, string>();
 for (const v of VOCAB) { if (!WORD_TO_VOCAB_ID.has(v.word)) WORD_TO_VOCAB_ID.set(v.word, v.id); }
-/** 用法バンクの stem(例: "出（だ）す")からふりがなを除いた語で vocab id を逆引き。解決不能なら null。 */
-function saveRefForUsageStem(stem: string): SaveRef | null {
-  const word = (stem || '').replace(FURI_PAREN, '');
-  const id = WORD_TO_VOCAB_ID.get(word);
-  return id ? { type: 'vocab', id } : null;
+const VOCAB_BY_ID = new Map(DICTIONARY_VOCAB.map((v) => [v.id, v]));
+const vocabReadingKey = (word: string, reading: string) => `${word}|${normalizeKanaLookup(reading)}`;
+const VOCAB_ID_BY_READING = new Map<string, string>();
+for (const v of OFFLINE_DICTIONARY_VOCAB) {
+  const key = vocabReadingKey(v.word, v.reading);
+  if (!VOCAB_ID_BY_READING.has(key)) VOCAB_ID_BY_READING.set(key, v.id);
+}
+
+/** 同じ語形でも、採点した読みと異なる辞書カードは出さない。活用形・複合語は従来の見出し語を使う。 */
+function saveRefForTestedReading(word: string, reading: string, id: string): SaveRef | undefined {
+  const original = VOCAB_BY_ID.get(id);
+  if (original?.word !== word || normalizeKanaLookup(original.reading) === normalizeKanaLookup(reading)) {
+    return { type: 'vocab', id };
+  }
+  const match = VOCAB_ID_BY_READING.get(vocabReadingKey(word, reading));
+  return match ? { type: 'vocab', id: match } : undefined;
+}
+
+const usageTarget = (bank: BankUnit) => bank.question.match(/^「([^」]+)」/)?.[1] ?? bank.stem;
+
+function saveRefForUsageStem(bank: BankUnit): SaveRef | undefined {
+  const word = (bank.stem || '').replace(FURI_PAREN, '');
+  const annotated = usageTarget(bank);
+  const reading = annotated.replace(/[\p{Script=Han}々]+（([ぁ-ゖァ-ヶー]+)）/gu, '$1');
+  const id = bank.vocabId ?? WORD_TO_VOCAB_ID.get(word);
+  if (reading && annotated.replace(FURI_PAREN, '') === word && /^[ぁ-ゖァ-ヶー]+$/.test(reading)) {
+    if (id) return saveRefForTestedReading(word, reading, id);
+    const match = VOCAB_ID_BY_READING.get(vocabReadingKey(word, reading));
+    return match ? { type: 'vocab', id: match } : undefined;
+  }
+  return id ? { type: 'vocab', id } : undefined;
 }
 /** BANK_INDEX分岐(usage/文法系)の saveRef。解決不能(pointId欠落・未知id・stem不一致)なら undefined。 */
 function saveRefForBank(bank: BankUnit): SaveRef | undefined {
   if (bank.daimon === 'grammar_form' || bank.daimon === 'order' || bank.daimon === 'passage_grammar') {
     return bank.pointId && GRAMMAR_ID_SET.has(bank.pointId) ? { type: 'grammar', id: bank.pointId } : undefined;
   }
-  if (bank.daimon === 'usage') return saveRefForUsageStem(bank.stem) ?? undefined;
+  if (bank.daimon === 'usage') return saveRefForUsageStem(bank);
   return undefined;
 }
 /** `<vocabId>#daimon` 形式のユニットidから vocabId を取り出し saveRef を作る(漢字読み/表記/文脈規定/言い換え共通)。 */
@@ -59,7 +86,7 @@ export const mojiDaimons = (level: Level) => level === 'N2' ? N2_MOJI_DAIMON : M
 export const BUNPOU_DAIMON: Daimon[] = ['grammar_form', 'order', 'passage_grammar'];
 
 // 知識バンクの安定id(状態キー/重複排除用)。id = kb-NNNNNN(data由来・knowledgeBank.jsonに焼き込み済み。Task 1)。
-export interface BankUnit { id: string; level: string; daimon: Daimon; stem: string; question: string; choices: string[]; answer: string; ambiguous?: boolean; pointId?: string; explain?: string; explainTr?: Record<string, string>; promptTr?: Record<string, string>; answerTr?: Record<string, string>; }
+export interface BankUnit { id: string; level: string; daimon: Daimon; stem: string; question: string; choices: string[]; answer: string; ambiguous?: boolean; pointId?: string; vocabId?: string; explain?: string; explainTr?: Record<string, string>; promptTr?: Record<string, string>; answerTr?: Record<string, string>; }
 // 並べ替え(order)のうち一意性監査で「複数正解=曖昧」と判定された問題(ambiguous:true・108問)は出題プールから恒久除外。
 // 日本語は副詞・主語の位置が自由で★の答えが一意にならないため。監査=LLM一括(2026-07-10)。id は data由来なので filter後も安定。
 export const BANK: BankUnit[] = (KNOWLEDGE_BANK as BankUnit[])
@@ -72,7 +99,7 @@ const BANK_INDEX = new Map(BANK.map((b) => [b.id, b] as const));
 // 知識バンクid(kb-NNNNNN) → 級。skillWeight等、状態キーだけから難易度を逆引きしたい呼び出し元向け。
 const BANK_LEVEL = new Map(BANK.map((b) => [b.id, b.level] as const));
 type UpperChoice = BankUnit & {
-  sentence?: string; underline?: string; prompt?: string; vocabId?: string; orderSentence?: string;
+  sentence?: string; underline?: string; prompt?: string; orderSentence?: string;
 };
 const UPPER_CHOICES = UPPER_CHOICE_BANK as UpperChoice[];
 const UPPER_BY_ID = new Map(UPPER_CHOICES.map((item) => [item.id, item] as const));
@@ -87,7 +114,14 @@ export function bankLevelOf(id: string): string | undefined { return BANK_LEVEL.
 export function upperQuestionRef(id: string): SaveRef | undefined {
   const item = UPPER_BY_ID.get(id);
   if (item?.pointId) return { type: 'grammar', id: item.pointId };
-  if (item?.vocabId) return { type: 'vocab', id: item.vocabId };
+  if (!item?.vocabId) return undefined;
+  if (item.underline && item.daimon === 'kanji_read') {
+    return saveRefForTestedReading(item.underline, item.answer, item.vocabId);
+  }
+  if (item.underline && item.daimon === 'orthography') {
+    return saveRefForTestedReading(item.answer, item.underline, item.vocabId);
+  }
+  return { type: 'vocab', id: item.vocabId };
 }
 
 // 固定問題集(漢字読み/表記/文脈規定/類義)の語id。新ID=vocabIdフィールド / 旧ID=先頭3文字(kr:等)を除去。
@@ -315,7 +349,7 @@ export function questionForUnit(unit: string, rng: Rng = Math.random, useMock = 
   if (ogPool && ogPool.length) {
     const og = ogPool[Math.floor(rng() * ogPool.length)]; // 1語複数文は rng で1つ(漢字読みと同じ多様化)
     const { choices, answerIndex } = build4Choices(og.answer, og.choices, rng);
-    return { itemId: unit, idLabel: unit + kanjiLevelTag(unit), prompt: '', example: underlineSegments(og.sentence, og.underline), furi: SENTENCE_FURI[og.id], furiTarget: og.underline, question: '下線の言葉を漢字・カタカナで書くと？', format: 'orthography', choices, answerIndex, saveRef: saveRefForVocabUnit(unit) };
+    return { itemId: unit, idLabel: unit + kanjiLevelTag(unit), prompt: '', example: underlineSegments(og.sentence, og.underline), furi: SENTENCE_FURI[og.id], furiTarget: og.underline, question: '下線の言葉を漢字・カタカナで書くと？', format: 'orthography', choices, answerIndex, saveRef: saveRefForTestedReading(og.answer, og.underline, vocabOf(og)) };
   }
   // 漢字読み=固定問題集(公式形式・文中の漢字を下線→読み方を4択)。prompt空・exampleに下線付き文。
   // useMock=模試: 模試専用プール(初見)から。無ければ学習プールへフォールバック。1語複数問は rng で1つ選ぶ(多様化)。
@@ -323,7 +357,7 @@ export function questionForUnit(unit: string, rng: Rng = Math.random, useMock = 
   if (krPool && krPool.length) {
     const kr = krPool[Math.floor(rng() * krPool.length)];
     const { choices, answerIndex } = build4Choices(kr.answer, kr.choices, rng);
-    return { itemId: unit, idLabel: unit + kanjiLevelTag(unit), prompt: '', example: underlineSegments(kr.sentence, kr.underline), furi: SENTENCE_FURI[kr.id], furiTarget: kr.underline, noTargetRuby: true, question: '下線の言葉の読み方は？', format: 'reading', choices, answerIndex, saveRef: saveRefForVocabUnit(unit) };
+    return { itemId: unit, idLabel: unit + kanjiLevelTag(unit), prompt: '', example: underlineSegments(kr.sentence, kr.underline), furi: SENTENCE_FURI[kr.id], furiTarget: kr.underline, noTargetRuby: true, question: '下線の言葉の読み方は？', format: 'reading', choices, answerIndex, saveRef: saveRefForTestedReading(kr.underline, kr.answer, vocabOf(kr)) };
   }
   // 文脈規定=固定問題集(全内容語のオリジナル文＋非競合誤答)。
   // useMock=模試: 文脈規定も模試専用プール(初見)から。無ければ学習プールへフォールバック。
@@ -398,11 +432,12 @@ export function learnCardFor(unit: string, l1?: string): LearnCard | null {
     // ⑤用法: 例文(answer)の中の対象語(stem)を下線＋ルビで示す。hitで対象語を明示し、
     // RubyTextのhighlightHits(活用語尾も追従)で下線するので、活用した動詞でも正しく引ける。
     if (bank.daimon === 'usage') {
-      const title = LEARN_FURI[bank.stem] ?? bank.stem;
+      const target = usageTarget(bank);
+      const title = target === bank.stem ? LEARN_FURI[target] ?? target : target;
       const plain = title.replace(/[（(][ぁ-ゖァ-ヶー]+[）)]/g, '');
       // 学習は語の辞書例文(VOCAB_EXAMPLE)を見せ、テスト(用法の正解文 bank.answer)とは別の文にする(丸写し防止・2026-10-18)。
       // 辞書例文が無い語(約15%)だけ従来どおり正解文にフォールバック。
-      const vid = saveRefForUsageStem(bank.stem)?.id;
+      const vid = saveRefForUsageStem(bank)?.id;
       const ex = vid ? VOCAB_EXAMPLE[vid] : undefined;
       const sent = ex?.ja ?? LEARN_FURI[bank.answer] ?? bank.answer;
       return { title, body: sent, hit: plain };

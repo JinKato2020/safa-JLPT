@@ -10376,40 +10376,40 @@
       "vocabId": "n3-v-216",
       "i18n": {
         "en": {
-          "prompt": "Count the number of people injured in the accident."
+          "prompt": "The total number of people injured in the accident was counted."
         },
         "ne": {
-          "prompt": "दुर्घटनामा घाइते भएका मानिसहरूको संख्या गन्नुहोस्।"
+          "prompt": "दुर्घटनामा घाइते भएकाहरूको कुल सङ्ख्या गनियो।"
         },
         "id": {
-          "prompt": "Menghitung jumlah orang yang terluka dalam kecelakaan."
+          "prompt": "Jumlah korban luka dalam kecelakaan itu dihitung."
         },
         "th": {
-          "prompt": "นับจำนวนผู้ที่ได้รับบาดเจ็บจากอุบัติเหตุ"
+          "prompt": "มีการนับยอดผู้บาดเจ็บจากอุบัติเหตุ"
         },
         "zh": {
-          "prompt": "数一数因事故受伤的人数。"
+          "prompt": "统计了事故中的受伤人数。"
         },
         "zh2": {
-          "prompt": "數一數因事故受傷的人數。"
+          "prompt": "統計了事故中的受傷人數。"
         },
         "bn": {
-          "prompt": "দুর্ঘটনায় আহত মানুষের সংখ্যা গণনা করা।"
+          "prompt": "দুর্ঘটনায় আহতদের মোট সংখ্যা গণনা করা হলো।"
         },
         "ko": {
-          "prompt": "사고로 다친 사람의 수를 세다."
+          "prompt": "사고로 다친 사람의 수를 집계했다."
         },
         "vi": {
-          "prompt": "Đếm số người bị thương trong vụ tai nạn."
+          "prompt": "Số người bị thương trong vụ tai nạn đã được thống kê."
         },
         "my": {
-          "prompt": "မတော်တဆမှုကြောင့် ဒဏ်ရာရခဲ့တဲ့ လူအရေအတွက်ကို ရေတွက်တယ်။"
+          "prompt": "မတော်တဆမှုမှာ ဒဏ်ရာရသူ စုစုပေါင်းကို ရေတွက်ခဲ့တယ်။"
         },
         "hi": {
-          "prompt": "दुर्घटना में घायल हुए लोगों की संख्या गिनना।"
+          "prompt": "दुर्घटना में घायल लोगों की कुल संख्या गिनी गई।"
         }
       },
-      "prompt": "事故でけがをした人の〔　〕を数える。",
+      "prompt": "事故の負傷者〔　〕を集計した。",
       "question": "〔　〕に入る言葉は？",
       "answer": "数",
       "choices": [
@@ -25135,49 +25135,49 @@
     {
       "id": "N3-V-B-0519",
       "vocabId": "n3-v-537",
-      "prompt": "裁判官が、その事件について最終的な判断を〔　〕。",
+      "prompt": "大きな船から重い荷物を〔　〕。",
       "question": "〔　〕に入る言葉は？",
-      "answer": "下した",
+      "answer": "下ろした",
       "choices": [
-        "落とした",
-        "降ろした",
-        "崩した",
-        "外した"
+        "降りた",
+        "転がった",
+        "倒れた",
+        "浮かんだ"
       ],
       "verified": true,
       "i18n": {
         "en": {
-          "prompt": "The judge made the final decision on the case."
+          "prompt": "We unloaded the heavy cargo from the large ship."
         },
         "ne": {
-          "prompt": "न्यायाधीशले उक्त घटनाबारे अन्तिम निर्णय सुनाए।"
+          "prompt": "हामीले ठूलो जहाजबाट गह्रौँ सामान झार्‍यौँ।"
         },
         "id": {
-          "prompt": "Hakim menjatuhkan putusan akhir mengenai kasus tersebut."
-        },
-        "th": {
-          "prompt": "ผู้พิพากษาได้ตัดสินคดีนั้นเป็นที่สิ้นสุดแล้ว"
-        },
-        "zh": {
-          "prompt": "法官对那起案件做出了最终判决。"
-        },
-        "zh2": {
-          "prompt": "法官對那起案件做出了最終判決。"
+          "prompt": "Kami menurunkan muatan berat dari kapal besar itu."
         },
         "bn": {
-          "prompt": "বিচারক সেই ঘটনা সম্পর্কে চূড়ান্ত রায় দিলেন।"
+          "prompt": "আমরা বড় জাহাজটি থেকে ভারী মাল নামালাম।"
         },
         "ko": {
-          "prompt": "재판관이 그 사건에 대해 최종적인 판단을 내렸다."
-        },
-        "vi": {
-          "prompt": "Thẩm phán đã đưa ra phán quyết cuối cùng về vụ án đó."
+          "prompt": "큰 배에서 무거운 짐을 내렸다."
         },
         "my": {
-          "prompt": "တရားသူကြီးက အဲဒီအမှုနဲ့ပတ်သက်ပြီး နောက်ဆုံးဆုံးဖြတ်ချက်ကို ချမှတ်ခဲ့တယ်။"
+          "prompt": "သင်္ဘောကြီးပေါ်က လေးလံတဲ့ ကုန်ပစ္စည်းတွေကို ချလိုက်တယ်။"
+        },
+        "th": {
+          "prompt": "เราขนสัมภาระหนักลงจากเรือลำใหญ่"
+        },
+        "vi": {
+          "prompt": "Chúng tôi dỡ hàng nặng xuống khỏi con tàu lớn."
+        },
+        "zh": {
+          "prompt": "我们从大船上卸下了沉重的货物。"
+        },
+        "zh2": {
+          "prompt": "我們從大船上卸下了沉重的貨物。"
         },
         "hi": {
-          "prompt": "न्यायाधीश ने उस मामले पर अंतिम फैसला सुनाया।"
+          "prompt": "हमने बड़े जहाज़ से भारी सामान उतारा।"
         }
       }
     },
@@ -25283,40 +25283,40 @@
       "vocabId": "n3-v-540",
       "i18n": {
         "en": {
-          "prompt": "A loud sound came from the next room."
+          "prompt": "When the volume of the television in the next room was turned down, I could no longer hear the voices."
         },
         "ne": {
-          "prompt": "छेउको कोठाबाट ठूलो आवाज आयो।"
+          "prompt": "छेउको कोठाको टिभीको आवाज घटाएपछि बोल्ने आवाज सुनिन छाड्यो।"
         },
         "id": {
-          "prompt": "Terdengar suara keras dari kamar sebelah."
-        },
-        "th": {
-          "prompt": "ได้ยินเสียงดังมาจากห้องข้างๆ"
-        },
-        "zh": {
-          "prompt": "隔壁房间传来了很大的声音。"
-        },
-        "zh2": {
-          "prompt": "隔壁房間傳來了很大的聲音。"
+          "prompt": "Setelah volume TV di ruang sebelah dikecilkan, suara orang berbicara tidak terdengar lagi."
         },
         "bn": {
-          "prompt": "পাশের ঘর থেকে একটি বড় শব্দ শোনা গেল।"
+          "prompt": "পাশের ঘরের টিভির ভলিউম কমানোর পর আর কথাবার্তার আওয়াজ শোনা গেল না।"
         },
         "ko": {
-          "prompt": "옆방에서 큰 소리가 들려왔다."
-        },
-        "vi": {
-          "prompt": "Một tiếng động lớn vọng đến từ phòng bên cạnh."
+          "prompt": "옆방 텔레비전의 음량을 줄이자 사람 목소리가 들리지 않게 되었다."
         },
         "my": {
-          "prompt": "ဘေးခန်းကနေ အသံကျယ်ကြီး ကြားလိုက်ရတယ်။"
+          "prompt": "ဘေးခန်းက တီဗီအသံကို လျှော့လိုက်တော့ စကားပြောသံ မကြားရတော့ဘူး။"
+        },
+        "th": {
+          "prompt": "พอลดเสียงทีวีในห้องข้าง ๆ ก็ไม่ได้ยินเสียงคนพูดอีก"
+        },
+        "vi": {
+          "prompt": "Khi giảm âm lượng tivi ở phòng bên cạnh, tôi không còn nghe thấy tiếng người nói nữa."
+        },
+        "zh": {
+          "prompt": "调低隔壁房间的电视音量后，就听不到说话声了。"
+        },
+        "zh2": {
+          "prompt": "調低隔壁房間的電視音量後，就聽不到說話聲了。"
         },
         "hi": {
-          "prompt": "पड़ोस के कमरे से तेज आवाज सुनाई दी।"
+          "prompt": "बगल के कमरे के टीवी की आवाज़ कम करने पर बोलने की आवाज़ें सुनाई देना बंद हो गईं।"
         }
       },
-      "prompt": "隣の部屋から大きな〔　〕が聞こえてきた。",
+      "prompt": "隣の部屋のテレビの〔　〕量を下げると、声が聞こえなくなった。",
       "question": "〔　〕に入る言葉は？",
       "answer": "音",
       "choices": [
@@ -34698,40 +34698,40 @@
       "vocabId": "n3-v-735",
       "i18n": {
         "en": {
-          "prompt": "During baseball practice, the pitcher practiced throwing fastballs."
+          "prompt": "The pitcher threw a fastball on the very first pitch to the first batter."
         },
         "ne": {
-          "prompt": "बेसबल अभ्यासमा, पिचरले छिटो बल फाल्ने अभ्यास गर्यो।"
+          "prompt": "पिचरले पहिलो ब्याटरलाई सुरुकै बलमा तीव्र गतिमा बल फ्याँक्यो।"
         },
         "id": {
-          "prompt": "Dalam latihan bisbol, pelempar berlatih melempar bola cepat."
-        },
-        "th": {
-          "prompt": "ในการฝึกซ้อมเบสบอล พิตเชอร์ได้ฝึกขว้างลูกเร็ว"
-        },
-        "zh": {
-          "prompt": "在棒球练习中，投手练习了投快速球。"
-        },
-        "zh2": {
-          "prompt": "在棒球練習中，投手練習了投快速球。"
+          "prompt": "Pitcher melempar bola cepat pada lemparan pertama kepada pemukul pertama."
         },
         "bn": {
-          "prompt": "বেসবল অনুশীলনে, পিচার দ্রুত বল নিক্ষেপের অনুশীলন করেছিল।"
+          "prompt": "প্রথম ব্যাটারের দিকে পিচার প্রথম বলটাই দ্রুতগতিতে ছুড়লেন।"
         },
         "ko": {
-          "prompt": "야구 연습에서 투수가 빠른 공을 던지는 연습을 했다."
-        },
-        "vi": {
-          "prompt": "Trong buổi luyện tập bóng chày, người ném bóng đã luyện tập ném những quả bóng nhanh."
+          "prompt": "투수는 첫 타자에게 초구부터 빠른 공을 던졌다."
         },
         "my": {
-          "prompt": "ဘေ့စ်ဘောလေ့ကျင့်ခန်းမှာ ပစ်ချာက ဘောလုံးမြန်မြန်ပစ်တဲ့ လေ့ကျင့်ခန်းလုပ်ခဲ့တယ်။"
+          "prompt": "ဘောလုံးပစ်သူက ပထမဆုံး ရိုက်သူကို ပထမအကြိမ်ကတည်းက အရှိန်ပြင်းတဲ့ ဘောလုံး ပစ်လိုက်တယ်။"
+        },
+        "th": {
+          "prompt": "พิชเชอร์ขว้างลูกเร็วให้ผู้ตีคนแรกตั้งแต่ลูกแรก"
+        },
+        "vi": {
+          "prompt": "Tay ném đã ném một cú bóng nhanh ngay ở lượt ném đầu tiên cho tay đánh thứ nhất."
+        },
+        "zh": {
+          "prompt": "投手面对第一位打者，第一球就投了快球。"
+        },
+        "zh2": {
+          "prompt": "投手面對第一位打者，第一球就投了快速球。"
         },
         "hi": {
-          "prompt": "बेसबॉल अभ्यास में, पिचर ने तेज़ गेंद फेंकने का अभ्यास किया।"
+          "prompt": "पिचर ने पहले बल्लेबाज़ को पहली ही पिच पर तेज़ गेंद फेंकी।"
         }
       },
-      "prompt": "野球の練習で、ピッチャーが速い〔　〕を投げる練習をした。",
+      "prompt": "投手は最初の打者に、初〔　〕から速いボールを投げた。",
       "question": "〔　〕に入る言葉は？",
       "answer": "球",
       "choices": [
@@ -59110,40 +59110,40 @@
       "vocabId": "n3-v-1247",
       "i18n": {
         "en": {
-          "prompt": "The water pipes became old, and water started leaking from the joints."
+          "prompt": "Water began leaking from a joint in the old water pipe."
         },
         "ne": {
-          "prompt": "पानीको पाइप पुरानो भएर जोर्नीबाट पानी चुहिन थाल्यो।"
+          "prompt": "पुरानो भइसकेको पानीको पाइपको जोडबाट पानी चुहिन थाल्यो।"
         },
         "id": {
-          "prompt": "Pipa air sudah tua, dan air mulai bocor dari sambungannya."
+          "prompt": "Air mulai bocor dari sambungan pipa air yang sudah tua."
         },
         "th": {
-          "prompt": "ท่อประปาเก่าแล้ว น้ำเริ่มรั่วจากรอยต่อ"
+          "prompt": "น้ำเริ่มรั่วจากข้อต่อของท่อน้ำเก่า"
         },
         "zh": {
-          "prompt": "水管老化了，连接处开始漏水。"
+          "prompt": "老旧水管的接头开始漏水了。"
         },
         "zh2": {
-          "prompt": "水管老化了，連線處開始漏水。"
+          "prompt": "老舊水管的接頭開始漏水了。"
         },
         "bn": {
-          "prompt": "পানির পাইপ পুরনো হয়ে যাওয়ায়, জোড়া থেকে জল বের হতে শুরু করেছে।"
+          "prompt": "পুরোনো পানির পাইপের জোড়া দিয়ে পানি চুইয়ে পড়তে শুরু করল।"
         },
         "ko": {
-          "prompt": "수도관이 낡아서 연결 부분에서 물이 새기 시작했다."
+          "prompt": "낡은 수도관의 이음새에서 물이 새기 시작했다."
         },
         "vi": {
-          "prompt": "Ống nước đã cũ và bắt đầu rò rỉ nước từ các mối nối."
+          "prompt": "Nước bắt đầu rò rỉ từ chỗ nối của đường ống nước đã cũ."
         },
         "my": {
-          "prompt": "ရေပိုက်တွေ ဟောင်းနွမ်းလာပြီး အဆစ်နေရာတွေကနေ ရေတွေ စပြီး ယိုစိမ့်လာတယ်။"
+          "prompt": "ဟောင်းနေတဲ့ ရေပိုက်ဆက်တဲ့ နေရာကနေ ရေစယိုလာတယ်။"
         },
         "hi": {
-          "prompt": "पानी के पाइप पुराने हो गए थे, और जोड़ों से पानी रिसना शुरू हो गया था।"
+          "prompt": "पुराने पानी के पाइप के जोड़ से पानी रिसने लगा।"
         }
       },
-      "prompt": "水道の〔　〕が古くなって、つなぎ目から水がもれ始めた。",
+      "prompt": "古くなった水道〔　〕のつなぎ目から水がもれ始めた。",
       "question": "〔　〕に入る言葉は？",
       "answer": "管",
       "choices": [
@@ -60078,46 +60078,46 @@
       "vocabId": "n3-v-1268",
       "i18n": {
         "en": {
-          "prompt": "In the pasture, a flock of sheep is leisurely eating grass."
+          "prompt": "A cluster of tall buildings stretches in front of the station."
         },
         "ne": {
-          "prompt": "गोठमा, भेडाहरूको बथान आरामले घाँस खाइरहेको छ।"
+          "prompt": "स्टेसनअगाडि अग्ला भवनहरूको समूह फैलिएको छ।"
         },
         "id": {
-          "prompt": "Di padang rumput, kawanan domba sedang santai memakan rumput."
-        },
-        "th": {
-          "prompt": "ในทุ่งหญ้า ฝูงแกะกำลังกินหญ้าอย่างสบายอารมณ์"
-        },
-        "zh": {
-          "prompt": "牧场里，羊群悠闲地吃着草。"
-        },
-        "zh2": {
-          "prompt": "牧場裡，羊群悠閒地吃著草。"
+          "prompt": "Deretan gedung tinggi terbentang di depan stasiun."
         },
         "bn": {
-          "prompt": "খামারে, ভেড়ার পাল অলসভাবে ঘাস খাচ্ছে।"
+          "prompt": "স্টেশনের সামনে সারি সারি উঁচু ভবন রয়েছে।"
         },
         "ko": {
-          "prompt": "목장에서 양 떼가 한가롭게 풀을 뜯고 있다."
-        },
-        "vi": {
-          "prompt": "Trên đồng cỏ, đàn cừu đang thong thả gặm cỏ."
+          "prompt": "역 앞에는 높은 빌딩들이 빽빽하게 들어서 있다."
         },
         "my": {
-          "prompt": "ကျွဲနွားစားကျက်မှာ သိုးအုပ်တွေက အေးအေးဆေးဆေး မြက်စားနေကြပါတယ်။"
+          "prompt": "ဘူတာရုံရှေ့မှာ အထပ်မြင့်အဆောက်အအုံတွေ စုဝေးပြီး ကျယ်ကျယ်ပြန့်ပြန့် တည်ရှိနေတယ်။"
+        },
+        "th": {
+          "prompt": "อาคารสูงหลายหลังตั้งอยู่รวมกันเป็นบริเวณกว้างหน้าสถานี"
+        },
+        "vi": {
+          "prompt": "Một cụm tòa nhà cao tầng trải rộng trước nhà ga."
+        },
+        "zh": {
+          "prompt": "车站前是一片高楼。"
+        },
+        "zh2": {
+          "prompt": "車站前是一片高樓。"
         },
         "hi": {
-          "prompt": "चरागाह में, भेड़ों का झुंड आराम से घास खा रहा है।"
+          "prompt": "स्टेशन के सामने ऊँची इमारतों का एक समूह फैला हुआ है।"
         }
       },
-      "prompt": "牧場で、羊の〔　〕がのんびり草を食べている。",
+      "prompt": "駅前には高いビル〔　〕が広がっている。",
       "question": "〔　〕に入る言葉は？",
       "answer": "群",
       "choices": [
-        "列",
-        "山",
-        "束"
+        "席",
+        "面",
+        "枝"
       ],
       "verified": true
     },

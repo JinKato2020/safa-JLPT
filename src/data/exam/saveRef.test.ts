@@ -33,6 +33,17 @@ test('語daimon(表記/文脈規定/言い換え)も同様に vocab saveRef を�
   }
 });
 
+test('漢字読み・表記の復習カードには採点した読みを使う', () => {
+  const reading = questionForUnit('n3-v-642#kanji_read', () => 0);
+  assert.equal(reading?.choices[reading.answerIndex], 'うえ');
+  assert.deepEqual(reading?.saveRef, { type: 'vocab', id: 'n5-v-76' });
+
+  const monthly = questionForUnit('n5-v-616#orthography', () => 0);
+  assert.equal(monthly?.choices[monthly.answerIndex], '毎月');
+  assert.equal(monthly?.furiTarget, 'まいつき');
+  assert.equal(monthly?.saveRef, undefined, '「まいげつ」のカードを出さない');
+});
+
 test('文法daimon(grammar_form)で pointId が実在するbankは grammar saveRef を持つ', () => {
   const withPointId = BANK.find((b) => b.daimon === 'grammar_form' && b.pointId && GRAMMAR_IDS.has(b.pointId));
   assert.ok(withPointId, 'pointId解決可能なgrammar_form bankが見つからない');
@@ -74,6 +85,12 @@ test('用法(usage)は stem を語彙へ逆引きできれば vocab saveRef を�
   const q = questionForUnit(resolved!.id)!;
   assert.equal(q.saveRef!.type, 'vocab');
   assert.ok(VOCAB_IDS.has(q.saveRef!.id));
+});
+
+test('用法は同じ表記でも設問に示す読みの辞書カードを選ぶ', () => {
+  const q = questionForUnit('N3-V-Y-1030');
+  assert.match(q?.question ?? '', /音（おと）/);
+  assert.deepEqual(q?.saveRef, { type: 'vocab', id: 'n4-v-422' });
 });
 
 test('用法(usage)は大半が解決できる(解決率が高いことの回帰チェック)', () => {

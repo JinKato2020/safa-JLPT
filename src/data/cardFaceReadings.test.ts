@@ -1,6 +1,7 @@
 import { test } from 'node:test';
 import assert from 'node:assert/strict';
-import { cardFaceReadings, readingAboveUserLevel, levelRank, KANJI_CARDS } from './index';
+import { cardFaceReadings, formatKanjiReading, readingAboveUserLevel, levelRank, KANJI_CARDS } from './index';
+import { vocabIdForWord } from '../words/vocabIndex';
 
 // レベル適応の読みリスト: カード表面は「自分のレベル以下の読み」だけ。上の読みは詳細のみ。
 // 実データ(kanjiCards.json)を使って外/名の既知の振る舞いを固定する。
@@ -32,6 +33,14 @@ test('外: N3ユーザーはN3読み(ゲ/はず)も表面に出す', () => {
   const shown = cardFaceReadings('外', 'N3').map((r) => r.reading);
   assert.ok(shown.includes('ゲ'));
   assert.ok(shown.includes('はず'));
+});
+
+test('反の漢字カードは「反る（そる）」の見出しと録音を使う', () => {
+  const kun = cardFaceReadings('反', 'N3').find(row => row.type === 'kun');
+  assert.ok(kun);
+  assert.equal(formatKanjiReading('反', kun.reading, kun.type), 'そ（る）');
+  assert.deepEqual(kun.examples.map(({ word, reading }) => [word, reading]), [['反る', 'そる']]);
+  assert.equal(vocabIdForWord('反る', 'そる'), 'n3-v-569');
 });
 
 test('しきい値=max(ユーザー, 漢字レベル): 全カードで表面は空にならず、全読み⊆詳細', () => {

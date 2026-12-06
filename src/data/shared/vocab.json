@@ -4806,7 +4806,7 @@
   "category": "moji_goi",
   "type": "vocab",
   "word": "～人",
-  "reading": "～じん",
+  "reading": "～にん",
   "meaning": "counter for people",
   "tags": [
    "JLPT_5",
@@ -13496,7 +13496,7 @@
   "category": "moji_goi",
   "type": "vocab",
   "word": "いただく",
-  "reading": "頂く",
+  "reading": "いただく",
   "meaning": "-- extra-modest expression for たべる and のむ; humble expression for もらう --",
   "tags": [
    "Genki",
@@ -15994,7 +15994,7 @@
   "category": "moji_goi",
   "type": "vocab",
   "word": "お金持ち",
-  "reading": "かねもち",
+  "reading": "おかねもち",
   "meaning": "rich person",
   "tags": [
    "JLPT_N4"
@@ -17515,7 +17515,7 @@
   "level": "N4",
   "category": "moji_goi",
   "type": "vocab",
-  "word": "落す",
+  "word": "落とす",
   "reading": "おとす",
   "meaning": "to drop, to lose",
   "tags": [
@@ -18230,7 +18230,7 @@
   "level": "N4",
   "category": "moji_goi",
   "type": "vocab",
-  "word": "真中",
+  "word": "真ん中",
   "reading": "まんなか",
   "meaning": "middle, center",
   "tags": [
@@ -19179,7 +19179,7 @@
   "category": "moji_goi",
   "type": "vocab",
   "word": "氏",
-  "reading": "し",
+  "reading": "うじ",
   "meaning": "family name, lineage",
   "tags": [
    "JLPT_2",
@@ -21817,7 +21817,7 @@
   "type": "vocab",
   "word": "数",
   "reading": "すう",
-  "meaning": "number, figure",
+  "meaning": "number (in compounds such as 参加者数, participant count)",
   "tags": [
    "JLPT_2",
    "JLPT_3"
@@ -22261,7 +22261,7 @@
   "category": "moji_goi",
   "type": "vocab",
   "word": "刷る",
-  "reading": "",
+  "reading": "する",
   "meaning": "to print",
   "tags": [
    "JLPT_2",
@@ -22274,7 +22274,7 @@
   "category": "moji_goi",
   "type": "vocab",
   "word": "為る",
-  "reading": "",
+  "reading": "する",
   "meaning": "to do, to attempt",
   "tags": [
    "JLPT_2",
@@ -26514,7 +26514,7 @@
   "category": "moji_goi",
   "type": "vocab",
   "word": "反る",
-  "reading": "かえる",
+  "reading": "そる",
   "meaning": "to warp, to be warped, to curve",
   "tags": [
    "JLPT_2",
@@ -28601,8 +28601,8 @@
   "category": "moji_goi",
   "type": "vocab",
   "word": "気味",
-  "reading": "きみ",
-  "meaning": "-like, -looking, -looked",
+  "reading": "ぎみ",
+  "meaning": "suffix: slightly ~; showing signs of ~ (e.g. 風邪気味)",
   "tags": [
    "JLPT_2",
    "JLPT_3"
@@ -29876,7 +29876,7 @@
   "type": "vocab",
   "word": "下",
   "reading": "げ",
-  "meaning": "under, below, beneath",
+  "meaning": "lower volume or final part of a series (as in 下巻)",
   "tags": [
    "JLPT_2",
    "JLPT_3"
@@ -30539,7 +30539,7 @@
   "type": "vocab",
   "word": "後",
   "reading": "ご",
-  "meaning": "afterwards, since then",
+  "meaning": "suffix: after (a time or event, as in 食後)",
   "tags": [
    "JLPT_2",
    "JLPT_3"
@@ -36916,7 +36916,7 @@
   "type": "vocab",
   "word": "対",
   "reading": "たい",
-  "meaning": "pair, couple, set",
+  "meaning": "to; versus (in a score or ratio, as in 5対5)",
   "tags": [
    "JLPT_2",
    "JLPT_3"
@@ -37732,9 +37732,9 @@
   "level": "N3",
   "category": "moji_goi",
   "type": "vocab",
-  "word": "唯",
+  "word": "たった",
   "reading": "たった",
-  "meaning": "only, just",
+  "meaning": "only; just (emphasizing how small a number or amount is)",
   "tags": [
    "JLPT_2",
    "JLPT_3"
@@ -37851,7 +37851,7 @@
   "type": "vocab",
   "word": "度",
   "reading": "たび",
-  "meaning": "counter for occurrences",
+  "meaning": "each time; whenever",
   "tags": [
    "JLPT_2",
    "JLPT_3"
@@ -37929,7 +37929,7 @@
   "type": "vocab",
   "word": "偶",
   "reading": "たま",
-  "meaning": "even number; pair; by chance",
+  "meaning": "occasionally; rare (e.g. たまに, たまの休み)",
   "tags": [
    "JLPT_2",
    "JLPT_3"
@@ -40141,7 +40141,7 @@
   "type": "vocab",
   "word": "退く",
   "reading": "どく",
-  "meaning": "to retreat, to recede, to withdraw",
+  "meaning": "to move aside; to get out of the way",
   "tags": [
    "JLPT_2",
    "JLPT_3"
@@ -43602,7 +43602,7 @@
   "type": "vocab",
   "word": "無",
   "reading": "ぶ",
-  "meaning": "nothing, naught, nil, zero",
+  "meaning": "prefix: without; free from (e.g. 無事, 無礼)",
   "tags": [
    "JLPT_2",
    "JLPT_3"
@@ -43988,7 +43988,7 @@
   "category": "moji_goi",
   "type": "vocab",
   "word": "打つ",
-  "reading": "ぶつ",
+  "reading": "うつ",
   "meaning": "to hit, to strike",
   "tags": [
    "JLPT_2",
@@ -47010,7 +47010,7 @@
   "type": "vocab",
   "word": "振り",
   "reading": "ふり",
-  "meaning": "style, manner",
+  "meaning": "pretense; the act of pretending (e.g. 知らない振りをする)",
   "tags": [
    "JLPT_1",
    "JLPT_3"
