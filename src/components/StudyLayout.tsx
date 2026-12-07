@@ -10,6 +10,7 @@ type Props = Omit<ExamHeaderProps, 'count'> & {
   total: number;
   children: ReactNode;
   footer?: ReactNode;
+  headerExtra?: ReactNode;
   scrollKey?: string | number;
   /** 学習一覧は件数表示にし、問題を解く進捗とは分ける。 */
   countLabel?: string;
@@ -19,7 +20,7 @@ type Props = Omit<ExamHeaderProps, 'count'> & {
   scrollable?: boolean;
 };
 
-export default function StudyLayout({ current, total, children, footer, scrollKey, countLabel, showProgress = true, compactBody = false, scrollable = true, study = true, ...header }: Props) {
+export default function StudyLayout({ current, total, children, footer, headerExtra, scrollKey, countLabel, showProgress = true, compactBody = false, scrollable = true, study = true, ...header }: Props) {
   const c = useStudyColors(study);
   const simple = useSimpleMode();
   const showBanner = study && !simple;
@@ -31,6 +32,7 @@ export default function StudyLayout({ current, total, children, footer, scrollKe
       {showProgress && <View style={{ height: 4, backgroundColor: c.bgSoft }} accessible={false}>
         <View style={{ height: '100%', width: `${progress * 100}%`, backgroundColor: c.blue }} />
       </View>}
+      {headerExtra}
       {scrollable ? <ScrollView ref={scrollRef} contentContainerStyle={[styles.body, compactBody && styles.compactBody, showBanner && styles.compactTop]}>
         {showBanner && <StudySceneBanner />}
         {children}

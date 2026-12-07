@@ -28,6 +28,8 @@ import RubyText from '../components/RubyText';
 import { formatListeningScript } from '../listening/utterances';
 
 import PassageSetPlayer from '../components/PassageSetPlayer';
+import StudyGrowthCard, { useStudyXpStart } from '../components/StudyGrowthCard';
+import type { StudySkill } from '../store/studyXp';
 import AnswerFooter from '../components/AnswerFooter';
 
 import { listeningSource } from '../data/listeningAudio';
@@ -117,6 +119,12 @@ interface Answer { id: string; section: Sec; correct: boolean; picked?: number; 
 // 区分別の実測正誤を集計。moji_goi は大問で漢字(①②)/語彙(③④⑤)へ分割した追加キーも持つ(成績表レーダー用)。
 //  moji_goi 自体は得点計算(mockScoreEstimate)のため従来どおり残す。結果画面と履歴保存で同じ集計を使う。
 const KANJI_DAIMON_SET = new Set<Daimon>(['kanji_read', 'orthography']);
+function mockSkill(answer: Answer): StudySkill {
+  if (answer.section === 'choukai') return 'listening';
+  if (answer.section === 'dokkai') return 'reading';
+  if (answer.section === 'bunpou') return 'grammar';
+  return answer.daimon && KANJI_DAIMON_SET.has(answer.daimon) ? 'kanji' : 'vocab';
+}
 function tallyByCat(answers: { section: Sec; correct: boolean; daimon?: Daimon }[]): Record<string, { c: number; t: number }> {
   const out: Record<string, { c: number; t: number }> = {};
   const bump = (k: string, correct: boolean) => { (out[k] ||= { c: 0, t: 0 }).t++; if (correct) out[k].c++; };
@@ -179,6 +187,7 @@ function MockPlayer() {
   const preview = route.params?.preview; // 開発者確認用: 'pass'/'fail' で終了→合否画面を直接表示
   const state = useAppState();
   const { mockAnswer, recordMockResult, addToMyList, spendMockTicket } = useAppActions();
+  const xpStart = useStudyXpStart();
   const c = useColors();
   const t = useT();
   const { width: winW, height: winH } = useWindowDimensions();
@@ -309,7 +318,7 @@ function MockPlayer() {
         );
         return [...prev, ...miss];
       });
-      if (pend) { mockAnswer(pend.id, pend.correct); pendingRef.current = null; }
+      if (pend) { mockAnswer(pend.id, pend.correct, mockSkill(pend)); pendingRef.current = null; }
       sectionDone(); // ★制限時間に達したら休憩画面へ強制移動(最後の科目なら模試終了へ)
     };
     tick();
@@ -611,7 +620,7 @@ function MockPlayer() {
                 <View style={s.detailBtnWrap}>
                   <Pressable
                     style={s.detailBtn}
-                    onPress={() => nav.navigate('MockResultDetail', { level, byCat, passed, elapsedMs: elapsed })}
+                    onPress={() => nav.navigate('MockResultDetail', { level, byCat, passed, elapsedMs: elapsed, xpStart })}
                   >
                     <Text style={s.detailBtnT}>{t('mock.see_details_btn')}</Text>
                   </Pressable>
@@ -643,6 +652,7 @@ function MockPlayer() {
           {/* 要約シートはJFTのみ(成績表画面が無いため)。JLPTは合否画面=ボタンのみ→模試成績表へ一元化。 */}
           {!preview && isJft && (
           <View style={s.statsSheet}>
+          <StudyGrowthCard start={xpStart} />
           <View style={s.resultHero}>
             {isJft && jftSc ? (
               <>
@@ -745,7 +755,7 @@ function MockPlayer() {
     // 「次へ」で回答を確定(選び直し可・ここで採点/記録)。passage-setはPassageSetPlayer側で採点済み。
     const pend = pendingRef.current;
     if (pend && !answers.some((a) => a.id === pend.id)) {
-      mockAnswer(pend.id, pend.correct);
+      mockAnswer(pend.id, pend.correct, mockSkill(pend));
       setAnswers((a) => [...a, pend]);
     }
     pendingRef.current = null;

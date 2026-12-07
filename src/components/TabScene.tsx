@@ -62,18 +62,18 @@ export function BottomIconBar({ children, onLayout }: { children: React.ReactNod
 
 // 小アイコンボタン: 丸縁(区分色)＋グリフ or Ionicon＋極小ラベル。任意で件数バッジ。
 // active=そのボタンのカード(ポップオーバー)が開いている時のハイライト。
-export function TabIconButton({ glyph, icon, label, accent, count, active, onPress }: {
-  glyph?: string; icon?: React.ComponentProps<typeof Ionicons>['name']; label: string; accent: string; count?: number; active?: boolean; onPress: () => void;
+export function TabIconButton({ glyph, icon, label, accent, count, active, labelLines = 1, onPress }: {
+  glyph?: string; icon?: React.ComponentProps<typeof Ionicons>['name']; label: string; accent: string; count?: number; active?: boolean; labelLines?: 1 | 2; onPress: () => void;
 }) {
   const simple = useSimpleMode();
   const c = useColors();
   return (
-    <Pressable onPress={onPress} style={({ pressed }) => [styles.btn, pressed && styles.btnPressed]} accessibilityLabel={label}>
+    <Pressable onPress={onPress} style={({ pressed }) => [styles.btn, pressed && styles.btnPressed]} accessibilityLabel={label} accessibilityRole="button">
       <View style={[styles.circle, { borderColor: accent }, active && { borderWidth: 3, backgroundColor: '#fff', transform: [{ translateY: -3 }] }]}>
         {icon ? <Ionicons name={icon} size={20} color={accent} /> : <Text style={[styles.glyph, { color: accent }]}>{glyph}</Text>}
         {count != null && count > 0 ? <Text style={[styles.badge, { backgroundColor: accent }]}>{count}</Text> : null}
       </View>
-      <Text style={[styles.btnLabel, simple && { color: c.ink, textShadowColor: 'transparent' }]} numberOfLines={1}>{label}</Text>
+      <Text style={[styles.btnLabel, simple && { color: c.ink, textShadowColor: 'transparent' }]} numberOfLines={labelLines}>{label}</Text>
     </Pressable>
   );
 }
@@ -86,6 +86,7 @@ export type TabEntry = {
   glyph?: string;
   icon?: React.ComponentProps<typeof Ionicons>['name'];
   label: string;        // ボタンのラベル
+  labelLines?: 1 | 2;
   accent: string;
   count?: number;       // ボタンの件数バッジ(任意)
   disabled?: boolean;   // 無効化(例: 模試ロック中)
@@ -103,6 +104,7 @@ export function PopoverBar({ entries }: { entries: TabEntry[] }) {
           glyph={e.glyph}
           icon={e.icon}
           label={e.label}
+          labelLines={e.labelLines}
           accent={e.accent}
           count={e.count}
           onPress={() => { if (!e.disabled) e.onGo?.(); }}
@@ -185,7 +187,7 @@ export function ImmersiveTab({ source, blinkSource, scrim = 0, title, entries, h
           </>
         ) : null}
         {/* 下端アイコン列のすぐ上に置くCTA等。カードを開いている間は隠して、同じ場所にカードを出す。 */}
-        {aboveBar && !activeEntry ? aboveBar : null}
+        {aboveBar && !activeEntry ? <View pointerEvents="box-none" style={[StyleSheet.absoluteFill, { bottom: Math.max(0, iconBarHeight + 16 - 84) }]}>{aboveBar}</View> : null}
         <BottomIconBar onLayout={({ nativeEvent }) => setIconBarHeight(nativeEvent.layout.height)}>
           {entries.filter((e) => !e.hidden).map((e) => (
             <TabIconButton
@@ -193,6 +195,7 @@ export function ImmersiveTab({ source, blinkSource, scrim = 0, title, entries, h
               glyph={e.glyph}
               icon={e.icon}
               label={e.label}
+              labelLines={e.labelLines}
               accent={e.accent}
               count={e.count}
               active={openKey === e.key && !!e.renderCard}
@@ -244,7 +247,7 @@ const styles = StyleSheet.create({
     flexDirection: 'row', justifyContent: 'space-around', alignItems: 'flex-end',
     paddingHorizontal: 2,
   },
-  btn: { flex: 1, alignItems: 'center', gap: 3, paddingHorizontal: 2 },
+  btn: { flex: 1, minWidth: 0, alignItems: 'center', gap: 3, paddingHorizontal: 2 },
   btnPressed: { transform: [{ scale: 0.93 }], opacity: 0.85 },
   circle: {
     width: 44, height: 44, borderRadius: 22, borderWidth: 2, alignItems: 'center', justifyContent: 'center',
@@ -252,7 +255,7 @@ const styles = StyleSheet.create({
     shadowColor: '#000', shadowOpacity: 0.35, shadowRadius: 6, shadowOffset: { width: 0, height: 2 }, elevation: 4,
   },
   glyph: { fontSize: 23, fontWeight: '900' },
-  btnLabel: { fontSize: 10.5, fontWeight: '800', color: '#fff', textShadowColor: 'rgba(0,0,0,0.7)', textShadowOffset: { width: 0, height: 1 }, textShadowRadius: 3 },
+  btnLabel: { maxWidth: '100%', textAlign: 'center', fontSize: 10.5, fontWeight: '800', color: '#fff', textShadowColor: 'rgba(0,0,0,0.7)', textShadowOffset: { width: 0, height: 1 }, textShadowRadius: 3 },
   badge: { position: 'absolute', top: -4, right: -6, minWidth: 16, fontSize: 10, fontWeight: '800', color: '#fff', borderRadius: 8, paddingHorizontal: 4, textAlign: 'center', overflow: 'hidden' },
   // ポップオーバー(タップしたアイコンの上に出るカード)。
   // popScrim=カードの外側全面をタップで閉じる薄暗幕(ボタン列の上まで)。

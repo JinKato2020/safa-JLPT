@@ -12,6 +12,7 @@ import { Ionicons } from '@expo/vector-icons';
 import { useT } from '../i18n';
 import { spacing, radius, type as ty, useColors, type ThemeColors } from '../theme';
 import { useAppState } from '../store/store';
+import StudyGrowthCard from '../components/StudyGrowthCard';
 import { mockScoreEstimate } from '../store/selectors';
 import { relativePositionFor, isOfficialLevel } from '../ladder/relativePosition';
 import {
@@ -137,7 +138,7 @@ export default function MockResultScreen() {
   const route = useRoute<RouteProp<RootStackParamList, 'MockResultDetail'>>();
   const state = useAppState();
   const { width: winW } = useWindowDimensions();
-  const { level, byCat, passed, elapsedMs } = route.params;
+  const { level, byCat, passed, elapsedMs, xpStart } = route.params;
 
   const chartW = winW - spacing.md * 2 - spacing.md * 2; // 画面パディング＋カードパディング
 
@@ -188,6 +189,7 @@ export default function MockResultScreen() {
           <Pressable onPress={() => nav.goBack()} hitSlop={12}><Ionicons name="close" size={26} color={c.mute} /></Pressable>
         </View>
         <ScrollView contentContainerStyle={s.scroll} showsVerticalScrollIndicator={false}>
+          {xpStart && <StudyGrowthCard start={xpStart} />}
           {/* 総合判定ヒーロー */}
           <View style={s.hero}>
             <View style={s.heroTop}>

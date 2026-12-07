@@ -8,6 +8,7 @@ import * as Haptics from 'expo-haptics';
 import { Ionicons } from '@expo/vector-icons';
 import { spacing, radius, type as ty, type ThemeColors } from '../theme';
 import { useStudyColors, studyPaper, StudySceneBanner } from '../components/StudyPresentation';
+import StudyGrowthCard, { useStudyXpStart } from '../components/StudyGrowthCard';
 import { useAppState, useAppActions } from '../store/store';
 import { kanjiListFor, kanjiInfo } from '../kakitori/list';
 import { kakitoriReadingLine } from '../kakitori/prompt';
@@ -68,6 +69,7 @@ export default function KakitoriScreen() {
   const route = useRoute<RouteProp<RootStackParamList, 'Kakitori'>>();
   const state = useAppState();
   const { recordKakitori } = useAppActions();
+  const xpStart = useStudyXpStart();
   const c = useStudyColors();
   const t = useT();
   const s = makeStyles(c);
@@ -264,8 +266,11 @@ export default function KakitoriScreen() {
   if (done) {
     return (
       <SafeAreaView style={s.c} edges={['top', 'bottom']}>
-        <View style={s.center}><Text style={s.doneEmoji}>🎉</Text><Text style={s.doneTxt}>{t('learntestsession.done_title')}</Text>
-          <Pressable style={s.doneBtn} onPress={() => nav.goBack()}><Text style={s.doneBtnTxt}>{t('learntestsession.back_home')}</Text></Pressable></View>
+        <ScrollView contentContainerStyle={[s.center, s.doneContent]}>
+          <Text style={s.doneEmoji}>🎉</Text><Text style={s.doneTxt}>{t('learntestsession.done_title')}</Text>
+          <StudyGrowthCard start={xpStart} />
+          <Pressable accessibilityRole="button" style={s.doneBtn} onPress={() => nav.goBack()}><Text style={s.doneBtnTxt}>{t('learntestsession.back_home')}</Text></Pressable>
+        </ScrollView>
       </SafeAreaView>
     );
   }
@@ -358,6 +363,7 @@ export default function KakitoriScreen() {
 const makeStyles = (c: ThemeColors) => StyleSheet.create({
   c: { flex: 1, backgroundColor: c.bg },
   center: { flex: 1, alignItems: 'center', justifyContent: 'center', gap: spacing.md },
+  doneContent: { flex: undefined, flexGrow: 1, padding: spacing.lg },
   doneEmoji: { fontSize: 56 }, doneTxt: { fontSize: ty.h2, fontWeight: '800', color: c.ink, textAlign: 'center' },
   doneBtn: { marginTop: spacing.md, paddingVertical: spacing.sm, paddingHorizontal: spacing.xl, borderRadius: radius.md, backgroundColor: c.blue },
   doneBtnTxt: { color: '#fff', fontWeight: '800', fontSize: ty.body },

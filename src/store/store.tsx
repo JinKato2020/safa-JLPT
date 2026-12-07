@@ -12,6 +12,8 @@ import { recordAnswer, sendEvent } from '../telemetry/telemetry';
 import { loadState, saveState, clearState } from './storage';
 import type { ShopKind } from './wallet';
 import type { PurchaseAccess } from '../pro/levelPurchases';
+import type { StudySkill } from './studyXp';
+import type { TrialRecord } from '../ladder/timeTrial';
 
 const StateCtx = createContext<AppState>(INITIAL_STATE);
 const DispatchCtx = createContext<Dispatch<Action>>(() => undefined);
@@ -69,20 +71,22 @@ export function useAppActions() {
   const dispatch = useContext(DispatchCtx);
   return {
     setSettings: (patch: Partial<Settings>) => { void sendEvent('setting_changed', patch as Record<string, unknown>); dispatch({ type: 'SET_SETTINGS', patch }); },
-    quizAnswer: (itemId: string, correct: boolean, weakness = false) => {
+    quizAnswer: (itemId: string, correct: boolean, weakness = false, skill?: StudySkill) => {
       recordAnswer(itemId, correct); // 全回答を匿名記録(問題別正答率の資源化)
-      dispatch({ type: 'QUIZ_ANSWER', itemId, correct, weakness, now: Date.now() });
+      dispatch({ type: 'QUIZ_ANSWER', itemId, correct, weakness, skill, now: Date.now() });
       if (correct) dispatch({ type: 'ADD_POINTS', amount: 2, now: Date.now(), cap: true });
     },
-    mockAnswer: (itemId: string, correct: boolean) => {
+    mockAnswer: (itemId: string, correct: boolean, skill?: StudySkill) => {
       recordAnswer(itemId, correct);
-      dispatch({ type: 'MOCK_ANSWER', itemId, correct, now: Date.now() });
+      dispatch({ type: 'MOCK_ANSWER', itemId, correct, skill, now: Date.now() });
       if (correct) dispatch({ type: 'ADD_POINTS', amount: 2, now: Date.now(), cap: true });
     },
     recordMockResult: (result: MockResult) => {
       dispatch({ type: 'RECORD_MOCK', result });
       dispatch({ type: 'ADD_POINTS', amount: 50, now: Date.now(), cap: true }); // 模試完了
     },
+    recordTrialBest: (key: string, record: TrialRecord) => dispatch({ type: 'RECORD_TRIAL_BEST', key, record, now: Date.now() }),
+    completeXpLesson: (key: string, skill: 'kanji' | 'grammar') => dispatch({ type: 'COMPLETE_XP_LESSON', key, skill, now: Date.now() }),
     recordKakitori: (char: string, step: number, score: number, opts?: { skipped?: boolean; now?: number }) => {
       dispatch({ type: 'KAKITORI_PROGRESS', char, step, score, skipped: opts?.skipped, now: opts?.now });
       if (step >= 3 && !opts?.skipped && score >= 2) dispatch({ type: 'ADD_POINTS', amount: 5, now: Date.now(), cap: true }); // 漢字マスター

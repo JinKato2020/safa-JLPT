@@ -14,12 +14,16 @@ import type { PurchaseAccess } from '../pro/levelPurchases';
 import { recordDecay } from '../story/decay';
 import { recordQualifyingDay } from '../referral/trigger';
 import { migrateProblemProgress } from './problemIdMigration';
+import { isTrialBest, type TrialRecord } from '../ladder/timeTrial';
+import { addStudyXp, type StudySkill } from './studyXp';
 
 export type Action =
   | { type: 'HYDRATE'; state: AppState }
   | { type: 'SET_SETTINGS'; patch: Partial<Settings> }
-  | { type: 'QUIZ_ANSWER'; weakness?: boolean; itemId: string; correct: boolean; now: number }
-  | { type: 'MOCK_ANSWER'; itemId: string; correct: boolean; now: number }
+  | { type: 'QUIZ_ANSWER'; weakness?: boolean; itemId: string; correct: boolean; now: number; skill?: StudySkill }
+  | { type: 'MOCK_ANSWER'; itemId: string; correct: boolean; now: number; skill?: StudySkill }
+  | { type: 'COMPLETE_XP_LESSON'; key: string; skill: 'kanji' | 'grammar'; now: number }
+  | { type: 'RECORD_TRIAL_BEST'; key: string; record: TrialRecord; now: number }
   | { type: 'RECORD_MOCK'; result: MockResult }
   | { type: 'KAKITORI_PROGRESS'; char: string; step: number; score: number; skipped?: boolean; now?: number }
   | { type: 'ADD_TO_MY_LIST'; ref: SaveRef }
@@ -87,6 +91,12 @@ function grammarNovelty(state: AppState, unit: string): { mul: number; gFmt: Rec
   return { mul, gFmt: { ...gFmt, [key]: n + 1 } };
 }
 
+function answerSkill(unit: string, targets: ReturnType<typeof facetsForUnit>): StudySkill {
+  if (targets.some(target => target.facet === 'grammar')) return 'grammar';
+  if (/(?:#(?:kanji_read|orthography|krecog_\w+|kdiscrim_form)$)|(?:^N[1-5]-V-[KH]-)/.test(unit)) return 'kanji';
+  return 'vocab';
+}
+
 function reduceCore(state: AppState, action: Action): AppState {
   switch (action.type) {
     case 'HYDRATE':
@@ -102,21 +112,34 @@ function reduceCore(state: AppState, action: Action): AppState {
       // 面別マスタリーへも合流(additive・従来のitems記録は維持)。統合復習/予想得点の正本。
       // 文法は出題形式noveltyで更新強度を可変(少ない形式ほど強く)。
       const { mul: gMul, gFmt } = grammarNovelty(state, action.itemId);
-      const mastery = recordFacet(state.mastery ?? {}, facetsForUnit(action.itemId), action.correct, 'practice', action.now, gMul);
-      const withDay = withStudyDay({ ...state, items: { ...state.items, [action.itemId]: next }, mastery, gFmt }, action.now);
+      const targets = facetsForUnit(action.itemId);
+      const mastery = recordFacet(state.mastery ?? {}, targets, action.correct, 'practice', action.now, gMul);
+      const xp = addStudyXp(state, action.skill ?? answerSkill(action.itemId, targets), action.correct ? 5 : 2);
+      const withDay = withStudyDay({ ...xp, items: { ...state.items, [action.itemId]: next }, mastery, gFmt }, action.now);
       // 1問正解=2貝は quizAnswer 側の ADD_POINTS で付与(MOCK_ANSWERと同経路)。ここで足すと二重取りになるため学習日の記録だけ返す。
       return withDay;
     }
     case 'MOCK_ANSWER': {
       // 模試は「その項目が初見(state.itemsに無い)のときだけ」evidenceに記録(初見保証で正当=模試は常に初見プール)。
       // 既出(万一の再出題)は学習日のみ→暗記/再出題の水増しを防ぐ。台帳/非台帳(kb-/usg-/moji)を問わず統一。
-      if (state.items[action.itemId]) return withStudyDay(state, action.now);
+      const targets = facetsForUnit(action.itemId);
+      const xp = addStudyXp(state, action.skill ?? answerSkill(action.itemId, targets), action.correct ? 5 : 2);
+      if (state.items[action.itemId]) return withStudyDay(xp, action.now);
       const next = recordMock(newItemState(action.now), action.correct, action.now);
       // 面へも合流(初見時のみ=itemsと同条件。mockは重み5)。文法は形式noveltyで更新強度を可変。
       const { mul: gMul, gFmt } = grammarNovelty(state, action.itemId);
-      const mastery = recordFacet(state.mastery ?? {}, facetsForUnit(action.itemId), action.correct, 'mock', action.now, gMul);
-      return withStudyDay({ ...state, items: { ...state.items, [action.itemId]: next }, mastery, gFmt }, action.now);
+      const mastery = recordFacet(state.mastery ?? {}, targets, action.correct, 'mock', action.now, gMul);
+      return withStudyDay({ ...xp, items: { ...state.items, [action.itemId]: next }, mastery, gFmt }, action.now);
     }
+    case 'COMPLETE_XP_LESSON': {
+      if (state.completedXpLessons?.[action.key]) return state;
+      const next = addStudyXp(state, action.skill, 5);
+      return { ...next, completedXpLessons: { ...state.completedXpLessons, [action.key]: true } };
+    }
+    case 'RECORD_TRIAL_BEST':
+      return isTrialBest(action.record, state.trialBests?.[action.key])
+        ? { ...state, trialBests: { ...state.trialBests, [action.key]: action.record } }
+        : state;
     case 'RECORD_MOCK':
       return { ...state, mockHistory: [...(state.mockHistory ?? []), action.result].slice(-60) };
     case 'KAKITORI_PROGRESS': {
@@ -124,7 +147,8 @@ function reduceCore(state: AppState, action: Action): AppState {
       // 書き取りは「練習ツール」＝面(マスタリー)には計上しない(ユーザー方針2026-08-26)。
       // 手書き産出は難度が高く到達も遅いので、漢字の「覚えた」判定は 読み/意味/聞き取り/形 の4面で測る。
       // 書き取り自身の進捗(★/SRS due)は state.kakitori に従来どおり残る(練習の記録として)。
-      return { ...state, kakitori: { ...map, [action.char]: applyKakitoriProgress(map[action.char], action) } };
+      const xp = action.step >= 3 && !action.skipped ? addStudyXp(state, 'writing', 5) : state;
+      return { ...xp, kakitori: { ...map, [action.char]: applyKakitoriProgress(map[action.char], action) } };
     }
     case 'ADD_TO_MY_LIST':
       return { ...state, myList: toggleMyList(state.myList ?? [], action.ref) };

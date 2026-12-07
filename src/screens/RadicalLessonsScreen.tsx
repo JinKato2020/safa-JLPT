@@ -12,7 +12,9 @@ import { playVocab, stopVocab } from '../data/vocabAudio';
 import { vocabIdForWord } from '../words/vocabIndex';
 import { WebView, type WebViewMessageEvent } from 'react-native-webview';
 import { useT, useUiLang } from '../i18n';
-import { useAppState } from '../store/store';
+import { useAppActions, useAppState } from '../store/store';
+import StudyGrowthCard from '../components/StudyGrowthCard';
+import { EMPTY_STUDY_XP, type StudyXp } from '../store/studyXp';
 import { sendEvent } from '../telemetry/telemetry';
 import { spacing, useColors } from '../theme';
 
@@ -25,13 +27,16 @@ export default function RadicalLessonsScreen() {
   const colors = useColors();
   const t = useT();
   const uiLang = useUiLang();
-  const level = useAppState().settings.level;
+  const state = useAppState();
+  const level = state.settings.level;
+  const { completeXpLesson } = useAppActions();
   const language = uiLang;
   
   const [template, setTemplate] = useState<string>();
   const [failed, setFailed] = useState(false);
   const [attempt, setAttempt] = useState(0);
   const [lessonOpen, setLessonOpen] = useState(false);
+  const [xpStart, setXpStart] = useState<StudyXp>();
   const completed = useRef<Record<string, boolean>>({});
   const audioGeneration = useRef(0);
   const webView = useRef<WebView>(null);
@@ -44,6 +49,7 @@ export default function RadicalLessonsScreen() {
     void stopVocab();
     webView.current?.injectJavaScript(`location.hash=${JSON.stringify(level)};true;`);
     setLessonOpen(false);
+    setXpStart(undefined);
   }
 
   // Covers Android system back and iOS back gestures as well as our header.
@@ -86,6 +92,7 @@ export default function RadicalLessonsScreen() {
     const { type, id, word } = message;
     if (type === 'menu' && message.level === level) {
       setLessonOpen(false);
+      setXpStart(undefined);
     } else if (type === 'stop-audio') {
       audioGeneration.current++;
       void Speech.stop();
@@ -118,9 +125,12 @@ export default function RadicalLessonsScreen() {
     } else if (typeof id === 'string' && /^[a-z0-9-]{1,32}$/.test(id)) {
       if (type === 'view' && (message.level === level)) {
         setLessonOpen(true);
+        setXpStart(undefined);
         void sendEvent('screen_view', { name: 'RadicalLessons', content: `RadicalLesson:${id}` }, level);
-      } else if (type === 'complete') {
+      } else if (type === 'complete' && !completed.current[id]) {
         completed.current[id] = true;
+        setXpStart(state.studyXp ?? EMPTY_STUDY_XP);
+        completeXpLesson(`radical:${id}`, 'kanji');
         void AsyncStorage.setItem(PROGRESS_KEY, JSON.stringify(completed.current)).catch(() => {});
       }
     }
@@ -154,6 +164,7 @@ export default function RadicalLessonsScreen() {
       ) : (
         <View style={styles.center}><ActivityIndicator color={colors.blue} /></View>
       )}
+      {lessonOpen && xpStart && <View style={styles.growth}><StudyGrowthCard start={xpStart} /></View>}
     </SafeAreaView>
   );
 }
@@ -164,4 +175,5 @@ const styles = StyleSheet.create({
   back: { fontSize: 36, paddingHorizontal: spacing.xs },
   title: { fontSize: 17, fontWeight: '700', flexShrink: 1 },
   center: { flex: 1, alignItems: 'center', justifyContent: 'center' },
+  growth: { padding: spacing.sm },
 });

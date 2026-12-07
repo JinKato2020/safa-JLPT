@@ -26,7 +26,7 @@ export type RootStackParamList = {
   MockIntro: { full?: boolean } | undefined; // 模試の説明(いきなり始めず遷移)。案内キャラ＋目安
   Mock: { full?: boolean; preview?: 'pass' | 'fail' } | undefined; // ミニ/フル模試(本番形式・弱点ヒートマップ)。preview=開発者用に終了画面(合格/不合格)を直接表示
   // 模試成績表(詳細結果)。合否画面の「詳細結果を見る」から遷移。JLPT専用。区分別実測(byCat)から得点/相対位置/偏差値をその場で算出。
-  MockResultDetail: { level: Level; byCat: Record<string, { c: number; t: number }>; passed: boolean; elapsedMs: number };
+  MockResultDetail: { level: Level; byCat: Record<string, { c: number; t: number }>; passed: boolean; elapsedMs: number; xpStart?: import('../store/studyXp').StudyXp };
   Reading: { subtype?: ReadingSubtype; title?: string } | undefined;   // 読解(小区分つき)。title=大問名ヘッダー
   PassageGrammar: { title?: string } | undefined; // 文章の文法(大問⑧・セット形式=1文章＋5設問。passageGrammar.json)。title=大問名ヘッダー
   Listening: { subtype?: ListeningSubtype; title?: string } | undefined; // 聴解(小区分つき)。title=大問名ヘッダー
@@ -38,7 +38,7 @@ export type RootStackParamList = {
   KanjiRecognition: { mode?: 'mean' | 'read' } | undefined; // 漢字認識テスト(字を単独提示→意味/読み4択)。mode=意味/読みを別ボタンに分離
   KanjiForm: undefined; // 漢字の形の弁別テスト(似た字4択→正しい字を選ぶ・form面)
   RadicalLessons: undefined;
-  WordDrill: { kind: import('../ladder/wordDrill').DrillKind | 'practiceMix' | 'examMix' | 'weaknessMix'; level?: Level };
+  WordDrill: { kind: import('../ladder/wordDrill').DrillKind | 'practiceMix' | 'examMix' | 'weaknessMix'; level?: Level; timeTrial?: boolean };
   PosterList: undefined; // ポスター朗読のテーマ選択(単語タブ→語彙カード「ポスター朗読」から)
   PosterAudio: { lessonId?: string } | undefined; // ポスター朗読(画像＋カードをハイライトしながら母語→日本語で連続再生)
   // バグ・不具合の報告フォーム。入口=設定タブ「サポート・規約」/ 各問題画面ヘッダーの⚠報告。

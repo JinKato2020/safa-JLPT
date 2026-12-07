@@ -48,6 +48,7 @@ export default function StudyHomeScreen() {
         scrim={0.12}
         entries={[
           ...CATS.map((x) => ({ key: x.cat, glyph: x.glyph, label: x.labelKey ? t(x.labelKey) : t(prof.catLabel[x.cat]), accent: x.accent, renderCard: () => <CategoryCard cat={x.cat} /> })),
+          { key: 'timeTrial', icon: 'timer-outline', label: t('trial.title'), labelLines: 2, accent: '#9c671f', onGo: () => nav.navigate('WordDrill', { kind: 'examMix', timeTrial: true }) },
         ] as TabEntry[]}
         aboveBar={
           <View style={[tabChallengePlacement, styles.actions]}>

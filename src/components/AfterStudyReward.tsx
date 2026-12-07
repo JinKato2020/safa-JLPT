@@ -27,6 +27,8 @@ import RubyText from './RubyText';
 import { useT } from '../i18n';
 import { sendEvent, sendFirstSessionOnce } from '../telemetry/telemetry';
 import type { StudiedWord, StudiedQuestion } from '../data/studiedWords';
+import StudyGrowthCard from './StudyGrowthCard';
+import type { StudyXp } from '../store/studyXp';
 
 export type { StudiedWord } from '../data/studiedWords';
 
@@ -35,7 +37,7 @@ const SHELLS_PER_SESSION = 20; // 1学習=満点20貝。問題数に依らず「
 // 学習後の桜コメントの締め(ねぎらい)。多言語化: 台詞は i18n キー voice.close_end.1..8(ja正本)。renderVoice で解決。
 const AFTER_CLOSER_COUNT = 8;
 
-export default function AfterStudyReward({ words = [], reviewByRef, reviewList, studyAttempts, shellsEarned = 0, scored = 0, accuracy, correct, total, mode, seed, review = false }: {
+export default function AfterStudyReward({ words = [], reviewByRef, reviewList, studyAttempts, shellsEarned = 0, scored = 0, accuracy, correct, total, xpStart, completed = true, mode, seed, review = false }: {
   words?: StudiedWord[];
   reviewByRef?: Record<string, StudiedQuestion>; // 語ごとの正誤表(単語帳)行→問題の見直しへ(文字語彙・文法)。ref(type:id)→スナップショット
   reviewList?: StudiedQuestion[]; // 語に紐づかない問題(読解・聴解)の見直し一覧。順番どおり。
@@ -45,6 +47,8 @@ export default function AfterStudyReward({ words = [], reviewByRef, reviewList, 
   accuracy?: number;    // 正解率%(◯問正解 と 貝 の正規化に使う)
   correct?: number;     // 正解数(◯問正解の表示。無ければ accuracy×total から概算)
   total?: number;       // 出題数(◯問中。無ければ scored)
+  xpStart?: StudyXp;
+  completed?: boolean;
   mode: string;
   seed?: number;
   review?: boolean;     // 私の単語帳の「復習する」= true。記憶した(正解)語だけ確認の上で外せる。
@@ -62,18 +66,19 @@ export default function AfterStudyReward({ words = [], reviewByRef, reviewList, 
 
   // 今日はじめての学習=30貝。この学習が今日の最初か(=まだ未付与か)をマウント時に固定。
   const dailyKey = 'dailyFirst-' + dayStr(Date.now());
-  const [grantedDaily] = useState(() => !(state.claimedMilestones ?? []).includes(dailyKey));
+  const [grantedDaily] = useState(() => completed && !(state.claimedMilestones ?? []).includes(dailyKey));
 
   // ②貝: 1学習=満点20貝。正解数/問題数×20を最後に切り上げ・上限20(全問正解ならどの大問でも20貝。10問なら1問2貝, 4問なら1問5貝)。
   const acc = accuracy ?? 0;
   const totalN = total ?? scored ?? 0;
   const correctN = correct ?? Math.round((totalN * acc) / 100);
-  const targetShells = totalN > 0 ? Math.min(SHELLS_PER_SESSION, Math.ceil((correctN * SHELLS_PER_SESSION) / totalN)) : 0;
+  const targetShells = completed ? (totalN > 0 ? Math.min(SHELLS_PER_SESSION, Math.ceil((correctN * SHELLS_PER_SESSION) / totalN)) : 0) : shellsEarned;
   // 毎問付与ぶん(shellsEarned)との差だけを上乗せ=最終的にこの学習の貝が targetShells になる(不足時のみ加算)。
   const topUp = Math.max(0, targetShells - shellsEarned);
 
   // 匿名計測＋ご褒美カウンタ+1(毎回=イラスト順送りの種)＋貝の不足分＋今日はじめてなら30貝を1回だけ。
   useEffect(() => {
+    if (!completed) return;
     if (totalN > 0 && state.settings.telemetry !== false) {
       void sendEvent('session_complete', { mode, scored, total: totalN, sessionId: route.key }, state.settings.level);
     }
@@ -135,6 +140,8 @@ export default function AfterStudyReward({ words = [], reviewByRef, reviewList, 
 
   return (
     <View style={s.wrap}>
+      {xpStart && <StudyGrowthCard start={xpStart} />}
+
       {/* ① イラスト(毎回・順送り)＋桜のねぎらい */}
       {img && (
         <View style={[s.imgFrame, { width: frameW, height: frameH }]}>
@@ -147,7 +154,7 @@ export default function AfterStudyReward({ words = [], reviewByRef, reviewList, 
         </View>
       )}
 
-      <ReviewFeedbackCard completed={totalN > 0} />
+      <ReviewFeedbackCard completed={completed && totalN > 0} />
 
       {/* ② 獲得した貝(毎回)。合計を主役に大きく→正解内訳/ボーナスは小さな数字の小計で下に添える。 */}
       <View style={s.shellCard}>
@@ -174,9 +181,9 @@ export default function AfterStudyReward({ words = [], reviewByRef, reviewList, 
               <Text style={s.shellBonusVal}>＋30</Text>
             </View>
           </View>
-        ) : (
+        ) : completed ? (
           <Text style={s.shellNote}>{t('reward.note_rate')}</Text>
-        )}
+        ) : null}
       </View>
 
       <MistakeStudyPanel refs={mistakeStudyRefs(studyAttempts ?? [

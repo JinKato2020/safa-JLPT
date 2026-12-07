@@ -14,6 +14,7 @@ import { type SaveRef } from '../store/state';
 import { progressSnapshot } from '../store/selectors';
 import { useT, meaningL1, pickTr } from '../i18n';
 import AfterStudyReward from '../components/AfterStudyReward';
+import { useStudyXpStart } from '../components/StudyGrowthCard';
 import AnswerFooter from '../components/AnswerFooter';
 import AnswerStudyPanel from '../components/AnswerStudyPanel';
 import { distinctStudyRefs } from '../data/answerStudy';
@@ -78,6 +79,7 @@ export default function QuizScreen() {
   const [answered, setAnswered] = useState(0);
   const [before] = useState(() => progressSnapshot(state, Date.now()));
   const [walletStart] = useState(() => walletPoints(state));
+  const xpStart = useStudyXpStart();
   const [studiedRefs, setStudiedRefs] = useState<{ ref?: SaveRef; correct: boolean; q?: StudiedQuestion }[]>([]); // この回に学習した語(終了時にまとめて私の単語帳へ・正誤も)＋問題スナップショット(正誤表の振り返り用)。refが無い(辞書に無い)問題も記録する
 
   // 【開発用】同じ大問の全問へジャンプ(問題IDタップ)。開発ビルド or 7回タップで解禁した端末のみ。大問モードのみ有効。
@@ -125,6 +127,7 @@ export default function QuizScreen() {
       <SafeAreaView style={s.c}>
         <ScrollView contentContainerStyle={{ padding: spacing.lg, gap: spacing.sm, alignItems: 'center', flexGrow: 1, justifyContent: 'center' }}>
           <AfterStudyReward
+            xpStart={xpStart}
             words={resolveStudiedWords(studiedRefs, meaningL1(settings))}
             studyAttempts={studiedRefs.flatMap((attempt) => attempt.q ? [attempt.q] : [])}
             reviewByRef={Object.fromEntries(studiedRefs.filter((r) => r.q && r.ref).map((r) => [r.ref!.type + ':' + r.ref!.id, r.q!]))}

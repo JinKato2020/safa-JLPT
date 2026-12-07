@@ -16,6 +16,7 @@ import { useAppState, useAppActions } from '../store/store';
 import { useT, meaningL1, pickTr, useUiLang } from '../i18n';
 import { progressSnapshot } from '../store/selectors';
 import AfterStudyReward from '../components/AfterStudyReward';
+import { useStudyXpStart } from '../components/StudyGrowthCard';
 import type { StudiedQuestion } from '../data/studiedWords';
 import AnswerFooter from '../components/AnswerFooter';
 import AnswerStudyPanel, { VocabularyNotesPanel } from '../components/AnswerStudyPanel';
@@ -77,6 +78,7 @@ export default function ListeningScreen() {
   const [correct, setCorrect] = useState(0);
   const [before] = useState(() => progressSnapshot(state, Date.now()));
   const [walletStart] = useState(() => walletPoints(state));
+  const xpStart = useStudyXpStart();
   const [showScript, setShowScript] = useState(false);
   const [playing, setPlaying] = useState(false);
   const [speechError, setSpeechError] = useState(false);
@@ -215,6 +217,7 @@ export default function ListeningScreen() {
       <SafeAreaView style={s.c}>
         <ScrollView contentContainerStyle={s.doneBody}>
           <AfterStudyReward
+            xpStart={xpStart}
             reviewList={reviewList}
             studyAttempts={studyAttempts}
             shellsEarned={Math.max(0, walletPoints(state) - walletStart)}
@@ -247,7 +250,7 @@ export default function ListeningScreen() {
       choices: q.choices, answerIndex: q.answerIndex, explain: q.explain, picked: selections[i]!,
       correct: result.correct[i], label: q.q || step.title, studyRefs: contextStudyRefs(q, step.script, step.level),
     }));
-    step.questions.forEach((q, i) => quizAnswer(q.id, result.correct[i]));
+    step.questions.forEach((q, i) => quizAnswer(q.id, result.correct[i], false, 'listening'));
     setStudyAttempts((list) => [...list, ...attempts]);
     setAnswered((n) => n + attempts.length);
     setCorrect((n) => n + result.correctCount);

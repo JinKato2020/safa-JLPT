@@ -34,6 +34,7 @@ export default function WordsHubScreen() {
           { key: 'kanji', glyph: '漢', label: t('cards.kanji'), accent: '#d9743f', renderCard: card('kanji') },
           { key: 'vocab', glyph: '語', label: t('cards.vocab'), accent: '#3f9d5a', renderCard: card('vocab') },
           { key: 'grammar', glyph: '文', label: t('cards.grammar'), accent: '#7b6bd6', renderCard: card('grammar') },
+          { key: 'timeTrial', icon: 'timer-outline', label: t('trial.title'), labelLines: 2, accent: '#9c671f', onGo: () => nav.navigate('WordDrill', { kind: 'practiceMix', timeTrial: true }) },
         ] as TabEntry[]}
         hotspots={[
           { key: 'vocab', label: t('cards.vocab'), area: { left: '12%', top: '17%', width: '15%', height: '11%' } },

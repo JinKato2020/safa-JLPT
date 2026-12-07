@@ -2,6 +2,8 @@
 import type { ItemState, Level } from '../engine/engine';
 import type { SaveRef } from '../quiz/quiz';
 import type { MasterySlice } from '../review/facetMastery';
+import type { TrialRecord } from '../ladder/timeTrial';
+import type { StudyXp } from './studyXp';
 
 export type { SaveRef };
 
@@ -114,6 +116,9 @@ export interface AppState {
   kakitori?: Record<string, { step: number; stars: number; best: number; due?: string; interval?: number; reps?: number }>; // 漢字書き取り進捗(char→) 旧stateには無い→省略可
   myList?: SaveRef[]; // my単語帳(保存した語/文法)。旧stateには無い→省略可(実質[])。
   studySeconds?: number; // 累計アプリ利用時間(秒)。前面・アクティブ中の秒を15秒ごとと中断時に加算。旧stateには無い→0扱い。
+  studyXp?: StudyXp;
+  completedXpLessons?: Record<string, true>;
+  trialBests?: Record<string, TrialRecord>;
   wallet?: { points: number };          // 所持桜貝(内部通貨)。未設定→0
   owned?: string[];                     // 購入済みアイテムID(着せ替え)
   equipped?: { hair?: string; outfit?: string; brush?: string; costume?: string; companion?: string; tool?: string }; // 着せ替え(髪型/服/筆/民族衣装)・仲間の装備中ID。背景・フォントは settings で反映

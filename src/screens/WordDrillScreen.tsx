@@ -6,7 +6,7 @@ import StudyPrompt, { StudyInstruction } from '../components/StudyPrompt';
 //  ・gOrder    全タイルを正しい順に並べる(完全並べ替え・産出)
 //  ・gMeaning  文法点の意味を4択(受容)
 // 結果は quizAnswer(itemId, correct) で記録 → 語彙/文法カバー率に反映。専門用語はUIに出さない。
-import { useEffect, useMemo, useRef, useState } from 'react';
+import { useCallback, useEffect, useMemo, useRef, useState } from 'react';
 import { View, Text, Pressable, StyleSheet, ScrollView } from 'react-native';
 import { SafeAreaView } from 'react-native-safe-area-context';
 import { useNavigation, useRoute, type RouteProp } from '@react-navigation/native';
@@ -35,6 +35,9 @@ import { meaningL1, useT } from '../i18n';
 import type { RootStackParamList } from '../navigation/types';
 import { useSessionGate } from '../pro/useSessionGate';
 import LimitReachedSheet from '../pro/LimitReachedSheet';
+import TimeTrialClock from '../components/TimeTrialClock';
+import { useStudyXpStart } from '../components/StudyGrowthCard';
+import { createTrialClock, formatTrialTime, isTrialBest, trialRecordKey, TRIAL_LIMIT_MS, type TrialRecord } from '../ladder/timeTrial';
 
 type Nav = NativeStackNavigationProp<RootStackParamList>;
 type Rt = RouteProp<RootStackParamList, 'WordDrill'>;
@@ -42,18 +45,19 @@ type Styles = ReturnType<typeof makeStyles>;
 
 export default function WordDrillScreen() {
   const nav = useNavigation<Nav>();
+  const route = useRoute<Rt>();
+  const kind = route.params.kind;
+  const trialKind = route.params.timeTrial && (kind === 'examMix' || kind === 'practiceMix') ? kind : undefined;
   // 1日の回数ゲート(共通)。GATING_ENABLED=false の間は素通りする。
   const gate = useSessionGate();
   const [gateAllowed, setGateAllowed] = useState<boolean | null>(null);
-  useEffect(() => { setGateAllowed(gate.begin()); }, []); // 画面に入った時に1回だけ
-  const route = useRoute<Rt>();
+  useEffect(() => { if (!trialKind) setGateAllowed(gate.begin()); }, []); // 通常は入場時、計測は開始ボタンで消費
   const state = useAppState();
   const actions = useAppActions();
   const c = useStudyColors();
   const t = useT();
   const s = useMemo(() => makeStyles(c), [c]);
 
-  const kind = route.params.kind;
   const level = route.params.level ?? state.settings.level;
   const l1 = meaningL1(state.settings);
   // seedは初回固定(再レンダで並びが変わらないように)。SRS=未習/低習得優先。
@@ -75,12 +79,23 @@ export default function WordDrillScreen() {
   const [examReview, setExamReview] = useState<StudiedQuestion[]>([]);
   const [before] = useState(() => progressSnapshot(state, Date.now())); // 完了画面の「伸び」表示用(試験タブと統一)
   const [walletStart] = useState(() => walletPoints(state)); // セッション開始時の桜貝残高(獲得数=終了時との差)
+  const xpStart = useStudyXpStart();
+  const answeredIndex = useRef(-1);
+  const advancedIndex = useRef(-1);
+  const [clock] = useState(createTrialClock);
+  const [trialStarted, setTrialStarted] = useState(false);
+  const startPressed = useRef(false);
+  const [trialResult, setTrialResult] = useState<{ elapsedMs: number; timedOut: boolean; newBest: boolean } | null>(null);
+  const recordKey = trialKind ? trialRecordKey(trialKind, state.settings.targetExam ?? 'jlpt', level, problems.length) : '';
+  const best = state.trialBests?.[recordKey];
+  const expire = useCallback(() => setTrialResult(previous => previous ?? { elapsedMs: TRIAL_LIMIT_MS, timedOut: true, newBest: false }), []);
 
   // この回に学習した単語(重複除去)。毎問登録をやめ、最後にまとめて☑で私の単語帳へ。
   const studiedWords = useMemo<StudiedWord[]>(() => {
     const seen = new Set<string>();
     const out: StudiedWord[] = [];
     for (const pr of problems) {
+      if (trialKind && !Object.hasOwn(results, pr.itemId)) continue;
       if (pr.kind === 'examChoice') {
         if (pr.question.saveRef) out.push(...resolveStudiedWords([{ ref: pr.question.saveRef, correct: results[pr.itemId] }], l1)
           .filter(word => {
@@ -94,7 +109,7 @@ export default function WordDrillScreen() {
       if (pr.kind === 'practiceChoice') {
         const key = pr.ref.type + pr.ref.id;
         if (!seen.has(key)) {
-          const related = problems.filter(q => q.kind === 'practiceChoice' && q.ref.id === pr.ref.id);
+          const related = problems.filter(q => q.kind === 'practiceChoice' && q.ref.id === pr.ref.id && (!trialKind || Object.hasOwn(results, q.itemId)));
           out.push(...resolveStudiedWords([{ ref: pr.ref, correct: related.every(q => results[q.itemId]) }], l1));
           seen.add(key);
         }
@@ -114,18 +129,39 @@ export default function WordDrillScreen() {
       else out.push({ ref: { type, id }, word: pr.hit ?? pr.prompt, correct });
     }
     return out;
-  }, [problems, results, l1]);
+  }, [problems, results, l1, trialKind]);
 
   const p = problems[i];
 
   const record = (correct: boolean, itemId: string) => {
+    if (answeredIndex.current === i) return false;
+    if (trialKind && clock.pause(performance.now()) === 0) {
+      expire();
+      return false;
+    }
+    answeredIndex.current = i;
     setJudged(correct);
     if (correct) setScore((n) => n + 1);
-    actions.quizAnswer(itemId, correct, kind === 'weaknessMix');
+    const skill = p.kind === 'practiceChoice' ? (p.audio ? 'listening' : p.ref.type) : undefined;
+    actions.quizAnswer(itemId, correct, kind === 'weaknessMix', skill);
     setResults((m) => ({ ...m, [itemId]: correct }));
+    return true;
   };
 
   const next = () => {
+    if (answeredIndex.current !== i || advancedIndex.current === i) return;
+    advancedIndex.current = i;
+    if (trialKind) {
+      if (i + 1 === problems.length) {
+        const elapsedMs = TRIAL_LIMIT_MS - clock.remaining(performance.now());
+        const trial: TrialRecord = { correct: score, elapsedMs: Math.ceil(elapsedMs / 100) * 100 };
+        const newBest = isTrialBest(trial, best);
+        if (newBest) actions.recordTrialBest(recordKey, trial);
+        setTrialResult({ ...trial, timedOut: false, newBest });
+        return;
+      }
+      clock.resume(performance.now());
+    }
     setPlaced([]);
     setSel(null);
     setJudged(null);
@@ -137,24 +173,61 @@ export default function WordDrillScreen() {
   // 問いかけは各問題の形式に依存(mixedでは問題ごとに変わる)。
   const askKeyFor = (k: DrillProblem['kind']) => k === 'vProduce' ? 'worddrill.produce_ask' : k === 'gBuild' ? 'worddrill.build_ask' : k === 'vMeaning' ? 'worddrill.vmeaning_ask' : k === 'vReading' ? 'worddrill.vreading_ask' : k === 'vWriting' ? 'worddrill.vwriting_ask' : 'worddrill.meaning_ask';
 
-  if (gateAllowed === null) return null;
-  if (!gateAllowed) return <LimitReachedSheet onClose={() => nav.goBack()} />;
+  if (gateAllowed === null && !trialKind) return null;
+  if (gateAllowed === false) return <LimitReachedSheet onClose={() => nav.goBack()} />;
+  const screenTitle = t(trialKind ? 'trial.title' : titleKey);
 
   // ── 問題枯渇 / 終了 ──
   if (!problems.length) {
     return (
       <SafeAreaView style={s.c} edges={['top']}>
-        <View style={{ padding: spacing.lg }}><ExamHeader study title={t(titleKey)} onClose={() => nav.goBack()} /></View>
+        <View style={{ padding: spacing.lg }}><ExamHeader study title={screenTitle} onClose={() => nav.goBack()} /></View>
         <View style={s.center}><Text style={s.emptyTxt}>{t('worddrill.empty')}</Text></View>
       </SafeAreaView>
     );
   }
-  if (i >= problems.length) {
+  if (trialKind && !trialStarted) {
+    const startTrial = () => {
+      if (startPressed.current) return;
+      startPressed.current = true;
+      const allowed = gate.begin();
+      setGateAllowed(allowed);
+      if (!allowed) return;
+      clock.resume(performance.now());
+      setTrialStarted(true);
+    };
     return (
-      <SafeAreaView style={s.c} edges={['top']}>
-        <View style={{ padding: spacing.lg }}><ExamHeader study title={t(titleKey)} onClose={() => nav.goBack()} /></View>
+      <SafeAreaView style={s.c}>
+        <View style={{ paddingHorizontal: spacing.lg }}><ExamHeader study title={screenTitle} onClose={() => nav.goBack()} /></View>
+        <ScrollView contentContainerStyle={s.introBody}>
+          <View style={s.trialCard}>
+            <Text style={s.trialSubtitle}>{level} · {t(trialKind === 'examMix' ? 'trial.exam' : 'trial.practice')}</Text>
+            <Text style={s.trialTime}>{t('trial.duration', { seconds: TRIAL_LIMIT_MS / 1000 })}</Text>
+            <Text style={s.trialCopy}>{t('trial.rules', { total: problems.length })}</Text>
+            {best ? <Text style={s.trialCopy}>{t('trial.best', { correct: best.correct, total: problems.length, time: formatTrialTime(best.elapsedMs) })}</Text> : null}
+          </View>
+          <Pressable accessibilityRole="button" style={s.cta} onPress={startTrial}><Text style={s.ctaTxt}>{t('trial.start')}</Text></Pressable>
+        </ScrollView>
+      </SafeAreaView>
+    );
+  }
+  if (trialResult || i >= problems.length) {
+    const answered = trialKind ? Math.max(0, answeredIndex.current + 1) : problems.length;
+    return (
+      <SafeAreaView style={s.c} edges={['top', 'bottom']}>
+        <View style={{ paddingHorizontal: spacing.lg }}><ExamHeader study title={screenTitle} onClose={() => nav.goBack()} /></View>
         <ScrollView contentContainerStyle={s.doneBody}>
-          <AfterStudyReward
+          {trialResult ? <View style={s.trialCard} testID="time-trial-result">
+            <Text accessibilityRole="header" style={s.trialSubtitle}>{t(trialResult.timedOut ? 'trial.timeout' : trialResult.newBest ? 'trial.new_best' : 'trial.finished')}</Text>
+            <Text style={s.trialTime}>{formatTrialTime(trialResult.elapsedMs)}</Text>
+            <Text style={s.trialCopy}>{t('reward.correct_frac', { correct: score, total: problems.length })}</Text>
+            {trialResult.timedOut ? <Text style={s.trialCopy}>{t('trial.answered', { n: answered, total: problems.length })}</Text> : null}
+            {best && !trialResult.newBest ? <Text style={s.trialCopy}>{t('trial.best', { correct: best.correct, total: problems.length, time: formatTrialTime(best.elapsedMs) })}</Text> : null}
+            <Pressable accessibilityRole="button" style={s.cta} onPress={() => nav.replace('WordDrill', route.params)}>
+              <Text style={s.ctaTxt}>{t('trial.retry')}</Text>
+            </Pressable>
+          </View> : null}
+          {answered > 0 ? <AfterStudyReward
             words={studiedWords}
             reviewList={examReview}
             shellsEarned={Math.max(0, walletPoints(state) - walletStart)}
@@ -162,18 +235,21 @@ export default function WordDrillScreen() {
             accuracy={problems.length ? Math.round((score / problems.length) * 100) : 0}
             correct={score}
             total={problems.length}
-            mode={kind === 'examMix' || kind === 'weaknessMix' ? kind :
+            xpStart={xpStart}
+            completed={!trialResult?.timedOut}
+            mode={trialKind ? `${trialKind}TimeTrial` : kind === 'examMix' || kind === 'weaknessMix' ? kind :
               kind === 'practiceMix' || kind.startsWith('v') ? 'moji_goi' : 'bunpou'}
             seed={seed}
-          />
-          <Pressable style={s.cta} onPress={() => nav.goBack()}><Text style={s.ctaTxt}>{t('worddrill.finish')}</Text></Pressable>
+          /> : null}
+          <Pressable accessibilityRole="button" style={trialKind ? s.secondary : s.cta} onPress={() => nav.goBack()}><Text style={trialKind ? s.secondaryText : s.ctaTxt}>{t('worddrill.finish')}</Text></Pressable>
         </ScrollView>
       </SafeAreaView>
     );
   }
 
   return (
-    <StudyLayout title={t(titleKey)} current={i + 1} total={problems.length} onClose={() => nav.goBack()}
+    <StudyLayout title={screenTitle} current={i + 1} total={problems.length} onClose={() => nav.goBack()}
+      headerExtra={trialKind ? <TimeTrialClock clock={clock} paused={judged !== null} onExpire={expire} /> : undefined}
       footer={judged !== null ? <AnswerFooter study correct={judged} onNext={next} nextKind={i + 1 >= problems.length ? 'finish' : 'next'} /> : null}>
         {p.kind === 'examChoice' ? (
           <MixedExamQuestion key={p.itemId} problem={p} level={level} selected={sel}
@@ -181,12 +257,12 @@ export default function WordDrillScreen() {
               if (judged !== null) return;
               const q = p.question;
               const correct = index === q.answerIndex;
+              if (!record(correct, p.itemId)) return;
               setSel(index);
               setExamReview(list => [...list, {
                 ...q, picked: index, studyRefs: distinctStudyRefs(q.saveRef ? [q.saveRef] : []),
                 explain: q.orderSentence ?? q.explain, correct,
               }]);
-              record(correct, p.itemId);
             }} />
         ) : <StudyInstruction>{t(p.kind === 'practiceChoice' ? p.instruction : askKeyFor(p.kind))}</StudyInstruction>}
 
@@ -198,8 +274,8 @@ export default function WordDrillScreen() {
         {p.kind === 'practiceChoice' && (
           <MixedChoice key={p.itemId} p={p} sel={sel} revealed={judged !== null} s={s} onSelect={index => {
             if (judged !== null) return;
+            if (!record(index === p.answerIndex, p.itemId)) return;
             setSel(index);
-            record(index === p.answerIndex, p.itemId);
           }} />
         )}
 
@@ -345,7 +421,12 @@ const makeStyles = (c: ThemeColors) => StyleSheet.create({
   c: { flex: 1, backgroundColor: c.bg },
   center: { flex: 1, alignItems: 'center', justifyContent: 'center', padding: spacing.xl, gap: spacing.md },
   emptyTxt: { fontSize: ty.body, color: c.mute, textAlign: 'center' },
-  doneBody: { padding: spacing.lg, gap: spacing.lg, alignItems: 'center' },
+  doneBody: { padding: spacing.lg, gap: spacing.md, alignItems: 'center' },
+  introBody: { flexGrow: 1, justifyContent: 'center', padding: spacing.lg, gap: spacing.md },
+  trialCard: { alignSelf: 'stretch', alignItems: 'center', gap: spacing.sm, padding: spacing.lg, borderWidth: 1, borderColor: c.line, borderRadius: radius.lg, backgroundColor: c.surface },
+  trialSubtitle: { color: c.blueDark, fontSize: ty.body, fontWeight: '800', textAlign: 'center' },
+  trialTime: { color: c.ink, fontSize: ty.hero, fontWeight: '800', fontVariant: ['tabular-nums'], textAlign: 'center' },
+  trialCopy: { color: c.ink2, fontSize: ty.body, lineHeight: 22, textAlign: 'center' },
   promptEn: { fontSize: ty.h2, fontWeight: '800', color: c.ink, textAlign: 'center' },
   promptPt: { fontSize: ty.h1, fontWeight: '800', color: c.ink, textAlign: 'center' },
   // gMeaning: 文法点の用例(対象語に下線)。意味だけでは判別しづらいため併設。
@@ -370,4 +451,6 @@ const makeStyles = (c: ThemeColors) => StyleSheet.create({
   tileUsed: { opacity: 0.3 },
   cta: { backgroundColor: c.blue, borderRadius: radius.lg, paddingVertical: spacing.md, paddingHorizontal: spacing.xl, alignItems: 'center' },
   ctaTxt: { color: '#fff', fontSize: ty.h2, fontWeight: '800' },
+  secondary: { padding: spacing.md, alignItems: 'center' },
+  secondaryText: { color: c.blueDark, fontSize: ty.body, fontWeight: '800' },
 });
