@@ -717,14 +717,14 @@
 - なし
 
 ## 直近24時間の変更ファイル（自動）
-- memory/在庫問題数.txt
-- 問題/N2N1作問/聴解_レビュー結果.md
-- 問題/N2N1作問/聴解_最終レビュー指摘_1207.tsv
-- content/_manifest.json
-- src/data/content/bundled.generated.ts
-- content/upper/released.json
-- content/problems/dokkai/joho_N2.json
-- 問題/N2N1作問/情報検索_増産レビュー結果.md
+- 問題/ChatGPT引き継ぎ_文法10言語_見出しと例文.md
+- memory/session-summary-LATEST.md
+- memory/handoff.md
+- src/data/grammarNoteIds.json
+- web/grammar-notes/hi/n5-g-91.json
+- web/grammar-notes/zh2/n5-g-91.json
+- web/grammar-notes/zh/n5-g-91.json
+- web/grammar-notes/vi/n5-g-91.json
 
-_自動更新: 2026-12-07 01:49_
+_自動更新: 2026-12-07 19:34_
 <!-- AUTO:END -->

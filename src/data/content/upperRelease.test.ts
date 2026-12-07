@@ -2,26 +2,79 @@ import assert from 'node:assert/strict';
 import { test } from 'node:test';
 import releaseIds from '../../../tools/content/upperReleasedIds.json';
 import release from '../../../content/upper/released.json';
+import n1IntegratedListening from '../../../content/problems/choukai/tougou_choukai_N1.json';
 import { JLPT_LEVELS, isUpperLevel } from '../../engine/engine';
 import { DAIMON_BLUEPRINT, DOKKAI_BLUEPRINT, CHOUKAI_BLUEPRINT } from '../examBlueprint';
 import { LISTENING_SUBTYPES, READING_SUBTYPES, listeningItemsForSub, passageGrammarSetsFor, readingItemsForSub, UPPER_CHOICE_BANK } from '..';
-import { daimonUnitIds, daimonsWithUnits, questionForUnit } from '../daimon';
+import { daimonUnitIds, daimonsWithUnits, problemPickerEntries, questionForUnit } from '../daimon';
 import { dictionaryItemById } from '../dictView';
-import { listeningUtterances } from '../../listening/utterances';
+import { formatListeningScript, listeningUtterances, spokenListeningText } from '../../listening/utterances';
+import { canonicalListeningId } from '../../listening/ids';
+import { migrateProblemItems, migrateProblemProgress, progressForOlderClients } from '../../store/problemIdMigration';
+import { newItemState } from '../../engine/engine';
 import { presentListeningClip } from '../../listening/presentation';
+import { presentListeningQuestions } from '../../quiz/choiceOrder';
 import { gradeSet, presentPassageSet, readingToSet } from '../../quiz/passageSet';
 import { buildExamMix } from '../../ladder/examMix';
 import { INITIAL_STATE } from '../../store/state';
 import { expectedScoreFor } from '../../store/selectors';
 import { rehydrateBanks } from './rehydrate';
+import { canonicalProblemId, legacyProblemId } from './problemIds';
 
 test('公開教材は採用した問題IDだけで、大問と級の区分を保持する', () => {
   const ids = release.files.flatMap((f) => f.items.map((q) => q.id));
-  assert.deepEqual(ids.sort(), Object.values(releaseIds).flat().sort());
+  assert.deepEqual(ids.map(canonicalProblemId).sort(), Object.values(releaseIds).flat().sort());
   assert.equal(new Set(ids).size, ids.length);
+  for (const id of ids) assert.equal(legacyProblemId(canonicalProblemId(id)), id);
   for (const id of ['N2-13g', 'N2-14h', 'N2-L3i', 'N1-L4g', 'N1-L4h', 'N1-L5i', 'N2-L1g']) assert.ok(!ids.includes(id));
   const raw = { level: 'N1', daimon: 'naiyou_tan', items: [{ id: 'N1-unreviewed' }] };
   assert.deepEqual(rehydrateBanks({ 'problems/dokkai/naiyou_tan_N1.json': raw }).READING, []);
+});
+
+test('上位級の問題・小問は旧形式から変換でき、端末とクラウドの記録を引き継ぐ', () => {
+  assert.equal(canonicalProblemId('N1-1g'), 'N1-V-K-0008');
+  assert.equal(canonicalProblemId('N2-10z-q1'), 'N2-D-S-0027-q1');
+  assert.equal(canonicalProblemId('N2-9aa-q5'), 'N2-G-S-0028-q5');
+  assert.equal(canonicalProblemId('n2-g-9'), 'n2-g-9');
+  assert.equal(canonicalProblemId('N3-G-GM-0001'), 'N3-G-GM-0001');
+  const oldId = 'N2-9aa-q5';
+  const newId = canonicalProblemId(oldId);
+  const newer = newItemState(2000);
+  const older = newItemState(1000);
+  const before = {
+    ...INITIAL_STATE,
+    items: { [oldId]: newer, [newId]: older, 'n2-g-9#gbuild': older },
+    mastery: { [oldId]: { grammar: older }, [newId]: { grammar: newer, read: older } },
+    gFmt: { [`${oldId}#passage_grammar`]: 3, [`${newId}#passage_grammar`]: 2 },
+  };
+  const after = migrateProblemProgress(before);
+  assert.deepEqual(after.items, { [newId]: newer, 'n2-g-9#gbuild': older });
+  assert.deepEqual(after.mastery, { [newId]: { grammar: newer, read: older } });
+  assert.deepEqual(after.gFmt, { [`${newId}#passage_grammar`]: 3 });
+  assert.equal(migrateProblemProgress(after), after);
+  const backup = progressForOlderClients(after);
+  assert.equal(backup.items[oldId], newer);
+  assert.deepEqual(migrateProblemProgress(backup), after);
+});
+
+test('漢字読みで同じ語に複数の問題があっても、指定した正本IDで開ける', () => {
+  const entries = problemPickerEntries('N5', 'kanji_read');
+  const firstByUnit = new Map<string, string>();
+  for (const [id, unit] of entries) {
+    const first = firstByUnit.get(unit);
+    if (!first) {
+      firstByUnit.set(unit, id);
+      continue;
+    }
+    assert.notEqual(first, id);
+    for (const problemId of [first, id]) {
+      const question = questionForUnit(unit, () => 0.5, false, problemId);
+      assert.equal(question?.problemId, problemId);
+      assert.equal(question?.itemId, unit);
+    }
+    return;
+  }
+  assert.fail('同じ学習ユニットに複数の問題があること');
 });
 
 test('追加の文章の文法と語形成を級別に出題できる', () => {
@@ -164,7 +217,9 @@ test('聴解の読み上げで番号と選択肢がずれない', () => {
   const options = clip.questions[0].choices;
   assert.deepEqual(options, source.questions[0].choices);
   const lines = listeningUtterances(clip);
-  assert.deepEqual(lines.slice(-options.length).map((line) => line.text), options.map((choice, i) => `${i + 1}。 ${choice}`));
+  assert.deepEqual(lines.slice(-options.length).map((line) => line.text),
+    options.map((choice, i) => `${i + 1}。 ${spokenListeningText(choice)}`));
+  assert.equal(lines.length, 4);
   assert.notEqual(lines[0].speaker, lines.at(-1)?.speaker);
   const grouped = listeningItemsForSub('N2', 'tougou_choukai').find((clip) => clip.choiceOrder === 'shared');
   assert.ok(grouped);
@@ -179,6 +234,38 @@ test('聴解の読み上げで番号と選択肢がずれない', () => {
   assert.equal(gradeSet([null, answers[1]], presented.questions).allAnswered, false);
   assert.equal(gradeSet(answers, presented.questions).correctCount, 2);
   const spoken = listeningUtterances(presented).map((line) => line.text);
-  assert.deepEqual(spoken.slice(-2), grouped.questions.map((q) => q.q));
+  assert.deepEqual(spoken.slice(-2), grouped.questions.map((q, i) => `質問${i + 1}。${spokenListeningText(q.q ?? '')}`));
   assert.equal(spoken.length, grouped.script.split('\n').filter(Boolean).length + 2);
+  assert.equal(spoken[0], spokenListeningText(grouped.script.split('\n')[0]));
+  assert.equal(formatListeningScript(grouped.script), grouped.script);
+  const broadcast = listeningItemsForSub('N2', 'tougou_choukai').find((entry) => entry.script.includes('\n放送：'));
+  assert.ok(broadcast);
+  const announcements = listeningUtterances(broadcast);
+  assert.deepEqual(announcements[0], { speaker: '案内', text: spokenListeningText(broadcast.script.split('\n')[0]) });
+  assert.equal(announcements[1].speaker, '放送');
+  assert.ok(announcements.some((line) => line.speaker === '放送'));
+  assert.ok(announcements.some((line) => /^[男女]1$/.test(line.speaker)));
+  const shuffled = n1IntegratedListening.items.find((entry) => entry.id === canonicalListeningId('N1-L5f'));
+  assert.ok(shuffled);
+  assert.equal(shuffled.choiceOrder, 'shuffle');
+  const shared = presentListeningQuestions({ ...shuffled, choiceOrder: 'shuffle' }, () => 0);
+  assert.deepEqual(shared[0].choices, shared[1].choices);
+});
+
+test('上級聴解は正本の共通IDを使い旧番号の学習履歴を復元する', () => {
+  const existing = release.files.filter((file) => file.level === 'N2' && file.daimon === 'tougou_choukai');
+  const wire = existing[0].items[0];
+  assert.match(wire.id, /^N2-L5/);
+  const clips = listeningItemsForSub('N2', 'tougou_choukai');
+  const clip = clips.find((source) => source.id === canonicalListeningId(wire.id));
+  assert.ok(clip);
+  assert.match(clip.id, /^N2-C-T-\d{4}$/);
+  const oldKey = wire.id + '-q1';
+  const newKey = clip.questions[0].id;
+  assert.equal(canonicalListeningId(oldKey), newKey);
+  const older = newItemState(10);
+  const recent = newItemState(20);
+  assert.deepEqual(migrateProblemItems({ [oldKey]: older }), { [newKey]: older });
+  assert.deepEqual(migrateProblemItems({ [newKey]: recent, [oldKey]: older }), { [newKey]: recent });
+  assert.deepEqual(migrateProblemItems({ [oldKey]: recent, [newKey]: older }), { [newKey]: recent });
 });

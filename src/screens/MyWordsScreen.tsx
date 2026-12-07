@@ -15,6 +15,7 @@ import { useAppState, useAppActions } from '../store/store';
 import type { SaveRef } from '../store/state';
 import { meaningIn } from '../data';
 import { dictionaryItemById } from '../data/dictView';
+import { grammarDictionaryEnglishMeaning } from '../data/grammarExampleEnglish';
 import type { BookKind } from '../data/mywordsArt';
 import { useT, meaningL1 } from '../i18n';
 import type { DictStackParamList, RootStackParamList } from '../navigation/types';
@@ -50,7 +51,7 @@ export default function MyWordsScreen() {
       } else if (item.type === 'kanji') {
         out.kanji.push({ ref, title: item.char, sub: nm(item.char, item.meaning), level: item.level, big: true });
       } else {
-        out.grammar.push({ ref, title: item.point, sub: nm(item.id, item.meaning), level: item.level });
+        out.grammar.push({ ref, title: item.point, sub: nm(item.id, grammarDictionaryEnglishMeaning(item)), level: item.level });
       }
     }
     return out;

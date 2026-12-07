@@ -6,6 +6,7 @@ import type { ReactElement } from 'react';
 //   紙(figureCard=keiji)はダークでも紙色で固定＝実物の掲示に寄せる。周囲UI(設問/選択肢/解説)はテーマ追従。
 import { View, Text, ScrollView, StyleSheet } from 'react-native';
 import RubyText from './RubyText';
+import type { readingBodyRuby } from '../data/readingBodyRuby';
 import { type Figure, type FigureBlock, type FigureFlowNode, type FigureTable } from '../quiz/passageSet';
 import { spacing, radius, type as ty, type ThemeColors } from '../theme';
 
@@ -14,18 +15,20 @@ type Props = {
   situation: string;
   figure: Figure;
   rubyGate: (run: string) => boolean;
+  proseRuby?: (line: string) => ReturnType<typeof readingBodyRuby>;
   study: boolean;
 };
 
-export function InfoSearchFigure({ title, situation, figure, rubyGate, study }: Props) {
+export function InfoSearchFigure({ title, situation, figure, rubyGate, proseRuby, study }: Props) {
   const c = useStudyColors(study);
   const s = makeStyles(c);
-  const R = (text: string, style: any, opts?: { ruby?: any; center?: boolean; key?: number | string }) => (
-    <RubyText key={opts?.key} text={text} style={style} rubyStyle={opts?.ruby ?? s.ruby} rubyGate={rubyGate} center={opts?.center} />
+  const R = (text: string, style: any, opts?: { ruby?: any; center?: boolean; key?: number | string; prose?: boolean }) => (
+    <RubyText key={opts?.key} {...((opts?.prose ? proseRuby?.(text) : undefined) ?? { text, rubyGate })}
+      style={style} rubyStyle={opts?.ruby ?? s.ruby} center={opts?.center} />
   );
   // 紙(掲示物)の上に載るテキストはルビも紙用の濃い色にする(テーマ既定だとダークで見えなくなる)。
-  const RP = (text: string, style: any, opts?: { center?: boolean; key?: number | string }) =>
-    R(text, style, { ruby: s.rubyPaper, center: opts?.center, key: opts?.key });
+  const RP = (text: string, style: any, opts?: { center?: boolean; key?: number | string; prose?: boolean }) =>
+    R(text, style, { ruby: s.rubyPaper, center: opts?.center, key: opts?.key, prose: opts?.prose });
 
   // notice(お知らせ)は ※ の点線枠で。決め手はここに埋まる＝自分で読んで気づく設計。
   const renderNotice = (b: FigureBlock, key: number) => (
@@ -34,7 +37,7 @@ export function InfoSearchFigure({ title, situation, figure, rubyGate, study }: 
       {(b.lines ?? []).map((ln, i) => (
         <View key={i} style={s.noticeLineRow}>
           <Text style={s.noticeBullet}>※</Text>
-          <View style={s.noticeLineWrap}>{RP(ln, s.noticeLine)}</View>
+          <View style={s.noticeLineWrap}>{RP(ln, s.noticeLine, { prose: true })}</View>
         </View>
       ))}
     </View>
@@ -113,7 +116,7 @@ export function InfoSearchFigure({ title, situation, figure, rubyGate, study }: 
       ) : null}
 
       {b.lines && b.lines.length > 0 ? (
-        <View style={s.lines}>{b.lines.map((ln, i) => RP(ln, s.lineText, { key: i }))}</View>
+        <View style={s.lines}>{b.lines.map((ln, i) => RP(ln, s.lineText, { key: i, prose: true }))}</View>
       ) : null}
 
       {b.table ? renderTable(b.table, key) : null}
@@ -162,7 +165,7 @@ export function InfoSearchFigure({ title, situation, figure, rubyGate, study }: 
 
       {situation ? (
         <View style={s.situationWrap}>
-          {situation.split('\n').map((line, i) => (line ? R(line, s.situation, { key: i }) : <View key={i} style={s.gap} />))}
+          {situation.split('\n').map((line, i) => (line ? R(line, s.situation, { key: i, prose: true }) : <View key={i} style={s.gap} />))}
         </View>
       ) : null}
 
@@ -175,7 +178,7 @@ export function InfoSearchFigure({ title, situation, figure, rubyGate, study }: 
             <View style={s.bannerRule} />
           </View>
         ) : null}
-        {figure?.intro ? RP(figure.intro, s.intro, { center: true }) : null}
+        {figure?.intro ? RP(figure.intro, s.intro, { center: true, prose: true }) : null}
 
         {blocks.length > 0
           ? blocks.map((b, i) => renderBlock(b, i))

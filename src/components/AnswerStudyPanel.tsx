@@ -4,6 +4,7 @@ import { Ionicons } from '@expo/vector-icons';
 import * as Speech from 'expo-speech';
 import { meaningIn, VOCAB_EXAMPLE, VOCAB_FURIGANA } from '../data';
 import { dictionaryItemById, UPPER_GRAMMAR_EXAMPLES, UPPER_VOCAB_EXAMPLES } from '../data/dictView';
+import { grammarDictionaryEnglishMeaning } from '../data/grammarExampleEnglish';
 import { playVocab, stopVocab } from '../data/vocabAudio';
 import { meaningL1, useT } from '../i18n';
 import { isInMyList, type SaveRef } from '../store/state';
@@ -36,7 +37,8 @@ function StudyEntry({ itemRef, openExample, beforeAudio, study }: {
 
   const word = item.type === 'vocab' ? item.word : item.type === 'grammar' ? item.point : item.char;
   const reading = item.type === 'vocab' ? item.reading : item.type === 'kanji' ? item.kun || item.on : undefined;
-  const meaning = meaningIn(item.type === 'kanji' ? item.char : item.id, meaningL1(settings)) ?? item.meaning;
+  const meaning = meaningIn(item.type === 'kanji' ? item.char : item.id, meaningL1(settings))
+    ?? (item.type === 'grammar' ? grammarDictionaryEnglishMeaning(item) : item.meaning);
   const example = item.type === 'vocab'
     ? UPPER_VOCAB_EXAMPLES[item.id]?.ja ?? VOCAB_FURIGANA[item.id] ?? VOCAB_EXAMPLE[item.id]?.ja
     : item.type === 'grammar' ? item.exampleJa || UPPER_GRAMMAR_EXAMPLES[item.id]?.extra?.[0]?.ja : undefined;

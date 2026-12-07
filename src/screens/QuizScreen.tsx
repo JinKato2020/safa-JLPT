@@ -23,7 +23,7 @@ import { resolveStudiedWords, type StudiedQuestion } from '../data/studiedWords'
 import DevIdPicker from '../components/DevIdPicker';
 import { allWordsFor, rubyNeeded } from '../data';
 import { buildUnitQueue, makeQuestion, EXAM_FORMATS } from '../quiz/quiz';
-import { daimonUnitIds, questionForUnit, mojiDaimons, BUNPOU_DAIMON } from '../data/daimon';
+import { daimonUnitIds, problemPickerEntries, questionForUnit, mojiDaimons, BUNPOU_DAIMON } from '../data/daimon';
 import type { StudyItem } from '../data';
 import type { RootStackParamList } from '../navigation/types';
 import RubyText from '../components/RubyText';
@@ -71,6 +71,7 @@ export default function QuizScreen() {
     return buildUnitQueue(daimons.flatMap((d) => daimonUnitIds(settings.level, d, 'learn')), items, Date.now(), SESSION_SIZE);
   });
   const [idx, setIdx] = useState(0);
+  const [exactProblemId, setExactProblemId] = useState<string>();
   const [pickerOpen, setPickerOpen] = useState(false); // 開発用: 問題IDタップで同じ大問の全問へジャンプ
   const [picked, setPicked] = useState<number | null>(null);
   const [correctCount, setCorrectCount] = useState(0);
@@ -82,17 +83,21 @@ export default function QuizScreen() {
   // 【開発用】同じ大問の全問へジャンプ(問題IDタップ)。開発ビルド or 7回タップで解禁した端末のみ。大問モードのみ有効。
   const devTools = __DEV__ || state.settings.devToolsUnlocked === true;
   const canDevPick = devTools && !!daimon;
-  const devIds = useMemo(
-    () => (canDevPick && daimon ? daimonUnitIds(settings.level, daimon, 'all') : []),
+  const devEntries = useMemo(
+    () => (canDevPick && daimon ? problemPickerEntries(settings.level, daimon) : new Map<string, string>()),
     [canDevPick, daimon, settings.level],
   );
-  const jumpTo = (unit: string) => {
+  const devIds = useMemo(() => [...devEntries.keys()], [devEntries]);
+  const jumpTo = (problemId: string) => {
     if (!daimon) return;
+    const unit = devEntries.get(problemId);
+    if (!unit) return;
     const all = daimonUnitIds(settings.level, daimon, 'all');
     const pos = all.indexOf(unit);
     if (pos < 0) return;
     setQueue(all);
     setIdx(pos);
+    setExactProblemId(problemId);
     setPicked(null);
     setPickerOpen(false);
   };
@@ -100,12 +105,13 @@ export default function QuizScreen() {
   const item = queue[idx];
   const answerId = typeof item === 'string' ? item : item?.id; // quizAnswer/SRSのキー(大問=項目#大問)
   const question = useMemo(
-    () => (!item ? null : typeof item === 'string' ? questionForUnit(item) : makeQuestion(item, pool, Math.random, EXAM_FORMATS)),
-    [answerId, idx], // eslint-disable-line react-hooks/exhaustive-deps
+    () => (!item ? null : typeof item === 'string' ? questionForUnit(item, Math.random, false, exactProblemId) : makeQuestion(item, pool, Math.random, EXAM_FORMATS)),
+    [answerId, idx, exactProblemId], // eslint-disable-line react-hooks/exhaustive-deps
   );
 
   // 解答後は自動で進めず、解説を確認してから「次へ」で進む(ユーザー要望: 回答後に解説を読める)。
   const advance = () => {
+    setExactProblemId(undefined);
     setPicked(null);
     setIdx((i) => i + 1);
   };
@@ -155,8 +161,8 @@ export default function QuizScreen() {
   const total = queue.length;
 
   return (
-    <StudyLayout current={idx + 1} total={total} title={title} id={question.idLabel ?? question.itemId ?? answerId} onClose={() => nav.goBack()} onPressId={canDevPick ? () => setPickerOpen(true) : undefined} onReport={() => (nav.navigate as (n: string, p?: Record<string, unknown>) => void)('BugReport', { itemId: question.itemId ?? answerId, level: settings.level, daimon: title, screen: 'Quiz' })} reportA11y={t('bug.report')}  footer={picked !== null ? <AnswerFooter study correct={picked === question.answerIndex} onNext={advance} nextKind={idx + 1 >= total ? 'result' : 'next'} /> : null}>
-        {canDevPick ? <DevIdPicker visible={pickerOpen} ids={devIds} currentId={(question.itemId ?? answerId) as string} onPick={jumpTo} onClose={() => setPickerOpen(false)} /> : null}
+    <StudyLayout current={idx + 1} total={total} title={title} id={question.idLabel ?? question.problemId ?? question.itemId ?? answerId} onClose={() => nav.goBack()} onPressId={canDevPick ? () => setPickerOpen(true) : undefined} onReport={() => (nav.navigate as (n: string, p?: Record<string, unknown>) => void)('BugReport', { itemId: question.problemId ?? question.itemId ?? answerId, level: settings.level, daimon: title, screen: 'Quiz' })} reportA11y={t('bug.report')}  footer={picked !== null ? <AnswerFooter study correct={picked === question.answerIndex} onNext={advance} nextKind={idx + 1 >= total ? 'result' : 'next'} /> : null}>
+        {canDevPick ? <DevIdPicker visible={pickerOpen} ids={devIds} currentId={question.problemId ?? question.itemId} onPick={jumpTo} onClose={() => setPickerOpen(false)} /> : null}
 
         {!!question.question && <StudyInstruction>{question.question}</StudyInstruction>}
         <StudyPrompt>

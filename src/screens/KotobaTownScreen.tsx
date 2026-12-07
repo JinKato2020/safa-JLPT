@@ -15,6 +15,7 @@ import { Ionicons } from '@expo/vector-icons';
 import { MAP_G, MAP_WALK } from '../plaza/mapCollision';
 import { useAppState, useAppActions } from '../store/store';
 import { KANJI, VOCAB, GRAMMAR, meaningIn } from '../data';
+import { grammarDictionaryEnglishMeaning } from '../data/grammarExampleEnglish';
 import { useDaylight } from '../data/tabArt';
 import { sceneImage, sceneLayer, useSceneArt } from '../data/sceneArtRemote';
 import type { SaveRef } from '../store/state';
@@ -1034,7 +1035,7 @@ export default function KotobaTownScreen() {
             for (const r of wordsRefs) {
               if (r.type === 'vocab') { const v = vocabById.get(r.id); if (v) groups.vocab.push({ title: v.word, sub: `${v.reading ? v.reading + ' ・ ' : ''}${nm(v.id, v.meaning)}`, level: v.level }); }
               else if (r.type === 'kanji') { const k = kanjiById.get(r.id); if (k) groups.kanji.push({ title: k.char, sub: nm(k.char, k.meaning), level: k.level, big: true }); }
-              else { const g = grammarById.get(r.id); if (g) groups.grammar.push({ title: g.point, sub: nm(g.id, g.meaning), level: g.level }); }
+              else { const g = grammarById.get(r.id); if (g) groups.grammar.push({ title: g.point, sub: nm(g.id, grammarDictionaryEnglishMeaning(g)), level: g.level }); }
             }
             const kinds: ('kanji' | 'vocab' | 'grammar')[] = ['kanji', 'vocab', 'grammar'];
             const rows = groups[wordsView];

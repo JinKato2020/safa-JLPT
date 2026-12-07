@@ -30,6 +30,7 @@ export type SaveRef = { type: 'vocab' | 'grammar' | 'kanji'; id: string };
 
 export interface Question {
   itemId: string;
+  problemId?: string; // 固定問題バンクのID。itemIdは学習記録に使う。
   prompt: string;     // 提示(語/漢字/文法点)
   reading?: string;   // 補助(ローマ字など)
   example?: ExampleHint; // 例文ヒント(下線付き・文法用)
@@ -53,7 +54,7 @@ export interface Question {
   furiTarget?: string; // 下線対象語(furi中で下線を引く語)。
   noTargetRuby?: boolean; // ①漢字読み: 対象語にはふりがなを出さない(読みが問題)。
   saveRef?: SaveRef; // my単語帳への保存対象(解決できた問題のみ)。
-  idLabel?: string; // ヘッダー表示専用のID文字列。itemId(=状態/採点キー)は変えず、漢字読み/表記だけ「n5-v-403#kanji_read（漢字/N4）」の形で対象の級を併記する。無ければ itemId を表示。
+  idLabel?: string; // 漢字読み・表記のヘッダーに問題IDと対象語の級を表示する。
 }
 
 export type Rng = () => number;

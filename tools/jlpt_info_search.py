@@ -9,11 +9,12 @@ from pathlib import Path
 import re
 import sys
 from tempfile import NamedTemporaryFile
+from problem_ids import canonical_problem_id, problem_id, problem_prefix
 
 
 ROOT = Path(__file__).resolve().parents[1]
 HERE = ROOT / "問題" / "N2N1作問"
-LEVELS = {"N1": ("N1-13", (641, 865)), "N2": ("N2-14", (558, 754))}
+LEVELS = {"N1": (641, 865), "N2": (558, 754)}
 LAYOUTS = {
     "N1": ("募集要項", "利用規定", "手続案内", "日程掲示", "比較資料"),
     "N2": ("比較表・分岐図", "比較表・注記", "日程表・別案内", "料金表・追加条件", "条件表・変更通知"),
@@ -62,20 +63,13 @@ def save(path, doc):
         temporary.unlink(missing_ok=True)
 
 
-def suffix(n):
-    part = ""
-    while n:
-        n, rest = divmod(n - 1, 26)
-        part = chr(ord("a") + rest) + part
-    return part
-
-
 def allocate(level, existing, count):
-    """欠番を使い、場面・図表形式・正答位置の不足分を先に予約する。"""
+    """既存の最大番号に続けて、場面・図表形式・正答位置の不足分を先に予約する。"""
     if count < 1:
         raise ValueError("作成素材数は1以上にしてください")
-    prefix, _ = LEVELS[level]
-    ids = {item["id"] for item in existing}
+    prefix = problem_prefix(level, "joho")
+    ids = [canonical_problem_id(item["id"]) for item in existing]
+    last_serial = max((int(identifier[len(prefix):]) for identifier in ids if identifier.startswith(prefix)), default=0)
     previous = [item["searchDesign"] for item in existing if "searchDesign" in item]
     layouts = Counter(row["layout"] for row in previous)
     topics = Counter(row["topic"] for row in previous)
@@ -114,11 +108,8 @@ def allocate(level, existing, count):
         return value
 
     plans = []
-    i = 0
-    for _ in range(count):
-        while (key := prefix + suffix(i)) in ids:
-            i += 1
-        ids.add(key)
+    for i in range(last_serial + 1, last_serial + count + 1):
+        key = problem_id(level, "joho", i)
         layout = pick(LAYOUTS[level], layouts, key)
         topic = pick(TOPICS, topics, key)
         answers = [pick(list(range(4)), positions, key + f"/{step}") for step in (1, 2)]
@@ -360,14 +351,16 @@ def majority_cue(choices, parts, answer):
 
 def verify_item(item, plan=None, *, pilot=False):
     level = item["level"]
-    if not pilot and (not item["id"].startswith(LEVELS[level][0]) or (plan and plan["level"] != level)):
+    prefix = problem_prefix(level, "joho")
+    if not pilot and (not re.fullmatch(re.escape(prefix) + r"(?!0000)[0-9]{4}", canonical_problem_id(item["id"]))
+                      or (plan and plan["level"] != level)):
         raise ValueError("素材の級と大問IDが一致しません")
     figure = item["figure"]
     sources = scan_sources(figure)
     material = "\n".join([figure.get("header", ""), figure.get("intro", ""), *sources.values(),
                            *figure.get("notes", []), figure.get("footer", "")])
     chars = text_length(material)
-    low, high = LEVELS[level][1]
+    low, high = LEVELS[level]
     if not low <= chars <= high:
         raise ValueError(f"資料{chars}字（{level}の目安{low}～{high}字）")
     if plan and plan.get("allocation") and level == "N1" and chars < 710:
@@ -594,7 +587,14 @@ def main():
             chars, _ = verify_item(item, pilot=True)
             print(item["id"], chars, "字・2問を確認")
         return
-    checks = validate(items, read(args.plan))
+    for item in items:
+        item["id"] = canonical_problem_id(item["id"])
+        for question in item["questions"]:
+            question["id"] = canonical_problem_id(question["id"])
+    plans = read(args.plan)
+    for plan in plans:
+        plan["id"] = canonical_problem_id(plan["id"])
+    checks = validate(items, plans)
     if args.action == "register":
         docs = {}
         for level in LEVELS:

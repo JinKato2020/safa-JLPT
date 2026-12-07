@@ -33,8 +33,15 @@ INSTRUCTIONS = {
     "grammar": """各文型につき3文。原例は意味を理解する参考とし、短く書き直してもよい。
 同じ構文に単語を入れ替えただけの3文にしない。接続、話者の意図、場面を変え、
 類似文型を混ぜない。「が早いか」のような文型では前後の動作を省略しない。
-各行 {"n":1,"examples":[{"ja":"…","en":"…","target":"…","pattern":"用法・場面を数語で"},…]}。""",
+例文ごとに見出しの meaning から文脈に合う英語の意味を選び、その部分を sense にそのまま記す。
+en はその意味が伝わる自然な全文訳にし、別の語義を混ぜない。
+各行 {"n":1,"examples":[{"ja":"…","en":"…","target":"…","sense":"…","pattern":"用法・場面を数語で"},…]}。""",
 }
+
+
+def grammar_sense_exists(example, meaning):
+    sense = example.get("sense")
+    return isinstance(sense, str) and bool(sense.strip()) and sense in plain(meaning)
 
 
 def request_json(prompt, key):
@@ -66,11 +73,13 @@ def create(kind, size, level, workers, max_batches):
                    for row in entries if not (group := curated.get(row["id"], {})).get("extra")]
         curated = {}
     fields = ("word", "reading", "meaning") if kind == "vocab" else ("point", "meaning", "exampleJa")
+    meanings = {row["id"]: row["meaning"] for row in entries}
     levels = VocabularyLevels()
     CACHE.mkdir(exist_ok=True, parents=True)
     previous = {target for path in CACHE.glob(f"{kind}-*.json")
                 for target, examples in read(path).items()
-                if all(e["target"] in e["ja"] and
+                if target in meanings and all(e["target"] in e["ja"] and
+                       (kind != "grammar" or grammar_sense_exists(e, meanings[target])) and
                        (target.startswith("n1-") or not levels.n1_terms(e["ja"], target=e["target"]))
                        for e in examples)}
     rows = [row for row in entries if row["level"] == level and row["id"] not in curated
@@ -89,11 +98,14 @@ def create(kind, size, level, workers, max_batches):
             raise ValueError("入力IDと生成結果が一致しません")
         records = {}
         for item in result:
-            target = batch[item["n"]]["id"]
+            source = batch[item["n"]]
+            target = source["id"]
             examples = [item] if kind == "vocab" else item["examples"]
             if len(examples) != (1 if kind == "vocab" else 3):
                 raise ValueError(f"例文の件数が不正です {target}")
-            records[target] = [{k: v for k, v in ex.items() if k in ("ja", "en", "target", "pattern")}
+            if kind == "grammar" and any(not grammar_sense_exists(ex, source["meaning"]) for ex in examples):
+                raise ValueError(f"選んだ英語の語義が文法正本にありません {target}")
+            records[target] = [{k: v for k, v in ex.items() if k in ("ja", "en", "target", "pattern", "sense")}
                                for ex in examples]
         pending = output.with_suffix(".tmp")
         pending.write_text(json.dumps(records, ensure_ascii=False, indent=2), encoding="utf-8")

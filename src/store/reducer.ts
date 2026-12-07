@@ -13,6 +13,7 @@ import { setPurchaseActive as proSetPurchase, setPurchaseAccess as proSetAccess,
 import type { PurchaseAccess } from '../pro/levelPurchases';
 import { recordDecay } from '../story/decay';
 import { recordQualifyingDay } from '../referral/trigger';
+import { migrateProblemProgress } from './problemIdMigration';
 
 export type Action =
   | { type: 'HYDRATE'; state: AppState }
@@ -89,7 +90,7 @@ function grammarNovelty(state: AppState, unit: string): { mul: number; gFmt: Rec
 function reduceCore(state: AppState, action: Action): AppState {
   switch (action.type) {
     case 'HYDRATE':
-      return action.state;
+      return migrateProblemProgress(action.state);
     case 'SET_SETTINGS':
       return { ...state, settings: { ...state.settings, ...action.patch } };
     case 'QUIZ_ANSWER': {

@@ -5,6 +5,7 @@ import { View, Text, StyleSheet, type TextStyle, type StyleProp } from 'react-na
 // 基底テキストは親の大きな lineHeight を引き継ぐと、グリフが行ボックス中央に来て
 // ルビとの間が空き「ルビが高い位置に浮く」。ルビ列では lineHeight を fontSize に詰めて真上に寄せる。
 import { exactHighlightHits, highlightHits } from '../quiz/highlight';
+import type { RubySpan } from '../data/readingBodyRuby';
 
 // ふりがな区切りは全角（）・半角()の両方を受ける(sentenceFuri等はkuroshiro既定の半角、文法データは全角)。
 // 第1群=漢字群＋読み(ルビ表示)。第2群=カタカナ群＋かな読み=カタカナに不要なひらがなルビは出さない(読みを捨てて素のカタカナだけ表示)。第3群=その他1文字。
@@ -28,8 +29,25 @@ function parseCells(text: string): Cell[] {
   return cells;
 }
 
+function cellsFromSpans(text: string, spans: readonly RubySpan[]): Cell[] {
+  const characters = Array.from(text);
+  const cells: Cell[] = [];
+  let position = 0;
+  for (const [start, length, ruby] of spans) {
+    const end = start + length;
+    if (start < position || end > characters.length) continue;
+    const base = characters.slice(start, end).join('');
+    if (!/^[一-鿿㐀-䶿々〆〇ヶ]+$/u.test(base)) continue;
+    for (; position < start; position++) cells.push({ base: characters[position] });
+    cells.push({ base, ruby });
+    position = end;
+  }
+  for (; position < characters.length; position++) cells.push({ base: characters[position] });
+  return cells;
+}
+
 export default function RubyText({
-  text, target, exactTargets, style, hitStyle, rubyStyle, center, rubyGate, noRubyOnHit,
+  text, target, exactTargets, style, hitStyle, rubyStyle, center, rubyGate, noRubyOnHit, rubySpans,
 }: {
   text: string;
   target?: string;
@@ -40,8 +58,9 @@ export default function RubyText({
   center?: boolean; // 各行を中央寄せ(学習カード等)
   rubyGate?: (run: string) => boolean; // レベル適応: falseの漢字群はルビを出さず素の漢字にする
   noRubyOnHit?: boolean; // ①漢字読み: 出題対象語(=hit)にはふりがなを出さない(読みが問題のため)
+  rubySpans?: readonly RubySpan[]; // 本文を変えず、漢字列の途中からでも表示する。
 }) {
-  const cells = parseCells(text);
+  const cells = rubySpans ? cellsFromSpans(text, rubySpans) : parseCells(text);
   // 基底のフォントサイズを取り出し、ルビ列の基底 lineHeight をそれに合わせて詰める(ルビを漢字の真上に)。
   // ただし lineHeight=fontSize ちょうどだと iOS でグリフ上端(特に太字の下線対象=原/太い漢字)が
   // 行ボックスからはみ出して切れる(「漢字の上部が消える」不具合)。1.18倍の余白でクリップを防ぎ、

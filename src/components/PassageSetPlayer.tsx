@@ -8,6 +8,7 @@ import { View, Text, Pressable, ScrollView, StyleSheet } from 'react-native';
 import RubyText from './RubyText';
 import { InfoSearchFigure } from './InfoSearchFigure';
 import { rubyNeeded } from '../data';
+import { readingBodyRuby } from '../data/readingBodyRuby';
 import { useAppState, useAppActions } from '../store/store';
 import { gradeSet, type PassageGrade, type PassageSet, type Figure } from '../quiz/passageSet';
 import { distinctStudyRefs, passageStudyRefs, passageVocabNotes } from '../data/answerStudy';
@@ -34,6 +35,7 @@ export default function PassageSetPlayer({ set, isLast, onNext, onGraded, mock }
   const s = useMemo(() => makeStyles(c), [c]);
   const t = useT();
   const rubyGate = (run: string) => rubyNeeded(run, state.settings.level);
+  const proseRuby = set.kind === 'reading' ? (text: string) => readingBodyRuby(text, state.settings.level) : undefined;
   const [answers, setAnswers] = useState<(number | null)[]>(() => set.questions.map(() => null));
   const [checked, setChecked] = useState(false);
   const recorded = useRef(false);
@@ -90,13 +92,16 @@ export default function PassageSetPlayer({ set, isLast, onNext, onGraded, mock }
         <InfoSearchFigure
           title={set.passages[0]?.title ?? ''}
           situation={isUpperLevel(set.level) && set.figure?.blocks?.length ? '' : (set.passages[0]?.body ?? '')}
-          figure={figure} rubyGate={rubyGate} study={!mock} />
+          figure={figure} rubyGate={rubyGate} proseRuby={proseRuby} study={!mock} />
       ) : set.passages.map((p, pi) => (
         <StudyPrompt key={pi} study={!mock}>
           {p.format ? <Text style={s.fmtTag}>{p.format}</Text> : null}
           {p.title ? <RubyText text={p.title} style={s.passageTitle} rubyStyle={s.rubyS} rubyGate={rubyGate} /> : null}
           <View style={s.passageBodyWrap}>
-            {p.body.split('\n').map((line, i) => (line ? <RubyText key={i} text={line} style={s.passageBody} rubyStyle={s.rubyS} rubyGate={rubyGate} exactTargets={pointers} hitStyle={s.passageUnderline} /> : <View key={i} style={s.blankLine} />))}
+            {p.body.split('\n').map((line, i) => (line
+              ? <RubyText key={i} {...(proseRuby?.(line) ?? { text: line, rubyGate })} style={s.passageBody}
+                  rubyStyle={s.rubyS} exactTargets={pointers} hitStyle={s.passageUnderline} />
+              : <View key={i} style={s.blankLine} />))}
           </View>
           {showFeedback && showTrans && trans?.[pi] ? <Text style={s.transTxt}>{trans[pi]}</Text> : null}
         </StudyPrompt>

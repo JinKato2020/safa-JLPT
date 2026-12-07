@@ -5,7 +5,8 @@ import { readFileSync, writeFileSync, mkdirSync, readdirSync, statSync } from 'n
 import { join } from 'node:path';
 import { buildManifest } from './manifest.ts';
 import { buildUpperRelease } from './buildUpperRelease.ts';
-import { checkLexiconTranslations } from './validate.ts';
+import { checkIdsUnique, checkLexiconTranslations, checkProblemIds } from './validate.ts';
+import type { ContentFile } from './schema.ts';
 import { GRAMMAR_ENGLISH_PATH, readGrammarEnglishFile } from '../../src/data/content/grammarEnglishCatalog.ts';
 import { DICTIONARY_CHANGES_PATH, readDictionaryChanges } from '../../src/data/content/dictionaryChanges.ts';
 import { loadPracticeCatalog, practiceLevelForPath, readPracticeFile } from '../../src/data/content/practiceContent.ts';
@@ -18,6 +19,14 @@ function walk(dir: string): string[] {
   return out;
 }
 function main() {
+  const banks = walk(join(OUT, 'problems')).filter((path) => path.endsWith('.json')).map((path) => {
+    const bank = JSON.parse(readFileSync(path, 'utf8')) as ContentFile & { pool?: string };
+    const issues = checkProblemIds(bank);
+    if (issues.length) throw new Error(`${path}: ${issues.join(', ')}`);
+    return bank;
+  });
+  const duplicates = checkIdsUnique(banks);
+  if (duplicates.length) throw new Error(`Duplicate problem IDs: ${duplicates.join(', ')}`);
   buildUpperRelease();
   const files: Record<string, { text: string; count: number }> = {};
   const practice: Record<string, unknown> = {};

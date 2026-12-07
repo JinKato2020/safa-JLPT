@@ -27,7 +27,7 @@ import RubyText from '../components/RubyText';
 import Slider from '../components/Slider';
 import { listeningItemsFor, listeningItemsForSub, listeningSubtype, rubyNeeded, PASSAGE_TRANS, Q_TRANS, type ListeningItem } from '../data';
 import { practicePool } from '../listening/pool';
-import { listeningUtterances } from '../listening/utterances';
+import { formatListeningScript, listeningUtterances } from '../listening/utterances';
 import { presentListeningClip } from '../listening/presentation';
 import type { RootStackParamList } from '../navigation/types';
 import { listeningSource } from '../data/listeningAudio';
@@ -39,11 +39,6 @@ import { effectiveP, isUpperLevel } from '../engine/engine';
 const SESSION_CLIPS = 3;
 const RELEARN_GAP = 2;
 const MAX_STEPS = 24;
-
-// 話者ターン(全角スペース区切り)ごとに改行して読みやすく。
-function formatScript(s: string): string {
-  return s.split('　').map((t) => t.trim()).filter(Boolean).join('\n');
-}
 
 export default function ListeningScreen() {
   const nav = useNavigation();
@@ -298,7 +293,7 @@ export default function ListeningScreen() {
 
   // スクリプトを行ごとにルビ付きで描画(空行は間隔)。話者ラベル「女1：」等もそのまま。
   const renderScript = (raw: string) =>
-    formatScript(raw)
+    formatListeningScript(raw)
       .split('\n')
       .map((line, i) => (line ? <RubyText key={i} text={line} style={s.script} rubyStyle={s.scriptRuby} rubyGate={rubyGate} /> : <View key={i} style={s.scriptGap} />));
   // 「スクリプトを見る／隠す」トグル。課題/ポイント/概要/発話/即時で共通に使う(確認用)。

@@ -2,6 +2,7 @@
 // 産出系(かなタイル/完全並べ替え/書き取り)は別形式のため別モジュール。
 import { JLPT_LEVELS } from '../engine/engine';
 import { meaningIn } from '../data';
+import { grammarDictionaryEnglishMeaning } from '../data/grammarExampleEnglish';
 import { grammarListFor, vocabListFor } from '../words/levelList';
 import { normalizeKanaLookup as hiragana } from '../words/kana';
 import kanjiCards from '../data/words/kanjiCards.json';
@@ -140,7 +141,9 @@ const grammarClueOverrides: Readonly<Record<string, string>> = {
 const grammarCategory: Readonly<Record<string, string>> = grammarCategories;
 const grammarByLevel = new Map(JLPT_LEVELS.map((level) => [level, grammarListFor(level).map((g) => {
   const upper = level === 'N2' || level === 'N1';
-  const clue = upper ? grammarClueOverrides[g.id] ?? vocabMeaningClue(g.meaning) : g.meaning;
+  // 英語の見出しは辞書と同じ見直し済みの語義を使う（例文の語義と対応させるため）。
+  const meaning = grammarDictionaryEnglishMeaning(g);
+  const clue = upper ? grammarClueOverrides[g.id] ?? vocabMeaningClue(meaning) : meaning;
   return { ...g, clue, forms: grammarPracticeForms(g.point), senses: glossKeys(clue) };
 })]));
 const grammarById = new Map([...grammarByLevel.values()].flatMap((items) => items.map((item) => [item.id, item] as const)));

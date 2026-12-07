@@ -25,6 +25,7 @@ import { dayStr, type SaveRef } from '../store/state';
 import type { PassageGrade } from '../quiz/passageSet';
 import { rubyNeeded, READING_SUBTYPES } from '../data';
 import RubyText from '../components/RubyText';
+import { formatListeningScript } from '../listening/utterances';
 
 import PassageSetPlayer from '../components/PassageSetPlayer';
 import AnswerFooter from '../components/AnswerFooter';
@@ -130,9 +131,6 @@ function tallyByCat(answers: { section: Sec; correct: boolean; daimon?: Daimon }
 function mmss(ms: number): string {
   const sec = Math.max(0, Math.floor(ms / 1000));
   return `${Math.floor(sec / 60)}:${String(sec % 60).padStart(2, '0')}`;
-}
-function formatScript(s: string): string {
-  return s.split('　').map((t) => t.trim()).filter(Boolean).join('\n');
 }
 // 1ステップの持ち時間。passage-setは内包する設問数ぶん(=1問=SEC_SECONDS[section])を合算(本番の1文章複数設問の持ち時間相当)。
 function stepSeconds(it: MockItem): number {
@@ -456,7 +454,14 @@ function MockPlayer() {
           {qNo ? <Text style={s.rvQno}>{qNo}</Text> : null}
         </View>
         {sentence ? <RubyText text={sentence} style={s.rvSentence} rubyStyle={s.mockRuby} rubyGate={rubyGate} /> : null}
-        {script ? (<View style={s.rvScriptBox}><Text style={s.rvScriptLbl}>{t('mock.review_script')}</Text><Text style={s.rvScript}>{script}</Text></View>) : null}
+        {script ? (
+          <View style={s.rvScriptBox}>
+            <Text style={s.rvScriptLbl}>{t('mock.review_script')}</Text>
+            {script.split('\n').map((line, index) => line
+              ? <RubyText key={index} text={line} style={s.rvScript} rubyStyle={s.mockRuby} rubyGate={rubyGate} />
+              : <View key={index} style={{ height: spacing.xs }} />)}
+          </View>
+        ) : null}
         {question ? <RubyText text={question} style={s.rvQ} rubyStyle={s.mockRuby} rubyGate={rubyGate} /> : null}
         <View style={s.rvChoices}>
           {choices.map((ch, i) => {
@@ -523,7 +528,7 @@ function MockPlayer() {
         }
         rows.push({ kind: 'q', key: it.id, props: {
           ck: it.id, qNo: it.title || undefined, sentence: sentence || undefined,
-          script: it.kind === 'listening' && it.script ? formatScript(it.script) : undefined,
+          script: it.kind === 'listening' && it.script ? formatListeningScript(it.script) : undefined,
           question: it.question, choices: it.choices, answerIndex: it.answerIndex, pickedIndex: answerById.get(it.id)?.picked,
           explain: it.explain, ok: answerById.get(it.id)?.correct, studyRefs, studyIncorrect,
         } });

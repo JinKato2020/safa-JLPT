@@ -1,7 +1,7 @@
 // app/tools/content/validate.test.ts
 import { test } from 'node:test';
 import assert from 'node:assert/strict';
-import { checkIdsUnique, checkLangCompleteness, checkLexiconTranslations, checkManifest, checkOrphanLexicon } from './validate.ts';
+import { checkIdsUnique, checkLangCompleteness, checkLexiconTranslations, checkManifest, checkOrphanLexicon, checkProblemIds } from './validate.ts';
 import type { ContentFile, LexiconFile, Manifest } from './schema.ts';
 
 const f = (daimon: string, level: string, items: any[]): ContentFile => ({ schema: 1, daimon, level, languages: ['ja', 'ne'], items });
@@ -11,6 +11,17 @@ test('checkIdsUnique: 重複を検出', () => {
   const b = f('context', 'N5', [{ id: 'x', i18n: {} }]);
   assert.deepEqual(checkIdsUnique([a, b]), ['x']);
   assert.deepEqual(checkIdsUnique([a]), []);
+});
+
+test('checkProblemIds: 級・大問・4桁連番と親ID付き小問を検証する', () => {
+  assert.deepEqual(checkProblemIds(f('naiyou_tan', 'N1', [
+    { id: 'N1-D-S-0001', questions: [{ id: 'N1-D-S-0001-q1' }] },
+  ])), []);
+  assert.deepEqual(checkProblemIds({ ...f('kanji_read', 'N4', [{ id: 'N4-V-KM-0001' }]), pool: 'mock' }), []);
+  assert.equal(checkProblemIds(f('naiyou_tan', 'N1', [
+    { id: 'N1-8a' }, { id: 'N1-D-M-0002' }, { id: 'N1-D-S-0000' },
+    { id: 'N1-D-S-0002', questions: [{ id: 'N1-D-S-0003-q1' }] },
+  ])).length, 4);
 });
 test('checkLangCompleteness: 解説/訳の必須は全大問で廃止(translate:[])ゆえ空', () => {
   // 2026-09-02: context/orthography/synonym の explain 必須を撤廃。translate が空なので欠落検出は起きない。

@@ -1,0 +1,23 @@
+{
+  "kanji_read": { "code": "V-K", "mockCode": "V-KM", "legacy": { "N1": 1, "N2": 1 } },
+  "orthography": { "code": "V-H", "mockCode": "V-HM", "legacy": { "N2": 2 } },
+  "word_formation": { "code": "V-F", "legacy": { "N2": 3 } },
+  "context": { "code": "V-B", "mockCode": "V-CM", "legacy": { "N1": 2, "N2": 4 } },
+  "synonym": { "code": "V-I", "mockCode": "V-IM", "legacy": { "N1": 3, "N2": 5 } },
+  "usage": { "code": "V-Y", "mockCode": "V-YM", "legacy": { "N1": 4, "N2": 6 } },
+  "grammar_form": { "code": "G-B", "mockCode": "G-GM", "legacy": { "N1": 5, "N2": 7 } },
+  "order": { "code": "G-N", "mockCode": "G-OM", "legacy": { "N1": 6, "N2": 8 } },
+  "passage_grammar": { "code": "G-S", "mockCode": "G-SM", "legacy": { "N1": 7, "N2": 9 } },
+  "naiyou_tan": { "code": "D-S", "legacy": { "N1": 8, "N2": 10 } },
+  "naiyou_chu": { "code": "D-M", "legacy": { "N1": 9, "N2": 11 } },
+  "choubun": { "code": "D-L", "legacy": { "N1": 10 } },
+  "tougou_dokkai": { "code": "D-T", "legacy": { "N1": 11, "N2": 12 } },
+  "shuchou": { "code": "D-U", "legacy": { "N1": 12, "N2": 13 } },
+  "joho": { "code": "D-J", "legacy": { "N1": 13, "N2": 14 } },
+  "kadai": { "code": "C-K" },
+  "point": { "code": "C-P" },
+  "gaiyou": { "code": "C-G" },
+  "hatsuwa": { "code": "C-H" },
+  "sokuji": { "code": "C-S" },
+  "tougou_choukai": { "code": "C-T" }
+}

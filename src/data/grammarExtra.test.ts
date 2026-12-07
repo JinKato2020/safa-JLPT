@@ -5,11 +5,14 @@
 // これで「一部の点だけ訳が抜けた」「焼き直し例文が紛れた」等をビルド時に検知する。
 import { test } from 'node:test';
 import assert from 'node:assert/strict';
-import { GRAMMAR } from './index.ts';
+import { readFileSync } from 'node:fs';
+import { GRAMMAR, meaningIn } from './index.ts';
 import extra from './shared/grammarExtra.json';
 import reviewedEnglish from '../../content/lexicon/grammarEnglish.json';
 import { grammarDictionaryEnglishMeaning, grammarExampleEnglish } from './grammarExampleEnglish';
-import { DICTIONARY_GRAMMAR, UPPER_GRAMMAR_EXAMPLES } from './dictView';
+import { DICTIONARY_GRAMMAR, UPPER_GRAMMAR_EXAMPLES, dictionaryGrammarExamples } from './dictView';
+import grammarNoteIds from './grammarNoteIds.json';
+import { grammarPracticeMeaning } from '../ladder/wordTabProblems';
 import { GRAMMAR_ENGLISH_PATH, readGrammarEnglishFile } from './content/grammarEnglishCatalog';
 import { setContentFiles } from './content/source';
 
@@ -93,3 +96,36 @@ test('キャッシュの英語見出しと例文を同時に反映し、不正�
     setContentFiles({});
   }
 });
+
+const dictionaryGrammarById = new Map(DICTIONARY_GRAMMAR.map((item) => [item.id, item]));
+const grammarNotes = new Set(grammarNoteIds);
+const grammarIdsToCompare = new Set([...grammarNotes, ...Object.keys(reviewedEnglish.items)]);
+const plainSentence = (text: string) => text.replace(/([一-鿿々〆〇ヶ]+)[（(][ぁ-ゖー]+[）)]/g, '$1');
+type LocalizedNote = { summary?: string; examples: { ja: string; tr?: string }[] };
+
+for (const lang of TR_LANGS) {
+  test(`${lang}: 全級の文法の辞書・教材・クイズで同じ見出しと例文の訳を使う`, () => {
+    const problems: string[] = [];
+    for (const id of grammarIdsToCompare) {
+      const item = dictionaryGrammarById.get(id);
+      assert.ok(item, id);
+      const heading = meaningIn(id, lang);
+      if (!heading?.trim()) problems.push(`${id}: 見出しの訳がありません`);
+      if (grammarPracticeMeaning(id, lang) !== heading) problems.push(`${id}: クイズの見出し`);
+      const translations = new Map(dictionaryGrammarExamples(item, lang)
+        .map((example) => [plainSentence(example.ja), example.tr?.[lang]]));
+      for (const [ja, tr] of translations) {
+        if (!tr?.trim()) problems.push(`${id}: 辞書の例文訳なし ${ja}`);
+      }
+      if (!grammarNotes.has(id)) continue;
+      const path = new URL(`../../web/grammar-notes/${lang}/${id}.json`, import.meta.url);
+      const note = JSON.parse(readFileSync(path, 'utf8')) as LocalizedNote;
+      if (note.summary !== heading) problems.push(`${id}: 教材の要約`);
+      if (note.examples.length !== translations.size) problems.push(`${id}: 教材と辞書の例文数`);
+      for (const { ja, tr } of note.examples) {
+        if (!tr?.trim() || tr !== translations.get(plainSentence(ja))) problems.push(`${id}: 教材の例文訳 ${ja}`);
+      }
+    }
+    assert.deepEqual(problems.slice(0, 20), [], `${lang}: ${problems.length}件が一致しません`);
+  });
+}

@@ -3,6 +3,7 @@ from copy import deepcopy
 import unittest
 
 import jlpt_info_search as search
+from problem_ids import canonical_problem_id
 
 
 class InfoSearchTests(unittest.TestCase):
@@ -10,7 +11,7 @@ class InfoSearchTests(unittest.TestCase):
         existing = [{"id": "N1-13", "questions": [{"answerIndex": 0}, {"answerIndex": 1}]}]
         plan = search.allocate("N1", existing, 20)
         self.assertEqual(len({p["id"] for p in plan}), 20)
-        self.assertNotIn("N1-13", [p["id"] for p in plan])
+        self.assertEqual([p["id"] for p in plan], [f"N1-D-J-{i:04d}" for i in range(2, 22)])
         self.assertEqual(set(Counter(p["layout"] for p in plan).values()), {4})
         self.assertEqual(set(Counter(p["topic"] for p in plan).values()), {4})
         self.assertTrue(all(max(p["allocation"]["minimumSources"]) >= 2 for p in plan))
@@ -42,7 +43,7 @@ class InfoSearchTests(unittest.TestCase):
 
     def test_prompt_must_include_the_fact_that_triggers_a_rule(self):
         items = search.read(search.bank_path("N2"))["items"]
-        original = next(item for item in items if item["id"] == "N2-14m")
+        original = next(item for item in items if item["id"] == canonical_problem_id("N2-14m"))
         altered = deepcopy(original)
         altered["questions"][0]["q"] = altered["questions"][0]["q"].replace("雨具", "上着")
         with self.assertRaisesRegex(ValueError, "適用する条件を設問に明記"):
@@ -58,7 +59,7 @@ class InfoSearchTests(unittest.TestCase):
             search.check_option_leaks({"blocks": []}, question)
 
     def test_revision_does_not_allow_a_distractor_to_be_rescued(self):
-        n2 = next(item for item in search.read(search.bank_path("N2"))["items"] if item["id"] == "N2-14r")
+        n2 = next(item for item in search.read(search.bank_path("N2"))["items"] if item["id"] == canonical_problem_id("N2-14r"))
         fees = {row[0]: int(row[1].removesuffix("円")) for row in n2["figure"]["blocks"][1]["table"]["rows"]}
         self.assertIn("候補Aを一枚の伝票で三件以上", search.scan_sources(n2["figure"])["s2"])
         options = [(1, 2, 0, 7), (0, 0, 0, 10), (3, 0, 7, 0), (3, 0, 0, 7)]
@@ -68,7 +69,7 @@ class InfoSearchTests(unittest.TestCase):
         self.assertGreater(totals[0], 1400)
         self.assertLessEqual(totals[3], 1400)
 
-        n1 = next(item for item in search.read(search.bank_path("N1"))["items"] if item["id"] == "N1-13z")
+        n1 = next(item for item in search.read(search.bank_path("N1"))["items"] if item["id"] == canonical_problem_id("N1-13z"))
         altered = deepcopy(n1)
         altered["questions"][0]["q"] = altered["questions"][0]["q"].replace("刷り直さずに", "")
         with self.assertRaisesRegex(ValueError, "適用する条件を設問に明記"):
@@ -115,7 +116,7 @@ class InfoSearchTests(unittest.TestCase):
             self.assertEqual(prices, {"最安": 2, "条件付き": 5, "分割比較": 1})
             routes = {q["flowRoute"][0] for pairs in audits for q in pairs if q["flowRoute"]}
             self.assertEqual(routes, set("PQRS"))
-            j = deepcopy(next(row for row in cohort if row["id"] == "N2-14j"))
+            j = deepcopy(next(row for row in cohort if row["id"] == canonical_problem_id("N2-14j")))
             j["questions"][1]["searchProof"]["flowRoute"]["outcome"] = "Q"
             with self.assertRaisesRegex(ValueError, "行先と選択肢"):
                 search.verify_item(j)

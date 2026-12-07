@@ -5,6 +5,7 @@ import { KANJI, VOCAB, GRAMMAR } from '../data';
 import KB_ID_MIGRATION from '../data/exam/kbIdMigration.json';
 import READING_ID_MIGRATION from '../data/exam/readingIdMigration.json';
 import { migrateMastery } from '../review/migrateMastery';
+import { migrateProblemProgress } from './problemIdMigration';
 
 const KEY = 'safa-jlpt:state:v1';
 
@@ -52,8 +53,6 @@ export async function loadState(): Promise<AppState | null> {
     const parsed = JSON.parse(raw) as AppState;
     if (parsed.version !== STATE_VERSION) return null; // 将来のマイグレーション地点
     if (parsed.items) parsed.items = migrateDaimonKeys(parsed.items);
-    if (parsed.items) parsed.items = migrateBankIds(parsed.items);
-    if (parsed.items) parsed.items = migrateReadingIds(parsed.items);
     // 既定アイテム(ロング髪・筆なし・民族衣装なし)を既存ユーザーにも補完: 所持に無ければ追加(装備を外せるように)。
     // 髪型が未装備なら標準=ロングを装備(既にショート等を装備中なら本人の選択を尊重して上書きしない)。
     const own = new Set(parsed.owned ?? []);
@@ -63,7 +62,7 @@ export async function loadState(): Promise<AppState | null> {
     // 仲間: 未装備、または旧仮ペット等の無効IDなら「はじめの仲間(柴1)」を装備。有効な柴を装備中なら本人の選択を尊重。
     if (!COMPANION_IDS.includes(parsed.equipped?.companion ?? '')) parsed.equipped = { ...(parsed.equipped ?? {}), companion: DEFAULT_COMPANION_ID };
     // 面別マスタリー移行(一度きり・冪等)。キー正規化(daimon/bank)後の items/kakitori を面へ寄せる。
-    return migrateMastery(parsed, Date.now());
+    return migrateMastery(migrateProblemProgress(parsed), Date.now());
   } catch {
     return null;
   }

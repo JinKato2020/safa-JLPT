@@ -1,6 +1,7 @@
 import { mkdirSync, readFileSync, readdirSync, writeFileSync } from 'node:fs';
 import { join } from 'node:path';
 import releasedIds from './upperReleasedIds.json';
+import { legacyProblemId, mapProblemIds } from '../../src/data/content/problemIds.ts';
 
 export function buildUpperRelease() {
   const approvedIds = Object.values(releasedIds).flat();
@@ -20,7 +21,10 @@ export function buildUpperRelease() {
         if (!item.id.startsWith(file.level + '-')) throw new Error('Bank level does not match ID: ' + item.id);
         return true;
       });
-      if (items.length) files.push({ ...file, items });
+      // 既存アプリが同じOTAパスを読む間は旧IDで配信する。新しいアプリは取込時に正規化する。
+      if (items.length) files.push({ ...file, items: items.map(
+        (item: { id: string; questions?: { id: string }[] }) => mapProblemIds(item, legacyProblemId),
+      ) });
     }
   }
   if (remaining.size) throw new Error('N1/N2 release IDs missing from their banks: ' + [...remaining].join(', '));

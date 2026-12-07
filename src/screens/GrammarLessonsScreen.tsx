@@ -8,6 +8,7 @@ import RubyText from '../components/RubyText';
 import { StudySceneBanner, studyPaper, useStudyColors } from '../components/StudyPresentation';
 import { meaningIn, rubyNeeded } from '../data';
 import { hasGrammarNote } from '../data/grammarNotes';
+import { grammarDictionaryEnglishMeaning } from '../data/grammarExampleEnglish';
 import { grammarListFor } from '../words/levelList';
 import { meaningL1, useT } from '../i18n';
 import type { RootStackParamList } from '../navigation/types';
@@ -52,7 +53,7 @@ export default function GrammarLessonsScreen() {
           >
             <View style={styles.copy}>
               <RubyText text={item.point} style={styles.point} rubyStyle={styles.ruby} rubyGate={rubyGate} />
-              <Text style={styles.hint}>{(language && meaningIn(item.id, language)) || item.meaning}</Text>
+              <Text style={styles.hint}>{(language && meaningIn(item.id, language)) || grammarDictionaryEnglishMeaning(item)}</Text>
             </View>
             <Ionicons name="chevron-forward" size={18} color={colors.mute} />
           </Pressable>

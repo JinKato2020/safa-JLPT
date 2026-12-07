@@ -6,6 +6,7 @@ import { test } from 'node:test';
 import assert from 'node:assert/strict';
 import { daimonUnitIds, METRIC_EXCLUDED_POINTS } from './daimon.ts';
 import { passageGrammarSetsFor } from './index.ts';
+import { canonicalProblemId } from './content/problemIds';
 
 test('照応の空所の点 n2-g-194 は指標対象外に登録されている', () => {
   assert.ok(METRIC_EXCLUDED_POINTS.has('n2-g-194'));
@@ -30,13 +31,14 @@ test('N2の「ことだ」に誤って結び付いた空所は、問う内容に
     .flatMap((set) => set.questions.map((q) => [q.id, q] as const)));
   const denominator = new Set(daimonUnitIds('N2', 'passage_grammar'));
   for (const suffix of ['k', 'l', 'm', 'n', 'o', 's', 't', 'v', 'y', 'aa', 'ab']) {
-    const id = `N2-9${suffix}-q5`;
+    const id = canonicalProblemId(`N2-9${suffix}-q5`);
     const question = questions.get(id);
     assert.ok(question?.metricExcluded, `${id} は出題され、指標の対象外`);
     assert.equal(question.pointId, undefined, id);
     assert.ok(!denominator.has(id), id);
   }
-  for (const [id, pointId] of [['N2-9x-q1', 'n4-g-38'], ['N2-9ab-q4', 'n5-g-78']]) {
+  for (const [oldId, pointId] of [['N2-9x-q1', 'n4-g-38'], ['N2-9ab-q4', 'n5-g-78']]) {
+    const id = canonicalProblemId(oldId);
     assert.equal(questions.get(id)?.pointId, pointId, id);
     assert.ok(denominator.has(id), id);
   }

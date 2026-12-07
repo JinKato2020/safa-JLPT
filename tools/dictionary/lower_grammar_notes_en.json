@@ -1,0 +1,10 @@
+{
+  "_comment": "N5〜N3 の文法教材（英語）への追記・上書き。原稿は ../app_website/src/data/grammar。英語の見出し（content/lexicon/grammarEnglish.json）の語義を例文が使うのに、教材の題・要約・解説・注意にその説明が無い時だけ使う。title・summary は置き換え（文字列）、addBody は解説の末尾に {h,p} を足し、addPitfalls は注意の末尾に文を足す。",
+  "items": {
+    "n5-g-51": {
+      "addPitfalls": [
+        "English drops ‘to’ before ‘home’: うちに帰ります is ‘I return home’, not ‘to home’. Japanese still needs に or へ."
+      ]
+    }
+  }
+}

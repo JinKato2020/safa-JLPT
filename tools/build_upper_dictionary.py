@@ -225,12 +225,18 @@ def grammar_examples(rows):
         if not base or len(extras) not in (0, 2):
             raise ValueError(f"文法正本と基本1文＋追加2文を確認してください {target}")
         entries = [{"ja": base["exampleJa"], "en": base["exampleEn"],
-                    "target": group["baseTarget"], "pattern": group["basePattern"]}, *extras]
+                    "target": group["baseTarget"], "pattern": group["basePattern"],
+                    **({"sense": group["baseSense"]} if "baseSense" in group else {})}, *extras]
         if (len({plain(ex["ja"]) for ex in entries}) != len(entries)
                 or len({ex["pattern"] for ex in entries}) != len(entries)
                 or any(not all(ex[k].strip() for k in ("ja", "en", "target", "pattern"))
                        or ex["target"] not in plain(ex["ja"]) for ex in entries)):
             raise ValueError(f"異なるパターンの3例文と対象表現を確認してください {target}")
+        for example in entries:
+            if "sense" in example:
+                sense = example["sense"]
+                if not isinstance(sense, str) or not sense.strip() or sense not in plain(base["meaning"]):
+                    raise ValueError(f"例文の英訳が参照する語義を文法正本で確認してください {target}")
         for example in extras:
             sentence = plain(example["ja"]).strip()
             if sentence in sentence_owner:

@@ -4,10 +4,10 @@
 
 ## 何が変わったか
 - memory/handoff.md
-- memory/在庫問題数.txt
-- 問題/N2N1作問/聴解_レビュー結果.md
-- 問題/N2N1作問/聴解_最終レビュー指摘_1207.tsv
-- content/_manifest.json
+- 問題/ChatGPT引き継ぎ_文法10言語_見出しと例文.md
+- memory/session-summary-LATEST.md
+- src/data/grammarNoteIds.json
+- web/grammar-notes/hi/n5-g-91.json
 
 ## 次の一手
 - 2026-12-03 v1.3.8 Build 3085（f7ea5295、main）。N1 2,700語・N2 1,907語の短い日英例文が全件そろった。辞書とi18nのテスト27件、型チェック、N2の語彙レベル検査が通過。iOS・Android起動 https://github.com/JinKato2020/safa-JLPT/actions/runs/47094055668 。起動まで。次は目標レベルにN1・N2を追加。

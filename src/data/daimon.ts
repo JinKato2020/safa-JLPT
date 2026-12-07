@@ -317,12 +317,31 @@ function kanjiLevelTag(unit: string): string {
   return '';
 }
 
+const VOCAB_PROBLEM_BANKS = {
+  kanji_read: KANJI_READ_BANK, orthography: ORTHOGRAPHY_BANK, context: CONTEXT_BANK, synonym: SYNONYM_BANK,
+};
+
+/** 開発用の問題選択は、同じ語の別問題も正本IDで区別する。 */
+export function problemPickerEntries(level: Level, daimon: Daimon): Map<string, string> {
+  const units = daimonUnitIds(level, daimon, 'all');
+  const bank = !isUpperLevel(level) && VOCAB_PROBLEM_BANKS[daimon as keyof typeof VOCAB_PROBLEM_BANKS];
+  if (!bank) return new Map(units.map((id) => [id, id]));
+  const allowed = new Set(units);
+  const entries = new Map<string, string>();
+  for (const problem of bank) {
+    const unit = `${vocabOf(problem)}#${daimon}`;
+    if (problem.level === level && allowed.has(unit)) entries.set(problem.id, unit);
+  }
+  return entries;
+}
+
 /** 学習ユニットid → 4択問題(出題形式は大問で固定)。Question.itemId はユニットid(=状態キー)にする。 */
-export function questionForUnit(unit: string, rng: Rng = Math.random, useMock = false): Question | null {
+export function questionForUnit(unit: string, rng: Rng = Math.random, useMock = false, exactProblemId?: string): Question | null {
   const upper = UPPER_BY_ID.get(unit);
   if (upper) {
+    if (exactProblemId && exactProblemId !== upper.id) return null;
     return {
-      itemId: unit, prompt: upper.prompt ?? upper.stem ?? '', question: upper.question,
+      itemId: unit, problemId: upper.id, prompt: upper.prompt ?? upper.stem ?? '', question: upper.question,
       format: DAIMON_QFORMAT[upper.daimon],
       ...build4Choices(upper.answer, upper.choices, rng),
       ...(upper.sentence ? { example: underlineSegments(upper.sentence, upper.underline ?? '') } : {}),
@@ -332,6 +351,7 @@ export function questionForUnit(unit: string, rng: Rng = Math.random, useMock = 
   // useMock=模試: 用法は模試専用プール(初見)を優先。無ければ学習バンクへフォールバック。
   const bank = (useMock ? (USAGE_MOCK_INDEX.get(unit) ?? GF_MOCK_INDEX.get(unit) ?? ORDER_MOCK_INDEX.get(unit)) : undefined) ?? BANK_INDEX.get(unit);
   if (bank) {
+    if (exactProblemId && exactProblemId !== bank.id) return null;
     const { choices, answerIndex } = build4Choices(bank.answer, bank.choices, rng);
     // 文法形式判断・文の組み立ては文中の漢字にレベル適応ルビを出す(カッコふりがな→上付きルビ)。stemをfuriとして渡す。
     const useFuri = bank.daimon === 'grammar_form' || bank.daimon === 'order';
@@ -341,35 +361,41 @@ export function questionForUnit(unit: string, rng: Rng = Math.random, useMock = 
     const usageX = bank.daimon === 'usage' && bank.answerTr?.en ? { answerTransTr: bank.answerTr } : {};
     // 穴埋め=回答後に「完成文の意味」を既存の「意味」カード(promptTrans)へ出す(データがある問題のみ)。
     const gfX = bank.daimon === 'grammar_form' && bank.promptTr?.en ? { promptTransTr: bank.promptTr } : {};
-    return { itemId: unit, prompt: bank.stem, question: bank.question, ...(useFuri ? { furi: bank.stem } : {}), format: DAIMON_QFORMAT[bank.daimon], choices, answerIndex, saveRef: saveRefForBank(bank), ...orderX, ...usageX, ...gfX };
+    return { itemId: unit, problemId: bank.id, prompt: bank.stem, question: bank.question, ...(useFuri ? { furi: bank.stem } : {}), format: DAIMON_QFORMAT[bank.daimon], choices, answerIndex, saveRef: saveRefForBank(bank), ...orderX, ...usageX, ...gfX };
   }
   // 表記=固定問題集(公式形式・文中の対象語をかなで下線→正しい漢字/カタカナを4択)。prompt空・exampleに下線付き文。
   // useMock=模試: 表記も模試専用プール(初見)から。無ければ学習プールへフォールバック。
   const ogPool = useMock ? (OG_MOCK_MULTI.get(unit) ?? OG_BANK_MULTI.get(unit)) : OG_BANK_MULTI.get(unit);
   if (ogPool && ogPool.length) {
-    const og = ogPool[Math.floor(rng() * ogPool.length)]; // 1語複数文は rng で1つ(漢字読みと同じ多様化)
+    const og = exactProblemId ? ogPool.find((problem) => problem.id === exactProblemId) : ogPool[Math.floor(rng() * ogPool.length)];
+    if (!og) return null;
     const { choices, answerIndex } = build4Choices(og.answer, og.choices, rng);
-    return { itemId: unit, idLabel: unit + kanjiLevelTag(unit), prompt: '', example: underlineSegments(og.sentence, og.underline), furi: SENTENCE_FURI[og.id], furiTarget: og.underline, question: '下線の言葉を漢字・カタカナで書くと？', format: 'orthography', choices, answerIndex, saveRef: saveRefForTestedReading(og.answer, og.underline, vocabOf(og)) };
+    return { itemId: unit, problemId: og.id, idLabel: og.id + kanjiLevelTag(unit), prompt: '', example: underlineSegments(og.sentence, og.underline), furi: SENTENCE_FURI[og.id], furiTarget: og.underline, question: '下線の言葉を漢字・カタカナで書くと？', format: 'orthography', choices, answerIndex, saveRef: saveRefForTestedReading(og.answer, og.underline, vocabOf(og)) };
   }
   // 漢字読み=固定問題集(公式形式・文中の漢字を下線→読み方を4択)。prompt空・exampleに下線付き文。
   // useMock=模試: 模試専用プール(初見)から。無ければ学習プールへフォールバック。1語複数問は rng で1つ選ぶ(多様化)。
   const krPool = useMock ? (KR_MOCK_MULTI.get(unit) ?? KR_BANK_MULTI.get(unit)) : KR_BANK_MULTI.get(unit);
   if (krPool && krPool.length) {
-    const kr = krPool[Math.floor(rng() * krPool.length)];
+    const kr = exactProblemId ? krPool.find((problem) => problem.id === exactProblemId) : krPool[Math.floor(rng() * krPool.length)];
+    if (!kr) return null;
     const { choices, answerIndex } = build4Choices(kr.answer, kr.choices, rng);
-    return { itemId: unit, idLabel: unit + kanjiLevelTag(unit), prompt: '', example: underlineSegments(kr.sentence, kr.underline), furi: SENTENCE_FURI[kr.id], furiTarget: kr.underline, noTargetRuby: true, question: '下線の言葉の読み方は？', format: 'reading', choices, answerIndex, saveRef: saveRefForTestedReading(kr.underline, kr.answer, vocabOf(kr)) };
+    return { itemId: unit, problemId: kr.id, idLabel: kr.id + kanjiLevelTag(unit), prompt: '', example: underlineSegments(kr.sentence, kr.underline), furi: SENTENCE_FURI[kr.id], furiTarget: kr.underline, noTargetRuby: true, question: '下線の言葉の読み方は？', format: 'reading', choices, answerIndex, saveRef: saveRefForTestedReading(kr.underline, kr.answer, vocabOf(kr)) };
   }
   // 文脈規定=固定問題集(全内容語のオリジナル文＋非競合誤答)。
   // useMock=模試: 文脈規定も模試専用プール(初見)から。無ければ学習プールへフォールバック。
   const cxPool = useMock ? CTX_MOCK_MULTI.get(unit) : undefined;
-  const cx = (cxPool && cxPool.length) ? cxPool[Math.floor(rng() * cxPool.length)] : CTX_BANK_INDEX.get(unit);
+  const cx = exactProblemId
+    ? CONTEXT_BANK.find((problem) => problem.id === exactProblemId && `${vocabOf(problem)}#context` === unit)
+    : (cxPool && cxPool.length) ? cxPool[Math.floor(rng() * cxPool.length)] : CTX_BANK_INDEX.get(unit);
   if (cx) {
     const { choices, answerIndex } = build4Choices(cx.answer, cx.choices, rng);
-    return { itemId: unit, prompt: cx.prompt, furi: SENTENCE_FURI[cx.id], question: cx.question, format: 'cloze', choices, answerIndex, promptTransTr: cx.promptTr, saveRef: saveRefForVocabUnit(unit) };
+    return { itemId: unit, problemId: cx.id, prompt: cx.prompt, furi: SENTENCE_FURI[cx.id], question: cx.question, format: 'cloze', choices, answerIndex, promptTransTr: cx.promptTr, saveRef: saveRefForVocabUnit(unit) };
   }
   // 言い換え類義=固定問題集。公式形式が級で違うので2通りに分岐する。
   // useMock=模試: 言い換えも模試専用プール(初見)を優先。無ければ学習バンクへフォールバック。
-  const sy = (useMock ? SY_MOCK_INDEX.get(unit) : undefined) ?? SY_BANK_INDEX.get(unit);
+  const sy = exactProblemId
+    ? SYNONYM_BANK.find((problem) => problem.id === exactProblemId && `${vocabOf(problem)}#synonym` === unit)
+    : (useMock ? SY_MOCK_INDEX.get(unit) : undefined) ?? SY_BANK_INDEX.get(unit);
   if (sy) {
     const { choices, answerIndex } = build4Choices(sy.answer, sy.choices, rng);
     // 回答後の復習: 本文の意味(synonymSentence)＋各選択肢の意味。choicesEn/Ne は content の choices と同順なので
@@ -389,11 +415,12 @@ export function questionForUnit(unit: string, rng: Rng = Math.random, useMock = 
     if (sy.stem) {
       // 提示文(stem)は「漢字（かな）」形式のふりがな付き。furi に載せて RubyText でルビ化する
       // (以前は prompt のみ=素のTextで括弧のまま表示されていた)。下線は対象語(underline)。
-      return { itemId: unit, prompt: sy.stem, furi: sy.stem, furiTarget: sy.underline, question: 'だいたい同じ意味の文はどれですか。', format: 'usage', choices, answerIndex, saveRef: saveRefForVocabUnit(unit), ...syX };
+      return { itemId: unit, problemId: sy.id, prompt: sy.stem, furi: sy.stem, furiTarget: sy.underline, question: 'だいたい同じ意味の文はどれですか。', format: 'usage', choices, answerIndex, saveRef: saveRefForVocabUnit(unit), ...syX };
     }
     // N3公式=語レベル: 文中の下線語と意味が最も近い語を4語から選ぶ。
-    return { itemId: unit, prompt: '', example: underlineSegments(sy.sentence, sy.underline), furi: SENTENCE_FURI[sy.id], furiTarget: sy.underline, question: '下線の言葉と意味がいちばん近いのは？', format: 'synonym', choices, answerIndex, saveRef: saveRefForVocabUnit(unit), ...syX };
+    return { itemId: unit, problemId: sy.id, prompt: '', example: underlineSegments(sy.sentence, sy.underline), furi: SENTENCE_FURI[sy.id], furiTarget: sy.underline, question: '下線の言葉と意味がいちばん近いのは？', format: 'synonym', choices, answerIndex, saveRef: saveRefForVocabUnit(unit), ...syX };
   }
+  if (exactProblemId) return null;
   // JFT会話と表現=場面(situation)に適切な表現を4択で。
   const ex = EXPR_INDEX.get(unit);
   if (ex) {

@@ -1,5 +1,7 @@
 // app/src/data/content/rehydrate.ts — 新フォーマット(content/)→旧shape(*BANK/READING/...)へ再構成する純関数。
 // consumerを変えないため旧フィールド名(explain/explainNe/reason/reasonNe/subtype/level/daimon)を厳密に復元する。
+import { canonicalProblemId, mapProblemIds } from './problemIds';
+
 type Any = Record<string, any>;
 // pool='mock'(模試専用プール=通常学習に出さない初見文)は wantMock で学習バンクと分離する。
 const filesByDaimon = (files: Record<string, Any>, daimon: string, wantMock = false): Any[] =>
@@ -17,7 +19,9 @@ const byLang = (i18n: Any, field: string): Record<string, any> => {
 };
 function bankItems(files: Record<string, Any>, daimon: string, map: (it: Any, level: string) => Any, wantMock = false): Any[] {
   const out: Any[] = [];
-  for (const f of filesByDaimon(files, daimon, wantMock)) for (const it of f.items) out.push(map(it, f.level));
+  for (const f of filesByDaimon(files, daimon, wantMock)) {
+    for (const it of f.items) out.push(map(mapProblemIds(it, canonicalProblemId), f.level));
+  }
   return out;
 }
 // 設問: i18n.ja.explain を旧 explain(必須string)へ戻す。
@@ -29,7 +33,7 @@ export function rehydrateBanks(files: Record<string, Any>) {
   const UPPER_CHOICE_BANK = upper
     .filter((file) => ['kanji_read', 'orthography', 'word_formation', 'context', 'synonym', 'usage', 'grammar_form', 'order'].includes(file.daimon))
     .flatMap((file) => file.items.map((item: Any) => ({
-      ...stripI18n(item), level: file.level, daimon: file.daimon, orderSentence: item.i18n?.ja?.explain,
+      ...stripI18n(item), id: canonicalProblemId(item.id), level: file.level, daimon: file.daimon, orderSentence: item.i18n?.ja?.explain,
     })));
   const withReleased = { ...files, ...Object.fromEntries(upper.map((file) =>
     [`problems/released/${file.daimon}_${file.level}.json`, file])) };
@@ -96,8 +100,11 @@ export function rehydrateBanks(files: Record<string, Any>) {
     const { i18n, questions, ...rest } = it;
     putPassage(it.id, i18n);
     // 発話表現(hatsuwa)は設問文qが無く選択肢だけ訳す→q無しでも choices があれば載せる。
-    for (const q of (questions ?? [])) putQ(q.id, q.i18n, 'qOrC');
-    return { ...rest, level, subtype: st, questions: (questions ?? []).map(restoreQ) };
+    const restored = (questions ?? []).map((q: Any) => {
+      putQ(q.id, q.i18n, 'qOrC');
+      return restoreQ(q);
+    });
+    return { ...rest, level, subtype: st, questions: restored };
   };
   const LISTENING = LISTENING_SUBTYPES.flatMap((st) => bankItems(withReleased, st, listeningMap(st)));
   // 聴解5大問の模試専用プール(初見)。学習と別に持ち、MockScreenが exam でのみ使う。音声(mp3)は後日TTSバッチ。

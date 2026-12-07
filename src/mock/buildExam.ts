@@ -92,7 +92,7 @@ export function knowledgeForDaimon(levels: Level[], daimon: Daimon, count: numbe
     const item: MockItem = {
       kind: 'word', id: unit, section: sec, daimon,
       question: q.question, choices: q.choices, answerIndex: q.answerIndex,
-      prompt: q.prompt || undefined, reading: q.reading, example: q.example, furi: q.furi, furiTarget: q.furiTarget, noTargetRuby: q.noTargetRuby, explain: q.explain, itemId: q.itemId, idLabel: q.idLabel, saveRef: q.saveRef,
+      prompt: q.prompt || undefined, reading: q.reading, example: q.example, furi: q.furi, furiTarget: q.furiTarget, noTargetRuby: q.noTargetRuby, explain: q.explain, itemId: q.itemId, idLabel: q.idLabel ?? q.problemId, saveRef: q.saveRef,
     };
     if (usedWords.has(wkey)) { spill.push(item); continue; } // 別の大問で既に使った語=まず避ける(不足時のみ後で使う)
     usedWords.add(wkey);

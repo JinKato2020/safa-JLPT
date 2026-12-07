@@ -21,8 +21,11 @@ export function presentListeningQuestions<Q extends { choices: string[]; answerI
 ) {
   // 音声に番号がある素材と、番号の有無を記録していない旧版の統合理解は元の順序。
   if (clip.audioChoices || clip.choiceOrder === 'fixed' || (!clip.choiceOrder && clip.subtype === 'tougou_choukai')) return clip.questions;
-  if (clip.choiceOrder === 'shared' && clip.questions.length) {
-    const order = shuffle(clip.questions[0].choices.map((_, i) => i), rng);
+  const [first, second] = clip.questions;
+  const sameOptions = clip.subtype === 'tougou_choukai' && clip.questions.length === 2 &&
+    first.choices.length === second.choices.length && first.choices.every((choice, index) => choice === second.choices[index]);
+  if (first && (clip.choiceOrder === 'shared' || sameOptions)) {
+    const order = shuffle(first.choices.map((_, i) => i), rng);
     return clip.questions.map((q) => ({ ...q, ...orderChoices(q.choices, q.answerIndex, order) }));
   }
   return clip.questions.map((q) => ({ ...q, ...shuffleChoices(q.choices, q.answerIndex, rng) }));

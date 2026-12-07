@@ -10,6 +10,7 @@ import { useStudyColors, studyPaper, studyChoice, studyBadge } from '../componen
 import { useAppState } from '../store/store';
 import { useT } from '../i18n';
 import { rubyNeeded } from '../data';
+import { readingBodyRuby } from '../data/readingBodyRuby';
 import RubyText from '../components/RubyText';
 import AnswerStudyPanel from '../components/AnswerStudyPanel';
 import type { RootStackParamList } from '../navigation/types';
@@ -42,7 +43,9 @@ export default function QuestionReviewScreen() {
         {q.passage ? (
           <View style={s.card}>
             <Text style={s.cardLabel}>{t('qreview.passage')}</Text>
-            <RubyText text={q.passage} style={s.passage} rubyStyle={s.ruby} rubyGate={rubyGate} />
+            <RubyText {...((q.passageKind === 'reading' || (q.passageKind == null && q.blankNo == null))
+              ? readingBodyRuby(q.passage, state.settings.level) : { text: q.passage, rubyGate })}
+              style={s.passage} rubyStyle={s.ruby} />
           </View>
         ) : null}
 

@@ -1,6 +1,7 @@
 // app/tools/content/validate.ts — 新コンテンツの整合チェック(id一意・訳完全性・manifest一致・孤児lexicon)。
 import { DAIMON_SPEC, type ContentFile, type LexiconFile, type Manifest } from './schema.ts';
 import { fileEntry } from './manifest.ts';
+import { problemIdPrefix } from '../../src/data/content/problemIds.ts';
 
 // item単位で必須の訳フィールド。現状は context/orthography/synonym の explain のみ(DAIMON_SPEC由来)。
 // 読解/聴解の explain は設問単位なので item検査の対象外。用法/文法系は解説データ未整備。
@@ -11,6 +12,24 @@ export function checkIdsUnique(files: ContentFile[]): string[] {
   const seen = new Set<string>(); const dup = new Set<string>();
   for (const f of files) for (const it of f.items) { if (seen.has(it.id)) dup.add(it.id); seen.add(it.id); }
   return [...dup];
+}
+
+export function checkProblemIds(file: ContentFile & { pool?: string }): string[] {
+  const prefix = problemIdPrefix(file.level, file.daimon, file.pool);
+  if (!prefix || !/^N[1-5]$/.test(file.level)) return [`${file.level}/${file.daimon}: unknown problem bank`];
+  const errors: string[] = [];
+  for (const item of file.items) {
+    if (typeof item.id !== 'string' || !item.id.startsWith(prefix) || !/^(?!0000)\d{4}$/.test(item.id.slice(prefix.length))) {
+      errors.push(`${item.id}: expected ${prefix}####`);
+    }
+    if (Array.isArray(item.questions)) {
+      item.questions.forEach((question, index) => {
+        const expected = `${item.id}-q${index + 1}`;
+        if (question.id !== expected) errors.push(`${question.id}: expected ${expected}`);
+      });
+    }
+  }
+  return errors;
 }
 export function checkLangCompleteness(file: ContentFile, requiredLangs: string[]): string[] {
   const fields = translateFieldsOf(file.daimon);
