@@ -1,7 +1,8 @@
 // 単語タブ(自レベル学習)用: コアデータの当該レベルのみを返す純関数。拡張辞書(DICT_EXT)は含めない。
 import { VOCAB, GRAMMAR, meaningIn } from '../data';
 import type { GrammarItem, KanjiItem, StudyItem, VocabItem } from '../data';
-import { DICTIONARY_KANJI } from '../data/dictView';
+import { STUDY_KANJI } from '../data/dictView';
+import { grammarDictionaryEnglishMeaning } from '../data/grammarExampleEnglish';
 import { PRACTICE_ADDITIONS } from '../data/content/practiceCatalog';
 import { normalizeKanaLookup } from './kana';
 import upper from '../data/dict/upperDictionary.json';
@@ -40,7 +41,8 @@ export function searchStudyList(items: StudyItem[], query: string, lang: string)
   return items.filter((item) => {
     if (item.type === 'kanji') return false;
     const forms = item.type === 'vocab' ? [item.word, item.reading] : [item.point, item.romaji];
-    return [...forms, item.meaning, meaningIn(item.id, lang) ?? '', item.id]
+    const englishMeaning = item.type === 'grammar' ? grammarDictionaryEnglishMeaning(item) : item.meaning;
+    return [...forms, englishMeaning, meaningIn(item.id, lang) ?? '', item.id]
       .some((field) => normalize(field).includes(term));
   });
 }
@@ -49,7 +51,7 @@ export function searchStudyList(items: StudyItem[], query: string, lang: string)
  * 語彙は「～付き」が同レベルに素の基語を持つ場合は重複として除外(例: ～前/前, ～時間/時間)。 */
 export function levelListFor(kubun: Kubun, level: string): StudyItem[] {
   if (kubun === 'kanji') {
-    return DICTIONARY_KANJI.filter((item): item is KanjiItem => item.level !== '' && item.level === level);
+    return STUDY_KANJI.filter((item): item is KanjiItem => item.level !== '' && item.level === level);
   }
   return kubun === 'vocab' ? vocabListFor(level) : grammarListFor(level);
 }

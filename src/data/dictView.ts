@@ -1,12 +1,16 @@
 // JLPT辞書用の項目。学習エンジンの級・出題範囲とは別に管理する。
 import {
   VOCAB, KANJI, GRAMMAR, DICT_EXT_VOCAB, DICT_EXT_KANJI,
-  KANJI_CARDS, KANJI_EXAMPLE_MULTI, type KanjiCard,
+  KANJI_CARDS, KANJI_EXAMPLE_MULTI, exampleIn, grammarExtraFor, type KanjiCard,
   type VocabItem, type KanjiItem, type GrammarItem,
 } from '.';
 import upper from './dict/upperDictionary.json';
 import { PRACTICE_ADDITIONS } from './content/practiceCatalog';
 import type { SharedDict } from './dict/dictRemote';
+import bundledChanges from '../../content/lexicon/dictionaryChanges.json';
+import { DICTIONARY_CHANGES_PATH, applyGrammarExampleChanges, readDictionaryChanges } from './content/dictionaryChanges';
+import { getContentFiles } from './content/source';
+import { grammarExampleEnglish } from './grammarExampleEnglish';
 
 type DictionaryLevel = 'N5' | 'N4' | 'N3' | 'N2' | 'N1' | '';
 export type DictionaryVocab = Omit<VocabItem, 'level'> & { level: DictionaryLevel };
@@ -14,9 +18,37 @@ export type DictionaryKanji = Omit<KanjiItem, 'level'> & { level: DictionaryLeve
 export type DictionaryGrammar = Omit<GrammarItem, 'level'> & { level: DictionaryLevel };
 export type DictionaryItem = DictionaryVocab | DictionaryKanji | DictionaryGrammar;
 
-export const DICTIONARY_VOCAB = [...VOCAB, ...upper.supplemental.vocab, ...upper.vocab, ...PRACTICE_ADDITIONS.vocab] as DictionaryVocab[];
-export const DICTIONARY_KANJI = [...KANJI, ...upper.supplemental.kanji, ...upper.kanji, ...PRACTICE_ADDITIONS.kanji] as DictionaryKanji[];
-export const DICTIONARY_GRAMMAR = [...GRAMMAR, ...upper.supplemental.grammar, ...upper.grammar, ...PRACTICE_ADDITIONS.grammar] as DictionaryGrammar[];
+function dictionaryChanges() {
+  try {
+    return readDictionaryChanges(getContentFiles()[DICTIONARY_CHANGES_PATH] ?? bundledChanges);
+  } catch {
+    return readDictionaryChanges(bundledChanges);
+  }
+}
+const changes = dictionaryChanges();
+export const isVisibleDictionaryItem = (item: DictionaryItem): boolean => !changes.hiddenIds.has(item.id);
+
+function appendNewEntries<T extends DictionaryItem>(baseline: T[], added: readonly T[], key: (item: T) => string) {
+  const ids = new Set(baseline.map(({ id }) => id));
+  const keys = new Set(baseline.map(key));
+  return [...baseline, ...added.filter((item) => {
+    const entryKey = key(item);
+    if (ids.has(item.id) || keys.has(entryKey)) return false;
+    ids.add(item.id);
+    keys.add(entryKey);
+    return true;
+  })];
+}
+
+const addedVocab = changes.additions.flatMap(({ vocab }) => vocab);
+const addedKanji = changes.additions.flatMap(({ kanji }) => kanji);
+export const DICTIONARY_VOCAB = appendNewEntries(
+  [...VOCAB, ...upper.supplemental.vocab, ...upper.vocab, ...PRACTICE_ADDITIONS.vocab] as DictionaryVocab[], addedVocab, item => item.id);
+export const STUDY_KANJI = [...KANJI, ...upper.supplemental.kanji, ...upper.kanji, ...PRACTICE_ADDITIONS.kanji] as DictionaryKanji[];
+export const DICTIONARY_KANJI = appendNewEntries(STUDY_KANJI, addedKanji, item => item.char);
+export const DICTIONARY_GRAMMAR = appendNewEntries(
+  [...GRAMMAR, ...upper.supplemental.grammar, ...upper.grammar, ...PRACTICE_ADDITIONS.grammar] as DictionaryGrammar[],
+  changes.additions.flatMap(({ grammar }) => grammar), item => item.id);
 type UpperExample = { ja:string; en:string; target:string; tr?:Record<string,string> };
 type UpperGrammarExamples = { baseTarget:string; baseTr?:Record<string,string>; extra?:UpperExample[] };
 export const UPPER_VOCAB_EXAMPLES = upper.examples as Record<string, UpperExample>;
@@ -26,6 +58,20 @@ export const KANJI_QUIZ_HOMOPHONES: Readonly<Record<string, string>> = upper.kan
 const UPPER_KANJI_EXAMPLES = upper.kanjiExamples as Record<string, Partial<Record<'on' | 'kun',
   Record<string, {word:string; reading:string; gloss:string}>>>>;
 const practiceKanjiExamples = new Map(PRACTICE_ADDITIONS.kanji.map(({ id, examples }) => [id, examples]));
+const addedKanjiExamples = new Map(addedKanji.filter(item => DICTIONARY_KANJI.includes(item)).map(({ id, examples }) => [id, examples]));
+const addedVocabExamples = new Map(addedVocab.filter(item => DICTIONARY_VOCAB.includes(item)).map(({ id, example }) => [id, example]));
+export const dictionaryVocabExample = (id: string) => addedVocabExamples.get(id);
+
+export function dictionaryGrammarExamples(item: DictionaryGrammar, lang: string, target = item.point) {
+  const upper = UPPER_GRAMMAR_EXAMPLES[item.id];
+  const base = { ja: item.exampleJa, en: grammarExampleEnglish(item, item.exampleJa, item.exampleEn), target: upper?.baseTarget ?? target,
+    tr: lang !== 'en' ? { [lang]: upper?.baseTr?.[lang] ?? exampleIn(item.id, lang) ?? '' } : undefined };
+  const extras = upper?.extra?.map((example, i) => ({ ...example,
+    tr: lang !== 'en' ? { [lang]: example.tr?.[lang] ?? exampleIn(`${item.id}:${i + 1}`, lang) ?? '' } : undefined,
+  })) ?? grammarExtraFor(item.id).map(example => ({ ...example, target }));
+  const examples = [base, ...extras.map(example => ({ ...example, en: grammarExampleEnglish(item, example.ja, example.en) }))];
+  return applyGrammarExampleChanges(examples, changes.grammarExamples.get(item.id));
+}
 
 const wordKey = (word: string, reading: string) => `${word}|${reading}`;
 const vocabByPair = new Map<string, DictionaryVocab>();
@@ -100,7 +146,7 @@ export function dictionaryKanjiCard(char: string): KanjiCard | undefined {
   const item = dictionaryKanjiByChar(char);
   if (!item) return undefined;
   const exampleData = KANJI_EXAMPLE_MULTI[char];
-  const curated = practiceKanjiExamples.get(item.id) ?? UPPER_KANJI_EXAMPLES[item.id];
+  const curated = addedKanjiExamples.get(item.id) ?? practiceKanjiExamples.get(item.id) ?? UPPER_KANJI_EXAMPLES[item.id];
   const upperLevel = item.level === 'N2' || item.level === 'N1';
   return {
     level:item.level, glossShort:item.meaning, glossFull:item.meaning,

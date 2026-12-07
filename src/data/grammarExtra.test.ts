@@ -7,6 +7,11 @@ import { test } from 'node:test';
 import assert from 'node:assert/strict';
 import { GRAMMAR } from './index.ts';
 import extra from './shared/grammarExtra.json';
+import reviewedEnglish from '../../content/lexicon/grammarEnglish.json';
+import { grammarDictionaryEnglishMeaning, grammarExampleEnglish } from './grammarExampleEnglish';
+import { DICTIONARY_GRAMMAR, UPPER_GRAMMAR_EXAMPLES } from './dictView';
+import { GRAMMAR_ENGLISH_PATH, readGrammarEnglishFile } from './content/grammarEnglishCatalog';
+import { setContentFiles } from './content/source';
 
 const TR_LANGS = ['ne', 'id', 'bn', 'ko', 'my', 'th', 'vi', 'zh', 'zh2', 'hi'] as const;
 type Ex = { ja: string; en: string; tr: Record<string, string> };
@@ -47,4 +52,44 @@ test('各追加例文は ja(ルビ)・en・10言語訳がそろい、既存/相�
     });
   }
   assert.deepEqual(problems.slice(0, 30), [], `追加例文の不備 ${problems.length}件`);
+});
+
+test('校閲済みの英訳は見出しの語義と同じ日本語の例文にだけ適用される', () => {
+  const heads = new Map(DICTIONARY_GRAMMAR.map((item) => [item.id, item]));
+  const reviewsById = readGrammarEnglishFile(reviewedEnglish).items;
+  for (const [id, row] of Object.entries(reviewsById)) {
+    const heading = heads.get(id);
+    assert.ok(heading && row, id);
+    const examples = [{ ja: heading.exampleJa, en: heading.exampleEn }, ...(UPPER_GRAMMAR_EXAMPLES[id]?.extra ?? DATA[id] ?? [])];
+    const meaning = grammarDictionaryEnglishMeaning(heading);
+    if (row.heading) assert.equal(heading.meaning, row.heading.source, id);
+    for (const review of row.examples) {
+      assert.ok(review.sense && meaning.includes(review.sense), id);
+      const example = examples.find((entry) => stripFuri(entry.ja) === review.ja);
+      assert.ok(example, `${id}: ${review.ja}`);
+      assert.equal(grammarExampleEnglish(heading, example.ja, 'fallback'), review.en, id);
+      assert.equal(grammarExampleEnglish(heading, `${example.ja}変更`, example.en), example.en, id);
+      assert.equal(grammarExampleEnglish({ ...heading, meaning: 'changed sense' }, example.ja, example.en), example.en, id);
+    }
+  }
+});
+
+test('キャッシュの英語見出しと例文を同時に反映し、不正データは同梱版に戻す', () => {
+  const id = 'n2-g-2';
+  const heading = DICTIONARY_GRAMMAR.find(item => item.id === id)!;
+  const bundled = grammarExampleEnglish(heading, heading.exampleJa, heading.exampleEn);
+  const ja = stripFuri(heading.exampleJa);
+  const remote = { schema: 1, items: { [id]: {
+    heading: { source: heading.meaning, en: 'either ~ or ~' },
+    examples: [{ ja, sense: 'either ~ or ~', en: 'An OTA example.' }],
+  } } };
+  try {
+    setContentFiles({ [GRAMMAR_ENGLISH_PATH]: remote });
+    assert.equal(grammarDictionaryEnglishMeaning(heading), 'either ~ or ~');
+    assert.equal(grammarExampleEnglish(heading, heading.exampleJa, heading.exampleEn), 'An OTA example.');
+    setContentFiles({ [GRAMMAR_ENGLISH_PATH]: { ...remote, schema: 2 } });
+    assert.equal(grammarExampleEnglish(heading, heading.exampleJa, heading.exampleEn), bundled);
+  } finally {
+    setContentFiles({});
+  }
 });

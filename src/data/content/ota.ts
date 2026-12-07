@@ -2,6 +2,8 @@
 // SDK54 は expo-file-system/legacy を使う([expo-fs-legacy-sdk54] default importの新APIは無反応の罠)。
 import * as FileSystem from 'expo-file-system/legacy';
 import { diffManifest } from './otaDiff';
+import { GRAMMAR_ENGLISH_PATH, readGrammarEnglishFile } from './grammarEnglishCatalog';
+import { DICTIONARY_CHANGES_PATH, readDictionaryChanges } from './dictionaryChanges';
 import { practiceLevelForPath, readPracticeFile } from './practiceContent';
 import bundledManifest from '../../../content/_manifest.json';
 
@@ -118,6 +120,8 @@ export async function syncContent(): Promise<number> {
       try {
         const parsed = JSON.parse(text);
         if (practiceLevelForPath(p)) readPracticeFile(p, parsed);
+        if (p === GRAMMAR_ENGLISH_PATH) readGrammarEnglishFile(parsed);
+        if (p === DICTIONARY_CHANGES_PATH) readDictionaryChanges(parsed);
         await FileSystem.writeAsStringAsync(DIR + enc(p), text);
         cachedShas[p] = remote.files[p].sha256;
         n++; sinceSave++;

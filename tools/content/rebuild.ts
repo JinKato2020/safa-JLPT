@@ -6,6 +6,8 @@ import { join } from 'node:path';
 import { buildManifest } from './manifest.ts';
 import { buildUpperRelease } from './buildUpperRelease.ts';
 import { checkLexiconTranslations } from './validate.ts';
+import { GRAMMAR_ENGLISH_PATH, readGrammarEnglishFile } from '../../src/data/content/grammarEnglishCatalog.ts';
+import { DICTIONARY_CHANGES_PATH, readDictionaryChanges } from '../../src/data/content/dictionaryChanges.ts';
 import { loadPracticeCatalog, practiceLevelForPath, readPracticeFile } from '../../src/data/content/practiceContent.ts';
 import { PRACTICE_BASELINE } from '../../src/data/content/practiceBaseline.ts';
 
@@ -26,6 +28,8 @@ function main() {
     let count = 0;
     if (rel.endsWith('.json')) {
       const j = JSON.parse(text);
+      if (rel === GRAMMAR_ENGLISH_PATH) readGrammarEnglishFile(j);
+      if (rel === DICTIONARY_CHANGES_PATH) readDictionaryChanges(j);
       if (/^lexicon\/(?:meaning|example|exampleGrammar|kanjigloss)_/.test(rel)) {
         const issues = checkLexiconTranslations(j);
         if (issues.length) throw new Error(`${rel}: ${issues.join(', ')}`);

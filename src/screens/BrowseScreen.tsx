@@ -11,12 +11,13 @@ import { spacing, radius, type as ty, shadow, type ThemeColors } from '../theme'
 import { useStudyColors, studyPaper, StudySceneBanner } from '../components/StudyPresentation';
 import { useAppState, useAppActions } from '../store/store';
 import { isInMyList, type SaveRef } from '../store/state';
-import { VOCAB_EXAMPLE, VOCAB_FURIGANA, meaningIn, exampleIn, kanjiGlossIn, cardFaceReadings, grammarExtraFor, grammarExtraTr } from '../data';
+import { VOCAB_EXAMPLE, VOCAB_FURIGANA, meaningIn, exampleIn, kanjiGlossIn, cardFaceReadings } from '../data';
 import { effectiveP } from '../engine/engine';
 import { loadSharedDict, syncDictCache, type SharedDict } from '../data/dict/dictRemote';
 import {
-  OFFLINE_DICTIONARY_VOCAB, OFFLINE_DICTIONARY_KANJI, DICTIONARY_GRAMMAR, UPPER_VOCAB_EXAMPLES, UPPER_GRAMMAR_EXAMPLES,
+  OFFLINE_DICTIONARY_VOCAB, OFFLINE_DICTIONARY_KANJI, DICTIONARY_GRAMMAR, UPPER_VOCAB_EXAMPLES,
   dictionaryItemById, dictionaryKanjiByChar, dictionaryKanjiCard, sharedVocabItems, sharedKanjiItems,
+  dictionaryGrammarExamples, dictionaryVocabExample, isVisibleDictionaryItem,
   type DictionaryItem, type DictionaryVocab,
 } from '../data/dictView';
 import { useT, meaningL1 } from '../i18n';
@@ -26,6 +27,7 @@ import { rubyForWord } from '../kakitori/furigana';
 import Dropdown from '../components/Dropdown';
 import { levelListFor, searchStudyList } from '../words/levelList';
 import { hasGrammarNote } from '../data/grammarNotes';
+import { grammarDictionaryEnglishMeaning, grammarExampleEnglish } from '../data/grammarExampleEnglish';
 import { studySections } from '../words/sections';
 
 type Nav = NativeStackNavigationProp<RootStackParamList>;
@@ -41,7 +43,7 @@ const LEVEL_ORDER = ['N5', 'N4', 'N3', 'N2', 'N1'];
 function haystack(it: DictionaryItem): string {
   if (it.type === 'vocab') return `${it.word} ${it.reading} ${it.meaning}`.toLowerCase();
   if (it.type === 'kanji') return `${it.char} ${it.on} ${it.kun} ${it.meaning}`.toLowerCase();
-  return `${it.point} ${it.romaji} ${it.meaning} ${it.exampleJa} ${it.exampleEn}`.toLowerCase();
+  return `${it.point} ${it.romaji} ${grammarDictionaryEnglishMeaning(it)} ${it.exampleJa} ${grammarExampleEnglish(it, it.exampleJa, it.exampleEn)}`.toLowerCase();
 }
 
 const hiraToKata = (s: string): string => s.replace(/[ぁ-ゖ]/g, (ch) => String.fromCharCode(ch.charCodeAt(0) + 0x60));
@@ -123,9 +125,11 @@ export default function BrowseScreen() {
   // 同梱学習語は辞書タブでも「ローカル例文」を優先する(リモート共有辞書の不適合＝いくら→幾ら/あっち→彼方 を避ける)。
   // 同梱に無い辞書専用語(sv:…)のみリモートを使う。
   const vocabExOf = (it: DictionaryVocab) =>
-    VOCAB_EXAMPLE[it.id] ?? (shared && it.level !== 'N1' && it.level !== 'N2' ? shared.examples[`${it.word}|${it.reading}`] : undefined);
+    dictionaryVocabExample(it.id) ?? VOCAB_EXAMPLE[it.id]
+      ?? (shared && it.level !== 'N1' && it.level !== 'N2' ? shared.examples[`${it.word}|${it.reading}`] : undefined);
   // この区分に存在するレベルだけをN5→N1順で(プルダウン用)。
-  const availLevels = useMemo(() => LEVEL_ORDER.filter((l) => src.some((i) => i.level === l)), [src]);
+  const visibleSource = useMemo(() => study ? src : src.filter(isVisibleDictionaryItem), [src, study]);
+  const availLevels = useMemo(() => LEVEL_ORDER.filter((l) => visibleSource.some((i) => i.level === l)), [visibleSource]);
   // 選択レベルがこの区分に無ければ「全」扱い(例: 文法でN1選択→全表示)。
   const effLevel = level === 'all' || availLevels.includes(level) ? level : 'all';
 
@@ -138,11 +142,11 @@ export default function BrowseScreen() {
     }
     const byLevel =
       effLevel === 'all'
-        ? [...src].sort((a, b) => (LEVEL_ORDER.indexOf(a.level)+1 || 6) - (LEVEL_ORDER.indexOf(b.level)+1 || 6))
-        : src.filter((i) => i.level === effLevel);
+        ? [...visibleSource].sort((a, b) => (LEVEL_ORDER.indexOf(a.level)+1 || 6) - (LEVEL_ORDER.indexOf(b.level)+1 || 6))
+        : visibleSource.filter((i) => i.level === effLevel);
     const q = query.trim().toLowerCase();
     return q ? byLevel.filter((i) => haystack(i).includes(q)) : byLevel;
-  }, [src, effLevel, query, study, filteredStudy, entryId, kubun]);
+  }, [src, visibleSource, effLevel, query, study, filteredStudy, entryId, kubun]);
   const browseList = !study && !entryId;
   const sections = useMemo(() => study
     ? studySections(kubun, filteredStudy).map((sec) => ({ ...sec, key: sec.catId })) : [],
@@ -310,10 +314,7 @@ export default function BrowseScreen() {
       for (let i = 0; i < flat.length - 1 && !tgt; i++) { const suf = flat.slice(i); if (suf.length >= 2 && plainEx.includes(suf)) tgt = suf; }
     }
     // 例文の訳は母語(l1)優先・無ければ英訳(exampleEn)。二言語併記はしない。
-    const upperExamples = UPPER_GRAMMAR_EXAMPLES[item.id];
-    const target = upperExamples?.baseTarget ?? tgt ?? item.point;
-    const gex = (l1 && l1 !== 'en' ? upperExamples?.baseTr?.[l1] ?? exampleIn(item.id, l1) : undefined) ?? item.exampleEn;
-    const extras = upperExamples?.extra;
+    const examples = dictionaryGrammarExamples(item, l1, tgt ?? item.point);
     return (
       <View style={s.row}>
         <View style={s.headRow}>
@@ -325,18 +326,13 @@ export default function BrowseScreen() {
             ) : (
               <Text style={s.term}>{item.point}</Text>
             )}
-            <Text style={s.meaning}>{nm(item.id) ?? item.meaning}</Text>
+            <Text style={s.meaning}>{nm(item.id) ?? grammarDictionaryEnglishMeaning(item)}</Text>
           </View>
           {corner({ type: 'grammar', id: item.id })}
         </View>
-        {renderSentence(item.exampleJa, target, gex)}
-        {extras ? extras.map((ex, i) => (
-          <View key={i} style={s.extraExample}>
-            {renderSentence(ex.ja, ex.target, ex.tr?.[l1] ?? exampleIn(`${item.id}:${i + 1}`, l1) ?? ex.en)}
-          </View>
-        )) : grammarExtraFor(item.id).map((ex, i) => (
-          <View key={i} style={s.extraExample}>
-            {renderSentence(ex.ja, tgt ?? item.point, grammarExtraTr(ex, l1))}
+        {examples.map((ex, i) => (
+          <View key={i} style={i ? s.extraExample : undefined}>
+            {renderSentence(ex.ja, ex.target, (l1 !== 'en' && ex.tr?.[l1]) || ex.en)}
           </View>
         ))}
         {hasGrammarNote(item.id) && (
