@@ -1,25 +1,35 @@
-import type { AppState } from './state';
+import { COMPANION_IDS, DEFAULT_COMPANION_ID, type AppState } from './state';
 
-export const STUDY_SKILLS = ['kanji', 'vocab', 'grammar', 'reading', 'listening', 'writing'] as const;
-export type StudySkill = typeof STUDY_SKILLS[number];
-export type StudyXp = Partial<Record<StudySkill, number>>;
-export const EMPTY_STUDY_XP: StudyXp = {};
-export const SKILL_LEVEL_XP = 50;
-export const TOTAL_LEVEL_XP = 100;
+export type StudyXp = Partial<Record<'kanji' | 'vocab' | 'grammar' | 'reading' | 'listening' | 'writing', number>>;
+export const EX_PER_SESSION = 10;
+export const SESSIONS_PER_LEVEL = 10;
+const SESSIONS_PER_GIFT = SESSIONS_PER_LEVEL * 10;
+const RECENT_RESULTS = 64;
 
-export function addStudyXp(state: AppState, skill: StudySkill, xp: number): AppState {
-  return { ...state, studyXp: { ...state.studyXp, [skill]: (state.studyXp?.[skill] ?? 0) + xp } };
+type StudyReward = { id: string; session: number; companionId?: string };
+export type StudyProgress = { baseLevel: number; completed: number; recent: StudyReward[] };
+
+function initialProgress(state: AppState): StudyProgress {
+  const oldTotal = Object.values(state.studyXp ?? {}).reduce((sum, xp) => sum + xp, 0);
+  return { baseLevel: Math.floor(oldTotal / 100) + 1, completed: 0, recent: [] };
 }
 
-export function studyLevel(xp: number, threshold: number) {
-  return { level: Math.floor(xp / threshold) + 1, fill: xp % threshold, xp };
+export function studyLevel(baseLevel: number, completed: number) {
+  return baseLevel + Math.floor(completed / SESSIONS_PER_LEVEL);
 }
 
-export function studyXpChanges(before: StudyXp, after: StudyXp) {
-  const skills = STUDY_SKILLS.map(skill => ({ skill, before: before[skill] ?? 0, after: after[skill] ?? 0 }));
+export function completeStudy(state: AppState, id: string): AppState {
+  const progress = state.studyProgress ?? initialProgress(state);
+  if (progress.recent.some(reward => reward.id === id)) return state;
+
+  const session = progress.completed + 1;
+  const owned = state.owned ?? [];
+  const companionId = session % SESSIONS_PER_GIFT === 0
+    ? COMPANION_IDS.find(candidate => candidate !== DEFAULT_COMPANION_ID && !owned.includes(candidate))
+    : undefined;
   return {
-    totalBefore: skills.reduce((sum, skill) => sum + skill.before, 0),
-    totalAfter: skills.reduce((sum, skill) => sum + skill.after, 0),
-    skills: skills.filter(skill => skill.after > skill.before),
+    ...state,
+    studyProgress: { ...progress, completed: session, recent: [...progress.recent, { id, session, companionId }].slice(-RECENT_RESULTS) },
+    ...(companionId ? { owned: [...owned, companionId] } : {}),
   };
 }

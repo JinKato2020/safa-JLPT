@@ -12,7 +12,6 @@ import { useAppState } from '../store/store';
 import { useT, meaningL1 } from '../i18n';
 import { progressSnapshot } from '../store/selectors';
 import AfterStudyReward from '../components/AfterStudyReward';
-import { useStudyXpStart } from '../components/StudyGrowthCard';
 import { walletPoints } from '../store/wallet';
 import { resolveStudiedWords, type StudiedQuestion } from '../data/studiedWords';
 
@@ -54,7 +53,6 @@ export default function PassageGrammarScreen() {
   const [pickerOpen, setPickerOpen] = useState(false); // 開発用: 問題IDタップで同じ大問の全問へジャンプ
   const [before] = useState(() => progressSnapshot(state, Date.now()));
   const [walletStart] = useState(() => walletPoints(state));
-  const xpStart = useStudyXpStart();
 
   const set = sets[idx];
 
@@ -82,7 +80,6 @@ export default function PassageGrammarScreen() {
       <SafeAreaView style={s.c}>
         <ScrollView contentContainerStyle={s.doneBody}>
           <AfterStudyReward
-            xpStart={xpStart}
             words={resolveStudiedWords(studiedRefs, meaningL1(state.settings))}
             reviewList={reviewList}
             shellsEarned={Math.max(0, walletPoints(state) - walletStart)}

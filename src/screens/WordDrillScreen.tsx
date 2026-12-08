@@ -36,7 +36,6 @@ import type { RootStackParamList } from '../navigation/types';
 import { useSessionGate } from '../pro/useSessionGate';
 import LimitReachedSheet from '../pro/LimitReachedSheet';
 import TimeTrialClock from '../components/TimeTrialClock';
-import { useStudyXpStart } from '../components/StudyGrowthCard';
 import { createTrialClock, formatTrialTime, isTrialBest, trialRecordKey, TRIAL_LIMIT_MS, type TrialRecord } from '../ladder/timeTrial';
 
 type Nav = NativeStackNavigationProp<RootStackParamList>;
@@ -48,6 +47,7 @@ export default function WordDrillScreen() {
   const route = useRoute<Rt>();
   const kind = route.params.kind;
   const trialKind = route.params.timeTrial && (kind === 'examMix' || kind === 'practiceMix') ? kind : undefined;
+  const showExplanations = !trialKind;
   // 1日の回数ゲート(共通)。GATING_ENABLED=false の間は素通りする。
   const gate = useSessionGate();
   const [gateAllowed, setGateAllowed] = useState<boolean | null>(null);
@@ -79,7 +79,6 @@ export default function WordDrillScreen() {
   const [examReview, setExamReview] = useState<StudiedQuestion[]>([]);
   const [before] = useState(() => progressSnapshot(state, Date.now())); // 完了画面の「伸び」表示用(試験タブと統一)
   const [walletStart] = useState(() => walletPoints(state)); // セッション開始時の桜貝残高(獲得数=終了時との差)
-  const xpStart = useStudyXpStart();
   const answeredIndex = useRef(-1);
   const advancedIndex = useRef(-1);
   const [clock] = useState(createTrialClock);
@@ -142,8 +141,7 @@ export default function WordDrillScreen() {
     answeredIndex.current = i;
     setJudged(correct);
     if (correct) setScore((n) => n + 1);
-    const skill = p.kind === 'practiceChoice' ? (p.audio ? 'listening' : p.ref.type) : undefined;
-    actions.quizAnswer(itemId, correct, kind === 'weaknessMix', skill);
+    actions.quizAnswer(itemId, correct, kind === 'weaknessMix');
     setResults((m) => ({ ...m, [itemId]: correct }));
     return true;
   };
@@ -235,7 +233,6 @@ export default function WordDrillScreen() {
             accuracy={problems.length ? Math.round((score / problems.length) * 100) : 0}
             correct={score}
             total={problems.length}
-            xpStart={xpStart}
             completed={!trialResult?.timedOut}
             mode={trialKind ? `${trialKind}TimeTrial` : kind === 'examMix' || kind === 'weaknessMix' ? kind :
               kind === 'practiceMix' || kind.startsWith('v') ? 'moji_goi' : 'bunpou'}
@@ -252,27 +249,29 @@ export default function WordDrillScreen() {
       headerExtra={trialKind ? <TimeTrialClock clock={clock} paused={judged !== null} onExpire={expire} /> : undefined}
       footer={judged !== null ? <AnswerFooter study correct={judged} onNext={next} nextKind={i + 1 >= problems.length ? 'finish' : 'next'} /> : null}>
         {p.kind === 'examChoice' ? (
-          <MixedExamQuestion key={p.itemId} problem={p} level={level} selected={sel}
+          <MixedExamQuestion key={p.itemId} problem={p} level={level} selected={sel} showExplanation={showExplanations}
             onSelect={index => {
               if (judged !== null) return;
               const q = p.question;
               const correct = index === q.answerIndex;
               if (!record(correct, p.itemId)) return;
               setSel(index);
-              setExamReview(list => [...list, {
-                ...q, picked: index, studyRefs: distinctStudyRefs(q.saveRef ? [q.saveRef] : []),
-                explain: q.orderSentence ?? q.explain, correct,
-              }]);
+              if (showExplanations) {
+                setExamReview(list => [...list, {
+                  ...q, picked: index, studyRefs: distinctStudyRefs(q.saveRef ? [q.saveRef] : []),
+                  explain: q.orderSentence ?? q.explain, correct,
+                }]);
+              }
             }} />
         ) : <StudyInstruction>{t(p.kind === 'practiceChoice' ? p.instruction : askKeyFor(p.kind))}</StudyInstruction>}
 
-        {p.kind === 'examChoice' && judged !== null ? (
+        {showExplanations && p.kind === 'examChoice' && judged !== null ? (
           <AnswerStudyPanel key={i} refs={distinctStudyRefs(p.question.saveRef ? [p.question.saveRef] : [])}
             incorrect={!judged} />
         ) : null}
 
         {p.kind === 'practiceChoice' && (
-          <MixedChoice key={p.itemId} p={p} sel={sel} revealed={judged !== null} s={s} onSelect={index => {
+          <MixedChoice key={p.itemId} p={p} sel={sel} revealed={judged !== null} showExplanation={showExplanations} s={s} onSelect={index => {
             if (judged !== null) return;
             if (!record(index === p.answerIndex, p.itemId)) return;
             setSel(index);
@@ -285,11 +284,11 @@ export default function WordDrillScreen() {
         {(p.kind === 'gMeaning' || p.kind === 'vMeaning' || p.kind === 'vReading' || p.kind === 'vWriting') && (
           <MeaningView p={p} sel={sel} setSel={setSel} judged={judged} record={record} s={s} />
         )}
-        {(p.kind === 'vMeaning' || p.kind === 'vReading' || p.kind === 'vWriting' || p.kind === 'vProduce') && judged !== null && (
+        {showExplanations && (p.kind === 'vMeaning' || p.kind === 'vReading' || p.kind === 'vWriting' || p.kind === 'vProduce') && judged !== null && (
           <AnswerStudyPanel key={p.itemId} refs={[{ type: 'vocab', id: p.itemId.split('#')[0] }]}
             incorrect={!judged} />
         )}
-        {(p.kind === 'gMeaning' || p.kind === 'gBuild') && judged !== null && (
+        {showExplanations && (p.kind === 'gMeaning' || p.kind === 'gBuild') && judged !== null && (
           <AnswerStudyPanel key={p.itemId} refs={[{ type: 'grammar', id: p.itemId.split('#')[0] }]}
             incorrect={!judged} />
         )}
@@ -297,8 +296,9 @@ export default function WordDrillScreen() {
   );
 }
 
-function MixedChoice({ p, sel, revealed, s, onSelect }: {
-  p: PracticeChoice; sel: number | null; revealed: boolean; s: Styles; onSelect: (index: number) => void;
+function MixedChoice({ p, sel, revealed, showExplanation, s, onSelect }: {
+  p: PracticeChoice; sel: number | null; revealed: boolean; showExplanation: boolean;
+  s: Styles; onSelect: (index: number) => void;
 }) {
   const t = useT();
   const playback = useRef(0);
@@ -327,7 +327,7 @@ function MixedChoice({ p, sel, revealed, s, onSelect }: {
     {p.prompt && <StudyPrompt><Text style={s.promptPt}>{p.prompt}</Text></StudyPrompt>}
     <StudyChoiceList choices={p.choices} selectedIndex={sel} answerIndex={p.answerIndex}
       revealed={revealed} onSelect={onSelect} />
-    {revealed && p.feedback && <Text style={s.answerHint}>{p.feedback}</Text>}
+    {revealed && showExplanation && p.feedback && <Text style={s.answerHint}>{p.feedback}</Text>}
   </>;
 }
 

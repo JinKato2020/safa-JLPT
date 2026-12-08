@@ -8,7 +8,6 @@ import * as Haptics from 'expo-haptics';
 import { Ionicons } from '@expo/vector-icons';
 import { spacing, radius, type as ty, type ThemeColors } from '../theme';
 import { useStudyColors, studyPaper, StudySceneBanner } from '../components/StudyPresentation';
-import StudyGrowthCard, { useStudyXpStart } from '../components/StudyGrowthCard';
 import { useAppState, useAppActions } from '../store/store';
 import { kanjiListFor, kanjiInfo } from '../kakitori/list';
 import { kakitoriReadingLine } from '../kakitori/prompt';
@@ -69,7 +68,6 @@ export default function KakitoriScreen() {
   const route = useRoute<RouteProp<RootStackParamList, 'Kakitori'>>();
   const state = useAppState();
   const { recordKakitori } = useAppActions();
-  const xpStart = useStudyXpStart();
   const c = useStudyColors();
   const t = useT();
   const s = makeStyles(c);
@@ -268,7 +266,6 @@ export default function KakitoriScreen() {
       <SafeAreaView style={s.c} edges={['top', 'bottom']}>
         <ScrollView contentContainerStyle={[s.center, s.doneContent]}>
           <Text style={s.doneEmoji}>🎉</Text><Text style={s.doneTxt}>{t('learntestsession.done_title')}</Text>
-          <StudyGrowthCard start={xpStart} />
           <Pressable accessibilityRole="button" style={s.doneBtn} onPress={() => nav.goBack()}><Text style={s.doneBtnTxt}>{t('learntestsession.back_home')}</Text></Pressable>
         </ScrollView>
       </SafeAreaView>

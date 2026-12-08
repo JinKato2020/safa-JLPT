@@ -28,7 +28,6 @@ import { useT } from '../i18n';
 import { sendEvent, sendFirstSessionOnce } from '../telemetry/telemetry';
 import type { StudiedWord, StudiedQuestion } from '../data/studiedWords';
 import StudyGrowthCard from './StudyGrowthCard';
-import type { StudyXp } from '../store/studyXp';
 
 export type { StudiedWord } from '../data/studiedWords';
 
@@ -37,7 +36,7 @@ const SHELLS_PER_SESSION = 20; // 1学習=満点20貝。問題数に依らず「
 // 学習後の桜コメントの締め(ねぎらい)。多言語化: 台詞は i18n キー voice.close_end.1..8(ja正本)。renderVoice で解決。
 const AFTER_CLOSER_COUNT = 8;
 
-export default function AfterStudyReward({ words = [], reviewByRef, reviewList, studyAttempts, shellsEarned = 0, scored = 0, accuracy, correct, total, xpStart, completed = true, mode, seed, review = false }: {
+export default function AfterStudyReward({ words = [], reviewByRef, reviewList, studyAttempts, shellsEarned = 0, scored = 0, accuracy, correct, total, completed = true, mode, seed, review = false }: {
   words?: StudiedWord[];
   reviewByRef?: Record<string, StudiedQuestion>; // 語ごとの正誤表(単語帳)行→問題の見直しへ(文字語彙・文法)。ref(type:id)→スナップショット
   reviewList?: StudiedQuestion[]; // 語に紐づかない問題(読解・聴解)の見直し一覧。順番どおり。
@@ -47,14 +46,13 @@ export default function AfterStudyReward({ words = [], reviewByRef, reviewList, 
   accuracy?: number;    // 正解率%(◯問正解 と 貝 の正規化に使う)
   correct?: number;     // 正解数(◯問正解の表示。無ければ accuracy×total から概算)
   total?: number;       // 出題数(◯問中。無ければ scored)
-  xpStart?: StudyXp;
   completed?: boolean;
   mode: string;
   seed?: number;
   review?: boolean;     // 私の単語帳の「復習する」= true。記憶した(正解)語だけ確認の上で外せる。
 }) {
   const state = useAppState();
-  const { addToMyList, setSettings, awardOnce, addPoints, markStudyDay } = useAppActions();
+  const { addToMyList, setSettings, awardOnce, addPoints, markStudyDay, completeStudy } = useAppActions();
   const t = useT();
   const nav = useNavigation<NativeStackNavigationProp<RootStackParamList>>();
   const route = useRoute();
@@ -79,6 +77,7 @@ export default function AfterStudyReward({ words = [], reviewByRef, reviewList, 
   // 匿名計測＋ご褒美カウンタ+1(毎回=イラスト順送りの種)＋貝の不足分＋今日はじめてなら30貝を1回だけ。
   useEffect(() => {
     if (!completed) return;
+    if (totalN > 0) completeStudy(route.key);
     if (totalN > 0 && state.settings.telemetry !== false) {
       void sendEvent('session_complete', { mode, scored, total: totalN, sessionId: route.key }, state.settings.level);
     }
@@ -140,7 +139,7 @@ export default function AfterStudyReward({ words = [], reviewByRef, reviewList, 
 
   return (
     <View style={s.wrap}>
-      {xpStart && <StudyGrowthCard start={xpStart} />}
+      {completed && <StudyGrowthCard sessionId={route.key} />}
 
       {/* ① イラスト(毎回・順送り)＋桜のねぎらい */}
       {img && (

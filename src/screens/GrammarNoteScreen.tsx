@@ -12,7 +12,6 @@ import { useT, useUiLang } from '../i18n';
 import RubyText from '../components/RubyText';
 import { loadGrammarNote, type GrammarNote } from '../data/grammarNotes';
 import AppButton from '../components/AppButton';
-import StudyGrowthCard, { useStudyXpStart } from '../components/StudyGrowthCard';
 import { useAppActions, useAppState } from '../store/store';
 
 type Nav = NativeStackNavigationProp<RootStackParamList>;
@@ -21,10 +20,9 @@ export default function GrammarNoteScreen() {
   const nav = useNavigation<Nav>();
   const route = useRoute<RouteProp<RootStackParamList, 'GrammarNote'>>();
   const id = route.params?.id ?? '';
-  const xpStart = useStudyXpStart();
   const lessonKey = `grammar:${id}`;
   const isRead = useAppState().completedXpLessons?.[lessonKey];
-  const { completeXpLesson } = useAppActions();
+  const { markLessonRead } = useAppActions();
   const t = useT();
   const lang = useUiLang();
   const c = useStudyColors();
@@ -97,8 +95,8 @@ export default function GrammarNoteScreen() {
               ))}
             </View>
           )}
-          {isRead ? <StudyGrowthCard start={xpStart} /> :
-            <AppButton label={t('growth.mark_read')} onPress={() => completeXpLesson(lessonKey, 'grammar')} />}
+          {isRead ? <Text style={s.noData}>{t('growth.read_done')}</Text> :
+            <AppButton label={t('growth.mark_read')} onPress={() => markLessonRead(lessonKey)} />}
         </ScrollView>
       )}
     </SafeAreaView>

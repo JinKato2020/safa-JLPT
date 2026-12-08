@@ -1,5 +1,5 @@
 // 成長カード用のデータ整形(純関数・テスト可能)。既存 growthCurve(日ごとの累積「覚えた語」)を使う。
-import type { AppState } from '../store/state';
+import type { AppState, CoverageCounts } from '../store/state';
 import { lastNDays } from '../store/state';
 import { growthCurve, coverageCurve } from '../store/selectors';
 
@@ -18,9 +18,11 @@ export function weekGain(state: AppState, today: string, days = 7): number {
 /** 直近days日でのカバー率(覚えた数=漢字+語彙+文法)の増加分。負値は0にクランプ。合格率を使わない成長指標。 */
 export function coverGain(state: AppState, today: string, days = 7): number {
   const c = coverageCurve(state, today, days + 1);
-  if (c.length < 2) return 0;
-  const sum = (p: { kanji: number; vocab: number; grammar: number }) => p.kanji + p.vocab + p.grammar;
-  return Math.max(0, sum(c[c.length - 1]) - sum(c[0]));
+  const first = c[0]?.counts;
+  const last = c[c.length - 1]?.counts;
+  if (!first || !last) return 0;
+  const sum = (p: CoverageCounts) => p.kanji + p.vocab + p.grammar;
+  return Math.max(0, sum(last) - sum(first));
 }
 
 /** 直近n日の予想得点(点)推移。predが記録されていない日は直前値をキャリーフォワード(無ければ0)。予想得点は成長表示の正本。 */

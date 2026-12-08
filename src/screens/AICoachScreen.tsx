@@ -17,7 +17,7 @@ import { examCountdown } from '../home/examCountdown';
 import { weekGain, scoreGain, growthBars } from '../home/growthStats';
 import { dayStr, lastNDays, type MockResult } from '../store/state';
 import { isUpperLevel, type Level } from '../engine/engine';
-import { expectedScoreFor, coverageBars, coverageCurve } from '../store/selectors';
+import { expectedScoreFor, coverageBars, coverageCurve, type CoveragePoint } from '../store/selectors';
 import { relativePositionFor, isOfficialLevel } from '../ladder/relativePosition';
 import { OFFICIAL_TOTAL_STAT, OFFICIAL_PASS_RATE, type OfficialLevel } from '../data/officialStats';
 import { dueCount } from '../review/selectReview';
@@ -72,12 +72,6 @@ export default function AICoachScreen() {
     const relGengoCombined = lv === 'N4' || lv === 'N5';
     // 復習待ち(忘れかけ)の面数=面別マスタリーの due 数。
     const due = state.mastery ? dueCount(state.mastery, now) : 0;
-    // 分類別カバー率(覚えた数)の推移=漢字/語彙/文法の3本折れ線(縦=累計語数・横=直近14日)。
-    // 旧「学習量の推移」バー(合算・日次)はこの折れ線に統合(線の傾き=その日の増加・高さ=累計)。
-    const covCurve = coverageCurve(state, today, 14);
-    const firstCov = covCurve[0];
-    const lastCov = covCurve[covCurve.length - 1];
-    const covGain = Math.max(0, (lastCov.kanji + lastCov.vocab + lastCov.grammar) - (firstCov.kanji + firstCov.vocab + firstCov.grammar));
     // カバー率(覚えた数)=書庫の3辞書(漢字/語彙/文法)の当該レベル総数を分母にする。
     // 読解・聴解はスキル(般化)で「語数」ではないため、覚えた数/カバー率の分母には含めない(単語タブの3カードと一致)。
     // 漢字ID有効化で漢字面が習得を持つため分割(ユーザー確定2026-08-23)＝漢字/語彙/文法の3バー。
@@ -92,6 +86,15 @@ export default function AICoachScreen() {
     // カバー率は「覚えた数」を主役に。総数＋次の目標(10語区切りで最短に届く区分)。
     const covLearned = coverage.reduce((a, b) => a + (b.learned || 0), 0);
     const covTotalAll = coverage.reduce((a, b) => a + (b.total || 0), 0);
+    // 14日前から今日まで。今日の点とカードの数字には同じ集計を使う。
+    const covPast = coverageCurve(state, today, 15).slice(0, -1);
+    const currentCov = { kanji: 0, vocab: 0, grammar: 0 };
+    for (const row of coverage) currentCov[row.cat] = row.learned;
+    const covCurve = covPast.some((point) => point.counts !== null)
+      ? [...covPast, { day: today, counts: currentCov }]
+      : null;
+    const firstCov = covPast[0]?.counts;
+    const covGain = firstCov ? covLearned - firstCov.kanji - firstCov.vocab - firstCov.grammar : 0;
     let nextGoal: { labelKey: string; goal: number; remain: number } | null = null;
     for (const cv of coverage) {
       if (!cv.total || cv.learned >= cv.total) continue;
@@ -113,6 +116,7 @@ export default function AICoachScreen() {
   }, [state]);
 
   const { st } = d;
+  const coverageColors = { kanji: c.blue, vocab: c.green, grammar: c.red };
   const levelLabel = (state.settings.targetExam ?? 'jlpt') === 'jft' ? 'JFT' : state.settings.level;
   // 合格率は廃止指標([[metric-label-is-predicted-score]])＝アプリから撤去済み。表示は予想得点＋科目別基準点に集約。
   const scorePct = st.predMax > 0 ? Math.round((st.predScore / st.predMax) * 100) : 0;
@@ -195,6 +199,7 @@ export default function AICoachScreen() {
             {d.score && d.score.sections.length > 0 && (
               <View style={s.scoreList}>
                 {d.score.sections.map((sec) => {
+                  const label = t('mock.block_' + sec.key);
                   const cleared = sec.score >= sec.minPoint;
                   const col = cleared ? c.green : c.red;
                   const fillW = sec.max > 0 ? Math.min(100, Math.round((100 * sec.score) / sec.max)) : 0;
@@ -202,14 +207,14 @@ export default function AICoachScreen() {
                   return (
                     <View key={sec.key} style={[s.scoreItem, !cleared && { borderColor: c.red + '55', backgroundColor: c.red + '11' }]}>
                       <View style={s.scoreHead}>
-                        <Text style={s.scoreLabel}>{t('mock.block_' + sec.key)}</Text>
+                        <Text style={s.scoreLabel}>{label}</Text>
                         <Text style={[s.scoreStatus, { color: col }]}>{cleared ? t('coach.sec_cleared') : t('coach.sec_need', { n: sec.minPoint - sec.score })}</Text>
                       </View>
-                      <View style={s.scoreBar}>
+                      <View style={s.scoreBar} accessible accessibilityRole="progressbar" accessibilityLabel={label}
+                        accessibilityValue={{ min: 0, max: sec.max, now: sec.score }}>
                         <View style={[s.scoreBarFill, { width: `${fillW}%`, backgroundColor: col }]} />
                         <View style={[s.scoreMk, { left: `${markW}%` }]} />
                       </View>
-                      <Text style={s.scoreSub}>{t('coach.sec_sub', { score: sec.score, max: sec.max, min: sec.minPoint })}</Text>
                     </View>
                   );
                 })}
@@ -219,7 +224,6 @@ export default function AICoachScreen() {
             <Text style={[s.heroGoal, { color: cleared ? c.green : c.ink }]}>
               {cleared ? t('coach.goal_cleared') : d.weeks != null ? t('coach.goal_weeks', { n: d.weeks }) : t('coach.goal_none')}
             </Text>
-            <Text style={s.diff}>{t('coach.hero_note')}</Text>
             {/* 試験までのカウントダウン(カードの一番下・目立つ帯)。試験日未設定は次回JLPTを「目安」で。JFTで未設定なら出さない。 */}
             {exam && (
               <View style={s.cd}>
@@ -280,24 +284,20 @@ export default function AICoachScreen() {
               );
             })}
           </View>
-          {/* 分類別の推移(漢字青/語彙緑/文法赤・縦=累計語数/横=直近14日)。旧「学習量の推移」バーをここへ統合(線の傾き=その日の増加・高さ=累計)。 */}
-          <View style={s.growthWrap}>
+          {/* その日に覚えている項目数を、同じ目標の記録で比較する。 */}
+          {d.covCurve ? <View style={s.growthWrap}>
             <LineChart c={c} width={chartW} data={d.covCurve} leftLabel={t('coach.growth_ago')} rightLabel={t('coach.growth_today')} />
             <View style={s.legendRow}>
-              {[
-                { k: 'cards.kanji', col: c.blue, v: d.covCurve[d.covCurve.length - 1].kanji },
-                { k: 'cards.vocab', col: c.green, v: d.covCurve[d.covCurve.length - 1].vocab },
-                { k: 'cards.grammar', col: c.red, v: d.covCurve[d.covCurve.length - 1].grammar },
-              ].map((lg) => (
-                <View key={lg.k} style={s.legendItem}>
-                  <View style={[s.legendDot, { backgroundColor: lg.col }]} />
-                  <Text style={s.legendLbl}>{t(lg.k)}</Text>
-                  <Text style={s.legendVal}>{lg.v}</Text>
+              {d.coverage.map(({ cat, labelKey, learned }) => (
+                <View key={cat} style={s.legendItem}>
+                  <View style={[s.legendDot, { backgroundColor: coverageColors[cat] }]} />
+                  <Text style={s.legendLbl}>{t(labelKey)}</Text>
+                  <Text style={s.legendVal}>{learned}</Text>
                 </View>
               ))}
             </View>
-            <Text style={s.barCap}>{t('coach.vol_recent', { n: d.covGain })}</Text>
-          </View>
+            {d.covGain > 0 && <Text style={s.barCap}>{t('coach.vol_recent', { n: d.covGain })}</Text>}
+          </View> : <Text style={s.barCap}>{t('coach.cov_trend_pending')}</Text>}
         </View>
 
         {/* ④ 復習の待ち(忘れかけ) */}
@@ -434,32 +434,31 @@ function FacetRadar({ data, c }: { data: { label: string; pct: number; color: st
   );
 }
 
-// 分類別カバー率(覚えた数)の3本折れ線。漢字=青/語彙=緑/文法=赤。縦=累計語数・横=直近14日。
+// 漢字・語彙・文法それぞれの、その日時点で覚えている数。横軸は14日前から今日まで。
 // 実px幅(width)で描く=viewBox伸縮による端点マーカーの歪みを避ける(BellCurveと同方針)。
-function LineChart({ c, width, data, leftLabel, rightLabel }: { c: ThemeColors; width: number; data: { day: string; kanji: number; vocab: number; grammar: number }[]; leftLabel: string; rightLabel: string }) {
+function LineChart({ c, width, data, leftLabel, rightLabel }: { c: ThemeColors; width: number; data: CoveragePoint[]; leftLabel: string; rightLabel: string }) {
   const H = 142, padT = 12, padB = 24, padX = 6; // padB を広めに取り、横軸の端ラベル(◯週間前→今日)を置く
   const W = Math.max(220, width);
   const n = Math.max(1, data.length);
+  const points = data.flatMap(({ counts }, index) => counts ? [{ counts, index }] : []);
   const series = [
-    { key: 'kanji', color: c.blue, vals: data.map((d) => d.kanji) },
-    { key: 'vocab', color: c.green, vals: data.map((d) => d.vocab) },
-    { key: 'grammar', color: c.red, vals: data.map((d) => d.grammar) },
-  ];
-  const max = Math.max(1, ...series.flatMap((sr) => sr.vals));
+    { key: 'kanji', color: c.blue },
+    { key: 'vocab', color: c.green },
+    { key: 'grammar', color: c.red },
+  ] as const;
+  const max = Math.max(1, ...points.flatMap(({ counts }) => Object.values(counts)));
   const x = (i: number) => padX + (i * (W - 2 * padX)) / Math.max(1, n - 1);
   const y = (v: number) => padT + (1 - v / max) * (H - padT - padB);
   const base = H - padB;
-  const line = (vals: number[]) => vals.map((v, i) => `${i === 0 ? 'M' : 'L'}${x(i).toFixed(1)} ${y(v).toFixed(1)}`).join(' ');
+  const last = points[points.length - 1];
   return (
     <Svg width={W} height={H}>
       <Line x1={padX} y1={base} x2={W - padX} y2={base} stroke={c.line} strokeWidth={1} />
-      {series.map((sr) => (
-        <Path key={sr.key} d={line(sr.vals)} fill="none" stroke={sr.color} strokeWidth={2.4} strokeLinejoin="round" strokeLinecap="round" />
-      ))}
-      {series.map((sr) => {
-        const li = sr.vals.length - 1;
-        return <Circle key={sr.key + 'e'} cx={x(li)} cy={y(sr.vals[li])} r={3.2} fill={sr.color} />;
+      {series.map(({ key, color }) => {
+        const line = points.map(({ counts, index }, i) => `${i === 0 ? 'M' : 'L'}${x(index).toFixed(1)} ${y(counts[key]).toFixed(1)}`).join(' ');
+        return <Path key={key} d={line} fill="none" stroke={color} strokeWidth={2.4} strokeLinejoin="round" strokeLinecap="round" />;
       })}
+      {last && series.map(({ key, color }) => <Circle key={`${key}-last`} cx={x(last.index)} cy={y(last.counts[key])} r={3.2} fill={color} />)}
       {/* 横軸の端ラベル: 左=◯週間前 / 右=今日 */}
       <SvgText x={padX} y={base + 15} fontSize={9} fill={c.faint} fontWeight="700">{leftLabel}</SvgText>
       <SvgText x={W - padX} y={base + 15} fontSize={9} fill={c.faint} fontWeight="700" textAnchor="end">{rightLabel}</SvgText>
@@ -538,17 +537,15 @@ const makeStyles = (c: ThemeColors) => StyleSheet.create({
   facets: { flexDirection: 'row', justifyContent: 'space-between' },
 
   // 科目別の予想得点＋基準点
-  scoreList: { gap: spacing.xs },
-  scoreItem: { backgroundColor: c.bgSoft, borderWidth: 1, borderColor: c.line, borderRadius: radius.md, paddingVertical: 9, paddingHorizontal: 10, gap: 6 },
+  scoreList: { gap: 4 },
+  scoreItem: { backgroundColor: c.bgSoft, borderWidth: 1, borderColor: c.line, borderRadius: radius.md, paddingVertical: 5, paddingHorizontal: 10, gap: 3 },
   // tall scripts(my/bn/th)＋長文でもカード枠に収める: flex-start(頭切れ回避)＋両テキストを縮小/折返し可に。
   scoreHead: { flexDirection: 'row', justifyContent: 'space-between', alignItems: 'flex-start', gap: 8 },
   scoreLabel: { fontSize: 12.5, fontWeight: '800', color: c.ink, flexShrink: 1 },
   scoreStatus: { fontSize: 11.5, fontWeight: '800', flexShrink: 1, textAlign: 'right' },
-  scoreBar: { height: 7, borderRadius: 7, backgroundColor: c.surface, position: 'relative', overflow: 'hidden', borderWidth: 1, borderColor: c.line },
+  scoreBar: { height: 5, borderRadius: 5, backgroundColor: c.surface, position: 'relative', overflow: 'hidden', borderWidth: 1, borderColor: c.line },
   scoreBarFill: { position: 'absolute', top: 0, bottom: 0, left: 0, borderRadius: 7 },
   scoreMk: { position: 'absolute', top: -3, bottom: -3, width: 2, backgroundColor: c.ink2 },
-  scoreSub: { fontSize: 10.5, color: c.faint, fontWeight: '600' },
-  scoreSubEm: { fontSize: 12, color: c.ink, fontWeight: '900' },
   // 本番受験者の中での位置(相対位置)=得点分布ベルカーブ＋分野別の立ち位置バー
   relChart: { alignItems: 'center', marginBottom: spacing.sm },
   relAxis: { fontSize: 9.5, color: c.faint, fontWeight: '700', textAlign: 'center', marginBottom: 4 },

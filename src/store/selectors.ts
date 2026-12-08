@@ -12,8 +12,8 @@ import { kanjiMeaningAllowed, kanjiPracticeEligible } from '../kanji/kanjiPracti
 import { kanjiFormDistractors } from '../kanji/kanjiPracticeForm';
 import { itemP as ladderItemP, expectedScore as ladderExpectedScore, type DaimonExpectation, type ScoreEstimate } from '../ladder/passRate';
 import { type Level as LadderLevel } from '../ladder/facets';
-import type { AppState, GrowthPoint } from './state';
-import { lastNDays } from './state';
+import type { AppState, CoverageCounts, GrowthPoint } from './state';
+import { coverageScope, lastNDays } from './state';
 
 const RING_CATS: Category[] = ['moji_goi', 'bunpou', 'dokkai', 'choukai'];
 
@@ -442,8 +442,9 @@ export function learnedNow(state: AppState, now: number): number {
  *  ※旧実装は state.items の生キー(バンクid・vocabId)を基底集約していたため、文法(バンクid≠pointId)と
  *    漢字(語の習得は字idに一致しない)がカバー率に反映されないバグがあった。 */
 export function coverageBars(state: AppState, now: number): { key: 'kanji' | 'vocab' | 'grammar'; learned: number; total: number }[] {
-  const jft = (state.settings.targetExam ?? 'jlpt') === 'jft';
-  const inScope = (lv: string) => (jft ? lv === 'N5' || lv === 'N4' : lv === state.settings.level);
+  const scope = coverageScope(state.settings);
+  const jft = scope === 'jft';
+  const inScope = (lv: string) => (jft ? lv === 'N5' || lv === 'N4' : lv === scope);
   const m = state.mastery ?? {};
   const learnedFacet = (itemId: string, facets: Facet[]) =>
     facets.some((f) => { const p = facetEffectiveP(m, itemId, f, now); return p !== null && p >= 0.6; });
@@ -531,19 +532,19 @@ export function growthCurve(state: AppState, today: string, n = 14): GrowthPoint
   });
 }
 
-/** 直近 n 日の分類別カバー率(覚えた数)の推移。漢字/語彙/文法の3本折れ線用。
- *  cov 未記録の日は直前値をキャリーフォワード(無ければ0)。過去は分類別に遡れないため、記録開始日(=今日以降)から線が伸びる。 */
-export interface CoveragePoint { day: string; kanji: number; vocab: number; grammar: number }
+/** 同じ級またはJFTの最新記録を引き継ぐ。初回の記録より前は未測定。 */
+export interface CoveragePoint { day: string; counts: CoverageCounts | null }
 export function coverageCurve(state: AppState, today: string, n = 14): CoveragePoint[] {
   const pts = state.growth ?? [];
+  const scope = coverageScope(state.settings);
   let i = 0;
-  let cur = { kanji: 0, vocab: 0, grammar: 0 };
+  let counts: CoverageCounts | null = null;
   return lastNDays(today, n).map((day) => {
     while (i < pts.length && pts[i].day <= day) {
-      if (pts[i].cov) cur = pts[i].cov as { kanji: number; vocab: number; grammar: number };
+      counts = pts[i].covByScope?.[scope] ?? counts;
       i++;
     }
-    return { day, ...cur };
+    return { day, counts };
   });
 }
 

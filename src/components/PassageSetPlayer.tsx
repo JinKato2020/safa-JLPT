@@ -64,7 +64,7 @@ export default function PassageSetPlayer({ set, isLast, onNext, onGraded, mock }
   const gradeAndRecord = () => {
     if (!progress.allAnswered || recorded.current) return;
     recorded.current = true;
-    set.questions.forEach((q, i) => quizAnswer(q.id, progress.correct[i], false, set.kind === 'reading' ? 'reading' : 'grammar'));
+    set.questions.forEach((q, i) => quizAnswer(q.id, progress.correct[i]));
     onGraded?.(set.questions.map((q, i) => ({ id: q.id, correct: progress.correct[i], picked: answers[i]! })));
   };
   useEffect(() => { if (revealed && !explicitCheck) gradeAndRecord(); }, [revealed]); // eslint-disable-line react-hooks/exhaustive-deps

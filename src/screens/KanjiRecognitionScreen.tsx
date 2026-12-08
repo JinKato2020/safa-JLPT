@@ -14,7 +14,6 @@ import { useAppState, useAppActions } from '../store/store';
 import type { SaveRef } from '../store/state';
 import { progressSnapshot } from '../store/selectors';
 import AfterStudyReward from '../components/AfterStudyReward';
-import { useStudyXpStart } from '../components/StudyGrowthCard';
 import AnswerFooter from '../components/AnswerFooter';
 import KanjiAnswerExample from '../components/KanjiAnswerExample';
 import { walletPoints } from '../store/wallet';
@@ -78,7 +77,6 @@ export default function KanjiRecognitionScreen() {
   const [phase, setPhase] = useState<'quiz' | 'done'>('quiz');
   const [before] = useState(() => progressSnapshot(state, Date.now()));
   const [walletStart] = useState(() => walletPoints(state));
-  const xpStart = useStudyXpStart();
   const [studiedRefs, setStudiedRefs] = useState<{ ref: SaveRef; correct: boolean }[]>([]); // 出題字＋正誤(終了時にまとめて私の単語帳へ)
 
   if (gateAllowed === null) return null;
@@ -100,7 +98,6 @@ export default function KanjiRecognitionScreen() {
         <View style={s.head}><View style={{ width: 30 }} /></View>
         <ScrollView contentContainerStyle={s.doneBody}>
           <AfterStudyReward
-            xpStart={xpStart}
             words={resolveStudiedWords(studiedRefs, l1)}
             shellsEarned={Math.max(0, walletPoints(state) - walletStart)}
             scored={after.touched - before.touched}

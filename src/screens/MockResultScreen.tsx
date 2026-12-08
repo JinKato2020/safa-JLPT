@@ -138,7 +138,7 @@ export default function MockResultScreen() {
   const route = useRoute<RouteProp<RootStackParamList, 'MockResultDetail'>>();
   const state = useAppState();
   const { width: winW } = useWindowDimensions();
-  const { level, byCat, passed, elapsedMs, xpStart } = route.params;
+  const { level, byCat, passed, elapsedMs, studySessionId } = route.params;
 
   const chartW = winW - spacing.md * 2 - spacing.md * 2; // 画面パディング＋カードパディング
 
@@ -189,7 +189,7 @@ export default function MockResultScreen() {
           <Pressable onPress={() => nav.goBack()} hitSlop={12}><Ionicons name="close" size={26} color={c.mute} /></Pressable>
         </View>
         <ScrollView contentContainerStyle={s.scroll} showsVerticalScrollIndicator={false}>
-          {xpStart && <StudyGrowthCard start={xpStart} />}
+          {studySessionId && <StudyGrowthCard sessionId={studySessionId} />}
           {/* 総合判定ヒーロー */}
           <View style={s.hero}>
             <View style={s.heroTop}>

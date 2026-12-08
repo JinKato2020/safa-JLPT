@@ -14,7 +14,6 @@ import { useAppState, useAppActions } from '../store/store';
 import { type SaveRef } from '../store/state';
 import { progressSnapshot } from '../store/selectors';
 import AfterStudyReward from '../components/AfterStudyReward';
-import { useStudyXpStart } from '../components/StudyGrowthCard';
 import AnswerFooter from '../components/AnswerFooter';
 import AnswerStudyPanel from '../components/AnswerStudyPanel';
 import KanjiAnswerExample from '../components/KanjiAnswerExample';
@@ -64,7 +63,6 @@ export default function ListeningQuizScreen() {
   const [correct, setCorrect] = useState(0);
   const [before] = useState(() => progressSnapshot(state, Date.now()));
   const [walletStart] = useState(() => walletPoints(state));
-  const xpStart = useStudyXpStart();
   const [studiedRefs, setStudiedRefs] = useState<{ ref: SaveRef; correct: boolean }[]>([]); // この回の学習語＋正誤(終了時にまとめて私の単語帳へ)
 
   if (gateAllowed === null) return null;
@@ -86,7 +84,6 @@ export default function ListeningQuizScreen() {
         <View style={s.head}><View style={{ width: 30 }} /></View>
         <ScrollView contentContainerStyle={s.doneBody}>
           <AfterStudyReward
-            xpStart={xpStart}
             words={resolveStudiedWords(studiedRefs, l1)}
             shellsEarned={Math.max(0, walletPoints(state) - walletStart)}
             scored={after.touched - before.touched}
@@ -110,7 +107,7 @@ export default function ListeningQuizScreen() {
     setPicked(i);
     const ok = i === q.answerIndex;
     if (ok) setCorrect((n) => n + 1);
-    actions.quizAnswer(q.answerId, ok, false, 'listening');
+    actions.quizAnswer(q.answerId, ok);
     if (ref) setStudiedRefs((prev) => [...prev, { ref, correct: ok }]);
   };
   const advance = () => {

@@ -3,7 +3,7 @@ import type { ItemState, Level } from '../engine/engine';
 import type { SaveRef } from '../quiz/quiz';
 import type { MasterySlice } from '../review/facetMastery';
 import type { TrialRecord } from '../ladder/timeTrial';
-import type { StudyXp } from './studyXp';
+import type { StudyProgress, StudyXp } from './studyXp';
 
 export type { SaveRef };
 
@@ -80,12 +80,20 @@ export interface Streak {
   history: string[];           // 学習した日(YYYY-MM-DD)
 }
 
+export type CoverageCounts = { kanji: number; vocab: number; grammar: number };
+type CoverageScope = Level | 'jft';
+
+export function coverageScope(settings: Pick<Settings, 'level' | 'targetExam'>): CoverageScope {
+  return settings.targetExam === 'jft' ? 'jft' : settings.level;
+}
+
 export interface GrowthPoint {
   day: string;       // YYYY-MM-DD
   learned: number;   // その日時点の「覚えた語」数(成長カーブ用スナップショット)
   passProb?: number; // 【廃止・旧データ互換のみ】合格率(%)。廃止指標([[metric-label-is-predicted-score]])。新規では記録しない(読みもしない)。成長/予測は pred(予想得点)を使う。
   pred?: number;     // その日時点の予想得点(点)。予想得点の推移/週数予測の正本。旧データには無い→省略可(今日から記録)。
-  cov?: { kanji: number; vocab: number; grammar: number }; // その日時点の分類別カバー率(覚えた数)。折れ線グラフ用。旧データには無い→省略可(過去は分類別に遡れないため今日から記録)。
+  cov?: CoverageCounts; // 旧形式。どの級で記録したかは不明。
+  covByScope?: Partial<Record<CoverageScope, CoverageCounts>>;
 }
 
 // 模試の採点記録(成長可視化用)。
@@ -116,8 +124,9 @@ export interface AppState {
   kakitori?: Record<string, { step: number; stars: number; best: number; due?: string; interval?: number; reps?: number }>; // 漢字書き取り進捗(char→) 旧stateには無い→省略可
   myList?: SaveRef[]; // my単語帳(保存した語/文法)。旧stateには無い→省略可(実質[])。
   studySeconds?: number; // 累計アプリ利用時間(秒)。前面・アクティブ中の秒を15秒ごとと中断時に加算。旧stateには無い→0扱い。
-  studyXp?: StudyXp;
-  completedXpLessons?: Record<string, true>;
+  studyXp?: StudyXp;               // 旧方式の総合Lvを引き継ぐための記録。
+  studyProgress?: StudyProgress;
+  completedXpLessons?: Record<string, true>; // 旧キーを維持し、教材の読了記録として使う。
   trialBests?: Record<string, TrialRecord>;
   wallet?: { points: number };          // 所持桜貝(内部通貨)。未設定→0
   owned?: string[];                     // 購入済みアイテムID(着せ替え)
@@ -181,8 +190,8 @@ export const NONE_COSTUME_ID = 'costume_none';
 // 仲間(柴犬)。柴1(茶①)は初期から所持＋装備＝はじめの仲間。有効な仲間ID一覧(旧仮ペット等の無効IDを既定へ戻す判定に使う)。
 export const DEFAULT_COMPANION_ID = 'pet_shiba1';
 export const COMPANION_IDS = [
-  'pet_shiba1', 'pet_shiba2', 'pet_shiba3', 'pet_shiba4', 'pet_shiba5', 'pet_shiba6',
-  'pet_kuro1', 'pet_kuro2', 'pet_kuro3', 'pet_kuro4', 'pet_kuro5', 'pet_kuro6',
+  'pet_shiba1', 'pet_kuro1', 'pet_shiba2', 'pet_kuro2', 'pet_shiba3', 'pet_kuro3',
+  'pet_shiba4', 'pet_kuro4', 'pet_shiba5', 'pet_kuro5', 'pet_shiba6', 'pet_kuro6',
 ];
 // 既存ユーザーにも所持を補完すべき既定アイテム(装備を外せるように・はじめの仲間を持たせる)。
 export const DEFAULT_OWNED = [DEFAULT_HAIR_ID, NONE_BRUSH_ID, NONE_COSTUME_ID, DEFAULT_COMPANION_ID];

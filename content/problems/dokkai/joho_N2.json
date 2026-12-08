@@ -3305,6 +3305,17 @@
                 ]
               }
             ]
+          },
+          "i18n": {
+            "en": {
+              "q": "You want to store 13 boxes of specimens at 8°C. You will take them in today and collect all the boxes at once, then return them together. Which arrangement keeps the total cost of the boxes and any necessary tags as low as possible?",
+              "choices": [
+                "Choose A, replace the tags, and collect 13 boxes at room temperature.",
+                "Book refrigerated boxes under C and buy the storage tags at the desk.",
+                "Borrow 13 refrigerated boxes under B and use their attached tags.",
+                "Borrow 13 boxes under D and use the tags already attached."
+              ]
+            }
           }
         },
         {
@@ -3353,12 +3364,30 @@
             ],
             "format": "手順",
             "decisionPattern": "受付の役割"
+          },
+          "i18n": {
+            "en": {
+              "q": "On a different day, the printer for the specimen list breaks down. The team is about to leave to collect specimens. They want to use the unique codes on the boxes to start the necessary paperwork before the list is ready. Which desk should they go to, and what should they do?",
+              "choices": [
+                "Have desk A (ア) check the list and show the unique codes later.",
+                "Give the unique box codes to desk B (イ) to complete provisional registration.",
+                "Tell desk D (エ) how long the boxes are needed and extend the loan period first.",
+                "Give desk C (ウ) the unique codes and request collection of empty boxes."
+              ]
+            }
           }
         }
       ],
       "searchDesign": {
         "layout": "比較表・注記",
         "topic": "学習・研究"
+      },
+      "i18n": {
+        "en": {
+          "body": [
+            "Read the following instructions and choose the answer to each question.\nSpecimen storage boxes for joint research\nThe shared laboratory lends boxes for storing specimens until a study is finished. Space where the temperature can be kept steady is limited. You may return a box early if you no longer need it.\n\n【On the day】\nUse a box you can put the collected specimens into as soon as you receive them. Choose a refrigerated box for specimens transported at 10°C or below. Add individual codes to specimens with similar names.\nThe boxes look the same from the outside. When you collect a refrigerated box, check for a blue tag on the bottom. If you need to rewrite the specimen name on the tag outside the box, use an erasable pen so the next team can use it. If you need to check the temperature when returning a box, call staff before opening it.\n\n【Standard service】\n| Option | Limit per booking | Storage fee | Conditions |\n| A | 10 boxes | 3,900 yen | Room temperature |\n| B | 14 boxes | 4,200 yen | Refrigerated |\n| C | 15 boxes | 4,250 yen | Refrigerated |\n| D | 17 boxes | 4,400 yen | Room temperature |\nThe limit is the number of boxes you can borrow at once. If you returned boxes on a different day, you can book them again if available.\n\n【Booking and fees】\nFor same-day lending, only the refrigerated option C requires a 300 yen storage tag. The boxes for the other options come with tags attached. Do not bring in unlabelled specimens until you have prepared the tags.\n\n【Separate service desks】\nDesk A (ア) checks the printed specimen list first. Desk B (イ) enters a provisional registration using the box’s unique code before you submit the list. Desk C (ウ) accepts returns once you have collected a box that does not require refrigeration. Desk D (エ) only extends the loan period for boxes already borrowed."
+          ]
+        }
       }
     },
     {
@@ -3516,6 +3545,26 @@
               "candidate": "B"
             },
             "decisionPattern": "付帯費用と当日貸出"
+          },
+          "i18n": {
+            "en": {
+              "q": "Wheelchair users will attend today’s screening. You need 24 chairs and a folding seating sign for the entrance. Neither has been booked. Which arrangement costs no more than 5,500 yen in total?",
+              "choices": [
+                "Use option A to request the chairs and a seating sign for today.",
+                "Use option C to request the chairs and a seating sign for today.",
+                "Use option D to request the aisle check and a seating sign.",
+                "Use option B to request the chairs and a seating sign for today."
+              ]
+            },
+            "hi": {
+              "q": "आज के प्रदर्शन में व्हीलचेयर इस्तेमाल करने वाले लोग आएँगे। आपको 24 कुर्सियाँ और प्रवेश द्वार पर रखने के लिए मोड़ा जा सकने वाला सीटों का सूचना-पट चाहिए। आपने अभी तक दोनों में से कुछ भी बुक नहीं किया है। किस इंतज़ाम की कुल कीमत 5,500 येन से ज्यादा नहीं होगी?",
+              "choices": [
+                "विकल्प A से कुर्सियाँ और आज के लिए सीटों का सूचना-पट माँगें।",
+                "विकल्प C से कुर्सियाँ और आज के लिए सीटों का सूचना-पट माँगें।",
+                "विकल्प D से रास्ते की जाँच और सीटों का सूचना-पट माँगें।",
+                "विकल्प B से कुर्सियाँ और आज के लिए सीटों का सूचना-पट माँगें।"
+              ]
+            }
           }
         },
         {
@@ -3563,12 +3612,44 @@
               }
             ],
             "format": "組合せ"
+          },
+          "i18n": {
+            "en": {
+              "q": "You will set out 30 chairs for the next screening. The seating layout has not yet been decided, but you want staff to check there is room for a wheelchair to turn before the audience arrives. Which combination should you choose?",
+              "choices": [
+                "Reserve the chairs under option C and have counter 3 (ウ) check the layout.",
+                "Reserve the chairs under option B and have counter 3 (ウ) check the layout.",
+                "Reserve the chairs under option C and submit the seating plan to counter 4 (エ).",
+                "Reserve the chairs under option B and submit the seating plan to counter 4 (エ)."
+              ]
+            },
+            "hi": {
+              "q": "अगले प्रदर्शन में 30 कुर्सियाँ लगानी हैं। सीटों की जगह अभी तय नहीं है, लेकिन दर्शकों के आने से पहले आप कर्मचारी से जँचवाना चाहते हैं कि व्हीलचेयर आसानी से मोड़ी जा सकती है। कौन-सा संयोजन चुनें?",
+              "choices": [
+                "सामान्य विकल्प C से कुर्सियाँ लें और काउंटर 3 (ウ) से व्यवस्था की जाँच करवाएँ।",
+                "सामान्य विकल्प B से कुर्सियाँ लें और काउंटर 3 (ウ) से व्यवस्था की जाँच करवाएँ।",
+                "सामान्य विकल्प C से कुर्सियाँ लें और सीटों की व्यवस्था काउंटर 4 (エ) को बताएँ।",
+                "सामान्य विकल्प B से कुर्सियाँ लें और सीटों की व्यवस्था काउंटर 4 (エ) को बताएँ।"
+              ]
+            }
           }
         }
       ],
       "searchDesign": {
         "layout": "比較表・注記",
         "topic": "地域活動"
+      },
+      "i18n": {
+        "en": {
+          "body": [
+            "Read the following instructions and choose the answer to each question.\nArranging Chairs for a Community Screening\nThe screening takes place in the community room. Before opening the doors, ushers check the layout to make sure no objects obstruct the areas used by wheelchair users.\n\n【On the Day】\nFor a screening with wheelchair users, choose an option that lets you request both chair setup and a check of the audience aisles. The floor markings include the area needed for a wheelchair to turn.\nWheelchair spaces are separate from the regular seating area. Do not place fixed chairs in those spaces even if more people arrive. You may keep your shoes on, but put wet umbrellas in the bags at the entrance rather than leaving them propped up in an aisle.\n\n【Standard Booking】\n| Option | Maximum per Booking | Fee | What’s Included |\n| A | 28 chairs | 5,000 yen | Regular seats |\n| B | 26 chairs | 5,150 yen | Regular seating and an aisle check |\n| C | 30 chairs | 5,500 yen | Regular seating and an aisle check |\n| D | 24 chairs | 4,850 yen | Regular seating and an aisle check |\nThe maximum is the number of chairs that can be set out at once. After the screening, put the chairs back on the storage racks with the ushers.\n\n【Booking and Fees】\nA folding seating sign costs an additional 100 yen to borrow. With option D, the sign is available only if booked by the previous day. Keep it by the usher near the entrance, not in the seating area, until the event starts. After choosing an option, you can check the height of the chair seats at the storage area.\n\n【Additional Service Counters】\nCounter 3 (ウ) measures the aisles even before the seating plan has been submitted. Counter 4 (エ) accepts completed seating plans and does not conduct on-site checks. Counter 1 (ア) confirms when the chairs must be put away, and counter 2 (イ) handles rearrangements of regular seating only."
+          ]
+        },
+        "hi": {
+          "body": [
+            "नीचे दी गई सूचना पढ़ें और हर सवाल का जवाब चुनें।\nसामुदायिक फ़िल्म प्रदर्शन के लिए कुर्सियों का इंतज़ाम\nसामुदायिक कक्ष में फ़िल्म दिखाई जाएगी। दर्शकों को अंदर आने देने से पहले कर्मचारी कुर्सियों की व्यवस्था जाँचेंगे, ताकि व्हीलचेयर इस्तेमाल करने वाले दर्शकों के रास्ते में कोई सामान न हो।\n\n【कार्यक्रम के दिन इस्तेमाल】\nजिस प्रदर्शन में व्हीलचेयर इस्तेमाल करने वाले दर्शक आएँ, उसके लिए ऐसा विकल्प चुनें जिसमें कुर्सियाँ रखने और दर्शकों के रास्ते की जाँच, दोनों का अनुरोध कर सकें। कार्यक्रम स्थल के निशानों में वह जगह भी शामिल है जहाँ व्हीलचेयर मोड़ी जा सकती है।\nव्हीलचेयर के लिए जगह नियमित दर्शक सीटों से अलग है। दर्शक बढ़ जाएँ, तब भी व्हीलचेयर वाली जगह में स्थिर कुर्सियाँ न रखें। जूते पहनकर अंदर जा सकते हैं, लेकिन गीले छाते प्रवेश द्वार पर रखे थैलों में डालें। उन्हें रास्ते में टिकाकर न रखें।\n\n【सामान्य काउंटर】\n| विकल्प | एक बार की अधिकतम सीमा | इस्तेमाल का शुल्क | इस्तेमाल की शर्त |\n| A | 28 कुर्सियाँ | 5,000 येन | नियमित सीटें |\n| B | 26 कुर्सियाँ | 5,150 येन | नियमित सीटें और दर्शकों के रास्ते की जाँच |\n| C | 30 कुर्सियाँ | 5,500 येन | नियमित सीटें और दर्शकों के रास्ते की जाँच |\n| D | 24 कुर्सियाँ | 4,850 येन | नियमित सीटें और दर्शकों के रास्ते की जाँच |\nअधिकतम सीमा बताती है कि कार्यक्रम स्थल पर एक बार में कितनी कुर्सियाँ लगाई जा सकती हैं। इस्तेमाल के बाद कर्मचारी के साथ कुर्सियाँ भंडारण की अलमारी में वापस रखें।\n\n【आवेदन और शुल्क】\nमोड़कर रखे जा सकने वाले सीटों के सूचना-पट को उधार लेने का अतिरिक्त शुल्क 100 येन है। विकल्प D में सूचना-पट तभी उधार मिलेगा जब पिछले दिन तक बुक किया हो। उसे दर्शकों की सीटों के पास न रखें। कार्यक्रम शुरू होने तक उसे प्रवेश द्वार पर मार्गदर्शक के पास रखें। विकल्प तय करने के बाद भंडारण की जगह पर कुर्सी की सीट की ऊँचाई देख सकते हैं।\n\n【अलग काउंटर के विकल्प】\nकाउंटर 3 (ウ) सीटों का नक्शा जमा होने से पहले भी रास्ते की चौड़ाई नापता है। काउंटर 4 (エ) तैयार नक्शा लेता है और कार्यक्रम स्थल पर जाँच नहीं करता। काउंटर 1 (ア) कुर्सियाँ समेटने का समय तय करता है और काउंटर 2 (イ) सिर्फ नियमित सीटों की जगह बदलने का काम देखता है।"
+          ]
+        }
       }
     },
     {
@@ -3728,6 +3809,26 @@
               "candidate": "C"
             },
             "decisionPattern": "付帯費用と総額"
+          },
+          "i18n": {
+            "en": {
+              "q": "Your team wants to measure the parts with four instruments at once and send the results to staff without using paper. You have no data cable and can spend up to 8,500 yen, including cable rental. Which option should you choose?",
+              "choices": [
+                "Choose A and use the instruments at four measurement points.",
+                "Choose C and use the instruments at four measurement points.",
+                "Choose B and use the instruments at four measurement points.",
+                "Choose D and use the instruments at four measurement points."
+              ]
+            },
+            "hi": {
+              "q": "आप एक साथ 4 उपकरणों से पुर्जों का माप लेकर नतीजे बिना कागज़ के कर्मचारी को देना चाहते हैं। दल के पास जोड़ने वाली केबल नहीं है। उसे उधार लेने समेत कुल बजट 8,500 येन है। कौन-सा विकल्प चुनें?",
+              "choices": [
+                "विकल्प A चुनें और चार जगहों पर माप लें।",
+                "विकल्प C चुनें और चार जगहों पर माप लें।",
+                "विकल्प B चुनें और चार जगहों पर माप लें।",
+                "विकल्प D चुनें और चार जगहों पर माप लें।"
+              ]
+            }
           }
         },
         {
@@ -3776,12 +3877,44 @@
             ],
             "format": "事例",
             "decisionPattern": "接続の方法と受付条件"
+          },
+          "i18n": {
+            "en": {
+              "q": "Another team will use three measuring instruments on each of two workbenches. The benches cannot be linked by cable, so the team wants to send all the readings together over the internet from the work area. They do not have the inspection sheet, but the inspector is present. What should they do?",
+              "choices": [
+                "Rent six instruments under option C and have the inspector checked at separate desk D (エ).",
+                "Rent six instruments under option B and have the inspection sheet checked at separate desk A (ア).",
+                "Rent instruments under option B and have the inspector checked against the roster at desk D (エ).",
+                "Rent instruments under option D and ask separate desk B (イ) how to record the results electronically."
+              ]
+            },
+            "hi": {
+              "q": "दूसरा दल काम की दो मेज़ों पर 3-3 माप उपकरण रखेगा। मेज़ों के बीच केबल नहीं लगा सकते, इसलिए माप के आँकड़े वहीं से इंटरनेट पर एक साथ भेजना चाहते हैं। जाँच फॉर्म साथ नहीं है, लेकिन जाँच करने वाले लोग मौजूद हैं। क्या करें?",
+              "choices": [
+                "विकल्प C से छह माप उपकरण उधार लें और अलग काउंटर 4 (エ) पर जाँचकर्ता की पुष्टि करवाएँ।",
+                "विकल्प B से छह माप उपकरण उधार लें और अलग काउंटर 1 (ア) पर जाँच फॉर्म की जानकारी जँचवाएँ।",
+                "विकल्प B से माप उपकरण उधार लें और काउंटर 4 (エ) पर सूची के आधार पर जाँचकर्ता की पुष्टि करवाएँ।",
+                "विकल्प D से माप उपकरण उधार लें और इलेक्ट्रॉनिक रिकॉर्ड का तरीका अलग काउंटर 2 (イ) पर पूछें।"
+              ]
+            }
           }
         }
       ],
       "searchDesign": {
         "layout": "比較表・注記",
         "topic": "仕事"
+      },
+      "i18n": {
+        "en": {
+          "body": [
+            "Read the following instructions and choose the answer to each question.\nMeasuring instruments for inspecting parts\nMeasure and record the thickness of the parts before handing the work over to the next team. Instruments are issued in a fixed order on the day. Coordinate in advance within your team so you can pick them up when needed.\n\n【On the day】\nIf you submit the inspection results to staff as data, you need an electronic record. Teams that keep paper records only should check the readings on the instrument display, print them out, and pass the same sheet to the next team.\nUse a storage case with a handle if you are carrying two or more instruments together. Take the instruments to the parts before turning them on, then wait for the display to read zero. If an instrument’s display goes blank, leave the batteries in, tell the lending desk the instrument number, and collect a replacement.\n\n【Standard service】\n| Option | Limit per booking | Rental fee | Conditions |\n| A | 3 units | 8,050 yen | Print only |\n| B | 8 units | 8,490 yen | Electronic recording available |\n| C | 6 units | 8,230 yen | Electronic recording available |\n| D | 4 units | 8,300 yen | Print only |\nThe limit is the number of instruments you can use on a workbench at the same time. Before handing the work over to another team, record the number of each instrument and where you measured each part.\n\n【Booking and fees】\nThere is no additional fee for electronic recording if you bring your own data cable. If you do not have one, rent a cable at the desk for 180 yen. The instruments are supplied with batteries installed. Teams that need to send results directly from their work area without a cable should choose B, which supports wireless electronic recording.\n\n【Separate service desks】\nDesk D (エ) checks inspectors’ qualifications against the roster and lets you submit the inspection sheet later. Desk A (ア) checks the entries on the inspection sheet first. Desk B (イ) handles corrections to recorded data after measurement, and Desk C (ウ) replaces faulty instruments."
+          ]
+        },
+        "hi": {
+          "body": [
+            "नीचे दी गई सूचना पढ़ें और हर सवाल का जवाब चुनें।\nपुर्जों की जाँच के लिए माप उपकरण उधार लेना\nकाम दूसरे दल को सौंपने से पहले पुर्जों की मोटाई मापकर दर्ज की जाती है। उस दिन माप उपकरण इस्तेमाल करने का क्रम पहले से तय होता है। अपने दल में पहले ही बात कर लें, ताकि उपकरण ज़रूरत के वक्त मिल जाएँ।\n\n【कार्यक्रम के दिन इस्तेमाल】\nअगर जाँच के नतीजे कर्मचारी को डिजिटल रूप में देने हों, तो इलेक्ट्रॉनिक रिकॉर्ड चाहिए। जो दल नतीजे सिर्फ कागज़ पर रखते हैं, वे उपकरण पर दिख रहे अंक देखकर मान छापें और वही कागज़ अगले दल को दें।\nदो या अधिक माप उपकरण एक साथ ले जाने हों, तो हत्थे वाले भंडारण बक्से का इस्तेमाल करें। उपकरण पुर्जों के पास ले जाकर चालू करें और स्क्रीन पर शून्य आने तक इंतज़ार करें। अगर स्क्रीन बंद हो जाए, तो बैटरी न निकालें। उपकरण उधार देने वाले कर्मचारी को उसका नंबर बताकर दूसरा उपकरण लें।\n\n【सामान्य काउंटर】\n| विकल्प | एक बार की अधिकतम सीमा | उधार का शुल्क | इस्तेमाल की शर्त |\n| A | 3 उपकरण | 8,050 येन | सिर्फ छपाई |\n| B | 8 उपकरण | 8,490 येन | इलेक्ट्रॉनिक रिकॉर्ड उपलब्ध |\n| C | 6 उपकरण | 8,230 येन | इलेक्ट्रॉनिक रिकॉर्ड उपलब्ध |\n| D | 4 उपकरण | 8,300 येन | सिर्फ छपाई |\nअधिकतम सीमा बताती है कि काम की मेज़ पर एक साथ कितने माप उपकरण इस्तेमाल कर सकते हैं। दूसरे दल को देने से पहले हर उपकरण का नंबर और पुर्जे में माप लेने की जगह दर्ज करें।\n\n【आवेदन और शुल्क】\nइलेक्ट्रॉनिक रिकॉर्ड के लिए अपनी रिकॉर्डिंग केबल हो, तो कोई अतिरिक्त शुल्क नहीं है। केबल न हो, तो काउंटर से 180 येन में उधार लें। माप उपकरण बैटरी लगाकर दिए जाएँगे। जो दल काम की मेज़ से हटकर वहीं से नतीजे भेजना चाहते हैं, उनके लिए विकल्प B है। उसमें इलेक्ट्रॉनिक रिकॉर्ड भेजने के लिए वायरलेस कनेक्शन है।\n\n【अलग काउंटर के विकल्प】\nकाउंटर 4 (エ) जाँचकर्ताओं की सूची से उनकी पात्रता जाँचता है। वहाँ जाँच फॉर्म बाद में दे सकते हैं। काउंटर 1 (ア) पहले जाँच फॉर्म की जानकारी देखता है। काउंटर 2 (イ) माप के बाद आँकड़ों में सुधार करता है और काउंटर 3 (ウ) खराब माप उपकरण बदलता है।"
+          ]
+        }
       }
     },
     {
@@ -3942,6 +4075,17 @@
               "candidate": "B"
             },
             "decisionPattern": "上限と必要数"
+          },
+          "i18n": {
+            "en": {
+              "q": "You will serve sweets and cold tea at nine tables for visitors to sample on site. You do not have a mat to put under the containers. Which option costs no more than 3,200 yen with mat rental included?",
+              "choices": [
+                "Choose A and rent a mat as well.",
+                "Choose B and rent a mat as well.",
+                "Choose C and rent a mat as well.",
+                "Choose D and rent a mat as well."
+              ]
+            }
           }
         },
         {
@@ -3989,12 +4133,30 @@
               }
             ],
             "format": "組合せ"
+          },
+          "i18n": {
+            "en": {
+              "q": "Next month you need 12 tables to serve drinks to visitors. You have printed a description of the food but left out some ingredients. Which combination lets you add the missing information to the printed sheet and submit it before visitors are admitted?",
+              "choices": [
+                "Rent the tables under B and submit the sheet at separate desk A (ア).",
+                "Rent the tables under C and submit the sheet at separate desk D (エ).",
+                "Rent the tables under B and submit the sheet at separate desk D (エ).",
+                "Rent the tables under C and submit the sheet at separate desk A (ア)."
+              ]
+            }
           }
         }
       ],
       "searchDesign": {
         "layout": "比較表・注記",
         "topic": "地域活動"
+      },
+      "i18n": {
+        "en": {
+          "body": [
+            "Read the following instructions and choose the answer to each question.\nCommunity hall craft market: booking worktables\nWorktables are available to rent for this market, where vendors display their handmade goods. If you plan to offer samples, check both when you can put out your goods and when you can start preparing the samples.\n\n【On the day】\nUse a table that permits food sampling if you are preparing samples for visitors. If you need to assemble a large item on a worktable, ask staff to move the table for you.\nBefore the market opens, staff will mark the floor to separate the visitors’ aisle from the display area. If the ground gets wet, do not move supplies into the aisle. Put them in an empty box under the table. Staff collect tables one by one as vendors finish, so you do not need to take yours to the entrance.\n\n【Standard service】\n| Option | Limit per booking | Fee | Conditions |\n| A | 11 units | 3,050 yen | No food or drink |\n| B | 9 units | 2,950 yen | Sampling permitted |\n| C | 13 units | 3,190 yen | Sampling permitted |\n| D | 8 units | 2,980 yen | Sampling permitted |\nThe table lists the maximum number of worktables you can secure with one booking. If you will assemble furniture, let staff know so visitors do not touch the parts.\n\n【Booking and fees】\nPut a mat under containers even if the drinks are cold. If you do not bring a mat, pay the 100 yen rental charge with the booking fee. Vendors must supply their own packaging for taking display items home.\n\n【Separate service desks】\nIf you already have an item list to submit, desk A (ア) lets you add to the ingredients section before the market opens. Desk D (エ) handles delivery of corrected lists to display stands more than an hour after opening. Desk B (イ) handles requests for extra tables on the day. Desk C (ウ) handles cancellations of display-only bookings."
+          ]
+        }
       }
     },
     {
@@ -4139,6 +4301,17 @@
             ],
             "format": "事例",
             "decisionPattern": "移転先の候補"
+          },
+          "i18n": {
+            "en": {
+              "q": "On exhibition preparation day, you want to compare an old map with a current photograph in the afternoon to see where a road was. You can bring the photograph and your booking slip and choose when to arrive. Which plan lets you check in as required?",
+              "choices": [
+                "Book C and arrive at the reading room at the back 15 minutes before the start.",
+                "Book C and arrive at the usual East desk 15 minutes before the start.",
+                "Book D and arrive at the West desk 15 minutes before the start.",
+                "Book C and arrive at the reading room at the back 3 minutes before the start."
+              ]
+            }
           }
         },
         {
@@ -4186,12 +4359,30 @@
               }
             ],
             "format": "組合せ"
+          },
+          "i18n": {
+            "en": {
+              "q": "Someone booked A and decides at 16:30 the day before to do the same activity in the afternoon. How can they make the change and still do the activity with the photograph?",
+              "choices": [
+                "Switch to C by submitting a change form.",
+                "Switch to D by calling with the booking reference.",
+                "Switch to D by submitting a change form.",
+                "Switch to C by calling with the booking reference."
+              ]
+            }
           }
         }
       ],
       "searchDesign": {
         "layout": "条件表・変更通知",
         "topic": "文化・制作"
+      },
+      "i18n": {
+        "en": {
+          "body": [
+            "Read the following instructions and choose the answer to each question.\nLocal history museum: reading historic maps\nUse old maps from the museum’s collection to examine how road widths and the positions of rivers have changed. To protect the materials, show your booking slip to staff at the desk for your chosen activity.\n\n【What to prepare】\nIf you will overlay a colour photograph on a map, hand the photograph to staff before taking your seat. If you will find out how old a map is, write down the map number before the session to save time.\nMaps of uncertain date have catalogue numbers. Staff will explain how to read those numbers before the map-dating activity. Record your answers on the worksheets rather than writing on the materials.\n\n【Standard arrangements】\n| Option | Start | Activity | Usual check-in desk |\n| A | Morning | Overlay a photograph on a map | East |\n| B | Morning | Date a map | West |\n| C | Afternoon | Overlay a photograph on a map | East |\n| D | Afternoon | Date a map | West |\nCheck-in opens 25 minutes before each session and closes 5 minutes before the start. If you will be late, call the office before coming to the museum.\n\n【Changes for this event】\nOn exhibition preparation day only, afternoon check-in for the East desk moves to the reading room at the back. Morning East and West desks stay as usual. You may go past the West desk to reach the reading room, but the West desk does not handle afternoon East-desk check-in.\n\n【Changing your booking】\nTo change activities, submit a change form by 15:00 the previous day. To move the same activity from morning to afternoon, call the office with your booking reference by 17:00 the day before. No form is needed for that change. If you miss the applicable deadline, report on the day that you will not attend."
+          ]
+        }
       }
     },
     {
@@ -4324,6 +4515,107 @@
             ],
             "format": "組合せ",
             "decisionPattern": "移転先の候補"
+          },
+          "i18n": {
+            "en": {
+              "q": "You are going to the public measurement lab on the third Saturday of this month. You will be collecting samples in the morning, so you want to print your own measurement results and take them home in the afternoon. Your instrument has already been adjusted. Which option should you book, and where should you check in?",
+              "choices": [
+                "Book option C in the afternoon and go to the east counter.",
+                "Book option A in the morning and go to the south counter.",
+                "Book option C in the afternoon and go to the south counter.",
+                "Book option A in the morning and go to the usual east counter."
+              ]
+            },
+            "hi": {
+              "q": "आप इस महीने के तीसरे शनिवार को आम लोगों के लिए खुले माप कक्ष में जाएँगे। सुबह आपको नमूने इकट्ठे करने हैं, इसलिए दोपहर में अपने माप के नतीजे छपवाकर घर ले जाना चाहते हैं। उपकरण का समायोजन पहले ही हो चुका है। आप कौन-सा विकल्प बुक करेंगे और उस दिन पंजीकरण कहाँ कराएँगे?",
+              "choices": [
+                "दोपहर का विकल्प C बुक करें और पूर्वी काउंटर पर जाएँ।",
+                "सुबह का विकल्प A बुक करें और दक्षिणी काउंटर पर जाएँ।",
+                "दोपहर का विकल्प C बुक करें और दक्षिणी काउंटर पर जाएँ।",
+                "सुबह का विकल्प A बुक करें और सामान्य पूर्वी काउंटर पर जाएँ।"
+              ]
+            },
+            "bn": {
+              "q": "এ মাসের 3য় শনিবার উন্মুক্ত পরিমাপ কক্ষে যাব। সকালে নমুনা সংগ্রহের কাজ আছে, তাই দুপুরের পর নিজের মাপা ফলাফল কাগজে ছাপিয়ে সঙ্গে নিতে চাই। যে যন্ত্র ব্যবহার করব, সেটি আগেই সমন্বয় করা হয়েছে। কোন বিকল্পের জন্য আবেদন করব এবং সেদিন কোথায় নিবন্ধন করব?",
+              "choices": [
+                "দুপুরের পরের C বুক করে পূর্ব কাউন্টারে যাব।",
+                "সকালের A বুক করে দক্ষিণের নিবন্ধন কাউন্টারে যাব।",
+                "দুপুরের পরের C বুক করে দক্ষিণের নিবন্ধন কাউন্টারে যাব।",
+                "সকালের A বুক করে নিয়মিত পূর্ব কাউন্টারে যাব।"
+              ]
+            },
+            "zh": {
+              "q": "你要在本月第三个星期六去测量室。上午要收集样品，因此想在下午把自己测量的结果打印出来带回去。要用的仪器已调校完毕。该预约哪个选项？当天应在哪里登记？",
+              "choices": [
+                "预约下午的C，到东侧窗口。",
+                "预约上午的A，到南侧接待处。",
+                "预约下午的C，到南侧接待处。",
+                "预约上午的A，到平常的东侧窗口。"
+              ]
+            },
+            "zh2": {
+              "q": "你要在本月第三個週六前往測量室。上午要收集樣品，因此想在下午列印自己測量的結果並帶回去。要使用的儀器已完成校正。該預約哪個選項？當天到哪裡報到？",
+              "choices": [
+                "預約下午的C，到東側櫃檯。",
+                "預約上午的A，到南側報到處。",
+                "預約下午的C，到南側報到處。",
+                "預約上午的A，到平常的東側櫃檯。"
+              ]
+            },
+            "ne": {
+              "q": "यस महिनाको तेस्रो शनिबार सार्वजनिक मापन कक्ष जाने योजना छ। बिहान नमुना सङ्कलन गर्ने काम भएकाले दिउँसो आफैले मापन गरेको नतिजा छापेर घर लैजान चाहन्छ। प्रयोग गर्ने उपकरण मिलाइसकेको छ। कुन विकल्प आरक्षण गर्ने र त्यस दिन कहाँ दर्ता गर्ने?",
+              "choices": [
+                "दिउँसोको C आरक्षण गर्ने र पूर्व काउन्टरमा जाने।",
+                "बिहानको A आरक्षण गर्ने र दक्षिणको दर्ता काउन्टरमा जाने।",
+                "दिउँसोको C आरक्षण गर्ने र दक्षिणको दर्ता काउन्टरमा जाने।",
+                "बिहानको A आरक्षण गर्ने र सधैँको पूर्व काउन्टरमा जाने।"
+              ]
+            },
+            "vi": {
+              "q": "Tôi sẽ đến phòng đo mở cửa cho công chúng vào thứ Bảy thứ 3 của tháng này. Buổi sáng tôi có việc thu thập mẫu, nên buổi chiều tôi muốn in và mang về kết quả do mình đo. Thiết bị tôi sẽ dùng đã được hiệu chỉnh. Tôi cần đăng ký phương án nào và đến quầy nào hôm đó?",
+              "choices": [
+                "Đặt C buổi chiều và đến quầy phía đông.",
+                "Đặt A buổi sáng và đến quầy tiếp nhận phía nam.",
+                "Đặt C buổi chiều và đến quầy tiếp nhận phía nam.",
+                "Đặt A buổi sáng và đến quầy thường lệ phía đông."
+              ]
+            },
+            "ko": {
+              "q": "이번 달 셋째 토요일에 공개 측정실에 갑니다. 오전에는 시료를 모으는 일이 있어 오후에 직접 측정한 결과를 인쇄해 가져가려고 합니다. 사용할 측정기의 조정은 이미 끝났습니다. 어느 선택지를 예약하고 당일 어디에서 접수해야 합니까?",
+              "choices": [
+                "오후의 C를 예약하고 동쪽 창구에 간다.",
+                "오전의 A를 예약하고 남쪽 접수처에 간다.",
+                "오후의 C를 예약하고 남쪽 접수처에 간다.",
+                "오전의 A를 예약하고 평소 이용하는 동쪽 창구에 간다."
+              ]
+            },
+            "id": {
+              "q": "Saya akan pergi ke ruang pengukuran umum pada Sabtu ke-3 bulan ini. Pagi hari saya harus mengumpulkan sampel, jadi pada siang hari saya ingin mencetak dan membawa pulang hasil pengukuran saya sendiri. Alat yang akan digunakan sudah disetel. Pilihan apa yang perlu saya pesan dan ke loket mana saya harus datang pada hari itu?",
+              "choices": [
+                "Pesan C untuk siang hari dan datang ke loket timur.",
+                "Pesan A untuk pagi hari dan datang ke loket penerimaan di selatan.",
+                "Pesan C untuk siang hari dan datang ke loket penerimaan di selatan.",
+                "Pesan A untuk pagi hari dan datang ke loket timur seperti biasanya."
+              ]
+            },
+            "th": {
+              "q": "คุณจะไปใช้ห้องวัดในวันเสาร์ที่สามของเดือนนี้ ช่วงเช้าต้องไปเก็บตัวอย่าง จึงต้องการพิมพ์ผลที่วัดด้วยตนเองกลับไปในช่วงบ่าย เครื่องวัดที่จะใช้ปรับเรียบร้อยแล้ว ควรจองตัวเลือกใดและลงทะเบียนที่ไหนในวันนั้น",
+              "choices": [
+                "จอง C ช่วงบ่าย แล้วไปที่เคาน์เตอร์ฝั่งตะวันออก",
+                "จอง A ช่วงเช้า แล้วไปที่จุดลงทะเบียนฝั่งใต้",
+                "จอง C ช่วงบ่าย แล้วไปที่จุดลงทะเบียนฝั่งใต้",
+                "จอง A ช่วงเช้า แล้วไปที่เคาน์เตอร์ฝั่งตะวันออกตามปกติ"
+              ]
+            },
+            "my": {
+              "q": "ယခုလ တတိယ စနေနေ့တွင် အများပြည်သူသုံး တိုင်းတာခန်းသို့ သွားမည်။ နံနက်ပိုင်းတွင် နမူနာများ စုဆောင်းရမည်ဖြစ်၍ နေ့လယ်ပိုင်းမှ ကိုယ်တိုင်တိုင်းထားသည့် ရလဒ်ကို စာရွက်ပေါ် ပုံနှိပ်ပြီး ပြန်ယူလိုသည်။ သုံးမည့်ကိရိယာကို ချိန်ညှိပြီး ဖြစ်သည်။ မည်သည့်ရွေးချယ်စရာကို ကြိုတင်စာရင်းသွင်း၍ ထိုနေ့တွင် ဘယ်နေရာ၌ စာရင်းသွင်းမည်နည်း။",
+              "choices": [
+                "နေ့လယ်ပိုင်း C ကို ကြိုတင်စာရင်းသွင်းပြီး အရှေ့ဘက်ကောင်တာသို့ သွားမည်။",
+                "နံနက်ပိုင်း A ကို ကြိုတင်စာရင်းသွင်းပြီး တောင်ဘက် စာရင်းသွင်းကောင်တာသို့ သွားမည်။",
+                "နေ့လယ်ပိုင်း C ကို ကြိုတင်စာရင်းသွင်းပြီး တောင်ဘက် စာရင်းသွင်းကောင်တာသို့ သွားမည်။",
+                "နံနက်ပိုင်း A ကို ကြိုတင်စာရင်းသွင်းပြီး ပုံမှန် အရှေ့ဘက်ကောင်တာသို့ သွားမည်။"
+              ]
+            }
           }
         },
         {
@@ -4370,12 +4662,170 @@
               }
             ],
             "format": "組合せ"
+          },
+          "i18n": {
+            "en": {
+              "q": "You booked an instrument adjustment for Tuesday morning. You had the instrument adjusted elsewhere, so you decide you only need to print the results. You realize this at 11:00 on the preceding Thursday. What should you submit, and by when?",
+              "choices": [
+                "Submit a change form by noon on Friday.",
+                "Give your booking number by 17:00 on Saturday.",
+                "Submit a change form by noon on Saturday.",
+                "Give your booking number by 17:00 on Friday."
+              ]
+            },
+            "hi": {
+              "q": "आपने मंगलवार सुबह के लिए उपकरण का समायोजन बुक किया था। वह काम पहले ही कहीं और हो गया, इसलिए अब आप सिर्फ नतीजे छपवाना चाहते हैं। यह बात आपको उससे पहले वाले गुरुवार को 11 बजे समझ में आई। कौन-सी समय-सीमा और प्रक्रिया लागू होगी?",
+              "choices": [
+                "शुक्रवार दोपहर तक बदलाव का फॉर्म दें।",
+                "शनिवार 17 बजे तक बुकिंग नंबर बताएँ।",
+                "शनिवार दोपहर तक बदलाव का फॉर्म दें।",
+                "शुक्रवार 17 बजे तक बुकिंग नंबर बताएँ।"
+              ]
+            },
+            "bn": {
+              "q": "মঙ্গলবার সকালে যন্ত্র সমন্বয়ের জন্য বুকিং করেছিলাম। অন্য জায়গায় যন্ত্রটি আগেই সমন্বয় করা হয়ে গেছে বলে শুধু ফলাফল ছাপাতে চাই। আগের বৃহস্পতিবার 11:00-এ বিষয়টি খেয়াল হলো। কোন সময়সীমা ও পদ্ধতি প্রযোজ্য?",
+              "choices": [
+                "শুক্রবার দুপুর 12টার মধ্যে পরিবর্তনের ফরম জমা দিতে হবে।",
+                "শনিবার 17:00-এর মধ্যে বুকিং নম্বর জানাতে হবে।",
+                "শনিবার দুপুর 12টার মধ্যে পরিবর্তনের ফরম জমা দিতে হবে।",
+                "শুক্রবার 17:00-এর মধ্যে বুকিং নম্বর জানাতে হবে।"
+              ]
+            },
+            "zh": {
+              "q": "你原本预约星期二上午调校仪器，但已在别处完成调校，所以决定只打印结果。你是在此前的星期四11:00想到要改的。适用哪项截止时间和手续？",
+              "choices": [
+                "最迟星期五中午交变更表。",
+                "最迟星期六17:00告知预约编号。",
+                "最迟星期六中午交变更表。",
+                "最迟星期五17:00告知预约编号。"
+              ]
+            },
+            "zh2": {
+              "q": "你原本預約週二上午校正儀器，但已在別處完成校正，所以決定只列印結果。你是在前一週的週四11:00想到要改的。適用哪個截止時間和手續？",
+              "choices": [
+                "最遲週五中午繳交變更單。",
+                "最遲週六17:00告知預約編號。",
+                "最遲週六中午繳交變更單。",
+                "最遲週五17:00告知預約編號。"
+              ]
+            },
+            "ne": {
+              "q": "मङ्गलबार बिहान उपकरण मिलाउन समय लिएको थियो। अर्को ठाउँमै मिलाइसकेको हुनाले अब नतिजा छाप्न मात्र अनुरोध गर्ने भयो। ठीक अघिल्लो बिहीबार ११ बजे यो कुरा थाहा भयो। कुन म्याद र प्रक्रिया लागू हुन्छ?",
+              "choices": [
+                "शुक्रबार मध्याह्नसम्म परिवर्तन फाराम बुझाउने।",
+                "शनिबार १७ बजेसम्म आरक्षण नम्बर बताउने।",
+                "शनिबार मध्याह्नसम्म परिवर्तन फाराम बुझाउने।",
+                "शुक्रबार १७ बजेसम्म आरक्षण नम्बर बताउने।"
+              ]
+            },
+            "vi": {
+              "q": "Tôi đã đặt lịch hiệu chỉnh thiết bị vào sáng thứ Ba, nhưng đã hiệu chỉnh được ở nơi khác nên quyết định chỉ yêu cầu in. Tôi nhận ra việc này lúc 11:00 vào thứ Năm liền trước. Thời hạn và thủ tục nào áp dụng?",
+              "choices": [
+                "Nộp phiếu thay đổi chậm nhất vào trưa thứ Sáu.",
+                "Báo số đặt chỗ chậm nhất lúc 17:00 thứ Bảy.",
+                "Nộp phiếu thay đổi chậm nhất vào trưa thứ Bảy.",
+                "Báo số đặt chỗ chậm nhất lúc 17:00 thứ Sáu."
+              ]
+            },
+            "ko": {
+              "q": "화요일 오전에 측정기 조정을 예약했으나 이미 다른 곳에서 조정하여 인쇄만 의뢰하기로 했습니다. 직전 목요일 11:00에 이를 알아차렸습니다. 어떤 기한과 절차가 적용됩니까?",
+              "choices": [
+                "금요일 정오까지 변경 신청서를 제출한다.",
+                "토요일 17:00까지 예약 번호를 알린다.",
+                "토요일 정오까지 변경 신청서를 제출한다.",
+                "금요일 17:00까지 예약 번호를 알린다."
+              ]
+            },
+            "id": {
+              "q": "Saya sudah memesan penyetelan alat untuk Selasa pagi, tetapi alat sudah berhasil disetel di tempat lain, jadi saya hanya ingin mencetak hasil. Saya menyadarinya pukul 11.00 pada Kamis sebelumnya. Tenggat dan prosedur mana yang berlaku?",
+              "choices": [
+                "Formulir perubahan paling lambat Jumat tengah hari.",
+                "Nomor pemesanan paling lambat Sabtu pukul 17.00.",
+                "Formulir perubahan paling lambat Sabtu tengah hari.",
+                "Nomor pemesanan paling lambat Jumat pukul 17.00."
+              ]
+            },
+            "th": {
+              "q": "คุณจองปรับเครื่องวัดไว้เช้าวันอังคาร แต่ปรับที่อื่นได้แล้ว จึงจะขอพิมพ์ผลอย่างเดียว คุณนึกขึ้นได้เวลา 11:00 ในวันพฤหัสบดีก่อนหน้า ต้องทำอย่างไรและภายในกำหนดใด",
+              "choices": [
+                "ยื่นแบบเปลี่ยนการจองภายในเที่ยงวันศุกร์",
+                "แจ้งหมายเลขการจองภายใน 17:00 วันเสาร์",
+                "ยื่นแบบเปลี่ยนการจองภายในเที่ยงวันเสาร์",
+                "แจ้งหมายเลขการจองภายใน 17:00 วันศุกร์"
+              ]
+            },
+            "my": {
+              "q": "အင်္ဂါနေ့ နံနက်ပိုင်း၌ ကိရိယာ ချိန်ညှိရန် ကြိုတင်စာရင်းသွင်းခဲ့သည်။ အခြားနေရာတွင် ချိန်ညှိနိုင်ခဲ့သဖြင့် ယခု ရလဒ်ပုံနှိပ်ရန်သာ တောင်းဆိုမည်။ ထိုအင်္ဂါနေ့မတိုင်မီ နောက်ဆုံး ကြာသပတေးနေ့ 11:00 နာရီတွင် ထိုအချက်ကို သတိထားမိသည်။ မည်သည့်သတ်မှတ်ချိန်နှင့် လုပ်ထုံးလုပ်နည်းက အကျုံးဝင်သနည်း။",
+              "choices": [
+                "သောကြာနေ့ မွန်းတည့်ချိန်မကျော်မီ ပြောင်းလဲခွင့်ဖောင် တင်မည်။",
+                "စနေနေ့ 17:00 နာရီမကျော်မီ ကြိုတင်စာရင်းနံပါတ်ကို အသိပေးမည်။",
+                "စနေနေ့ မွန်းတည့်ချိန်မကျော်မီ ပြောင်းလဲခွင့်ဖောင် တင်မည်။",
+                "သောကြာနေ့ 17:00 နာရီမကျော်မီ ကြိုတင်စာရင်းနံပါတ်ကို အသိပေးမည်။"
+              ]
+            }
           }
         }
       ],
       "searchDesign": {
         "layout": "条件表・変更通知",
         "topic": "学習・研究"
+      },
+      "i18n": {
+        "en": {
+          "body": [
+            "Read the following instructions and choose the answer to each question.\nSummer Guide to the Public Measurement Lab\nThe public can use the humidity measuring instruments in our lab. If you have an item you would like to measure, you may bring it in a sealed bag.\n\n【Before You Begin】\nDo not put a metal container on the sample platform. Wait for instructions from staff before taking samples out of their containers and arranging them. In the lab, check the time on the instrument’s screen rather than using a wristwatch.\nYou may print and take home only results that you measured yourself. If another participant’s results are mixed in, return the sheet to the front desk without writing on it. The counter’s opening time is posted at the entrance.\n\n【Regular Sessions】\n| Option | Hours of use | Activity | Check-in Counter |\n| B | Morning | Adjust the instrument | West counter |\n| D | Afternoon | Adjust the instrument | West counter |\n| A | Morning | Print the results | East counter |\n| C | Afternoon | Print the results | East counter |\nStaff inspect the instruments after check-in for each session. We call participants by check-in number. Make sure you are waiting in the right line for instrument adjustment or printing.\n\n【Schedule Change】\nOn the third Saturday only, people who would use the east counter in the afternoon should go to the south counter. The printer will be moved to the south room. Use the usual counters in the morning. People adjusting an instrument should still go to the west counter on Saturday.\n\n【Changing a Booking】\nWe are open Tuesday through Saturday and closed on Sundays and Mondays. To switch from adjusting an instrument to printing results, submit a change form to the office by noon two business days before your session. If you still plan to adjust an instrument and only want to change the time, call with your booking number by 17:00 on the previous business day."
+          ]
+        },
+        "hi": {
+          "body": [
+            "नीचे दी गई सूचना पढ़ें और हर सवाल का जवाब चुनें।\nगर्मियों में आम लोगों के लिए माप कक्ष की सूचना\nप्रयोगशाला में नमी मापने के लिए इस्तेमाल होने वाले उपकरण इस बार आम लोगों के लिए उपलब्ध हैं। जिस चीज़ की नमी मापना चाहते हैं, उसे बंद थैले में भी ला सकते हैं।\n\n【आने से पहले की तैयारी】\nनमूने रखने वाली मेज़ पर धातु के डिब्बे नहीं रख सकते। जिम्मेदार कर्मचारी के निर्देश मिलने के बाद ही नमूने डिब्बे से निकालकर सजाएँ। कमरे में समय देखने के लिए कलाई की घड़ी की जगह उपकरण की स्क्रीन देखें।\nसिर्फ अपने माप के नतीजे छापकर घर ले जा सकते हैं। अगर किसी दूसरे प्रतिभागी के नतीजे उनमें मिल गए हों, तो कागज़ पर कुछ न लिखें और उसे काउंटर पर लौटा दें। काउंटर के खुलने का समय प्रवेश द्वार पर लिखा होगा।\n\n【सामान्य सत्र】\n| विकल्प | इस्तेमाल का समय | कौन-सा काम | पंजीकरण |\n| B | सुबह | उपकरण का समायोजन | पश्चिमी काउंटर |\n| D | दोपहर | उपकरण का समायोजन | पश्चिमी काउंटर |\n| A | सुबह | नतीजे छापना | पूर्वी काउंटर |\n| C | दोपहर | नतीजे छापना | पूर्वी काउंटर |\nहर सत्र के पंजीकरण के बाद कर्मचारी उपकरण जाँचेंगे। प्रतिभागियों को पंजीकरण नंबर के क्रम में बुलाया जाएगा। इंतज़ार करने से पहले देख लें कि आप समायोजन या छपाई की सही कतार में हैं।\n\n【इस बार का बदलाव】\nसिर्फ महीने के तीसरे शनिवार को, दोपहर में पूर्वी काउंटर पर आने वाले लोग दक्षिणी काउंटर पर जाएँ। उस दिन प्रिंटर दक्षिण वाले कमरे में ले जाया जाएगा। सुबह सामान्य काउंटर ही इस्तेमाल करें। उपकरण का समायोजन करवाने वाले शनिवार को भी पश्चिमी काउंटर पर आएँ।\n\n【बुकिंग बदलना】\nकार्यदिवस मंगलवार से शनिवार तक हैं। रविवार और सोमवार को कक्ष बंद है। अगर उपकरण के समायोजन की बजाय नतीजे छपवाना चाहते हैं, तो इस्तेमाल की तारीख से दो कार्यदिवस पहले दोपहर तक कार्यालय में बदलाव का फॉर्म दें। अगर समायोजन ही करवाना है और सिर्फ समय बदलना है, तो पिछले कार्यदिवस को 17 बजे तक फोन करके बुकिंग नंबर बताएँ।"
+          ]
+        },
+        "bn": {
+          "body": [
+            "নিচের বিজ্ঞপ্তি পড়ে প্রতিটি প্রশ্নের উত্তর বেছে নিন।\nসর্বসাধারণের জন্য উন্মুক্ত পরিমাপ কক্ষের গ্রীষ্মকালীন বিজ্ঞপ্তি\nগবেষণাগারে ব্যবহৃত আর্দ্রতা মাপার যন্ত্রটি সর্বসাধারণের ব্যবহারের জন্য খুলে দেওয়া হচ্ছে। কেউ কোনো জিনিসের আর্দ্রতা মাপতে চাইলে সেটি বন্ধ ব্যাগেও নিয়ে আসতে পারেন।\n\n【ব্যবহারকারীদের প্রস্তুতি】\nনমুনা রাখার মঞ্চে ধাতব পাত্র ব্যবহার করা যাবে না। দায়িত্বপ্রাপ্ত কর্মীর নির্দেশ পাওয়ার পর পাত্র থেকে নমুনা বের করে সাজাতে শুরু করুন। কক্ষের ভেতরে হাতঘড়ির বদলে পরিমাপক যন্ত্রের পর্দায় সময় দেখুন।\nকেবল নিজের মাপা ফলাফল ছাপিয়ে সঙ্গে নেওয়া যাবে। অন্য অংশগ্রহণকারীর ফলাফল মিশে গেলে কাগজে কিছু না লিখে সেটি নিবন্ধন কাউন্টারে ফেরত দিন। কাউন্টার খোলার সময় প্রবেশপথে টাঙিয়ে দেওয়া হবে।\n\n【সাধারণ সময়সূচি ও সেবা】\n| বিকল্প | ব্যবহারের সময় | কাজের ধরন | নিবন্ধন কাউন্টার |\n| B | সকাল | যন্ত্র সমন্বয় | পশ্চিম কাউন্টার |\n| D | দুপুরের পর | যন্ত্র সমন্বয় | পশ্চিম কাউন্টার |\n| A | সকাল | ফলাফল ছাপানো | পূর্ব কাউন্টার |\n| C | দুপুরের পর | ফলাফল ছাপানো | পূর্ব কাউন্টার |\nপ্রতিটি সেশনের নিবন্ধন শেষে কর্মীরা যন্ত্র পরীক্ষা করবেন। নিবন্ধন নম্বরের ক্রমে ডাকা হবে, তাই যন্ত্র সমন্বয় ও ফলাফল ছাপানোর আলাদা সারির মধ্যে যথাযথ সারিতে অপেক্ষা করুন।\n\n【এবারের পরিবর্তন】\nকেবল 3য় শনিবার দুপুরের পর পূর্ব কাউন্টারে যাঁদের আসার কথা, তাঁরা দক্ষিণের নিবন্ধন কাউন্টারে যান। ছাপার যন্ত্রটি দক্ষিণের কক্ষে নেওয়া হবে। সকালে নিয়মিত কাউন্টারেই যান। যাঁরা যন্ত্র সমন্বয় করবেন, তাঁরা শনিবারও পশ্চিম কাউন্টারে আসুন।\n\n【বুকিং পরিবর্তন করতে চাইলে】\nমঙ্গলবার থেকে শনিবার কার্যদিবস। রবিবার ও সোমবার বন্ধ। যন্ত্র সমন্বয়ের বদলে ফলাফল ছাপাতে চাইলে ব্যবহারের দিনের দুই কার্যদিবস আগে দুপুর 12টার মধ্যে দপ্তরে পরিবর্তনের ফরম জমা দিন। যন্ত্র সমন্বয়ের কাজ একই রেখে শুধু সময় বদলাতে চাইলে আগের কার্যদিবস 17:00-এর মধ্যে ফোনে বুকিং নম্বর জানান।"
+          ]
+        },
+        "zh": {
+          "body": [
+            "请阅读以下说明，并选择各题的正确答案。\n测量室夏季开放须知\n研究室平时使用的湿度测量仪将向公众开放。有物品想测量的人，即使袋口已经闭合，也可以直接带来。\n\n【使用者须知】\n放样品的台面上不得使用金属容器。请等工作人员发出指示后，再把样品从容器里取出来摆放。在室内不要用手表看时间，请在测量仪的屏幕上确认时间。\n只能打印并带走自己测得的结果。如果混入了其他参加者的结果，不要在纸上写字，请把纸退回接待处。接待窗口的开放时间将在入口公布。\n\n【常规服务】\n| 选项 | 使用时段 | 服务项目 | 接待处 |\n| B | 上午 | 仪器调校 | 西侧窗口 |\n| D | 下午 | 仪器调校 | 西侧窗口 |\n| A | 上午 | 打印测量结果 | 东侧窗口 |\n| C | 下午 | 打印测量结果 | 东侧窗口 |\n每场登记后，工作人员会检查仪器。请确认调校与打印各自的队伍，按登记号码等候叫号。\n\n【本次调整】\n仅在第三个星期六，原定下午到东侧窗口的人请改到南侧接待处。这是因为打印机将移到南侧房间。上午照常使用原窗口，需要调校仪器的人星期六仍请到西侧窗口。\n\n【更改预约】\n星期二至星期六营业，星期日和星期一休息。如果要把仪器调校改成打印测量结果，最迟须在使用日之前第二个营业日的中午，把变更表交到办公室。如果仍要调校仪器、只是更改时间，请最迟在前一个营业日17:00致电告知预约编号。"
+          ]
+        },
+        "zh2": {
+          "body": [
+            "請閱讀以下說明，並選擇各題的正確答案。\n測量室夏季開放須知\n研究室平時使用的濕度測量儀將開放民眾使用。若有想測量的物品，可以把物品裝在封好的袋子裡帶來。\n\n【使用者須知】\n放置樣品的桌面上不可使用金屬容器。請等工作人員指示後，再將樣品從容器中取出擺放。在室內請勿用手錶看時間，請從測量儀的螢幕確認時間。\n只能列印並帶走自己測得的結果。如果混入其他參加者的結果，請勿在紙上寫字，請把紙交回服務櫃檯。櫃檯開放時間將公告於入口。\n\n【常規服務】\n| 選項 | 使用時段 | 服務項目 | 報到處 |\n| B | 上午 | 儀器校正 | 西側櫃檯 |\n| D | 下午 | 儀器校正 | 西側櫃檯 |\n| A | 上午 | 列印測量結果 | 東側櫃檯 |\n| C | 下午 | 列印測量結果 | 東側櫃檯 |\n每場報到後，工作人員會檢查儀器。請確認校正儀器與列印的隊伍，按報到號碼等候叫號。\n\n【本次調整】\n僅在第三個週六，原定下午到東側櫃檯的人請改到南側報到處。這是因為印表機將搬到南側房間。上午照常使用原設的櫃檯，需要校正儀器的人週六仍請到西側櫃檯。\n\n【更改預約】\n週二至週六營業，週日、週一休息。若要把儀器校正改成列印測量結果，最遲須於使用日前第二個營業日的中午，將變更單交至辦公室。如果仍要校正儀器、只改時間，請最遲於前一個營業日17:00打電話告知預約編號。"
+          ]
+        },
+        "ne": {
+          "body": [
+            "तलको सूचना पढेर हरेक प्रश्नको उत्तर छान्नुहोस्।\nसर्वसाधारणका लागि खुला मापन कक्षको गर्मीयामको सूचना\nप्रयोगशालामा चलाइने आर्द्रता मापन गर्ने उपकरण सर्वसाधारणका लागि खुला गरिन्छ। मापन गर्न चाहेको वस्तु बन्द झोलामै ल्याउन पनि मिल्छ।\n\n【प्रयोगकर्ताको तयारी】\nनमुना राख्ने टेबलमा धातुका भाँडा प्रयोग गर्न पाइँदैन। कर्मचारीको निर्देशन पाएपछि मात्र नमुना भाँडाबाट निकालेर मिलाएर राख्नुहोस्। कोठाभित्र हातघडीको समय नहेर्नुहोस्। समय मापन उपकरणको स्क्रिनमा हेर्नुहोस्।\nआफैले मापन गरेको नतिजा मात्र छापेर लैजान मिल्छ। अर्का सहभागीको नतिजा मिसिएको भए कागजमा केही नलेखी दर्ता काउन्टरमा फिर्ता गर्नुहोस्। काउन्टर खुल्ने समय प्रवेशद्वारमा टाँसिनेछ।\n\n【सामान्य सेवा】\n| विकल्प | प्रयोग गर्ने समय | गर्न मिल्ने काम | दर्ता काउन्टर |\n| B | बिहान | उपकरण मिलाउने | पश्चिम काउन्टर |\n| D | दिउँसो | उपकरण मिलाउने | पश्चिम काउन्टर |\n| A | बिहान | नतिजा छाप्ने | पूर्व काउन्टर |\n| C | दिउँसो | नतिजा छाप्ने | पूर्व काउन्टर |\nहरेक सत्रको दर्ता सकिएपछि कर्मचारीले उपकरण जाँच गर्छन्। दर्ता नम्बरको क्रमअनुसार बोलाइनेछ। उपकरण मिलाउने र नतिजा छाप्ने लाइन चिन्नुहोस् र आफ्नो लाइनमा पर्खनुहोस्।\n\n【यसपटकको परिवर्तन】\nतेस्रो शनिबार मात्र दिउँसो पूर्व काउन्टरमा आउनेहरूले दक्षिणको दर्ता काउन्टरमा जानुहोस्। प्रिन्टर दक्षिणको कोठामा सारिने भएकाले यसो गरिएको हो। बिहान सधैँको काउन्टर प्रयोग गर्नुहोस्। उपकरण मिलाउनेहरूले शनिबार पनि पश्चिम काउन्टरमै जानुहोस्।\n\n【आरक्षण परिवर्तन गर्नुपरेमा】\nमङ्गलबारदेखि शनिबारसम्म सेवा खुल्छ। आइतबार र सोमबार बन्द हुन्छ। उपकरण मिलाउनेबाट नतिजा छाप्ने सेवामा बदल्न, प्रयोग गर्ने दिनभन्दा दुई कार्यदिन अघिको मध्याह्नसम्म कार्यालयमा परिवर्तन फाराम बुझाउनुहोस्। उपकरण मिलाउने काम यथावत् राखी समय मात्र बदल्न, अघिल्लो कार्यदिनको १७ बजेसम्म फोन गरेर आरक्षण नम्बर बताउनुहोस्।"
+          ]
+        },
+        "vi": {
+          "body": [
+            "Đọc thông báo sau và chọn câu trả lời cho từng câu hỏi.\nThông báo mùa hè của phòng đo mở cửa cho công chúng\nCông chúng có thể sử dụng thiết bị đo độ ẩm của phòng nghiên cứu. Nếu có vật cần đo, bạn có thể mang đến trong túi còn đóng kín.\n\n【Chuẩn bị trước khi sử dụng】\nKhông dùng hộp kim loại trên bàn đặt mẫu. Chỉ bắt đầu lấy mẫu ra khỏi hộp và xếp lên bàn sau khi được người phụ trách hướng dẫn. Trong phòng, hãy xem giờ trên màn hình của thiết bị đo thay vì xem đồng hồ đeo tay.\nMỗi người chỉ được in và mang về kết quả do mình đo. Nếu lẫn kết quả của người khác, hãy trả tờ giấy về quầy tiếp nhận và không viết gì lên đó. Giờ mở quầy được niêm yết ở lối vào.\n\n【Dịch vụ thường lệ】\n| Phương án | Thời gian sử dụng | Công việc | Quầy tiếp nhận |\n| B | Buổi sáng | Hiệu chỉnh thiết bị | Quầy phía tây |\n| D | Buổi chiều | Hiệu chỉnh thiết bị | Quầy phía tây |\n| A | Buổi sáng | In kết quả | Quầy phía đông |\n| C | Buổi chiều | In kết quả | Quầy phía đông |\nNhân viên kiểm tra thiết bị sau khi làm thủ tục tiếp nhận mỗi lượt. Mọi người được gọi theo số tiếp nhận, vì vậy hãy xác định đúng hàng chờ hiệu chỉnh hoặc hàng chờ in kết quả rồi đợi đến lượt.\n\n【Thay đổi lần này】\nChỉ riêng chiều thứ Bảy thứ 3, những người đến quầy phía đông hãy chuyển sang quầy tiếp nhận phía nam vì máy in sẽ được chuyển đến phòng phía nam. Buổi sáng vẫn dùng quầy thường lệ. Người đến hiệu chỉnh thiết bị vẫn dùng quầy phía tây vào thứ Bảy.\n\n【Cách thay đổi lịch đã đặt】\nPhòng làm việc từ thứ Ba đến thứ Bảy, nghỉ Chủ nhật và thứ Hai. Nếu đổi từ hiệu chỉnh thiết bị sang in kết quả, hãy nộp phiếu thay đổi tại văn phòng chậm nhất vào buổi trưa trước ngày sử dụng hai ngày làm việc. Nếu vẫn hiệu chỉnh thiết bị và chỉ muốn đổi giờ, hãy gọi điện báo số đặt chỗ chậm nhất lúc 17:00 của ngày làm việc liền trước."
+          ]
+        },
+        "ko": {
+          "body": [
+            "다음 안내문을 읽고 각 질문에 알맞은 답을 고르십시오.\n공개 측정실 여름 이용 안내\n연구실에서 쓰는 습도 측정기를 일반에 개방합니다. 측정할 물건이 있는 분은 봉투를 닫은 채 가져오셔도 됩니다.\n\n【이용자 준비 사항】\n시료를 놓는 작업대에는 금속 용기를 사용할 수 없습니다. 시료를 용기에서 꺼내 늘어놓는 작업은 담당자의 지시를 받은 뒤 시작하십시오. 실내에서는 손목시계를 보지 않고 측정기 화면에서 시각을 확인합니다.\n본인이 측정한 결과만 인쇄하여 가져갈 수 있습니다. 다른 참가자의 결과가 섞였다면 종이에 적지 말고 접수처에 돌려주십시오. 창구를 여는 시각은 입구에 게시합니다.\n\n【평소 이용 내용】\n| 선택지 | 이용 시간대 | 작업 내용 | 접수처 |\n| B | 오전 | 측정기 조정 | 서쪽 창구 |\n| D | 오후 | 측정기 조정 | 서쪽 창구 |\n| A | 오전 | 결과 인쇄 | 동쪽 창구 |\n| C | 오후 | 결과 인쇄 | 동쪽 창구 |\n각 회차의 접수가 끝나면 담당자가 측정기를 점검합니다. 접수 번호 순으로 부르므로 조정과 인쇄 중 어느 줄에 서야 하는지 확인하고 기다리십시오.\n\n【이번 변경 사항】\n셋째 토요일에만 오후에 동쪽 창구를 이용할 분은 남쪽 접수처로 가십시오. 인쇄기를 남쪽 방으로 옮기기 때문입니다. 오전에는 평소의 창구를 이용하고, 측정기를 조정할 분은 토요일에도 서쪽 창구로 오십시오.\n\n【예약을 변경하려면】\n영업일은 화요일부터 토요일까지입니다. 일요일과 월요일은 휴무입니다. 측정기 조정에서 결과 인쇄로 변경할 경우 이용일에서 영업일을 기준으로 이틀 전인 날의 정오까지 변경 신청서를 사무실에 제출하십시오. 측정기 조정은 그대로 두고 시각만 바꾸려면 직전 영업일 17:00까지 전화로 예약 번호를 알려 주십시오."
+          ]
+        },
+        "id": {
+          "body": [
+            "Bacalah pengumuman berikut, lalu pilih jawaban untuk setiap pertanyaan.\nPengumuman musim panas untuk ruang pengukuran umum\nAlat pengukur kelembapan yang biasa digunakan di laboratorium dibuka untuk masyarakat umum. Jika ada barang yang ingin diukur, boleh membawanya dalam kantong yang masih tertutup.\n\n【Persiapan pengguna】\nJangan memakai wadah logam di atas meja sampel. Keluarkan dan susun sampel hanya setelah mendapat petunjuk dari petugas. Selama di ruangan, lihat waktu pada layar alat ukur tanpa menggunakan jam tangan.\nPeserta hanya boleh mencetak dan membawa pulang hasil pengukurannya sendiri. Jika hasil peserta lain tercampur, kembalikan kertas ke loket penerimaan tanpa menulisinya. Jam buka loket dipasang di pintu masuk.\n\n【Layanan reguler】\n| Pilihan | Waktu penggunaan | Kegiatan | Loket penerimaan |\n| B | Pagi | Penyetelan alat | Loket barat |\n| D | Siang | Penyetelan alat | Loket barat |\n| A | Pagi | Pencetakan hasil | Loket timur |\n| C | Siang | Pencetakan hasil | Loket timur |\nPetugas memeriksa alat ukur setelah pendaftaran setiap sesi. Peserta dipanggil sesuai urutan nomor pendaftaran, jadi pastikan Anda menunggu pada antrean penyetelan alat atau pencetakan hasil yang sesuai.\n\n【Perubahan khusus】\nKhusus pada Sabtu ke-3, pengguna yang datang pada siang hari ke loket timur harus menuju loket penerimaan di sisi selatan karena mesin pencetak dipindahkan ke ruang selatan. Pada pagi hari, gunakan loket biasa. Pengguna yang ingin menyetel alat tetap menuju loket barat pada hari Sabtu.\n\n【Jika ingin mengubah jadwal yang dipesan】\nHari kerja adalah Selasa sampai Sabtu. Minggu dan Senin tutup. Untuk beralih dari penyetelan alat ke pencetakan hasil, serahkan formulir perubahan ke kantor administrasi paling lambat tengah hari dua hari kerja sebelum hari penggunaan. Jika tetap menyetel alat dan hanya ingin mengubah jamnya, telepon dan sebutkan nomor pemesanan paling lambat pukul 17.00 pada hari kerja sebelumnya."
+          ]
+        },
+        "th": {
+          "body": [
+            "อ่านประกาศต่อไปนี้แล้วเลือกคำตอบสำหรับแต่ละข้อ\nประกาศเปิดห้องวัดให้บุคคลทั่วไปใช้ในฤดูร้อน\nห้องปฏิบัติการจะเปิดให้บุคคลทั่วไปใช้เครื่องวัดความชื้นของห้อง ผู้ที่มีสิ่งของต้องการวัดสามารถนำมาทั้งถุงที่ปิดอยู่ได้\n\n【การเตรียมตัวของผู้ใช้】\nห้ามใช้ภาชนะโลหะบนโต๊ะวางตัวอย่าง ให้เริ่มนำตัวอย่างออกจากภาชนะมาวางเรียงเมื่อได้รับคำแนะนำจากผู้รับผิดชอบแล้ว ขณะอยู่ในห้องให้ดูเวลาจากหน้าจอเครื่องวัด ไม่ใช้เวลาจากนาฬิกาข้อมือ\nพิมพ์และนำกลับได้เฉพาะผลที่วัดด้วยตนเอง หากมีผลของผู้เข้าร่วมคนอื่นปนมา อย่าเขียนอะไรลงบนกระดาษ ให้นำไปคืนที่จุดลงทะเบียน เวลาที่เคาน์เตอร์เปิดให้บริการจะติดประกาศที่ทางเข้า\n\n【บริการตามปกติ】\n| ตัวเลือก | ช่วงเวลาใช้บริการ | งานที่ทำ | จุดลงทะเบียน |\n| B | ช่วงเช้า | ปรับเครื่องวัด | เคาน์เตอร์ฝั่งตะวันตก |\n| D | ช่วงบ่าย | ปรับเครื่องวัด | เคาน์เตอร์ฝั่งตะวันตก |\n| A | ช่วงเช้า | พิมพ์ผลการวัด | เคาน์เตอร์ฝั่งตะวันออก |\n| C | ช่วงบ่าย | พิมพ์ผลการวัด | เคาน์เตอร์ฝั่งตะวันออก |\nหลังลงทะเบียนแต่ละรอบ เจ้าหน้าที่จะตรวจเครื่องวัด เจ้าหน้าที่จะเรียกตามหมายเลขลงทะเบียน โปรดตรวจว่าต้องรอในแถวปรับเครื่องหรือแถวพิมพ์ผล\n\n【การเปลี่ยนแปลงครั้งนี้】\nเฉพาะวันเสาร์ที่สาม ผู้ที่จะมาที่เคาน์เตอร์ฝั่งตะวันออกในช่วงบ่ายให้ไปที่จุดลงทะเบียนฝั่งใต้ เพราะจะย้ายเครื่องพิมพ์ไปยังห้องฝั่งใต้ ช่วงเช้าให้ใช้เคาน์เตอร์ตามปกติ ผู้ที่จะปรับเครื่องวัดยังคงมาที่ฝั่งตะวันตกในวันเสาร์\n\n【เมื่อต้องการเปลี่ยนการจอง】\nเปิดทำการตั้งแต่วันอังคารถึงวันเสาร์ หยุดวันอาทิตย์และวันจันทร์ หากจะเปลี่ยนจากปรับเครื่องวัดเป็นพิมพ์ผล ให้ยื่นแบบเปลี่ยนการจองที่สำนักงานไม่เกินเที่ยงของวันที่นับถอยหลังจากวันใช้บริการสองวันทำการ หากยังจะปรับเครื่องวัดและเปลี่ยนเฉพาะเวลา ให้โทรแจ้งหมายเลขการจองภายใน 17:00 ของวันทำการก่อนหน้า"
+          ]
+        },
+        "my": {
+          "body": [
+            "အောက်ပါ လမ်းညွှန်ချက်ကို ဖတ်ပြီး မေးခွန်းတစ်ခုစီအတွက် အဖြေကို ရွေးပါ။\nအများပြည်သူသုံး တိုင်းတာခန်း နွေရာသီ လမ်းညွှန်\nသုတေသနခန်းတွင် အသုံးပြုနေသော စိုထိုင်းဆတိုင်း ကိရိယာကို အများပြည်သူများ အသုံးပြုနိုင်ရန် ဖွင့်ပေးမည်။ တိုင်းလိုသည့်ပစ္စည်းရှိလျှင် အိတ်ပိတ်ထားသည့်အတိုင်းလည်း ယူလာနိုင်သည်။\n\n【အသုံးပြုသူများ ပြင်ဆင်ရမည့်အရာ】\nနမူနာထားသော စားပွဲပေါ်တွင် သတ္တုဘူး မသုံးနိုင်ပါ။ ဘူးထဲမှ နမူနာကို ထုတ်၍ စီထားသည့်အလုပ်ကို တာဝန်ရှိသူ၏ ညွှန်ကြားချက်ရပြီးမှ စပါ။ အခန်းအတွင်း နာရီကြည့်ရန် လက်ပတ်နာရီအစား တိုင်းတာရေးကိရိယာ၏ မျက်နှာပြင်တွင် ကြည့်ပါ။\nမိမိကိုယ်တိုင် တိုင်းတာခဲ့သည့် ရလဒ်ကိုသာ ပုံနှိပ်၍ ယူသွားနိုင်သည်။ အခြားသူ၏ရလဒ် ရောပါလာပါက စာရွက်ပေါ်တွင် ဘာမျှမရေးဘဲ ကောင်တာသို့ ပြန်ပေးပါ။ ကောင်တာဖွင့်ချိန်ကို အဝင်ပေါက်တွင် ကပ်ထားမည်။\n\n【ပုံမှန်အသုံးပြုနိုင်သည့် ဝန်ဆောင်မှုများ】\n| ရွေးချယ်စရာ | အသုံးပြုချိန် | ဆောင်ရွက်နိုင်သည့်အလုပ် | စာရင်းသွင်းကောင်တာ |\n| B | နံနက်ပိုင်း | တိုင်းတာရေးကိရိယာ ချိန်ညှိခြင်း | အနောက်ဘက် ကောင်တာ |\n| D | နေ့လယ်ပိုင်း | တိုင်းတာရေးကိရိယာ ချိန်ညှိခြင်း | အနောက်ဘက် ကောင်တာ |\n| A | နံနက်ပိုင်း | ရလဒ် ပုံနှိပ်ခြင်း | အရှေ့ဘက် ကောင်တာ |\n| C | နေ့လယ်ပိုင်း | ရလဒ် ပုံနှိပ်ခြင်း | အရှေ့ဘက် ကောင်တာ |\nအစီအစဉ်တစ်ကြိမ်စီအတွက် စာရင်းသွင်းပြီးနောက် ဝန်ထမ်းက ကိရိယာကို စစ်ဆေးသည်။ စာရင်းသွင်းနံပါတ် အစဉ်လိုက် ခေါ်မည်ဖြစ်သည်။ ချိန်ညှိရန်နှင့် ပုံနှိပ်ရန် တန်းစီသည့်နေရာများထဲမှ မိမိနှင့်သက်ဆိုင်သည့် တန်းကို စစ်ဆေး၍ စောင့်ပါ။\n\n【ယခုအကြိမ် ပြောင်းလဲမှု】\nတတိယ စနေနေ့တွင်သာ နေ့လယ်ပိုင်း အရှေ့ဘက်ကောင်တာကို လာမည့်သူများက တောင်ဘက် စာရင်းသွင်းကောင်တာသို့ သွားပါ။ ပုံနှိပ်စက်ကို တောင်ဘက်အခန်းသို့ ရွှေ့ထားသောကြောင့် ဖြစ်သည်။ နံနက်ပိုင်းတွင် ပုံမှန်ကောင်တာကို သုံးပါ။ စက်ချိန်ညှိမည့်သူက စနေနေ့တွင်လည်း အနောက်ဘက်ကောင်တာသို့ လာပါ။\n\n【ကြိုတင်စာရင်း ပြောင်းလိုလျှင်】\nအင်္ဂါနေ့မှ စနေနေ့အထိ ဖွင့်သည်။ တနင်္ဂနွေနှင့် တနင်္လာနေ့တွင် ပိတ်သည်။ ကိရိယာ ချိန်ညှိခြင်းမှ ရလဒ်ပုံနှိပ်ခြင်းသို့ ပြောင်းရန် အသုံးပြုမည့်နေ့မတိုင်မီ အလုပ်ဖွင့်ရက် နှစ်ရက်အလို မွန်းတည့်ချိန်မကျော်မီ ပြောင်းလဲခွင့်ဖောင်ကို ရုံးခန်း၌ တင်ပါ။ ချိန်ညှိမည့်အလုပ် မပြောင်းဘဲ အချိန်သာ ပြောင်းလိုလျှင် ရှေ့အလုပ်ဖွင့်ရက် 17:00 နာရီမကျော်မီ ကြိုတင်စာရင်းနံပါတ်ကို ဖုန်းဖြင့် အသိပေးပါ။"
+          ]
+        }
       }
     },
     {
@@ -4510,6 +4960,26 @@
                 ]
               }
             ]
+          },
+          "i18n": {
+            "en": {
+              "q": "On the school broadcast recording day, you want to show your exhibition draft to the morning staff and ask how to improve it. You do not need to line up in the usual hallway. What is the latest you can arrive at check-in?",
+              "choices": [
+                "Arrive by the start of the work at 09:00.",
+                "Make sure you arrive by 08:45.",
+                "Arrive at check-in by 08:50.",
+                "Arrive at check-in by 13:50."
+              ]
+            },
+            "hi": {
+              "q": "स्कूल की उद्घोषणा की रिकॉर्डिंग वाले दिन आप सुबह वाले कर्मचारी को प्रदर्शनी का मसौदा दिखाकर बदलाव की सलाह लेना चाहते हैं। रोज़ के गलियारे में कतार लगाने की जरूरत नहीं है। पंजीकरण के लिए देर से देर कितने बजे तक पहुँचें?",
+              "choices": [
+                "सुबह 9 बजे काम शुरू होने तक पहुँचें।",
+                "सुबह 8:45 बजे तक ज़रूर पहुँचें।",
+                "सुबह 8:50 बजे तक पंजीकरण काउंटर पर पहुँचें।",
+                "13:50 बजे तक पंजीकरण काउंटर पर पहुँचें।"
+              ]
+            }
           }
         },
         {
@@ -4557,12 +5027,44 @@
               }
             ],
             "format": "組合せ"
+          },
+          "i18n": {
+            "en": {
+              "q": "The person scheduled to measure the display board in the afternoon can no longer attend. You find out at 17:00 the day before the booking. What must someone from the same team do to attend instead?",
+              "choices": [
+                "Submit an envelope marked with the booking reference for A on the day.",
+                "Send the booking reference for A and the substitute’s name by 18:00.",
+                "Send the booking reference for C and the substitute’s name by 18:00.",
+                "Submit an envelope marked with the booking reference for C on the day."
+              ]
+            },
+            "hi": {
+              "q": "जिम्मेदार व्यक्ति दोपहर में बोर्ड की नाप लेने नहीं आ सकता। यह बात आज 17 बजे पता चली और बुकिंग कल की है। उसी दल के किसी और को भेजने के लिए क्या करें?",
+              "choices": [
+                "विकल्प A का पंजीकरण नंबर लिखे लिफाफे को काम वाले दिन जमा करें।",
+                "विकल्प A का पंजीकरण नंबर और उसकी जगह आने वाले का नाम 18 बजे तक बताएँ।",
+                "विकल्प C का पंजीकरण नंबर और उसकी जगह आने वाले का नाम 18 बजे तक बताएँ।",
+                "विकल्प C का पंजीकरण नंबर लिखे लिफाफे को काम वाले दिन जमा करें।"
+              ]
+            }
           }
         }
       ],
       "searchDesign": {
         "layout": "条件表・変更通知",
         "topic": "学習・研究"
+      },
+      "i18n": {
+        "en": {
+          "body": [
+            "Read the following instructions and choose the answer to each question.\nSchool exhibition: review day for display materials\nReview the explanatory materials for the school hallway exhibition with the teacher in charge. Materials may be handwritten or printed, but the allotted display space must be the same size for everyone.\n\n【What to prepare】\nUse paper the same size as the sample posted on the classroom wall. If you use symbols, explain them so readers know how to interpret them. Check this year’s exhibition number, because using last time’s title as-is could cause confusion with other displays.\nYou do not need to bring the exhibit items on review day. Teams without paper for their display can collect extra sheets from the school office after measuring the display board.\n\n【Standard arrangements】\n| Option | Session time | Activity | Check-in desk |\n| D | Morning | Review display text | West desk |\n| C | Afternoon | Review display text | West desk |\n| B | Morning | Measure the display board | East desk |\n| A | Afternoon | Measure the display board | East desk |\nBoard measurements and draft reviews take place at different locations. The morning session starts at 09:00 and the afternoon session at 14:00. Check in first, then follow the attendant’s directions.\n\n【Changes for this event】\nOn the school broadcast recording day, only the morning West desk moves to the gym entrance. Students having their display text reviewed in the morning should go directly to the gym instead of lining up in the usual hallway. In the afternoon, both the West and East desks operate as usual.\nThe gym entrance is used for classes, so morning check-in there on recording day closes 10 minutes before the session starts. Check-in at the usual desks stays open until the start time.\n\n【Changing your booking】\nIf someone else will measure the display board, send that person’s name and the booking reference by 18:00 the day before. Text reviews involve explaining the draft in person, so if the person responsible cannot attend, book another day. Put any spare draft in an envelope marked with the booking reference and leave it in the box at check-in on the day."
+          ]
+        },
+        "hi": {
+          "body": [
+            "नीचे दी गई सूचना पढ़ें और हर सवाल का जवाब चुनें।\nस्कूल की प्रदर्शनी की सामग्री जँचवाने का दिन\nस्कूल के गलियारे में लगाई जाने वाली जानकारी की सामग्री जिम्मेदार शिक्षक के साथ जाँचें। सामग्री हाथ से लिखी या छपी हुई हो सकती है। बस उसे लगाने की जगह के आकार से मिलाएँ।\n\n【आने से पहले की तैयारी】\nकक्षा की दीवार पर लगे नमूने के आकार का कागज़ इस्तेमाल करें। कोई चिह्न डालें, तो साथ में उसका मतलब लिखें, ताकि पाठक उसे समझने में न उलझें। पिछली प्रदर्शनी का नाम ज्यों का त्यों लिखने से उसे किसी और सूचना से मिलाया जा सकता है, इसलिए इस साल का नंबर जाँच लें।\nप्रदर्शनी में रखी जाने वाली चीज़ें उस दिन लाना जरूरी नहीं है। जिन दलों के पास पोस्टर लगाने का कागज़ नहीं है, वे बोर्ड की नाप लेने के बाद स्कूल के कार्यालय से अतिरिक्त कागज़ ले सकते हैं।\n\n【सामान्य सत्र】\n| विकल्प | इस्तेमाल का समय | कौन-सा काम | पंजीकरण |\n| D | सुबह | परिचय लिखे मसौदे की जाँच | पश्चिमी काउंटर |\n| C | दोपहर | परिचय लिखे मसौदे की जाँच | पश्चिमी काउंटर |\n| B | सुबह | बोर्ड की नाप लेना | पूर्वी काउंटर |\n| A | दोपहर | बोर्ड की नाप लेना | पूर्वी काउंटर |\nबोर्ड की नाप लेने और मसौदा जाँचने की जगहें अलग हैं। सुबह का काम 9 बजे और दोपहर का काम 14 बजे शुरू होता है। पंजीकरण करवाने के बाद कर्मचारी के निर्देश के मुताबिक जाएँ।\n\n【इस बार का बदलाव】\nस्कूल की उद्घोषणा की रिकॉर्डिंग वाले दिन सिर्फ सुबह के पश्चिमी काउंटर को खेल कक्ष के प्रवेश द्वार पर ले जाया जाएगा। परिचय का मसौदा सँभालने वाले विद्यार्थी सुबह आएँ, तो पहले रोज़ के गलियारे में कतार लगाने की बजाय सीधे खेल कक्ष जाएँ। दोपहर में पश्चिमी और पूर्वी, दोनों काउंटर खुले रहेंगे।\nखेल कक्ष का द्वार कक्षा के लिए इस्तेमाल होता है, इसलिए रिकॉर्डिंग वाले दिन सुबह काम शुरू होने से दस मिनट पहले पंजीकरण बंद हो जाएगा। सामान्य काउंटर पर काम शुरू होने तक पंजीकरण कर सकते हैं।\n\n【बुकिंग बदलना】\nअगर बोर्ड की नाप लेने के लिए किसी और को भेजना हो, तो आने वाले का नाम और पंजीकरण नंबर पिछले दिन 18 बजे तक बताएँ। परिचय के मसौदे की जाँच में उसे वहीं समझाना होता है, इसलिए जिम्मेदार विद्यार्थी नहीं आ सके तो दूसरे दिन की बुकिंग करें। अतिरिक्त मसौदा पंजीकरण नंबर लिखे लिफाफे में रखकर उसी दिन पंजीकरण काउंटर के बक्से में डालें।"
+          ]
+        }
       }
     },
     {
@@ -4695,6 +5197,26 @@
                 ]
               }
             ]
+          },
+          "i18n": {
+            "en": {
+              "q": "On a rainy afternoon, you want someone to check why the front wheel will not track straight when you ride. You will walk your bicycle to the venue. Which option follows the check-in instructions?",
+              "choices": [
+                "Book afternoon option A and go to the garage entrance.",
+                "Book afternoon option A and go to the West desk as usual.",
+                "Book afternoon option B and go to the garage entrance.",
+                "Ask where the pump is and get the bicycle inspected without booking."
+              ]
+            },
+            "hi": {
+              "q": "आप बारिश वाले दिन दोपहर में दिखाना चाहते हैं कि चलते वक्त अगला टायर सीधा नहीं जाता। आप साइकिल धकेलकर कार्यक्रम स्थल तक जाएँगे। नियम के मुताबिक कौन-सी बुकिंग और जगह चुनें?",
+              "choices": [
+                "दोपहर का विकल्प A बुक करें और गैराज के प्रवेश द्वार पर जाएँ।",
+                "दोपहर का विकल्प A बुक करें और रोज़ की तरह पश्चिमी काउंटर पर जाएँ।",
+                "दोपहर का विकल्प B बुक करें और गैराज के प्रवेश द्वार पर जाएँ।",
+                "पूछें कि टायर में हवा कहाँ भरें और बिना बुकिंग के साइकिल की जाँच करवाएँ।"
+              ]
+            }
           }
         },
         {
@@ -4742,12 +5264,44 @@
               }
             ],
             "format": "手順"
+          },
+          "i18n": {
+            "en": {
+              "q": "You had booked a tyre-wear check for Wednesday morning but replaced the front tyre at another shop. It is now Wednesday, 45 minutes before your appointment. What can you do?",
+              "choices": [
+                "Register the part model for option C.",
+                "Cancel the booking for option D.",
+                "Register the replacement part for option D.",
+                "Cancel the booking for option C."
+              ]
+            },
+            "hi": {
+              "q": "बुधवार सुबह आपने घिसे टायर की जाँच की बुकिंग की थी, लेकिन किसी दूसरी दुकान में अगला टायर बदलवा लिया। आज बुधवार है और बुक किए काम में 45 मिनट बाकी हैं। आप कौन-सी प्रक्रिया कर सकते हैं?",
+              "choices": [
+                "विकल्प C के लिए पुर्जे का मॉडल दर्ज करें।",
+                "विकल्प D की बुकिंग रद्द करें।",
+                "विकल्प D में बदलने वाला पुर्जा दर्ज करें।",
+                "विकल्प C की बुकिंग रद्द करें।"
+              ]
+            }
           }
         }
       ],
       "searchDesign": {
         "layout": "条件表・変更通知",
         "topic": "交通・生活"
+      },
+      "i18n": {
+        "en": {
+          "body": [
+            "Read the following instructions and choose the answer to each question.\nBicycle safety inspection on a day off\nAt the inspection, we check whether your bicycle is in working order. If a repair needs replacement parts, we explain the price. Only those who want the repair need to order parts.\n\n【What to prepare】\nBring the key for the bicycle you use. Switch off electric bicycles before bringing them in, and remove any bags attached to the frame. If your bicycle has training wheels, tell staff before the inspection begins.\nYou do not need a booking just to inflate the tyres. Walk your bicycle to the entrance and ask where to use the pump before joining the check-in line.\n\n【Standard arrangements】\n| Option | Session time | Activity | Check-in desk |\n| C | Morning | Front-wheel check | West desk |\n| A | Afternoon | Front-wheel check | West desk |\n| D | Morning | Reflector replacement | East desk |\n| B | Afternoon | Reflector replacement | East desk |\nThe morning inspections start at 09:00 and the afternoon inspections at 14:00. Collect a tag for your bicycle at check-in and line up where staff direct you.\n\n【Changes for this event】\nOn rainy days, only afternoon check-in normally handled at the East desk moves to the garage entrance. Bikes awaiting repair are also kept there, so line up checked-in bikes where the numbers on their tags are visible.\n\n【Changing your booking】\nIf you have booked a reflector replacement and are bringing your own part, register the part model and your booking reference by 17:00 the previous day. Front-wheel checks can be cancelled up to 30 minutes before they start. If you discover you are bringing a different model, update the registration or check with the desk to see what is in stock."
+          ]
+        },
+        "hi": {
+          "body": [
+            "नीचे दी गई सूचना पढ़ें और हर सवाल का जवाब चुनें।\nछुट्टी के दिन साइकिल जाँच शिविर\nशिविर में जाँचेंगे कि साइकिल चलाने लायक है या नहीं। मरम्मत के लिए पुर्जे खरीदने पड़ें, तो उनकी कीमत समझाई जाएगी। पुर्जे सिर्फ वही लोग मँगवाएँगे जो मरम्मत करवाना चाहते हैं।\n\n【आने से पहले की तैयारी】\nअपनी साइकिल की चाबी लाएँ। बिजली से चलने वाली साइकिल बंद करके लाएँ और सामान रखने का थैला निकाल दें। अगर साइकिल पर सीखने के छोटे सहायक पहिए हैं, तो जाँच से पहले कर्मचारी को बताएँ।\nसिर्फ टायर में हवा भरनी हो, तो काम की बुकिंग जरूरी नहीं है। साइकिल धकेलकर प्रवेश द्वार तक आएँ और पंजीकरण की कतार में लगने से पहले पूछें कि पंप कहाँ इस्तेमाल करना है।\n\n【सामान्य सत्र】\n| विकल्प | इस्तेमाल का समय | कौन-सा काम | पंजीकरण |\n| C | सुबह | अगले पहिए की जाँच | पश्चिमी काउंटर |\n| A | दोपहर | अगले पहिए की जाँच | पश्चिमी काउंटर |\n| D | सुबह | रिफ़्लेक्टर बदलना | पूर्वी काउंटर |\n| B | दोपहर | रिफ़्लेक्टर बदलना | पूर्वी काउंटर |\nसुबह के दल की जाँच 9 बजे और दोपहर के दल की जाँच 14 बजे शुरू होगी। पंजीकरण काउंटर से साइकिल का टैग लें और बताई गई कतार में साइकिल रखें।\n\n【इस बार का बदलाव】\nबारिश वाले दिन सिर्फ दोपहर के पूर्वी काउंटर का पंजीकरण गैराज के प्रवेश द्वार पर ले जाया जाएगा। गैराज में मरम्मत के इंतज़ार वाली साइकिलें भी रहती हैं, इसलिए पंजीकरण के बाद साइकिलें ऐसे रखें कि दिए हुए टैग का नंबर दिखाई दे।\n\n【बुकिंग बदलना】\nअपना रिफ़्लेक्टर लाकर बदलवाने की बुकिंग में पिछले दिन 17 बजे तक पुर्जे का मॉडल और पंजीकरण नंबर दर्ज करें। सिर्फ अगले पहिए की जाँच करवाने वाले काम शुरू होने से 30 मिनट पहले तक बुकिंग रद्द कर सकते हैं। अगर पता चले कि आप अलग मॉडल का पुर्जा ला रहे हैं, तो फिर से पंजीकरण करें या काउंटर पर पूछें कि कार्यक्रम स्थल पर कौन-से पुर्जे उपलब्ध हैं।"
+          ]
+        }
       }
     },
     {
@@ -4892,6 +5446,17 @@
             ],
             "format": "計算",
             "decisionPattern": "道具の受取り時刻"
+          },
+          "i18n": {
+            "en": {
+              "q": "You want to prune the flower-bed plants yourself. You cannot return in the afternoon because of work, but you can choose your arrival time in the morning. You do not own the tools and want to borrow them at the venue. You need to leave for another location at 10:00. What should you do?",
+              "choices": [
+                "Book the hands-on session D and borrow tools at the venue at 08:55.",
+                "Book A, arrive at 08:40, and prune the branches.",
+                "Book C and borrow tools at the venue at 12:40.",
+                "Book the hands-on session D, arrive at 08:40, and borrow tools."
+              ]
+            }
           }
         },
         {
@@ -4939,12 +5504,30 @@
               }
             ],
             "format": "事例"
+          },
+          "i18n": {
+            "en": {
+              "q": "One person did the work in morning session D and another watched in session B. Both want to see a record of the session they attended the following morning. Who can see what?",
+              "choices": [
+                "The person from B can use a tag number to view the record of the work.",
+                "The person from D can use a tag number to view the record of the work.",
+                "The person from D can view the photos taken during the event on the noticeboard.",
+                "The person from B can view the photos taken during the event on the noticeboard."
+              ]
+            }
           }
         }
       ],
       "searchDesign": {
         "layout": "日程表・別案内",
         "topic": "地域活動"
+      },
+      "i18n": {
+        "en": {
+          "body": [
+            "Read the following instructions and choose the answer to each question.\nPruning workshop at the community flower bed\nTry pruning plants in front of the community centre. After staff explain the layout of the garden, go to your assigned area and start by learning how to hold the pruning shears.\n\n【What happens on the day】\nGloves are available to borrow at check-in. If they do not fit, tell staff right away. Do not work on the plants at the centre of the garden. Another group looks after them.\nLeave cut branches in the work area. Check that the blades are closed when borrowing tools. Before work begins, the supervisor gives one demonstration of how to handle the tools. Observers should stay outside the enclosure to avoid being struck by falling branches.\n\n【Session schedule】\n| Session | Start | End | Activity |\n| D | 09:00 | 10:00 | Prune branches |\n| A | 09:00 | 10:00 | Observation only |\n| C | 13:00 | 14:00 | Prune branches |\n| B | 13:00 | 14:00 | Observation only |\nWhen hands-on and observation sessions run at the same time, participants work inside the flower-bed fence and observers stay outside. After checking in, go to the location for the session on your booking slip and listen to the instructions there.\n\n【On the day: timing】\nParticipants and observers meet at the same time. Staff finish handing out tools 15 minutes before the session starts, so arrive by then if you are taking part. If you leave while work is still in progress, return the cutting tools to staff before going to the exit.\n\n【Follow-up materials】\nHands-on participants receive a numbered tag when returning their tools. They can use the tag number to view the record of their work until 12:00 the following day. Observers do not get a tag, but they can see photos from their session on the noticeboard until 16:00 that day."
+          ]
+        }
       }
     },
     {
@@ -5076,6 +5659,107 @@
               }
             ],
             "format": "候補"
+          },
+          "i18n": {
+            "en": {
+              "q": "This is your first time matching containers to their tags in the warehouse. In the morning, you can only reach the front desk at 9:55. In the afternoon, you are available from 13:40 to 15:00. Which session lets you complete the hands-on work from start to finish?",
+              "choices": [
+                "Book session A and observe the afternoon demonstration.",
+                "Book session C and match container numbers in the afternoon.",
+                "Book session B and observe the morning demonstration.",
+                "Book session D and match container numbers in the morning."
+              ]
+            },
+            "hi": {
+              "q": "आप गोदाम में पहली बार डिब्बों के नंबर टैग से मिलाना चाहते हैं। सुबह आप काउंटर पर केवल 9:55 बजे पहुँच सकते हैं। दोपहर में 13:40 से 15 बजे तक खाली हैं। कौन-से सत्र में शुरू से अंत तक अभ्यास कर सकते हैं?",
+              "choices": [
+                "सत्र A के लिए आवेदन करें और दोपहर का प्रदर्शन देखें।",
+                "सत्र C के लिए आवेदन करें और दोपहर में डिब्बों के नंबर मिलाएँ।",
+                "सत्र B के लिए आवेदन करें और सुबह का प्रदर्शन देखें।",
+                "सत्र D के लिए आवेदन करें और सुबह डिब्बों के नंबर मिलाएँ।"
+              ]
+            },
+            "bn": {
+              "q": "প্রথমবার গুদামে পাত্রের সঙ্গে ট্যাগ মিলিয়ে দেখব। সকালে 9:55-এর আগে নিবন্ধন কাউন্টারে পৌঁছাতে পারব না। দুপুরের পর 13:40 থেকে 15:00 পর্যন্ত সময় আছে। শুরু থেকে শেষ পর্যন্ত নিজে কাজ করতে কোন সেশনটি বেছে নেব?",
+              "choices": [
+                "A-তে নাম লিখিয়ে দুপুরের পর নির্দেশনা দেওয়ার সময় পর্যবেক্ষণ করব।",
+                "C-তে নাম লিখিয়ে দুপুরের পর পাত্রের নম্বর মিলিয়ে দেখব।",
+                "B-তে নাম লিখিয়ে সকালে নির্দেশনা দেওয়ার সময় পর্যবেক্ষণ করব।",
+                "D-তে নাম লিখিয়ে সকালে পাত্রের নম্বর মিলিয়ে দেখব।"
+              ]
+            },
+            "zh": {
+              "q": "你第一次在仓库核对容器和标签。上午你只能在09:55到接待处；下午你从13:40到15:00有空。要从头到尾参加实操，应选哪个时段？",
+              "choices": [
+                "报名A，旁听下午的说明。",
+                "报名C，下午核对容器。",
+                "报名B，旁听上午的说明。",
+                "报名D，上午核对容器。"
+              ]
+            },
+            "zh2": {
+              "q": "你第一次在倉庫核對容器和標籤。上午最早只能在09:55到報到處；下午從13:40到15:00有空。若要從頭到尾參加實作，應選哪個時段？",
+              "choices": [
+                "報名A，觀摩下午的說明。",
+                "報名C，下午核對容器。",
+                "報名B，觀摩上午的說明。",
+                "報名D，上午核對容器。"
+              ]
+            },
+            "ne": {
+              "q": "गोदाममा भाँडा र ट्यागको नम्बर पहिलो पटक मिलाउन लागेको छ। बिहान दर्ता काउन्टरमा ९:५५ भन्दा अघि पुग्न सक्दैन। दिउँसो १३:४० देखि १५ बजेसम्म समय छ। सुरुदेखि अन्त्यसम्म आफैले काम गर्न कुन सत्र रोज्ने?",
+              "choices": [
+                "A मा नाम लेखाउने र दिउँसोको व्याख्या अवलोकन गर्ने।",
+                "C मा नाम लेखाउने र दिउँसो भाँडाको नम्बर मिलाउने।",
+                "B मा नाम लेखाउने र बिहानको व्याख्या अवलोकन गर्ने।",
+                "D मा नाम लेखाउने र बिहान भाँडाको नम्बर मिलाउने।"
+              ]
+            },
+            "vi": {
+              "q": "Đây là lần đầu tôi đối chiếu hộp đựng với thẻ ở kho. Buổi sáng tôi chỉ có thể đến quầy lúc 9:55. Buổi chiều tôi rảnh từ 13:40 đến 15:00. Tôi nên chọn suất nào để làm việc từ đầu đến cuối?",
+              "choices": [
+                "Đăng ký A và xem phần hướng dẫn buổi chiều.",
+                "Đăng ký C và đối chiếu hộp đựng vào buổi chiều.",
+                "Đăng ký B và xem phần hướng dẫn buổi sáng.",
+                "Đăng ký D và đối chiếu hộp đựng vào buổi sáng."
+              ]
+            },
+            "ko": {
+              "q": "창고에서 처음으로 용기와 표를 대조하려고 합니다. 오전에는 09:55에야 접수처에 도착하고 오후에는 13:40부터 15:00까지 시간이 됩니다. 처음부터 끝까지 실습하려면 어느 회차를 골라야 합니까?",
+              "choices": [
+                "A를 신청하고 오후 설명을 참관한다.",
+                "C를 신청하고 오후에 용기를 대조한다.",
+                "B를 신청하고 오전 설명을 참관한다.",
+                "D를 신청하고 오전에 용기를 대조한다."
+              ]
+            },
+            "id": {
+              "q": "Ini pertama kalinya saya mencocokkan wadah dengan label di gudang. Pada pagi hari saya baru bisa tiba di loket pukul 9.55. Siang harinya saya punya waktu dari pukul 13.40 hingga 15.00. Sesi mana yang dapat saya ikuti untuk melakukan praktik dari awal hingga akhir?",
+              "choices": [
+                "Daftar sesi A dan amati penjelasan pada siang hari.",
+                "Daftar sesi C dan cocokkan wadah pada siang hari.",
+                "Daftar sesi B dan amati penjelasan pada pagi hari.",
+                "Daftar sesi D dan cocokkan wadah pada pagi hari."
+              ]
+            },
+            "th": {
+              "q": "คุณจะฝึกเทียบภาชนะกับป้ายหมายเลขในคลังเป็นครั้งแรก ช่วงเช้าไปถึงจุดลงทะเบียนได้ตอน 09:55 เท่านั้น ส่วนช่วงบ่ายว่างตั้งแต่ 13:40 ถึง 15:00 หากต้องการลงมือฝึกตั้งแต่เริ่มจนจบ ควรเลือกรอบใด",
+              "choices": [
+                "สมัคร A แล้วเข้าชมการอธิบายช่วงบ่าย",
+                "สมัคร C แล้วตรวจสอบภาชนะช่วงบ่าย",
+                "สมัคร B แล้วเข้าชมการอธิบายช่วงเช้า",
+                "สมัคร D แล้วตรวจสอบภาชนะช่วงเช้า"
+              ]
+            },
+            "my": {
+              "q": "သိုလှောင်ရုံတွင် ဘူးနှင့် နံပါတ်ကတ်ကို ပထမဆုံး တိုက်ဆိုင်စစ်ဆေးမည်။ နံနက်ပိုင်းတွင် ကောင်တာသို့ 9:55 မှသာ ရောက်နိုင်သည်။ နေ့လယ်ပိုင်းတွင် 13:40 မှ 15:00 အထိ အချိန်ရသည်။ အစမှ အဆုံးအထိ လက်တွေ့လုပ်ရန် မည်သည့်အချိန်ကွက်ကို ရွေးရမည်နည်း။",
+              "choices": [
+                "A သို့ စာရင်းသွင်းပြီး နေ့လယ်ပိုင်း ရှင်းပြချက်ကို ကြည့်ရှုလေ့လာမည်။",
+                "C သို့ စာရင်းသွင်းပြီး နေ့လယ်ပိုင်း၌ ဘူးနံပါတ်များကို တိုက်ဆိုင်စစ်ဆေးမည်။",
+                "B သို့ စာရင်းသွင်းပြီး နံနက်ပိုင်း ရှင်းပြချက်ကို ကြည့်ရှုလေ့လာမည်။",
+                "D သို့ စာရင်းသွင်းပြီး နံနက်ပိုင်း၌ ဘူးနံပါတ်များကို တိုက်ဆိုင်စစ်ဆေးမည်။"
+              ]
+            }
           }
         },
         {
@@ -5132,12 +5816,170 @@
               }
             ],
             "format": "組合せ"
+          },
+          "i18n": {
+            "en": {
+              "q": "You did hands-on training in session C on Friday afternoon. You cannot enter the workplace over the weekend, but you can deliver paperwork on the following Monday. What should you submit to confirm that you did the work on Friday, and by when?",
+              "choices": [
+                "Submit the confirmation form by 18:00 on Friday.",
+                "Submit the feedback form by 16:00 on Monday.",
+                "Submit the confirmation form by 16:00 on Monday.",
+                "Submit the feedback form by 18:00 on Friday."
+              ]
+            },
+            "hi": {
+              "q": "आपने शुक्रवार दोपहर सत्र C में अभ्यास किया। सप्ताहांत में आप कार्यस्थल में नहीं जा सकते, लेकिन अगले सोमवार कागज़ ले जा सकते हैं। शुक्रवार को अभ्यास करने की पुष्टि के लिए क्या और कब तक जमा करें?",
+              "choices": [
+                "शुक्रवार 18 बजे तक पुष्टि फॉर्म।",
+                "सोमवार 16 बजे तक प्रतिक्रिया फॉर्म।",
+                "सोमवार 16 बजे तक पुष्टि फॉर्म।",
+                "शुक्रवार 18 बजे तक प्रतिक्रिया फॉर्म।"
+              ]
+            },
+            "bn": {
+              "q": "শুক্রবার দুপুরের পর C সেশনে কাজ করেছি। সপ্তাহান্তে কর্মস্থলে ঢুকতে পারি না, তবে পরের সোমবার কাগজপত্র নিয়ে যেতে পারব। শুক্রবার কাজ করেছি বলে প্রমাণ দিতে কী জমা দেব এবং কখন?",
+              "choices": [
+                "শুক্রবার 18:00-এর মধ্যে যাচাইকরণ ফরম",
+                "সোমবার 16:00-এর মধ্যে অভিজ্ঞতা জানানোর ফরম",
+                "সোমবার 16:00-এর মধ্যে যাচাইকরণ ফরম",
+                "শুক্রবার 18:00-এর মধ্যে অভিজ্ঞতা জানানোর ফরম"
+              ]
+            },
+            "zh": {
+              "q": "你在星期五下午参加了C的实操。周末进不了工作场所，下周一可以把文件带过去。要证明星期五参加了实操，你该在什么时候交什么文件？",
+              "choices": [
+                "最迟星期五18:00提交确认单。",
+                "最迟星期一16:00提交感想表。",
+                "最迟星期一16:00提交确认单。",
+                "最迟星期五18:00提交感想表。"
+              ]
+            },
+            "zh2": {
+              "q": "你在週五下午參加了C的實作。週末無法進入工作場所，下週一可以把文件帶過去。若要證明週五參加過實作，應於何時繳交哪份文件？",
+              "choices": [
+                "最遲週五18:00繳交確認單。",
+                "最遲週一16:00繳交心得表。",
+                "最遲週一16:00繳交確認單。",
+                "最遲週五18:00繳交心得表。"
+              ]
+            },
+            "ne": {
+              "q": "शुक्रबार दिउँसो C मा काम गर्‍यो। सप्ताहान्तमा कार्यस्थल पस्न पाइँदैन। त्यसपछिको सोमबार कागजात लैजान मिल्छ। शुक्रबार काम गरेको जानकारी दिन कुन कागजात कहिलेसम्म बुझाउने?",
+              "choices": [
+                "पुष्टि फाराम शुक्रबार १८ बजेसम्म।",
+                "प्रतिक्रिया फाराम सोमबार १६ बजेसम्म।",
+                "पुष्टि फाराम सोमबार १६ बजेसम्म।",
+                "प्रतिक्रिया फाराम शुक्रबार १८ बजेसम्म।"
+              ]
+            },
+            "vi": {
+              "q": "Tôi đã làm việc ở suất C chiều thứ Sáu. Cuối tuần tôi không vào được chỗ làm, nhưng thứ Hai tới có thể mang giấy tờ đến. Tôi cần nộp giấy gì và khi nào để xác nhận mình đã làm việc vào thứ Sáu?",
+              "choices": [
+                "Phiếu xác nhận trước hoặc đúng 18:00 thứ Sáu",
+                "Phiếu nhận xét trước hoặc đúng 16:00 thứ Hai",
+                "Phiếu xác nhận trước hoặc đúng 16:00 thứ Hai",
+                "Phiếu nhận xét trước hoặc đúng 18:00 thứ Sáu"
+              ]
+            },
+            "ko": {
+              "q": "금요일 오후에 C 회차에서 실습했습니다. 주말에는 근무지에 들어갈 수 없고 다음 월요일에는 서류를 가져갈 수 있습니다. 금요일에 실습했다는 사실을 알리려면 무엇을 언제 제출해야 합니까?",
+              "choices": [
+                "확인서를 금요일 18:00까지 제출한다.",
+                "소감 서식을 월요일 16:00까지 제출한다.",
+                "확인서를 월요일 16:00까지 제출한다.",
+                "소감 서식을 금요일 18:00까지 제출한다."
+              ]
+            },
+            "id": {
+              "q": "Saya melakukan praktik pada sesi C hari Jumat siang. Akhir pekan saya tidak bisa masuk ke tempat kerja, tetapi Senin berikutnya saya dapat membawa dokumen. Dokumen apa yang harus saya serahkan dan kapan untuk membuktikan bahwa saya melakukan praktik pada hari Jumat?",
+              "choices": [
+                "Formulir konfirmasi paling lambat Jumat pukul 18.00",
+                "Formulir tanggapan paling lambat Senin pukul 16.00",
+                "Formulir konfirmasi paling lambat Senin pukul 16.00",
+                "Formulir tanggapan paling lambat Jumat pukul 18.00"
+              ]
+            },
+            "th": {
+              "q": "คุณลงมือฝึกรอบ C ในบ่ายวันศุกร์ เข้าที่ทำงานช่วงสุดสัปดาห์ไม่ได้ แต่สามารถนำเอกสารไปได้ในวันจันทร์ถัดไป ต้องยื่นเอกสารอะไรเมื่อใดเพื่อแจ้งว่าได้ลงมือฝึกเมื่อวันศุกร์",
+              "choices": [
+                "ยื่นใบยืนยันภายใน 18:00 วันศุกร์",
+                "ยื่นแบบฟอร์มแสดงความคิดเห็นภายใน 16:00 วันจันทร์",
+                "ยื่นใบยืนยันภายใน 16:00 วันจันทร์",
+                "ยื่นแบบฟอร์มแสดงความคิดเห็นภายใน 18:00 วันศุกร์"
+              ]
+            },
+            "my": {
+              "q": "သောကြာနေ့ နေ့လယ်ပိုင်း C တွင် လက်တွေ့လုပ်ခဲ့သည်။ သီတင်းပတ်ကုန်တွင် အလုပ်ခွင်သို့ မဝင်နိုင်ဘဲ နောက်တနင်္လာနေ့မှ စာရွက်ယူသွားနိုင်သည်။ သောကြာနေ့တွင် လက်တွေ့လုပ်ခဲ့ကြောင်း ပြရန် မည်သည့်စာရွက်ကို ဘယ်အချိန်မတိုင်မီ တင်ရမည်နည်း။",
+              "choices": [
+                "အတည်ပြုဖောင်ကို သောကြာနေ့ 18:00 နာရီမကျော်မီ တင်မည်။",
+                "သဘောထားဖောင်ကို တနင်္လာနေ့ 16:00 နာရီမကျော်မီ တင်မည်။",
+                "အတည်ပြုဖောင်ကို တနင်္လာနေ့ 16:00 နာရီမကျော်မီ တင်မည်။",
+                "သဘောထားဖောင်ကို သောကြာနေ့ 18:00 နာရီမကျော်မီ တင်မည်။"
+              ]
+            }
           }
         }
       ],
       "searchDesign": {
         "layout": "日程表・別案内",
         "topic": "仕事"
+      },
+      "i18n": {
+        "en": {
+          "body": [
+            "Read the following instructions and choose the answer to each question.\nWarehouse Training: Finding Shelf Numbers\nEmployees who are new to the warehouse will practice matching the numbers on containers to the corresponding work slips. Do not touch items that are currently being handled as part of regular work.\n\n【Training Activities】\nWork in pairs. If you cannot identify the number, leave the container where it is and wait for a member of staff. We will hand out a printed number chart, but you do not need to take it back to your workplace after training.\nThe practice containers are empty, but use both hands when lifting one off the shelf. Staff will put the containers back on their original shelves after you match them. If you leave an observation session partway through and want to return, wait at the entrance for the guide’s signal.\n\n【Training Schedule】\n| Session | Start | End | Activity |\n| D | 10:00 | 11:00 | Match container numbers |\n| B | 10:00 | 11:00 | Observation only |\n| C | 14:00 | 15:00 | Match container numbers |\n| A | 14:00 | 15:00 | Observation only |\nGroups handling containers should go to the practice shelves at the back. Groups observing only should listen to the guide near the entrance and stay outside the line marking the cart route.\n\n【Check-In on the Day】\nFor hands-on training, check in at least 10 minutes before the session starts and get your cart number. Observers are not given a number. If you are only observing, you can arrive at the entrance at the start time and may leave early if you stay near the entrance.\n\n【Submitting a Record Afterward】\nParticipants who received a cart number may submit a confirmation form with that number by 16:00 on the next business day. Business days are Monday through Friday. To send comments on the observation session, use a separate form by 18:00 that day."
+          ]
+        },
+        "hi": {
+          "body": [
+            "नीचे दी गई सूचना पढ़ें और हर सवाल का जवाब चुनें।\nगोदाम में अलमारियों के नंबर ढूँढ़ने का प्रशिक्षण\nगोदाम पहली बार इस्तेमाल करने वाले कर्मचारी डिब्बों का नंबर काम की पर्चियों से मिलाने का अभ्यास करेंगे। अभ्यास के समय ऐसे सामान को हाथ न लगाएँ जिस पर फिलहाल नियमित काम चल रहा है।\n\n【उस दिन की गतिविधि】\nदो-दो लोगों की जोड़ी में अभ्यास करें। नंबर समझ में न आए, तो डिब्बा न हिलाएँ और कर्मचारी के आने का इंतज़ार करें। नंबरों की छपी सूची दी जाएगी, लेकिन प्रशिक्षण के बाद उसे काम की जगह वापस ले जाना जरूरी नहीं है।\nअभ्यास के डिब्बे खाली हैं, फिर भी अलमारी से उतारते समय उन्हें दोनों हाथों से पकड़ें। नंबर मिलाने के बाद कर्मचारी डिब्बे उनकी पुरानी जगह पर रखेंगे। जो दर्शक बीच में चले गए हों और दोबारा अंदर आना चाहें, वे द्वार पर मार्गदर्शक के इशारे का इंतज़ार करें।\n\n【प्रशिक्षण का कार्यक्रम】\n| सत्र | शुरुआत | समाप्ति | गतिविधि |\n| D | 10:00 | 11:00 | डिब्बों के नंबर मिलाना |\n| B | 10:00 | 11:00 | सिर्फ देखना |\n| C | 14:00 | 15:00 | डिब्बों के नंबर मिलाना |\n| A | 14:00 | 15:00 | सिर्फ देखना |\nजो समूह डिब्बों को हाथ में लेकर अभ्यास करेगा, वह पीछे की अभ्यास वाली अलमारी के पास जाए। जो केवल देखने आए हैं, वे प्रवेश द्वार के पास मार्गदर्शक की बात सुनें और सामान की ट्रॉली का रास्ता दिखाने वाली रेखा के अंदर न जाएँ।\n\n【उस दिन क्या करना है】\nडिब्बों को हाथ में लेकर अभ्यास करने के लिए सत्र शुरू होने से 10 मिनट पहले तक पंजीकरण कराएँ और ट्रॉली का नंबर लें। दर्शकों को यह नंबर नहीं मिलेगा। सिर्फ देखना हो, तो शुरू होने के समय प्रवेश द्वार पर आएँ। प्रवेश द्वार के पास रहें, तो सत्र पूरा होने से पहले जा सकते हैं।\n\n【बाद में पुष्टि करना】\nट्रॉली का नंबर लेने वाले लोग उस नंबर वाला पुष्टि फॉर्म अगले कार्यदिवस को 16 बजे तक जमा कर सकते हैं। सोमवार से शुक्रवार तक कार्यदिवस हैं। देखने के अनुभव पर प्रतिक्रिया भेजनी हो, तो उसी दिन 18 बजे तक अलग फॉर्म इस्तेमाल करें।"
+          ]
+        },
+        "bn": {
+          "body": [
+            "নিচের বিজ্ঞপ্তি পড়ে প্রতিটি প্রশ্নের উত্তর বেছে নিন।\nগুদামের তাকের নম্বর খোঁজার প্রশিক্ষণ\nযেসব কর্মী প্রথমবার গুদাম ব্যবহার করবেন, তাঁরা পাত্রে লাগানো নম্বরের সঙ্গে কাজের স্লিপ মিলিয়ে দেখার অনুশীলন করবেন। অনুশীলনের সময় যেসব পণ্যের কাজ চলছে সেগুলো স্পর্শ করবেন না।\n\n【প্রশিক্ষণের দিনের কাজ】\nদুজন করে জুটি বেঁধে অনুশীলন করুন। নম্বর বুঝতে না পারলে পাত্র সরাবেন না। কর্মী আসা পর্যন্ত অপেক্ষা করুন। নম্বরের ছাপানো তালিকা দেওয়া হবে, তবে প্রশিক্ষণের পর সেটি নিজের কর্মস্থলে নিয়ে যাওয়ার দরকার নেই।\nহাতে-কলমে অনুশীলনের পাত্রগুলো খালি। তাক থেকে নামানোর সময় অবশ্যই দুই হাত দিয়ে ধরুন। পাত্র মিলিয়ে দেখা হলে দায়িত্বপ্রাপ্ত কর্মী সেটি আগের তাকে ফিরিয়ে রাখবেন। মাঝপথে বেরিয়ে যাওয়া দর্শকেরা আবার ঢুকতে চাইলে প্রবেশপথে নির্দেশকের সংকেতের জন্য অপেক্ষা করুন।\n\n【কার্যসূচি】\n| সেশন | শুরু | শেষ | কার্যক্রম |\n| D | 10:00 | 11:00 | পাত্রের নম্বর মিলিয়ে দেখা |\n| B | 10:00 | 11:00 | শুধু পর্যবেক্ষণ |\n| C | 14:00 | 15:00 | পাত্রের নম্বর মিলিয়ে দেখা |\n| A | 14:00 | 15:00 | শুধু পর্যবেক্ষণ |\nযাঁরা হাতে পাত্র নিয়ে অনুশীলন করবেন, তাঁরা ভেতরের অনুশীলনের তাকের কাছে যান। যাঁরা শুধু দেখবেন, তাঁরা প্রবেশপথের দিকে দাঁড়িয়ে নির্দেশনা শুনুন এবং ঠেলাগাড়ি চলার সীমানা পেরিয়ে ভেতরে ঢুকবেন না।\n\n【সেদিনের পদ্ধতি】\nপাত্র হাতে নিয়ে অনুশীলনের ক্ষেত্রে শুরুর অন্তত 10 মিনিট আগে নিবন্ধন সেরে ঠেলাগাড়ির নম্বর নিন। শুধু পর্যবেক্ষকদের নম্বর দেওয়া হবে না। শুধু দেখতে চাইলে শুরুর সময় প্রবেশপথে এলেই অংশ নেওয়া যায় এবং প্রবেশপথের কাছে থাকলে শেষ হওয়ার আগেও বের হওয়া যায়।\n\n【পরে কাজের প্রমাণ জমা】\nযাঁরা ঠেলাগাড়ির নম্বর নিয়েছেন, তাঁরা নম্বরটি লিখে যাচাইকরণ ফরম পরের কার্যদিবসে 16:00 পর্যন্ত জমা দিতে পারবেন। সোমবার থেকে শুক্রবার কার্যদিবস। পর্যবেক্ষণের অভিজ্ঞতা জানাতে চাইলে সেদিনই 18:00-এর মধ্যে আলাদা ফরম ব্যবহার করুন।"
+          ]
+        },
+        "zh": {
+          "body": [
+            "请阅读以下说明，并选择各题的正确答案。\n仓库货架编号查找培训\n首次使用仓库的员工将练习核对容器上的编号与作业单。练习期间请不要碰实际作业所用的物品。\n\n【当天内容】\n两人一组练习。如果不清楚编号，请不要移动容器，等工作人员过来。培训会发放印有编号表的资料，结束后不用把资料带回工作场所。\n实操用的容器是空的，但从货架上取下时一定要用双手。核对过的容器由工作人员放回原位。旁观者中途离开后若要重新入场，请在入口等引导人员示意。\n\n【培训安排】\n| 时段 | 开始 | 结束 | 体验内容 |\n| D | 10:00 | 11:00 | 核对容器 |\n| B | 10:00 | 11:00 | 只旁观 |\n| C | 14:00 | 15:00 | 核对容器 |\n| A | 14:00 | 15:00 | 只旁观 |\n需要触碰容器的组请到仓库里侧的练习货架。仅旁观的组请在入口一侧听说明，不要越过地面上手推车通行线。\n\n【当天流程】\n参加容器实操的人，请最迟在开始前10分钟办完登记，领取手推车编号。旁观者不会领到编号。仅旁观的人，在活动开始时到入口即可参加；如果人在出入口附近，可以提前离开。\n\n【后续确认】\n领过手推车编号的人，可以在下一个营业日16:00前提交写有该编号的确认单。星期一至星期五为营业日。如要发送旁观感想，请另外用一份表格，于当天18:00前提交。"
+          ]
+        },
+        "zh2": {
+          "body": [
+            "請閱讀以下說明，並選擇各題的正確答案。\n倉庫貨架編號查找訓練\n首次使用倉庫的員工將練習核對容器上的編號與作業單。練習期間請勿碰觸實際作業使用的物品。\n\n【當天內容】\n兩人一組練習。若不清楚編號，請勿移動容器，等工作人員過來。訓練會發放印有編號表的資料，結束後無須將資料帶回工作場所。\n實習用的容器是空的，但從貨架上取下時一定要用雙手。核對過的容器由工作人員放回原位。觀摩者若中途離開後要再次進入，請在入口等引導人員示意。\n\n【訓練時程】\n| 時段 | 開始 | 結束 | 體驗內容 |\n| D | 10:00 | 11:00 | 核對容器 |\n| B | 10:00 | 11:00 | 僅觀摩 |\n| C | 14:00 | 15:00 | 核對容器 |\n| A | 14:00 | 15:00 | 僅觀摩 |\n需要拿取容器的組別請到倉庫內側的練習貨架。僅觀摩的組別請在入口一側聽取說明，勿跨過推車行經的標線。\n\n【當天流程】\n參加容器實作的人，最遲須於開始前10分鐘完成報到，領取手推車編號。觀摩者不會領到編號。僅觀摩者可於開始時至入口參加；若在出入口附近，可以在活動結束前離開。\n\n【後續確認】\n領取手推車編號者，可以在下一個營業日16:00前繳交填有該編號的確認單。週一至週五為營業日。如想送出觀摩心得，請用另一份表單於當天18:00前繳交。"
+          ]
+        },
+        "ne": {
+          "body": [
+            "तलको सूचना पढेर हरेक प्रश्नको उत्तर छान्नुहोस्।\nगोदाममा र्‍याकको नम्बर खोज्ने तालिम\nपहिलो पटक गोदाम प्रयोग गर्ने कर्मचारीले भाँडोमा लेखिएको नम्बर कामको पर्चीसँग मिलाउने अभ्यास गर्छन्। अभ्यासका बेला काम भइरहेको सामान नछुनुहोस्।\n\n【त्यस दिनको कार्यक्रम】\nदुई–दुई जनाको समूहमा अभ्यास गरिन्छ। नम्बर थाहा भएन भने भाँडो नसारी कर्मचारी नआउन्जेल पर्खनुहोस्। नम्बर तालिका छापेको कागज बाँडिन्छ तर तालिमपछि कार्यस्थलमा लैजानु पर्दैन।\nअभ्यासमा प्रयोग हुने भाँडा खाली हुन्छन्। र्‍याकबाट उतार्दा भने अनिवार्य रूपमा दुवै हातले समात्नुहोस्। नम्बर मिलाइसकेका भाँडाहरू कर्मचारीले पहिलेकै र्‍याकमा राख्छन्। बीचमा बाहिरिएका अवलोकनकर्ता फर्किंदा प्रवेशद्वारमा मार्गदर्शकको सङ्केत पर्खनुहोस्।\n\n【सत्र तालिका】\n| सत्र | सुरु | समाप्ति | सत्रमा गर्ने काम |\n| D | १०:०० | ११:०० | भाँडाको नम्बर मिलाउने |\n| B | १०:०० | ११:०० | अवलोकन मात्र |\n| C | १४:०० | १५:०० | भाँडाको नम्बर मिलाउने |\n| A | १४:०० | १५:०० | अवलोकन मात्र |\nभाँडा हातमा लिने समूह भित्रपट्टिको अभ्यास र्‍याकमा जानुहोस्। अवलोकन मात्र गर्ने समूह प्रवेशद्वारतिरै बसेर निर्देशन सुन्नुहोस्। सामान बोक्ने ट्रली गुड्ने रेखाभन्दा भित्र नजानुहोस्।\n\n【त्यस दिनको क्रम】\nभाँडा हातमा लिने अभ्यासमा सुरु हुनुभन्दा १० मिनेटअघिसम्म दर्ता सकाएर ट्रलीको नम्बर लिनुहोस्। अवलोकनकर्तालाई नम्बर दिइँदैन। अवलोकन मात्र गर्नेले सुरु हुने समयमा प्रवेशद्वारमा आइपुगे पुग्छ। प्रवेशद्वार नजिक हुनुहुन्छ भने कार्यक्रम सकिनुअघि पनि बाहिरिन मिल्छ।\n\n【पछि अभिलेख बुझाउने】\nट्रलीको नम्बर लिएकाले नम्बर लेखिएको पुष्टि फाराम अर्को कार्यदिनको १६ बजेसम्म बुझाउन सक्छन्। कार्यदिन सोमबारदेखि शुक्रबारसम्म हुन्। अवलोकनबारे प्रतिक्रिया पठाउने भए त्यसै दिन १८ बजेसम्म छुट्टै फाराम प्रयोग गर्नुहोस्।"
+          ]
+        },
+        "vi": {
+          "body": [
+            "Đọc thông báo sau và chọn câu trả lời cho từng câu hỏi.\nBuổi tập huấn tìm số kệ trong kho\nNhân viên lần đầu sử dụng kho sẽ thực hành đối chiếu số gắn trên hộp đựng với phiếu công việc. Trong giờ thực hành, vui lòng không chạm vào hàng đang được xử lý.\n\n【Nội dung trong ngày】\nThực hành theo nhóm hai người. Nếu không biết số, hãy giữ nguyên hộp đựng và chờ nhân viên đến. Ban tổ chức sẽ phát tài liệu có in bảng số, nhưng sau buổi tập huấn không cần đem về chỗ làm.\nCác hộp dùng trong buổi thực hành đều rỗng, nhưng luôn phải dùng hai tay khi lấy hộp xuống khỏi kệ. Sau khi đối chiếu xong, người phụ trách sẽ đặt hộp về kệ cũ. Người quan sát đã ra ngoài giữa buổi muốn vào lại cần đợi hiệu lệnh của người hướng dẫn ở lối vào.\n\n【Lịch tổ chức】\n| Suất | Bắt đầu | Kết thúc | Hoạt động |\n| D | 10:00 | 11:00 | Đối chiếu hộp đựng |\n| B | 10:00 | 11:00 | Chỉ quan sát |\n| C | 14:00 | 15:00 | Đối chiếu hộp đựng |\n| A | 14:00 | 15:00 | Chỉ quan sát |\nNhóm thực hành với hộp đựng hãy đi đến kệ tập ở phía trong. Nhóm chỉ quan sát hãy nghe hướng dẫn ở phía lối vào và không bước qua vạch giới hạn lối xe đẩy.\n\n【Trình tự trong ngày】\nNgười tham gia thực hành với hộp đựng cần làm xong thủ tục chậm nhất 10 phút trước giờ bắt đầu để nhận số xe đẩy. Người quan sát không được cấp số. Nếu chỉ quan sát, có thể đến lối vào đúng lúc bắt đầu và có thể về sớm nếu ở gần cửa ra vào.\n\n【Xác nhận sau buổi tập huấn】\nNgười đã nhận số xe đẩy có thể nộp phiếu xác nhận có ghi số đó chậm nhất lúc 16:00 của ngày làm việc tiếp theo. Các ngày từ thứ Hai đến thứ Sáu là ngày làm việc. Ai muốn gửi nhận xét sau khi quan sát thì dùng phiếu riêng chậm nhất lúc 18:00 trong ngày."
+          ]
+        },
+        "ko": {
+          "body": [
+            "다음 안내문을 읽고 각 질문에 알맞은 답을 고르십시오.\n창고 선반 번호 확인 교육\n창고를 처음 이용하는 직원을 대상으로 용기에 붙은 번호를 작업 전표와 대조하는 연습을 합니다. 연습 시간에는 실제 작업 중인 물품에 손대지 마십시오.\n\n【당일 교육 내용】\n두 명씩 짝을 지어 연습합니다. 번호를 모르겠으면 용기를 옮기지 말고 직원이 올 때까지 기다리십시오. 번호표가 인쇄된 자료는 나누어 드리지만 교육이 끝난 뒤 근무지에 가져갈 필요는 없습니다.\n실습에 쓰는 용기는 비어 있지만 선반에서 내릴 때는 반드시 두 손으로 잡으십시오. 대조를 마친 용기는 직원이 원래 선반에 돌려놓습니다. 중간에 나간 참관자가 다시 들어오려면 입구에서 안내 직원의 신호를 기다리십시오.\n\n【교육 일정】\n| 회차 | 시작 | 종료 | 체험 내용 |\n| D | 10:00 | 11:00 | 용기 대조 |\n| B | 10:00 | 11:00 | 참관만 |\n| C | 14:00 | 15:00 | 용기 대조 |\n| A | 14:00 | 15:00 | 참관만 |\n용기를 직접 다루는 조는 창고 안쪽의 연습용 선반으로 가십시오. 참관만 하는 조는 입구 쪽에서 안내를 듣고, 운반 카트가 다니는 선 안쪽으로 들어가지 마십시오.\n\n【당일 절차】\n용기를 직접 다루는 실습은 시작 10분 전까지 접수를 마치고 운반 카트 번호를 받아야 합니다. 참관자에게는 번호를 주지 않습니다. 참관만 하려면 시작 시각에 입구로 와도 되며, 출입구 근처에 있으면 끝나기 전에 나갈 수 있습니다.\n\n【교육 후 확인】\n운반 카트 번호를 받은 사람은 번호를 적은 확인서를 다음 영업일 16:00까지 제출할 수 있습니다. 영업일은 월요일부터 금요일까지입니다. 참관 소감을 보내려면 별도의 서식으로 당일 18:00까지 제출하십시오."
+          ]
+        },
+        "id": {
+          "body": [
+            "Bacalah pengumuman berikut, lalu pilih jawaban untuk setiap pertanyaan.\nPelatihan mencari nomor rak di gudang\nKaryawan yang baru pertama kali menggunakan gudang berlatih mencocokkan nomor pada wadah dengan lembar perintah kerja. Jangan menyentuh barang yang sedang ditangani selama latihan.\n\n【Kegiatan hari itu】\nBerlatihlah berpasangan. Jika nomornya tidak diketahui, jangan pindahkan wadah dan tunggu petugas datang. Lembar berisi daftar nomor akan dibagikan dan tidak perlu dibawa kembali ke tempat kerja setelah pelatihan.\nWadah yang digunakan untuk praktik kosong, tetapi selalu gunakan kedua tangan saat menurunkannya dari rak. Setelah selesai dicocokkan, petugas akan mengembalikan wadah ke rak semula. Pengamat yang keluar di tengah sesi dan ingin masuk kembali harus menunggu isyarat pemandu di pintu masuk.\n\n【Jadwal pelaksanaan】\n| Sesi | Mulai | Selesai | Jenis kegiatan |\n| D | 10.00 | 11.00 | Mencocokkan wadah |\n| B | 10.00 | 11.00 | Hanya mengamati |\n| C | 14.00 | 15.00 | Mencocokkan wadah |\n| A | 14.00 | 15.00 | Hanya mengamati |\nKelompok yang berlatih dengan wadah menuju rak latihan di bagian dalam. Kelompok pengamat mendengarkan petunjuk di dekat pintu masuk dan tidak boleh melewati garis pembatas jalur troli.\n\n【Urutan kegiatan】\nUntuk praktik dengan memegang wadah, selesaikan pendaftaran paling lambat 10 menit sebelum sesi dimulai dan ambil nomor troli. Pengamat tidak diberi nomor. Jika hanya ingin mengamati, cukup datang ke pintu masuk saat sesi dimulai. Pengamat yang berada di dekat pintu boleh keluar sebelum kegiatan selesai.\n\n【Konfirmasi setelah pelatihan】\nPeserta yang mendapat nomor troli dapat menyerahkan formulir konfirmasi yang memuat nomor itu paling lambat pukul 16.00 pada hari kerja berikutnya. Hari kerja adalah Senin sampai Jumat. Jika ingin menyampaikan tanggapan sebagai pengamat, gunakan formulir lain paling lambat pukul 18.00 pada hari pelatihan."
+          ]
+        },
+        "th": {
+          "body": [
+            "อ่านประกาศต่อไปนี้แล้วเลือกคำตอบสำหรับแต่ละข้อ\nการอบรมค้นหาหมายเลขชั้นในคลังสินค้า\nการอบรมนี้ให้พนักงานที่ใช้คลังเป็นครั้งแรกฝึกตรวจสอบหมายเลขบนภาชนะเทียบกับใบงาน ระหว่างฝึกอย่าจับสิ่งของที่กำลังใช้ทำงานจริง\n\n【เนื้อหาประจำวัน】\nฝึกเป็นคู่ หากไม่ทราบหมายเลข อย่าเคลื่อนย้ายภาชนะ ให้รอจนกว่าเจ้าหน้าที่จะมา มีเอกสารพิมพ์ตารางหมายเลขให้ แต่ไม่จำเป็นต้องนำกลับไปที่ทำงานหลังจบการอบรม\nภาชนะที่ใช้ฝึกเป็นภาชนะเปล่า แต่ขณะยกลงจากชั้นต้องใช้สองมือ เมื่อเทียบข้อมูลเสร็จแล้วเจ้าหน้าที่จะนำภาชนะกลับไปไว้ที่ชั้นเดิม ผู้เข้าชมที่ออกระหว่างกิจกรรมและต้องการกลับเข้ามา ให้รอสัญญาณจากเจ้าหน้าที่นำทางที่ทางเข้า\n\n【กำหนดการ】\n| รอบ | เริ่ม | สิ้นสุด | กิจกรรม |\n| D | 10:00 | 11:00 | ตรวจสอบภาชนะ |\n| B | 10:00 | 11:00 | เข้าชมเท่านั้น |\n| C | 14:00 | 15:00 | ตรวจสอบภาชนะ |\n| A | 14:00 | 15:00 | เข้าชมเท่านั้น |\nกลุ่มที่จะจับภาชนะให้เดินไปที่ชั้นฝึกด้านใน กลุ่มที่เข้าชมอย่างเดียวให้ฟังคำแนะนำฝั่งทางเข้า และอย่าเข้าไปด้านในของเส้นที่กำหนดทางเดินรถเข็น\n\n【ขั้นตอนในวันอบรม】\nผู้ฝึกจับภาชนะต้องลงทะเบียนให้เสร็จอย่างช้าที่สุด 10 นาทีก่อนเวลาเริ่มและรับหมายเลขรถเข็น ผู้เข้าชมจะไม่ได้รับหมายเลข หากเข้าชมอย่างเดียว ให้มาที่ทางเข้าตอนเริ่มได้ และถ้าอยู่ใกล้ทางเข้าออกก็ออกก่อนจบได้\n\n【การยืนยันภายหลัง】\nผู้ที่ได้รับหมายเลขรถเข็นสามารถยื่นใบยืนยันที่ระบุหมายเลขนั้นได้ภายใน 16:00 ของวันทำการถัดไป วันทำการคือวันจันทร์ถึงวันศุกร์ หากจะส่งความเห็นจากการเข้าชม ให้ใช้แบบฟอร์มอีกใบและส่งภายใน 18:00 ของวันนั้น"
+          ]
+        },
+        "my": {
+          "body": [
+            "အောက်ပါ လမ်းညွှန်ချက်ကို ဖတ်ပြီး မေးခွန်းတစ်ခုစီအတွက် အဖြေကို ရွေးပါ။\nသိုလှောင်ရုံ စင်နံပါတ် ရှာဖွေခြင်း သင်တန်း\nသိုလှောင်ရုံကို ပထမဆုံး သုံးမည့် ဝန်ထမ်းများသည် ဘူးပေါ်မှ နံပါတ်ကို အလုပ်မှတ်တမ်းစာရွက်နှင့် တိုက်ဆိုင်စစ်ဆေးရန် လေ့ကျင့်မည်။ လေ့ကျင့်ချိန်အတွင်း အလုပ်လုပ်နေဆဲ ပစ္စည်းများကို မကိုင်ပါနှင့်။\n\n【ထိုနေ့ သင်တန်းအကြောင်းအရာ】\nနှစ်ယောက်တစ်တွဲ လေ့ကျင့်မည်။ နံပါတ်ကို မသိလျှင် ဘူးကို မရွှေ့ဘဲ ဝန်ထမ်းရောက်လာသည်အထိ စောင့်ပါ။ နံပါတ်ဇယား ပုံနှိပ်ထားသည့် စာရွက်ကို ဝေပေးမည်။ သင်တန်းပြီးနောက် အလုပ်ခွင်သို့ ယူသွားရန် မလိုပါ။\nလေ့ကျင့်ရာတွင် ဘူးအလွတ်များကို သုံးသော်လည်း စင်ပေါ်မှ ချသည့်အခါ လက်နှစ်ဖက်ဖြင့် မဖြစ်မနေ ကိုင်ပါ။ တိုက်ဆိုင်စစ်ဆေးပြီးသည့် ဘူးများကို ဝန်ထမ်းက မူလစင်ပေါ် ပြန်ထားမည်။ အစီအစဉ် မပြီးမီ ထွက်သွားသော ကြည့်ရှုသူများ ပြန်ဝင်သည့်အခါ အဝင်ပေါက်၌ လမ်းညွှန်သူ၏ အချက်ပြမှုကို စောင့်ပါ။\n\n【သင်တန်းအစီအစဉ်】\n| သင်တန်းအချိန်ကွက် | စတင်ချိန် | ပြီးဆုံးချိန် | သင်တန်းတွင် လုပ်ဆောင်မည့်အရာ |\n| D | 10:00 | 11:00 | ဘူးနံပါတ်များ တိုက်ဆိုင်စစ်ဆေးခြင်း |\n| B | 10:00 | 11:00 | ကြည့်ရှုလေ့လာရုံသာ |\n| C | 14:00 | 15:00 | ဘူးနံပါတ်များ တိုက်ဆိုင်စစ်ဆေးခြင်း |\n| A | 14:00 | 15:00 | ကြည့်ရှုလေ့လာရုံသာ |\nဘူးကို ကိုယ်တိုင်ကိုင်တွယ်မည့် အဖွဲ့က အတွင်းဘက်ရှိ လေ့ကျင့်ရေးစင်သို့ သွားပါ။ ကြည့်ရှုရုံအဖွဲ့က အဝင်ပေါက်ဘက်တွင် လမ်းညွှန်ချက်ကို နားထောင်ပြီး တွန်းလှည်းသွားသည့် လမ်းစည်း၏ အတွင်းဘက်သို့ မဝင်ပါနှင့်။\n\n【ထိုနေ့ ဆောင်ရွက်ရမည့် အစဉ်】\nဘူးကို လက်တွေ့ကိုင်တွယ်မည့် သင်တန်းအတွက် မစတင်မီ 10 မိနစ်အလို နောက်ဆုံးထား စာရင်းသွင်းပြီး တွန်းလှည်းနံပါတ်ကို လက်ခံယူပါ။ ကြည့်ရှုလေ့လာသူကို နံပါတ် မပေးပါ။ ကြည့်ရှုရုံဆိုလျှင် စတင်ချိန်တွင် အဝင်ပေါက်သို့ လာရောက်ပြီး ပါဝင်နိုင်သည်။ အဝင်အထွက်ပေါက်အနီး ရှိသူက မပြီးမီလည်း ထွက်နိုင်သည်။\n\n【သင်တန်းပြီးနောက် အတည်ပြုခြင်း】\nတွန်းလှည်းနံပါတ် ရရှိသူက နံပါတ်ရေးထားသော အတည်ပြုဖောင်ကို နောက်အလုပ်ဖွင့်ရက် 16:00 နာရီအထိ တင်နိုင်သည်။ တနင်္လာနေ့မှ သောကြာနေ့အထိ အလုပ်ဖွင့်ရက်များ ဖြစ်သည်။ ကြည့်ရှုခဲ့သည့် အတွေ့အကြုံနှင့် ပတ်သက်၍ သဘောထားပေးပို့မည်ဆိုလျှင် ထိုနေ့ 18:00 နာရီမကျော်မီ အခြားဖောင်တစ်မျိုး သုံးပါ။"
+          ]
+        }
       }
     },
     {
@@ -5282,6 +6124,26 @@
                 ]
               }
             ]
+          },
+          "i18n": {
+            "en": {
+              "q": "You want to practise marking transfer stations on a borrowed map and need to leave for another venue at 12:00. You can choose when you arrive. Which option lets you collect a map and take part in the whole session?",
+              "choices": [
+                "Arrive at 08:50, join session A, and listen to the instructor.",
+                "Arrive at 08:57, borrow a map in session D, and mark it.",
+                "Arrive at 11:50, borrow a map in session C, and mark it.",
+                "Arrive at 08:52, borrow a map in session D, and mark it."
+              ]
+            },
+            "hi": {
+              "q": "आप उधार लिए नक्शे पर गाड़ी बदलने का स्टेशन लिखने का अभ्यास करना चाहते हैं। 12 बजे आपको दूसरे कार्यक्रम स्थल के लिए निकलना है। अगर आप आने का समय चुन सकते हैं, तो कौन-सा विकल्प आपको नक्शा लेने और पूरा सत्र करने देगा?",
+              "choices": [
+                "8:50 पर पहुँचें और सत्र A में प्रशिक्षक की बात सुनें।",
+                "8:57 पर पहुँचें और सत्र D में नक्शा उधार लेकर उस पर लिखें।",
+                "11:50 पर पहुँचें और सत्र C में नक्शा उधार लेकर उस पर लिखें।",
+                "8:52 पर पहुँचें और सत्र D में नक्शा उधार लेकर उस पर लिखें।"
+              ]
+            }
           }
         },
         {
@@ -5329,12 +6191,44 @@
               }
             ],
             "format": "組合せ"
+          },
+          "i18n": {
+            "en": {
+              "q": "In the afternoon you only have time to listen to the explanation, not to work with the map. You want to watch a video of the same material when you get home. Which session should you choose, and by when can you collect the video details?",
+              "choices": [
+                "Session B; collect the video details by the end of the session at 13:00.",
+                "Session B; collect the video details by 15:00 that day.",
+                "Session C; collect the video details by 15:00 that day.",
+                "Session C; collect the video details by the end of the session at 13:00."
+              ]
+            },
+            "hi": {
+              "q": "दोपहर में आपके पास नक्शे पर अभ्यास करने का समय नहीं था, इसलिए आपने बस वहाँ दी गई जानकारी सुनी। घर पहुँचकर वही बात वीडियो में देखना चाहते हैं। कौन-सा सत्र और वीडियो की जानकारी लेने की कौन-सी समय-सीमा सही है?",
+              "choices": [
+                "सत्र B, और जानकारी 13 बजे सत्र खत्म होने तक।",
+                "सत्र B, और जानकारी उसी दिन 15 बजे तक।",
+                "सत्र C, और जानकारी उसी दिन 15 बजे तक।",
+                "सत्र C, और जानकारी 13 बजे सत्र खत्म होने तक।"
+              ]
+            }
           }
         }
       ],
       "searchDesign": {
         "layout": "日程表・別案内",
         "topic": "交通・生活"
+      },
+      "i18n": {
+        "en": {
+          "body": [
+            "Read the following instructions and choose the answer to each question.\nWorkshop: How to Read Public Transport Maps\nPractise using a local map to find where to change trains. Some sessions explain how to use a map to choose a destination but do not include practice. Check which type of session you are booking.\n\n【What happens on the day】\nPaper maps for planning transfers are available to borrow. You may bring your usual map instead. Even if you use only your own map, listen to the explanation in the same order as everyone else.\nThe maps provided reflect recent route changes. If you bring an old photo, use it as a reference when reading your own map rather than handing it to the instructor. There will be time for questions once the explanation has begun. When taking your map home, check that you do not take a map with someone else’s notes.\n\n【Session schedule】\n| Session | Start | End | Activity |\n| D | 09:00 | 10:00 | Mark transfer stations on a map |\n| A | 09:00 | 10:00 | Observation only |\n| C | 12:00 | 13:00 | Mark transfer stations on a map |\n| B | 12:00 | 13:00 | Observation only |\nParticipants marking transfer stations use a room with desks. Seats by the corridor are available for people who are only observing. At the entrance, tell staff which session you booked.\n\n【On the day: timing】\nIf you are attending a session that involves writing on the map, collect the materials between 20 and 5 minutes before the start. Observers may enter from 5 minutes before the start. Only in observation sessions may you leave early, from 15 minutes before the session ends, provided you can do so quietly.\n\n【Follow-up materials】\nIf you are attending a session that involves writing on the map, write the number for each colour on your sheet by the end of the session and hand it in at the exit. If you only listen to the explanation, you can collect the reference number for the follow-up video at the entrance. Collect the video details by 15:00 that day."
+          ]
+        },
+        "hi": {
+          "body": [
+            "नीचे दी गई सूचना पढ़ें और हर सवाल का जवाब चुनें।\nसार्वजनिक परिवहन के नक्शे पढ़ने की कक्षा\nइलाके का नक्शा देखकर पता लगाने का अभ्यास करेंगे कि गाड़ी कहाँ बदलनी है। एक सत्र ऐसा भी है जिसमें नक्शे से सिर्फ मंज़िल तय करना समझाया जाएगा। बुकिंग करते वक्त दोनों तरह के सत्रों का फर्क देख लें।\n\n【उस दिन की गतिविधि】\nगाड़ी बदलने की जगहें दिखाने वाले छपे नक्शे उधार दिए जाएँगे। अपना रोज़ का नक्शा ला सकते हैं, लेकिन अगर सिर्फ वही इस्तेमाल करें तो भी निर्देश उसी क्रम में सुनें।\nयहाँ दिए गए नक्शों में मार्गों के हाल के बदलाव दर्ज हैं। अगर कोई पुरानी तस्वीर साथ लाएँ, तो उसे प्रशिक्षक को देने के बजाय अपना नक्शा समझने के लिए इस्तेमाल करें। समझाना शुरू करने के बाद सवालों के लिए समय दिया जाएगा। नक्शा घर ले जाते समय ध्यान रखें कि किसी और का लिखा नक्शा न ले जाएँ।\n\n【कार्यक्रम का समय】\n| सत्र | शुरुआत | समाप्ति | गतिविधि |\n| D | 9:00 | 10:00 | गाड़ी बदलने की जगह लिखना |\n| A | 9:00 | 10:00 | सिर्फ देखना |\n| C | 12:00 | 13:00 | गाड़ी बदलने की जगह लिखना |\n| B | 12:00 | 13:00 | सिर्फ देखना |\nगाड़ी बदलने की जगह लिखने वाले लोग मेज़ों वाले कमरे में जाएँ। सिर्फ देखने वालों के लिए गलियारे की ओर सीटें हैं। प्रवेश द्वार पर बुक किए हुए सत्र का नाम बताएँ।\n\n【उस दिन क्या करना है】\nनक्शे पर लिखने वाले सत्र में सामग्री शुरू होने से 20 मिनट पहले से लेकर 5 मिनट पहले तक लें। दर्शक शुरू होने से 5 मिनट पहले से प्रवेश कर सकते हैं। सिर्फ देखने वाले सत्र में लोग चुपचाप जा सकें, तो सत्र खत्म होने से 15 मिनट पहले से बीच में निकल सकते हैं।\n\n【बाद में पुष्टि करना】\nनक्शे पर लिखने वाले लोग सत्र खत्म होने तक हर रंग का नंबर कागज़ पर लिखकर बाहर निकलते समय जमा करें। जिन्होंने सिर्फ समझाने वाला सत्र सुना है, वे बाद में वीडियो देखने के लिए उसका नंबर प्रवेश द्वार पर ले सकते हैं। वीडियो की जानकारी उसी दिन 15 बजे तक ली जा सकती है।"
+          ]
+        }
       }
     },
     {
@@ -5468,6 +6362,26 @@
             ],
             "format": "事例",
             "decisionPattern": "持参品と貸出の締切"
+          },
+          "i18n": {
+            "en": {
+              "q": "You want to write down your own observations of the exhibits in the afternoon. After work in the morning, you can arrive 8 minutes before the afternoon session begins and stay until 16:00. You will bring a notebook with all the required sections. What should you do?",
+              "choices": [
+                "Attend D and collect a loan notebook at check-in.",
+                "Attend C and write down your observations during the tour.",
+                "Attend D and show staff the notebook you brought as soon as you arrive.",
+                "Attend D and show staff your notebook 3 minutes before the start."
+              ]
+            },
+            "hi": {
+              "q": "आप दोपहर में प्रदर्शनी की चीज़ों की विशेषताएँ खुद लिखना चाहते हैं। सुबह का काम खत्म होने पर आप दोपहर का सत्र शुरू होने से 8 मिनट पहले पहुँचेंगे और 16 बजे तक रुक सकते हैं। आपके पास अपनी नोटबुक है जिसमें सभी जरूरी खाने हैं। आप क्या करें?",
+              "choices": [
+                "सत्र D में शामिल हों और पंजीकरण काउंटर से उधार की नोटबुक लें।",
+                "सत्र C में शामिल हों और देखते वक्त विशेषताएँ लिखें।",
+                "सत्र D में शामिल हों और पहुँचते ही अपनी नोटबुक कर्मचारी को दिखाएँ।",
+                "सत्र D में शामिल हों और शुरू होने से 3 मिनट पहले अपनी नोटबुक दिखाएँ।"
+              ]
+            }
           }
         },
         {
@@ -5515,12 +6429,44 @@
               }
             ],
             "format": "手順"
+          },
+          "i18n": {
+            "en": {
+              "q": "You attended B in the morning, left without collecting a stamp, and came back before the afternoon session began. What should you show to collect your own stamp for attending the morning session?",
+              "choices": [
+                "The name tag you received at the entrance.",
+                "A notebook with observations from the morning.",
+                "A notebook for writing down observations in the afternoon.",
+                "The name tag issued at the entrance in the afternoon."
+              ]
+            },
+            "hi": {
+              "q": "आप सुबह सत्र B में शामिल हुए। मुहर लिए बिना बाहर चले गए और दोपहर का सत्र शुरू होने से पहले वापस आए। सुबह की भागीदारी की मुहर खुद लेने के लिए क्या दिखाएँ?",
+              "choices": [
+                "प्रवेश द्वार पर मिला नाम-पत्र।",
+                "सुबह की विशेषताएँ लिखी हुई अवलोकन नोटबुक।",
+                "दोपहर की विशेषताएँ लिखने की अवलोकन नोटबुक।",
+                "दोपहर में प्रवेश द्वार से मिलने वाला नाम-पत्र।"
+              ]
+            }
           }
         }
       ],
       "searchDesign": {
         "layout": "日程表・別案内",
         "topic": "学習・研究"
+      },
+      "i18n": {
+        "en": {
+          "body": [
+            "Read the following instructions and choose the answer to each question.\nIn-gallery workshop: keeping an observation notebook\nObserve the colour and patterns of rocks under the gallery lights and write down what you see. The explanation for visitors comparing photographs with the objects is held separately from the hands-on writing session.\n\n【What happens on the day】\nDo not move the rocks while making notes. The sample outside the gallery is used to explain why colours look different from different viewing positions. The display stands may not be moved even when there are many visitors.\nFollow the marked route to the observation area. The staff member who checks your notebook is stationed before the passageway. Even if the lighting changes, do not move an exhibit to look at it more closely. Leave your pencil on the desk and keep the passage clear when you leave your seat.\n\n【Session schedule】\n| Session | Start | End | Activity |\n| A | 10:00 | 11:00 | Record observations |\n| B | 10:00 | 11:00 | Observation only |\n| D | 15:00 | 16:00 | Record observations |\n| C | 15:00 | 16:00 | Observation only |\nParticipants writing down their own observations use the desks in front of the exhibits. Observation-only groups listen to explanations along the route. You cannot switch from an observation session to a writing session partway through.\n\n【On the day: timing】\nCollect a notebook for the hands-on session between 25 and 10 minutes before it starts. If you are using your own notebook, show it to staff no later than 5 minutes before the start. Sheets without enough space for the required entries cannot be used. Observation-only sessions do not include time to make your own written record.\n\n【Follow-up materials】\nParticipants can collect an attendance stamp at the desk for 30 minutes after each session ends. You can also collect the morning stamp before the afternoon session starts, but you will need your own notebook or the name tag issued to observers at the entrance. You cannot collect someone else’s stamp."
+          ]
+        },
+        "hi": {
+          "body": [
+            "नीचे दी गई सूचना पढ़ें और हर सवाल का जवाब चुनें।\nअवलोकन नोटबुक भरने की संग्रहालय कक्षा\nप्रदर्शनी कक्ष की रोशनी में पत्थरों के रंग और बनावट को देखकर उनकी विशेषताएँ लिखें। तस्वीरों की तुलना असली पत्थरों से करने वालों के लिए दिया जाने वाला विवरण और खुद लिखने का समय अलग हैं।\n\n【उस दिन की गतिविधि】\nनोटबुक में लिखते समय पत्थर नहीं हिला सकते। प्रदर्शनी कक्ष के बाहर रखे नमूने से समझाया जाएगा कि देखने की जगह बदलने पर रंग अलग क्यों दिखता है। दर्शक ज्यादा हों, तब भी पत्थर रखने वाला स्टैंड नहीं हिला सकते।\nदेखने की जगह पर चलने का क्रम तय है। जिस कर्मचारी को नोटबुक दिखानी है वह गलियारे के शुरू में है। रोशनी की चमक बदल जाए, तब भी पत्थर हिलाकर पास से नहीं देख सकते। पेंसिल मेज़ पर रखें और सीट से उठते समय रास्ता खाली रखें।\n\n【कार्यक्रम का समय】\n| सत्र | शुरुआत | समाप्ति | गतिविधि |\n| A | 10:00 | 11:00 | विशेषताएँ लिखना |\n| B | 10:00 | 11:00 | सिर्फ देखना |\n| D | 15:00 | 16:00 | विशेषताएँ लिखना |\n| C | 15:00 | 16:00 | सिर्फ देखना |\nखुद विशेषताएँ लिखने वाले लोग प्रदर्शनी के सामने की मेज़ों का इस्तेमाल करेंगे। दर्शक तय रास्ते से चलते हुए विवरण सुनेंगे। बीच में देखने वाले सत्र से लिखने वाले सत्र में नहीं जा सकते।\n\n【उस दिन क्या करना है】\nअभ्यास के सत्र की अवलोकन नोटबुक सत्र शुरू होने से 25 मिनट पहले से लेकर 10 मिनट पहले तक लें। अपनी नोटबुक इस्तेमाल करने वाले उसे शुरू होने से 5 मिनट पहले तक कर्मचारी को दिखाएँ। ऐसा कागज़ इस्तेमाल नहीं कर सकते जिसमें लिखने के खाने कम हों। सिर्फ देखने वाले सत्र में अपना रिकॉर्ड लिखने के लिए समय नहीं दिया जाएगा।\n\n【बाद में पुष्टि करना】\nहर सत्र खत्म होने के बाद 30 मिनट के भीतर प्रतिभागी काउंटर से भागीदारी की मुहर ले सकते हैं। सुबह वाले सत्र की मुहर दोपहर का सत्र शुरू होने से पहले भी ले सकते हैं, लेकिन इसके लिए अपनी नोटबुक या दर्शक को द्वार पर दिया गया नाम-पत्र दिखाना होगा। किसी और की मुहर नहीं ले सकते।"
+          ]
+        }
       }
     },
     {
@@ -5663,6 +6609,107 @@
             ],
             "format": "組合せ",
             "decisionPattern": "用途と予算"
+          },
+          "i18n": {
+            "en": {
+              "q": "You need four cycling rain garments by the next morning. For eight jackets worn indoors, pickup two days later is fine and no special finish is needed. Which order costs no more than 1,900 yen?",
+              "choices": [
+                "Choose A for the rain gear and C for the jackets.",
+                "Choose A for the rain gear and D for the jackets.",
+                "Choose B for the rain gear and D for the jackets.",
+                "Choose B for the rain gear and C for the jackets."
+              ]
+            },
+            "hi": {
+              "q": "आपको साइकिल चलाते वक्त पहनने के लिए बारिश के 4 कपड़े अगली सुबह तक चाहिए। कमरे में पहनने की 8 जैकेटें दो दिन बाद मिलें तो ठीक है और उनके लिए कोई खास परत नहीं चाहिए। 1,900 येन के भीतर कौन-सा ऑर्डर दे सकते हैं?",
+              "choices": [
+                "बारिश के कपड़े विकल्प A में और जैकेटें विकल्प C में दें।",
+                "बारिश के कपड़े विकल्प A में और जैकेटें विकल्प D में दें।",
+                "बारिश के कपड़े विकल्प B में और जैकेटें विकल्प D में दें।",
+                "बारिश के कपड़े विकल्प B में और जैकेटें विकल्प C में दें।"
+              ]
+            },
+            "bn": {
+              "q": "সাইকেল চালানোর সময় পরার 4টি বৃষ্টির পোশাক পরদিন সকালের মধ্যেই দরকার। ঘরের ভেতর পরার 8টি জ্যাকেট দুই দিন পরে পেলেও চলবে এবং সেগুলোর জন্য বিশেষ কোনো প্রক্রিয়া চাওয়া হয়নি। 1,900 ইয়েনের মধ্যে কোনটি করা যাবে?",
+              "choices": [
+                "বৃষ্টির পোশাক A-তে, জ্যাকেট C-তে জমা দেব।",
+                "বৃষ্টির পোশাক A-তে, জ্যাকেট D-তে জমা দেব।",
+                "বৃষ্টির পোশাক B-তে, জ্যাকেট D-তে জমা দেব।",
+                "বৃষ্টির পোশাক B-তে, জ্যাকেট C-তে জমা দেব।"
+              ]
+            },
+            "zh": {
+              "q": "你有4件骑车用雨具，第二天早上需要用，还有8件室内穿的外套，两天后领取即可，不指定处理方式。哪种送法的费用不超过1,900日元？",
+              "choices": [
+                "雨具选A，外套选C。",
+                "雨具选A，外套选D。",
+                "雨具选B，外套选D。",
+                "雨具选B，外套选C。"
+              ]
+            },
+            "zh2": {
+              "q": "你有4件騎自行車用的雨具，隔天早上就要用；另外有8件在室內穿的外套，兩天後領取即可，也無指定處理方式。哪種送法的費用不超過1,900日圓？",
+              "choices": [
+                "雨具選A，外套選C。",
+                "雨具選A，外套選D。",
+                "雨具選B，外套選D。",
+                "雨具選B，外套選C。"
+              ]
+            },
+            "ne": {
+              "q": "साइकल चलाउँदा लगाउने ४ वटा वर्षादी भोलिपल्ट बिहानसम्म चाहिन्छ। घरभित्र लगाउने ८ वटा ज्याकेट दुई दिनपछि भए पुग्छ र कुनै विशेष तह चाहिँदैन। १,९०० येनभित्र कुन तरिकाले अनुरोध गर्न सकिन्छ?",
+              "choices": [
+                "वर्षादी A मा र ज्याकेट C मा बुझाउने।",
+                "वर्षादी A मा र ज्याकेट D मा बुझाउने।",
+                "वर्षादी B मा र ज्याकेट D मा बुझाउने।",
+                "वर्षादी B मा र ज्याकेट C मा बुझाउने।"
+              ]
+            },
+            "vi": {
+              "q": "Tôi cần lấy 4 bộ đồ đi mưa dùng khi đi xe đạp chậm nhất vào sáng hôm sau. 8 chiếc áo khoác mặc trong nhà có thể lấy sau hai ngày và không có yêu cầu xử lý riêng. Tôi có thể chọn phương án nào trong phạm vi 1.900 yên?",
+              "choices": [
+                "Gửi đồ đi mưa theo A và áo khoác theo C.",
+                "Gửi đồ đi mưa theo A và áo khoác theo D.",
+                "Gửi đồ đi mưa theo B và áo khoác theo D.",
+                "Gửi đồ đi mưa theo B và áo khoác theo C."
+              ]
+            },
+            "ko": {
+              "q": "자전거용 우의 4벌은 다음 날 아침까지 필요합니다. 실내용 겉옷 8벌은 이틀 후에 받아도 되고 특별히 원하는 마감도 없습니다. 1,900엔 이내로 신청할 수 있는 것은 무엇입니까?",
+              "choices": [
+                "우의는 A, 겉옷은 C로 맡긴다.",
+                "우의는 A, 겉옷은 D로 맡긴다.",
+                "우의는 B, 겉옷은 D로 맡긴다.",
+                "우의는 B, 겉옷은 C로 맡긴다."
+              ]
+            },
+            "id": {
+              "q": "Saya memerlukan 4 pakaian hujan untuk bersepeda paling lambat keesokan pagi. Sebanyak 8 jaket untuk dipakai di dalam ruangan bisa diambil dua hari kemudian dan tidak memerlukan perlakuan khusus. Pilihan mana yang bisa dipesan dengan anggaran paling banyak 1.900 yen?",
+              "choices": [
+                "Serahkan pakaian hujan pada pilihan A dan jaket pada C.",
+                "Serahkan pakaian hujan pada pilihan A dan jaket pada D.",
+                "Serahkan pakaian hujan pada pilihan B dan jaket pada D.",
+                "Serahkan pakaian hujan pada pilihan B dan jaket pada C."
+              ]
+            },
+            "th": {
+              "q": "คุณต้องใช้ชุดกันฝนสำหรับขี่จักรยาน 4 ตัวภายในเช้าวันถัดไป ส่วนเสื้อตัวนอกสำหรับใส่ในอาคาร 8 ตัวรอรับอีกสองวันได้ และไม่ได้ระบุวิธีเคลือบ เลือกส่งแบบใดจึงจะจ่ายไม่เกิน 1,900 เยน",
+              "choices": [
+                "ส่งชุดกันฝนแบบ A และเสื้อตัวนอกแบบ C",
+                "ส่งชุดกันฝนแบบ A และเสื้อตัวนอกแบบ D",
+                "ส่งชุดกันฝนแบบ B และเสื้อตัวนอกแบบ D",
+                "ส่งชุดกันฝนแบบ B และเสื้อตัวนอกแบบ C"
+              ]
+            },
+            "my": {
+              "q": "စက်ဘီးစီးရာတွင် သုံးသည့် မိုးကာအထည် 4 ထည်ကို နောက်နေ့နံနက် နောက်ဆုံးထား လိုသည်။ အိမ်ထဲတွင် ဝတ်သည့် အပေါ်ထပ်အင်္ကျီ 8 ထည်ကို နှစ်ရက်အကြာမှ ရလည်းရပြီး အလွှာတင်ရန် သတ်မှတ်ချက် မရှိပါ။ စုစုပေါင်း 1,900 ယန်းအတွင်း မည်သို့ အပ်နိုင်သနည်း။",
+              "choices": [
+                "မိုးကာအထည်ကို A၊ အပေါ်ထပ်အင်္ကျီကို C ဖြင့် အပ်မည်။",
+                "မိုးကာအထည်ကို A၊ အပေါ်ထပ်အင်္ကျီကို D ဖြင့် အပ်မည်။",
+                "မိုးကာအထည်ကို B၊ အပေါ်ထပ်အင်္ကျီကို D ဖြင့် အပ်မည်။",
+                "မိုးကာအထည်ကို B၊ အပေါ်ထပ်အင်္ကျီကို C ဖြင့် အပ်မည်။"
+              ]
+            }
           }
         },
         {
@@ -5711,12 +6758,170 @@
               }
             ],
             "format": "手順"
+          },
+          "i18n": {
+            "en": {
+              "q": "On Monday you placed orders under options A and C. Around noon on Tuesday you realize you forgot to include one jacket and can go to the management office at 12:40. You want to pick up the jacket on the same day as the items you already ordered. What can you do?",
+              "choices": [
+                "Add the jacket to order C.",
+                "Add the jacket to order A.",
+                "Add the jacket to order C after 13:00 on Tuesday.",
+                "You can add the jacket only if you postpone pickup of order C by three days."
+              ]
+            },
+            "hi": {
+              "q": "सोमवार को आपने A और C के लिए आवेदन किया। मंगलवार को दोपहर में याद आया कि एक जैकेट देना भूल गए थे। आप 12:40 बजे प्रबंधन कार्यालय जा सकते हैं। उसे पहले दिए हुए कपड़ों के साथ उसी दिन लेना चाहते हैं। क्या कर सकते हैं?",
+              "choices": [
+                "जैकेट को विकल्प C में जोड़ सकते हैं।",
+                "जैकेट को विकल्प A में जोड़ सकते हैं।",
+                "मंगलवार 13 बजे के बाद विकल्प C में जैकेट जोड़ें।",
+                "विकल्प C में जैकेट तभी जोड़ सकते हैं जब कपड़े लेने की तारीख तीन दिन आगे बढ़ाएँ।"
+              ]
+            },
+            "bn": {
+              "q": "সোমবার A ও C-এর জন্য আবেদন করেছি। মঙ্গলবার দুপুরে খেয়াল হলো একটি জ্যাকেট জমা দিতে ভুলেছি। 12:40-এ ব্যবস্থাপনা কক্ষে যেতে পারি। আগে জমা দেওয়া পোশাকের সঙ্গে একই দিনে জ্যাকেটটি ফেরত পেতে চাই। কী করা যাবে?",
+              "choices": [
+                "C-তে যোগ করা যাবে।",
+                "A-তে যোগ করা যাবে।",
+                "C-তে যোগ করতে মঙ্গলবার 13:00 বা তার পরে আবেদন করতে হবে।",
+                "C-এর পোশাক ফেরত নেওয়ার দিন 3 দিন না পেছালে যোগ করা যাবে না।"
+              ]
+            },
+            "zh": {
+              "q": "你星期一办理了A和C。星期二中午才发现漏送了一件外套，12:40可以到管理室。想和已经送洗的那几件同一天领取，可以怎么办？",
+              "choices": [
+                "可以追加到C。",
+                "可以追加到A。",
+                "须在星期二13:00以后办理C的追加手续。",
+                "只有把C的领取日期延后三天，才能追加。"
+              ]
+            },
+            "zh2": {
+              "q": "你週一申請了A和C。週二中午才發現漏送一件外套，12:40可以到管理室。若想與已送洗的衣物同一天領取，可以怎麼做？",
+              "choices": [
+                "可以追加到C。",
+                "可以追加到A。",
+                "須於週二13:00以後辦理C的追加手續。",
+                "必須把C的領取日延後三天，才能追加。"
+              ]
+            },
+            "ne": {
+              "q": "सोमबार A र C दुवैमा अनुरोध गरेको थियो। मङ्गलबार दिउँसो एउटा ज्याकेट बुझाउन बिर्सेको थाहा भयो। १२:४० मा व्यवस्थापन कार्यालय जान मिल्छ। पहिल्यै बुझाएका कपडासँगै उही दिन लिन चाहन्छ। कुन प्रक्रिया अपनाउन सकिन्छ?",
+              "choices": [
+                "C मा थप्न सकिन्छ।",
+                "A मा थप्न सकिन्छ।",
+                "C मा थप्न मङ्गलबार १३ बजे वा त्यसपछि जानुपर्छ।",
+                "C का कपडा लिने मिति तीन दिन नसारेसम्म थप्न सकिँदैन।"
+              ]
+            },
+            "vi": {
+              "q": "Tôi đã đăng ký A và C vào thứ Hai. Trưa thứ Ba, tôi phát hiện mình quên gửi một chiếc áo khoác. Tôi có thể đến phòng quản lý lúc 12:40 và muốn nhận chiếc áo cùng ngày với số đồ đã gửi. Tôi có thể làm thủ tục nào?",
+              "choices": [
+                "Có thể gửi thêm theo C.",
+                "Có thể gửi thêm theo A.",
+                "Phải đợi đến 13:00 thứ Ba trở đi mới gửi thêm theo C.",
+                "Chỉ được gửi thêm nếu lùi ngày nhận đồ của C thêm ba ngày."
+              ]
+            },
+            "ko": {
+              "q": "월요일에 A와 C를 신청했습니다. 화요일 점심때 겉옷 한 벌을 빠뜨렸다는 사실을 알았으며 12:40에 관리실에 갈 수 있습니다. 이미 맡긴 옷들과 같은 날 받고 싶습니다. 어떤 절차를 이용할 수 있습니까?",
+              "choices": [
+                "C에 추가할 수 있다.",
+                "A에 추가할 수 있다.",
+                "C에 추가하려면 화요일 13:00 이후에 신청한다.",
+                "C의 수령일을 3일 미루어야만 추가할 수 있다."
+              ]
+            },
+            "id": {
+              "q": "Saya mendaftar pilihan A dan C pada Senin. Selasa tengah hari saya sadar ada satu jaket yang lupa diserahkan. Saya bisa ke kantor pengelola pukul 12.40 dan ingin mengambil jaket pada hari yang sama dengan pakaian yang sudah didaftarkan. Prosedur mana yang dapat dilakukan?",
+              "choices": [
+                "Jaket dapat ditambahkan ke pilihan C.",
+                "Jaket dapat ditambahkan ke pilihan A.",
+                "Jaket baru dapat ditambahkan ke pilihan C mulai pukul 13.00 hari Selasa.",
+                "Jaket hanya dapat ditambahkan jika pengambilan pilihan C ditunda tiga hari."
+              ]
+            },
+            "th": {
+              "q": "วันจันทร์คุณยื่นแบบ A และ C ไว้ ตอนกลางวันวันอังคารนึกได้ว่าลืมส่งเสื้อตัวนอกไปหนึ่งตัว และไปที่สำนักงานผู้ดูแลอาคารได้เวลา 12:40 หากต้องการรับพร้อมเสื้อผ้าที่ส่งไว้แล้ว ทำอย่างไรได้บ้าง",
+              "choices": [
+                "เพิ่มเข้าในแบบ C ได้",
+                "เพิ่มเข้าในแบบ A ได้",
+                "ยื่นขอเพิ่มในแบบ C ตั้งแต่ 13:00 วันอังคารเป็นต้นไป",
+                "ต้องเลื่อนวันรับแบบ C ออกไปสามวันจึงจะเพิ่มได้"
+              ]
+            },
+            "my": {
+              "q": "တနင်္လာနေ့တွင် A နှင့် C ဖြင့် အပ်ခဲ့သည်။ အင်္ဂါနေ့ မွန်းတည့်ချိန်တွင် အပေါ်ထပ်အင်္ကျီတစ်ထည် အပ်ရန် မေ့ခဲ့ကြောင်း သတိထားမိပြီး 12:40 တွင် စီမံခန့်ခွဲရေးရုံးသို့ သွားနိုင်သည်။ အပ်ပြီးသား အထည်များနှင့် တစ်နေ့တည်း ပြန်ယူလိုလျှင် မည်သည့်လုပ်ထုံးလုပ်နည်းကို ဆောင်ရွက်နိုင်သနည်း။",
+              "choices": [
+                "C တွင် ထပ်ထည့်နိုင်သည်။",
+                "A တွင် ထပ်ထည့်နိုင်သည်။",
+                "C တွင် ထပ်ထည့်ရန် အင်္ဂါနေ့ 13:00 နာရီမှစ၍ ဆောင်ရွက်ရမည်။",
+                "C ၏ ပြန်ယူမည့်ရက်ကို သုံးရက် နောက်မဆုတ်လျှင် ထပ်ထည့်၍ မရပါ။"
+              ]
+            }
           }
         }
       ],
       "searchDesign": {
         "layout": "料金表・追加条件",
         "topic": "交通・生活"
+      },
+      "i18n": {
+        "en": {
+          "body": [
+            "Read the following instructions and choose the answer to each question.\nWinter Clothing Cleaning for Apartment Residents\nWe accept winter clothing at the building entrance. You can place separate orders for clothes you need soon and clothes you will wear after storing them.\n\n【Items We Accept】\nThis service is for building residents. We are not accepting futons or blankets this time. Put urgent and standard items in separate bags, with your apartment number written on each bag.\nThe price list shows which options include a water-repellent finish. Select that finish for rain gear worn while cycling.\nCheck for anything left in the pockets before closing the bag. Give your apartment number at pickup, whichever service you chose.\n\n【Prices and Pickup Times】\n| Option | Unit price | Pickup Time | Water-Repellent Finish |\n| A | 170 yen | The next morning | None |\n| B | 200 yen | The next morning | Yes |\n| C | 120 yen | Two days later | None |\n| D | 155 yen | Two days later | Yes |\nPrices are per item. If you choose two options, place separate orders and add the two costs. See the last section for how to add an item to an existing order under the same option.\n\n【Pickup and Extensions】\nPick up urgent items the next morning and standard items two days later. Verify the number of garments you dropped off at the counter. You may postpone pickup within three days of the date you are notified. Request an extension by phone.\n\n【Adding Garments】\nIf you want to add garments after dropping off your bag, you can submit an add-on form at the building management office by 13:00 on the day before pickup. However, bags for urgent orders are sent out that evening, so you cannot add anything to an order due the next morning. If you miss the add-on deadline, bring the garments to the next collection."
+          ]
+        },
+        "hi": {
+          "body": [
+            "नीचे दी गई सूचना पढ़ें और हर सवाल का जवाब चुनें।\nआवासीय इमारत में सर्दियों के कपड़ों की सफाई सेवा\nआवासीय इमारत के प्रवेश द्वार पर सर्दियों के कपड़े सफाई के लिए लिए जाएँगे। जो कपड़े जल्दी पहनने हैं और जो कुछ समय रखकर पहनने हैं, उनके लिए अलग-अलग आवेदन कर सकते हैं।\n\n【कौन-सा सामान लिया जाएगा】\nयह सेवा इमारत के निवासियों के लिए है। इस बार फ़ुतोन बिस्तर और कंबल नहीं लिए जाएँगे। जल्दी लौटाने वाले और सामान्य समय वाले कपड़े अलग थैलों में रखें और हर थैले पर अपना फ़्लैट नंबर लिखें।\nशुल्क तालिका में पानी न सोखने वाली परत का निशान बताता है कि वह परत लगाई जा सकती है या नहीं। साइकिल चलाते वक्त पहने जाने वाले बारिश के कपड़े इस परत के साथ ही सफाई के लिए दें।\nथैला बंद करने से पहले देख लें कि जेबों में कुछ रखा तो नहीं है। कपड़े लेने के वक्त, चाहे जो भी सेवा चुनी हो, अपना फ़्लैट नंबर बताएँ।\n\n【शुल्क और कपड़े मिलने का समय】\n| विकल्प | प्रति कपड़ा शुल्क | कपड़े कब मिलेंगे | पानी न सोखने वाली परत |\n| A | 170 येन | अगली सुबह | नहीं |\n| B | 200 येन | अगली सुबह | हाँ |\n| C | 120 येन | दो दिन बाद | नहीं |\n| D | 155 येन | दो दिन बाद | हाँ |\nशुल्क हर कपड़े के लिए अलग गिना जाएगा। दो विकल्प लेने पर उनके लिए अलग आवेदन करें और खर्च जोड़ें। बाद में उसी विकल्प में कपड़े बढ़ाने का तरीका इस सूचना के आखिरी हिस्से में देखें।\n\n【कपड़े लेना और तारीख आगे बढ़ाना】\nजल्दी वाले कपड़े अगली सुबह मिलेंगे और सामान्य वाले दो दिन बाद। दिए हुए कपड़ों की संख्या काउंटर पर जाँचें। सूचना मिलने की तारीख से तीन दिनों के भीतर कपड़े लेने की तारीख आगे बढ़ा सकते हैं। ऐसा करने के लिए फोन करें।\n\n【और कपड़े देना】\nथैला देने के बाद कोई कपड़ा जोड़ना हो, तो कपड़े लेने की तारीख से एक दिन पहले 13 बजे तक प्रबंधन कार्यालय में अतिरिक्त कपड़े का फॉर्म दें। जल्दी वाले थैले उसी शाम भेज दिए जाते हैं, इसलिए अगली सुबह मिलने वाले ऑर्डर में बाद में कुछ नहीं जोड़ सकते। फॉर्म समय पर न दे पाएँ, तो कपड़े अगली बार जमा करें।"
+          ]
+        },
+        "bn": {
+          "body": [
+            "নিচের বিজ্ঞপ্তি পড়ে প্রতিটি প্রশ্নের উত্তর বেছে নিন।\nআবাসিক ভবনে শীতের পোশাক পরিষ্কারের জন্য জমা দেওয়ার বিজ্ঞপ্তি\nআবাসিক ভবনের প্রবেশপথে শীতের পোশাক পরিষ্কারের জন্য নেওয়া হবে। যে পোশাক তাড়াতাড়ি পরতে হবে আর যে পোশাক তুলে রেখে পরে পরবেন, সেগুলো আলাদা করে জমা দিতে পারবেন।\n\n【যেসব জিনিস নেওয়া হবে】\nএই সেবা শুধু আবাসিক ভবনটির বাসিন্দাদের জন্য। এবার বিছানার ফুতন বা কম্বল নেওয়া হবে না। জরুরি ও সাধারণ পোশাক আলাদা ব্যাগে ভরে ব্যাগে ফ্ল্যাট নম্বর লিখুন।\nদামের তালিকায় ‘জলরোধী প্রক্রিয়া’ বলতে পোশাকের গায়ে যাতে পানি না জমে, সেই ব্যবস্থা করা যাবে কি না বোঝানো হয়েছে। সাইকেল চালানোর সময় পরার বৃষ্টির পোশাক জমা দিলে এই প্রক্রিয়াটি বেছে নিন।\nব্যাগ বন্ধ করার আগে পকেটে কিছু আছে কি না দেখুন। যেকোনো ধরনের পোশাক নিতে আসার সময় ফ্ল্যাট নম্বর জানান।\n\n【দাম ও ফেরত পাওয়ার সময়】\n| বিকল্প | প্রতি পোশাকের দাম | ফেরত পাওয়ার দিন | জলরোধী প্রক্রিয়া |\n| A | 170 ইয়েন | পরদিন সকালে | নেই |\n| B | 200 ইয়েন | পরদিন সকালে | আছে |\n| C | 120 ইয়েন | দুই দিন পরে | নেই |\n| D | 155 ইয়েন | দুই দিন পরে | আছে |\nপ্রতিটি পোশাক হিসেবে দাম ধরা হয়। দুটি বিকল্প বেছে নিলে কোন পোশাক কোথায় যাবে তা আলাদা করে জানিয়ে আবেদন করুন, তারপর খরচ যোগ করুন। পরে একই বিকল্পে আরও পোশাক যোগ করতে চাইলে পদ্ধতি বিজ্ঞপ্তির শেষে দেখুন।\n\n【পোশাক ফেরত নেওয়া ও তারিখ পেছানো】\nজরুরি পোশাক পরদিন সকালে, আর সাধারণ পোশাক দুই দিন পরে ফেরত পাওয়া যাবে। কতটি পোশাক জমা দিয়েছেন তা কাউন্টারে মিলিয়ে নিন। খবর পাওয়ার দিন থেকে তিন দিনের মধ্যে ফেরত নেওয়ার তারিখ পিছিয়ে নিতে পারেন। তারিখ বদলাতে ফোন করুন।\n\n【পোশাক যোগ করতে চাইলে】\nব্যাগ জমা দেওয়ার পরে আরও পোশাক যোগ করতে চাইলে ফেরত পাওয়ার দিনের আগের দিন 13:00-এর মধ্যে ব্যবস্থাপনা কক্ষে যোগ করার ফরম জমা দিন। তবে জরুরি ব্যাগ সেদিনই সন্ধ্যায় পাঠিয়ে দেওয়া হয়, তাই পরদিন সকালে ফেরত পাওয়ার জন্য জমা দেওয়া ব্যাগে পরে কিছু যোগ করা যায় না। সময়মতো ফরম দিতে না পারলে পোশাক পরেরবারের কাউন্টারে জমা দিন।"
+          ]
+        },
+        "zh": {
+          "body": [
+            "请阅读以下说明，并选择各题的正确答案。\n公寓冬装送洗服务\n公寓入口处收取送洗的冬季衣物。急着穿的衣物和准备存放一段时间再穿的衣物，可以分开办理。\n\n【收取范围】\n本次服务仅供公寓住户使用，不收棉被和毛毯。请把加急件和普通件分别装袋，并在袋上写明房号。\n价目表里的“防泼水处理”一栏表示能否对衣物做拒水处理。送洗骑自行车时穿的雨具，请选这项处理。\n封袋之前请检查口袋里有没有东西。领取衣物时，无论是何种衣物，都请告知房号。\n\n【费用与领取时间】\n| 选项 | 单价 | 可领取日期 | 防泼水处理 |\n| A | 170日元 | 次日上午 | 无 |\n| B | 200日元 | 次日上午 | 有 |\n| C | 120日元 | 两天后 | 无 |\n| D | 155日元 | 两天后 | 有 |\n费用按件计算。如果选择两个选项，请分开办理，再将费用相加。之后若想在同一选项下增加衣物，请查看本须知最后一节。\n\n【领取与延期】\n加急件第二天早上可领，普通件两天后可领。所交衣物的件数请在接待处确认。可从接到通知之日起三天内把领取日期延后。请致电办理延期。\n\n【增加送洗衣物】\n交袋之后想再送一件衣物，最迟可在领取日前一天13:00到管理室提交追加单。但加急袋会在当天傍晚发出，因此无法事后追加到次日上午领取的那一批。若来不及交追加单，请等下一次收取时再送洗。"
+          ]
+        },
+        "zh2": {
+          "body": [
+            "請閱讀以下說明，並選擇各題的正確答案。\n集合住宅冬衣送洗服務\n在集合住宅入口收取送洗的冬季衣物。急著穿的衣物和打算收起來、過一段時間再穿的衣物，可分開申請。\n\n【收件範圍】\n本次服務僅供集合住宅住戶使用，恕不收被子和毛毯。請把急件和一般件分袋裝好，並於袋上註明房號。\n價目表中的「防潑水處理」一欄表示是否能替衣物做防潑水處理。送洗騎自行車時穿的雨具，請選擇加做此項處理。\n封袋前請確認口袋裡是否還有東西。領取時不論是哪種衣物，都請告知房號。\n\n【費用與預計領取時間】\n| 選項 | 單價 | 可領取日期 | 防潑水處理 |\n| A | 170日圓 | 隔天早上 | 無 |\n| B | 200日圓 | 隔天早上 | 有 |\n| C | 120日圓 | 兩天後 | 無 |\n| D | 155日圓 | 兩天後 | 有 |\n費用按件計算。若選兩個方案，請將兩個方案的衣物分開申請，再將費用相加。之後若想在同一方案追加衣物，請查看本須知最後一節。\n\n【領取與延期】\n急件可於隔天早上領取，一般件可於兩天後領取。所交衣物的件數請在服務櫃檯確認。接到通知後三天內可延後領取日。請打電話辦理延期。\n\n【追加送洗衣物】\n交袋後若要追加衣物，最遲可於領取日前一天13:00至管理室繳交追加單。急件袋會於當天傍晚送出，因此無法事後追加至隔天早上領取的那一批。若來不及繳交追加單，請於下次收件時再送洗。"
+          ]
+        },
+        "ne": {
+          "body": [
+            "तलको सूचना पढेर हरेक प्रश्नको उत्तर छान्नुहोस्।\nआवास परिसरमा जाडोका कपडा सफा गर्न बुझाउने सूचना\nआवास परिसरको प्रवेशद्वारमा जाडोका कपडा लिइन्छ। तुरुन्त लगाउन चाहिने र थन्क्याएर पछि लगाउने कपडाका लागि छुट्टाछुट्टै अनुरोध गर्न सकिन्छ।\n\n【लिइने सामान】\nआवास परिसरका बासिन्दाले मात्र यो सेवा प्रयोग गर्न पाउँछन्। यसपटक सिरक र कम्बल लिइँदैन। हतार भएका र सामान्य कपडा छुट्टाछुट्टै झोलामा राखेर हरेक झोलामा कोठा नम्बर लेख्नुहोस्।\nमूल्य तालिकाको पानी नछिर्ने भन्ने चिन्हले कपडामा पानी नअडिने तह लगाउन मिल्छ कि मिल्दैन भन्ने जनाउँछ। साइकल चढ्दा लगाउने वर्षादीमा यस्तो तह लगाउने अनुरोध गर्नुहोस्।\nझोला बन्द गर्नुअघि खल्तीमा केही छ कि छैन जाँच्नुहोस्। सामान लिन आउँदा कपडा जुनसुकै किसिमको भए पनि कोठा नम्बर बताउनुहोस्।\n\n【मूल्य र सामान लिन मिल्ने दिन】\n| विकल्प | प्रतिवस्तु मूल्य | लिन मिल्ने दिन | पानी नअडिने तह |\n| A | १७० येन | भोलिपल्ट बिहान | छैन |\n| B | २०० येन | भोलिपल्ट बिहान | छ |\n| C | १२० येन | दुई दिनपछि | छैन |\n| D | १५५ येन | दुई दिनपछि | छ |\nहरेक कपडा छुट्टाछुट्टै गनेर शुल्क निकालिन्छ। दुई विकल्प छान्दा कपडा छुट्याएर अनुरोध गर्नुहोस् र दुवैको खर्च जोड्नुहोस्। पछि उही विकल्पमा कपडा थप्ने प्रक्रियाका लागि सूचनाको अन्तिम भाग हेर्नुहोस्।\n\n【सामान लिने र मिति सार्ने】\nहतार भएका कपडा भोलिपल्ट बिहान र सामान्य कपडा दुई दिनपछि लिन मिल्छ। बुझाएका कपडाको सङ्ख्या काउन्टरमा जाँच्नुहोस्। खबर पाएको दिनदेखि तीन दिनभित्र सामान लिने मिति पछि सार्न सकिन्छ। मिति सार्न फोन गर्नुहोस्।\n\n【थप कपडा बुझाउनुपरेमा】\nझोला बुझाइसकेपछि कपडा थप्नुपरे, सामान लिने दिनको अघिल्लो दिन १३ बजेसम्म व्यवस्थापन कार्यालयमा थप फाराम बुझाउन सकिन्छ। तर हतारका झोला त्यही दिन साँझ पठाइने भएकाले भोलिपल्ट बिहान लिनुपर्ने कपडामा पछि थप्न सकिँदैन। थप फाराम बुझाउने म्याद नाघेमा अर्को पटक कपडा सङ्कलन हुँदा बुझाउनुहोस्।"
+          ]
+        },
+        "vi": {
+          "body": [
+            "Đọc thông báo sau và chọn câu trả lời cho từng câu hỏi.\nNhận giặt quần áo mùa đông tại khu chung cư\nQuần áo mùa đông được nhận tại lối vào chung cư. Bạn có thể đăng ký riêng đồ cần mặc gấp và đồ sẽ cất đi rồi dùng sau.\n\n【Đồ được nhận】\nChỉ nhận đồ của cư dân chung cư. Đợt này không nhận đệm futon hay chăn. Cho đồ cần gấp và đồ thường vào hai túi riêng rồi ghi số căn hộ lên túi.\nMục chống thấm trong bảng giá cho biết có thể xử lý để nước không thấm vào quần áo hay không. Khi gửi áo quần đi mưa dùng lúc đi xe đạp, hãy chọn xử lý chống thấm.\nTrước khi đóng túi, hãy kiểm tra xem trong túi áo quần còn đồ không. Khi đến lấy đồ, hãy báo số căn hộ dù nhận loại đồ nào.\n\n【Giá và lịch nhận đồ】\n| Phương án | Đơn giá | Ngày nhận lại | Xử lý chống thấm |\n| A | 170 yên | Sáng hôm sau | Không |\n| B | 200 yên | Sáng hôm sau | Có |\n| C | 120 yên | Sau hai ngày | Không |\n| D | 155 yên | Sau hai ngày | Có |\nGiá được tính theo từng món đồ. Khi chọn hai phương án, hãy đăng ký riêng từng nhóm đồ rồi cộng chi phí. Nếu muốn bổ sung đồ theo cùng phương án sau khi gửi, hãy xem thủ tục ở cuối thông báo.\n\n【Nhận và lùi ngày nhận đồ】\nĐồ cần gấp có thể nhận vào sáng hôm sau, đồ thường có thể nhận sau hai ngày. Hãy kiểm tra số món đã gửi tại quầy. Có thể lùi ngày nhận trong vòng ba ngày kể từ ngày nhận thông báo. Hãy gọi điện để xin gia hạn.\n\n【Cách gửi thêm quần áo】\nNếu muốn gửi thêm sau khi giao túi, bạn có thể nộp phiếu bổ sung tại phòng quản lý chậm nhất lúc 13:00 của ngày trước ngày nhận. Tuy nhiên, túi đồ gấp được chuyển đi vào chiều tối ngày nhận đồ giặt, nên không thể bổ sung vào túi sẽ nhận lại sáng hôm sau. Nếu không kịp nộp phiếu, hãy gửi vào đợt nhận đồ tiếp theo."
+          ]
+        },
+        "ko": {
+          "body": [
+            "다음 안내문을 읽고 각 질문에 알맞은 답을 고르십시오.\n공동주택 겨울옷 세탁 접수\n공동주택 입구에서 겨울옷 세탁을 접수합니다. 빨리 입어야 할 옷과 보관했다가 입을 옷을 나누어 신청할 수 있습니다.\n\n【접수 품목】\n이 서비스는 공동주택 입주민을 대상으로 합니다. 이번에는 이불과 담요를 받지 않습니다. 급한 옷과 일반 세탁물은 각각 다른 봉투에 담고, 봉투에 호수를 적으십시오.\n요금표의 발수 마감 표시는 물이 스며들지 않고 흘러내리도록 마감할 수 있는지를 나타냅니다. 자전거를 탈 때 입는 우의는 이 마감을 추가해 맡기십시오.\n봉투를 닫기 전에 주머니에 물건이 들어 있지 않은지 확인하십시오. 세탁물을 받을 때는 종류에 관계없이 호수를 알려 주십시오.\n\n【요금과 수령 예정일】\n| 선택지 | 개당 요금 | 수령 가능일 | 발수 마감 |\n| A | 170엔 | 다음 날 아침 | 없음 |\n| B | 200엔 | 다음 날 아침 | 있음 |\n| C | 120엔 | 이틀 후 | 없음 |\n| D | 155엔 | 이틀 후 | 있음 |\n요금은 한 벌씩 세어 계산합니다. 두 가지를 선택할 경우 각각 나누어 신청하고 요금을 합산합니다. 같은 선택지로 나중에 세탁물을 추가하려면 안내문 끝부분의 절차를 확인하십시오.\n\n【수령과 연기】\n급한 세탁물은 다음 날 아침, 일반 세탁물은 이틀 후에 받을 수 있습니다. 맡긴 옷의 수는 접수처에서 확인하십시오. 연락을 받은 날부터 3일 이내라면 수령일을 미룰 수 있습니다. 연기하려면 전화하십시오.\n\n【세탁물을 추가하는 경우】\n봉투를 맡긴 뒤 세탁물을 더 맡기려면 수령일 전날 13:00까지 관리실에서 추가 신청서를 낼 수 있습니다. 단, 급한 세탁물 봉투는 접수 당일 저녁에 보내므로 다음 날 아침에 받을 세탁물에는 나중에 추가할 수 없습니다. 신청서를 기한 안에 내지 못하면 다음 접수 때 맡기십시오."
+          ]
+        },
+        "id": {
+          "body": [
+            "Bacalah pengumuman berikut, lalu pilih jawaban untuk setiap pertanyaan.\nPenerimaan cucian pakaian musim dingin di kompleks hunian\nPakaian musim dingin diterima di pintu masuk kompleks hunian. Anda dapat mendaftarkan secara terpisah pakaian yang perlu segera dipakai dan pakaian yang akan disimpan dahulu sebelum dipakai.\n\n【Barang yang diterima】\nLayanan ini hanya untuk penghuni kompleks. Kali ini futon dan selimut tidak diterima. Pisahkan barang yang dibutuhkan segera dan barang biasa ke dalam kantong terpisah, lalu tuliskan nomor unit pada kantong.\nKeterangan antiair pada daftar harga menunjukkan apakah bahan pakaian dapat diberi perlakuan agar air tidak meresap. Saat menyerahkan pakaian hujan untuk bersepeda, pilih perlakuan antiair ini.\nSebelum menutup kantong, pastikan tidak ada barang yang tertinggal dalam saku. Sebutkan nomor unit saat mengambil pakaian, apa pun jenisnya.\n\n【Harga dan jadwal pengambilan】\n| Pilihan | Harga per potong | Hari pengambilan | Perlakuan antiair |\n| A | 170 yen | Keesokan pagi | Tidak ada |\n| B | 200 yen | Keesokan pagi | Ada |\n| C | 120 yen | Dua hari kemudian | Tidak ada |\n| D | 155 yen | Dua hari kemudian | Ada |\nHarga dihitung per potong. Jika memilih dua pilihan, daftarkan masing-masing kelompok barang secara terpisah lalu jumlahkan biayanya. Untuk menambahkan pakaian ke pilihan yang sama setelah penyerahan, lihat prosedur di bagian akhir pengumuman.\n\n【Pengambilan dan penundaan】\nBarang yang dibutuhkan segera dapat diambil keesokan pagi, sedangkan barang biasa dapat diambil dua hari kemudian. Cocokkan jumlah pakaian yang diserahkan di loket. Tanggal pengambilan dapat ditunda dalam waktu tiga hari sejak pemberitahuan diterima. Untuk meminta penundaan, hubungi petugas melalui telepon.\n\n【Jika ingin menambah pakaian】\nUntuk menambahkan pakaian setelah menyerahkan kantong, serahkan formulir penambahan di kantor pengelola paling lambat pukul 13.00 sehari sebelum pengambilan. Namun, kantong untuk layanan cepat dikirim pada petang hari saat diserahkan sehingga pakaian tidak dapat ditambahkan ke kantong yang akan diambil keesokan pagi. Jika tidak sempat menyerahkan formulir, bawa pakaian ke penerimaan cucian berikutnya."
+          ]
+        },
+        "th": {
+          "body": [
+            "อ่านประกาศต่อไปนี้แล้วเลือกคำตอบสำหรับแต่ละข้อ\nจุดรับเสื้อผ้าฤดูหนาวส่งซักสำหรับอาคารพักอาศัยรวม\nรับเสื้อผ้าฤดูหนาวส่งซักที่ทางเข้าอาคารพักอาศัยรวม สามารถแยกส่งเสื้อผ้าที่ต้องรีบใส่ออกจากเสื้อผ้าที่จะเก็บไว้ใส่ภายหลังได้\n\n【รายการที่รับ】\nบริการนี้สำหรับผู้อยู่อาศัยในอาคารเท่านั้น ครั้งนี้ไม่รับฟูกนอนและผ้าห่ม ให้นำผ้าแบบด่วนกับแบบปกติใส่คนละถุง และเขียนหมายเลขห้องที่ถุง\nช่อง “เคลือบกันละอองน้ำ” ในตารางราคาแสดงว่าสามารถเคลือบผิวผ้าให้น้ำไหลออกโดยไม่ซึมได้หรือไม่ เมื่อนำชุดกันฝนที่ใช้ขี่จักรยานมาส่งซัก ให้เลือกแบบที่มีการเคลือบนี้\nก่อนปิดถุงให้ตรวจว่าไม่มีสิ่งของอยู่ในกระเป๋าเสื้อผ้า เมื่อมารับให้แจ้งหมายเลขห้อง ไม่ว่าจะเป็นเสื้อผ้าประเภทใด\n\n【ราคาและวันรับของ】\n| ตัวเลือก | ราคาต่อชิ้น | วันที่รับได้ | เคลือบกันละอองน้ำ |\n| A | 170 เยน | เช้าวันถัดไป | ไม่มี |\n| B | 200 เยน | เช้าวันถัดไป | มี |\n| C | 120 เยน | อีกสองวัน | ไม่มี |\n| D | 155 เยน | อีกสองวัน | มี |\nคิดราคาตามจำนวนชิ้น หากเลือกสองตัวเลือก ให้แยกแจ้งรายการแล้วรวมค่าใช้จ่าย หากต้องการเพิ่มเสื้อผ้าในตัวเลือกเดิมภายหลัง ให้ดูขั้นตอนในส่วนท้ายประกาศ\n\n【การรับของและการเลื่อนวันรับ】\nแบบด่วนรับได้เช้าวันถัดไป แบบปกติรับได้ในอีกสองวัน ตรวจจำนวนเสื้อผ้าที่ส่งไว้ที่จุดรับผ้า สามารถเลื่อนวันรับได้หากแจ้งภายในสามวันนับจากวันที่ได้รับการติดต่อ การแจ้งขอเลื่อนให้โทรมา\n\n【เมื่อต้องการส่งเสื้อผ้าเพิ่ม】\nหากส่งถุงไปแล้วแต่ต้องการเพิ่มเสื้อผ้า สามารถยื่นใบขอเพิ่มที่สำนักงานผู้ดูแลอาคารได้ภายใน 13:00 ของวันก่อนวันรับ แต่ถุงแบบด่วนจะส่งออกไปตั้งแต่เย็นวันนั้น จึงเพิ่มเข้าไปในชุดที่จะรับเช้าวันถัดไปไม่ได้ หากยื่นใบขอเพิ่มไม่ทัน ให้รอส่งเมื่อเปิดรับครั้งถัดไป"
+          ]
+        },
+        "my": {
+          "body": [
+            "အောက်ပါ လမ်းညွှန်ချက်ကို ဖတ်ပြီး မေးခွန်းတစ်ခုစီအတွက် အဖြေကို ရွေးပါ။\nတိုက်ခန်းစုတွင် ဆောင်းဝတ်အထည် သန့်စင်ရန် လက်ခံခြင်း\nတိုက်ခန်းစု အဝင်ပေါက်တွင် ဆောင်းဝတ်အထည်များကို လက်ခံမည်။ အမြန်ဝတ်ရန် လိုသည့်အထည်များနှင့် သိမ်းထားပြီးမှ ဝတ်မည့်အထည်များကို သီးခြားစီ အပ်နှံနိုင်သည်။\n\n【လက်ခံသည့် ပစ္စည်းများ】\nတိုက်ခန်းစုတွင် နေထိုင်သူများအတွက်သာ ဝန်ဆောင်မှု ပေးပါသည်။ ယခုတစ်ကြိမ်တွင် ဖူတွန်အိပ်ရာနှင့် စောင်များ မလက်ခံပါ။ အမြန်လိုသည့် အထည်များနှင့် ပုံမှန်အထည်များကို သီးခြားအိတ်ထဲထည့်ပြီး အိတ်ပေါ်တွင် အခန်းနံပါတ် ရေးပါ။\nစျေးနှုန်းဇယားရှိ ရေမစွဲအောင် အလွှာတင်နိုင်ကြောင်း ဖော်ပြသည့် အမှတ်အသားက အထည်ပေါ်တွင် ရေမစွဲအောင် အလွှာတင်ပေးနိုင်ခြင်း ရှိမရှိ ဖော်ပြသည်။ စက်ဘီးစီးရာတွင် သုံးသည့် မိုးကာအထည်ကို အပ်သည့်အခါ ဤဝန်ဆောင်မှု ထည့်တောင်းပါ။\nအိတ်မပိတ်မီ အိတ်ကပ်ထဲ ပစ္စည်းကျန်မကျန် စစ်ဆေးပါ။ အထည်ပြန်ယူချိန်တွင် အမျိုးအစားမရွေး အခန်းနံပါတ်ကို ပြောပါ။\n\n【စျေးနှုန်းနှင့် ပြန်ယူနိုင်မည့်နေ့】\n| ရွေးချယ်စရာ | တစ်ထည်လျှင် စျေးနှုန်း | ပြန်ယူနိုင်မည့်နေ့ | ရေမစွဲအောင် အလွှာတင်ခြင်း |\n| A | 170 ယန်း | နောက်နေ့နံနက် | မရှိ |\n| B | 200 ယန်း | နောက်နေ့နံနက် | ရှိ |\n| C | 120 ယန်း | နှစ်ရက်အကြာ | မရှိ |\n| D | 155 ယန်း | နှစ်ရက်အကြာ | ရှိ |\nအထည်တစ်ထည်ချင်း ရေတွက်ပြီး စျေးနှုန်း တွက်ပါ။ ရွေးချယ်စရာ နှစ်မျိုးကို ရွေးလျှင် အထည်များကို ခွဲ၍ အပ်ပြီး ကျသင့်ငွေများ ပေါင်းပါ။ နောက်မှ မူလရွေးချယ်ထားသည့် အမျိုးအစားထဲ ထပ်ထည့်ရန် လုပ်ထုံးလုပ်နည်းကို ဤလမ်းညွှန်၏ အဆုံးတွင် ကြည့်ပါ။\n\n【ပြန်ယူခြင်းနှင့် ရက်ရွှေ့ခြင်း】\nအမြန်လိုသည့် အထည်ကို နောက်နေ့နံနက်၊ ပုံမှန်အထည်ကို နှစ်ရက်အကြာတွင် ပြန်ယူနိုင်သည်။ အပ်သည့် အထည်အရေအတွက်ကို ကောင်တာတွင် စစ်ဆေးပါ။ အကြောင်းကြားခံရသည့်နေ့မှ သုံးရက်အတွင်း ပြန်ယူမည့်ရက်ကို နောက်ဆုတ်နိုင်သည်။ ရက်ရွှေ့ရန် ဖုန်းဖြင့် အကြောင်းကြားပါ။\n\n【အထည် ထပ်အပ်လိုသည့်အခါ】\nအိတ်အပ်ပြီးမှ အထည်ထပ်ထည့်လိုလျှင် ပြန်ယူမည့်နေ့မတိုင်မီ တစ်ရက်အလို 13:00 နာရီမကျော်မီ စီမံခန့်ခွဲရေးရုံးတွင် ထပ်ထည့်ရန်ဖောင် တင်နိုင်သည်။ အမြန်လိုသည့် အထည်အိတ်ကိုမူ အပ်သည့်နေ့ ညနေပိုင်းတွင် ပို့လိုက်သောကြောင့် နောက်နေ့နံနက် ပြန်ယူမည့် အထည်များထဲ နောက်မှ ထပ်ထည့်၍ မရပါ။ ဖောင်အချိန်မီ မတင်နိုင်လျှင် နောက်တစ်ကြိမ် လက်ခံချိန်တွင် အပ်ပါ။"
+          ]
+        }
       }
     },
     {
@@ -5866,6 +7071,26 @@
                 }
               }
             ]
+          },
+          "i18n": {
+            "en": {
+              "q": "You need three readings for a rehearsal the following morning and seven recordings, including readings and choral singing, for a performance two days later. The urgent readings do not need any additional processing. Which arrangement gets everything for 1,400 yen or less?",
+              "choices": [
+                "Order one urgent reading under A and two under B. Order the later recordings under D.",
+                "Combine the recordings needed the next morning with those needed two days later and order all of them under D.",
+                "Place the three urgent orders under A and the seven later orders together under C.",
+                "Order the three readings under A and the seven recordings needed two days later under D."
+              ]
+            },
+            "hi": {
+              "q": "अगली सुबह अभ्यास के लिए 3 सस्वर पाठों की रिकॉर्डिंग चाहिए। दो दिन बाद के कार्यक्रम के लिए पाठ और सामूहिक गायन वाली 7 रिकॉर्डिंग चाहिए। जल्दी वाले पाठों के लिए कोई अतिरिक्त संपादन नहीं चाहिए। किस इंतज़ाम में सभी रिकॉर्डिंग 1,400 येन के भीतर मिलेंगी?",
+              "choices": [
+                "जल्दी वाली एक रिकॉर्डिंग A से और दो B से तैयार करवाएँ। बाद वाली रिकॉर्डिंग D से तैयार करवाएँ।",
+                "अगली सुबह और दो दिन बाद वाली सारी रिकॉर्डिंग एक साथ D से तैयार करवाएँ।",
+                "जल्दी वाली तीनों रिकॉर्डिंग A से और बाद वाली सातों C से एक साथ तैयार करवाएँ।",
+                "सस्वर पाठ की तीन रिकॉर्डिंग A से और दो दिन बाद की सात रिकॉर्डिंग D से तैयार करवाएँ।"
+              ]
+            }
           }
         },
         {
@@ -5912,12 +7137,44 @@
                 ]
               }
             ]
+          },
+          "i18n": {
+            "en": {
+              "q": "You ordered Wednesday’s reading under option D. No one will be at the delivery address on Friday afternoon, so you want to cancel delivery and collect it at the desk. By when should you contact staff, and which receipt should you refer to?",
+              "choices": [
+                "Contact staff by noon on Thursday and refer to the receipt from the recording day.",
+                "Give the application number by phone by noon on Thursday.",
+                "Give the number on the recording-day receipt by noon on Friday.",
+                "Change the delivery address using the application number by noon on Friday."
+              ]
+            },
+            "hi": {
+              "q": "बुधवार को आपने सस्वर पाठ की रिकॉर्डिंग विकल्प D से तैयार करवाने के लिए दी थी। शुक्रवार दोपहर भेजने के पते पर कोई नहीं होगा, इसलिए उसे भिजवाने के बजाय काउंटर पर लेना चाहते हैं। कब तक संपर्क करें और अपने पास की कौन-सी पर्ची देखें?",
+              "choices": [
+                "गुरुवार दोपहर तक रिकॉर्डिंग की तारीख वाली पर्ची देखकर संपर्क करें।",
+                "गुरुवार दोपहर तक फोन करके आवेदन का नंबर बताएँ।",
+                "शुक्रवार दोपहर तक रिकॉर्डिंग की तारीख वाली पर्ची का नंबर बताएँ।",
+                "शुक्रवार दोपहर तक आवेदन के नंबर से भेजने का पता बदलें।"
+              ]
+            }
           }
         }
       ],
       "searchDesign": {
         "layout": "料金表・追加条件",
         "topic": "文化・制作"
+      },
+      "i18n": {
+        "en": {
+          "body": [
+            "Read the following instructions and choose the answer to each question.\nPreparing audio files for a public reading\nWe prepare audio files of the short readings to be played at the venue. You can place a rush order just for the recordings whose volume you need to check first and collect the rest at the standard time.\n\n【Items accepted】\nWe prepare the audio recordings for the town’s public reading event. Each reading counts as one item, regardless of how many people read it. If you need a piece for rehearsal the next morning, collect the finished audio that morning.\nIf a recording stopped partway through, the new take has a different recording number even if the title is unchanged. If you only want to use the new take, use its recording number when placing the order. We check recordings in order of application.\n\n【Fees and collection dates】\n| Option | Unit price | Available for collection | Noise removal |\n| A | 155 yen | The next morning | Not available |\n| B | 185 yen | The next morning | Available |\n| C | 110 yen | two days later | Not available |\n| D | 145 yen | two days later | Available |\nReadings with the same collection date and processing requirements can go on one order slip. If you order three or more items under option A on one slip for collection the following morning, the first item under A is free.\n\n【Recordings that include choral singing】\nFor audio collected two days later, choose an option with noise removal if the piece includes choral singing. There is no additional charge. Even if the title changes later, keep your receipt showing the recording date and recording number.\n\n【Changing how you receive your order】\nTo change how you receive your files, contact the desk by noon on the day after recording. Tell staff the recording number on your recording-day receipt and how you now want to receive the files. If you switch to collection at the desk, give the title of the piece when you collect the finished files."
+          ]
+        },
+        "hi": {
+          "body": [
+            "नीचे दी गई सूचना पढ़ें और हर सवाल का जवाब चुनें।\nसस्वर पाठ कार्यक्रम की ऑडियो फ़ाइलें तैयार करवाना\nकार्यक्रम स्थल पर चलाने के लिए छोटे सस्वर पाठों की फ़ाइलें तैयार की जाएँगी। जिनकी आवाज़ का स्तर पहले जाँचना है, सिर्फ उन्हीं को जल्दी तैयार करने को कह सकते हैं। बाकी फ़ाइलें सामान्य समय पर एक साथ ले सकते हैं।\n\n【कौन-सा सामान लिया जाएगा】\nहम नगर के सस्वर पाठ कार्यक्रम के लिए रिकॉर्डिंग तैयार करने का काम लेते हैं। एक पाठ को एक रिकॉर्डिंग माना जाएगा। कितने भी लोग मिलकर पढ़ें, शुल्क एक रिकॉर्डिंग का होगा। जिस रचना का अभ्यास अगली सुबह है, उसकी तैयार ऑडियो फ़ाइल सुबह ही ले लें।\nबीच में रुक गई रिकॉर्डिंग की जगह फिर से रिकॉर्ड किया गया हो, तो शीर्षक वही होने पर भी रिकॉर्डिंग नंबर अलग होगा। सिर्फ नई रिकॉर्डिंग इस्तेमाल करनी हो, तो नए नंबर से आवेदन करें। रिकॉर्डिंग की जाँच आवेदन के क्रम में होगी।\n\n【शुल्क और मिलने का समय】\n| विकल्प | इकाई का शुल्क | कब मिल सकता है | अनचाही आवाज़ हटाना |\n| A | 155 येन | अगली सुबह | नहीं |\n| B | 185 येन | अगली सुबह | संभव है |\n| C | 110 येन | दो दिन बाद | नहीं |\n| D | 145 येन | दो दिन बाद | संभव है |\nजिन पाठों के लिए एक ही मिलने की तारीख और एक ही तरह का संपादन चुना गया है, उन्हें एक पर्ची पर लिख सकते हैं। अगली सुबह मिलने वाले विकल्प A में एक ही पर्ची पर तीन या उससे अधिक पाठ लिखें, तो A का पहला पाठ मुफ़्त होगा।\n\n【सामूहिक गायन वाली रिकॉर्डिंग】\nदो दिन बाद मिलने वाली रिकॉर्डिंग में सामूहिक गायन है, तो ऐसा विकल्प चुनें जिसमें अनचाही आवाज़ हटाने की सुविधा हो। उसके लिए अलग से शुल्क नहीं लगेगा। बाद में रचना का शीर्षक बदल जाए, तब भी रिकॉर्डिंग की तारीख और नंबर वाली पर्ची सँभालकर रखें।\n\n【रिकॉर्डिंग लेने का तरीका बदलना】\nफ़ाइल भेजने का तरीका बदलना हो, तो रिकॉर्डिंग के अगले दिन दोपहर तक काउंटर पर संपर्क करें। रिकॉर्डिंग की तारीख वाली पर्ची पर दिया गया रिकॉर्डिंग नंबर और नया प्राप्ति तरीका बताएँ। काउंटर से लेने का विकल्प चुनने पर, फ़ाइल तैयार होने के बाद काउंटर पर रचना का शीर्षक बताकर उसे लें।"
+          ]
+        }
       }
     },
     {
@@ -6077,6 +7334,17 @@
                 }
               }
             ]
+          },
+          "i18n": {
+            "en": {
+              "q": "You need eight cards for an outdoor event the next morning, where you will use them even if it rains. For an indoor event two days later, you need ten cards whose reverse-side designs show through. Which option gets both sets by their deadlines for 3,300 yen or less?",
+              "choices": [
+                "Order the eight outdoor cards under B and the ten indoor cards under D.",
+                "Order the outdoor cards under C and the indoor cards under D.",
+                "Choose B for the outdoor cards and the thick coating under C for the indoor cards.",
+                "Order both the outdoor and indoor cards under A."
+              ]
+            }
           }
         },
         {
@@ -6124,12 +7392,30 @@
               }
             ],
             "format": "組合せ"
+          },
+          "i18n": {
+            "en": {
+              "q": "The person who ordered under B lost the receipt. Someone from their team will collect the cards instead and has a photo of the receipt on a smartphone, with the order number clearly visible. What is the earliest they can collect the cards, and what should they do?",
+              "choices": [
+                "The next morning; ask for a replacement receipt.",
+                "Two days later; show the photo of the receipt.",
+                "The next morning; show the photo of the receipt.",
+                "Two days later; ask for a replacement receipt."
+              ]
+            }
           }
         }
       ],
       "searchDesign": {
         "layout": "料金表・追加条件",
         "topic": "文化・制作"
+      },
+      "i18n": {
+        "en": {
+          "body": [
+            "Read the following instructions and choose the answer to each question.\nProtective coating for picture-story cards\nWe apply protective coatings to cards used in small picture-story performances. We can finish only the cards you need by a set time first, and you can pick up the rest later.\n\n【Items accepted】\nThis service protects cards used in storytelling. If the front and back illustrations are separate, let staff know before they mount them on one board. Your order number is printed on the receipt. Use it when you collect the cards.\nBefore handing the cards in at the workbench, mark any cards you will turn over to show the other side. A set can include cards of different sizes. If a card is bent or creased, staff will tell you what condition it is in before treating it.\n\n【Fees and collection dates】\n| Option | Unit price | Available for collection | Protective material |\n| A | 190 yen | The next morning | Thin |\n| B | 215 yen | The next morning | Thick |\n| C | 130 yen | two days later | Thick |\n| D | 152 yen | two days later | Thin |\nChoose A or B for cards you need the following morning. Choose C or D for collection two days later. If you submit cards for both collection dates, put them in separate bags and record both types of treatment on one order slip.\n\n【Choosing a coating】\nCards used outdoors in the rain need a thick protective coating. A thin coating lets the reverse side show through, so it is suitable for showing both sides of the pictures indoors. The materials are included in each option’s unit price.\n\n【If you lose the receipt】\nIf you lose the receipt, you normally need to ask for a replacement. However, if someone is collecting on your behalf and has a photo of your receipt, a replacement is not needed as long as the order number is legible. If the receipt got wet and the number rubbed off, get a replacement if the number cannot be read even in the photo."
+          ]
+        }
       }
     },
     {
@@ -6268,6 +7554,17 @@
             ],
             "format": "組合せ",
             "decisionPattern": "続き番号の加算"
+          },
+          "i18n": {
+            "en": {
+              "q": "The ten labels you need by the next morning are for samples that you wipe with a damp cloth, and they should start a new number sequence. The twenty labels you need two days later should continue the previous sequence. Which combination costs 7,100 yen or less, including extra charges?",
+              "choices": [
+                "Choose A for the next morning and B for the continuation of the sequence.",
+                "Choose C for the next morning and D for the continuation of the sequence.",
+                "Choose A for the next morning and D for the continuation of the sequence.",
+                "Choose C for the next morning and B for the continuation of the sequence."
+              ]
+            }
           }
         },
         {
@@ -6314,12 +7611,30 @@
               }
             ],
             "format": "手順"
+          },
+          "i18n": {
+            "en": {
+              "q": "You ordered labels under D to continue the previous sequence. The receipt number is 38 and the last label you attached is 74. Before returning the samples, you want to check what to tell staff and what to do with the unused labels. What should you do?",
+              "choices": [
+                "Report the last label number, 74, and dispose of the unused labels at the workplace.",
+                "Report both the receipt number and the last label number, and return the unused labels to staff.",
+                "Report the receipt number, 38, and return the unused labels to staff.",
+                "Report 38 and 74, and dispose of the unused labels at the workplace."
+              ]
+            }
           }
         }
       ],
       "searchDesign": {
         "layout": "料金表・追加条件",
         "topic": "仕事"
+      },
+      "i18n": {
+        "en": {
+          "body": [
+            "Read the following instructions and choose the answer to each question.\nNumbered labels for workplace samples\nWe number sample items so they can be found quickly on the shelf. Numbers can also be grouped by colour. You can collect a small batch first to try out the shelf labels.\n\n【Items accepted】\nWe take orders for numbered labels to attach to workplace samples. Choose water-resistant paper if the samples will be wiped with a damp cloth. We hand the items over after attaching the labels, so check the collection date for anything you need urgently.\nEven if you order the same numbers again, your receipt lets you check the paper used on the samples. If you want to change the paper, fill in the field for a new order.\n\n【Fees and collection dates】\n| Option | Unit price | Available for collection | Paper and number sequences |\n| A | 235 yen | The next morning | Standard paper, no mark |\n| B | 210 yen | two days later | Standard paper, no mark |\n| C | 255 yen | The next morning | Water-resistant paper, red circle |\n| D | 225 yen | two days later | Standard paper, red circle |\nThe table gives the price per label. Use different fields on the order form for a new sequence and for numbers that continue an existing sequence. Enter items for different uses in separate fields, even if you need the same number of labels.\n\n【Fee for continuing a sequence】\nOptions marked with a red circle let you continue from the last numbers you ordered at no extra charge. Adding numbers to an existing sequence under an unmarked option costs 400 yen per order. If the type of sample has changed, you can distinguish the items by colour even if you continue the previous sequence.\n\n【Reporting after applying the labels】\nWhen the work is finished, tell staff the reference number on the receipt and the last number you applied. If you find a numbering error, have the receipt ready and contact staff before returning the items. You do not need to return unused labels, but record how many you dispose of at the workplace."
+          ]
+        }
       }
     }
   ]

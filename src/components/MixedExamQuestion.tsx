@@ -7,9 +7,9 @@ import StudyChoiceList from './StudyChoiceList';
 import { useStudyColors } from './StudyPresentation';
 import StudyPrompt, { StudyInstruction } from './StudyPrompt';
 
-export default function MixedExamQuestion({ problem, level, selected, onSelect }: {
+export default function MixedExamQuestion({ problem, level, selected, onSelect, showExplanation }: {
   problem: ExamProblem; level: Level;
-  selected: number | null; onSelect: (index: number) => void;
+  selected: number | null; onSelect: (index: number) => void; showExplanation: boolean;
 }) {
   const c = useStudyColors();
   const { question: q } = problem;
@@ -34,7 +34,7 @@ export default function MixedExamQuestion({ problem, level, selected, onSelect }
     <StudyChoiceList choices={q.choices} selectedIndex={selected} answerIndex={q.answerIndex}
       revealed={revealed} onSelect={onSelect}
       renderChoice={(choice, _index, textStyle) => <RubyText text={choice} style={textStyle} rubyGate={rubyGate} />} />
-    {revealed && (q.orderSentence || q.explain) ? (
+    {revealed && showExplanation && (q.orderSentence || q.explain) ? (
       <StudyPrompt><RubyText text={q.orderSentence ?? q.explain!} style={sentence} rubyGate={rubyGate} /></StudyPrompt>
     ) : null}
   </>;
