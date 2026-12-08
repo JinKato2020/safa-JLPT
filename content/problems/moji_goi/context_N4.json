@@ -20654,7 +20654,7 @@
     {
       "id": "N4-V-B-0423",
       "vocabId": "n4-v-432",
-      "prompt": "この町は、車を作る〔　〕がさかんだ。",
+      "prompt": "この島では、観光〔　〕で働く人が多い。",
       "question": "〔　〕に入る言葉は？",
       "answer": "産業",
       "choices": [
@@ -20667,37 +20667,37 @@
       "verified": true,
       "i18n": {
         "en": {
-          "prompt": "The car manufacturing industry is thriving in this town."
+          "prompt": "Many people on this island work in the tourism industry."
         },
         "ne": {
-          "prompt": "यो सहरमा गाडी बनाउने उद्योग फस्टाएको छ।"
+          "prompt": "यो टापुमा धेरै मानिस पर्यटन उद्योगमा काम गर्छन्।"
         },
         "id": {
-          "prompt": "Kota ini maju dalam industri pembuatan mobil."
+          "prompt": "Di pulau ini, banyak orang bekerja di industri pariwisata."
         },
         "th": {
-          "prompt": "เมืองนี้อุตสาหกรรมการผลิตรถยนต์รุ่งเรืองมาก"
+          "prompt": "บนเกาะนี้มีคนทำงานในอุตสาหกรรมการท่องเที่ยวจำนวนมาก"
         },
         "zh": {
-          "prompt": "这个城镇，制造汽车的产业很兴盛。"
+          "prompt": "这座岛上有很多人在旅游业工作。"
         },
         "zh2": {
-          "prompt": "這個城鎮，製造汽車的產業很興盛。"
+          "prompt": "這座島上有很多人在觀光產業工作。"
         },
         "bn": {
-          "prompt": "এই শহরে গাড়ি তৈরির শিল্প খুব উন্নত।"
+          "prompt": "এই দ্বীপে অনেক মানুষ পর্যটন শিল্পে কাজ করেন।"
         },
         "ko": {
-          "prompt": "이 마을은 자동차를 만드는 산업이 활발하다."
+          "prompt": "이 섬에서는 많은 사람이 관광 산업에서 일합니다."
         },
         "vi": {
-          "prompt": "Thành phố này phát triển mạnh ngành công nghiệp sản xuất ô tô."
+          "prompt": "Trên hòn đảo này, nhiều người làm việc trong ngành du lịch."
         },
         "my": {
-          "prompt": "ဒီမြို့မှာ ကားထုတ်လုပ်တဲ့လုပ်ငန်းက တိုးတက်နေတယ်။"
+          "prompt": "ဒီကျွန်းမှာ ခရီးသွားလုပ်ငန်းမှာ အလုပ်လုပ်တဲ့သူ အများကြီးရှိပါတယ်။"
         },
         "hi": {
-          "prompt": "इस शहर में कार बनाने का उद्योग फला-फूला है।"
+          "prompt": "इस द्वीप पर बहुत से लोग पर्यटन उद्योग में काम करते हैं।"
         }
       }
     },

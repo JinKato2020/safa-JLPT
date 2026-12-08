@@ -3,7 +3,18 @@
   "level": "N1",
   "daimon": "tougou_dokkai",
   "languages": [
-    "ja"
+    "bn",
+    "en",
+    "hi",
+    "id",
+    "ja",
+    "ko",
+    "my",
+    "ne",
+    "th",
+    "vi",
+    "zh",
+    "zh2"
   ],
   "items": [
     {
@@ -449,7 +460,108 @@
           "evidence": [
             "最初の一枚には、後の絵では脇に退いた車輪が大写しになっている。",
             "窓から実際の道に出会うようにする。"
-          ]
+          ],
+          "i18n": {
+            "en": {
+              "q": "How do the methods A and B use to draw visitors into their questions differ?",
+              "choices": [
+                "A explains the sequence of landscapes in detail; B gives as many answers to the question at the exhibition as possible.",
+                "A introduces the wheel late in the exhibition; B shows visitors the road picture before they enter.",
+                "A asks what vehicles visitors remember; B hangs the paintings in the order in which they were made.",
+                "A clearly shows the starting point of the idea; B leaves room for a connection with the actual street."
+              ]
+            },
+            "ne": {
+              "q": "दर्शकलाई आफ्ना प्रश्नतिर तान्न A र B ले अपनाएका उपाय कसरी फरक छन्?",
+              "choices": [
+                "A ले दृश्यहरूको क्रम विस्तारमा बताउँछन् र B ले प्रश्नका सकेसम्म धेरै उत्तर प्रदर्शनीस्थलमा देखाउँछन्।",
+                "A ले प्रदर्शनीको अन्त्यतिर पाङ्ग्राको परिचय दिन्छन् र B ले दर्शक पस्नुअघि नै सडकको चित्र देखाउँछन्।",
+                "A ले दर्शकको सम्झनामा रहेका सवारीका बारेमा सोध्छन् र B ले चित्र बनाएकै क्रममा राख्छन्।",
+                "A ले विचार कहाँबाट सुरु भयो भनेर प्रस्ट देखाउँछन् र B ले चित्रलाई वास्तविक सडकसँग जोड्ने ठाउँ छाड्छन्।"
+              ]
+            },
+            "vi": {
+              "q": "A và B khác nhau thế nào trong cách mời khách bước vào câu hỏi của mình?",
+              "choices": [
+                "A giải thích tỉ mỉ chuỗi tranh phong cảnh, còn B tìm cách trưng bày nhiều lời giải nhất tại triển lãm.",
+                "A giới thiệu bánh xe vào cuối buổi xem, còn B cho khách xem bức con đường trước khi vào.",
+                "A hỏi về phương tiện còn trong ký ức của khách, còn B treo tranh theo thứ tự sáng tác.",
+                "A cho thấy rõ điểm khởi đầu của ý tưởng, còn B để khoảng trống để khách liên hệ tranh với con đường thật."
+              ]
+            },
+            "ko": {
+              "q": "관람객을 자신의 질문으로 이끄는 방법은 A와 B가 어떻게 다른가?",
+              "choices": [
+                "A는 일련의 풍경을 자세히 설명하고, B는 질문의 답을 전시장에서 되도록 많이 보여 준다.",
+                "A는 전시 후반에 바퀴를 소개하고, B는 입장 전 관람객에게 도로 그림을 먼저 보여 준다.",
+                "A는 관람객의 기억에 있는 탈것을 묻고, B는 작가가 그림을 그린 순서대로 작품을 건다.",
+                "A는 발상의 출발점을 뚜렷하게 보여 주고, B는 실제 거리와 연결해 볼 여지를 만든다."
+              ]
+            },
+            "id": {
+              "q": "Apa perbedaan cara A dan B dalam mengajak pengunjung memikirkan pertanyaan mereka?",
+              "choices": [
+                "A menjelaskan rangkaian pemandangan secara terperinci, sedangkan B menampilkan sebanyak mungkin jawaban di ruang pamer.",
+                "A memperkenalkan roda menjelang akhir pameran, sedangkan B memperlihatkan lukisan jalan sebelum pengunjung masuk.",
+                "A bertanya tentang kendaraan dalam ingatan pengunjung, sedangkan B menyusun karya menurut urutan pembuatannya.",
+                "A menunjukkan secara jelas asal gagasannya, sedangkan B memberi ruang untuk menghubungkan lukisan dengan jalan yang sebenarnya."
+              ]
+            },
+            "th": {
+              "q": "A และ B ใช้วิธีต่างกันอย่างไรในการชวนผู้ชมมาคิดถึงคำถามของตน",
+              "choices": [
+                "A อธิบายภาพทิวทัศน์ทั้งชุดโดยละเอียด ส่วน B พยายามแสดงคำตอบให้มากที่สุดในสถานที่จัดงาน",
+                "A แนะนำวงล้อช่วงท้ายของนิทรรศการ ส่วน B ให้ผู้ชมเห็นภาพถนนก่อนเข้าชม",
+                "A ถามผู้ชมถึงยานพาหนะที่อยู่ในความทรงจำ ส่วน B เรียงผลงานตามลำดับที่วาด",
+                "A แสดงจุดเริ่มต้นของความคิดให้ชัด ส่วน B เปิดพื้นที่ให้เชื่อมโยงภาพกับถนนจริง"
+              ]
+            },
+            "hi": {
+              "q": "दर्शकों को अपने प्रश्न की ओर खींचने के A और B के तरीकों में क्या अंतर है?",
+              "choices": [
+                "A दृश्यों की शृंखला को विस्तार से समझाता है, जबकि B प्रदर्शनी में यथासंभव अधिक उत्तर दिखाता है।",
+                "A प्रदर्शनी के अंत में पहिए से परिचय करवाता है, जबकि B लोगों को प्रवेश से पहले सड़क का चित्र दिखाता है।",
+                "A दर्शकों से उनकी याद में बसे वाहनों के बारे में पूछता है, जबकि B चित्रों को बनाने के क्रम में सजाता है।",
+                "A अपने विचार का आरंभ स्पष्ट दिखाता है, जबकि B चित्र को वास्तविक सड़क से जोड़ने की गुंजाइश रखता है।"
+              ]
+            },
+            "bn": {
+              "q": "নিজের প্রশ্নে দর্শককে টানার পদ্ধতিতে A আর B-র তফাত কী?",
+              "choices": [
+                "A একসারি নিসর্গচিত্রের বিস্তারিত ব্যাখ্যা করেন, আর B প্রদর্শনীতে যতটা সম্ভব প্রশ্নের উত্তর দেখান।",
+                "A প্রদর্শনীর শেষ দিকে চাকার পরিচয় দেন, আর B ঢোকার আগে দর্শকদের রাস্তার ছবি দেখিয়ে রাখেন।",
+                "A দর্শকের মনে থাকা যানবাহনের কথা জানতে চান, আর B শিল্পীর আঁকার ক্রমে ছবিগুলো সাজান।",
+                "A ভাবনার গোড়াটা স্পষ্ট দেখান, আর B বাস্তব রাস্তার সঙ্গে মিলিয়ে দেখার অবকাশ রাখেন।"
+              ]
+            },
+            "my": {
+              "q": "လာကြည့်သူများကို ကိုယ်စိတ်ဝင်စားနေသော မေးခွန်းဆီ ဖိတ်ခေါ်ရန် A နှင့် B တို့၏ နည်းလမ်း ဘာကွာသနည်း။",
+              "choices": [
+                "A က ရှုခင်းပုံ အစဉ်လိုက်ကို အသေးစိတ်ရှင်းပြီး B က မေးခွန်း၏အဖြေများကို ပြပွဲတွင် အတတ်နိုင်ဆုံး များများပြသည်။",
+                "A က ပြပွဲအဆုံးပိုင်းတွင် ဘီးကို မိတ်ဆက်ပြီး B က ဝင်မလာမီ လာကြည့်သူများကို လမ်းပုံ ကြိုပြသည်။",
+                "A က လာကြည့်သူ မှတ်မိနေသော ယာဉ်အကြောင်း မေးပြီး B က ပန်းချီဆရာ ရေးဆွဲခဲ့သည့် အစဉ်အတိုင်း လက်ရာများ ချိတ်ဆွဲသည်။",
+                "A က စိတ်ကူး၏ အစကို ရှင်းရှင်းလင်းလင်းပြပြီး B က လမ်းအစစ်နှင့် ဆက်စပ်စဉ်းစားနိုင်မည့် နေရာချန်ထားသည်။"
+              ]
+            },
+            "zh": {
+              "q": "为了引导观众思考自己的问题，A和B采用的方式有什么不同？",
+              "choices": [
+                "A详细讲解一系列风景，B尽量在展厅里给出更多答案。",
+                "A在展览末尾介绍车轮，B让观众入场前先看道路那幅画。",
+                "A询问观众记忆中的交通工具，B按作画顺序陈列作品。",
+                "A明确展示构思的起点，B给观众留下联系真实街道的余地。"
+              ]
+            },
+            "zh2": {
+              "q": "為了引導觀眾思考自己的問題，A和B採用的方式有什麼不同？",
+              "choices": [
+                "A詳細講解一系列風景，B儘量在展廳裡給出更多答案。",
+                "A在展覽末尾介紹車輪，B讓觀眾入場前先看道路那幅畫。",
+                "A詢問觀眾記憶中的交通工具，B按作畫順序陳列作品。",
+                "A明確展示構思的起點，B給觀眾留下聯絡真實街道的餘地。"
+              ]
+            }
+          }
         },
         {
           "id": "N1-D-T-0008-q2",
@@ -470,9 +582,167 @@
           "evidence": [
             "立ち止まるきっかけを、その場で作れればよい。",
             "絵を見た時間だけを一回の鑑賞と数えると、こんな出会いは最初から取りこぼしてしまう。"
+          ],
+          "i18n": {
+            "en": {
+              "q": "How do A and B differ in the time span they consider when thinking about the effect of viewing the art?",
+              "choices": [
+                "A measures the time the artist spends completing the work; B considers the time until a buyer hangs it at home.",
+                "A waits to see how people react until the next solo show; B considers only the reaction immediately on first seeing the painting.",
+                "A emphasizes when visitors stop in the gallery; B considers the point when a question arises after visitors have left as well.",
+                "A compares the years since painting began; B looks at the time visitors spend going from entrance to exit."
+              ]
+            },
+            "ne": {
+              "q": "चित्र हेर्नुको प्रभाव विचार गर्दा उनीहरू कुन समयसम्म हेर्छन्?",
+              "choices": [
+                "A ले चित्र सकिएसम्म कलाकारलाई लागेको समय नाप्छन् र B ले किन्नेले कोठामा चित्र सजाउँदासम्मको समय विचार गर्छन्।",
+                "A ले अर्को एकल प्रदर्शनीसम्म प्रतिक्रिया पर्खन्छन् र B ले पहिलो पटक चित्रअगाडि उभिनासाथको प्रतिक्रिया मात्र विचार गर्छन्।",
+                "A ले दर्शक प्रदर्शनीस्थलमै अडिने समयलाई महत्त्व दिन्छन् र B ले प्रदर्शनीबाट निस्केपछि प्रश्न उब्जने समय पनि समेट्छन्।",
+                "A ले चित्र बनाउन थालेदेखि बितेका वर्षहरू तुलना गर्छन् र B ले दर्शक प्रवेशद्वारबाट निकाससम्म पुग्ने समय हेर्छन्।"
+              ]
+            },
+            "vi": {
+              "q": "Hai người khác nhau thế nào về khoảng thời gian xét tác động của việc xem tranh?",
+              "choices": [
+                "A đo thời gian tác giả làm đến khi tranh hoàn thành, còn B xét đến lúc người mua treo tranh trong phòng.",
+                "A đợi phản ứng đến triển lãm cá nhân sau, còn B chỉ xét phản ứng ngay sau khi đứng trước tranh lần đầu.",
+                "A coi trọng lúc khách dừng chân trong phòng tranh, còn B tính tới cả lúc câu hỏi nảy ra sau khi khách đã rời đi.",
+                "A so số năm đã trôi qua từ khi bắt đầu vẽ, còn B xét thời gian khách đi từ cửa vào đến cửa ra."
+              ]
+            },
+            "ko": {
+              "q": "감상의 효과를 생각할 때, 두 사람이 고려하는 시간 범위는 어떻게 다른가?",
+              "choices": [
+                "A는 그림을 완성하기까지 걸린 작가의 시간을 재고, B는 구매자가 그림을 방에 걸기까지를 생각한다.",
+                "A는 다음 개인전까지 반응을 기다리고, B는 관람객이 처음 그림 앞에 선 직후의 반응만 생각한다.",
+                "A는 전시장에서 발걸음을 멈추는 순간을 중요하게 보고, B는 전시장을 떠난 뒤 질문이 생기는 때까지 포함한다.",
+                "A는 그림을 그리기 시작한 뒤 흐른 세월을 비교하고, B는 관람객이 입구에서 출구에 이르는 때까지를 대상으로 한다."
+              ]
+            },
+            "id": {
+              "q": "Apa perbedaan rentang waktu yang dipertimbangkan keduanya ketika menilai dampak pameran?",
+              "choices": [
+                "A mengukur waktu kerja pelukis sampai karya selesai, sedangkan B mempertimbangkan waktu sampai pembeli memajang lukisan di rumah.",
+                "A menunggu tanggapan hingga pameran tunggal berikutnya, sedangkan B hanya mempertimbangkan reaksi ketika pengunjung pertama kali berdiri di depan lukisan.",
+                "A mengutamakan saat pengunjung berhenti di ruang pamer, sedangkan B juga mempertimbangkan saat sebuah pertanyaan muncul setelah pengunjung meninggalkan pameran.",
+                "A membandingkan tahun-tahun yang berlalu sejak mulai melukis, sedangkan B hanya mempertimbangkan waktu dari pintu masuk sampai pintu keluar."
+              ]
+            },
+            "th": {
+              "q": "ทั้งสองคนมองช่วงเวลาที่ผลงานส่งผลต่อผู้ชมต่างกันอย่างไร",
+              "choices": [
+                "A วัดเวลาที่ศิลปินใช้จนวาดเสร็จ ส่วน B มองไปจนผู้ซื้อนำภาพไปแขวนในห้อง",
+                "A รอปฏิกิริยาจนถึงนิทรรศการเดี่ยวครั้งหน้า ส่วน B สนใจเพียงปฏิกิริยาทันทีที่ผู้ชมมายืนหน้าภาพครั้งแรก",
+                "A ให้ความสำคัญกับเวลาที่ผู้ชมหยุดมองในงาน ส่วน B นับไปจนถึงตอนที่ผู้ชมออกจากงานแล้วเกิดคำถาม",
+                "A เปรียบเทียบจำนวนปีนับจากเริ่มวาด ส่วน B พิจารณาเวลาที่ผู้ชมใช้จากทางเข้าถึงทางออก"
+              ]
+            },
+            "hi": {
+              "q": "चित्र देखने के प्रभाव को आँकने के लिए दोनों किस अलग-अलग समय-सीमा पर विचार करते हैं?",
+              "choices": [
+                "A कलाकार का चित्र पूरा करने तक का समय मापता है, जबकि B खरीदार के कमरे में चित्र टँगे जाने तक का समय देखता है।",
+                "A अगली एकल प्रदर्शनी तक प्रतिक्रिया का इंतज़ार करता है, जबकि B चित्र के सामने पहली बार खड़े होने पर हुई प्रतिक्रिया ही देखता है।",
+                "A प्रदर्शनी में दर्शक के रुकने के क्षण को महत्त्व देता है, जबकि B बाहर निकलने के बाद मन में प्रश्न उठने के समय को भी शामिल करता है।",
+                "A चित्र बनाना शुरू करने के बाद बीते वर्षों की तुलना करता है, जबकि B दर्शक के प्रवेश से निकास तक का समय देखता है।"
+              ]
+            },
+            "bn": {
+              "q": "ছবি দেখার প্রভাব বিবেচনার সময়সীমায় দুজনের তফাত কী?",
+              "choices": [
+                "A ছবি শেষ হওয়া পর্যন্ত শিল্পীর সময় মাপেন, আর B ক্রেতা ঘরে ছবিটি ঝোলানো পর্যন্ত ভাবেন।",
+                "A পরের একক প্রদর্শনী পর্যন্ত প্রতিক্রিয়ার অপেক্ষা করেন, আর B কেবল প্রথমবার ছবির সামনে দাঁড়ানোর পরের প্রতিক্রিয়া ভাবেন।",
+                "A প্রদর্শনীতে দর্শক যখন থামেন সেই মুহূর্তকে গুরুত্ব দেন, আর B বেরিয়ে যাওয়ার পরে যখন প্রশ্ন জাগে সেই সময়টিও ধরেন।",
+                "A আঁকার শুরু থেকে কত বছর গেছে তা তুলনা করেন, আর B দর্শকের ঢোকা থেকে বেরোনো পর্যন্ত ধরেন।"
+              ]
+            },
+            "my": {
+              "q": "ပန်းချီကြည့်ရှုခြင်း၏ အကျိုးသက်ရောက်မှုကို အကဲဖြတ်သည့် အချိန်အပိုင်းအခြား မည်သို့ ကွာသနည်း။",
+              "choices": [
+                "A က ပန်းချီကား ပြီးစီးသည်အထိ ပန်းချီဆရာ၏ အချိန်ကို တိုင်းပြီး B က ဝယ်သူ အခန်းထဲ ချိတ်ဆွဲပြီးသည်အထိ ထည့်စဉ်းစားသည်။",
+                "A က နောက်တစ်ကြိမ် တစ်ကိုယ်တော်ပြပွဲအထိ တုံ့ပြန်မှုကို စောင့်ပြီး B က ပုံရှေ့တွင် ပထမဆုံး ရပ်လိုက်ချိန်၏ တုံ့ပြန်မှုကိုသာ စဉ်းစားသည်။",
+                "A က ပြပွဲနေရာတွင် ကြည့်ရှုသူ ရပ်လိုက်သည့်အချိန်ကို အလေးထားပြီး B က ပြပွဲမှ ထွက်သွားပြီးနောက် မေးခွန်း ပေါ်လာသည့်အချိန်အထိ ထည့်တွက်သည်။",
+                "A က ပန်းချီ စဆွဲကတည်းက နှစ်လများကို နှိုင်းယှဉ်ပြီး B က ကြည့်ရှုသူ အဝင်ပေါက်မှ အထွက်ပေါက်အထိ အချိန်ကိုသာ လေ့လာသည်။"
+              ]
+            },
+            "zh": {
+              "q": "两人考虑观赏效果时，所着眼的时间范围有何不同？",
+              "choices": [
+                "A计算画家完成作品所需的时间，B考虑到买家把画挂在房间里为止。",
+                "A等着看下一次个展前的反响，B只考虑观众第一次站在画前时的即时反应。",
+                "A重视观众在展厅驻足的那一刻，B把观众离开展厅后产生疑问的时刻也考虑在内。",
+                "A比较开始作画后经过的年月，B关注观众从入口走到出口的时间。"
+              ]
+            },
+            "zh2": {
+              "q": "兩人考慮觀賞效果時，所著眼的時間範圍有何不同？",
+              "choices": [
+                "A計算畫家完成作品所需的時間，B考慮到買家把畫掛在房間裡為止。",
+                "A等著看下一次個展前的反響，B只考慮觀眾第一次站在畫前時的即時反應。",
+                "A重視觀眾在展廳駐足的那一刻，B把觀眾離開展廳後產生疑問的時刻也考慮在內。",
+                "A比較開始作畫後經過的年月，B關注觀眾從入口走到出口的時間。"
+              ]
+            }
+          }
+        }
+      ],
+      "i18n": {
+        "en": {
+          "body": [
+            "A  If there is not enough wall space at my solo show, I will take out the painting I made last. It isn't because I value the older pictures more. What I want for this particular show is to let people encountering my work for the first time see at once what caught my attention and made me start painting. The first picture shows a wheel in close-up that fades into the background in the later paintings. The final picture is a road with no wheel. I know the path the work took, so to me it is a conclusion, but a newcomer seeing it at the entrance would probably pass it by as a landscape. I don't intend to decide what stays in people's minds after they leave. It is enough to give them a reason to stop right there. There will be a day when I can hang the painting I took out on another wall and present it on its own.\nB  I also want to draw new visitors into the questions that keep me painting. But if one painting has to come off the wall, I would remove my first picture with the wheel. I would hang the road close to the exit so that the visitor meets the actual street as if looking out of a window. Perhaps the absence of a wheel in the painting would first strike someone on going outside and seeing a bicycle. I would like to leave room for something not understood at the exhibition to become a question later in daily life. If we count only the time spent in front of the paintings as the viewing experience, we miss such encounters from the start. I know I cannot decide what visitors will recall, but I prefer to give them something that may prompt that recollection after they leave."
+          ]
+        },
+        "ne": {
+          "body": [
+            "A. एकल प्रदर्शनीमा भित्तामा ठाउँ नपुगे सबैभन्दा पछि बनाएको चित्र पहिले हटाउँछु। पुराना चित्र धेरै प्रिय भएर त्यसो गरेको होइन। यसपालि मसँग पहिलो पटक भेट्ने दर्शकले कुन कुराले मेरो ध्यान तानेर चित्र बनाउन थालेँ भन्ने एकै नजरमा बुझून् भन्ने चाहन्छु। पहिलो चित्रमा ठूलो बनाएर देखाएको पाङ्ग्रा पछिका चित्रमा छेउमा पुगेको छ। अन्तिम चित्रमा पाङ्ग्रा नभएको सडक छ। काम कसरी अघि बढेको थियो भन्ने मलाई थाहा भएकाले मेरा लागि त्यो निष्कर्ष हो, तर नजान्नेले प्रवेशद्वारमा देख्दा दृश्यचित्र ठानेर अघि बढ्ला। बाहिर निस्केपछि उनीहरूको मनमा के बाँकी रहन्छ भनेर पनि म आफैँ तय गर्न चाहन्नँ। त्यहीँ एक छिन अडिन मन लाग्ने कारण बनाउन सके पुग्छ। हटाएको चित्रलाई कुनै दिन अर्को भित्तामा एउटा स्वतन्त्र चित्रका रूपमा देखाउन सकिएला।\nB. पहिलोपल्ट आएका दर्शकलाई मैले चित्र बनाइरहने प्रश्नतिर तान्न म पनि चाहन्छु। तर एउटा भित्ता कम भयो भने मैले सबैभन्दा पहिले बनाएको पाङ्ग्राको चित्र हटाउँछु। म सडकको चित्र निकासछेउमा झुन्ड्याउँछु, जसले गर्दा झ्यालबाट वास्तविक बाटो पनि देखियोस्। चित्रमा पाङ्ग्रा छैन भन्ने कुरा सडकमा निस्किएर साइकल देखेपछि पहिलोपटक खट्किन सक्छ। प्रदर्शनीमा नबुझेको कुरा केही बेरपछि दैनिकीमा एउटा प्रश्न बन्न सक्ने ठाउँ छाड्न चाहन्छु। चित्र हेरेको समयलाई मात्र एकपटकको अवलोकन ठाने यस्तो भेट सुरुमै छुट्छ। दर्शकले के सम्झन्छन् भन्ने मैले तोक्न सक्दिनँ भन्ने थाहा हुँदाहुँदै पनि म सम्झना जगाउने कारण निकासभन्दा पर राख्ने उपाय छान्छु।"
+          ]
+        },
+        "vi": {
+          "body": [
+            "A  Nếu buổi triển lãm cá nhân thiếu chỗ treo thì tôi sẽ bỏ bức vẽ sau cùng. Không phải vì tôi quý tranh cũ hơn. Lần này tôi muốn khách lần đầu gặp tác phẩm nhìn vào là thấy điều gì đã khiến tôi bận tâm và bắt đầu vẽ. Bức đầu tiên vẽ cận cảnh chiếc bánh xe, thứ lùi ra rìa trong các bức sau. Bức cuối là một con đường không có bánh xe. Đó là đoạn kết với tôi vì tôi biết mạch sáng tác, nhưng khách mới nhìn ở lối vào có lẽ chỉ đi qua, nghĩ là tranh phong cảnh. Tôi không định quyết định cả điều gì đọng lại trong đầu họ sau khi ra cửa. Tạo lý do để họ dừng chân ngay tại đó là đủ. Rồi sẽ có ngày tôi treo bức bỏ ra ở một bức tường khác và giới thiệu như một tác phẩm riêng.\nB  Tôi cũng muốn mời khách mới tìm hiểu câu hỏi đã khiến mình tiếp tục vẽ. Nhưng nếu phải bớt một bức, tôi sẽ bỏ bức bánh xe vẽ đầu tiên. Tôi sẽ treo bức con đường gần lối ra, để khách gặp con đường thật như khi nhìn qua cửa sổ. Có thể phải khi ra ngoài trông thấy xe đạp, họ mới bận tâm vì sao trong tranh không có bánh xe. Tôi muốn để lại khoảng trống để điều chưa hiểu ở nơi triển lãm trở thành câu hỏi sau đó trong đời thường. Nếu chỉ tính thời gian đứng trước tranh là một lần thưởng lãm thì từ đầu ta đã bỏ lỡ những cuộc gặp như thế. Tôi biết mình không quyết định được khách sẽ nhớ gì, nhưng tôi chọn đặt một gợi ý để nhớ lại ở phía bên kia lối ra."
+          ]
+        },
+        "ko": {
+          "body": [
+            "A　개인전에서 벽이 모자라면 가장 나중에 그린 그림부터 뺀다. 오래된 그림을 소중히 여겨서가 아니다. 이번에는 처음 만나는 관람객에게 내가 무엇에 마음이 걸려 그리기 시작했는지 한눈에 전하고 싶다. 첫 그림에는 나중 작품에서 뒤로 물러난 바퀴가 크게 그려져 있다. 마지막 작품은 바퀴 없는 도로다. 앞선 작업을 아는 내게는 결말이 되지만, 모르는 사람이 입구에서 보면 그저 풍경화로 보고 지나칠 것이다. 출구를 나간 뒤 머리에 무엇이 남을지까지 정해 주고 싶지는 않다. 전시장에서 발걸음을 멈출 계기만 줄 수 있으면 된다. 뺀 작품은 언젠가 다른 벽에서 한 점의 그림으로 관람객에게 건넬 날이 올 것이다.\nB　처음 온 관람객을 내가 계속 그리는 질문으로 이끌고 싶은 건 나도 마찬가지다. 다만 한 점을 뺀다면 처음 그린 바퀴 그림을 뺀다. 나라면 도로 그림을 출구 가까이에 걸고 창을 통해 실제 도로와 마주하게 하겠다. 그림에 바퀴가 없다는 점은 거리에 나가 자전거를 봤을 때 비로소 신경 쓰일지도 모른다. 전시장에서는 알 수 없었던 것이 조금 뒤 일상에서 질문으로 바뀔 여지를 남겨 두고 싶다. 그림을 바라보는 시간만 한 번의 감상으로 치면 이런 만남은 처음부터 놓치게 된다. 관람객이 무엇을 떠올릴지 정할 수 없다는 것을 알면서도, 나는 떠올릴 계기를 출구 너머에 두는 쪽을 고른다."
+          ]
+        },
+        "id": {
+          "body": [
+            "A. Jika ruang dinding untuk pameran tunggal saya tidak cukup, lukisan terakhir yang saya buatlah yang pertama saya keluarkan. Alasannya bukan karena saya lebih menghargai lukisan lama. Kali ini saya ingin pengunjung yang baru pertama berjumpa dengan saya dapat langsung memahami apa yang mengusik pikiran saya hingga mulai melukis. Lukisan pertama menampilkan dari dekat sebuah roda yang tersisih ke latar dalam lukisan-lukisan berikutnya. Lukisan terakhir menampilkan jalan tanpa roda. Bagi saya yang tahu kelanjutan proses pengerjaannya, lukisan itu menjadi penutup. Namun, orang yang tidak tahu mungkin hanya lewat setelah melihatnya di pintu masuk sebagai lukisan pemandangan. Saya tidak berniat menentukan apa yang masih akan diingat pengunjung setelah keluar. Cukuplah jika saya memberi mereka alasan untuk berhenti di tempat itu. Kelak lukisan yang dikeluarkan bisa saya tampilkan sebagai karya tersendiri di dinding lain.\nB. Saya juga ingin mengajak pengunjung yang baru datang untuk memikirkan pertanyaan yang membuat saya terus melukis. Namun, jika satu bidang dinding harus dikurangi, saya akan mengeluarkan lukisan roda yang pertama dibuat. Saya akan menggantung lukisan jalan di dekat pintu keluar agar pengunjung berjumpa dengan jalan yang sesungguhnya melalui jendela. Barangkali, ketiadaan roda dalam lukisan baru terasa mengusik saat mereka keluar ke jalan dan melihat sepeda. Saya ingin memberi ruang agar sesuatu yang belum dipahami di ruang pamer berubah menjadi pertanyaan dalam kehidupan sehari-hari, sesaat kemudian. Jika kita menganggap pengalaman menikmati karya hanya berlangsung selama melihat lukisan, perjumpaan semacam ini luput dari awal. Saya tahu kita tidak bisa menentukan apa yang akan diingat pengunjung, tetapi saya memilih memberi pemicu ingatan itu di luar pintu keluar."
+          ]
+        },
+        "th": {
+          "body": [
+            "A ถ้าผนังสำหรับนิทรรศการเดี่ยวมีไม่พอ ฉันจะเอาภาพที่วาดเป็นภาพสุดท้ายออกก่อน เหตุผลไม่ได้อยู่ที่ว่าฉันให้ความสำคัญกับภาพเก่ากว่า สิ่งที่ต้องการในครั้งนี้คือให้ผู้ชมที่เพิ่งพบกันเป็นครั้งแรกเห็นทันทีว่าอะไรสะกิดใจให้ฉันเริ่มวาดภาพชุดนี้ ในภาพแรกมีวงล้อขนาดใหญ่กินพื้นที่เด่นชัด ส่วนในภาพหลัง ๆ วงล้อถอยไปอยู่ริมภาพ ภาพสุดท้ายเป็นถนนที่ไม่มีวงล้อ สำหรับฉันที่รู้ว่าผลงานดำเนินมาอย่างไร ภาพนั้นคือบทจบ แต่คนที่ไม่รู้เรื่องนี้ หากเห็นตรงทางเข้า คงเดินผ่านไปเหมือนเห็นภาพทิวทัศน์ภาพหนึ่ง ฉันไม่คิดจะกำหนดแม้กระทั่งว่าสิ่งใดจะติดอยู่ในใจผู้ชมหลังออกจากงาน แค่สร้างเหตุให้เขาหยุดมอง ณ ตรงนั้นได้ก็พอ ส่วนภาพที่เอาออก วันหนึ่งจะมีโอกาสนำไปให้ผู้ชมพบในฐานะภาพเดี่ยวบนผนังอีกแห่งหนึ่ง\nB ฉันเองก็อยากชวนผู้ที่มาครั้งแรกให้เข้ามาสัมผัสคำถามที่ทำให้ฉันวาดภาพต่อไป แต่ถ้าต้องลดภาพลงหนึ่งภาพ ฉันจะเอาภาพวงล้อที่วาดเป็นภาพแรกออก ฉันจะนำภาพถนนไปแขวนใกล้ทางออก เพื่อให้ผู้ชมพบกับถนนจริงผ่านหน้าต่าง การไม่มีวงล้ออยู่ในภาพอาจเพิ่งสะกิดใจเมื่อผู้ชมออกไปบนถนนแล้วเห็นจักรยาน ฉันอยากเปิดโอกาสให้สิ่งที่ดูแล้วไม่เข้าใจในงานค่อยกลายเป็นคำถามในชีวิตประจำวันหลังจากนั้นไม่นาน หากนับช่วงที่ยืนดูภาพเท่านั้นว่าเป็นการชมงานหนึ่งครั้ง เราจะพลาดการพบเจอแบบนี้ตั้งแต่ต้น ฉันรู้ดีว่ากำหนดไม่ได้ว่าผู้ชมจะนึกถึงอะไร แต่ฉันเลือกวางสิ่งที่จะกระตุ้นให้เขานึกถึงไว้หลังทางออก"
+          ]
+        },
+        "hi": {
+          "body": [
+            "A. अपनी एकल प्रदर्शनी में दीवार की जगह कम पड़े तो सबसे पहले आख़िर में बनाई हुई तस्वीर हटाऊँगा। इसका कारण पुरानी तस्वीरों से लगाव नहीं है। इस बार मैं चाहता हूँ कि पहली बार आने वाले दर्शक एक नज़र में समझ सकें कि किस बात ने मेरा ध्यान खींचा और मुझे चित्र बनाना शुरू करने को प्रेरित किया। पहली तस्वीर में उस पहिए को बहुत पास से दिखाया गया है, जो बाद की तस्वीरों में किनारे चला गया। आख़िरी तस्वीर में बिना पहिए वाली सड़क है। काम का आगे का क्रम जानने वाले मेरे लिए वह अंत है, लेकिन अनजान दर्शक प्रवेश पर देखकर शायद उसे एक दृश्यचित्र समझकर आगे बढ़ जाएगा। बाहर निकलने के बाद दर्शक के मन में क्या बचेगा, यह भी मैं तय नहीं करना चाहता। वहीं उसके रुकने की कोई वजह बना सकूँ, तो काफ़ी है। हटाई हुई तस्वीर को कभी किसी दूसरी दीवार पर एक स्वतंत्र चित्र के रूप में दिखाने का दिन आएगा।\nB. मैं भी चाहता हूँ कि पहली बार आने वाला दर्शक उस प्रश्न की ओर आए, जिसकी वजह से मैं चित्र बनाता रहता हूँ। लेकिन एक दीवार कम हो जाए तो मैं पहले बनाए गए पहिए की तस्वीर हटाऊँगा। मैं सड़क का चित्र निकास के पास टाँगूँगा, ताकि खिड़की से वास्तविक सड़क भी दिखाई पड़े। शायद बाहर सड़क पर साइकिल देखते समय ही दर्शक का ध्यान इस ओर जाए कि चित्र में कोई पहिया नहीं था। जिस बात को वह प्रदर्शनी में नहीं समझ सका, उसके थोड़ी देर बाद रोज़मर्रा के जीवन में प्रश्न बन जाने की गुंजाइश रखना चाहता हूँ। यदि किसी चित्र को देखने के समय तक ही उसके अनुभव को सीमित मानें, तो ऐसे अनुभव शुरू में ही छूट जाएँगे। मुझे पता है कि दर्शक क्या याद करेगा, यह मैं तय नहीं कर सकता। फिर भी मैं याद आने की संभावना पैदा करने वाला संकेत निकास के आगे रखना पसंद करता हूँ।"
+          ]
+        },
+        "bn": {
+          "body": [
+            "A　একক প্রদর্শনীর দেয়ালে জায়গা না কুলালে সবশেষে আঁকা ছবিটাই বাদ দেব। পুরোনো ছবিকে বেশি দাম দিই বলে নয়। আমার এবারের ইচ্ছে, প্রথমবার আসা দর্শক যেন এক নজরেই বুঝতে পারেন কী আমাকে ভাবিয়েছিল এবং আঁকতে বসিয়েছিল। প্রথম ছবিটিতে বড় করে আঁকা এক চাকা, পরের ছবিগুলোতে যা এক পাশে সরে গেছে। শেষ ছবিটি চাকাহীন একটি রাস্তা। আমার কাছে সেটি কাজের পরিণতি, কারণ আগের কাজগুলো আমি জানি। কিন্তু অন্য কেউ ঢুকেই তা দেখলে সাধারণ নিসর্গচিত্র ভেবে পাশ কাটিয়ে যাবেন। বেরোনোর পর তাঁদের মনে কী থাকবে সেটাও আমি ঠিক করে দিতে চাই না। প্রদর্শনীতে তাঁদের পা থামানোর মতো একটা সূত্র দিতে পারলেই চলবে। বাদ দেওয়া ছবিটা অন্য কোনো দেয়ালে স্বতন্ত্র ছবি হিসেবে মানুষের সামনে দেওয়ার দিন আসবে।\nB　প্রথমবার আসা দর্শককে আমার আঁকার পেছনে থেকে যাওয়া প্রশ্নে টানতে আমিও চাই। কিন্তু একটি ছবির জায়গা কমাতে হলে প্রথমে আঁকা চাকার ছবিটিই বাদ দেব। আমি রাস্তার ছবিটা বেরোনোর পথের কাছে ঝোলাব, যাতে দর্শক জানালা দিয়ে বাস্তবের রাস্তাটার মুখোমুখি হন। ছবিতে চাকা যে নেই, সেটা হয়তো পথে বেরিয়ে সাইকেল দেখার সময়ই প্রথম মনে ধাক্কা দেবে। প্রদর্শনীতে যা বোঝা যায়নি, একটু পরের দৈনন্দিন জীবনে তা প্রশ্ন হয়ে উঠতে পারে, সেই অবকাশ রাখতে চাই। শুধু ছবির দিকে তাকিয়ে থাকা সময়টুকুকেই একবার ছবি দেখা বলে ধরলে এমন সাক্ষাৎ গোড়াতেই বাদ পড়ে যায়। দর্শকের কী মনে পড়বে আমি ঠিক করতে পারি না জেনেও, মনে পড়ার সূত্রটা বেরোনোর পরেই রাখতে চাই।"
+          ]
+        },
+        "my": {
+          "body": [
+            "A တစ်ကိုယ်တော် ပန်းချီပြပွဲမှာ နံရံနေရာ မလောက်လျှင် နောက်ဆုံးဆွဲခဲ့သော ပန်းချီကားကို အရင်ဖြုတ်မည်။ ပန်းချီကားဟောင်းကို ပိုတန်ဖိုးထားသောကြောင့် မဟုတ်ပါ။ ယခုတစ်ခေါက် ကျွန်ုပ် အလိုရှိသည်မှာ ပထမဆုံး လာရောက်သူအား ကျွန်ုပ်စိတ်ကို မည်သည့်အရာက ဖမ်းစားပြီး စဆွဲဖြစ်ခဲ့သည်ကို တစ်ချက်ကြည့်ရုံနှင့် သိစေရန် ဖြစ်သည်။ နောက်ပိုင်း ပန်းချီကားများ၌ ဘေးရောက်သွားသော ဘီးကို ပထမကားတွင် အနီးကပ် အကြီးကြီး ရေးဆွဲထားသည်။ နောက်ဆုံးကားက ဘီးတစ်ခုမျှမပါသော လမ်းတစ်လမ်း ဖြစ်သည်။ ပန်းချီလက်ရာ မည်သို့ ဆက်လာသည်ကို သိသည့် ကျွန်ုပ်အတွက် အဆုံးသတ်ဖြစ်သော်လည်း မသိသူက အဝင်ဝမှာ မြင်လျှင် ရှုခင်းပန်းချီတစ်ကားအဖြစ် ဖြတ်ကျော်သွားမည်။ အထွက်ပေါက်မှ ထွက်သွားပြီးနောက် သူတို့စိတ်ထဲ ဘာကျန်မည်ကိုပါ ကျွန်ုပ်က ဆုံးဖြတ်ပေးလိုခြင်း မရှိပါ။ ထိုနေရာတွင် ခေတ္တရပ်ကြည့်ချင်စေသည့် အကြောင်းရင်းတစ်ခု ဖန်တီးနိုင်လျှင် လုံလောက်သည်။ ဖြုတ်ထားသော ပန်းချီကိုလည်း အခြားနံရံတစ်နေရာ၌ သီးခြားပန်းချီကားတစ်ကားအဖြစ် ကြည့်ရှုသူများနှင့် မိတ်ဆက်ပေးနိုင်မည့်နေ့ ရောက်လာမည်။\nB ကိုယ်ဆက်ဆွဲဖြစ်နေစေသော မေးခွန်းဆီသို့ ပထမဆုံး လာကြည့်သူများကို ဖိတ်ခေါ်ချင်ခြင်းမှာ ကျွန်ုပ်လည်း အတူတူပင်။ သို့သော် ပန်းချီကားတစ်ကားစာ လျှော့ရမည်ဆိုလျှင် အစဆုံးဆွဲခဲ့သည့် ဘီးပုံကို ဖြုတ်မည်။ ကျွန်ုပ်ဆိုလျှင် လမ်းပုံကို အထွက်ပေါက်အနီးမှာ ချိတ်ကာ ပြတင်းပေါက်မှတစ်ဆင့် လမ်းအစစ်ကို မြင်နိုင်စေမည်။ ပန်းချီကားထဲ ဘီးမပါသည်ကို လမ်းပေါ်ထွက်ပြီး စက်ဘီးတစ်စီး မြင်မှပင် သတိထားမိလာနိုင်သည်။ ပြပွဲထဲမှာ နားမလည်ခဲ့သောအရာက ခဏကြာပြီးနောက် နေ့စဉ်ဘဝတွင် မေးခွန်းတစ်ခု ဖြစ်လာနိုင်မည့် အခွင့်အလမ်း ချန်ထားလိုသည်။ ပန်းချီကားကို ကြည့်နေသည့်အချိန်ကိုသာ ကြည့်ရှုမှုတစ်ကြိမ်အဖြစ် သတ်မှတ်လျှင် ထိုကဲ့သို့ တွေ့ကြုံမှုမျိုးကို အစကတည်းက လက်လွတ်သွားမည်။ လာကြည့်သူ ဘာကို ပြန်သတိရမည်ကို ဆုံးဖြတ်ပေး၍ မရကြောင်း သိပြီးသားပင်။ သို့သော် ပြန်သတိရစေမည့် အစပျိုးမှုကို အထွက်ပေါက် ကျော်လွန်ပြီးမှ တွေ့နိုင်အောင်ထားရန် ကျွန်ုပ် ရွေးချယ်မည်။"
+          ]
+        },
+        "zh": {
+          "body": [
+            "A　如果个展的墙面不够，我会先撤下最后画的那幅。这并非出于对旧画的珍惜。这次我想让初次见面的观众一眼看出，是什么牵动了我，让我开始作画。第一幅画把后来退到一旁的车轮放大呈现。最后一幅是没有车轮的道路。对知道整个创作过程的我来说，它是结局。不知内情的人若在入口看到，多半会当作一幅风景画走过去。我无意替观众决定他们离场后会记住什么。只要能在展厅里让他们有个驻足的契机，就够了。撤下的画总有一天会挂到别的墙上，作为独立的作品与人见面。\nB　我也想邀请初次参观的观众思考我一直在画中追问的问题。不过，如果少一面墙，我会撤下最早画的车轮。我会把道路那幅挂在出口附近，让观众透过窗户看到真实的道路。画面里没有车轮这件事，也许要等到观众走上街头看见自行车时，才会引起他们的注意。我想留下一点余地，让展厅里未能体会的东西，在之后的日常生活里变成一个疑问。若只把看画时的那段时间算作一次观赏，从一开始就会漏掉这样的际遇。我知道无法决定观众会想起什么，还是愿意把让他们想起作品的契机放在出口之外。"
+          ]
+        },
+        "zh2": {
+          "body": [
+            "A　如果個展的牆面不夠，我會先撤下最後畫的那幅。這並非出於對舊畫的珍惜。這次我想讓初次見面的觀眾一眼看出，是什麼牽動了我，讓我開始作畫。第一幅畫把後來退到一旁的車輪放大呈現。最後一幅是沒有車輪的道路。對知道整個創作過程的我來說，它是結局。不知內情的人若在入口看到，多半會當作一幅風景畫走過去。我無意替觀眾決定他們離場後會記住什麼。只要能在展廳裡讓他們有個駐足的契機，就夠了。撤下的畫總有一天會掛到別的牆上，作為獨立的作品與人見面。\nB　我也想邀請初次參觀的觀眾思考我一直在畫中追問的問題。不過，如果少一面牆，我會撤下最早畫的車輪。我會把道路那幅掛在出口附近，讓觀眾透過窗戶看到真實的道路。畫面裡沒有車輪這件事，也許要等到觀眾走上街頭看見腳踏車時，才會引起他們的注意。我想留下一點餘地，讓展廳裡未能體會的東西，在之後的日常生活裡變成一個疑問。若只把看畫時的那段時間算作一次觀賞，從一開始就會漏掉這樣的際遇。我知道無法決定觀眾會想起什麼，還是願意把讓他們想起作品的契機放在出口之外。"
           ]
         }
-      ]
+      }
     },
     {
       "id": "N1-D-T-0009",
@@ -508,7 +778,108 @@
           "evidence": [
             "ここまで読んだ人なら、言いかけてやめたのだと受け取れる。",
             "その人物が明日について考えたことを知らせたい。"
-          ]
+          ],
+          "i18n": {
+            "en": {
+              "q": "How do A and B differ in what they consider when evaluating the last line?",
+              "choices": [
+                "A looks at the effect of labeling a facial expression clearly; B looks at the effect of leaving the time of a promise to the reader's imagination.",
+                "A focuses on how reactions to an advertisement affect the drawing; B looks at why an angry character made the child wait.",
+                "A focuses on what readers can infer from the sequence of pictures; B looks at the content of the promise the character almost made in his mind.",
+                "A considers the effect of reducing how much the characters say; B considers the effect of making anger explicit in the story without pictures."
+              ]
+            },
+            "ne": {
+              "q": "अन्तिम संवादका बारेमा A र B ले फरक के कुराको मूल्याङ्कन गर्छन्?",
+              "choices": [
+                "A ले भावलाई प्रस्टसँग नाम दिने प्रभावमा र B ले वाचाको समय पाठकको कल्पनामा छाड्ने प्रभावमा ध्यान दिन्छन्।",
+                "A ले विज्ञापनप्रतिको प्रतिक्रियाले चित्रमा पार्ने असरमा र B ले पात्र रिसाएकाले बालक पर्खनुपरेको परिस्थितिमा ध्यान दिन्छन्।",
+                "A ले अघिपछिका चित्रबाट चल्ने पाठकको कल्पनामा र B ले पात्रले मनमा गर्न लागेको वाचाको विषयमा ध्यान दिन्छन्।",
+                "A ले पात्रको बोलाइ घटाउने प्रभावमा र B ले चित्र नभएको मूल कथामा रिस प्रस्ट देखाउने प्रभावमा ध्यान दिन्छन्।"
+              ]
+            },
+            "vi": {
+              "q": "A và B chú ý đến điều gì khác nhau khi đánh giá câu nói cuối?",
+              "choices": [
+                "A chú ý tác dụng của việc gọi rõ tên vẻ mặt, còn B chú ý tác dụng của việc để người đọc tự hình dung giờ hẹn.",
+                "A chú ý ảnh hưởng của phản ứng với quảng cáo lên hình vẽ, còn B chú ý vì sao nhân vật giận nên đứa trẻ phải đợi.",
+                "A chú ý điều trí tưởng tượng của người đọc có thể suy ra từ các hình trước sau, còn B chú ý nội dung lời hẹn nhân vật đã định nói ra.",
+                "A xét việc giảm lượng lời thoại của nhân vật, còn B xét việc bộc lộ rõ cơn giận trong bản truyện không có tranh."
+              ]
+            },
+            "ko": {
+              "q": "마지막 한마디를 두고 A와 B가 평가하는 대상은 어떻게 다른가?",
+              "choices": [
+                "A는 표정에 뚜렷한 이름을 붙이는 효과에, B는 약속 시각을 독자의 상상에 맡기는 효과에 주목한다.",
+                "A는 광고의 반응이 그림에 미치는 영향에, B는 인물이 화를 내서 아이가 기다리게 된 사정에 주목한다.",
+                "A는 앞뒤 그림으로부터 발휘되는 독자의 상상력에, B는 인물이 마음속으로 하려던 약속의 내용에 주목한다.",
+                "A는 등장인물의 말하는 양을 줄이는 효과에, B는 그림 없는 원작에서 분노를 명시하는 효과에 주목한다."
+              ]
+            },
+            "id": {
+              "q": "Apa perbedaan hal yang dinilai A dan B sehubungan dengan dialog terakhir?",
+              "choices": [
+                "A memperhatikan manfaat menamai ekspresi secara jelas, sedangkan B menyoroti manfaat membiarkan pembaca membayangkan sendiri waktu yang dijanjikan.",
+                "A memperhatikan pengaruh tanggapan atas iklan terhadap ilustrasi, sedangkan B melihat alasan anak harus menunggu karena kemarahan tokoh.",
+                "A memperhatikan imajinasi pembaca yang tergerak oleh rangkaian gambar, sedangkan B memperhatikan isi janji yang nyaris dibuat tokoh dalam hati.",
+                "A menyoroti manfaat mengurangi jumlah kata yang diucapkan tokoh, sedangkan B menyoroti manfaat menjelaskan kemarahan dalam cerita asli tanpa ilustrasi."
+              ]
+            },
+            "th": {
+              "q": "A และ B พิจารณาคำพูดสุดท้ายต่างกันที่เรื่องใด",
+              "choices": [
+                "A สนใจผลของการระบุสีหน้าให้ชัดเจน ส่วน B สนใจผลของการให้ผู้อ่านจินตนาการเวลาที่สัญญากันเอง",
+                "A สนใจผลของปฏิกิริยาต่อโฆษณาที่มีต่อภาพ ส่วน B สนใจเหตุการณ์ที่เด็กต้องรอเพราะตัวละครโกรธ",
+                "A สนใจจินตนาการของผู้อ่านที่เกิดจากภาพก่อนและหลัง ส่วน B สนใจเนื้อหาคำสัญญาที่ตัวละครเกือบจะให้ในใจ",
+                "A สนใจผลของการลดปริมาณคำพูดของตัวละคร ส่วน B สนใจผลของการระบุว่าตัวละครโกรธในต้นฉบับที่ไม่มีภาพ"
+              ]
+            },
+            "hi": {
+              "q": "अंतिम संवाद के बारे में A और B किन अलग-अलग बातों का आकलन करते हैं?",
+              "choices": [
+                "A चेहरे के भाव को स्पष्ट नाम देने के प्रभाव पर, B वादे का समय पाठक की कल्पना पर छोड़ने के प्रभाव पर ध्यान देता है।",
+                "A चित्र पर विज्ञापन की प्रतिक्रिया के प्रभाव पर, B पात्र के नाराज़ होने के कारण बच्चे के इंतज़ार करने की स्थिति पर ध्यान देता है।",
+                "A आगे-पीछे के चित्रों से सक्रिय होने वाली पाठक की कल्पना पर, B पात्र के मन में बनने वाले वादे की बात पर ध्यान देता है।",
+                "A पात्र के कम बोलने के प्रभाव पर, B बिना चित्र वाले मूल पाठ में नाराज़गी स्पष्ट करने के प्रभाव पर ध्यान देता है।"
+              ]
+            },
+            "bn": {
+              "q": "শেষ কথাটির মূল্যায়নে A আর B কোন বিষয়কে গুরুত্ব দেন?",
+              "choices": [
+                "A মুখভঙ্গির স্পষ্ট নাম দেওয়ার প্রভাব দেখেন, আর B কথা দেওয়ার সময়টা পাঠকের কল্পনার ওপর ছাড়া দেখেন।",
+                "A বিজ্ঞাপনের প্রতিক্রিয়ায় ছবির ওপর কী প্রভাব পড়বে দেখেন, আর B চরিত্রের রাগের জন্য শিশুটি অপেক্ষায় থাকল কেন দেখেন।",
+                "A আগের-পরের ছবি থেকে জেগে ওঠা পাঠকের কল্পনার দিকে তাকান, আর B চরিত্রটি মনে মনে কী কথা দিতে যাচ্ছিল তা দেখেন।",
+                "A চরিত্রের কথা কমানোর প্রভাব দেখেন, আর B ছবিহীন কাহিনিতে রাগ স্পষ্ট করে বলার প্রভাব দেখেন।"
+              ]
+            },
+            "my": {
+              "q": "နောက်ဆုံး စကားတစ်ခွန်းနှင့်ပတ်သက်ပြီး A နှင့် B တို့ သုံးသပ်သည့်အရာ မည်သို့ ကွာသနည်း။",
+              "choices": [
+                "A က မျက်နှာအမူအရာကို အမည်တိတိကျကျ တပ်ပေးခြင်း၏ အကျိုးသက်ရောက်မှု၊ B က ကတိပြုသည့်အချိန်ကို စာဖတ်သူ၏ စိတ်ကူးထံ အပ်ထားခြင်း၏ အကျိုးသက်ရောက်မှုကို အလေးထားသည်။",
+                "A က ကြော်ငြာအပေါ် တုံ့ပြန်ချက်က ပုံကို မည်သို့ သက်ရောက်သလဲဆိုသည်ကို၊ B က ဇာတ်ကောင်စိတ်ဆိုးသဖြင့် ကလေး စောင့်နေရသည့် အခြေအနေကို အာရုံစိုက်သည်။",
+                "A က ရှေ့နောက်ပုံများကြောင့် အလုပ်လုပ်လာသော စာဖတ်သူ၏ စိတ်ကူးကို၊ B က ဇာတ်ကောင် စိတ်ထဲ၌ ပေးလုနီးပါးဖြစ်ခဲ့သော ကတိ၏ အကြောင်းအရာကို အလေးထားသည်။",
+                "A က ဇာတ်ကောင် ပြောသည့်ပမာဏ လျော့ခြင်း၏ အကျိုးသက်ရောက်မှုကို၊ B က ပုံမပါသော မူရင်းဇာတ်ညွှန်းတွင် စိတ်ဆိုးကြောင်း ထင်ရှားစေခြင်း၏ အကျိုးသက်ရောက်မှုကို အလေးထားသည်။"
+              ]
+            },
+            "zh": {
+              "q": "对于最后一句台词，A和B侧重评价的是什么？",
+              "choices": [
+                "A关注它能否给表情明确命名，B关注它能否把约定时间留给读者想象。",
+                "A关注广告反响对画面的影响，B关注人物生气导致孩子等待的缘由。",
+                "A关注前后画面激发的读者想象，B关注人物心里差一点许下的约定到底是什么。",
+                "A关注减少人物台词的效果，B关注在没有插图的原作中明确表达愤怒的效果。"
+              ]
+            },
+            "zh2": {
+              "q": "對於最後一句臺詞，A和B側重評價的是什麼？",
+              "choices": [
+                "A關注它能否給表情明確命名，B關注它能否把約定時間留給讀者想象。",
+                "A關注廣告反響對畫面的影響，B關注人物生氣導致孩子等待的緣由。",
+                "A關注前後畫面激發的讀者想象，B關注人物心裡差一點許下的約定到底是什麼。",
+                "A關注減少人物臺詞的效果，B關注在沒有插圖的原作中明確表達憤怒的效果。"
+              ]
+            }
+          }
         },
         {
           "id": "N1-D-T-0009-q2",
@@ -529,9 +900,167 @@
           "evidence": [
             "その場面を雑誌の広告として一枚だけ載せる時は別だ。",
             "前のこまがそろっている場合にも、この言葉を残したい。"
+          ],
+          "i18n": {
+            "en": {
+              "q": "How do their decisions change according to how the last panel is printed?",
+              "choices": [
+                "They disagree when the previous panels are available, but both accept the line when only the last panel appears.",
+                "The more panels there are before it, the more dialogue both would add; with only one panel, both would cut the words.",
+                "If only the last panel is printed, B agrees to cut the line; when the panels are shown in sequence, A also wants to keep it.",
+                "Both would cut the line if the image were enlarged, but only A wants it retained if it is the size of the advertisement."
+              ]
+            },
+            "ne": {
+              "q": "अन्तिम चित्रखण्ड कसरी छापिन्छ भन्ने आधारमा दुवैको निर्णय कस्तो हुन्छ?",
+              "choices": [
+                "अघिल्ला चित्रखण्ड पढ्न सकिने भए मत फरक हुन्छ, अन्तिम मात्रै छापे दुवैले छोटो संवाद स्वीकार गर्छन्।",
+                "अघिल्ला चित्रखण्ड जति धेरै हुन्छन् दुवैले त्यति संवाद थप्छन्, एउटा चित्र मात्र भए दुवैले शब्द हटाउँछन्।",
+                "अन्तिम चित्र मात्र छाप्दा B संवाद मेट्न सहमत हुन्छन्, चित्र क्रममै हुँदा A ले पनि संवाद राख्छन्।",
+                "चित्र ठूलो बनाए दुवैले शब्द हटाउँछन्, विज्ञापनकै आकार भए A मात्रै शब्द राख्न चाहन्छन्।"
+              ]
+            },
+            "vi": {
+              "q": "Tùy cách đăng ô truyện cuối, hai người quyết định ra sao?",
+              "choices": [
+                "Họ bất đồng khi độc giả xem được các ô trước, nhưng đều chấp nhận câu thoại khi chỉ đăng ô cuối.",
+                "Càng có nhiều ô trước, cả hai càng thêm lời thoại, còn khi chỉ có một ô thì cùng bỏ chữ.",
+                "Nếu đăng riêng ô cuối, B đồng ý bỏ câu; khi đăng liền các ô, A cũng giữ câu.",
+                "Nếu phóng to hình, cả hai bỏ chữ; nếu cùng kích cỡ quảng cáo, chỉ A muốn giữ."
+              ]
+            },
+            "ko": {
+              "q": "마지막 칸을 싣는 방식에 따라 두 사람의 판단은 어떻게 달라지는가?",
+              "choices": [
+                "앞 칸을 읽을 수 있을 때는 의견이 갈리고, 마지막 칸만 실을 때는 둘 다 한마디를 넣는 데 동의한다.",
+                "앞 칸이 많을수록 둘 다 대사를 늘리고, 한 장만 실을 때는 둘 다 말을 줄인다.",
+                "마지막 칸만 실을 때는 B가 지우는 데 동의하고, 연속해서 실을 때는 A도 대사를 남긴다.",
+                "그림을 확대할 때는 둘 다 말을 지우고, 광고와 같은 크기일 때는 A만 말을 남기려고 한다."
+              ]
+            },
+            "id": {
+              "q": "Apa keputusan keduanya berdasarkan cara panel terakhir ditampilkan?",
+              "choices": [
+                "Jika panel-panel sebelumnya bisa dibaca, mereka berbeda pendapat. Jika hanya panel terakhir ditampilkan, keduanya menyetujui dialog singkat tersebut.",
+                "Semakin banyak panel sebelumnya, semakin banyak dialog yang keduanya tambahkan. Jika panelnya hanya satu, keduanya menghapus kata-katanya.",
+                "Jika hanya panel terakhir yang ditampilkan, B setuju menghapus dialog. Jika panelnya berurutan, A juga mempertahankan dialognya.",
+                "Jika gambarnya diperbesar, keduanya menghapus kata-katanya. Jika ukurannya sama dengan iklan, hanya A yang ingin mempertahankannya."
+              ]
+            },
+            "th": {
+              "q": "การลงภาพช่องสุดท้ายในรูปแบบต่างกันส่งผลต่อความเห็นของทั้งสองคนอย่างไร",
+              "choices": [
+                "ถ้าอ่านช่องก่อนหน้าได้ ทั้งสองเห็นต่างกัน แต่ถ้าลงเฉพาะช่องสุดท้าย ทั้งสองยอมรับว่าควรมีคำพูดนั้น",
+                "ยิ่งภาพช่องก่อนหน้ามาก ทั้งสองยิ่งเพิ่มบทพูด ส่วนเมื่อมีเพียงภาพเดียว ทั้งสองตัดคำพูดออก",
+                "ถ้าลงเฉพาะภาพช่องสุดท้าย B ยอมให้ลบคำพูด แต่ถ้าลงภาพต่อเนื่อง A ก็อยากเก็บคำพูดไว้",
+                "ถ้าขยายภาพ ทั้งสองลบคำพูด แต่ถ้าภาพมีขนาดเท่าในโฆษณา มีเพียง A ที่อยากเก็บไว้"
+              ]
+            },
+            "hi": {
+              "q": "अंतिम फ़्रेम को छापने के तरीके के अनुसार दोनों का निर्णय कैसे बदलता है?",
+              "choices": [
+                "पिछले फ़्रेम पढ़े जा सकें तो दोनों की राय अलग है, लेकिन केवल आख़िरी फ़्रेम छपे तो दोनों छोटे संवाद को स्वीकार करते हैं।",
+                "पिछले फ़्रेम जितने अधिक हों, दोनों उतना संवाद बढ़ाते हैं, और केवल एक चित्र हो तो दोनों शब्द हटाते हैं।",
+                "केवल आख़िरी फ़्रेम छपे तो B संवाद हटाने पर सहमत है, और फ़्रेम क्रम में हों तो A भी संवाद रखता है।",
+                "चित्र बड़ा हो तो दोनों शब्द हटाते हैं, और आकार विज्ञापन जैसा हो तो केवल A उन्हें रखना चाहता है।"
+              ]
+            },
+            "bn": {
+              "q": "শেষ ঘরটি প্রকাশের ধরন বদলালে দুজনের সিদ্ধান্ত কী হয়?",
+              "choices": [
+                "আগের ঘরগুলো পড়া গেলে মত আলাদা হয়, কিন্তু শুধু শেষ ঘরটি ছাপলে দুজনই কথাটি রাখতে রাজি হন।",
+                "আগের ঘর যত বেশি, দুজনই তত সংলাপ বাড়ান, আর একটি ছবি হলে দুজনই কথা কেটে দেন।",
+                "শেষের একটিমাত্র ঘর ছাপলে B কথা কাটতে রাজি হন, আর ধারাবাহিকভাবে ছাপলে A-ও সংলাপ রাখেন।",
+                "ছবি বড় করে ছাপলে দুজনই কথা মুছবেন, আর বিজ্ঞাপনের সমান মাপে হলে কেবল A রাখতে চাইবেন।"
+              ]
+            },
+            "my": {
+              "q": "နောက်ဆုံးပုံကွက်ကို ထည့်သွင်းပုံအလိုက် နှစ်ဦး၏ သဘောထား မည်သို့ ဖြစ်မည်နည်း။",
+              "choices": [
+                "ရှေ့ပုံကွက်များကို ဖတ်နိုင်လျှင် သဘောကွဲပြီး နောက်ဆုံးပုံတစ်ကွက်တည်း ထည့်လျှင် စကားတစ်ခွန်း ပါသင့်ကြောင်း နှစ်ဦးစလုံး သဘောတူသည်။",
+                "ရှေ့ပုံကွက် များလေလေ နှစ်ဦးစလုံးက ပြောစကားကို တိုးပြီး တစ်ကွက်တည်းဆိုလျှင် နှစ်ဦးစလုံးက စကားကို ဖြုတ်သည်။",
+                "နောက်ဆုံးပုံတစ်ကွက်တည်း ထည့်လျှင် B က စကားဖြုတ်ရန် သဘောတူပြီး အဆက်လိုက် ထည့်လျှင် A လည်း စကားကို ချန်ထားသည်။",
+                "ပုံကို ချဲ့ထည့်လျှင် နှစ်ဦးစလုံးက စကားကို ဖြုတ်ပြီး ကြော်ငြာအရွယ်အစားအတိုင်းဖြစ်လျှင် A တစ်ဦးတည်းက ချန်လိုသည်။"
+              ]
+            },
+            "zh": {
+              "q": "最后一格采用不同的刊登方式时，两人的判断会怎样？",
+              "choices": [
+                "能读到前一格时，两人意见不一。只刊登最后一格时，两人都同意加一句台词。",
+                "前面的格数越多，两人都越想增加台词。只有一格时，两人都想删去台词。",
+                "只刊登最后一格时，B同意删除台词。连着刊登时，A也主张保留台词。",
+                "放大画面时，两人都会删去台词。尺寸与广告一样时，只有A想保留台词。"
+              ]
+            },
+            "zh2": {
+              "q": "最後一格採用不同的刊登方式時，兩人的判斷會怎樣？",
+              "choices": [
+                "能讀到前一格時，兩人意見不一。只刊登最後一格時，兩人都同意加一句臺詞。",
+                "前面的格數越多，兩人都越想增加臺詞。只有一格時，兩人都想刪去臺詞。",
+                "只刊登最後一格時，B同意刪除臺詞。連著刊登時，A也主張保留臺詞。",
+                "放大畫面時，兩人都會刪去臺詞。尺寸與廣告一樣時，只有A想保留臺詞。"
+              ]
+            }
+          }
+        }
+      ],
+      "i18n": {
+        "en": {
+          "body": [
+            "A  My partner draws the pictures and I write the story. The question came up of whether we should delete the last line of dialogue. Taken by itself, the character in that panel could look angry or exhausted. But the previous panel shows a child waiting for an answer. Someone who has read that far can understand that the character started to speak and then stopped. I would not want words to close off something readers can already take from the sequence of images. It is different if that panel appears alone as an advertisement in a magazine. Then the child waiting for the answer is not there. It would be unfair to expect readers without the surrounding panels to invent them in their heads. If the last picture has to do the work of the previous ones too, I would agree to put back a short line.\nB  As the illustrator, when I create a slight difference between two similar expressions, I don't like having a label attached to it in words. In this case, however, the final line, “Tomorrow, okay?”, is not a label for a feeling but a promise. Even if the character does not say it aloud to the child, I want readers to know he thought about tomorrow. Whether the expression looks angry or tired can actually be left open. I agree that a line would be helpful if the panel appeared separately, but I would like to keep these words even if the earlier panels are there. Making an emotion felt through a drawing and telling readers who was on the point of promising what can be considered separately."
+          ]
+        },
+        "ne": {
+          "body": [
+            "A. मूल कथा म लेख्छु र मेरो सहकर्मी चित्र कोर्छन्। अन्तिम संवाद हटाउने कि नराख्ने भन्ने कुरा हामीबीच उठ्यो। त्यो चित्र मात्रै छुट्याएर हेर्दा पात्र रिसाएको पनि देखिन सक्छ, थाकेको पनि। तर अघिल्लो चित्रखण्डमा जवाफ पर्खिरहेको बालक छ। त्यहाँसम्म पढ्नेले पात्र केही भन्न खोजेर रोकिएको भनेर बुझ्न सक्छ। चित्रहरूको क्रमबाट पाठक आफैँले टिप्न सक्ने अर्थलाई म शब्दले छोप्न चाहन्नँ। तर पत्रिकाको विज्ञापनमा त्यो एउटा चित्र मात्रै राख्दा कुरा फरक हुन्छ। त्यहाँ पर्खिरहेको बालक छैन। अघिपछिको चित्र नदेखेका पाठकलाई बाँकी चित्रखण्ड मनमै बनाऊ भन्ने अपेक्षा गर्नु कठोर हुन्छ। अघिल्लो चित्रको काम पनि एउटै चित्रलाई बोकाउने हो भने छोटो संवाद फिर्ता राख्न म सहमत छु।\nB. चित्र कोर्ने मान्छे म हुँ। मिल्दाजुल्दा दुई अनुहारका भावमा सानो भिन्नता कोरेपछि त्यो भावलाई शब्दले नामै किटिदिनु मलाई मन पर्दैन। तर यसपालिको ‘भोलि है’ भन्ने संवाद भावनाको नाम नभई एउटा वाचा हो। पात्रले बालकलाई मुखै खोलेर नभने पनि भोलिको बारेमा सोचेको थियो भन्ने पाठकले थाहा पाऊन् भन्ने चाहन्छु। पात्र रिसाएको हो कि थाकेको भन्ने त छुट्याउनै पर्दैन। एउटा चित्र अलगै छाप्ने हो भने छोटो संवाद राख्नु राम्रो भन्नेमा म पनि सहमत छु, तर अघिल्ला चित्रखण्ड हुँदा पनि यी शब्द राख्न चाहन्छु। चित्रबाटै भाव बुझिने गरी कोर्नु र कथामा कसले के वाचा गर्न खोज्यो भन्ने जनाउनु छुट्टाछुट्टै विचार गर्न सकिने कुरा हुन्।"
+          ]
+        },
+        "vi": {
+          "body": [
+            "A  Tôi viết truyện, người còn lại vẽ, và hai chúng tôi vướng vào chuyện có bỏ câu thoại cuối không. Nếu tách riêng một ô truyện ấy, nhân vật có thể trông tức giận hoặc mệt mỏi. Nhưng ở ô trước có một đứa trẻ đang chờ trả lời. Người đọc đến đó có thể hiểu rằng nhân vật định nói rồi thôi. Tôi không muốn dùng chữ để chặn cả phần người đọc có thể tự nhận ra qua chuỗi hình. Nếu chỉ đăng riêng cảnh đó làm quảng cáo trên tạp chí thì khác. Khi ấy không có đứa trẻ đang đợi. Mong người không biết trước sau tự dựng những ô liên tiếp trong đầu thì quá khắt khe. Nếu một hình phải gánh cả vai trò của hình trước, tôi tán thành việc đưa câu thoại ngắn trở lại.\nB  Là người vẽ, khi đặt một nét khác rất nhẹ giữa hai vẻ mặt giống nhau, tôi không thích dùng chữ để gọi tên nó. Nhưng câu thoại “Ngày mai nhé” lần này là lời hẹn, không phải tên một cảm xúc. Dù nhân vật không nói ra với đứa trẻ, tôi vẫn muốn người đọc biết người đó đã nghĩ tới ngày mai. Trông có vẻ tức giận hay mệt thì không nhất thiết phải quyết định. Tôi đồng ý rằng nếu đăng riêng một hình thì nên có một câu, nhưng ngay cả khi đã có đủ các ô trước, tôi cũng muốn giữ câu này. Vẽ để người đọc tự cảm nhận và kể cho họ biết ai suýt hứa điều gì trong truyện là hai việc có thể xem xét riêng."
+          ]
+        },
+        "ko": {
+          "body": [
+            "A　원작을 쓰는 나와 그림을 그리는 사람 사이에 마지막 대사를 지울지를 두고 문제가 생겼다. 그 그림 한 장만 따로 보면 인물이 화난 듯도 지친 듯도 보인다. 하지만 앞 칸에는 대답을 기다리는 아이가 그려져 있다. 거기까지 읽은 사람이라면 말을 하려다 그만두었다고 받아들일 수 있다. 독자가 그림의 순서에서 스스로 알아챌 수 있는 내용까지 글로 단정하고 싶지는 않다. 그 장면을 잡지 광고에 한 장만 실을 때는 다르다. 거기에는 기다리는 아이가 없다. 앞뒤를 모르는 독자에게 이어질 칸을 머릿속에서 만들어 달라고 기대하는 것은 가혹하다. 앞 그림의 역할까지 한 장에 떠맡긴다면 짧은 대사를 되살리는 데 찬성한다.\nB　그림을 그리는 나는 비슷한 두 표정에 미묘한 차이를 주었을 때 그 차이를 글로 콕 집어 이름 붙이는 일을 좋아하지 않는다. 하지만 이번 대사인 ‘내일, 알았지?’는 감정의 이름이 아니라 약속의 말이다. 아이에게 소리 내어 말하지 않더라도 인물이 내일을 생각했다는 점은 독자에게 전하고 싶다. 화난 듯 보일지 지친 듯 보일지는 굳이 정하지 않아도 된다. 한 장을 따로 실을 때는 한마디 있는 편이 낫다는 점에 나도 동의하지만, 앞 칸까지 모두 실어도 나는 이 말을 남기고 싶다. 감정을 그림으로 느끼게 하는 것과 이야기에서 누가 무엇을 약속하려 했는지 전하는 것은 따로 검토해도 된다고 생각한다."
+          ]
+        },
+        "id": {
+          "body": [
+            "A. Saya menulis cerita asli dan rekan saya membuat ilustrasinya. Kami memperdebatkan apakah dialog terakhir perlu dihapus. Jika hanya mengambil gambar terakhir, tokohnya bisa terlihat marah atau lelah. Namun, panel sebelumnya memperlihatkan seorang anak yang sedang menunggu jawaban. Pembaca yang mengikuti cerita sampai di situ bisa menangkap bahwa tokoh tersebut hendak bicara, tetapi mengurungkan niat. Saya enggan menutup dengan kata-kata makna yang sudah dapat ditangkap pembaca dari urutan gambar. Lain halnya bila adegan itu ditampilkan satu panel saja sebagai iklan di majalah. Di sana tidak ada anak yang sedang menunggu. Tidak adil mengharapkan pembaca yang tidak mengetahui adegan sebelum dan sesudahnya untuk membayangkan sendiri kelanjutan panel. Jika satu panel harus sekaligus menjalankan fungsi gambar sebelumnya, saya setuju dialog singkat itu dikembalikan.\nB. Sebagai ilustrator, saat memberi sedikit perbedaan antara dua ekspresi yang mirip, saya tidak suka jika perbedaannya disebutkan secara gamblang dengan kata-kata. Akan tetapi, dialog kali ini, «Besok, ya», menyatakan janji dan tidak menamai sebuah perasaan. Walaupun tokoh itu tidak benar-benar mengatakannya kepada anak tersebut, saya ingin pembaca tahu bahwa tokoh itu memikirkan hari esok. Pembaca bahkan tidak perlu memutuskan apakah tokoh itu terlihat marah atau lelah. Saya pun setuju bahwa sebaiknya ada dialog singkat jika satu panel diterbitkan tersendiri, tetapi saya juga ingin mempertahankannya ketika panel-panel sebelumnya tersedia. Menyampaikan sesuatu lewat gambar dan memberi tahu siapa yang nyaris menjanjikan apa dalam cerita dapat dipertimbangkan secara terpisah."
+          ]
+        },
+        "th": {
+          "body": [
+            "A ฉันเขียนเรื่อง ส่วนเพื่อนร่วมงานเป็นคนวาดภาพ เราต้องตกลงกันว่าจะลบบทพูดสุดท้ายหรือไม่ ถ้าดึงภาพนั้นออกมาดูเพียงช่องเดียว ตัวละครอาจดูเหมือนโกรธหรือเหนื่อยก็ได้ แต่ช่องก่อนหน้ามีเด็กที่กำลังรอคำตอบ คนที่อ่านมาถึงตรงนี้จะเข้าใจว่าตัวละครกำลังจะพูดแต่หยุดเสียก่อน ฉันไม่อยากใช้ตัวหนังสือไปปิดกั้นสิ่งที่ผู้อ่านเก็บความหมายได้เองจากลำดับภาพ แต่ถ้าจะลงฉากนี้เพียงภาพเดียวเป็นโฆษณาในนิตยสารก็เป็นอีกกรณี เพราะภาพเดียวนี้ไม่มีเด็กที่กำลังรอ จะคาดหวังให้ผู้อ่านที่ไม่รู้ว่าเกิดอะไรขึ้นก่อนหรือหลังสร้างช่องอื่นขึ้นในหัวเองก็คงเกินไป หากต้องให้ภาพเดียวรับหน้าที่ของภาพก่อนหน้าด้วย ฉันเห็นด้วยที่จะใส่บทพูดสั้น ๆ กลับเข้าไป\nB ในฐานะคนวาด เมื่อฉันใส่ความแตกต่างเพียงเล็กน้อยระหว่างสีหน้าสองแบบที่คล้ายกัน ฉันไม่ชอบให้ข้อความมาบอกตรง ๆ ว่านั่นคือสีหน้าอะไร แต่บทพูดครั้งนี้ว่า “พรุ่งนี้นะ” เป็นคำสัญญา ไม่ใช่ชื่อของอารมณ์ แม้ตัวละครไม่ได้พูดคำนี้กับเด็กออกมาจริง ๆ ฉันก็อยากให้คนอ่านรู้ว่าเขาคิดถึงวันพรุ่งนี้ ส่วนเขาดูโกรธหรือเหนื่อย ฉันกลับคิดว่าไม่จำเป็นต้องตัดสิน ฉันเห็นด้วยว่าเมื่อแยกไปลงเพียงภาพเดียวก็ควรมีคำพูดสั้น ๆ แต่แม้จะมีภาพช่องก่อนหน้าครบ ฉันก็อยากเก็บคำนี้ไว้ ฉันคิดว่าการวาดให้คนอ่านสัมผัสได้จากภาพ กับการสื่อว่าใครเกือบจะให้สัญญาอะไรในเรื่อง เป็นสองเรื่องที่พิจารณาแยกกันได้"
+          ]
+        },
+        "hi": {
+          "body": [
+            "A. कहानी का मूल पाठ मैं लिखता हूँ और मेरा साथी चित्र बनाता है। हमारे बीच प्रश्न उठा कि आख़िरी संवाद हटाया जाए या नहीं। केवल वह चित्र निकालकर देखें तो पात्र नाराज़ भी लग सकता है और थका हुआ भी। लेकिन पिछले फ़्रेम में उत्तर की प्रतीक्षा करता बच्चा दिखाया गया है। यहाँ तक पढ़ने वाला समझ सकता है कि पात्र कुछ कहने ही वाला था और फिर रुक गया। चित्रों का क्रम जो बात पाठक तक खुद पहुँचा देता है, उसे मैं शब्दों से तय नहीं कर देना चाहता। हाँ, किसी पत्रिका में विज्ञापन के रूप में केवल वह एक चित्र छपे तो बात अलग है। उसमें इंतज़ार करता बच्चा नहीं दिखता। आगे-पीछे का संदर्भ न जानने वाले पाठक से अगले फ़्रेम की कल्पना करने की उम्मीद रखना अनुचित होगा। अगर पिछले फ़्रेम का काम भी एक ही चित्र को करना है तो मैं छोटा संवाद वापस रखने के पक्ष में हूँ।\nB. चित्रकार के रूप में, मिलते-जुलते दो भावों में थोड़ा अंतर दिखाने पर मुझे पसंद नहीं कि शब्दों से उसका नाम बता दिया जाए। फिर भी इस बार का संवाद, ‘कल, ठीक है’, भावना का नाम नहीं बल्कि एक वादे के शब्द हैं। पात्र ने बच्चे से इसे कहा न हो, तब भी मैं पाठक को बताना चाहता हूँ कि उसने कल के बारे में सोचा। पाठक को इस बात का फ़ैसला करने की ज़रूरत ही नहीं कि वह नाराज़ दिखता है या थका हुआ। किसी एक चित्र को अलग से छापें तो एक छोटा संवाद होना अच्छा है, इससे मैं भी सहमत हूँ। लेकिन पिछले फ़्रेम मौजूद हों तब भी मैं ये शब्द रखना चाहता हूँ। चित्र इस तरह बनाना कि उससे भाव समझ में आ जाए और कहानी में किसने क्या वादा करने की सोची, यह बताना दो ऐसी बातें हैं जिन पर अलग-अलग विचार किया जा सकता है।"
+          ]
+        },
+        "bn": {
+          "body": [
+            "A　আমি কাহিনি লিখি আর অন্যজন ছবি আঁকেন। শেষ সংলাপ সরাব কি না তা নিয়ে প্রশ্ন উঠল। শুধু ওই ছবিটা তুলে দেখলে চরিত্রটিকে রাগান্বিত বা ক্লান্ত দুই রকমই মনে হতে পারে। কিন্তু আগের ঘরে উত্তর পাবার অপেক্ষায় থাকা একটি শিশু আছে। এত দূর পড়েছেন যিনি, তিনি বুঝতে পারেন চরিত্রটি বলতে গিয়েও থেমেছে। ছবির ক্রম থেকে পাঠক যেটুকু নিজে ধরতে পারেন, সেটাও শব্দ বসিয়ে ঢেকে দিতে চাই না। তবে পত্রিকার বিজ্ঞাপনে দৃশ্যটির একটিমাত্র ছবি গেলে অন্য কথা। সেখানে অপেক্ষা করা শিশুটি নেই। আগে-পরে কী হয়েছে জানেন না যিনি, তাঁর কাছে মাথায় পরের ঘর বানিয়ে নিতে বলা কঠিন দাবি। আগের ছবির কাজটুকুও যদি একটির ওপর চাপানো হয়, সংক্ষিপ্ত সংলাপটি ফেরাতে আমি রাজি।\nB　আমি ছবির শিল্পী। কাছাকাছি দুটি মুখভঙ্গিতে সামান্য তফাত আঁকলে, সেই তফাতটা শব্দে নাম দিয়ে বলে দেওয়া আমার পছন্দ নয়। তবে এবারের সংলাপ “কাল, ঠিক আছে?” অনুভূতির নাম নয়, কথা দেওয়ার ভাষা। শিশুর দিকে মুখ করে চরিত্রটি কথাটা না বললেও, সে যে কালকের কথা ভেবেছে পাঠককে তা জানাতে চাই। তাকে রাগী দেখায় না ক্লান্ত দেখায়, সেটা ঠিক না করাই ভালো। আলাদা করে একটি ছবিই ছাপা হলে এক লাইন দরকার—এখানে আমিও একমত। কিন্তু আগের ঘরগুলোর সঙ্গে ছাপা হলেও আমি এই কথাটি রাখতে চাই। অনুভূতি ছবিতে ধরা পড়ার মতো আঁকা আর কাহিনিতে কে কী কথা দিতে যাচ্ছিল তা জানানো, দুটো আলাদা করে বিচার করা যায়।"
+          ]
+        },
+        "my": {
+          "body": [
+            "A ဇာတ်လမ်းရေးသူ ကျွန်ုပ်နှင့် ပုံဆွဲသူအဖော်တို့အကြား နောက်ဆုံးပြောစကားကို ဖျက်မဖျက် အငြင်းပွားစရာ ဖြစ်လာခဲ့သည်။ ထိုပုံတစ်ကွက်တည်းကို ထုတ်ကြည့်လျှင် ဇာတ်ကောင်က စိတ်ဆိုးနေသလိုလည်း မြင်ရနိုင်သလို ပင်ပန်းနေပုံလည်း ရနိုင်သည်။ သို့သော် ရှေ့တစ်ကွက်တွင် အဖြေစောင့်နေသော ကလေးတစ်ယောက်ကို ဆွဲထားသည်။ ဤအထိ ဖတ်လာသူဆိုလျှင် တစ်ခုခုပြောမည်ပြုပြီး ရပ်လိုက်သည်ဟု နားလည်နိုင်သည်။ ပုံအဆက်အစပ်မှ စာဖတ်သူကိုယ်တိုင် ကောက်ယူနားလည်နိုင်သည့် အပိုင်းကိုပါ စာဖြင့် ဖုံးမပစ်ချင်ပါ။ သို့သော် ထိုမြင်ကွင်းကို မဂ္ဂဇင်းကြော်ငြာအဖြစ် ပုံတစ်ကွက်တည်း ထည့်မည်ဆိုလျှင် တစ်မျိုး ဖြစ်သည်။ ထိုနေရာတွင် စောင့်နေသော ကလေး မပါပါ။ ရှေ့နောက်အကြောင်း မသိသူကို အခြားပုံကွက်များအား စိတ်ထဲတွင် ကိုယ်တိုင်ဖန်တီးပါဟု မျှော်လင့်ခြင်းသည် တောင်းဆိုလွန်းရာ ရောက်မည်။ ရှေ့ပုံ၏ တာဝန်ကိုပင် တစ်ကွက်တည်းက ထမ်းရမည်ဆိုလျှင် တိုတောင်းသည့် ပြောစကားကို ပြန်ထည့်ရန် သဘောတူသည်။\nB ပုံဆွဲသူအနေနှင့် အလွန်ဆင်တူသော မျက်နှာအမူအရာနှစ်ခုကြား ခြားနားချက်နည်းနည်း ထည့်ဆွဲသည့်အခါ ထိုအမူအရာကို စာဖြင့် အမည်တပ်ပေးလိုက်ခြင်းမျိုး မကြိုက်ပါ။ သို့သော် ယခု ပြောစကား “မနက်ဖြန်နော်” က စိတ်ခံစားမှုအမည် မဟုတ်ဘဲ ကတိစကား ဖြစ်သည်။ ကလေးဘက်လှည့်ပြီး နှုတ်ဖြင့် မပြောဖြစ်လျှင်ပင် ထိုဇာတ်ကောင်က မနက်ဖြန်အကြောင်း စဉ်းစားမိကြောင်း စာဖတ်သူများ သိစေချင်သည်။ စိတ်ဆိုးနေသည်ဟု မြင်သလား၊ ပင်ပန်းနေသည်ဟု မြင်သလား ဆိုသည်ကိုမူ သတ်မှတ်ပေးရန် မလိုပါ။ ပုံတစ်ကွက်ကို ခွဲထည့်မည်ဆိုလျှင် စကားတစ်ခွန်း ပါသင့်သည်ကို ကျွန်ုပ်လည်း သဘောတူသည်။ သို့သော် ရှေ့ပုံကွက်များ အစုံအလင်ပါလျှင်လည်း ဤစကားကို ချန်ထားချင်သည်။ ပုံကြည့်ရုံဖြင့် ခံစားနားလည်နိုင်အောင် ရေးဆွဲခြင်းနှင့် ဇာတ်လမ်းထဲမှာ မည်သူက ဘာကို ကတိပေးလုနီးပါး ဖြစ်ခဲ့သလဲဆိုသည်ကို ဖော်ပြခြင်းအား သီးခြားစီ စဉ်းစားနိုင်သည်ဟု ယူဆသည်။"
+          ]
+        },
+        "zh": {
+          "body": [
+            "A　我负责给漫画写原作，搭档负责画画。我们对要不要删掉最后一句台词有了分歧。单独抽出那一格，人物看上去既像在生气，也像是累了。但前一格画着一个等候回答的孩子。读到这里的人能明白，这个人想开口却又作罢。我不想用文字把读者本来能从连贯的画面中体会到的东西说死。假如把这一格单独登在杂志上做广告，情况就不同了。那一格里没有等待的孩子，指望不了解前后情节的读者在脑海中补出其他画面，未免强人所难。如果必须让一格画承担前一格的作用，我赞成把简短的台词加回去。\nB　我是画画的人。如果我在两个相似的表情之间画出细微差别，我不喜欢用文字点明。不过，这句“明天吧”传达的是一个约定，并没有给情绪命名。即使人物没对孩子说出口，我也想让读者知道，这个人想到了明天。至于看起来是在生气还是累了，倒不必定下来。单独刊登一格时，加一句话更好，这一点我也同意。但即使前面的画面齐全，我仍想留下这句话。我认为，可以分开考虑怎样画才能让读者有所体会，以及怎样让读者知道故事里谁差一点许下了什么约定。"
+          ]
+        },
+        "zh2": {
+          "body": [
+            "A　我負責給漫畫寫原作，搭檔負責畫畫。我們對要不要刪掉最後一句臺詞有了分歧。單獨抽出那一格，人物看上去既像在生氣，也像是累了。但前一格畫著一個等候回答的孩子。讀到這裡的人能明白，這個人想開口卻又作罷。我不想用文字把讀者本來能從連貫的畫面中體會到的東西說死。假如把這一格單獨登在雜誌上做廣告，情況就不同了。那一格里沒有等待的孩子，指望不瞭解前後情節的讀者在腦海中補出其他畫面，未免強人所難。如果必須讓一格畫承擔前一格的作用，我贊成把簡短的臺詞加回去。\nB　我是畫畫的人。如果我在兩個相似的表情之間畫出細微差別，我不喜歡用文字點明。不過，這句“明天吧”傳達的是一個約定，並沒有給情緒命名。即使人物沒對孩子說出口，我也想讓讀者知道，這個人想到了明天。至於看起來是在生氣還是累了，倒不必定下來。單獨刊登一格時，加一句話更好，這一點我也同意。但即使前面的畫面齊全，我仍想留下這句話。我認為，可以分開考慮怎樣畫才能讓讀者有所體會，以及怎樣讓讀者知道故事裡誰差一點許下了什麼約定。"
           ]
         }
-      ]
+      }
     },
     {
       "id": "N1-D-T-0010",
@@ -567,7 +1096,108 @@
           "evidence": [
             "棚は帽子で埋まっていた。ならば帽子を移して、そこに鍵の皿を置けばいい。",
             "鍵を出す段階で袋を一度置ける台を試すつもりだ。"
-          ]
+          ],
+          "i18n": {
+            "en": {
+              "q": "How do A and B each try to reduce the time spent looking for keys?",
+              "choices": [
+                "A examines why hats hide the keys; B gives the family a dish to put by the vegetables.",
+                "A makes it easier to leave the keys where the search normally starts; B changes what happens on arriving home by examining the circumstances in which people put the keys down.",
+                "A records the kinds of things people carry home; B creates more places to leave keys starting with places where the keys have turned up.",
+                "A changes the search order by day of the week; B decides who is responsible according to who found the keys."
+              ]
+            },
+            "ne": {
+              "q": "साँचो खोज्ने समय घटाउन A र B ले के-के उपाय अपनाउँछन्?",
+              "choices": [
+                "A ले टोपीले किन साँचो छोप्छ भनी खोज्छन् र B ले तरकारीको छेउमा राख्ने थाल परिवारलाई दिन्छन्।",
+                "A ले खोज्न थाल्ने ठाउँमै साँचो राख्न सजिलो बनाउँछन् र B ले साँचो हातबाट राख्ने अवस्थाअनुसार घर फर्किएपछिको चाल बदल्छन्।",
+                "A ले फर्किँदा बोकेका सामान किसिमअनुसार टिप्छन् र B ले साँचो भेटिएका ठाउँको क्रमअनुसार राख्ने ठाउँ थप्दै जान्छन्।",
+                "A ले बारअनुसार खोज्ने क्रम बदल्छन् र B ले परिवारमा कसले साँचो भेट्यो भन्ने आधारमा जिम्मा तोक्छन्।"
+              ]
+            },
+            "vi": {
+              "q": "A và B lần lượt làm gì để bớt thời gian tìm chìa khóa?",
+              "choices": [
+                "A xem vì sao mũ che chìa khóa, còn B đưa đĩa cho cả nhà để đặt cạnh rau.",
+                "A làm cho chỗ hay tìm đầu tiên dễ để chìa khóa hơn, còn B tìm hiểu lúc để chìa xuống để đổi hành động khi về nhà.",
+                "A ghi riêng loại đồ xách về, còn B tăng số chỗ để chìa bắt đầu từ những nơi từng tìm thấy.",
+                "A đổi thứ tự tìm theo thứ trong tuần, còn B phân người phụ trách dựa vào ai tìm thấy chìa khóa."
+              ]
+            },
+            "ko": {
+              "q": "열쇠를 찾는 시간을 줄이려고 A와 B는 각각 어떤 방법을 쓰는가?",
+              "choices": [
+                "A는 모자가 열쇠를 가리는 원인을 조사하고, B는 채소 가까이에 둘 접시를 가족에게 준다.",
+                "A는 찾기 시작하는 곳에 열쇠를 놓기 쉽게 하고, B는 열쇠를 내려놓을 때의 사정에 맞춰 귀가할 때의 행동을 바꾼다.",
+                "A는 집에 돌아올 때 손에 든 짐을 종류별로 적고, B는 열쇠가 발견된 곳부터 차례로 둘 곳을 늘린다.",
+                "A는 요일마다 찾는 순서를 바꾸고, B는 가족 중 누가 열쇠를 찾았는지에 따라 담당을 정한다."
+              ]
+            },
+            "id": {
+              "q": "Apa yang dilakukan A dan B untuk mengurangi waktu yang dihabiskan untuk mencari kunci?",
+              "choices": [
+                "A mencari penyebab topi menutupi kunci, sedangkan B memberi keluarga wadah untuk diletakkan di dekat sayuran.",
+                "A memudahkan penyimpanan di tempat pencarian biasa dimulai, sedangkan B menyesuaikan gerakan ketika pulang dengan keadaan saat kunci ditaruh.",
+                "A mencatat bawaan saat pulang berdasarkan jenisnya, sedangkan B menambah tempat penyimpanan menurut urutan lokasi ditemukannya kunci.",
+                "A mengganti urutan pencarian berdasarkan hari, sedangkan B membagi tugas berdasarkan siapa yang menemukan kunci."
+              ]
+            },
+            "th": {
+              "q": "A และ B ใช้วิธีใดเพื่อลดเวลาในการหากุญแจ",
+              "choices": [
+                "A ตรวจสอบสาเหตุที่หมวกบังกุญแจ ส่วน B แจกจานให้คนในบ้านเอาไปวางใกล้ผัก",
+                "A จัดจุดที่มักเริ่มหาให้วางกุญแจได้สะดวก ส่วน B ใช้ข้อมูลตอนวางกุญแจจากมือมาปรับสิ่งที่ทำเมื่อกลับบ้าน",
+                "A จดแยกประเภทของที่ถือมากลับบ้าน ส่วน B เพิ่มที่วางกุญแจทีละแห่งตามลำดับสถานที่ที่เคยเจอ",
+                "A เปลี่ยนลำดับการค้นหาตามวันในสัปดาห์ ส่วน B กำหนดผู้รับผิดชอบจากคนที่เจอกุญแจ"
+              ]
+            },
+            "hi": {
+              "q": "चाबी खोजने में लगने वाला समय घटाने के लिए A और B क्या-क्या करते हैं?",
+              "choices": [
+                "A जाँचता है कि टोपियाँ चाबी को क्यों छिपाती हैं, जबकि B परिवार को सब्ज़ियों के पास रखने के लिए तश्तरी देता है।",
+                "A जिस जगह से खोज शुरू होती है वहाँ चाबी रखना आसान बनाता है, जबकि B चाबी हाथ से रखते समय की स्थिति देखकर घर लौटने के बाद की गतिविधि में बदलाव करता है।",
+                "A वापसी के समय सामान की किस्मों का लेखा रखता है, जबकि B चाबी जहाँ-जहाँ मिली, उसी क्रम में रखने की जगहें बढ़ाता है।",
+                "A अलग-अलग दिनों में खोज का क्रम बदलता है, जबकि B चाबी ढूँढ़ने वाले परिवार के सदस्य के आधार पर ज़िम्मेदारी बाँटता है।"
+              ]
+            },
+            "bn": {
+              "q": "চাবি খোঁজার সময় কমাতে A আর B কে কী উপায় নেন?",
+              "choices": [
+                "A টুপি কীভাবে চাবি ঢেকে দেয় তা খতিয়ে দেখেন, আর B সবজির কাছে রাখার বাটি পরিবারকে দেন।",
+                "A যেখানে প্রথম খোঁজেন সেখানে চাবি রাখা সহজ করেন, আর B চাবি হাত থেকে রাখার সময়কার পরিস্থিতি দেখে বাড়ি ফেরার মুহূর্তের কাজ বদলান।",
+                "A ফেরার সময় কী ধরনের জিনিস আনেন তা আলাদা করে লেখেন, আর B যেখানে চাবি পাওয়া গেছে সেই ক্রমে রাখার জায়গা বাড়ান।",
+                "A বারভেদে খোঁজার ক্রম বদলান, আর B পরিবারের মধ্যে যে চাবি খুঁজে পায়, তাকে দায়িত্ব দেন।"
+              ]
+            },
+            "my": {
+              "q": "သော့ရှာရသည့်အချိန် လျှော့ချရန် A နှင့် B တို့က ဘာနည်းလမ်း သုံးသနည်း။",
+              "choices": [
+                "A က ဦးထုပ်များ သော့ကို ဖုံးနေသည့် အကြောင်းရင်းကို စုံစမ်းပြီး B က ဟင်းသီးဟင်းရွက်အနီး ထားရန် ပန်းကန်တစ်လုံး မိသားစုကို ပေးသည်။",
+                "A က စရှာလေ့ရှိသည့်နေရာမှာ သော့ထားရလွယ်အောင် လုပ်ပြီး B က သော့ကို လက်မှချချိန်၏ အခြေအနေကို သိအောင်လုပ်၍ အိမ်ပြန်ရောက်စဉ် လုပ်ပုံကို ပြောင်းသည်။",
+                "A က အိမ်ပြန်ချိန် ကိုင်လာသော ပစ္စည်းကို အမျိုးအစားခွဲမှတ်ပြီး B က သော့တွေ့ခဲ့သော နေရာအလိုက် ထားစရာနေရာ တစ်ခုပြီးတစ်ခု တိုးသည်။",
+                "A က နေ့အလိုက် ရှာသည့် အစဉ်ကို ပြောင်းပြီး B က မိသားစုထဲမှ မည်သူ သော့တွေ့သလဲပေါ်မူတည်၍ တာဝန်ခံ သတ်မှတ်သည်။"
+              ]
+            },
+            "zh": {
+              "q": "为了减少找钥匙的时间，A和B各采取什么办法？",
+              "choices": [
+                "A调查帽子遮住钥匙的原因，B给家人一个放在蔬菜旁边的盘子。",
+                "A让最先寻找的地方也便于放钥匙，B从放下钥匙时的情况入手，改变进门时的动作。",
+                "A按种类记录回家时带的东西，B依次在找到过钥匙的各处增设放钥匙的地方。",
+                "A按星期几改变寻找顺序，B根据谁找到了钥匙来分派任务。"
+              ]
+            },
+            "zh2": {
+              "q": "為了減少找鑰匙的時間，A和B各採取什麼辦法？",
+              "choices": [
+                "A調查帽子遮住鑰匙的原因，B給家人一個放在蔬菜旁邊的盤子。",
+                "A讓最先尋找的地方也便於放鑰匙，B從放下鑰匙時的情況入手，改變進門時的動作。",
+                "A按種類記錄回家時帶的東西，B依次在找到過鑰匙的各處增設放鑰匙的地方。",
+                "A按星期幾改變尋找順序，B根據誰找到了鑰匙來分派任務。"
+              ]
+            }
+          }
         },
         {
           "id": "N1-D-T-0010-q2",
@@ -588,9 +1218,167 @@
           "evidence": [
             "翌朝すぐ試せる。",
             "荷物の多い日がもう一度巡るまで待って"
+          ],
+          "i18n": {
+            "en": {
+              "q": "How do A and B differ in how long they look for an effect from the changes?",
+              "choices": [
+                "A observes over a long period, including keys dropped outdoors; B tests whether the change helps the whole family overnight.",
+                "A observes only mornings when the whole family is together; B starts by excluding days without shopping.",
+                "A looks at weekly changes in what people carry; B examines the family's reaction just after the keys are found.",
+                "A focuses on saving effort the following morning; B watches as far as the next occasion when someone comes back with lots to carry."
+              ]
+            },
+            "ne": {
+              "q": "उपायको प्रभाव हेर्न A र B ले कति समयलाई ध्यान दिन्छन्?",
+              "choices": [
+                "A ले बाहिर साँचो खसाएका घटनासमेत लामो समय हेर्छन् र B ले एक रातमै सबै परिवारमा असर पर्छ कि भनेर हेर्छन्।",
+                "A ले परिवार सँगै भएको बिहान मात्रै हेर्छन् र B ले किनमेल नभएका दिन पहिल्यै हटाएर मूल्याङ्कन गर्छन्।",
+                "A ले हरेक साता सामान कति घटबढ हुन्छ हेर्छन् र B ले साँचो भेट्नेबित्तिकै परिवारको प्रतिक्रिया के हुन्छ हेर्छन्।",
+                "A ले अर्को बिहानको समयको नोक्सानी घट्छ कि भनेर हेर्छन् र B ले धेरै सामान लिएर फेरि कोही घर फर्किँदासम्म हेर्छन्।"
+              ]
+            },
+            "vi": {
+              "q": "A và B khác nhau thế nào về khoảng thời gian theo dõi hiệu quả?",
+              "choices": [
+                "A theo dõi lâu, tính cả lần làm rơi ở ngoài, còn B kiểm tra sau một đêm xem có hiệu quả với cả nhà không.",
+                "A chỉ quan sát sáng cả nhà có mặt, còn B loại ngày không đi mua đồ trước khi đánh giá.",
+                "A nhìn số đồ mang về tăng giảm từng tuần, còn B xem phản ứng của gia đình ngay sau khi tìm thấy chìa khóa.",
+                "A chú ý xem có bớt phí công vào sáng hôm sau không, còn B quan sát đến lần tiếp theo về nhà với nhiều đồ."
+              ]
+            },
+            "ko": {
+              "q": "대책의 효과를 살필 때 A와 B가 보는 시간 범위는 어떻게 다른가?",
+              "choices": [
+                "A는 야외에서 떨어뜨린 사례까지 오래 관찰하고, B는 하룻밤 사이에 가족 모두에게 효과가 나타나는지 알아본다.",
+                "A는 가족이 다 모인 아침만 관찰하고, B는 장을 보지 않은 날을 먼저 빼고 평가한다.",
+                "A는 주마다 짐이 얼마나 늘고 줄었는지 보고, B는 열쇠를 찾은 직후의 가족 반응을 조사한다.",
+                "A는 다음 날 아침의 시간 낭비를 줄일 수 있는지에 주목하고, B는 짐을 많이 들고 오는 날이 다시 올 때까지 본다."
+              ]
+            },
+            "id": {
+              "q": "Apa perbedaan rentang waktu yang dilihat A dan B untuk menilai hasil tindakan mereka?",
+              "choices": [
+                "A mengamati dalam waktu lama termasuk kejadian kunci jatuh di luar, sedangkan B melihat apakah tindakan itu berhasil bagi semua anggota keluarga dalam semalam.",
+                "A hanya mengamati pagi ketika seluruh keluarga hadir, sedangkan B lebih dahulu mengecualikan hari-hari tanpa belanja.",
+                "A melihat kenaikan dan penurunan jumlah bawaan setiap minggu, sedangkan B melihat tanggapan keluarga segera setelah kunci ditemukan.",
+                "A melihat apakah waktu yang terbuang dapat dikurangi keesokan paginya, sedangkan B menunggu hingga ada yang kembali pulang dengan banyak bawaan."
+              ]
+            },
+            "th": {
+              "q": "A และ B พิจารณาผลของวิธีแก้ปัญหาในช่วงเวลาต่างกันอย่างไร",
+              "choices": [
+                "A สังเกตเป็นเวลานานโดยรวมกรณีทำกุญแจหล่นนอกบ้านด้วย ส่วน B ตรวจว่าทุกคนในบ้านเห็นผลภายในคืนเดียวหรือไม่",
+                "A สังเกตแค่เช้าที่ทุกคนอยู่พร้อมกัน ส่วน B ตัดวันที่ไม่ได้ซื้อของออกก่อนประเมิน",
+                "A ดูว่าปริมาณของที่ถือเปลี่ยนไปอย่างไรในแต่ละสัปดาห์ ส่วน B ดูปฏิกิริยาของคนในบ้านทันทีที่เจอกุญแจ",
+                "A สนใจว่าจะลดเวลาที่เสียไปในเช้าวันถัดไปได้หรือไม่ ส่วน B ดูไปจนถึงตอนที่กลับบ้านพร้อมของเยอะอีกครั้ง"
+              ]
+            },
+            "hi": {
+              "q": "उपाय का असर देखने के लिए A और B अलग-अलग कितना समय देखते हैं?",
+              "choices": [
+                "A बाहर चाबी गिरने की घटनाओं समेत लंबे समय तक देखता है, जबकि B जाँचता है कि क्या एक रात में पूरे परिवार पर असर पड़ा।",
+                "A केवल उस सुबह देखता है जब पूरा परिवार साथ हो, जबकि B बिना खरीदारी वाले दिन पहले ही निकाल देता है।",
+                "A हर हफ़्ते सामान कम या ज़्यादा होने पर ध्यान देता है, जबकि B चाबी मिलते ही परिवार की प्रतिक्रिया देखता है।",
+                "A देखता है कि अगली सुबह समय की बर्बादी कम होगी या नहीं, जबकि B तब तक देखता है जब तक दोबारा ढेर सारा सामान लेकर कोई घर न लौटे।"
+              ]
+            },
+            "bn": {
+              "q": "ব্যবস্থার ফল দেখতে A এবং B কতটা সময় ধরেন?",
+              "choices": [
+                "A বাইরে চাবি ফেলার ঘটনাও ধরে দীর্ঘ সময় দেখেন, আর B এক রাতেই সবার ক্ষেত্রে ফল হয় কি না দেখেন।",
+                "A শুধু সকালে সবাই একসঙ্গে থাকলে দেখেন, আর B বাজার না করার দিন প্রথমে বাদ দেন।",
+                "A সপ্তাহে সপ্তাহে জিনিসের পরিমাণ বদলায় কি না দেখেন, আর B চাবি পাওয়ার পরই পরিবারের প্রতিক্রিয়া দেখেন।",
+                "A পরের সকালের সময়ের অপচয় কমবে কি না দেখেন, আর B আবার বেশি জিনিস নিয়ে ফেরা পর্যন্ত দেখেন।"
+              ]
+            },
+            "my": {
+              "q": "နည်းလမ်း၏ အကျိုးသက်ရောက်မှုကို လေ့လာမည့် အချိန်အပိုင်းအခြား A နှင့် B တို့ ဘာကွာသနည်း။",
+              "choices": [
+                "A က အပြင်တွင် သော့ကျခဲ့သော ဖြစ်ရပ်များပါ ထည့်၍ ကြာကြာ စောင့်ကြည့်ပြီး B က တစ်ညအတွင်း မိသားစုဝင်တိုင်းအတွက် အကျိုးရှိမရှိ လေ့လာသည်။",
+                "A က မိသားစုဝင် အားလုံးစုံသော မနက်ခင်းများကိုသာ လေ့လာပြီး B က ဈေးမဝယ်ခဲ့သော နေ့များကို အရင်ဖယ်၍ အကဲဖြတ်သည်။",
+                "A က အထုပ်အပိုးပမာဏ တစ်ပတ်နှင့်တစ်ပတ် ပြောင်းလဲပုံကို ကြည့်ပြီး B က သော့ရှာတွေ့ပြီးချင်း မိသားစုဝင်များ၏ တုံ့ပြန်မှုကို လေ့လာသည်။",
+                "A က နောက်မနက်မှာ အချိန်ကုန်သက်သာမသက်သာ အာရုံစိုက်ပြီး B က အထုပ်အပိုးများနှင့် အိမ်ပြန်လာမည့် နောက်တစ်ကြိမ်အထိ စောင့်ကြည့်သည်။"
+              ]
+            },
+            "zh": {
+              "q": "两人观察措施效果的时间跨度有何不同？",
+              "choices": [
+                "A长时间观察，包括把钥匙掉在户外的情况，B调查措施能否一夜之间对全家奏效。",
+                "A只观察全家都在的早晨，B评估前先排除没去购物的日子。",
+                "A了解每周随身物品的增减，B调查家人刚找到钥匙时的反应。",
+                "A关注能否减少第二天早晨浪费的时间，B观察至下次再次带着很多东西回家时。"
+              ]
+            },
+            "zh2": {
+              "q": "兩人觀察措施效果的時間跨度有何不同？",
+              "choices": [
+                "A長時間觀察，包括把鑰匙掉在戶外的情況，B調查措施能否一夜之間對全家奏效。",
+                "A只觀察全家都在的早晨，B評估前先排除沒去購物的日子。",
+                "A瞭解每週隨身物品的增減，B調查家人剛找到鑰匙時的反應。",
+                "A關注能否減少第二天早晨浪費的時間，B觀察至下次再次帶著很多東西回家時。"
+              ]
+            }
+          }
+        }
+      ],
+      "i18n": {
+        "en": {
+          "body": [
+            "A  In the morning I cannot find my house keys. Before suggesting that we agree on a place to put them, I started writing down where I began looking each morning and where they actually were. Most days I looked first at the shelf by the front door, but the shelf was covered in hats. So why not move the hats and set a dish for the keys there? You can try it the next morning without checking what day of the week a person came home or what they were wearing. This approach aims to reduce the time lost on that first round of looking. If the trouble of keeping a week's diary prevents you from starting at all, you will never take the first step. I do not think the method can explain days when the keys were dropped outdoors, but it can address a substantial share of the difficulties that occur at home.\nB  Recording where the keys turned up a few times does not show the moment they were put down. I have started asking my family what they were holding in both hands right after getting home, including days when the keys were easy to find. One evening someone came in carrying a large grocery bag, unlocked the door and went straight to the refrigerator. The keys ended up by the vegetables, but not because we wanted a key dish in the kitchen. There are certain days when people in this house have one hand full. Making the keys easier to find the next morning might not help if the next time someone comes home laden with bags, they simply ignore the new dish. I plan to wait until a day with many bags comes around again, then try providing a stand where people can set a bag down before taking out the keys."
+          ]
+        },
+        "ne": {
+          "body": [
+            "A. बिहान घरको साँचो फेला परेन। राख्ने ठाउँ तोकौँ भन्नुअघि मैले हरेक बिहान कहाँबाट खोज्न थालेँ र वास्तवमा कहाँ भेटेँ भनेर लेखेँ। धेरै दिन सुरुमा मूलढोकाको तख्ता हेर्दो रहेछु, तर तख्ता टोपीले भरिएको थियो। त्यसो भए टोपी सारेर त्यहाँ साँचो राख्ने थाल राखे भइहाल्यो। कुन बार घर फर्केको हो वा कस्ता लुगा लगाएर फर्केको हो भनेर नखोजीकनै अर्को बिहान यो उपाय प्रयोग गरेर हेर्न सकिन्छ। यो सर्वेक्षणको उद्देश्य धेरै समय लाग्ने पहिलो खोजीको फन्को छोट्याउनु हो। एक साताको दैनिकी लेख्न झन्झट लागेर सुरु नै नगरे पहिलो पाइला पनि चालिँदैन। यसले बाहिर साँचो खसालेको दिनसमेत व्याख्या गर्छ भन्ने लाग्दैन, तर घरभित्र हुने धेरै समस्यामा काम लाग्छ।\nB. हराएको ठाउँ केही पटक टिपेर मात्रै साँचो हातबाट राख्ने क्षण देखिँदैन। म परिवारलाई घर फर्किनेबित्तिकै दुवै हातमा के थियो भनेर सोध्दै छु, साँचो तुरुन्तै भेटिएका दिनबारे पनि सोध्छु। एक दिन बेलुका ठूलो किनमेलको झोला बोकेर साँचोले मूलढोका खोलेपछि सिधै फ्रिजतिर गएको रहेछ। साँचो तरकारीको छेउमा भेटिनुको कारण भान्सामा थाल चाहिएको भन्ने होइन। यो घरमा कुनै-कुनै बार एक हात भरिएको हुन्छ। अर्को बिहान खोज्न मात्र सजिलो बनाए, फेरि भारी सामान बोकेर फर्केको दिन नयाँ थालै चलाउन नपाइएला। धेरै सामान हुने दिन फेरि नआउन्जेल पर्खेर, साँचो झिक्ने बेलामा झोला एकछिन बिसाउन मिल्ने अडेस राखेर हेर्ने विचार छ।"
+          ]
+        },
+        "vi": {
+          "body": [
+            "A  Buổi sáng không tìm được chìa khóa nhà. Trước khi đề xuất định chỗ để, tôi thử ghi mỗi sáng mình tìm ở đâu đầu tiên và thực ra chìa khóa ở đâu. Nhiều hôm tôi ngó kệ ở cửa trước tiên, trong khi kệ chật kín mũ. Vậy thì chuyển mũ đi rồi đặt một đĩa đựng chìa khóa ở đó là được. Không cần kiểm tra đã về vào thứ mấy hay mặc gì lúc về, sáng hôm sau đã thử được. Cách này nhằm giảm vòng lục tìm đầu tiên vốn tốn thời gian. Nếu ngại ghi nhật ký cả tuần mà không bắt tay vào, thì bước đầu tiên cũng chẳng làm được. Tôi không nghĩ nó giải thích được cả hôm đánh rơi chìa khóa bên ngoài, nhưng xử lý được phần đáng kể những rắc rối xảy ra trong nhà.\nB  Chỉ ghi vài lần nơi tìm thấy chìa khóa chưa cho thấy người ta bỏ chìa khóa xuống vào lúc nào. Tôi hỏi người nhà lúc vừa về họ cầm gì trên cả hai tay, kể cả những hôm tìm thấy chìa khóa ngay. Có hôm chiều về mang túi đồ mua lớn, mở khóa cửa rồi đi thẳng tới tủ lạnh. Chìa khóa nằm cạnh rau không phải vì nhà cần một cái đĩa đựng chìa khóa trong bếp. Trong nhà này có những ngày một tay bận xách đồ. Nếu chỉ làm cho dễ tìm vào sáng hôm sau, lần tới mang nhiều đồ về có khi cũng chẳng dùng cái đĩa mới. Tôi sẽ đợi tới hôm lại phải xách nhiều đồ, rồi thử kê một chỗ để đặt túi xuống trước khi lấy chìa khóa."
+          ]
+        },
+        "ko": {
+          "body": [
+            "A　아침에 집 열쇠가 보이지 않는다. 둘 곳을 정하자고 말하기 전에, 아침마다 어디에서 찾기 시작했고 실제로 어디에 있었는지 적어 보았다. 현관 선반을 먼저 들여다보는 날이 많은데, 선반은 모자로 가득 차 있었다. 그러면 모자를 옮기고 그 자리에 열쇠를 담을 접시를 두면 된다. 무슨 요일에 돌아왔고 어떤 옷을 입고 왔는지까지 조사하지 않아도 다음 날 아침에 곧바로 시험할 수 있다. 이 조사법의 목표는 시간이 드는 첫 탐색을 줄이는 것이다. 일주일 치 일기를 쓰기가 번거로워 아예 손대지 않으면 첫걸음도 못 뗀다. 밖에서 열쇠를 떨어뜨린 날까지 설명할 수 있다고 생각하지는 않지만, 집에서 겪는 문제의 상당 부분은 다룰 수 있다.\nB　잃어버린 장소를 여러 번 적는 것만으로는 열쇠를 손에서 내려놓는 순간이 보이지 않는다. 나는 열쇠를 금방 찾은 날도 포함해, 귀가 직후 두 손의 상태가 어땠는지 가족에게 묻고 있다. 저녁에 큰 장바구니를 들고 들어와 현관문을 연 뒤 냉장고로 곧장 간 날이 있었다. 채소 곁에 열쇠가 있었던 것은 부엌에 열쇠 접시가 필요해서가 아니다. 이 집에는 한 손이 짐으로 차는 요일이 있다. 다음 아침에 찾기 쉽게 만드는 것만으로는 다음에 짐을 많이 들고 들어왔을 때 새 접시를 쓰지 않게 될 수도 있다. 짐 많은 날이 다시 올 때까지 기다렸다가, 열쇠를 꺼내는 단계에서 봉투를 잠깐 내려놓을 받침대를 시험할 생각이다."
+          ]
+        },
+        "id": {
+          "body": [
+            "A. Pada pagi hari, kunci rumah tak ditemukan. Sebelum mengusulkan tempat tetap untuk menyimpannya, setiap pagi saya mencoba mencatat dari mana pencarian dimulai dan di mana kuncinya benar-benar ditemukan. Pada banyak hari, rak di dekat pintu masuk adalah tempat pertama yang dilihat, tetapi rak itu penuh topi. Berarti topinya bisa dipindahkan dan wadah kunci diletakkan di situ. Cara ini bisa dicoba keesokan paginya tanpa perlu menyelidiki hari apa orang itu pulang atau pakaian apa yang dikenakan. Tujuan pengamatan ini adalah mempersingkat putaran pencarian pertama yang menyita waktu. Jika orang enggan memulai karena repot membuat catatan satu minggu, langkah pertama pun tak akan diambil. Saya tidak berharap cara ini menjelaskan kejadian ketika kunci terjatuh di luar, tetapi banyak masalah yang terjadi di dalam rumah bisa ditangani.\nB. Sekadar mencatat beberapa kali tempat kunci hilang tidak menunjukkan bagaimana kunci terlepas dari tangan. Saya bertanya kepada keluarga apa yang sedang mereka pegang di kedua tangan begitu pulang, termasuk pada hari ketika kunci langsung ditemukan. Suatu sore, ada anggota keluarga yang membawa kantong belanja besar. Setelah membuka pintu dengan kunci, ia langsung menuju kulkas. Kuncinya terletak di dekat sayuran bukan karena ia membutuhkan wadah di dapur. Di rumah ini ada hari tertentu ketika satu tangan sudah penuh. Jika hanya memudahkan pencarian pada pagi berikutnya, wadah baru pun mungkin tidak terpakai saat seseorang kembali dengan bawaan besar. Saya berniat menunggu sampai hari dengan banyak bawaan tiba lagi, kemudian mencoba menyediakan tempat untuk meletakkan kantong ketika hendak mengeluarkan kunci."
+          ]
+        },
+        "th": {
+          "body": [
+            "A ตอนเช้าหากุญแจบ้านไม่เจอ ก่อนจะบอกให้ทุกคนตกลงกันว่าจะวางกุญแจที่ไหน ฉันลองจดทุกเช้าว่าเริ่มหาจากที่ใด และจริง ๆ แล้วกุญแจอยู่ที่ไหน หลายวันฉันมองที่ชั้นตรงทางเข้าบ้านเป็นที่แรก แต่ชั้นนั้นเต็มไปด้วยหมวก ถ้าเช่นนั้นก็ย้ายหมวกแล้ววางจานใส่กุญแจตรงนั้นเสีย แม้ไม่ต้องสำรวจว่ากลับมาวันไหนของสัปดาห์หรือใส่เสื้อผ้าอะไรตอนกลับ ก็ลองได้ทันทีในเช้าวันถัดไป วิธีนี้มุ่งลดเวลาที่เสียไปกับการเดินหารอบแรก ถ้าคิดว่าการจดบันทึกให้ครบหนึ่งสัปดาห์ยุ่งยากแล้วไม่ลงมือเลย ก็จะเริ่มก้าวแรกไม่ได้ ฉันไม่ได้คิดว่าวิธีนี้จะอธิบายวันที่ทำกุญแจหล่นนอกบ้านได้ด้วย แต่ช่วยแก้ปัญหาในบ้านได้ไม่น้อย\nB แค่จดสองสามครั้งว่าทำกุญแจหายที่ไหน ยังไม่ทำให้เห็นว่าเราวางกุญแจจากมือตอนไหน ฉันถามคนในบ้านว่ามือทั้งสองข้างกำลังทำอะไรตอนเพิ่งกลับถึงบ้าน โดยรวมวันที่เจอกุญแจทันทีด้วย มีวันหนึ่งตอนเย็น มีคนถือถุงซื้อของใบใหญ่ พอใช้กุญแจเปิดประตูบ้านก็เดินตรงไปที่ตู้เย็น กุญแจไปอยู่ข้างผักเพราะเหตุนี้ ไม่ใช่เพราะอยากมีจานในครัว บ้านนี้มีบางวันในสัปดาห์ที่มือข้างหนึ่งไม่ว่าง แม้จะทำให้หากุญแจง่ายขึ้นในเช้าวันถัดไป แต่กลับบ้านพร้อมของพะรุงพะรังอีกครั้งก็อาจไม่ได้ใช้จานใบใหม่ ฉันจะรอจนถึงวันที่กลับมาพร้อมสัมภาระเยอะอีกครั้ง แล้วลองใช้โต๊ะวางถุงชั่วคราวตอนหยิบกุญแจออกมา"
+          ]
+        },
+        "hi": {
+          "body": [
+            "A. सुबह घर की चाबी नहीं मिलती। उसकी जगह तय करने का प्रस्ताव देने से पहले, मैंने हर सुबह लिखकर देखा कि मैंने कहाँ से खोजना शुरू किया और चाबी वास्तव में कहाँ मिली। कई दिन मैंने सबसे पहले प्रवेश-द्वार के पास वाली शेल्फ़ देखी, लेकिन वह टोपियों से भरी थी। तो टोपियाँ हटाकर वहीं चाबी रखने की तश्तरी रखी जा सकती है। किस दिन या किन कपड़ों में घर लौटे, यह पता किए बिना भी अगली सुबह इसे आज़माया जा सकता है। इस जाँच का लक्ष्य समय लेने वाले खोज के पहले चक्कर को घटाना है। यदि हफ़्ते भर की डायरी लिखना झंझट लगने से कोई शुरू ही न करे, तो पहला कदम भी नहीं उठेगा। यह उपाय बाहर चाबी गिरने वाले दिन की व्याख्या तो नहीं कर सकता, लेकिन घर के भीतर होने वाली बहुत-सी परेशानियों में काम आ सकता है।\nB. चाबी कहाँ गुम हुई, यह कुछ बार लिख लेने से वह क्षण समझ में नहीं आता जब उसे हाथ से रख दिया जाता है। इसलिए घर लौटते ही दोनों हाथों में क्या था, मैं परिवार से यह भी पूछता हूँ, उन दिनों के बारे में भी जब चाबी तुरंत मिल गई। एक शाम परिवार का कोई सदस्य खरीदारी का बड़ा थैला लिए आया, प्रवेश पर चाबी से दरवाज़ा खोला और सीधे फ़्रिज के पास गया। चाबी सब्ज़ियों के पास इसलिए नहीं पड़ी थी कि रसोई में तश्तरी की ज़रूरत थी। इस घर में कुछ दिन ऐसे हैं जब एक हाथ पहले से भरा रहता है। अगर हम केवल अगली सुबह की खोज आसान कर दें तो ढेर सारा सामान लेकर घर आने पर नई तश्तरी फिर भी इस्तेमाल नहीं होगी। मैं ऐसा दिन दोबारा आने तक इंतज़ार करूँगा और उस समय एक छोटी मेज़ आज़माऊँगा जिस पर चाबी निकालते समय थैला रखा जा सके।"
+          ]
+        },
+        "bn": {
+          "body": [
+            "A　সকালে বাড়ির চাবি খুঁজে পাই না। রাখার জায়গা ঠিক করার কথা তোলার আগে, প্রতিদিন প্রথমে কোথায় খুঁজি আর শেষে কোথায় পাই, লিখে দেখলাম। অধিকাংশ দিন প্রথমে দরজার পাশের তাক দেখি, অথচ তা টুপিতে ভরা ছিল। তা হলে টুপি সরিয়ে সেখানে চাবির বাটিটা বসানো যায়। কোন বার ফিরেছি বা কী পোশাক পরে ফিরেছি তা না দেখেও পরের সকালেই পরীক্ষা চলে। খোঁজের প্রথম দফায় যে সময় যায়, সেটাই কমানো এই পদ্ধতির লক্ষ্য। এক সপ্তাহের দিনলিপি বানাতে ঝামেলা হবে বলে হাতই না দিলে প্রথম ধাপটাও নেওয়া হয় না। বাইরে চাবি ফেলার দিনগুলো পর্যন্ত এতে বোঝানো যাবে মনে করি না। তবে ঘরের ভেতরকার সমস্যার অনেকটাই এতে সামলানো যায়।\nB　কয়েকবার কোথায় হারিয়েছে লিখলেই চাবি হাত থেকে রাখার মুহূর্ত ধরা পড়ে না। চাবি তাড়াতাড়ি পাওয়া দিনগুলোও ধরে, বাড়ি ফেরার ঠিক পরে দুই হাতে কী ছিল তা পরিবারের লোকজনকে জিজ্ঞেস করছি। একদিন বিকেলে কেউ বড় বাজারের ব্যাগ নিয়ে দরজা খুলে সোজা ফ্রিজের দিকে গিয়েছিলেন। চাবি সবজির কাছে ছিল মানে রান্নাঘরে চাবির বাটি দরকার ছিল এমন নয়। এই বাড়িতে কিছু নির্দিষ্ট বারে এক হাত ব্যস্ত থাকে। পরের সকালে খুঁজে পাওয়াটুকু সহজ হলেও, পরের বার অনেক জিনিস নিয়ে ফিরলে নতুন বাটিটা ব্যবহার না-ও হতে পারে। আবার বেশি জিনিস নিয়ে ফেরার দিন পর্যন্ত অপেক্ষা করে এমন একটি তাক পরীক্ষা করতে চাই, যেখানে চাবি বের করার সময় একবার ব্যাগটা রাখা যাবে।"
+          ]
+        },
+        "my": {
+          "body": [
+            "A မနက်ခင်းတွင် အိမ်သော့ ရှာမတွေ့။ သော့ထားမည့်နေရာ သတ်မှတ်ရန် မဆိုမီ မနက်တိုင်း ဘယ်နေရာက စရှာခဲ့သလဲ၊ လက်တွေ့တွင် ဘယ်နေရာ၌ တွေ့ခဲ့သလဲဆိုသည်ကို ရေးကြည့်ခဲ့သည်။ အိမ်အဝင်ဝရှိ စင်ပေါ်ကို အရင်ဆုံး ကြည့်မိသော နေ့များသော်လည်း ထိုစင်သည် ဦးထုပ်များနှင့် ပြည့်နေသည်။ သို့ဆိုလျှင် ဦးထုပ်များကို ရွှေ့ပြီး သော့ထည့်မည့် ပန်းကန်လုံးကို ထိုနေရာတွင် ထားလိုက်ရုံပင်။ ဘယ်နေ့က အိမ်ပြန်ရောက်လာသည်၊ ဘာအဝတ်အစား ဝတ်ထားသည်အထိ မစုံစမ်းဘဲ နောက်မနက် ချက်ချင်း စမ်းကြည့်နိုင်သည်။ ဤစုံစမ်းနည်းက အချိန်ကုန်သည့် ပထမတစ်ပတ်လည် ရှာဖွေမှုကို လျှော့ချရန် ရည်ရွယ်သည်။ တစ်ပတ်စာ မှတ်တမ်းရေးရတာ ပင်ပန်းမည်ဆိုပြီး မစတင်ဖြစ်လျှင် ပထမခြေလှမ်းပင် လှမ်းနိုင်မည် မဟုတ်ပေ။ အပြင်တွင် သော့ကျခဲ့သောနေ့များကိုပါ ရှင်းပြနိုင်မည်ဟု မထင်သော်လည်း အိမ်ထဲ၌ ကြုံရသော အခက်အခဲများ၏ အတော်များများကို ဖြေရှင်းပေးနိုင်သည်။\nB သော့ပျောက်သည့် နေရာကို အကြိမ်အနည်းငယ် မှတ်ထားရုံဖြင့် သော့ကို လက်မှချလိုက်သော အခိုက်အတန့်ကို သိနိုင်မည် မဟုတ်ပါ။ သော့ကို ချက်ချင်း တွေ့သည့်နေ့များပါ ထည့်ပြီး အိမ်ရောက်ရောက်ချင်း လက်နှစ်ဖက်တွင် ဘာကိုင်ထားခဲ့သလဲ မိသားစုဝင်များကို မေးခဲ့သည်။ ညနေဘက် ဈေးဝယ်အိတ်ကြီးကို ကိုင်လျက် အိမ်တံခါးကို သော့ဖွင့်ပြီး ရေခဲသေတ္တာဆီ တန်းသွားခဲ့သောနေ့ ရှိခဲ့သည်။ သော့က ဟင်းသီးဟင်းရွက်ဘေး ရောက်သွားတာ မီးဖိုချောင်ထဲ ပန်းကန်လိုချင်သောကြောင့် မဟုတ်ပါ။ ဤအိမ်တွင် တစ်ပတ်တာ၏ အချို့နေ့များ၌ လက်တစ်ဖက် မအားတတ်ပေ။ နောက်မနက် ရှာရလွယ်အောင်သာ ပြင်လိုက်လျှင် နောက်တစ်ကြိမ် အထုပ်အပိုးများစွာနှင့် အိမ်ပြန်လာချိန်မှာ ပန်းကန်အသစ်ကို သုံးဖြစ်ချင်မှ သုံးဖြစ်မည်။ အထုပ်အပိုးများသောနေ့ ထပ်ရောက်လာသည့်အထိ စောင့်ပြီး သော့ထုတ်ချိန်တွင် အိတ်ကို ခဏတင်နိုင်မည့် စားပွဲတစ်လုံး သုံးကြည့်မည်။"
+          ]
+        },
+        "zh": {
+          "body": [
+            "A　早上找不到家门钥匙。我还没提出要固定放钥匙的位置，就先记了记每天早上从哪儿开始找，实际又是在哪儿找到的。有很多天我先看玄关的架子，可那上面摆满了帽子。既然这样，把帽子挪开，在那里放个钥匙盘就行了。即使不去调查是星期几回的家、回来时穿什么衣服，第二天早上也能马上试试。这样观察，就是为了减少第一轮四处寻找所耗的时间。要是嫌记一周日记麻烦而迟迟不动手，连第一步都迈不出去。我觉得这个方法解释不了钥匙掉在外面的日子，但能解决家里的相当一部分麻烦。\nB　只记几次钥匙丢在哪儿，看不见放下钥匙时发生了什么。我也会把马上就找到钥匙的日子纳入调查，问家人进门后双手都在忙什么。有一次，家人傍晚拎着大购物袋，用钥匙开门后直奔冰箱。钥匙之所以放在蔬菜旁边，并不是因为厨房需要一个钥匙盘，而是因为在这个家里，每到某些日子，进门时总有一只手腾不出来。只想让第二天早上更容易找到钥匙，下次提着大包回来时也可能用不上新盘子。我打算等下一次提着很多东西回家的时候，试试在掏钥匙的地方设张台子，让人能先把袋子放一下。"
+          ]
+        },
+        "zh2": {
+          "body": [
+            "A　早上找不到家門鑰匙。我還沒提出要固定放鑰匙的位置，就先記了記每天早上從哪兒開始找，實際又是在哪兒找到的。有很多天我先看玄關的架子，可那上面擺滿了帽子。既然這樣，把帽子挪開，在那裡放個鑰匙盤就行了。即使不去調查是星期幾回的家、回來時穿什麼衣服，第二天早上也能馬上試試。這樣觀察，就是為了減少第一輪四處尋找所耗的時間。要是嫌記一週日記麻煩而遲遲不動手，連第一步都邁不出去。我覺得這個方法解釋不了鑰匙掉在外面的日子，但能解決家裡的相當一部分麻煩。\nB　只記幾次鑰匙丟在哪兒，看不見放下鑰匙時發生了什麼。我也會把馬上就找到鑰匙的日子納入調查，問家人進門後雙手都在忙什麼。有一次，家人傍晚拎著大購物袋，用鑰匙開門後直奔冰箱。鑰匙之所以放在蔬菜旁邊，並不是因為廚房需要一個鑰匙盤，而是因為在這個家裡，每到某些日子，進門時總有一隻手騰不出來。只想讓第二天早上更容易找到鑰匙，下次提著大包回來時也可能用不上新盤子。我打算等下一次提著很多東西回家的時候，試試在掏鑰匙的地方設張臺子，讓人能先把袋子放一下。"
           ]
         }
-      ]
+      }
     },
     {
       "id": "N1-D-T-0011",

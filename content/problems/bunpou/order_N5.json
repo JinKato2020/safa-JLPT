@@ -3029,51 +3029,51 @@
     },
     {
       "id": "N5-G-N-0060",
-      "stem": "昨日（きのう） ＿ ★ ＿ ＿ 暑（あつ）いです。",
+      "stem": "昨日（きのう）も暑（あつ）かったです。今日（きょう） ★ ＿ ＿ ＿ 。",
       "question": "★ に入るものはどれですか。",
-      "answer": "今日（きょう）",
+      "answer": "も",
       "choices": [
         "も",
-        "今日（きょう）",
-        "も",
-        "ずっと"
+        "とても",
+        "暑（あつ）い",
+        "です"
       ],
       "i18n": {
         "ja": {
-          "explain": "昨日（きのう） も 今日（きょう） も ずっと 暑（あつ）いです。"
+          "explain": "昨日（きのう）も暑（あつ）かったです。今日（きょう）もとても暑（あつ）いです。"
         },
         "en": {
-          "explain": "It has been hot all day yesterday and today."
+          "explain": "It was hot yesterday too. It is very hot today too."
         },
         "ne": {
-          "explain": "हिजो पनि र आज पनि दिनभर गर्मी छ।"
+          "explain": "हिजो पनि गर्मी थियो। आज पनि निकै गर्मी छ।"
         },
         "id": {
-          "explain": "Kemarin dan hari ini, cuacanya terus-menerus panas."
+          "explain": "Kemarin juga panas. Hari ini juga sangat panas."
         },
         "th": {
-          "explain": "เมื่อวานก็ร้อน วันนี้ก็ยังร้อนอยู่เลย"
+          "explain": "เมื่อวานก็ร้อน วันนี้ก็ร้อนมากเหมือนกัน"
         },
         "zh": {
-          "explain": "昨天和今天都一直很热。"
+          "explain": "昨天也很热。今天也很热。"
         },
         "zh2": {
-          "explain": "昨天和今天都一直很熱。"
+          "explain": "昨天也很熱。今天也很熱。"
         },
         "bn": {
-          "explain": "গতকালও আজ সারাদিন গরম।"
+          "explain": "গতকালও গরম ছিল। আজও খুব গরম।"
         },
         "ko": {
-          "explain": "어제도 오늘도 계속 덥습니다."
+          "explain": "어제도 더웠습니다. 오늘도 아주 덥습니다."
         },
         "vi": {
-          "explain": "Hôm qua và hôm nay trời đều nóng suốt."
+          "explain": "Hôm qua cũng nóng. Hôm nay cũng rất nóng."
         },
         "my": {
-          "explain": "မနေ့ကရော ဒီနေ့ပါ ပူလိုက်တာ။"
+          "explain": "မနေ့ကလည်း ပူခဲ့တယ်။ ဒီနေ့လည်း အရမ်းပူတယ်။"
         },
         "hi": {
-          "explain": "कल भी और आज भी लगातार गर्मी है।"
+          "explain": "कल भी गर्मी थी। आज भी बहुत गर्मी है।"
         }
       },
       "pointId": "n5-g-34",

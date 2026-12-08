@@ -3,7 +3,18 @@
   "level": "N2",
   "daimon": "tougou_dokkai",
   "languages": [
-    "ja"
+    "bn",
+    "en",
+    "hi",
+    "id",
+    "ja",
+    "ko",
+    "my",
+    "ne",
+    "th",
+    "vi",
+    "zh",
+    "zh2"
   ],
   "items": [
     {
@@ -446,7 +457,108 @@
           "evidence": [
             "その作品の伝わり方を確かめる材料",
             "同じ場面をどのように伝え直せたか"
-          ]
+          ],
+          "i18n": {
+            "en": {
+              "q": "What purpose do A and B share in playing the recordings for others?",
+              "choices": [
+                "To learn how a story comes across through the voice.",
+                "To increase the number of recordings they can release.",
+                "To have the listeners decide how fast the reading should be.",
+                "To keep only the recording with the most even delivery."
+              ]
+            },
+            "ne": {
+              "q": "A र B दुवैले अरूलाई रेकर्ड सुनाउनुको साझा उद्देश्य के हो?",
+              "choices": [
+                "स्वरबाट कथा कसरी बुझिन्छ भन्ने जान्नु।",
+                "सार्वजनिक गर्न सकिने रेकर्डको सङ्ख्या बढाउनु।",
+                "वाचनको गति श्रोतालाई तोक्न लगाउनु।",
+                "सबैभन्दा स्थिर स्वर भएको रेकर्ड मात्रै पछिका लागि राख्नु।"
+              ]
+            },
+            "vi": {
+              "q": "A và B có chung mục đích gì khi cho người khác nghe bản thu?",
+              "choices": [
+                "Biết câu chuyện được truyền tải thế nào qua giọng đọc.",
+                "Tăng số bản thu có thể công bố.",
+                "Để người nghe quyết định tốc độ đọc.",
+                "Chỉ lưu lại giọng đọc ổn định nhất."
+              ]
+            },
+            "ko": {
+              "q": "A와 B가 녹음을 다른 사람에게 들려주는 공통 목적은 무엇인가?",
+              "choices": [
+                "목소리를 통해 이야기가 어떻게 전달되는지 알아보는 것.",
+                "공개할 수 있는 녹음의 수를 늘리는 것.",
+                "낭독 속도를 듣는 사람에게 정해 달라고 하는 것.",
+                "가장 안정된 목소리만 후에 남기는 것."
+              ]
+            },
+            "id": {
+              "q": "Apa tujuan yang sama bagi A dan B ketika memperdengarkan rekaman kepada orang lain?",
+              "choices": [
+                "Mengetahui bagaimana cerita tersampaikan melalui suara.",
+                "Menambah jumlah rekaman yang bisa diterbitkan.",
+                "Meminta pendengar menentukan kecepatan pembacaan.",
+                "Menyimpan hanya suara yang paling stabil."
+              ]
+            },
+            "th": {
+              "q": "A และ B ให้คนอื่นฟังเสียงบันทึกด้วยจุดประสงค์ใดที่เหมือนกัน",
+              "choices": [
+                "เพื่อรู้ว่าเสียงสื่อเรื่องราวไปถึงผู้ฟังอย่างไร",
+                "เพื่อเพิ่มจำนวนไฟล์เสียงที่เผยแพร่ได้",
+                "เพื่อให้ผู้ฟังเป็นคนกำหนดความเร็วในการอ่าน",
+                "เพื่อเก็บไว้เพียงเสียงที่คงที่ที่สุด"
+              ]
+            },
+            "hi": {
+              "q": "A और B लोगों को रिकॉर्डिंग किस समान उद्देश्य से सुनाते हैं?",
+              "choices": [
+                "यह जानने के लिए कि कहानी आवाज़ के माध्यम से कैसे पहुँचती है।",
+                "प्रकाशित की जा सकने वाली रिकॉर्डिंग की संख्या बढ़ाने के लिए।",
+                "श्रोताओं से पाठ की गति तय करवाने के लिए।",
+                "केवल सबसे स्थिर आवाज़ वाली रिकॉर्डिंग भविष्य के लिए रखने के लिए।"
+              ]
+            },
+            "bn": {
+              "q": "A আর B দুজনই অন্যদের রেকর্ড শোনান কোন উদ্দেশ্যে?",
+              "choices": [
+                "কণ্ঠের মাধ্যমে গল্প কীভাবে বোঝা যাচ্ছে, জানতে।",
+                "প্রকাশ করা যাবে এমন রেকর্ডের সংখ্যা বাড়াতে।",
+                "শ্রোতাকে দিয়ে পাঠের গতি ঠিক করাতে।",
+                "পরে শুধু সবচেয়ে স্থির কণ্ঠটি রেখে দিতে।"
+              ]
+            },
+            "my": {
+              "q": "A နှင့် B တို့ အသံဖိုင်ကို အခြားသူများအား နားထောင်ခိုင်းရသည့် တူညီသော ရည်ရွယ်ချက်မှာ အဘယ်နည်း။",
+              "choices": [
+                "အသံဖြင့် ဇာတ်လမ်းကို နားထောင်သူထံ မည်သို့ ပေးပို့နိုင်သည်ကို သိရန်။",
+                "ထုတ်ပြနိုင်သည့် အသံဖိုင် အရေအတွက် တိုးရန်။",
+                "ရွတ်ဖတ်နှုန်းကို နားထောင်သူအား ဆုံးဖြတ်စေရန်။",
+                "အတည်ငြိမ်ဆုံး အသံကိုသာ နောင်အတွက် သိမ်းထားရန်။"
+              ]
+            },
+            "zh": {
+              "q": "A和B让别人听录音的共同目的是什么？",
+              "choices": [
+                "了解声音是怎样传达故事的。",
+                "增加能公开的录音数量。",
+                "让听众决定朗读的速度。",
+                "只保留声音最稳定的版本。"
+              ]
+            },
+            "zh2": {
+              "q": "A和B讓別人聽錄音的共同目的是什麼？",
+              "choices": [
+                "瞭解聲音是怎樣傳達故事的。",
+                "增加能公開的錄音數量。",
+                "讓聽眾決定朗讀的速度。",
+                "只保留聲音最穩定的版本。"
+              ]
+            }
+          }
         },
         {
           "id": "N2-D-T-0008-q2",
@@ -467,9 +579,167 @@
           "evidence": [
             "録った月のうちに一度出す",
             "数か月後の録音を添えてから公開したい"
+          ],
+          "i18n": {
+            "en": {
+              "q": "How do A and B differ on when to evaluate a recording?",
+              "choices": [
+                "A listens closely only after repeating the exercise, while B examines only the first attempt.",
+                "A examines it as soon as it is made, while B does so after producing multiple versions.",
+                "A waits for the voice to stabilize, while B listens again just before finishing.",
+                "A waits until after release, while B asks for opinions before making a recording."
+              ]
+            },
+            "ne": {
+              "q": "रेकर्डको मूल्याङ्कन गर्ने समयबारे A र B कसरी फरक छन्?",
+              "choices": [
+                "A ले पटकपटक अभ्यासपछि सुन्छन्, जबकि B ले पहिलो रेकर्ड मात्र ध्यानपूर्वक सुन्छन्।",
+                "A ले रेकर्ड तयार हुनेबित्तिकै जाँच्छन्, जबकि B ले थप संस्करण बनेपछि समीक्षा गर्छन्।",
+                "A ले स्वर स्थिर भएपछि फेरि सुन्छन्, जबकि B ले काम पूरा हुने ठीकअघि सुन्छन्।",
+                "A ले सार्वजनिक गरेपछि पर्खन्छन्, जबकि B ले रेकर्ड गर्नुअघि राय लिन्छन्।"
+              ]
+            },
+            "vi": {
+              "q": "A và B khác nhau thế nào về thời điểm đánh giá bản thu?",
+              "choices": [
+                "A nghe kỹ sau nhiều lần luyện, còn B chỉ nghe kỹ bản đầu tiên.",
+                "A xem xét ngay sau khi thu, còn B đánh giá sau khi đã có nhiều phiên bản.",
+                "A chờ giọng ổn định, còn B nghe lại ngay trước khi hoàn thành.",
+                "A đợi sau khi công bố, còn B hỏi ý kiến trước khi thu."
+              ]
+            },
+            "ko": {
+              "q": "녹음을 평가하는 시점에서 A와 B는 어떻게 다른가?",
+              "choices": [
+                "A는 반복한 뒤, B는 첫 녹음만 자세히 듣는다.",
+                "A는 제작 직후, B는 여러 판을 만든 뒤 검토한다.",
+                "A는 목소리가 안정된 뒤, B는 완성 직전에 다시 듣는다.",
+                "A는 공개한 뒤 기다리고, B는 녹음 전에 의견을 듣는다."
+              ]
+            },
+            "id": {
+              "q": "Apa perbedaan A dan B mengenai waktu penilaian rekaman?",
+              "choices": [
+                "A menilai setelah latihan berulang, sedangkan B hanya mendengarkan rekaman pertama secara saksama.",
+                "A menilai segera setelah rekaman dibuat, sedangkan B menilai setelah membuat versi tambahan.",
+                "A mendengarkan ulang setelah suaranya stabil, sedangkan B melakukannya sesaat sebelum selesai.",
+                "A menunggu sampai setelah publikasi, sedangkan B meminta tanggapan sebelum merekam."
+              ]
+            },
+            "th": {
+              "q": "A และ B ต่างกันอย่างไรในเรื่องเวลาที่ประเมินเสียงบันทึก",
+              "choices": [
+                "A ฟังละเอียดหลังทำซ้ำ ส่วน B ฟังละเอียดเฉพาะรอบแรก",
+                "A พิจารณาทันทีหลังทำเสร็จ ส่วน B พิจารณาหลังมีหลายฉบับ",
+                "A ฟังใหม่เมื่อน้ำเสียงคงที่ ส่วน B ฟังใหม่ก่อนงานเสร็จ",
+                "A รอหลังเผยแพร่ ส่วน B ขอความเห็นก่อนอัดเสียง"
+              ]
+            },
+            "hi": {
+              "q": "रिकॉर्डिंग का आकलन करने के समय को लेकर A और B में क्या अंतर है?",
+              "choices": [
+                "A बार-बार अभ्यास के बाद, जबकि B केवल पहली रिकॉर्डिंग को ध्यान से सुनता है।",
+                "A रिकॉर्डिंग बनते ही उसकी समीक्षा करता है, जबकि B बाद के रूप तैयार होने पर तुलना करता है।",
+                "A आवाज़ स्थिर होने के बाद दोबारा सुनता है, जबकि B काम पूरा होने के ठीक पहले सुनता है।",
+                "A प्रकाशित करने के बाद प्रतीक्षा करता है, जबकि B रिकॉर्ड करने से पहले राय लेता है।"
+              ]
+            },
+            "bn": {
+              "q": "রেকর্ড মূল্যায়নের সময় নিয়ে A আর B-র মধ্যে কী পার্থক্য?",
+              "choices": [
+                "A কয়েকবার করার পরে খুঁটিয়ে শোনেন, আর B শুধু প্রথমবারেরটি শোনেন।",
+                "A রেকর্ড তৈরির পরপরই দেখেন, আর B একাধিক সংস্করণ তৈরির পরে বিচার করেন।",
+                "A কণ্ঠ স্থির হলে আবার শোনেন, আর B শেষ করার ঠিক আগে।",
+                "A প্রকাশের পরে অপেক্ষা করেন, আর B রেকর্ডের আগেই মতামত চান।"
+              ]
+            },
+            "my": {
+              "q": "အသံဖိုင်ကို အကဲဖြတ်မည့် အချိန်နှင့်ပတ်သက်၍ A နှင့် B ဘာကွာသနည်း။",
+              "choices": [
+                "A က အကြိမ်ကြိမ် ပြန်လုပ်ပြီးမှ၊ B က ပထမအကြိမ်ကိုသာ သေချာ နားထောင်သည်။",
+                "A က အသံသွင်းပြီးချင်း၊ B က မူကွဲများ ဖန်တီးပြီးနောက် သုံးသပ်သည်။",
+                "A က အသံ တည်ငြိမ်ပြီးနောက်၊ B က ပြီးစီးခါနီးတွင် ပြန်နားထောင်သည်။",
+                "A က ထုတ်ပြပြီးနောက် စောင့်သည်။ B က အသံမသွင်းမီ သဘောထား မေးသည်။"
+              ]
+            },
+            "zh": {
+              "q": "在评价录音的时机上，A和B有什么不同？",
+              "choices": [
+                "A反复练习后才仔细听，B只仔细听第一遍。",
+                "A在刚录完时检验，B在有了不同版本后再比较。",
+                "A在声音稳定之后再评价，B在完成前重新听一遍。",
+                "A公开后等待评价，B录音前征求意见。"
+              ]
+            },
+            "zh2": {
+              "q": "在評價錄音的時機上，A和B有什麼不同？",
+              "choices": [
+                "A反覆練習後才仔細聽，B只仔細聽第一遍。",
+                "A在剛錄完時檢驗，B在有了不同版本後再比較。",
+                "A在聲音穩定之後再評價，B在完成前重新聽一遍。",
+                "A公開後等待評價，B錄音前徵求意見。"
+              ]
+            }
+          }
+        }
+      ],
+      "i18n": {
+        "en": {
+          "body": [
+            "A  If you are going to share a reading you performed for fun, it is worth putting it out once in the month it was recorded. I used to keep only recordings made after my delivery had settled down. That made it hard to know where a first-time listener was likely to lose track of the story. When I played a fresh recording to an acquaintance, they told me that a pause I had deliberately lengthened actually made it clearer who was speaking. Reactions before listeners grow accustomed to the other voices can show how the work comes across. I may record it again, but first I want to see whether people can tell who the characters are now. I send the recording without a script and ask listeners to tell me only where they thought the speaker changed. With that record, I can decide precisely what to try next time I practice.\nB  To share my reading as a finished piece, I would keep the original recording, add another one made several months later, and release them together. The first time I merely sped up my delivery, I listened to only one version and assumed that the lines had become clearer. When I compared it with the old recording, I found that moving quickly made several scenes of hesitation between characters sound more alike. A later version is not always better. Asking first-time listeners about these changes may show how I managed to convey the same scene differently. I see no need to compete over how often we release recordings just to assess what is easier to hear."
+          ]
+        },
+        "ne": {
+          "body": [
+            "A. रुचिले गरेको अभिनयपूर्ण वाचनको रेकर्ड सार्वजनिक गर्ने हो भने रेकर्ड गरेकै महिनाभित्र एक पटक सार्वजनिक गर्नु राम्रो हुन्छ। म पहिले स्वर स्थिर भइसकेपछि तयार भएका वाचनहरू मात्रै राख्थेँ, तर त्यसो गर्दा पहिलो पटक सुन्ने व्यक्ति कथाको कुन ठाउँमा अलमलिन्छ भन्ने थाहा हुन छाड्यो। भर्खरको रेकर्ड चिनजानका एक जनालाई सुनाउँदा, मैले जानीजानी पर्खाइ लम्ब्याएको ठाउँमा उल्टै को बोल्दै छ भन्ने अझ स्पष्ट भयो भनेर उनले बताए। श्रोतालाई अरू स्वरको बानी परिसक्नुअघिको प्रतिक्रियाले रचना उनीसम्म कसरी पुग्छ भनेर जाँच्न मद्दत गर्छ। पछि फेरि रेकर्ड गर्नेबारे पनि सोच्दै छु, तर पहिले अहिलेकै रेकर्डमा पात्र चिन्न सकिन्छ कि सकिँदैन भन्ने जान्न चाहन्छु। रेकर्ड पठाउँदा लिखित पाठ नदिई, पात्र फेरिएको जस्तो लागेको ठाउँ मात्र बताउन भन्छु। त्यो टिपोट छ भने अर्को अभ्यासमा के गरेर हेर्ने भन्ने ठोस हुन्छ।\nB. आफ्नो वाचनलाई एउटा रचनाका रूपमा अरूसम्म पुर्‍याउन म सुरुको रेकर्ड नमेटी केही महिनापछिको रेकर्ड पनि जोडेर मात्र सार्वजनिक गर्न चाहन्छु। पहिले वाचनको गति मात्र बढाउँदा मैले एउटा संस्करण मात्रै सुनेर संवाद बुझ्न सजिलो बनाएँ भन्ने ठानेँ। पुरानो संस्करणसँग राखेर सुन्दा छिटो अघि बढेकाले पात्रहरू एकअर्कासामु हिचकिचाउने दृश्यको भिन्नता कम देखिएको रहेछ। पछिल्लो संस्करण सधैँ राम्रो हुँदैन। यो परिवर्तनबारे पहिलो पटक सुन्ने व्यक्तिको पनि प्रतिक्रिया मागे एउटै दृश्यलाई नयाँ तरिकाबाट कसरी सुनाउन सकियो भन्ने देखिन्छ। के सुन्न बढी सजिलो छ भनेर मूल्याङ्कन गर्न सार्वजनिक गर्ने सङ्ख्याको होड लगाउनुपर्दैन भन्ने लाग्छ।"
+          ]
+        },
+        "vi": {
+          "body": [
+            "A  Nếu muốn công bố bản đọc diễn cảm mình làm vì sở thích, nên chia sẻ thử một lần ngay trong tháng thu âm. Trước kia tôi chỉ giữ những bản đọc khi giọng đã ổn định, nhưng làm vậy khó biết người nghe lần đầu dễ mất mạch truyện ở đâu. Khi cho một người quen nghe bản vừa thu, họ bảo ở chỗ tôi mạnh dạn kéo dài khoảng lặng, hóa ra lại dễ nhận ra ai đang nói hơn. Phản ứng khi người nghe còn chưa quen giọng của các nhân vật có thể cho biết câu chuyện đến với họ ra sao. Tôi cũng tính thu lại sau này, nhưng trước hết muốn biết hiện giờ người ta có nhận ra nhân vật không. Khi gửi bản thu, tôi không kèm kịch bản và chỉ nhờ người nghe báo những chỗ họ nghĩ lời thoại đã chuyển sang nhân vật khác. Có ghi chép ấy, lần tập sau tôi sẽ biết cụ thể nên thử điều gì.\nB  Để gửi bản đọc của mình như một tác phẩm, tôi muốn giữ cả bản thu đầu tiên, kèm bản thu vài tháng sau rồi mới chia sẻ. Trước đây khi chỉ tăng tốc độ đọc, tôi nghe riêng một bản và đinh ninh rằng lời thoại rõ hơn. Nghe cạnh bản cũ mới thấy vì đọc nhanh nên sự khác nhau giữa những cảnh các nhân vật ngập ngừng đã giảm đi. Bản sau chưa chắc hay hơn. Hỏi cả người nghe lần đầu về thay đổi ấy có thể giúp thấy mình đã truyền đạt cùng một cảnh theo cách khác được đến đâu. Để đánh giá chỗ nào dễ nghe, tôi không nghĩ phải thi xem ai công bố nhiều lần hơn."
+          ]
+        },
+        "ko": {
+          "body": [
+            "A　취미로 녹음한 낭독을 공개한다면 녹음한 달 안에 한 번 내놓는 것이 좋다. 나는 목소리가 안정된 뒤에 만든 작품만 남겼는데, 그러다 보니 처음 듣는 사람이 이야기의 어느 부분에서 헷갈리기 쉬운지 알 수 없게 됐다. 막 녹음한 것을 지인에게 들려주었더니, 과감하게 쉼을 늘인 부분에서 오히려 누가 말하고 있는지 명확해졌다고 했다. 듣는 사람이 아직 다른 목소리들에 익숙하지 않을 때 보인 반응은 작품이 어떻게 전달되는지를 확인할 자료가 된다. 나중에 다시 녹음할 생각도 있지만, 먼저 지금 상태로 등장인물이 전달되는지 알아보고 싶다. 녹음을 보낼 때 대본은 첨부하지 않고 인물이 바뀌었다고 생각한 부분만 알려 달라고 한다. 그 기록이 있으면 다음 연습에서 무엇을 시험할지 구체적으로 정할 수 있다.\nB　낭독을 한 작품으로 사람들에게 전하려면 처음 녹음한 목소리도 지우지 않고, 몇 달 뒤의 녹음을 더해서 공개하고 싶다. 예전에 속도만 올렸을 때는 한쪽 녹음만 듣고 대사가 더 잘 들리게 됐다고 단정했다. 옛 판과 나란히 들으니, 이야기가 빨리 진행된 만큼 인물들이 서로 머뭇거리는 장면의 차이가 작아졌다. 나중에 만든 판이 항상 더 좋은 것은 아니다. 이 변화에 대해 처음 듣는 사람에게도 소감을 물어보면, 같은 장면을 어떻게 다르게 전달했는지 알 수 있다. 무엇이 듣기 쉬운지 평가하려고 발표 횟수를 겨룰 필요는 없다고 생각한다."
+          ]
+        },
+        "id": {
+          "body": [
+            "A. Jika hendak memublikasikan pembacaan yang dibawakan sebagai hobi, sebaiknya unggah sekali dalam bulan yang sama dengan saat merekamnya. Dulu saya hanya menyimpan rekaman dari saat mutu suara saya sudah stabil. Akibatnya, saya tidak lagi tahu di bagian mana orang yang baru pertama mendengar mudah kebingungan. Ketika saya memperdengarkan rekaman yang baru dibuat kepada seorang kenalan, ia mengatakan bahwa di bagian yang sengaja saya beri jeda lebih panjang, justru lebih jelas siapa yang sedang berbicara. Reaksi pendengar yang belum terbiasa dengan suara-suara lain membantu mengetahui bagaimana karya tersebut tersampaikan. Saya juga mempertimbangkan merekam ulang nantinya, tetapi pertama-tama ingin memeriksa apakah tokoh-tokohnya dapat dikenali dalam versi sekarang. Saat mengirimkan rekaman, saya tidak menyertakan naskah dan hanya meminta pendengar menunjukkan bagian yang menurut mereka menandai pergantian tokoh. Dengan catatan tersebut, saya akan tahu secara konkret apa yang perlu dicoba pada latihan berikutnya.\nB. Agar pembacaan saya sampai kepada orang lain sebagai sebuah karya, saya ingin menyimpan rekaman suara pertama, menambahkan rekaman yang dibuat beberapa bulan kemudian, baru memublikasikannya. Dulu ketika hanya mempercepat pembacaan, saya mendengarkan satu versi saja dan mengira dialognya sudah lebih mudah ditangkap. Ketika saya mendengarkannya berdampingan dengan versi lama, ternyata pembacaan yang lebih cepat memperkecil perbedaan di bagian tokoh-tokohnya saling menunjukkan keraguan. Versi yang lebih baru tidak selalu lebih baik. Jika meminta tanggapan mengenai perubahan ini dari orang yang baru pertama mendengar, kita bisa melihat bagaimana adegan yang sama tersampaikan kembali dengan cara berbeda. Saya rasa kita tidak perlu berlomba memperbanyak publikasi demi menilai bagian mana yang lebih mudah ditangkap."
+          ]
+        },
+        "th": {
+          "body": [
+            "A ถ้าจะเผยแพร่ผลงานอ่านออกเสียงที่แสดงเป็นงานอดิเรก ควรลองเผยแพร่สักครั้งภายในเดือนที่บันทึกเสียงนั้น เมื่อก่อนฉันเก็บไว้แต่ผลงานช่วงที่ควบคุมน้ำเสียงได้คงที่แล้ว แต่พอทำเช่นนั้น ก็ไม่รู้ว่าคนที่ฟังเป็นครั้งแรกมักสับสนตรงไหนของเรื่อง พอลองให้คนรู้จักฟังเสียงที่เพิ่งอัด เขาบอกว่าช่วงที่ฉันตัดสินใจเว้นจังหวะให้ยาวขึ้นกลับทำให้แยกออกชัดเจนกว่าเดิมว่าใครกำลังพูด ปฏิกิริยาของผู้ฟังในช่วงที่ยังไม่คุ้นกับเสียงอื่น ๆ เป็นข้อมูลที่ช่วยดูว่าผลงานสื่อไปถึงผู้ฟังอย่างไร ฉันคิดว่าจะอัดใหม่ภายหลังด้วย แต่ก่อนอื่นอยากรู้ว่าตอนนี้ผู้ฟังแยกตัวละครได้หรือไม่ เวลาส่งไฟล์เสียง ฉันจะไม่แนบบทอ่าน และขอให้ผู้ฟังบอกเฉพาะช่วงที่คิดว่าเปลี่ยนตัวละคร เมื่อมีบันทึกนี้ก็จะรู้ชัดขึ้นว่าควรลองปรับอะไรในการซ้อมครั้งต่อไป\nB ถ้าจะส่งผลงานอ่านออกเสียงของตัวเองให้คนอื่นฟัง ฉันอยากเก็บเสียงที่อัดครั้งแรกไว้ และค่อยเผยแพร่เมื่อมีไฟล์ที่อัดอีกครั้งหลังผ่านไปหลายเดือนมาให้ฟังควบคู่กัน เมื่อก่อนฉันเคยปรับให้ความเร็วในการอ่านสูงขึ้นอย่างเดียว แล้วฟังแค่ฉบับเดียวจึงนึกไปว่าบทพูดฟังง่ายขึ้น แต่พอฟังเทียบกับฉบับเดิม ก็พบว่าการดำเนินเรื่องเร็วขึ้นทำให้ความแตกต่างระหว่างช่วงที่ตัวละครลังเลด้วยกันลดลง ฉบับหลังก็ไม่ได้ดีกว่าเสมอไป ถ้าขอความเห็นเรื่องความเปลี่ยนแปลงนี้จากคนที่เพิ่งเคยฟังด้วย ก็จะมองเห็นว่าเราสื่อฉากเดียวกันในแบบใหม่ได้อย่างไร ฉันคิดว่าไม่จำเป็นต้องแข่งกันว่าใครเผยแพร่บ่อยกว่าเพื่อประเมินว่าส่วนไหนฟังง่าย"
+          ]
+        },
+        "hi": {
+          "body": [
+            "A. अगर शौक़ से अभिनय करते हुए किए गए पाठ की रिकॉर्डिंग प्रकाशित करनी हो, तो जिस महीने उसे रिकॉर्ड किया हो, उसी महीने एक बार जारी करना अच्छा है। पहले मैं केवल उस समय की प्रस्तुतियाँ सहेजता था जब मेरी आवाज़ स्थिर हो गई थी। इससे मैं यह नहीं समझ पाता था कि पहली बार सुनने वाला कहानी के किस हिस्से में उलझ सकता है। मैंने परिचित को ताज़ा रिकॉर्डिंग सुनाई तो उसने कहा कि जिस हिस्से में मैंने जानबूझकर विराम बढ़ाया था, उसमें उलटे वक्ता की पहचान अधिक स्पष्ट हो गई थी। श्रोता को बाकी आवाज़ों की आदत पड़ने से पहले की उसकी प्रतिक्रिया बताती है कि प्रस्तुति उस तक कैसे पहुँच रही है। आगे फिर रिकॉर्ड करने पर भी विचार है, लेकिन पहले देखना है कि वर्तमान रूप में पात्रों की पहचान हो रही है या नहीं। रिकॉर्डिंग भेजते समय मैं स्क्रिप्ट साथ नहीं देता और केवल वे हिस्से बताने को कहता हूँ जहाँ श्रोता को लगा कि पात्र बदल गया है। यह दर्ज हो जाए तो अगले अभ्यास में क्या आज़माना है, स्पष्ट हो जाता है।\nB. अपने पाठ को एक प्रस्तुति के रूप में लोगों तक पहुँचाने के लिए मैं पहली रिकॉर्डिंग भी रखना चाहता हूँ और कुछ महीनों बाद वाली रिकॉर्डिंग साथ जोड़कर ही उसे जारी करना चाहता हूँ। पहले जब मैंने केवल पाठ की गति बढ़ाई थी, तो एक ही रूप सुनकर मान बैठा कि संवाद अधिक साफ़ हो गए हैं। पुराना रूप साथ रखकर सुना तो पता चला कि जल्दी आगे बढ़ने के कारण जिस दृश्य में पात्र एक-दूसरे के सामने हिचकते थे, उसमें उनका अंतर कम उभर रहा था। बाद का रूप हमेशा बेहतर नहीं होता। पहली बार सुनने वालों से भी इस बदलाव पर राय ली जाए, तो पता चलता है कि एक ही दृश्य को नए ढंग से कैसे पहुँचाया गया है। मेरे विचार से क्या अधिक स्पष्ट सुनाई देता है, इसका आकलन करने के लिए बार-बार प्रकाशन करने की होड़ आवश्यक नहीं है।"
+          ]
+        },
+        "bn": {
+          "body": [
+            "A　শখের অভিনয়ভিত্তিক পাঠটি প্রকাশ করতে চাইলে যে মাসে রেকর্ড করেছেন, সেই মাসেই একবার প্রকাশ করুন। আমি আগে কণ্ঠের ভঙ্গি স্থির হওয়ার পরের কাজগুলোই কেবল রেখে দিতাম। তাতে প্রথমবার শুনছেন এমন মানুষ গল্পের কোথায় বিভ্রান্ত হতে পারেন, বোঝা যেত না। নতুন রেকর্ড এক পরিচিতকে শুনিয়ে জানতে পারলাম, যে অংশে সাহস করে বিরতি বাড়িয়েছি, সেখানে উল্টো কে কথা বলছে, আরও স্পষ্ট হয়েছে। শ্রোতা যখন অন্য কণ্ঠগুলোয় এখনো অভ্যস্ত হননি, তখনকার প্রতিক্রিয়া থেকে বোঝা যায় এই কাজ কীভাবে তাঁর কাছে পৌঁছায়। পরে আবার রেকর্ডের কথাও ভাবছি, কিন্তু আগে যাচাই করতে চাই এই মুহূর্তে চরিত্রগুলো বোঝা যাচ্ছে কি না। রেকর্ড পাঠানোর সময় পাণ্ডুলিপি দিই না, কেবল কোথায় চরিত্র বদলেছে বলে মনে হয় তা জানাতে বলি। সে রেকর্ড থাকলে পরের অনুশীলনে কী চেষ্টা করব স্পষ্ট হবে।\nB　নিজের পাঠকে একটি সম্পূর্ণ কাজ হিসেবে মানুষের কাছে পৌঁছাতে প্রথম রেকর্ড মুছব না। বরং কয়েক মাস পরের রেকর্ডটি সঙ্গে দিয়ে দুটো একসঙ্গে প্রকাশ করতে চাই। আগে কেবল পাঠের গতি বাড়িয়ে একটি সংস্করণই শুনেছিলাম, তাই ভেবেছিলাম সংলাপ শোনা সহজ হয়েছে। পুরোনোটির পাশে রেখে শুনে পেলাম, দ্রুত এগোনোর কারণে চরিত্রদের পরস্পরের সামনে দ্বিধার দৃশ্যগুলোর পার্থক্য কম স্পষ্ট। পরের সংস্করণ সব সময় ভালো নয়। প্রথমবার শুনছেন এমন লোকদের কাছেও এই পরিবর্তনের প্রতিক্রিয়া চাইলে, একই দৃশ্য নতুনভাবে কীভাবে বোঝাতে পেরেছি তা ধরা পড়ে। কী শুনতে সুবিধা তা বিচার করার জন্য কতবার প্রকাশ করেছি, তার প্রতিযোগিতা করার দরকার নেই।"
+          ]
+        },
+        "my": {
+          "body": [
+            "A ဝါသနာအရ သရုပ်ဖော် ရွတ်ဖတ်ထားသည့် အသံဖိုင်ကို အများသို့ ဖြန့်ဝေမည်ဆိုပါက အသံသွင်းသည့် လအတွင်း တစ်ကြိမ် ထုတ်ပြသင့်သည်။ ကျွန်ုပ်သည် အသံအနေအထား တည်ငြိမ်လာသည့်ကာလက အသံဖိုင်များကိုသာ သိမ်းခဲ့ရာ ပထမဆုံး ကြားရသူသည် ဇာတ်လမ်း၏ မည်သည့်အပိုင်းတွင် ရှုပ်ထွေးနိုင်သည်ကို မသိနိုင်တော့ပေ။ အသံသွင်းပြီးခါစ ဖိုင်ကို အသိတစ်ဦးအား နားထောင်ခိုင်းကြည့်ရာ ရဲရဲတင်းတင်း ရပ်နားချိန် ရှည်ထားသည့်နေရာ၌ မည်သူပြောနေမှန်း ပို၍ပင် ရှင်းလင်းသွားသည်ဟု ပြောခဲ့သည်။ နားထောင်သူက အခြားအသံများနှင့် မရင်းနှီးသေးချိန်က တုံ့ပြန်ချက်သည် ထိုလက်ရာကို မည်သို့ နားလည်ခံစားရကြောင်း သိနိုင်သည့် အထောက်အထား ဖြစ်လာသည်။ နောင်တွင် အသံပြန်သွင်းရန်လည်း စဉ်းစားထားသော်လည်း ယခုအဆင့်၌ ဇာတ်ကောင်များကို ခွဲခြားနိုင်မနိုင် အရင်သိချင်သည်။ အသံဖိုင်ပို့သည့်အခါ ဇာတ်ညွှန်း မထည့်ဘဲ ဇာတ်ကောင် ပြောင်းသွားသည်ဟု ထင်မိသည့် နေရာများကိုသာ အသိပေးစေမည်။ ထိုမှတ်တမ်းရှိလျှင် နောက်တစ်ခါ လေ့ကျင့်ရာတွင် ဘာကို စမ်းကြည့်ရမည်ကို တိတိကျကျ သိလာမည်။\nB ကိုယ်တိုင် ရွတ်ဖတ်ထားသည်ကို လက်ရာတစ်ခုအဖြစ် လူများဆီ ပို့မည်ဆိုလျှင် ပထမဆုံး သွင်းခဲ့သော အသံကို မဖျက်ဘဲ လအနည်းငယ်ကြာမှ ထပ်သွင်းသော အသံဖိုင်နှင့် တွဲ၍ ထုတ်ပြချင်သည်။ တစ်ခါက ရွတ်ဖတ်နှုန်းကိုသာ မြှင့်ပြီး ထိုအသံဖိုင်တစ်ခုတည်းကို နားထောင်ကာ ဇာတ်ကောင်စကားများ ပိုရှင်းသွားသည်ဟု ထင်ခဲ့သည်။ မူဟောင်းနှင့် ယှဉ်နားထောင်ကြည့်တော့ စကားပိုမြန်သွားသည့်အတွက် ဇာတ်ကောင်အချင်းချင်း တွန့်ဆုတ်နေသည့် အခန်းများ၏ ကွာခြားချက် မှေးမှိန်သွားသည်။ နောက်မူက အမြဲပိုကောင်းသည်တော့ မဟုတ်ပါ။ ထိုအပြောင်းအလဲနှင့် ပတ်သက်၍ ပထမဆုံး ကြားဖူးသူများ၏ သဘောထားကိုပါ မေးကြည့်ပါက တူညီသော မြင်ကွင်းတစ်ခုကို ဘယ်လို ပုံစံအသစ်ဖြင့် ပြန်တင်ပြနိုင်ခဲ့သည်ကို မြင်လာမည်။ ဘာကို နားလည်ရလွယ်သလဲ အကဲဖြတ်ရန် အကြိမ်ရေ များအောင် ပြိုင်ပြီး ထုတ်ပြဖို့ မလိုဟု ထင်သည်။"
+          ]
+        },
+        "zh": {
+          "body": [
+            "A　如果要分享作为爱好录制的朗读，最好在录音当月先放出一次。以前我只留下声音发挥稳定后录的作品，结果反而不知道初听的人容易在哪儿弄不清故事。给熟人听刚录好的声音时，他说我大胆延长的一个停顿，让人反而更清楚是谁在说话。听众还不熟悉其他声音时的反应，可以用来判断作品究竟传达得怎样。虽然也考虑过以后再录，但我首先想了解现在能不能让人辨认出角色。发送录音时，我不附脚本，只请听众告诉我他们认为换人的位置。有了这份记录，下次练习时该试什么就具体了。\nB　要把自己的朗读当作品分享，我想留住第一次录下的声音，再配上几个月后录的版本，然后一起公开。以前有一次我只加快朗读速度，只听了其中一个版本，就以为台词更容易听清了。和旧版放在一起听才发现，因为读快了，角色彼此犹豫的几个场景听上去没那么不同了。新版并不总是更好。如果连初听的人也请来谈谈这种变化，就能知道自己把同一个场景重新传达成什么样了。为了判断哪里听得更清楚，没必要比谁发布得更勤。"
+          ]
+        },
+        "zh2": {
+          "body": [
+            "A　如果要分享作為愛好錄製的朗讀，最好在錄音當月先放出一次。以前我只留下聲音發揮穩定後錄的作品，結果反而不知道初聽的人容易在哪兒弄不清故事。給熟人聽剛錄好的聲音時，他說我大膽延長的一個停頓，讓人反而更清楚是誰在說話。聽眾還不熟悉其他聲音時的反應，可以用來判斷作品究竟傳達得怎樣。雖然也考慮過以後再錄，但我首先想了解現在能不能讓人辨認出角色。傳送錄音時，我不附指令碼，只請聽眾告訴我他們認為換人的位置。有了這份記錄，下次練習時該試什麼就具體了。\nB　要把自己的朗讀當作品分享，我想留住第一次錄下的聲音，再配上幾個月後錄的版本，然後一起公開。以前有一次我只加快朗讀速度，只聽了其中一個版本，就以為臺詞更容易聽清了。和舊版放在一起聽才發現，因為讀快了，角色彼此猶豫的幾個場景聽上去沒那麼不同了。新版並不總是更好。如果連初聽的人也請來談談這種變化，就能知道自己把同一個場景重新傳達成什麼樣了。為了判斷哪裡聽得更清楚，沒必要比誰釋出得更勤。"
           ]
         }
-      ]
+      }
     },
     {
       "id": "N2-D-T-0009",
@@ -505,7 +775,108 @@
           "evidence": [
             "管理を続けられるかは別の問題",
             "値引きだけで次回も皆に得だと考えるのは早い"
-          ]
+          ],
+          "i18n": {
+            "en": {
+              "q": "Which view do both A and B reject?",
+              "choices": [
+                "Checking the extra burdens on the participating shops beforehand.",
+                "Selecting a smaller number of products in light of the discount.",
+                "Recording the time spent coordinating the joint order.",
+                "Deciding to continue solely on the size of the discount."
+              ]
+            },
+            "ne": {
+              "q": "A र B दुवैले तलको कुन विचार स्वीकार गर्दैनन्?",
+              "choices": [
+                "भाग लिने पसलहरूमा परेको अतिरिक्त भार जाँच्ने।",
+                "पाएको छुट विचार गरेर थोरै सामान फेरि छान्ने।",
+                "अर्डर मिलाउन लागेको समय टिप्ने।",
+                "छुटको रकमबाट मात्र व्यवस्था जारी राख्ने कि नराख्ने निर्णय गर्ने।"
+              ]
+            },
+            "vi": {
+              "q": "A và B đều không chấp nhận cách nghĩ nào?",
+              "choices": [
+                "Tìm hiểu trước chi phí và công sức phát sinh của các tiệm tham gia.",
+                "Dựa vào mức giảm giá để chọn lại một số ít mặt hàng.",
+                "Ghi thời gian đã bỏ ra để tổng hợp đơn đặt.",
+                "Chỉ dựa vào số tiền được giảm để quyết định có tiếp tục hay không."
+              ]
+            },
+            "ko": {
+              "q": "A와 B 모두 받아들이지 않는 생각은 무엇인가?",
+              "choices": [
+                "참여 가게마다 추가 부담을 미리 조사한다.",
+                "할인 폭을 고려해 소수의 품목으로 다시 고른다.",
+                "주문 취합에 든 시간을 기록한다.",
+                "할인액만으로 계속할지 결정한다."
+              ]
+            },
+            "id": {
+              "q": "Pandangan mana yang sama-sama ditolak A dan B?",
+              "choices": [
+                "Memeriksa beban tambahan di antara toko peserta.",
+                "Memilih kembali sejumlah kecil barang dengan mempertimbangkan potongan harga.",
+                "Mencatat waktu yang digunakan untuk koordinasi.",
+                "Memutuskan untuk melanjutkan hanya berdasarkan besarnya potongan harga."
+              ]
+            },
+            "th": {
+              "q": "A และ B ต่างก็ไม่เห็นด้วยกับแนวคิดข้อใด",
+              "choices": [
+                "ตรวจสอบภาระเพิ่มเติมของร้านที่เข้าร่วมไว้ล่วงหน้า",
+                "เลือกสินค้าใหม่ให้เหลือเพียงไม่กี่ชนิดโดยคำนึงถึงส่วนลด",
+                "บันทึกเวลาที่ใช้รวบรวมและประสานคำสั่งซื้อ",
+                "ใช้ยอดส่วนลดเพียงอย่างเดียวตัดสินว่าจะทำต่อหรือไม่"
+              ]
+            },
+            "hi": {
+              "q": "A और B दोनों किस विचार को स्वीकार नहीं करते?",
+              "choices": [
+                "भाग लेने वाली दुकानों पर पड़ा अतिरिक्त बोझ पता करना।",
+                "छूट को ध्यान में रखकर कम वस्तुओं को फिर से चुनना।",
+                "ऑर्डर के तालमेल में लगा समय दर्ज करना।",
+                "केवल छूट की राशि देखकर तय करना कि व्यवस्था जारी रहेगी।"
+              ]
+            },
+            "bn": {
+              "q": "কোন ভাবনায় A এবং B দুজনেই অসম্মত?",
+              "choices": [
+                "অংশ নেওয়া দোকানগুলোর বাড়তি দায় যাচাই করে রাখা।",
+                "ছাড় দেখে অল্প কয়েকটি জিনিস নতুন করে বেছে নেওয়া।",
+                "বরাতের হিসাব একত্র করতে যতটা সময় লেগেছে তা লিখে রাখা।",
+                "শুধু কত টাকা ছাড় পাওয়া গেল তা দিয়ে চালিয়ে যাওয়ার সিদ্ধান্ত নেওয়া।"
+              ]
+            },
+            "my": {
+              "q": "A နှင့် B နှစ်ဦးစလုံး လက်မခံသော အယူအဆမှာ မည်သည်နည်း။",
+              "choices": [
+                "ပါဝင်သည့်ဆိုင်များ၏ ထပ်မံပေါ်လာသည့် ဝန်ထုပ်ဝန်ပိုးကို ကြိုတင် စစ်ဆေးထားရန်။",
+                "လျှော့ဈေးကို ထည့်တွက်၍ ပစ္စည်းအမျိုးအစား အနည်းငယ်သာ ကျန်အောင် ပြန်ရွေးရန်။",
+                "အမှာစာများ စုစည်းရန် သုံးခဲ့သော အချိန်ကို မှတ်တမ်းတင်ရန်။",
+                "လျှော့ဈေးပမာဏ တစ်ခုတည်းကို ကြည့်ကာ ဆက်လုပ်မလုပ် ဆုံးဖြတ်ရန်။"
+              ]
+            },
+            "zh": {
+              "q": "A和B都不赞成哪种想法？",
+              "choices": [
+                "提前了解参与店铺的额外负担。",
+                "根据折扣重新挑选少数几项商品。",
+                "记录汇总订单花费的时间。",
+                "仅凭折扣金额决定要不要继续合订。"
+              ]
+            },
+            "zh2": {
+              "q": "A和B都不贊成哪種想法？",
+              "choices": [
+                "提前瞭解參與店鋪的額外負擔。",
+                "根據折扣重新挑選少數幾項商品。",
+                "記錄彙總訂單花費的時間。",
+                "僅憑摺扣金額決定要不要繼續合訂。"
+              ]
+            }
+          }
         },
         {
           "id": "N2-D-T-0009-q2",
@@ -526,9 +897,167 @@
           "evidence": [
             "誰が調整に何分使ったか",
             "輸送費が別にかかっていた"
+          ],
+          "i18n": {
+            "en": {
+              "q": "How do A and B differ in what they look at when assessing the burden?",
+              "choices": [
+                "A looks at the shared discount, and B at the working hours of the person on duty.",
+                "A looks at the coordinator's effort, and B at the cost of separate transport.",
+                "A looks at room to store orders, and B at sales.",
+                "A looks at the cost of separate transport, and B at how many people help with delivery."
+              ]
+            },
+            "ne": {
+              "q": "भार जाँच्दा A र B को ध्यान कसरी फरक छ?",
+              "choices": [
+                "A को ध्यान साझा छुटमा र B को ध्यान पालो परेको व्यक्तिको काम गर्ने घण्टामा छ।",
+                "A को ध्यान अर्डर सम्हाल्ने व्यक्तिको मेहनतमा र B को ध्यान अलग ढुवानीको खर्चमा छ।",
+                "A को ध्यान सामान राख्ने ठाउँमा र B को ध्यान पसलको बिक्रीमा छ।",
+                "A को ध्यान अलग ढुवानीको खर्चमा र B को ध्यान ढुवानीमा सघाउने मानिसको सङ्ख्यामा छ।"
+              ]
+            },
+            "vi": {
+              "q": "Khi xem xét gánh nặng, A và B chú ý đến điều gì khác nhau?",
+              "choices": [
+                "A chú ý mức giảm chung, B chú ý giờ làm của người đến lượt phụ trách.",
+                "A chú ý công sức của người điều phối, B chú ý chi phí vận chuyển riêng.",
+                "A chú ý chỗ để hàng, B chú ý doanh thu của tiệm.",
+                "A chú ý chi phí vận chuyển riêng, B chú ý số người giúp giao hàng."
+              ]
+            },
+            "ko": {
+              "q": "부담을 확인할 때 A와 B가 주목하는 점은 어떻게 다른가?",
+              "choices": [
+                "A는 공통 할인액, B는 당번의 근무 시간에 주목한다.",
+                "A는 담당자가 들이는 수고, B는 별도 운송편의 비용에 주목한다.",
+                "A는 짐을 둘 공간, B는 가게 매출에 주목한다.",
+                "A는 별도 운송 비용, B는 배송을 돕는 인원에 주목한다."
+              ]
+            },
+            "id": {
+              "q": "Apa perbedaan fokus A dan B ketika memeriksa beban?",
+              "choices": [
+                "A berfokus pada potongan harga bersama, sedangkan B pada jam kerja petugas yang mendapat giliran.",
+                "A berfokus pada kerepotan petugas, sedangkan B pada biaya pengiriman terpisah.",
+                "A berfokus pada tempat penyimpanan barang, sedangkan B pada penjualan toko.",
+                "A berfokus pada biaya pengiriman terpisah, sedangkan B pada jumlah orang yang membantu mengantar barang."
+              ]
+            },
+            "th": {
+              "q": "เมื่อตรวจสอบภาระที่เกิดขึ้น A และ B ให้ความสำคัญต่างกันอย่างไร",
+              "choices": [
+                "A มองส่วนลดร่วมกัน ส่วน B มองเวลาทำงานของผู้รับหน้าที่",
+                "A มองภาระของผู้รับหน้าที่ ส่วน B มองค่าใช้จ่ายในการขนส่งแยก",
+                "A มองพื้นที่เก็บพัสดุ ส่วน B มองยอดขายของร้าน",
+                "A มองค่าใช้จ่ายในการขนส่งแยก ส่วน B มองจำนวนคนที่ช่วยจัดส่ง"
+              ]
+            },
+            "hi": {
+              "q": "बोझ का पता लगाते समय A और B किन अलग-अलग बातों पर ध्यान देते हैं?",
+              "choices": [
+                "A साझा छूट पर, B बारी वाले कर्मचारी के काम के घंटों पर।",
+                "A ऑर्डर सँभालने वाले की मेहनत पर, B अलग ढुलाई के खर्च पर।",
+                "A सामान रखने की जगह पर, B दुकान की बिक्री पर।",
+                "A अलग ढुलाई के खर्च पर, B ढुलाई में मदद करने वाले लोगों की संख्या पर।"
+              ]
+            },
+            "bn": {
+              "q": "দায়ের পরিমাণ যাচাই করার সময় A আর B কী আলাদা বিষয় দেখেন?",
+              "choices": [
+                "A সবার জন্য একই ছাড় দেখেন, B পালার কর্মীর কাজের সময় দেখেন।",
+                "A দায়িত্বে থাকা কর্মীর পরিশ্রম দেখেন, B আলাদা পরিবহনের খরচ দেখেন।",
+                "A মাল রাখার জায়গা দেখেন, B দোকানের বিক্রি দেখেন।",
+                "A আলাদা পরিবহনের খরচ দেখেন, B পরিবহনে সাহায্য করেন কতজন তা দেখেন।"
+              ]
+            },
+            "my": {
+              "q": "ဝန်ထုပ်ဝန်ပိုးကို စစ်ဆေးရာတွင် A နှင့် B တို့ အာရုံစိုက်သည့်အချက် ဘာကွာသနည်း။",
+              "choices": [
+                "A က အားလုံးရသည့် လျှော့ဈေးကို၊ B က အလှည့်ကျတာဝန်ခံ၏ အလုပ်ချိန်ကို ကြည့်သည်။",
+                "A က တာဝန်ခံ၏ လုပ်အားကို၊ B က သီးခြား ပို့ဆောင်စရိတ်ကို ကြည့်သည်။",
+                "A က ပစ္စည်းထားရာနေရာကို၊ B က ဆိုင်၏ ရောင်းရငွေကို ကြည့်သည်။",
+                "A က သီးခြား ပို့ဆောင်စရိတ်ကို၊ B က ပို့ဆောင်ရာတွင် ကူညီသူအရေအတွက်ကို ကြည့်သည်။"
+              ]
+            },
+            "zh": {
+              "q": "在检查负担时，A和B分别关注什么？",
+              "choices": [
+                "A关注统一折扣，B关注轮值人员的工作时长。",
+                "A关注协调者花费的工夫，B关注另行运输的费用。",
+                "A关注货物存放地点，B关注店铺的销售额。",
+                "A关注另行运输的费用，B关注帮忙送货的人数。"
+              ]
+            },
+            "zh2": {
+              "q": "在檢查負擔時，A和B分別關注什麼？",
+              "choices": [
+                "A關注統一折扣，B關注輪值人員的工作時長。",
+                "A關注協調者花費的工夫，B關注另行運輸的費用。",
+                "A關注貨物存放地點，B關注店鋪的銷售額。",
+                "A關注另行運輸的費用，B關注幫忙送貨的人數。"
+              ]
+            }
+          }
+        }
+      ],
+      "i18n": {
+        "en": {
+          "body": [
+            "A  When several small shops bought office supplies together, they agreed to repeat the joint order the following month because they got a good price. Yet the first person to consolidate the quantities had to contact the other shops repeatedly to find out what they still needed. All the shops may benefit from ordering together, but whether they can keep managing the arrangement is a separate question. Before looking for the cheapest supplier, I proposed recording who spent how many minutes coordinating and rotating the actual ordering work among shops able to help. If one shop becomes particularly busy the next month, they could continue but order less often. Rotating only the title of person in charge of choosing supplies is pointless if the real work stays with one shop. The records of the burden should help decide who will handle which work next.\nB  After product prices dropped through the joint order, I showed each shop a statement of the delivery charges paid together. Shops without space for their goods were paying separately to transport things from other shops that took delivery for them. Without allowing for that, it is too soon to assume that the discount will benefit everyone next time too. If we look only at what everyone pays jointly, the shops that have extra expenses might be the first to leave. Why not have each shop compare its usual order costs with the total if it has to arrange separate transport, then narrow down the goods ordered every month? If ordering together becomes an end in itself, the arrangement will be harder to adjust to each shop's situation."
+          ]
+        },
+        "ne": {
+          "body": [
+            "A. साना पसलहरूले कार्यालयका सामान सँगै किन्दा सस्तो परेको हुनाले अर्को महिना पनि सामूहिक रूपमा अर्डर दिने निर्णय भयो। तर पहिलो पटक अर्डरका परिमाण जोड्ने पसलेले कुन पसलबाट कति पुग्न बाँकी छ भन्ने बुझ्न अरू पसललाई पटकपटक सम्पर्क गर्नुपरेको थियो। सँगै किन्दा हरेक पसललाई फाइदा भए पनि त्यो व्यवस्थापन निरन्तर चलाउन सकिन्छ कि सकिँदैन भन्ने अर्को कुरा हो। मैले सबैभन्दा सस्तो आपूर्तिकर्ता खोज्नुअघि कसले समन्वयमा कति मिनेट लगाए भन्ने अभिलेख राख्ने र सहयोग गर्न सक्ने पसलहरूले पालैपालो अर्डर सम्हाल्ने प्रस्ताव गरेँ। अर्को महिना एउटै पसल व्यस्त भए अर्डर गर्ने पटक घटाएर पनि काम चलाउन सकिन्छ। सामान छान्ने पद मात्र पालैपालो फेरिए पनि वास्तविक काम एकै पसलमा रह्यो भने त्यसको अर्थ छैन। कामको भारको अभिलेख पछि कसले के सम्हाल्ने भनेर छलफल गर्ने आधार बन्छ।\nB. सामूहिक अर्डरको सामानको मूल्य घटेपछि मैले सँगै तिरेको ढुवानी खर्चको विवरण हरेक पसललाई देखाएँ। सामान राख्ने ठाउँ जुटाउन नसकेको पसलले अर्को पसललाई सामान बुझिदिन भन्नुपर्दा थप ढुवानी खर्च तिर्नुपरेको थियो। त्यो खर्च नजोडी छुटका भरमा अर्को अर्डरबाट पनि सबैलाई फाइदा हुन्छ भन्न हतार हुन्छ। सँगै तिरेको रकम मात्र हेरियो भने थप खर्च परेको पसलले पहिले नै भाग लिन छाड्न सक्छ। हरेक पसलले सामान्य अर्डरको लागत र अलग ढुवानी लगाउँदाको कुल लागत तुलना गरेपछि मासिक अर्डरमा सामानका प्रकार घटाए कसो होला? सँगै अर्डर दिनु नै उद्देश्य बन्यो भने हरेक पसलको अवस्था हेरेर व्यवस्था बदल्न गाह्रो हुन्छ।"
+          ]
+        },
+        "vi": {
+          "body": [
+            "A  Một số cửa tiệm nhỏ mua chung văn phòng phẩm và vì mua được rẻ, họ tính tiếp tục đặt chung vào tháng sau. Nhưng người của tiệm đứng ra gom số lượng lần đầu đã phải liên lạc nhiều lần với các tiệm khác để xác nhận họ còn thiếu gì. Các cửa tiệm đều hưởng lợi không có nghĩa là việc điều phối có thể duy trì được. Tôi đề nghị trước khi tìm bên bán rẻ nhất, hãy ghi lại ai mất bao nhiêu phút để điều phối và để những tiệm có thể hỗ trợ lần lượt đứng ra đặt hàng. Nếu tháng sau một tiệm đặc biệt bận, vẫn có thể tiếp tục bằng cách giảm tần suất đặt. Chỉ luân phiên cái danh “người chọn hàng” chẳng có ý nghĩa nếu công việc thực tế vẫn dồn vào một tiệm. Hãy dùng ghi chép về phần việc để bàn xem lần tới ai sẽ làm gì.\nB  Sau khi đặt chung giúp giá hàng giảm, tôi cho các tiệm xem bảng chi phí giao hàng đã cùng trả. Tiệm không có chỗ để hàng phải nhờ tiệm khác nhận hộ nên còn tốn phí vận chuyển riêng. Không tính khoản đó mà chỉ thấy giảm giá rồi cho rằng lần sau ai cũng được lợi thì còn quá sớm. Nếu chỉ nhìn khoản trả chung, tiệm phát sinh chi phí có thể bỏ cuộc trước. Sao không để từng tiệm so chi phí đặt bình thường với tổng chi phí khi thuê chuyến riêng rồi thu hẹp danh mục đặt hằng tháng? Nếu đặt chung tự nó thành mục tiêu, sẽ khó điều chỉnh theo tình hình của từng tiệm."
+          ]
+        },
+        "ko": {
+          "body": [
+            "A　작은 가게들이 사무용품을 함께 살 때 싸게 들여올 수 있었다는 이유로 다음 달에도 공동 주문을 계속하기로 했다. 하지만 처음 주문 수량을 취합한 가게의 직원은 빠진 수량을 확인하느라 다른 가게에 여러 번 연락했다. 함께 사는 이점이 각 가게에 돌아가더라도 구매 관리를 계속할 수 있을지는 다른 문제다. 나는 가장 싼 주문처를 찾기 전에 누구에게 조정 작업이 몇 분이나 걸렸는지 기록하고, 도울 수 있는 가게가 차례대로 주문 담당을 맡는 안을 제안했다. 다음 달에 한 가게만 바빠지면 주문 빈도를 줄여 계속할 수도 있다. 물건을 고르는 사람이라는 직책만 번갈아 맡겨도 실제 일이 한 가게에 남으면 의미가 없다. 부담을 적은 기록을 다음에 누가 무엇을 맡을지 의논하는 데 쓰는 것이다.\nB　공동 주문으로 물건값이 내려간 뒤, 나는 공동으로 낸 배송 명세를 각 가게에 보여 주었다. 짐을 둘 공간을 확보하지 못한 가게는 다른 가게에 대신 받아 달라고 부탁하느라 별도 운송비가 들었다. 이를 포함하지 않고 할인만으로 다음에도 모두에게 이득이라고 보기에는 이르다. 공동 부담액만 보면 추가 비용이 생긴 가게가 먼저 참여를 그만둘 수도 있다. 각 가게가 평소 주문 비용과 별도 운송편을 부탁했을 때의 총비용을 비교한 다음, 매달 주문할 품목을 줄이면 어떨까? 공동 주문 자체가 목표가 되면 가게마다 다른 사정에 맞춰 방식을 바꾸기 어렵다."
+          ]
+        },
+        "id": {
+          "body": [
+            "A. Ketika beberapa toko kecil membeli perlengkapan kantor bersama-sama, mereka memutuskan untuk meneruskan pesanan bersama pada bulan berikutnya karena harganya lebih murah. Namun, orang dari toko yang pertama kali mengumpulkan jumlah pesanan harus berkali-kali menghubungi toko lain untuk mengecek jumlah yang masih kurang. Pembelian bersama memang menguntungkan setiap toko, tetapi apakah pengelolaannya bisa terus dijalankan adalah soal lain. Sebelum mencari pemasok termurah, saya mengusulkan agar kami mencatat siapa yang menghabiskan berapa menit untuk koordinasi dan agar toko yang bisa membantu bergiliran menangani pesanan. Jika bulan berikutnya hanya satu toko yang menjadi sibuk, kami juga bisa mengurangi frekuensinya agar pesanan bersama terus berjalan. Pergantian jabatan sebagai pemilih barang tidak ada gunanya jika pekerjaan yang sebenarnya tetap dibebankan pada satu toko. Catatan mengenai beban digunakan sebagai bahan pembicaraan untuk menentukan siapa mengerjakan apa selanjutnya.\nB. Setelah harga barang dalam pesanan bersama turun, saya menunjukkan perincian ongkos pengiriman yang ditanggung bersama kepada tiap toko. Toko yang tidak mempunyai tempat untuk meletakkan barang harus meminta toko lain menerimanya sehingga menanggung biaya angkut tambahan. Terlalu dini untuk menyimpulkan bahwa pesanan berikutnya akan menguntungkan semua toko hanya berdasarkan potongan harga tanpa memperhitungkan biaya itu. Jika kita hanya melihat jumlah yang dibayar bersama, toko dengan pengeluaran tambahan mungkin menjadi yang pertama berhenti ikut. Bagaimana kalau setiap toko membandingkan biaya pesanan biasa dengan jumlah biaya bila memakai pengiriman terpisah, lalu kita batasi jenis barang yang dipesan setiap bulan? Jika pemesanan bersama itu sendiri menjadi tujuan, kita akan kesulitan menyesuaikan cara tersebut dengan keadaan tiap toko."
+          ]
+        },
+        "th": {
+          "body": [
+            "A เมื่อร้านเล็ก ๆ ซื้อเครื่องใช้สำนักงานร่วมกัน พวกเขาตัดสินใจจะสั่งร่วมกันอีกในเดือนถัดไปเพราะซื้อได้ถูกลง แต่คนจากร้านที่รวบรวมยอดสั่งในครั้งแรกต้องติดต่อร้านอื่นหลายครั้งเพื่อเช็กว่าขาดอะไรบ้าง แม้ทุกร้านได้ประโยชน์จากการซื้อร่วมกัน การจะจัดการต่อไปไหวหรือไม่เป็นอีกเรื่องหนึ่ง ก่อนหาผู้ขายที่ถูกที่สุด ฉันเสนอให้บันทึกว่าใครใช้เวลาประสานงานไปกี่นาที แล้วให้ร้านที่พอช่วยได้ผลัดกันรับหน้าที่สั่งซื้อ หากเดือนต่อมามีร้านหนึ่งงานยุ่ง ก็ลดความถี่ลงและทำต่อได้ การผลัดกันแค่ตำแหน่งคนเลือกสินค้าไม่มีประโยชน์ถ้างานจริงยังตกอยู่ที่ร้านเดียว บันทึกภาระงานจะใช้เป็นข้อมูลสำหรับปรึกษากันว่าใครควรรับผิดชอบอะไรครั้งต่อไป\nB เมื่อราคาสินค้าที่สั่งร่วมกันลดลง ฉันนำรายการค่าจัดส่งที่จ่ายร่วมกันให้แต่ละร้านดู ร้านที่ไม่มีที่วางพัสดุต้องเสียค่าขนส่งอีกส่วนหนึ่ง เพราะต้องขอให้ร้านอื่นรับของแทน หากไม่รวมเงินส่วนนี้แล้วคิดว่าคราวหน้าทุกร้านจะยังได้ประโยชน์เพียงเพราะมีส่วนลด ก็เร็วเกินไป ถ้าดูเฉพาะยอดที่จ่ายร่วมกัน ร้านที่มีค่าใช้จ่ายเพิ่มอาจเป็นร้านแรกที่เลิกเข้าร่วม ลองให้แต่ละร้านเปรียบเทียบต้นทุนการสั่งตามปกติกับยอดรวมกรณีต้องขอจัดส่งแยก แล้วค่อยลดจำนวนชนิดสินค้าที่จะสั่งร่วมกันทุกเดือนดีไหม ถ้าการสั่งร่วมกันกลายเป็นเป้าหมายเสียเอง ก็จะทบทวนให้เหมาะกับสภาพของแต่ละร้านได้ยาก"
+          ]
+        },
+        "hi": {
+          "body": [
+            "A. कुछ छोटी दुकानों ने कार्यालय का सामान मिलकर खरीदा और कम कीमत लगने के कारण अगले महीने भी साथ ऑर्डर देने का निर्णय लिया। लेकिन पहली बार ऑर्डर की कुल मात्रा का हिसाब रखने वाले दुकानदार को कम पड़ी मात्रा की पुष्टि के लिए दूसरी दुकानों से बार-बार संपर्क करना पड़ा था। साझा खरीद से सभी दुकानों को लाभ पहुँचे, तब भी उसका प्रबंधन जारी रख पाना अलग बात है। सबसे सस्ता आपूर्तिकर्ता खोजने से पहले मैंने प्रस्ताव दिया कि दर्ज किया जाए कि तालमेल बिठाने में किसने कितने मिनट लगाए, और मदद कर सकने वाली दुकानें बारी-बारी से ऑर्डर सँभालें। अगले महीने कोई एक दुकान व्यस्त हो जाए तो कम बार ऑर्डर देकर भी काम जारी रखा जा सकता है। अगर सामान चुनने वाले का पद ही बारी-बारी से बदले, जबकि असली काम एक दुकान पर ही रहे, तो उसका कोई अर्थ नहीं। काम के बोझ का लेखा इस बातचीत का आधार बने कि आगे कौन क्या सँभालेगा।\nB. साझा ऑर्डर के सामान की कीमत घटने के बाद मैंने हर दुकान को साझा ढुलाई के भुगतान का ब्यौरा दिखाया। जिस दुकान के पास सामान रखने की जगह नहीं थी, उसे माल लेने के लिए दूसरी दुकान की मदद माँगनी पड़ी और अलग ढुलाई खर्च भी हुआ। उसे शामिल किए बिना केवल छूट देखकर यह मानना जल्दबाज़ी होगी कि अगली बार भी सबको लाभ होगा। सिर्फ़ साझा भुगतान पर ध्यान रहे तो अतिरिक्त खर्च वाली दुकान पहले भाग लेना छोड़ सकती है। क्यों न हर दुकान नियमित ऑर्डर की लागत और अलग ढुलाई कराने पर आने वाली कुल लागत की तुलना करे, और फिर हर महीने मँगाई जाने वाली वस्तुओं की सूची छोटी की जाए? यदि साझा ऑर्डर देना अपने आप में लक्ष्य बन जाए, तो हर दुकान की स्थिति के अनुसार व्यवस्था बदलना कठिन हो जाएगा।"
+          ]
+        },
+        "bn": {
+          "body": [
+            "A　ছোট কয়েকটি দোকান একসঙ্গে দপ্তরের সামগ্রী কিনে কম দামে পেয়েছিল বলে পরের মাসেও যৌথ বরাত চালানোর সিদ্ধান্ত হলো। তবে প্রথমে বরাতের সংখ্যা একত্র করা দোকানের কর্মীকে বাকি জিনিসের খবর নিশ্চিত করতে অন্য দোকানগুলোয় বারবার যোগাযোগ করতে হয়েছিল। যৌথ কেনার সুবিধা সব দোকানে পৌঁছালেও ব্যবস্থা চালিয়ে যাওয়া যাবে কি না আলাদা প্রশ্ন। আমি সবচেয়ে সস্তা সরবরাহকারী খোঁজার আগে কে সমন্বয়ে কত মিনিট দিলেন তা লিখে, সাহায্য করতে পারে এমন দোকানকে পালা করে বরাতের দায়িত্ব দেওয়ার প্রস্তাব দিলাম। পরের মাসে শুধু একটি দোকান বেশি ব্যস্ত হয়ে পড়লে বরাতের সংখ্যা কমিয়েও চালানো যাবে। কেবল জিনিস বাছার দায়িত্বের নাম পালা করে বদলানোর মানে নেই, যদি আসল কাজটি এক দোকানেই থেকে যায়। চাপের হিসাব পরের বার কে কোন কাজ সামলাবেন তা নিয়ে আলোচনায় কাজে লাগবে।\nB　যৌথ বরাতের জিনিসগুলোর দাম কমার পর আমি মিলেমিশে দেওয়া পরিবহন খরচের খুঁটিনাটি সব দোকানকে দেখালাম। যেসব দোকান মাল রাখার জায়গা জোগাড় করতে পারেনি, তাদের অন্য দোকানকে মাল গ্রহণ করতে বলায় আলাদা পরিবহন খরচ হয়েছিল। সেটা না ধরে শুধু ছাড় দেখে পরের বারও সবাই লাভবান হবেন ভাবা তাড়াতাড়ি হয়ে যায়। যৌথভাবে দেওয়া অঙ্কটাই শুধু দেখলে আলাদা খরচ পড়েছে যে দোকানের, সে আগেই সরে যেতে পারে। স্বাভাবিক বরাতের খরচ আর আলাদা গাড়ি ডাকলে মোট খরচ প্রত্যেক দোকানে তুলনা করে তারপর মাসে মাসে কী কী বরাত দেব তা কমিয়ে আনা যায় না কি? একসঙ্গে বরাত দেওয়াটাই যদি উদ্দেশ্য হয়ে দাঁড়ায়, তাহলে আলাদা পরিস্থিতি অনুযায়ী পদ্ধতি বদলানো কঠিন হয়।"
+          ]
+        },
+        "my": {
+          "body": [
+            "A ဆိုင်ငယ်များ ရုံးသုံးပစ္စည်းများကို စုပေါင်းဝယ်စဉ် ဈေးသက်သာသောကြောင့် နောက်လတွင်လည်း စုပေါင်းမှာယူရန် ဆုံးဖြတ်ခဲ့ကြသည်။ သို့ရာတွင် ပထမဆုံး အမှာစာအရေအတွက် စုစည်းပေးသည့်ဆိုင်က လူသည် ဘာများ လိုနေသလဲ မေးရန် တခြားဆိုင်များကို အကြိမ်ကြိမ် ဆက်သွယ်ခဲ့ရသည်။ စုပေါင်းဝယ်ယူရာမှ ဆိုင်အားလုံး အကျိုးရှိသော်လည်း ဆက်လက် စီမံနိုင်မနိုင်မှာ သီးခြားကိစ္စ ဖြစ်သည်။ ဈေးအသက်သာဆုံး ရောင်းသူကို မရှာမီ မည်သူက ညှိနှိုင်းရေးအတွက် မိနစ်မည်မျှ သုံးခဲ့ရသည်ကို မှတ်တမ်းတင်ပြီး ကူညီနိုင်သည့်ဆိုင်များကို အလှည့်ကျ အမှာစာတာဝန် ယူစေရန် အကြံပြုခဲ့သည်။ နောက်လတွင် တစ်ဆိုင်တည်း အလုပ်များလာပါက အကြိမ်ရေ လျှော့၍ ဆက်လုပ်နိုင်သည်။ ပစ္စည်းရွေးသူ ဟူသော ရာထူးအမည်ကိုသာ အလှည့်ကျ ပြောင်းပေးပြီး တကယ့်အလုပ်က တစ်ဆိုင်တည်းတွင် ကျန်နေလျှင် အရာမရောက်ပါ။ ဝန်ထုပ်ဝန်ပိုးကို မှတ်ထားခြင်းက နောက်တစ်ကြိမ်တွင် မည်သူက ဘာတာဝန်ယူမည်ကို တိုင်ပင်ရာတွင် အသုံးဝင်မည်။\nB စုပေါင်းမှာယူသော ပစ္စည်းဈေးနှုန်း ကျသွားပြီးနောက် စုပေါင်းပေးချေခဲ့သည့် ပို့ဆောင်ခ အသေးစိတ်စာရင်းကို ဆိုင်တစ်ဆိုင်ချင်းအား ပြခဲ့သည်။ ပစ္စည်းထားစရာ မရှိသည့်ဆိုင်သည် အခြားဆိုင်အား ကိုယ်စားလက်ခံပေးရန် တောင်းရသဖြင့် သီးသန့် သယ်ယူစရိတ် ထပ်ကုန်ခဲ့သည်။ ယင်းငွေကို မထည့်ဘဲ လျှော့ဈေးရရုံဖြင့် နောက်တစ်ကြိမ်တွင်လည်း လူတိုင်းအတွက် အကျိုးရှိမည်ဟု ယူဆခြင်းက စောလွန်းသည်။ စုပေါင်းပေးသည့် ငွေပမာဏကိုသာ ကြည့်လျှင် အပိုကုန်ကျသည့်ဆိုင်က အရင်ဆုံး ထွက်သွားနိုင်သည်။ ပုံမှန် မှာယူသည့် စရိတ်နှင့် သီးခြား ပို့ပေးရန်တောင်းလျှင် ကုန်မည့် စုစုပေါင်းစရိတ်ကို တစ်ဆိုင်ချင်း နှိုင်းယှဉ်ပြီးမှ လစဉ် စုပေါင်းမှာသည့် ပစ္စည်းအမျိုးအစားကို လျှော့ကြည့်သင့်သည်။ စုပေါင်းမှာယူခြင်းကိုယ်တိုင်က ရည်မှန်းချက် ဖြစ်လာလျှင် သက်ဆိုင်ရာ ဆိုင်အလိုက် ပြန်လည်ညှိရန် ခက်လာမည်။"
+          ]
+        },
+        "zh": {
+          "body": [
+            "A　几家小店一起买办公用品，因为进货便宜，就决定下个月继续合订。可是，第一次汇总数量的那家店的人为了确认其他店缺什么，反复联系了好几次。每家店都享受到合购的好处，和能不能继续做管理工作是两回事。我建议在寻找最便宜的供货商之前，先记录谁花了多少分钟协调，让能帮忙的店轮流负责订货。下个月要是有一家店特别忙，也可以减少订货次数，继续做下去。只轮换“选货的人”这个名头，而实际工作还留给同一家店，毫无意义。记录负担，是为了下次商量谁接手哪项工作。\nB　合订把商品价格降下来之后，我给各家店看了共同付的运费清单。没法腾出地方存货的店，只能把收货托给别的店，还要另外出一笔运费。如果不算这笔钱，光因为打折就认为下次每家都有好处，还为时过早。只看共同支付的金额，有些额外花钱的店可能会先退出。何不让各店把平常的订货费用和另外安排运输的总价比一比，再缩减每月合订的品类？合订本身一旦成了目的，就很难再按各家的实际情况调整。"
+          ]
+        },
+        "zh2": {
+          "body": [
+            "A　幾家小店一起買辦公用品，因為進貨便宜，就決定下個月繼續合訂。可是，第一次彙總數量的那家店的人為了確認其他店缺什麼，反覆聯絡了好幾次。每家店都享受到合購的好處，和能不能繼續做管理工作是兩回事。我建議在尋找最便宜的供貨商之前，先記錄誰花了多少分鐘協調，讓能幫忙的店輪流負責訂貨。下個月要是有一家店特別忙，也可以減少訂貨次數，繼續做下去。只輪換“選貨的人”這個名頭，而實際工作還留給同一家店，毫無意義。記錄負擔，是為了下次商量誰接手哪項工作。\nB　合訂把商品價格降下來之後，我給各家店看了共同付的運費清單。沒法騰出地方存貨的店，只能把收貨託給別的店，還要另外出一筆運費。如果不算這筆錢，光因為打折就認為下次每家都有好處，還為時過早。只看共同支付的金額，有些額外花錢的店可能會先退出。何不讓各店把平常的訂貨費用和另外安排運輸的總價比一比，再縮減每月合訂的品類？合訂本身一旦成了目的，就很難再按各家的實際情況調整。"
           ]
         }
-      ]
+      }
     },
     {
       "id": "N2-D-T-0010",
@@ -564,7 +1093,108 @@
           "evidence": [
             "雨の記録は次の調査日に残し、水たまりがあった地点も記せば",
             "当日の場所ごとの状態と前日の天気を記録に残して"
-          ]
+          ],
+          "i18n": {
+            "en": {
+              "q": "What specific measure could both A and B support?",
+              "choices": [
+                "Record the walking time the next morning without noting the surface condition.",
+                "Call off the morning survey at places where it rained the previous day.",
+                "Note any water left at the measurement site and whether it rained the previous day.",
+                "Record how many people walked up the hill without checking the previous day's weather."
+              ]
+            },
+            "ne": {
+              "q": "A र B दुवैले कुन ठोस उपायलाई समर्थन गर्न सक्छन्?",
+              "choices": [
+                "अर्को बिहान हो भने सडकको अवस्था नलेखी हिँडेको समय अभिलेखमा राख्ने।",
+                "अघिल्लो दिन पानी परेको ठाउँमा त्यस बिहानको सर्वेक्षण नगर्ने।",
+                "मापन भएको ठाउँमा पानी कसरी बाँकी थियो र अघिल्लो दिन पानी पर्‍यो कि परेन भन्ने सर्वेक्षण फाराममा लेख्ने।",
+                "अघिल्लो दिनको मौसम नहेरी उकालो चढ्ने व्यक्तिहरूको सङ्ख्या टिप्ने।"
+              ]
+            },
+            "vi": {
+              "q": "Biện pháp cụ thể nào cả A và B đều có thể ủng hộ?",
+              "choices": [
+                "Nếu đo sáng hôm sau thì ghi thời gian đi mà không cần ghi tình trạng mặt đường.",
+                "Bỏ khảo sát buổi sáng ở những nơi hôm trước có mưa.",
+                "Ghi vào phiếu nơi đo còn đọng nước thế nào và hôm trước có mưa hay không.",
+                "Ghi số người đi lên dốc mà không cần xác nhận thời tiết hôm trước."
+              ]
+            },
+            "ko": {
+              "q": "A와 B가 모두 지지할 수 있는 구체적인 조치는 무엇인가?",
+              "choices": [
+                "비가 온 다음 날 아침이라면 노면 상태를 적지 않고 걷는 시간만 남긴다.",
+                "전날 비가 온 장소의 당일 아침 조사는 하지 않는다.",
+                "측정 장소에 물이 어떻게 남아 있었는지, 전날 비가 왔는지를 조사표에 적는다.",
+                "전날 날씨는 확인하지 않고 올라간 사람의 수를 기록한다."
+              ]
+            },
+            "id": {
+              "q": "Langkah konkret mana yang bisa didukung baik oleh A maupun B?",
+              "choices": [
+                "Pada pagi keesokan harinya, mencatat waktu berjalan tanpa menulis kondisi permukaan jalan.",
+                "Untuk tempat yang diguyur hujan sehari sebelumnya, menunda survei pada pagi hari itu.",
+                "Mencatat pada lembar survei apakah masih ada air di lokasi pengukuran dan apakah turun hujan pada hari sebelumnya.",
+                "Mencatat jumlah orang yang berjalan menanjak tanpa memeriksa cuaca hari sebelumnya."
+              ]
+            },
+            "th": {
+              "q": "ข้อใดเป็นมาตรการที่ทั้ง A และ B สนับสนุนได้",
+              "choices": [
+                "ถ้าเป็นเช้าวันถัดมา ให้บันทึกเวลาเดินโดยไม่ต้องจดสภาพพื้นทาง",
+                "งดสำรวจในตอนเช้าตามจุดที่ฝนตกในวันก่อนหน้า",
+                "บันทึกว่าพื้นจุดที่วัดยังมีน้ำเหลือเพียงใดและวันก่อนฝนตกหรือไม่ลงในแบบสำรวจ",
+                "บันทึกจำนวนคนที่เดินขึ้นโดยไม่ต้องตรวจสอบอากาศของวันก่อน"
+              ]
+            },
+            "hi": {
+              "q": "A और B दोनों किस ठोस उपाय का समर्थन कर सकते हैं?",
+              "choices": [
+                "अगली सुबह सड़क की सतह की हालत दर्ज किए बिना चलने का समय दर्ज करना।",
+                "जहाँ पिछले दिन बारिश हुई हो वहाँ उस सुबह की जाँच टालना।",
+                "मापने की जगह पर कितना पानी बचा था और पिछले दिन बारिश हुई थी या नहीं, इसे जाँच-पत्र में दर्ज करना।",
+                "पिछले दिन के मौसम की जाँच किए बिना चढ़ाई चढ़ने वालों की संख्या दर्ज करना।"
+              ]
+            },
+            "bn": {
+              "q": "কোন বাস্তব পদক্ষেপটিতে A আর B দুজনই সমর্থন দিতে পারেন?",
+              "choices": [
+                "পরদিন সকাল হলে রাস্তার অবস্থা না লিখে হাঁটার সময় রাখা।",
+                "যেখানে আগের দিন বৃষ্টি হয়েছে সেখানে সেদিন সকালের তদন্ত না করা।",
+                "মাপার জায়গায় কীভাবে পানি রয়ে গেছে এবং আগে বৃষ্টি হয়েছিল কি না, ছকে লেখা।",
+                "আগের দিনের আবহাওয়া না জেনে কতজন ঢালে উঠেছেন, তা লেখা।"
+              ]
+            },
+            "my": {
+              "q": "A နှင့် B နှစ်ဦးစလုံး ထောက်ခံနိုင်သော လုပ်ဆောင်ချက်မှာ မည်သည်နည်း။",
+              "choices": [
+                "နောက်တစ်နေ့ မနက်ခင်းဖြစ်ပါက လမ်းမျက်နှာပြင် အခြေအနေ မမှတ်ဘဲ လျှောက်ချိန်ကို သိမ်းရန်။",
+                "ရှေ့တစ်နေ့က မိုးရွာခဲ့သည့် နေရာများ၌ ထိုနေ့မနက် စစ်တမ်းကို ဆိုင်းငံ့ရန်။",
+                "တိုင်းတာသည့်နေရာတွင် ရေ မည်မျှကျန်သည်နှင့် ရှေ့တစ်နေ့က မိုးရွာမရွာကို စစ်တမ်းစာရွက်တွင် ရေးရန်။",
+                "ရှေ့တစ်နေ့၏ ရာသီဥတုကို မစစ်ဘဲ တက်ခဲ့သူဦးရေကို မှတ်ရန်။"
+              ]
+            },
+            "zh": {
+              "q": "哪项具体措施是A和B都能支持的？",
+              "choices": [
+                "只要是第二天早晨，就记录上坡时间，无须记路面情况。",
+                "前一天下过雨的地点，一律取消次日早上的调查。",
+                "在调查表中写明测量地点如何积水，以及前一天是否下雨。",
+                "不查前一天的天气，只记录有多少人走上坡。"
+              ]
+            },
+            "zh2": {
+              "q": "哪項具體措施是A和B都能支援的？",
+              "choices": [
+                "只要是第二天早晨，就記錄上坡時間，無須記路面情況。",
+                "前一天下過雨的地點，一律取消次日早上的調查。",
+                "在調查表中寫明測量地點如何積水，以及前一天是否下雨。",
+                "不查前一天的天氣，只記錄有多少人走上坡。"
+              ]
+            }
+          }
         },
         {
           "id": "N2-D-T-0010-q2",
@@ -585,9 +1215,167 @@
           "evidence": [
             "乾いていれば、雨の翌朝でも通常の時間を測るのに使える",
             "翌朝の記録は通常値に入れず、別にしておきたい"
+          ],
+          "i18n": {
+            "en": {
+              "q": "Under which condition do A and B reach different judgments?",
+              "choices": [
+                "The slope's surface is dry on the morning after rain.",
+                "Water is still present on the stretch walked on the morning after rain.",
+                "The route is dry after a stretch of fine days.",
+                "Rain is still falling on the slope being surveyed in the afternoon."
+              ]
+            },
+            "ne": {
+              "q": "कुन अवस्थामा A र B को निर्णय फरक हुन्छ?",
+              "choices": [
+                "पानी परेको भोलिपल्ट बिहान उकालोको सतह सुक्खा छ।",
+                "पानी परेको भोलिपल्ट बिहान पनि हिँड्ने ठाउँमा पानी बाँकी छ।",
+                "लगातार घाम लागेको भोलिपल्ट हिँड्ने ठाउँ सुक्खा छ।",
+                "सर्वेक्षण गर्नुपर्ने उकालोमा दिउँसो पनि पानी परिरहन्छ।"
+              ]
+            },
+            "vi": {
+              "q": "A và B có đánh giá khác nhau trong điều kiện nào?",
+              "choices": [
+                "Vào sáng sau mưa, mặt đường dốc đã khô.",
+                "Vào sáng sau mưa, chỗ đi bộ vẫn còn đọng nước.",
+                "Sau nhiều ngày nắng, chỗ đi bộ khô ráo.",
+                "Đến chiều mưa vẫn tiếp tục rơi trên đoạn dốc khảo sát."
+              ]
+            },
+            "ko": {
+              "q": "어떤 조건에서 A와 B의 판단이 갈리는가?",
+              "choices": [
+                "비가 온 다음 날 아침에 비탈길 노면이 말라 있다.",
+                "비가 온 다음 날 아침에도 걸을 곳에 물이 남아 있다.",
+                "맑은 날씨가 이어진 다음 날에 걷는 곳이 말라 있다.",
+                "오후에도 조사 대상 비탈길에 계속 비가 내리고 있다."
+              ]
+            },
+            "id": {
+              "q": "Dalam kondisi apa penilaian A dan B berbeda?",
+              "choices": [
+                "Permukaan tanjakan sudah kering pada pagi setelah hujan.",
+                "Bagian yang dilalui masih tergenang pada pagi setelah hujan.",
+                "Bagian yang dilalui kering sehari setelah cuaca cerah berlangsung beberapa hari.",
+                "Hujan masih turun pada siang hari di tanjakan yang akan disurvei."
+              ]
+            },
+            "th": {
+              "q": "ภายใต้เงื่อนไขใดที่ A และ B ตัดสินต่างกัน",
+              "choices": [
+                "ในเช้าหลังฝนตก พื้นทางลาดแห้งแล้ว",
+                "ในเช้าหลังฝนตก บริเวณที่เดินยังมีน้ำขัง",
+                "วันถัดจากช่วงที่อากาศแจ่มใสติดต่อกัน พื้นบริเวณที่เดินแห้ง",
+                "ฝนยังตกต่อเนื่องในตอนบ่ายที่ทางลาดซึ่งจะสำรวจ"
+              ]
+            },
+            "hi": {
+              "q": "किस परिस्थिति में A और B की राय अलग होती है?",
+              "choices": [
+                "बारिश के बाद वाली सुबह चढ़ाई की सतह सूखी हो।",
+                "बारिश के बाद वाली सुबह भी चलने की जगह पर पानी बचा हो।",
+                "लगातार साफ़ मौसम के अगले दिन चलने की जगह सूखी हो।",
+                "जिस चढ़ाई की जाँच हो रही है, वहाँ दोपहर में भी बारिश पड़ रही हो।"
+              ]
+            },
+            "bn": {
+              "q": "কোন পরিস্থিতিতে A আর B-র সিদ্ধান্ত আলাদা হয়?",
+              "choices": [
+                "বৃষ্টির পরের সকালে ঢালের পৃষ্ঠ শুকিয়ে গেছে।",
+                "বৃষ্টির পরের সকালেও হাঁটার জায়গায় পানি রয়ে গেছে।",
+                "টানা রোদ থাকার পরে হাঁটার জায়গা শুকনো।",
+                "বিকেলেও যে ঢাল নিয়ে অনুসন্ধান চলছে সেখানে বৃষ্টি পড়ে যাচ্ছে।"
+              ]
+            },
+            "my": {
+              "q": "မည်သည့် အခြေအနေတွင် A နှင့် B တို့၏ ဆုံးဖြတ်ချက် ကွာခြားသနည်း။",
+              "choices": [
+                "မိုးရွာပြီး နောက်တစ်နေ့မနက်၌ တောင်စောင်းလမ်းမျက်နှာပြင် ခြောက်နေသည်။",
+                "မိုးရွာပြီး နောက်တစ်နေ့မနက်၌လည်း လျှောက်မည့်နေရာတွင် ရေကျန်နေသည်။",
+                "ရက်ဆက် ရာသီဥတုသာယာပြီး နောက်တစ်နေ့၌ လျှောက်မည့်နေရာ ခြောက်နေသည်။",
+                "စစ်တမ်းကောက်မည့် တောင်စောင်းလမ်းတွင် မွန်းလွဲချိန်၌လည်း မိုးဆက်ရွာနေသည်။"
+              ]
+            },
+            "zh": {
+              "q": "哪种条件会使A和B作出不同判断？",
+              "choices": [
+                "雨后的第二天早晨，坡道的路面已经干了。",
+                "雨后的第二天早晨，步行区段仍有积水。",
+                "连续晴天后，步行区段的路面是干燥的。",
+                "下午所要调查的坡道上还在下雨。"
+              ]
+            },
+            "zh2": {
+              "q": "哪種條件會使A和B作出不同判斷？",
+              "choices": [
+                "雨後的第二天早晨，坡道的路面已經幹了。",
+                "雨後的第二天早晨，步行區段仍有積水。",
+                "連續晴天后，步行區段的路面是乾燥的。",
+                "下午所要調查的坡道上還在下雨。"
+              ]
+            }
+          }
+        }
+      ],
+      "i18n": {
+        "en": {
+          "body": [
+            "A  A survey of how long residents took to walk up a hill yielded uneven results only on a morning following rain. Some said the data for all days following rain ought to be excluded, but where the pavement had dried by morning the walking times were no different. If the actual stretch walked is dry, I believe the time measured the morning after rain can still be treated as an ordinary time. In the next survey, we should note whether it rained and mark where puddles were found. Then we can also see whether any places just happened to dry early. Keep choosing walkers as before. If anyone rests along the way, the place and number of stops could be noted separately, but the purpose this time is to see whether rain the night before is enough reason to exclude all the readings.\nB  I agree that the road surface affects walking time. But if the approach to the survey site is still wet, walkers can start taking extra care before they even reach the slope. Even if the slope is dry, I would keep the times from the morning after rain separate from the ordinary readings. Once we have several such readings, we can compare them on equal terms with how people walk after several clear days. Of course, times from stretches that are still wet should be kept separate from readings from normally dry days. To make this possible, record the conditions at each site on the day as well as the previous day's weather. Classifying results from different conditions instead of discarding them immediately makes them available for later surveys."
+          ]
+        },
+        "ne": {
+          "body": [
+            "A. टोलका बासिन्दालाई उकालो चढ्न लाग्ने समय नाप्दा वर्षा रोकिएपछिको बिहान मात्र नतिजा एकनासका आएनन्। अघिल्लो दिन पानी परेका दिनका सबै नतिजा हटाउनुपर्छ भन्ने विचार पनि आयो। तर वर्षापछिको बिहानमा पनि पक्की सडक सुकिसकेको खण्डमा हिँड्ने समयमा फरक थिएन। वास्तवमा हिँड्ने ठाउँ सुक्खा छ भने वर्षापछिको बिहानका नतिजा पनि सामान्य समय नाप्न उपयोग गर्न सकिन्छ भन्ने मलाई लाग्छ। अर्को सर्वेक्षणमा वर्षाको विवरण राखेर पानी जमेको ठाउँ पनि टिपे संयोगले कुनै भाग चाँडै सुकेको थियो कि भनेर जाँच्न सकिन्छ। उकालो चढ्ने व्यक्तिहरू छान्ने तरिका भने पहिलेको जस्तै राखौँ। बाटामा कोही आराम गर्न रोकिए रोकिएको ठाउँ र कति पटक रोकिए भन्ने छुट्टै टिप्न मिल्छ, तर यसपालिको उद्देश्य अघिल्लो रात पानी परेको कारणले मात्र सबै नतिजा हटाउनु ठीक हुन्छ कि हुँदैन भनी जाँच्नु हो।\nB. उकालोको सतहको अवस्थाले हिँड्ने समयमा असर गर्छ भन्नेमा मेरो विमति छैन। तर सर्वेक्षण गरिने ठाउँमा पुग्नुअघिको बाटो भिजेको छ भने, उकालो चढ्नेहरू हिँड्न सुरु गर्नुअघि नै बढी सावधान भइसकेका हुन सक्छन्। नाप्ने उकालो सुकेको भए पनि वर्षापछिको बिहानको अभिलेख सामान्य नतिजामा नराखी छुट्टै राख्न चाहन्छु। केही पटकको तथ्याङ्क जम्मा भएपछि अरू अवस्था एउटै राखेर लगातार घाम लागेको दिनका मानिसहरूको हिँडाइसँग तुलना गर्न सकिन्छ। आफूले चढेको भाग भिजेको दिनको समय सामान्य सुक्खा दिनभन्दा छुट्टै लेख्नुपर्छ भन्ने त स्पष्टै छ। त्यसैका लागि नाप्ने दिन हरेक ठाउँको अवस्था र अघिल्लो दिनको मौसम टिपेर राख्न अनुरोध गर्छु। फरक अवस्थाका नतिजा सुरुदेखि हटाउनुको सट्टा छुट्याएर राखे अर्को सर्वेक्षणमा पनि चलाउन मिल्छ।"
+          ]
+        },
+        "vi": {
+          "body": [
+            "A  Khi đo thời gian người trong khu đi bộ lên dốc, số liệu chỉ không đồng đều vào buổi sáng sau khi mưa tạnh. Có người đề nghị bỏ hết số liệu ngày hôm sau nếu hôm trước mưa. Tuy nhiên, trên đoạn mặt đường đã khô thì thời gian đi bộ không khác. Theo tôi, nếu chỗ thực sự đi qua đã khô, vẫn có thể dùng buổi sáng sau mưa để đo thời gian thông thường. Lần sau hãy ghi lại có mưa hay không và nơi có vũng nước, như thế còn kiểm tra được có chỗ nào tình cờ khô sớm. Giữ nguyên cách chọn người đi lên dốc. Nếu có người dừng nghỉ giữa đường, có thể ghi riêng chỗ nghỉ và số lần nghỉ. Nhưng mục tiêu lần này là xem có nên bỏ toàn bộ số liệu chỉ vì đêm trước mưa hay không.\nB  Tôi đồng ý tình trạng mặt dốc ảnh hưởng tới thời gian. Tuy nhiên, nếu con đường trước khi tới điểm khảo sát còn ướt, người đi có thể đã thận trọng hơn ngay cả trước khi bắt đầu lên dốc. Dù dốc đo đã khô, tôi muốn để riêng số liệu sáng sau mưa, không đưa vào số liệu thông thường. Khi có vài lần ghi nhận, có thể so cùng điều kiện với cách đi bộ trong những ngày nắng liên tục. Tất nhiên, thời gian đi qua đoạn vẫn ướt cần ghi riêng với ngày mặt đường khô như thường. Vì thế, hãy ghi lại tình trạng từng nơi vào hôm đo và thời tiết hôm trước. Nếu phân loại thay vì loại ngay kết quả khác điều kiện, lần khảo sát sau vẫn có thể dùng chúng."
+          ]
+        },
+        "ko": {
+          "body": [
+            "A　주민들이 비탈길을 오르는 시간을 조사했더니, 비가 그친 다음 날 아침에만 측정값이 고르지 않았다. 전날 비가 내린 날의 수치를 모두 제외하자는 의견도 나왔다. 하지만 비가 온 다음 날 아침에도 포장이 말라 있던 구간에서는 걷는 시간에 차이가 없었다. 실제로 걷는 곳이 말라 있으면 비가 온 다음 날 아침도 평소 시간을 재는 데 활용할 수 있다고 본다. 비가 왔다는 기록을 다음 조사에 쓸 수 있게 남겨 두고 물웅덩이가 있던 지점도 적으면, 우연히 더 빨리 마른 곳이 있는지 살필 수도 있다. 올라갈 사람을 고르는 방법은 종전대로 한다. 중간에 쉰 사람이 있으면 쉰 자리와 횟수도 따로 적어도 되지만, 이번 목적은 전날 밤 비가 왔다는 이유만으로 모든 수치를 제외해도 되는지 검토하는 것이다.\nB　비탈길 표면의 상태가 걸리는 시간에 영향을 준다는 점에는 이견이 없다. 다만 비탈길을 오를 사람이 조사 지점에 도착하기 전 지나온 길이 아직 젖어 있었다면, 걷기 시작하기도 전에 조심스러워져 있을 수 있다. 측정하는 비탈 자체가 말랐더라도 비가 온 다음 날 아침의 기록은 평소 값에 넣지 않고 따로 두고 싶다. 기록이 몇 차례 쌓이면 맑은 날씨가 이어진 날의 걷는 방식과 조건을 맞추어 비교할 수 있다. 오른 구간이 젖은 날의 시간은 당연히 보통의 마른 날과 따로 기록한다. 그러기 위해서도 당일의 장소별 상태와 전날 날씨를 기록에 남겨 달라. 조건이 다른 결과를 처음부터 버리지 않고 분류하면 다음 조사에도 활용할 수 있다."
+          ]
+        },
+        "id": {
+          "body": [
+            "A. Ketika kami mengukur waktu yang diperlukan warga setempat untuk berjalan menanjak, hasilnya beragam hanya pada pagi setelah hujan berhenti. Ada pendapat bahwa semua hasil dari hari yang didahului hujan perlu dikeluarkan. Namun, pada bagian jalan yang sudah kering pada pagi setelah hujan, waktu tempuhnya tidak berbeda. Menurut saya, jika permukaan yang benar-benar dilalui sudah kering, catatan pagi setelah hujan pun bisa digunakan untuk mengukur waktu tempuh normal. Pada survei berikutnya, jika kita menyimpan catatan hujan sekaligus mencatat lokasi genangan, kita bisa memeriksa apakah ada bagian yang kebetulan lebih cepat kering. Cara memilih orang yang berjalan menanjak tetap seperti biasa. Jika seseorang berhenti untuk beristirahat di tengah jalan, tempat dan jumlah istirahatnya boleh dicatat secara terpisah. Namun, tujuan kali ini adalah menilai apakah semua angka layak dikeluarkan hanya karena hujan pada malam sebelumnya.\nB. Saya setuju bahwa kondisi permukaan jalan menanjak berpengaruh pada waktu tempuh. Namun, jika jalur menuju tempat survei masih basah, orang bisa menjadi lebih berhati-hati bahkan sebelum mulai berjalan menanjak. Meskipun tanjakan yang diukur sudah kering, saya ingin menyimpan catatan pagi setelah hujan secara terpisah dari hasil normal. Setelah mengumpulkan beberapa catatan, kita bisa menyamakan kondisi pengamatan dan membandingkannya dengan cara orang berjalan setelah beberapa hari cerah berturut-turut. Waktu tempuh ketika bagian tanjakan yang dilalui masih basah tentu perlu dicatat terpisah dari hari biasa ketika jalan kering. Untuk itu, saya ingin kondisi setiap lokasi pada hari pengukuran dan cuaca hari sebelumnya tetap tercatat. Jika hasil dari kondisi yang berbeda dikelompokkan sejak awal tanpa dibuang, data tersebut bisa digunakan lagi pada survei berikutnya."
+          ]
+        },
+        "th": {
+          "body": [
+            "A เมื่อตรวจสอบเวลาที่คนในชุมชนใช้เดินขึ้นทางลาด พบว่าเฉพาะช่วงเช้าหลังคืนที่ฝนตกเท่านั้นที่ค่าที่วัดได้ไม่สม่ำเสมอ มีคนเสนอให้ตัดค่าของทุกวันที่ฝนตกในวันก่อนหน้าออก แต่แม้จะเป็นเช้าหลังฝนตก เวลาเดินในช่วงที่พื้นทางแห้งแล้วก็ไม่ต่างกัน ฉันคิดว่าถ้าบริเวณที่เดินจริงแห้งแล้ว ก็ใช้ข้อมูลจากเช้าหลังฝนตกมาวัดเวลาเดินตามปกติได้ ในการสำรวจครั้งต่อไป หากจดข้อมูลฝนและตำแหน่งที่มีน้ำขัง ก็จะตรวจได้ด้วยว่ามีจุดไหนบังเอิญแห้งเร็วกว่าที่อื่นหรือไม่ วิธีเลือกคนเดินขึ้นทางลาดให้เหมือนเดิม หากมีใครหยุดพักระหว่างทาง จะจดจุดที่พักกับจำนวนครั้งแยกไว้ด้วยก็ได้ แต่จุดประสงค์ครั้งนี้คือพิจารณาว่าควรตัดข้อมูลทั้งหมดเพียงเพราะคืนก่อนมีฝนหรือไม่\nB ฉันเห็นด้วยว่าสภาพพื้นทางลาดส่งผลต่อเวลาที่ใช้ แต่ถ้าถนนก่อนถึงจุดสำรวจยังเปียก คนที่กำลังจะเดินขึ้นทางลาดอาจเริ่มระวังตัวตั้งแต่ยังไม่ได้เริ่มเดินขึ้น แม้ทางลาดที่วัดจะแห้งแล้ว ฉันก็อยากแยกข้อมูลเช้าหลังฝนตกไว้ คนละชุดกับค่าปกติ เมื่อเก็บได้หลายครั้ง จึงจะนำมาเทียบกับการเดินในวันที่อากาศแจ่มใสต่อเนื่องโดยใช้เงื่อนไขที่เทียบกันได้ ส่วนเวลาของวันที่ช่วงทางที่เดินขึ้นยังเปียก แน่นอนว่าควรบันทึกแยกจากวันปกติที่แห้ง ด้วยเหตุนี้จึงอยากให้บันทึกสภาพพื้นแต่ละจุดในวันสำรวจและอากาศของวันก่อนหน้าไว้ด้วย ถ้าแยกประเภทผลจากเงื่อนไขที่ต่างกันไว้ตั้งแต่ต้น โดยยังเก็บผลเหล่านั้นอยู่ ก็จะนำไปใช้ในการสำรวจครั้งต่อไปได้"
+          ]
+        },
+        "hi": {
+          "body": [
+            "A. जब हमने मोहल्ले के लोगों के चढ़ाई चढ़ने में लगने वाला समय मापा, तो बारिश रुकने के बाद वाली सुबह ही नतीजे अलग-अलग आए। कुछ लोगों ने कहा कि पिछले दिन बारिश हुई हो तो उस दिन के सभी आँकड़े निकाल देने चाहिए। लेकिन बारिश के बाद वाली सुबह भी जहाँ पक्की सड़क सूख चुकी थी, पैदल चलने के समय में अंतर नहीं था। मेरा मानना है कि जिस हिस्से पर लोग चलते हैं वह सूखा हो, तो बारिश के बाद वाली सुबह के आँकड़े भी सामान्य समय मापने के लिए इस्तेमाल किए जा सकते हैं। अगली जाँच में बारिश का लेखा रखें और जहाँ पानी जमा था वहाँ का स्थान दर्ज करें, तो पता चल सकेगा कि कहीं कोई हिस्सा संयोग से जल्दी तो नहीं सूखा। चढ़ाई चढ़ने वाले लोगों को पहले की तरह ही चुना जाए। अगर कोई बीच में रुके तो रुकने की जगह और कितनी बार रुका, इसे अलग से दर्ज किया जा सकता है। लेकिन इस बार का उद्देश्य यह जाँचना है कि केवल पिछली रात की बारिश के कारण सभी आँकड़े हटाना उचित है या नहीं।\nB. चढ़ाई की सतह की हालत का समय पर असर पड़ता है, इससे मैं सहमत हूँ। लेकिन जाँच की जगह तक आने वाला रास्ता गीला हो तो चढ़ाई चढ़ने वाले लोग चलना शुरू करने से पहले ही ज़्यादा सावधान हो सकते हैं। इसलिए जिस चढ़ाई को मापा जा रहा है वह सूखी हो तब भी मैं बारिश के बाद वाली सुबह के आँकड़े सामान्य आँकड़ों से अलग रखना चाहूँगा। ऐसे कई आँकड़े मिल जाएँ तो परिस्थितियाँ समान रखकर लगातार साफ़ मौसम वाले दिनों की चाल से तुलना की जा सकती है। जिस दिन चढ़ाई का मापा गया हिस्सा गीला हो, उस दिन का समय निश्चित ही आम सूखे दिन से अलग दर्ज करना होगा। इसके लिए जाँच के दिन हर जगह की हालत और पिछले दिन के मौसम को दर्ज करना ज़रूरी है। अलग-अलग परिस्थितियों के नतीजे शुरू में ही हटाने के बजाय वर्गीकृत कर रखें तो उन्हें अगली जाँच में भी उपयोग कर सकेंगे।"
+          ]
+        },
+        "bn": {
+          "body": [
+            "A　এলাকার লোকদের ঢাল বেয়ে উঠতে কত সময় লাগে মাপতে গিয়ে দেখা গেল, বৃষ্টি থামার পরের সকালেই কেবল ফলগুলো অমিল। আগের দিন বৃষ্টি হয়েছে এমন দিনের সব মাপ বাদ দেওয়ার কথাও উঠল। কিন্তু পরের সকালেও যেখানে রাস্তার বাঁধানো অংশ শুকিয়ে গিয়েছিল, সেখানে হাঁটার সময়ে তফাত ছিল না। আমি মনে করি, মানুষ যেখানে আসলে হাঁটছেন তা শুকনো থাকলে বৃষ্টির পরের সকালেও স্বাভাবিক সময় মাপা চলে। বৃষ্টির তথ্য পরের তদন্তের জন্য রেখে, কোথায় পানি জমেছিল তাও লিখলে কোথাও আচমকা তাড়াতাড়ি শুকিয়েছে কি না দেখা যাবে। কারা ঢালে উঠবেন, আগের মতোই বাছব। কেউ মাঝপথে বিশ্রাম নিলে কোথায় এবং কতবার, তা আলাদা করে লেখাও যায়। তবে এবারের লক্ষ্য, শুধু আগের রাতের বৃষ্টির জন্য সব মাপ বাদ দেওয়া ঠিক কি না তা বিবেচনা করা।\nB　ঢালের ওপরের অবস্থায় হাঁটার সময় বদলায়, তাতে আপত্তি নেই। তবে ঢালে ওঠেন যাঁরা, মাপার জায়গায় পৌঁছানোর আগের রাস্তাটাও ভেজা থাকলে তাঁরা হাঁটা শুরুর আগে থেকেই সাবধান হয়ে থাকতে পারেন। যে ঢালে মাপছি তা শুকনো থাকলেও পরের সকালের নথি স্বাভাবিক সংখ্যার সঙ্গে না মিশিয়ে আলাদা রাখতে চাই। এমন কয়েকটি নথি জমলে, টানা রোদ থাকার দিনের হাঁটার সঙ্গে মিলিয়ে একই শর্তে তুলনা করা যাবে। যেদিন যে অংশে উঠতে হবে সেটি ভেজা, সেদিনের সময় অবশ্যই সাধারণ শুকনো দিন থেকে আলাদা লিখতে হবে। এ জন্যই সেদিন কোথায় কী অবস্থা ছিল আর আগের দিন কেমন আবহাওয়া ছিল, তা লিখে রাখুন। ভিন্ন শর্তের ফল প্রথমেই ফেলে না দিয়ে ভাগ করে রাখলে পরের অনুসন্ধানেও ব্যবহার করা যাবে।"
+          ]
+        },
+        "my": {
+          "body": [
+            "A ရပ်ကွက်နေသူများ တောင်စောင်းလမ်းကို တက်ရာတွင် ကြာသည့်အချိန် စစ်ဆေးကြည့်ရာ မိုးရွာပြီး နောက်တစ်နေ့ မနက်ခင်း၌သာ တိုင်းတာချက်များ မညီမညာ ဖြစ်ခဲ့သည်။ ယခင်နေ့က မိုးရွာထားသည့် နေ့များ၏ တန်ဖိုးအားလုံးကို ဖယ်ပစ်ရန် အကြံပြုသူလည်း ရှိခဲ့သည်။ သို့သော် မိုးရွာပြီး နောက်မနက်တွင်ပင် ခင်းထားသော လမ်းမျက်နှာပြင် ခြောက်နေသော အပိုင်းများ၌ လျှောက်ချိန် မကွာခဲ့ပေ။ တကယ်လျှောက်မည့်နေရာ ခြောက်နေပါက မိုးရွာပြီး နောက်တစ်နေ့မနက်၏ ရလဒ်ကို သာမန်လျှောက်ချိန် တိုင်းတာရန် သုံးနိုင်သည်ဟု ကျွန်ုပ် ထင်သည်။ နောက်တစ်ခါ စစ်တမ်းကောက်သည့်နေ့တွင် မိုးမှတ်တမ်းနှင့် ရေဝပ်ခဲ့သော နေရာများကိုပါ မှတ်ထားလျှင် တိုက်တိုက်ဆိုင်ဆိုင် စောစောခြောက်ခဲ့သည့် နေရာ ရှိမရှိ စစ်ဆေးနိုင်မည်။ တက်မည့်သူများကို ယခင်နည်းအတိုင်း ရွေးထားမည်။ လမ်းတွင် နားသူရှိပါက နားသည့်နေရာနှင့် အကြိမ်ရေကိုပါ သီးခြား မှတ်နိုင်သည်။ သို့သော် ယခု၏ ရည်ရွယ်ချက်မှာ ရှေ့ညက မိုးရွာရုံဖြင့် တိုင်းတာချက် အားလုံးကို ဖယ်သင့်မသင့် သုံးသပ်ရန် ဖြစ်သည်။\nB တောင်စောင်းလမ်းမျက်နှာပြင် အခြေအနေကြောင့် ကြာချိန် ပြောင်းနိုင်ကြောင်း သဘောတူသည်။ သို့သော် စစ်တမ်းကောက်သည့်နေရာဆီ အရောက်လာရာလမ်း မခြောက်သေးလျှင် တက်မည့်သူများက တောင်စောင်းလမ်းကို စတင်မလျှောက်မီကတည်းက သတိထားလာတတ်သည်။ တိုင်းမည့် တောင်စောင်းလမ်း ခြောက်နေလျှင်ပင် မိုးရွာပြီး နောက်တစ်နေ့မနက်၏ မှတ်တမ်းကို ပုံမှန်တန်ဖိုးများတွင် မထည့်ဘဲ သီးခြားထားချင်သည်။ အကြိမ်အနည်းငယ် စုမိပါက မိုးမရွာဘဲ ဆက်တိုက် သာယာခဲ့သည့်နေ့များတွင် လျှောက်ပုံနှင့် အခြေအနေချင်း ညှိကာ နှိုင်းနိုင်မည်။ တက်ခဲ့သော လမ်းအပိုင်း စိုနေသည့်နေ့၏ ကြာချိန်ကိုလည်း သာမန် ခြောက်သွေ့သည့်နေ့နှင့် ခွဲ၍ မှတ်ရမည်မှာ သေချာသည်။ ထို့အတွက် ထိုနေ့က နေရာတစ်ခုချင်း၏ အခြေအနေနှင့် ရှေ့တစ်နေ့က ရာသီဥတုကို မှတ်တမ်းတင်စေချင်သည်။ မတူညီသော အခြေအနေများတွင် ရထားသည့် ရလဒ်များကို အစကတည်းက ပယ်မထားဘဲ အုပ်စုခွဲထားလျှင် နောက်စစ်တမ်းတွင်လည်း သုံးနိုင်သည်။"
+          ]
+        },
+        "zh": {
+          "body": [
+            "A　调查镇上居民上坡步行所用时间时，只有雨停后第二天早晨测到的数值参差不齐。有人说只要前一天下雨就要全部剔除。但即使是雨后的早晨，在路面已经干了的区段，步行时间也没有差别。我认为实际走的路干了，雨后早晨也能用来测通常所需的时间。下次调查把降雨情况记下来，并记下哪里有积水，就还能查有没有哪些地方碰巧干得快。选上坡者的方法维持不变。有人中途休息，可以另记休息地点和次数，但本次目的是检验是否能仅凭前一晚下雨就把所有数值排除。\nB　坡面状况会影响时间，我没有异议。不过，如果到达调查点之前的路还是湿的，人们可能还没开始上坡就已经走得更谨慎了。即使所测的坡是干的，雨后次日早晨的记录我也想单列，不放进通常数值里。多收集几次，就可以和连续晴天的走法在相同条件下比较。当然，走过的路段仍湿的日子，应当另作记录，与平时干燥的日子分开。因此希望把当天各处的状况和前一天的天气都记下来。不同条件下的结果先别扔掉，分好类别，下次调查也可以用。"
+          ]
+        },
+        "zh2": {
+          "body": [
+            "A　調查鎮上居民上坡步行所用時間時，只有雨停後第二天早晨測到的數值參差不齊。有人說只要前一天下雨就要全部剔除。但即使是雨後的早晨，在路面已經幹了的區段，步行時間也沒有差別。我認為實際走的路幹了，雨後早晨也能用來測通常所需的時間。下次調查把降雨情況記下來，並記下哪裡有積水，就還能查有沒有哪些地方碰巧幹得快。選上坡者的方法維持不變。有人中途休息，可以另記休息地點和次數，但本次目的是檢驗是否能僅憑前一晚下雨就把所有數值排除。\nB　坡面狀況會影響時間，我沒有異議。不過，如果到達調查點之前的路還是溼的，人們可能還沒開始上坡就已經走得更謹慎了。即使所測的坡是乾的，雨後次日早晨的記錄我也想單列，不放進通常數值裡。多收集幾次，就可以和連續晴天的走法在相同條件下比較。當然，走過的路段仍溼的日子，應當另作記錄，與平時乾燥的日子分開。因此希望把當天各處的狀況和前一天的天氣都記下來。不同條件下的結果先別扔掉，分好類別，下次調查也可以用。"
           ]
         }
-      ]
+      }
     },
     {
       "id": "N2-D-T-0011",

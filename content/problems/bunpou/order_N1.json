@@ -3,7 +3,18 @@
   "level": "N1",
   "daimon": "order",
   "languages": [
-    "ja"
+    "bn",
+    "en",
+    "hi",
+    "id",
+    "ja",
+    "ko",
+    "my",
+    "ne",
+    "th",
+    "vi",
+    "zh",
+    "zh2"
   ],
   "items": [
     {
@@ -29,6 +40,39 @@
       "i18n": {
         "ja": {
           "explain": "駅前の朝市が十年目を迎えた。場所を貸してきた町長は、生産者に礼を述べた。「毎朝野菜を運ぶ皆さんの　働きが　あって　の朝市　なのだ　と、つくづく感じます」"
+        },
+        "en": {
+          "explain": "The morning market outside the station marked its tenth year. The mayor, who had provided the space, thanked the growers: “I truly feel that this market exists thanks to all of you bringing vegetables here every morning.”"
+        },
+        "ne": {
+          "explain": "स्टेसनअगाडिको बिहानको बजार दसौँ वर्षमा पुग्यो। ठाउँ उपलब्ध गराउँदै आएका नगरप्रमुखले उत्पादकलाई धन्यवाद दिए, “तपाईंहरू हरेक बिहान तरकारी नल्याउनुहुँदो हो त यो बजारै हुने थिएन भन्ने गहिरो महसुस गर्छु।”"
+        },
+        "vi": {
+          "explain": "Chợ sáng trước ga bước sang năm thứ mười. Thị trưởng, người đã cho mượn mặt bằng, cảm ơn các nhà sản xuất: “Tôi thật sự thấy rằng chính nhờ công sức mọi người mang rau tới mỗi sáng mà chợ này mới tồn tại.”"
+        },
+        "ko": {
+          "explain": "역 앞 아침 시장이 십 년째를 맞았다. 장소를 빌려 온 시장은 생산자들에게 감사했다. “매일 아침 채소를 가져오는 여러분의 노고가 있기에 이 시장이 있다는 걸 절실히 느낍니다.”"
+        },
+        "id": {
+          "explain": "Pasar pagi di depan stasiun memasuki tahun kesepuluh. Wali kota yang menyediakan tempat berterima kasih kepada para produsen, “Saya sungguh merasa pasar ini ada berkat kerja keras Anda semua yang membawa sayur setiap pagi.”"
+        },
+        "th": {
+          "explain": "ตลาดเช้าหน้าสถานีเข้าสู่ปีที่สิบ นายกเทศมนตรีผู้ให้ใช้พื้นที่กล่าวขอบคุณผู้ผลิตว่า “ผมรู้สึกจริง ๆ ว่าตลาดนี้มีได้ก็เพราะทุกท่านขนผักมาทุกเช้า”"
+        },
+        "hi": {
+          "explain": "स्टेशन के सामने सुबह की मंडी को दस साल हुए। जगह उपलब्ध कराने वाले नगराध्यक्ष ने उत्पादकों से कहा, “हर सुबह सब्ज़ियाँ लाने की आप सबकी मेहनत से ही यह मंडी चलती है, ऐसा मैं दिल से महसूस करता हूँ।”"
+        },
+        "bn": {
+          "explain": "স্টেশনের সামনের সকালের বাজার দশম বছরে পা দিল। জায়গা দিয়ে আসা নগরপ্রধান উৎপাদকদের ধন্যবাদ দিলেন, “প্রতিদিন সকালে আপনারা সবজি আনেন বলেই এই বাজার আছে, তা গভীরভাবে অনুভব করি।”"
+        },
+        "my": {
+          "explain": "ဘူတာရှေ့ မနက်ဈေး ဆယ်နှစ်ပြည့်လာတယ်။ နေရာငှားပေးလာတဲ့ မြို့တော်ဝန်က “မနက်တိုင်း ဟင်းသီးဟင်းရွက် သယ်လာပေးတဲ့ ခင်ဗျားတို့ရဲ့ ကြိုးစားမှုကြောင့် ဒီဈေး ရှိနေတာလို့ လှိုက်လှိုက်လှဲလှဲ ခံစားရပါတယ်” လို့ ထုတ်လုပ်သူတွေကို ကျေးဇူးတင်စကား ပြောခဲ့တယ်။"
+        },
+        "zh": {
+          "explain": "车站前的早市迎来了第十年。一直提供场地的镇长向生产者致谢：“我深切地感到，正是各位每天早晨辛苦运来蔬菜，才有了这个早市。”"
+        },
+        "zh2": {
+          "explain": "車站前的早市迎來了第十年。一直提供場地的鎮長向生產者致謝：“我深切地感到，正是各位每天早晨辛苦運來蔬菜，才有了這個早市。”"
         }
       }
     },
@@ -61,6 +105,39 @@
       "i18n": {
         "ja": {
           "explain": "図面の通りに仕上げた包丁でも、刃物を　使い込んだ　料理人に　言わせれば　この柄は　太すぎるのだそうだ。"
+        },
+        "en": {
+          "explain": "Even though the knife was made to specification, a cook who has spent years using blades would apparently say its handle is too thick."
+        },
+        "ne": {
+          "explain": "नक्साअनुसार बनाएको चक्कु भए पनि चक्कु धेरै चलाएका भान्सेको विचारमा यसको बिँड निकै मोटो रहेछ।"
+        },
+        "vi": {
+          "explain": "Dù dao làm đúng bản vẽ, theo một đầu bếp đã dùng dao nhiều năm, cán này vẫn quá to."
+        },
+        "ko": {
+          "explain": "도면대로 만든 식칼이라도 칼을 오래 써 온 요리사 말로는 이 손잡이가 너무 굵다고 한다."
+        },
+        "id": {
+          "explain": "Sekalipun pisau dibuat sesuai gambar, menurut koki yang sudah lama menggunakan pisau, gagangnya ini terlalu tebal."
+        },
+        "th": {
+          "explain": "แม้มีดจะทำตามแบบ แต่ในความเห็นของพ่อครัวที่ใช้มีดมานาน ด้ามนี้หนาเกินไป"
+        },
+        "hi": {
+          "explain": "चाकू नक़्शे के अनुसार बना हो तब भी लंबे समय से धारदार औज़ार चलाने वाले रसोइए के मुताबिक इसका मूठ बहुत मोटा है।"
+        },
+        "bn": {
+          "explain": "নকশা মেনে বানানো ছুরি হলেও, বহুদিন ছুরি ব্যবহার করা রাঁধুনির মতে এর বাটটা খুব মোটা।"
+        },
+        "my": {
+          "explain": "ပုံကြမ်းအတိုင်း လုပ်ထားတဲ့ ဓားဆိုပေမဲ့ ဓားကို နှစ်ရှည်သုံးလာတဲ့ စားဖိုမှူးအမြင်အရ ဒီလက်ကိုင်က ထူလွန်းတယ်တဲ့။"
+        },
+        "zh": {
+          "explain": "菜刀虽按图纸制成，可据用惯刀具的厨师说，这把刀的柄还是太粗了。"
+        },
+        "zh2": {
+          "explain": "菜刀雖按圖紙製成，可據用慣刀具的廚師說，這把刀的柄還是太粗了。"
         }
       }
     },
@@ -93,6 +170,39 @@
       "i18n": {
         "ja": {
           "explain": "焼けた倉庫に入ると、天井は落ちており、柱だけが立っていた。柱という　柱に深い　焦げ跡が　残っていた。"
+        },
+        "en": {
+          "explain": "Inside the burned warehouse, the ceiling had fallen and only the pillars stood. Every last pillar bore deep scorch marks."
+        },
+        "ne": {
+          "explain": "जलेको गोदामभित्र छानो खसेको थियो, खम्बाहरू मात्र ठडिएका थिए। खम्बैपिच्छे गहिरा डढेका दाग थिए।"
+        },
+        "vi": {
+          "explain": "Vào nhà kho bị cháy, trần đã sập, chỉ còn các cột đứng đó. Cột nào cũng có vết cháy sém sâu."
+        },
+        "ko": {
+          "explain": "불탄 창고에 들어가니 천장은 내려앉고 기둥만 서 있었다. 기둥마다 깊이 탄 자국이 남아 있었다."
+        },
+        "id": {
+          "explain": "Di dalam gudang yang terbakar, langit-langit sudah runtuh dan hanya tiang yang masih berdiri. Pada setiap tiang terlihat bekas hangus yang dalam."
+        },
+        "th": {
+          "explain": "พอเข้าโกดังที่ไหม้ พบว่าเพดานถล่ม เหลือเพียงเสาที่ยังตั้งอยู่ เสาทุกต้นมีรอยไหม้ลึก"
+        },
+        "hi": {
+          "explain": "जले गोदाम में छत गिरी हुई थी और केवल खंभे खड़े थे। हर खंभे पर जलने के गहरे निशान थे।"
+        },
+        "bn": {
+          "explain": "পোড়া গুদামে ঢুকে দেখলাম ছাদ ধসে গেছে, শুধু খুঁটি দাঁড়িয়ে। প্রতিটি খুঁটিতে গভীর পোড়া দাগ।"
+        },
+        "my": {
+          "explain": "မီးလောင်ထားတဲ့ ဂိုဒေါင်ထဲ ဝင်တော့ မျက်နှာကြက် ပြိုပြီး တိုင်တွေပဲ ကျန်တယ်။ တိုင်တိုင်းမှာ လောင်ကျွမ်းရာ နက်နက်တွေ ကျန်ခဲ့တယ်။"
+        },
+        "zh": {
+          "explain": "走进烧过的仓库，只见天花板塌了，只剩柱子站着。每根柱子都留下了很深的烧焦痕迹。"
+        },
+        "zh2": {
+          "explain": "走進燒過的倉庫，只見天花板塌了，只剩柱子站著。每根柱子都留下了很深的燒焦痕跡。"
         }
       }
     },
@@ -125,6 +235,39 @@
       "i18n": {
         "ja": {
           "explain": "議論の前提とするには、その数字が　公表するに　足るだけの　正確さを　備えている　ことを示さねばならない。"
+        },
+        "en": {
+          "explain": "To use the figure as a basis for discussion, we have to show it’s accurate enough to publish."
+        },
+        "ne": {
+          "explain": "छलफलको आधार बनाउन त्यो सङ्ख्या सार्वजनिक गर्न पुग्ने गरी सही छ भनेर देखाउनैपर्छ।"
+        },
+        "vi": {
+          "explain": "Muốn lấy con số làm cơ sở thảo luận, phải chứng minh nó đủ chính xác để công bố."
+        },
+        "ko": {
+          "explain": "토론의 전제로 삼으려면 그 수치가 공개할 만큼 정확함을 보여야 한다."
+        },
+        "id": {
+          "explain": "Agar bisa menjadi dasar diskusi, angka itu harus terbukti cukup akurat untuk dipublikasikan."
+        },
+        "th": {
+          "explain": "หากจะใช้ตัวเลขเป็นฐานในการอภิปราย ต้องแสดงให้เห็นว่าแม่นยำพอที่จะเผยแพร่"
+        },
+        "hi": {
+          "explain": "चर्चा का आधार बनाने के लिए दिखाना होगा कि आँकड़ा प्रकाशित करने लायक सटीक है।"
+        },
+        "bn": {
+          "explain": "আলোচনার ভিত্তি করতে হলে দেখাতে হবে সংখ্যাটা প্রকাশ করার মতো নির্ভুল।"
+        },
+        "my": {
+          "explain": "ဆွေးနွေးချက်ရဲ့ အခြေခံအဖြစ် သုံးဖို့ အဲဒီကိန်းဂဏန်းက ထုတ်ပြန်လောက်အောင် တိကျကြောင်း ပြရမယ်။"
+        },
+        "zh": {
+          "explain": "要把这个数字作为讨论的前提，必须证明它准确到足以公开。"
+        },
+        "zh2": {
+          "explain": "要把這個數字作為討論的前提，必須證明它準確到足以公開。"
         }
       }
     },
@@ -157,6 +300,39 @@
       "i18n": {
         "ja": {
           "explain": "心得には「破れていても　出所が明らかな　その札を捨てる　ことなかれ」と書かれている。"
+        },
+        "en": {
+          "explain": "The guidelines say, “Do not discard that tag, even if torn, as long as its source is clear.”"
+        },
+        "ne": {
+          "explain": "निर्देशिकामा छ, “च्यातिएको भए पनि स्रोत स्पष्ट भएको त्यो ट्याग नफाल्नू।”"
+        },
+        "vi": {
+          "explain": "Trong hướng dẫn ghi: “Dù bị rách, đừng vứt chiếc thẻ có nguồn gốc rõ ràng ấy.”"
+        },
+        "ko": {
+          "explain": "지침에는 “찢어져도 출처가 분명한 그 표찰을 버리지 말라”라고 쓰여 있다."
+        },
+        "id": {
+          "explain": "Panduan berbunyi, “Sekalipun robek, jangan membuang label itu bila asalnya jelas.”"
+        },
+        "th": {
+          "explain": "ข้อควรปฏิบัติระบุว่า “แม้ป้ายใบนั้นจะขาด ก็ห้ามทิ้งหากยังทราบที่มาชัดเจน”"
+        },
+        "hi": {
+          "explain": "निर्देश में है, “वह पर्ची फटी हो तो भी, यदि उसका स्रोत साफ़ है, उसे मत फेंको।”"
+        },
+        "bn": {
+          "explain": "নির্দেশিকায় লেখা, “ছিঁড়লেও উৎস বোঝা যায় এমন ওই ট্যাগটি ফেলো না।”"
+        },
+        "my": {
+          "explain": "လမ်းညွှန်မှာ “စုတ်နေရင်တောင် ဘယ်ကလာမှန်း သိသာတဲ့ အဲဒီအမှတ်ပြားကို မပစ်ရ” လို့ ရေးထားတယ်။"
+        },
+        "zh": {
+          "explain": "规程写道：“即便破损，只要出处明确，切勿丢弃那张标签。”"
+        },
+        "zh2": {
+          "explain": "規程寫道：“即便破損，只要出處明確，切勿丟棄那張標籤。”"
         }
       }
     },
@@ -189,6 +365,39 @@
       "i18n": {
         "ja": {
           "explain": "師匠は古い器の修復を　引き受けるかたわら　近所の工房の若手　にも技を教えた。"
+        },
+        "en": {
+          "explain": "Alongside restoring old vessels, the master taught their craft to young workers at a nearby workshop."
+        },
+        "ne": {
+          "explain": "गुरुले पुराना भाँडा मर्मत गर्ने कामसँगै नजिकको कार्यशालाका युवालाई पनि सीप सिकाए।"
+        },
+        "vi": {
+          "explain": "Bên cạnh việc nhận phục chế đồ đựng cũ, người thầy còn truyền nghề cho thợ trẻ ở xưởng gần đó."
+        },
+        "ko": {
+          "explain": "스승은 오래된 그릇을 복원하는 한편 인근 공방의 젊은이들에게 기술도 가르쳤다."
+        },
+        "id": {
+          "explain": "Sang guru menerima pekerjaan memulihkan peralatan lama sembari mengajarkan keterampilan kepada pekerja muda di bengkel sekitar."
+        },
+        "th": {
+          "explain": "นอกจากรับบูรณะภาชนะเก่าแล้ว อาจารย์ยังถ่ายทอดฝีมือให้คนหนุ่มสาวในโรงช่างใกล้ ๆ"
+        },
+        "hi": {
+          "explain": "गुरु ने पुराने बर्तनों की मरम्मत का काम लेने के साथ पास की कार्यशाला के युवाओं को हुनर भी सिखाया।"
+        },
+        "bn": {
+          "explain": "পুরোনো পাত্র মেরামতের কাজ নেওয়ার পাশাপাশি গুরু পাশের কর্মশালার তরুণদেরও কারিগরি শিখিয়েছেন।"
+        },
+        "my": {
+          "explain": "ဆရာက ရှေးဟောင်းအိုးခွက်တွေ ပြုပြင်ပေးရင်း အနီးက လက်မှုအလုပ်ရုံ လူငယ်တွေကိုပါ ပညာသင်ပေးခဲ့တယ်။"
+        },
+        "zh": {
+          "explain": "师傅一边承接旧器皿修复，一边也向附近工坊的年轻人传授手艺。"
+        },
+        "zh2": {
+          "explain": "師傅一邊承接舊器皿修復，一邊也向附近工坊的年輕人傳授手藝。"
         }
       }
     },
@@ -221,6 +430,39 @@
       "i18n": {
         "ja": {
           "explain": "地図上では　見当たらない　かつての橋脚　と思しき石積みを川の中で発見した。"
+        },
+        "en": {
+          "explain": "We found a pile of stones in the river that looked like an old bridge pier absent from the map."
+        },
+        "ne": {
+          "explain": "नक्सामा नदेखिने पुरानो पुलको खम्बा हुन सक्ने ढुङ्गाको थुप्रो नदीभित्र भेट्यौँ।"
+        },
+        "vi": {
+          "explain": "Chúng tôi phát hiện trong sông một khối đá xếp có vẻ là trụ cầu xưa không thấy trên bản đồ."
+        },
+        "ko": {
+          "explain": "지도에는 없는 옛 교각으로 보이는 돌무더기를 강에서 발견했다."
+        },
+        "id": {
+          "explain": "Di sungai kami menemukan susunan batu yang diduga bekas tiang jembatan lama yang tidak tampak di peta."
+        },
+        "th": {
+          "explain": "เราพบกองหินเรียงอยู่ในแม่น้ำ ดูคล้ายตอม่อสะพานเก่าที่ไม่มีในแผนที่"
+        },
+        "hi": {
+          "explain": "नदी में पत्थरों की चिनाई मिली जो नक़्शे में न दिखने वाले पुराने पुल का पाया लगती थी।"
+        },
+        "bn": {
+          "explain": "নদীতে পাথরের স্তূপ পেলাম, দেখে মনে হলো মানচিত্রে না থাকা সেকালের সেতুর স্তম্ভ।"
+        },
+        "my": {
+          "explain": "မြေပုံမှာ မတွေ့ရတဲ့ တံတားတိုင်ဟောင်းလို့ ထင်ရတဲ့ ကျောက်စီအစုကို မြစ်ထဲမှာ တွေ့တယ်။"
+        },
+        "zh": {
+          "explain": "我们在河里发现一处砌石，疑似地图上找不到的旧桥墩。"
+        },
+        "zh2": {
+          "explain": "我們在河裡發現一處砌石，疑似地圖上找不到的舊橋墩。"
         }
       }
     },
@@ -253,6 +495,39 @@
       "i18n": {
         "ja": {
           "explain": "私は、長年看病を続けた　その人の気持ちは　さぞつらいもの　だっただろうと思った。"
+        },
+        "en": {
+          "explain": "I thought it must have been very painful for that person to care for the sick for so many years."
+        },
+        "ne": {
+          "explain": "वर्षौँ बिरामी स्याहार्ने ती व्यक्तिलाई पक्कै धेरै कष्ट भयो होला भनेर सोचेँ।"
+        },
+        "vi": {
+          "explain": "Tôi nghĩ người đã chăm bệnh suốt bao năm ấy hẳn đã đau lòng lắm."
+        },
+        "ko": {
+          "explain": "오랫동안 병간호를 해 온 그 사람의 심정이 얼마나 힘들었을까 생각했다."
+        },
+        "id": {
+          "explain": "Saya pikir orang yang merawat si sakit selama bertahun-tahun itu pasti sangat menderita."
+        },
+        "th": {
+          "explain": "ฉันคิดว่าคนที่เฝ้าดูแลผู้ป่วยมาหลายปีคงรู้สึกเจ็บปวดมากทีเดียว"
+        },
+        "hi": {
+          "explain": "मुझे लगा, बरसों तक रोगी की देखभाल करने वाले उस व्यक्ति के लिए यह कितना कष्टदायक रहा होगा।"
+        },
+        "bn": {
+          "explain": "ভাবলাম, এত বছর রোগীর সেবা করে যাওয়া মানুষটির মনের কষ্ট নিশ্চয়ই অনেক ছিল।"
+        },
+        "my": {
+          "explain": "နှစ်ပေါင်းများစွာ လူနာပြုစုခဲ့တဲ့ အဲဒီလူရဲ့ ခံစားချက်ဟာ တော်တော် နာကျင်ခဲ့မှာပဲလို့ တွေးမိတယ်။"
+        },
+        "zh": {
+          "explain": "我想，那位多年照顾病人的人，心里一定很不好受吧。"
+        },
+        "zh2": {
+          "explain": "我想，那位多年照顧病人的人，心裡一定很不好受吧。"
         }
       }
     },
@@ -285,6 +560,39 @@
       "i18n": {
         "ja": {
           "explain": "二日目の舞台について観客の感想を聞くと、初日の読みっぷりと　比べてずっと　声がよく通る　とのことだった。"
+        },
+        "en": {
+          "explain": "When asked about the second day’s show, the audience said the voice carried much better than in the first day’s reading."
+        },
+        "ne": {
+          "explain": "दोस्रो दिनको प्रस्तुतिबारे सोध्दा दर्शकले पहिलो दिनको वाचनभन्दा स्वर धेरै प्रस्ट पुगेको बताए।"
+        },
+        "vi": {
+          "explain": "Khi được hỏi về buổi diễn ngày thứ hai, khán giả nói giọng vang rõ hơn nhiều so với cách đọc ngày đầu."
+        },
+        "ko": {
+          "explain": "둘째 날 공연에 대해 물으니 관객들은 첫날 낭독에 비해 목소리가 훨씬 또렷하게 들렸다고 했다."
+        },
+        "id": {
+          "explain": "Saat ditanya kesannya atas pentas hari kedua, penonton mengatakan suaranya jauh lebih terdengar dibanding pembacaan pada hari pertama."
+        },
+        "th": {
+          "explain": "พอถามผู้ชมถึงการแสดงวันที่สอง ทุกคนบอกว่าเสียงกังวานชัดกว่าตอนอ่านวันแรกมาก"
+        },
+        "hi": {
+          "explain": "दूसरे दिन की प्रस्तुति के बारे में दर्शकों से पूछा, तो उन्होंने कहा कि पहले दिन के पाठ की तुलना में आवाज़ कहीं ज़्यादा साफ़ पहुँच रही थी।"
+        },
+        "bn": {
+          "explain": "দ্বিতীয় দিনের অভিনয় নিয়ে জিজ্ঞেস করলে দর্শকেরা বললেন, প্রথম দিনের পাঠের চেয়ে কণ্ঠ অনেক পরিষ্কার শোনা গেছে।"
+        },
+        "my": {
+          "explain": "ဒုတိယနေ့ ဖျော်ဖြေပွဲအကြောင်း ပရိသတ်ကို မေးတော့ ပထမနေ့ ဖတ်ပြပုံနဲ့ယှဉ်ရင် အသံ ပိုပြီး ရှင်းရှင်း ကြားရတယ်တဲ့။"
+        },
+        "zh": {
+          "explain": "问起第二天的演出，观众说和首日的朗读相比，嗓音洪亮清楚多了。"
+        },
+        "zh2": {
+          "explain": "問起第二天的演出，觀眾說和首日的朗讀相比，嗓音洪亮清楚多了。"
         }
       }
     },
@@ -317,6 +625,39 @@
       "i18n": {
         "ja": {
           "explain": "開始時刻は真夜中で、風も一晩中止まない　ときているので　今回は安全を　優先した方がよい。"
+        },
+        "en": {
+          "explain": "It starts at midnight, and on top of that the wind won’t let up all night, so we’d better put safety first this time."
+        },
+        "ne": {
+          "explain": "सुरु हुने समय मध्यराति हो, त्यसमाथि रातभर हावा रोकिने छैन। त्यसैले यसपटक सुरक्षालाई प्राथमिकता दिनु बेस हुन्छ।"
+        },
+        "vi": {
+          "explain": "Bắt đầu lúc nửa đêm, lại thêm gió thổi suốt đêm không ngớt, nên lần này tốt hơn hết là ưu tiên an toàn."
+        },
+        "ko": {
+          "explain": "시작 시간이 한밤중인 데다 바람도 밤새 그치지 않을 테니 이번에는 안전을 우선하는 편이 좋다."
+        },
+        "id": {
+          "explain": "Mulainya tengah malam dan angin pun tidak akan reda semalaman, jadi kali ini keselamatan sebaiknya didahulukan."
+        },
+        "th": {
+          "explain": "เริ่มตอนเที่ยงคืน แถมลมจะไม่หยุดตลอดคืน คราวนี้ให้ความปลอดภัยมาก่อนดีกว่า"
+        },
+        "hi": {
+          "explain": "शुरुआत आधी रात में है और ऊपर से हवा सारी रात नहीं थमेगी, इसलिए इस बार सुरक्षा को पहले रखना बेहतर है।"
+        },
+        "bn": {
+          "explain": "শুরু মাঝরাতে, তার ওপর সারা রাত হাওয়া থামবে না। এবার নিরাপত্তাকেই আগে রাখা ভালো।"
+        },
+        "my": {
+          "explain": "စချိန်က ညသန်းခေါင်ဖြစ်တဲ့အပြင် လေကလည်း တစ်ညလုံး မစဲဘူးဆိုတော့ ဒီတစ်ခါ ဘေးကင်းရေးကို အရင်ဦးစားပေးတာ ကောင်းမယ်။"
+        },
+        "zh": {
+          "explain": "开始时间是半夜，再加上风整晚不停，这次还是把安全放在首位为好。"
+        },
+        "zh2": {
+          "explain": "開始時間是半夜，再加上風整晚不停，這次還是把安全放在首位為好。"
         }
       }
     },
@@ -354,6 +695,39 @@
       "i18n": {
         "ja": {
           "explain": "まだ中学生の弟が料理大会で受けた講評は「大人並みの腕前が備わっている」だった。"
+        },
+        "en": {
+          "explain": "My younger brother is only in middle school, but the cooking judges said he was as skilled as an adult."
+        },
+        "ne": {
+          "explain": "मेरो भाइ अझै माध्यमिक विद्यालयमा छ, तर खाना पकाउने प्रतियोगितामा “वयस्कसरह सीप छ” भन्ने टिप्पणी पायो।"
+        },
+        "vi": {
+          "explain": "Em trai tôi mới học cấp hai, nhưng được nhận xét ở cuộc thi nấu ăn là “tay nghề ngang người lớn”."
+        },
+        "ko": {
+          "explain": "아직 중학생인 동생은 요리 대회에서 “어른 못지않은 실력을 갖췄다”는 평을 받았다."
+        },
+        "id": {
+          "explain": "Adik saya masih SMP, tetapi dalam lomba masak ia dinilai memiliki keterampilan setara orang dewasa."
+        },
+        "th": {
+          "explain": "น้องชายยังเรียนมัธยมต้น แต่กรรมการแข่งทำอาหารวิจารณ์ว่า “ฝีมือพอ ๆ กับผู้ใหญ่”"
+        },
+        "hi": {
+          "explain": "मेरा छोटा भाई अभी मध्य विद्यालय में है, मगर खाना बनाने की प्रतियोगिता में कहा गया कि उसका हुनर बड़ों के बराबर है।"
+        },
+        "bn": {
+          "explain": "ভাই এখনও মাধ্যমিকের ছাত্র, কিন্তু রান্নার প্রতিযোগিতায় মন্তব্য পেল যে তার দক্ষতা বড়দের সমান।"
+        },
+        "my": {
+          "explain": "မောင်လေးက အလယ်တန်းပဲ ရှိသေးပေမဲ့ ဟင်းချက်ပြိုင်ပွဲမှာ “လူကြီးတန်းမီတဲ့ လက်ရာရှိတယ်” လို့ သုံးသပ်ခံရတယ်။"
+        },
+        "zh": {
+          "explain": "弟弟还在读初中，厨艺比赛给他的点评却是“具备成年人水平的厨艺”。"
+        },
+        "zh2": {
+          "explain": "弟弟還在讀初中，廚藝比賽給他的點評卻是“具備成年人水平的廚藝”。"
         }
       }
     },
@@ -391,6 +765,39 @@
       "i18n": {
         "ja": {
           "explain": "晴れの予報が出ているとはいえ、途中で雨が降らないとも限らない。"
+        },
+        "en": {
+          "explain": "Although sunshine is forecast, it could still start raining partway through."
+        },
+        "ne": {
+          "explain": "घाम लाग्ने पूर्वानुमान छ भन्दैमा बीचमा पानी पर्न सक्दैन भन्ने छैन।"
+        },
+        "vi": {
+          "explain": "Dù dự báo trời nắng, vẫn có thể mưa giữa chừng."
+        },
+        "ko": {
+          "explain": "맑을 거라는 예보가 나왔어도 도중에 비가 오지 않으리란 법은 없다."
+        },
+        "id": {
+          "explain": "Meski ramalan menyebut cuaca cerah, hujan masih mungkin turun di tengah jalan."
+        },
+        "th": {
+          "explain": "ถึงพยากรณ์ว่าอากาศจะแจ่มใส ก็ใช่ว่าฝนจะไม่ตกกลางคัน"
+        },
+        "hi": {
+          "explain": "धूप का पूर्वानुमान है, फिर भी बीच में बारिश हो सकती है।"
+        },
+        "bn": {
+          "explain": "আবহাওয়া পরিষ্কার থাকার পূর্বাভাস থাকলেও মাঝপথে বৃষ্টি হতেই পারে।"
+        },
+        "my": {
+          "explain": "နေသာမယ်လို့ ခန့်မှန်းထားပေမဲ့ လမ်းတစ်ဝက်မှာ မိုးမရွာဘူးလို့ မပြောနိုင်ဘူး။"
+        },
+        "zh": {
+          "explain": "虽说预报是晴天，中途也未必不会下雨。"
+        },
+        "zh2": {
+          "explain": "雖說預報是晴天，中途也未必不會下雨。"
         }
       }
     },
@@ -428,6 +835,39 @@
       "i18n": {
         "ja": {
           "explain": "銀行の画面が止まっていたため、担当者は経理の連絡を信じ、注文代金の入金が済んだものとして処理して、発送の手配を進めた。"
+        },
+        "en": {
+          "explain": "With the bank screen frozen, the clerk trusted the message from accounting, treated the order as paid, and arranged shipping."
+        },
+        "ne": {
+          "explain": "बैंकको स्क्रिन अड्किएकाले कर्मचारीले लेखाको खबर पत्याए, अर्डरको भुक्तानी भइसकेको मानेर सामान पठाउने व्यवस्था मिलाए।"
+        },
+        "vi": {
+          "explain": "Màn hình ngân hàng bị treo, nên nhân viên tin thông báo của kế toán, xử lý đơn như đã thanh toán rồi thu xếp giao hàng."
+        },
+        "ko": {
+          "explain": "은행 화면이 멈춰 있어 담당자는 회계팀의 연락을 믿고 주문 대금이 입금된 것으로 처리해 발송을 준비했다."
+        },
+        "id": {
+          "explain": "Layar bank macet, jadi petugas mempercayai kabar dari bagian keuangan, memproses pesanan seolah sudah dibayar, lalu mengatur pengiriman."
+        },
+        "th": {
+          "explain": "หน้าจอธนาคารค้าง เจ้าหน้าที่จึงเชื่อที่ฝ่ายบัญชีแจ้ง บันทึกว่าชำระค่าสั่งซื้อแล้วและจัดเตรียมส่งสินค้า"
+        },
+        "hi": {
+          "explain": "बैंक की स्क्रीन अटक गई थी। कर्मचारी ने लेखा विभाग की सूचना पर भरोसा किया, माना कि ऑर्डर का भुगतान हो गया है और भेजने का इंतज़ाम किया।"
+        },
+        "bn": {
+          "explain": "ব্যাংকের পর্দা আটকে থাকায় কর্মী হিসাব বিভাগের খবর বিশ্বাস করে মূল্য জমা হয়েছে ধরে নিয়ে পাঠানোর ব্যবস্থা করলেন।"
+        },
+        "my": {
+          "explain": "ဘဏ်မျက်နှာပြင် ရပ်နေလို့ တာဝန်ခံက ငွေစာရင်းဌာနဆီက သတင်းကို ယုံပြီး အမှာစာအတွက် ငွေသွင်းပြီးသားလို့ သတ်မှတ်ကာ ပို့ဆောင်ဖို့ စီစဉ်ခဲ့တယ်။"
+        },
+        "zh": {
+          "explain": "银行页面卡住了，经办人相信财务的通知，将订单按货款已到账处理，并着手安排发货。"
+        },
+        "zh2": {
+          "explain": "銀行頁面卡住了，經辦人相信財務的通知，將訂單按貨款已到賬處理，並著手安排發貨。"
         }
       }
     },
@@ -465,6 +905,39 @@
       "i18n": {
         "ja": {
           "explain": "費用が決まらないのは、新しい会場の設備の点検の結果いかんでは修理が必要になるからだ。"
+        },
+        "en": {
+          "explain": "The cost is still undecided because the new venue may need repairs depending on the outcome of the equipment check."
+        },
+        "ne": {
+          "explain": "नयाँ स्थलका उपकरण जाँचको नतिजाअनुसार मर्मत चाहिन सक्ने भएकाले खर्च तय भएको छैन।"
+        },
+        "vi": {
+          "explain": "Chưa chốt được chi phí vì tùy kết quả kiểm tra thiết bị tại địa điểm mới, có thể phải sửa chữa."
+        },
+        "ko": {
+          "explain": "비용이 정해지지 않은 것은 새 행사장 설비의 점검 결과에 따라 수리가 필요할 수도 있기 때문이다."
+        },
+        "id": {
+          "explain": "Biaya belum pasti karena perbaikan mungkin diperlukan tergantung hasil pemeriksaan peralatan tempat baru."
+        },
+        "th": {
+          "explain": "ยังระบุค่าใช้จ่ายไม่ได้ เพราะอาจต้องซ่อมอุปกรณ์ของสถานที่ใหม่ ขึ้นอยู่กับผลการตรวจ"
+        },
+        "hi": {
+          "explain": "खर्च तय नहीं हुआ है, क्योंकि नए स्थल के उपकरणों की जाँच के नतीजे पर मरम्मत की ज़रूरत निर्भर है।"
+        },
+        "bn": {
+          "explain": "খরচ ঠিক হয়নি, কারণ নতুন জায়গার সরঞ্জাম পরীক্ষার ফল অনুযায়ী মেরামত লাগতে পারে।"
+        },
+        "my": {
+          "explain": "နေရာအသစ်ရဲ့ စက်ပစ္စည်းတွေ စစ်ဆေးတဲ့ရလဒ်ပေါ် မူတည်ပြီး ပြင်ရနိုင်တာကြောင့် ကုန်ကျစရိတ် မသတ်မှတ်ရသေးဘူး။"
+        },
+        "zh": {
+          "explain": "费用还定不下来，因为要看新场地设备的检查结果，可能需要维修。"
+        },
+        "zh2": {
+          "explain": "費用還定不下來，因為要看新場地裝置的檢查結果，可能需要維修。"
         }
       }
     },
@@ -502,6 +975,39 @@
       "i18n": {
         "ja": {
           "explain": "A「見学の時刻に間に合いませんでしたね。」\nB「到着する駅を間違えてしまったもので、途中から歩いて来たんです。」"
+        },
+        "en": {
+          "explain": "A: “You didn’t make it in time for the tour.” B: “I got the arrival station wrong, so I came the rest of the way on foot.”"
+        },
+        "ne": {
+          "explain": "क: “अवलोकनको समयमा आइपुग्नुभएन नि।” ख: “ओर्लने स्टेसन गलत पर्‍यो, त्यसैले बीचबाट हिँडेर आएँ।”"
+        },
+        "vi": {
+          "explain": "A: “Anh không đến kịp giờ tham quan nhỉ.” B: “Tôi nhầm ga đến nên phải đi bộ từ giữa đường tới đây.”"
+        },
+        "ko": {
+          "explain": "A: “견학 시간에 늦으셨네요.” B: “도착역을 착각하는 바람에 중간부터 걸어왔습니다.”"
+        },
+        "id": {
+          "explain": "A: “Anda tidak sempat tiba untuk kunjungan, ya.” B: “Saya salah stasiun tujuan, jadi saya jalan kaki dari tengah perjalanan.”"
+        },
+        "th": {
+          "explain": "ก: “มาไม่ทันเวลาชมสินะครับ” ข: “พอดีไปลงผิดสถานี เลยเดินต่อมาจากกลางทางค่ะ”"
+        },
+        "hi": {
+          "explain": "क: “आप दौरे के समय तक नहीं पहुँच पाए।” ख: “मैं ग़लत स्टेशन पहुँच गया, इसलिए बाकी रास्ता पैदल आया।”"
+        },
+        "bn": {
+          "explain": "ক: “সময়মতো পরিদর্শনে পৌঁছতে পারলেন না।” খ: “ভুল স্টেশনে পৌঁছেছিলাম, তাই মাঝপথ থেকে হেঁটে এলাম।”"
+        },
+        "my": {
+          "explain": "က “လေ့လာရေးအချိန် မမီလိုက်ဘူးနော်။” ခ “ဆင်းရမယ့် ဘူတာ မှားသွားလို့ လမ်းတစ်ဝက်ကနေ လျှောက်လာခဲ့ပါတယ်။”"
+        },
+        "zh": {
+          "explain": "甲：“您没赶上参观时间呢。”乙：“我弄错了到站，所以从半路走过来的。”"
+        },
+        "zh2": {
+          "explain": "甲：“您沒趕上參觀時間呢。”乙：“我弄錯了到站，所以從半路走過來的。”"
         }
       }
     },
@@ -539,6 +1045,39 @@
       "i18n": {
         "ja": {
           "explain": "下書きを一度読みもしないで、内容に間違いがないと断定することはできない。"
+        },
+        "en": {
+          "explain": "You can’t assert the draft contains no errors without even reading it once."
+        },
+        "ne": {
+          "explain": "मस्यौदा एकपटक पनि नपढी त्यसमा गल्ती छैन भन्न सकिँदैन।"
+        },
+        "vi": {
+          "explain": "Chưa đọc bản nháp dù chỉ một lần thì không thể khẳng định nội dung không có lỗi."
+        },
+        "ko": {
+          "explain": "초고를 한 번 읽어 보지도 않고 내용에 오류가 없다고 단언할 수는 없다."
+        },
+        "id": {
+          "explain": "Anda tidak bisa menyatakan isinya bebas kesalahan tanpa membaca drafnya sekali pun."
+        },
+        "th": {
+          "explain": "จะฟันธงว่าเนื้อหาไม่มีข้อผิดพลาดทั้งที่ยังไม่ได้อ่านฉบับร่างสักครั้งไม่ได้"
+        },
+        "hi": {
+          "explain": "मसौदा एक बार भी पढ़े बिना दावा नहीं कर सकते कि उसमें कोई गलती नहीं है।"
+        },
+        "bn": {
+          "explain": "খসড়া একবারও না পড়ে নিশ্চিত করে বলা যায় না যে তাতে ভুল নেই।"
+        },
+        "my": {
+          "explain": "မူကြမ်းကို တစ်ခါတောင် မဖတ်ဘဲ အကြောင်းအရာ မမှားဘူးလို့ အခိုင်အမာ မပြောနိုင်ဘူး။"
+        },
+        "zh": {
+          "explain": "草稿连一次都没读，就不能断言内容没有错误。"
+        },
+        "zh2": {
+          "explain": "草稿連一次都沒讀，就不能斷言內容沒有錯誤。"
         }
       }
     },
@@ -576,6 +1115,39 @@
       "i18n": {
         "ja": {
           "explain": "あの責任者には失敗の原因を部下に求めるきらいがあると、複数の社員が感じている。"
+        },
+        "en": {
+          "explain": "Several employees feel that the supervisor tends to blame failures on subordinates."
+        },
+        "ne": {
+          "explain": "ती जिम्मेवार व्यक्ति असफलताको कारण मातहतका कर्मचारीमा खोज्ने बानीका छन् भन्ने केही कर्मचारीलाई लाग्छ।"
+        },
+        "vi": {
+          "explain": "Vài nhân viên cho rằng người phụ trách ấy có xu hướng quy nguyên nhân thất bại cho cấp dưới."
+        },
+        "ko": {
+          "explain": "여러 직원은 그 책임자가 실패 원인을 부하에게 돌리는 경향이 있다고 느낀다."
+        },
+        "id": {
+          "explain": "Sejumlah karyawan merasa atasan itu cenderung menyalahkan bawahan saat terjadi kegagalan."
+        },
+        "th": {
+          "explain": "พนักงานหลายคนรู้สึกว่าหัวหน้าคนนั้นมักโยนความผิดให้ลูกน้องเมื่อเกิดความล้มเหลว"
+        },
+        "hi": {
+          "explain": "कई कर्मचारियों को लगता है कि वह प्रभारी विफलता का दोष मातहतों पर डालने की प्रवृत्ति रखता है।"
+        },
+        "bn": {
+          "explain": "কয়েক কর্মীর মনে হয়, ওই দায়িত্বপ্রাপ্ত ব্যক্তির ব্যর্থতার কারণ অধীনস্থদের ওপর চাপানোর ঝোঁক আছে।"
+        },
+        "my": {
+          "explain": "မအောင်မြင်ရတဲ့ အကြောင်းရင်းကို လက်အောက်ဝန်ထမ်းတွေဆီ လွှဲချတတ်တယ်လို့ အဲဒီတာဝန်ခံအပေါ် ဝန်ထမ်းအတော်များများ ခံစားကြတယ်။"
+        },
+        "zh": {
+          "explain": "好几名员工觉得，那位负责人有把失败归咎于下属的倾向。"
+        },
+        "zh2": {
+          "explain": "好幾名員工覺得，那位負責人有把失敗歸咎於下屬的傾向。"
         }
       }
     },
@@ -613,6 +1185,39 @@
       "i18n": {
         "ja": {
           "explain": "この記録は一部に読めない箇所こそあれ、当時の生活を知るうえで価値がある。"
+        },
+        "en": {
+          "explain": "There are admittedly some unreadable parts, but this record is valuable for understanding life at the time."
+        },
+        "ne": {
+          "explain": "यो अभिलेखका केही अंश पढ्न नसकिए पनि त्यतिबेलाको जीवन बुझ्न मूल्यवान् छ।"
+        },
+        "vi": {
+          "explain": "Tuy vài chỗ không đọc được, ghi chép này có giá trị để tìm hiểu đời sống thời đó."
+        },
+        "ko": {
+          "explain": "이 기록은 읽을 수 없는 부분이 있기는 해도 당시 생활을 이해하는 데 가치가 있다."
+        },
+        "id": {
+          "explain": "Meski ada bagian yang tidak terbaca, catatan ini berharga untuk memahami kehidupan kala itu."
+        },
+        "th": {
+          "explain": "บันทึกนี้มีบางส่วนที่อ่านไม่ออกก็จริง แต่มีคุณค่าต่อการทำความเข้าใจชีวิตสมัยนั้น"
+        },
+        "hi": {
+          "explain": "हालाँकि रिकॉर्ड में कुछ हिस्से अपठनीय हैं, फिर भी उस दौर के जीवन को समझने में यह मूल्यवान है।"
+        },
+        "bn": {
+          "explain": "কিছু অংশ অপাঠ্য হলেও সে সময়ের জীবন বোঝার জন্য এই নথির মূল্য আছে।"
+        },
+        "my": {
+          "explain": "ဒီမှတ်တမ်းမှာ ဖတ်မရတဲ့ အစိတ်အပိုင်းတချို့ ရှိပေမဲ့ အဲဒီခေတ်က လူနေမှုအကြောင်း နားလည်ဖို့ တန်ဖိုးရှိတယ်။"
+        },
+        "zh": {
+          "explain": "这份记录虽有部分无法辨认，对于了解当时的生活仍有价值。"
+        },
+        "zh2": {
+          "explain": "這份記錄雖有部分無法辨認，對於瞭解當時的生活仍有價值。"
         }
       }
     },
@@ -650,6 +1255,39 @@
       "i18n": {
         "ja": {
           "explain": "限られた試料を使い、いかに正確な結果を出すかが問題だ。"
+        },
+        "en": {
+          "explain": "The question is how to get accurate results with the limited samples available."
+        },
+        "ne": {
+          "explain": "सीमित नमुना प्रयोग गरेर कसरी सही नतिजा निकाल्ने भन्ने नै समस्या हो।"
+        },
+        "vi": {
+          "explain": "Vấn đề là làm sao dùng số mẫu ít ỏi để ra kết quả chính xác."
+        },
+        "ko": {
+          "explain": "제한된 시료로 어떻게 정확한 결과를 낼지가 문제다."
+        },
+        "id": {
+          "explain": "Masalahnya adalah bagaimana mendapat hasil akurat dengan sampel yang terbatas."
+        },
+        "th": {
+          "explain": "โจทย์คือจะใช้ตัวอย่างที่มีจำกัดให้ได้ผลแม่นยำอย่างไร"
+        },
+        "hi": {
+          "explain": "सवाल है कि सीमित नमूनों से सटीक नतीजे कैसे निकाले जाएँ।"
+        },
+        "bn": {
+          "explain": "প্রশ্ন হলো সীমিত নমুনা দিয়ে কীভাবে নির্ভুল ফল পাওয়া যাবে।"
+        },
+        "my": {
+          "explain": "နမူနာ အကန့်အသတ်နဲ့ တိကျတဲ့ ရလဒ် ဘယ်လိုထုတ်မလဲဆိုတာ အဓိကပဲ။"
+        },
+        "zh": {
+          "explain": "问题在于怎样利用有限的样本得出准确结果。"
+        },
+        "zh2": {
+          "explain": "問題在於怎樣利用有限的樣本得出準確結果。"
         }
       }
     },
@@ -694,6 +1332,39 @@
       "i18n": {
         "ja": {
           "explain": "木の橋が流された今はもはや以前と同じ道を通ることはできない。"
+        },
+        "en": {
+          "explain": "Now that the wooden bridge has been washed away, we can no longer take our old route."
+        },
+        "ne": {
+          "explain": "काठको पुल बगिसकेपछि हामी अब पहिलेकै बाटो हुँदै जान सक्दैनौँ।"
+        },
+        "vi": {
+          "explain": "Cầu gỗ đã bị cuốn trôi nên giờ không thể đi đường cũ nữa."
+        },
+        "ko": {
+          "explain": "나무 다리가 떠내려간 지금은 더 이상 예전과 같은 길을 갈 수 없다."
+        },
+        "id": {
+          "explain": "Jembatan kayunya sudah hanyut, jadi kita tidak bisa lagi mengambil rute lama."
+        },
+        "th": {
+          "explain": "สะพานไม้ถูกน้ำพัดไปแล้ว ตอนนี้จะใช้ทางเดิมไม่ได้อีก"
+        },
+        "hi": {
+          "explain": "लकड़ी का पुल बह गया है, अब पहले वाले रास्ते से नहीं जा सकते।"
+        },
+        "bn": {
+          "explain": "কাঠের সেতু ভেসে যাওয়ায় এখন আর আগের রাস্তা দিয়ে যাওয়া যায় না।"
+        },
+        "my": {
+          "explain": "သစ်သားတံတား မျောသွားပြီဆိုတော့ အခု အရင်လမ်းအတိုင်း သွားလို့ မရတော့ဘူး။"
+        },
+        "zh": {
+          "explain": "木桥已经被冲走了，如今再也不能走原来那条路。"
+        },
+        "zh2": {
+          "explain": "木橋已經被沖走了，如今再也不能走原來那條路。"
         }
       }
     },
@@ -731,6 +1402,39 @@
       "i18n": {
         "ja": {
           "explain": "新しい職場に慣れるまでの間は長かれ短かれ、誰でも落ち着かないものだ。"
+        },
+        "en": {
+          "explain": "Until you settle into a new workplace, everyone feels uneasy for some time, long or short."
+        },
+        "ne": {
+          "explain": "नयाँ कार्यस्थलमा बानी नपरेसम्म, धेरै होस् वा थोरै समय, जोकोहीलाई असहज लाग्छ।"
+        },
+        "vi": {
+          "explain": "Trong thời gian làm quen với chỗ làm mới, dù dài hay ngắn, ai cũng thấy chưa yên tâm."
+        },
+        "ko": {
+          "explain": "새 직장에 익숙해질 때까지는 길든 짧든 누구나 마음이 편하지 않다."
+        },
+        "id": {
+          "explain": "Sebelum terbiasa di tempat kerja baru, untuk waktu lama atau sebentar, semua orang merasa gelisah."
+        },
+        "th": {
+          "explain": "ก่อนคุ้นกับที่ทำงานใหม่ ไม่ว่าช่วงนั้นจะยาวหรือสั้น ใคร ๆ ก็รู้สึกไม่ค่อยสบายใจ"
+        },
+        "hi": {
+          "explain": "नई नौकरी की जगह अभ्यस्त होने तक हर किसी को कुछ समय, कम हो या ज़्यादा, बेचैनी होती है।"
+        },
+        "bn": {
+          "explain": "নতুন কর্মস্থলে অভ্যস্ত হওয়া পর্যন্ত, সময়টা দীর্ঘ হোক বা ছোট, সবারই অস্বস্তি থাকে।"
+        },
+        "my": {
+          "explain": "အလုပ်နေရာအသစ်နဲ့ အသားကျတဲ့အထိ အချိန်ကြာသည်ဖြစ်စေ တိုသည်ဖြစ်စေ လူတိုင်း စိတ်မငြိမ်တတ်ဘူး။"
+        },
+        "zh": {
+          "explain": "适应新工作环境之前，这段时间无论长短，谁都会觉得不自在。"
+        },
+        "zh2": {
+          "explain": "適應新工作環境之前，這段時間無論長短，誰都會覺得不自在。"
         }
       }
     },
@@ -768,6 +1472,39 @@
       "i18n": {
         "ja": {
           "explain": "新人のこととて、まだ道具の使い方を覚えきれず失敗してしまったらしい。"
+        },
+        "en": {
+          "explain": "Being new, they evidently made a mistake because they hadn’t yet mastered the tools."
+        },
+        "ne": {
+          "explain": "नयाँ भएकाले औजार चलाउने तरिका राम्ररी सिकिनसकी गल्ती गरेछन्।"
+        },
+        "vi": {
+          "explain": "Có lẽ vì là người mới, họ chưa thạo dụng cụ nên đã mắc lỗi."
+        },
+        "ko": {
+          "explain": "신입이다 보니 도구 쓰는 법을 아직 다 익히지 못해 실수한 모양이다."
+        },
+        "id": {
+          "explain": "Karena masih baru, rupanya ia keliru karena belum menguasai pemakaian alat."
+        },
+        "th": {
+          "explain": "ดูเหมือนเพราะเป็นคนใหม่ จึงยังจำวิธีใช้เครื่องมือไม่ได้ครบและทำพลาด"
+        },
+        "hi": {
+          "explain": "नया होने के कारण वह अभी तक औज़ार चलाना पूरी तरह नहीं सीख पाया था, इसलिए लगता है ग़लती हो गई।"
+        },
+        "bn": {
+          "explain": "নতুন বলে সরঞ্জাম ব্যবহার এখনও পুরো আয়ত্ত হয়নি, তাই বোধ হয় ভুল করে ফেলেছে।"
+        },
+        "my": {
+          "explain": "လူသစ်ဖြစ်တော့ ကိရိယာသုံးနည်းကို မကျွမ်းသေးလို့ မှားသွားပုံရတယ်။"
+        },
+        "zh": {
+          "explain": "看来是因为刚来，还没完全掌握工具用法，才出了错。"
+        },
+        "zh2": {
+          "explain": "看來是因為剛來，還沒完全掌握工具用法，才出了錯。"
         }
       }
     },
@@ -805,6 +1542,39 @@
       "i18n": {
         "ja": {
           "explain": "この町きっての技を持つ職人が担当してくれた。"
+        },
+        "en": {
+          "explain": "A craftsperson with some of the finest skills in town handled the job for us."
+        },
+        "ne": {
+          "explain": "यो सहरकै सबैभन्दा सिपालु कारीगरमध्ये एकले हाम्रो काम सम्हालिदिए।"
+        },
+        "vi": {
+          "explain": "Một thợ thủ công thuộc hàng giỏi nhất thị trấn đã phụ trách giúp chúng tôi."
+        },
+        "ko": {
+          "explain": "이 마을에서 손꼽히는 기술을 가진 장인이 맡아 주었다."
+        },
+        "id": {
+          "explain": "Salah satu perajin paling terampil di kota ini menangani pekerjaan kami."
+        },
+        "th": {
+          "explain": "ช่างฝีมือระดับแนวหน้าของเมืองนี้รับงานให้เรา"
+        },
+        "hi": {
+          "explain": "इस नगर के सबसे कुशल कारीगरों में से एक ने हमारा काम सँभाल लिया।"
+        },
+        "bn": {
+          "explain": "এই শহরের সেরা কারিগরদের একজন আমাদের কাজের দায়িত্ব নিলেন।"
+        },
+        "my": {
+          "explain": "ဒီမြို့မှာ လက်ရာအကောင်းဆုံး လက်မှုပညာရှင်တွေထဲက တစ်ယောက်က တာဝန်ယူပေးခဲ့တယ်။"
+        },
+        "zh": {
+          "explain": "镇上技术数一数二的师傅接手帮我们做了。"
+        },
+        "zh2": {
+          "explain": "鎮上技術數一數二的師傅接手幫我們做了。"
         }
       }
     },
@@ -842,6 +1612,39 @@
       "i18n": {
         "ja": {
           "explain": "難しいと知りながら、一人では変えられない仕組みだからこそ敢えて提案したと彼は述べた。"
+        },
+        "en": {
+          "explain": "He said he’d knowingly proposed a difficult change precisely because the system couldn’t be changed by one person alone."
+        },
+        "ne": {
+          "explain": "कठिन छ भन्ने थाहा हुँदाहुँदै पनि एक्लैले बदल्न नसकिने व्यवस्था भएकैले जानाजानी प्रस्ताव राखेको उनले बताए।"
+        },
+        "vi": {
+          "explain": "Anh nói biết sẽ khó, nhưng chính vì không thể một mình thay đổi hệ thống nên anh vẫn mạnh dạn đề xuất."
+        },
+        "ko": {
+          "explain": "그는 어렵다는 걸 알면서도 혼자서는 바꿀 수 없는 체계이기에 굳이 제안했다고 말했다."
+        },
+        "id": {
+          "explain": "Katanya ia sengaja mengusulkan hal itu meski tahu sulit, justru karena sistemnya tidak bisa diubah seorang diri."
+        },
+        "th": {
+          "explain": "เขาบอกว่ารู้ว่ายาก แต่ที่กล้าเสนอขึ้นมาก็เพราะเป็นระบบที่คนคนเดียวเปลี่ยนไม่ได้"
+        },
+        "hi": {
+          "explain": "उन्होंने कहा, “कठिनाई जानता था, लेकिन व्यवस्था अकेले नहीं बदली जा सकती, इसीलिए जानबूझकर प्रस्ताव रखा।”"
+        },
+        "bn": {
+          "explain": "তিনি বললেন, কঠিন জেনেও ইচ্ছে করে প্রস্তাব দিয়েছেন, ঠিক এই কারণেই যে ব্যবস্থাটা একা বদলানো যাবে না।"
+        },
+        "my": {
+          "explain": "ခက်မယ်ဆိုတာ သိပေမဲ့ တစ်ယောက်တည်း မပြောင်းနိုင်တဲ့ စနစ်ဖြစ်လို့ပဲ တမင် အဆိုပြုခဲ့တာလို့ သူက ပြောတယ်။"
+        },
+        "zh": {
+          "explain": "他说，明知很难，正因为制度不是一个人能改变的，才特意提出了建议。"
+        },
+        "zh2": {
+          "explain": "他說，明知很難，正因為制度不是一個人能改變的，才特意提出了建議。"
         }
       }
     },
@@ -879,6 +1682,39 @@
       "i18n": {
         "ja": {
           "explain": "後を継いでほしいという強い思いがあればこそ、父は難しい工程も隠さず教えた。"
+        },
+        "en": {
+          "explain": "Precisely because Father so wanted me to succeed him, he taught me even the difficult steps without holding anything back."
+        },
+        "ne": {
+          "explain": "मैले उहाँको काम सम्हालूँ भन्ने तीव्र चाहना भएकैले बुबाले कठिन चरण पनि नलुकाई सिकाउनुभयो।"
+        },
+        "vi": {
+          "explain": "Chính vì tha thiết muốn tôi nối nghiệp, cha đã dạy tôi cả các công đoạn khó, không giấu gì."
+        },
+        "ko": {
+          "explain": "아버지는 내가 뒤를 잇기를 간절히 바라셨기에 어려운 과정도 숨김없이 가르쳐 주셨다."
+        },
+        "id": {
+          "explain": "Justru karena sangat ingin saya meneruskan pekerjaannya, Ayah mengajarkan bahkan tahap yang sulit tanpa menyembunyikan apa pun."
+        },
+        "th": {
+          "explain": "เพราะพ่ออยากให้ฉันสืบทอดงานอย่างยิ่ง จึงสอนแม้แต่ขั้นตอนที่ยากโดยไม่ปิดบัง"
+        },
+        "hi": {
+          "explain": "पिता चाहते थे कि मैं उनका काम सँभालूँ, इसीलिए उन्होंने कठिन चरण भी बिना छिपाए सिखा दिए।"
+        },
+        "bn": {
+          "explain": "বাবা খুব চাইতেন আমি তাঁর কাজের ভার নিই, তাই কঠিন ধাপগুলোও লুকিয়ে না রেখে শিখিয়েছেন।"
+        },
+        "my": {
+          "explain": "အဖေက သူ့အလုပ်ကို ဆက်ခံစေချင်စိတ် ပြင်းပြလို့ပဲ ခက်တဲ့ လုပ်ငန်းအဆင့်တွေကိုပါ မချန်ဘဲ သင်ပေးခဲ့တယ်။"
+        },
+        "zh": {
+          "explain": "正因为父亲强烈希望我接班，连困难的工序也毫无保留地教给了我。"
+        },
+        "zh2": {
+          "explain": "正因為父親強烈希望我接班，連困難的工序也毫無保留地教給了我。"
         }
       }
     },
@@ -916,6 +1752,39 @@
       "i18n": {
         "ja": {
           "explain": "昼寝していた猫は、扉が勢いよく閉まった音を聞いて、外に飛び出さんばかりに身を起こした。"
+        },
+        "en": {
+          "explain": "At the sound of the door slamming, the napping cat sprang up as if about to bolt outside."
+        },
+        "ne": {
+          "explain": "ढोका बेस्सरी बन्द भएको आवाज सुन्दा दिउँसो निदाएको बिरालो बाहिर हाम फाल्नै लागेझैँ जुरुक्क उठ्यो।"
+        },
+        "vi": {
+          "explain": "Nghe cửa đóng sầm, con mèo đang ngủ trưa bật dậy như sắp lao ra ngoài."
+        },
+        "ko": {
+          "explain": "낮잠 자던 고양이는 문이 세게 닫히는 소리에 밖으로 뛰쳐나갈 듯 몸을 일으켰다."
+        },
+        "id": {
+          "explain": "Mendengar pintu dibanting, kucing yang sedang tidur siang itu langsung bangkit seolah hendak melesat keluar."
+        },
+        "th": {
+          "explain": "แมวที่หลับกลางวันได้ยินเสียงประตูปิดดังปัง ก็กระโจนลุกขึ้นเหมือนจะพุ่งออกไปข้างนอก"
+        },
+        "hi": {
+          "explain": "दरवाज़ा ज़ोर से बंद होने की आवाज़ सुनकर ऊँघती बिल्ली ऐसे उछली जैसे बाहर भाग जाएगी।"
+        },
+        "bn": {
+          "explain": "দরজা সশব্দে বন্ধ হতেই দুপুরে ঘুমোনো বিড়ালটা এমনভাবে লাফিয়ে উঠল যেন বাইরে ছুটে যাবে।"
+        },
+        "my": {
+          "explain": "တံခါး ဆောင့်ပိတ်သံ ကြားတော့ နေ့ခင်းအိပ်နေတဲ့ ကြောင်က အပြင်ကို ပြေးထွက်တော့မလို ထထိုင်လိုက်တယ်။"
+        },
+        "zh": {
+          "explain": "正在午睡的猫听到门猛地关上的声音，猛然起身，像要冲到外面去。"
+        },
+        "zh2": {
+          "explain": "正在午睡的貓聽到門猛地關上的聲音，猛然起身，像要衝到外面去。"
         }
       }
     },
@@ -953,6 +1822,39 @@
       "i18n": {
         "ja": {
           "explain": "迷っていると教えてくれさえすれば助けられたものを。どうして一人で抱え込んだのだろう。"
+        },
+        "en": {
+          "explain": "If only they’d told me they were at a loss, I could have helped. Why did they keep it to themselves?"
+        },
+        "ne": {
+          "explain": "अलमल परेको कुरा मात्रै भनेको भए म मद्दत गर्न सक्थेँ। किन आफैँमा सबै थामेर बसे होलान्?"
+        },
+        "vi": {
+          "explain": "Chỉ cần họ nói đang bối rối thì tôi đã giúp được rồi. Sao lại ôm hết một mình nhỉ?"
+        },
+        "ko": {
+          "explain": "고민 중이라고 말만 해 줬어도 도와줄 수 있었을 텐데. 왜 혼자 끌어안고 있었을까."
+        },
+        "id": {
+          "explain": "Seandainya ia mau bilang sedang bingung, saya bisa membantu. Kenapa ditanggung sendirian?"
+        },
+        "th": {
+          "explain": "ถ้าแค่บอกฉันว่ากำลังลังเล ฉันก็คงช่วยได้ ทำไมถึงเก็บไว้คนเดียวนะ"
+        },
+        "hi": {
+          "explain": "काश बताते कि उलझन में हैं, तो मैं मदद कर पाता। सब अकेले क्यों झेलते रहे?"
+        },
+        "bn": {
+          "explain": "যে দিশা পাচ্ছে না, শুধু এটুকু বললেই সাহায্য করতে পারতাম। কেন একা চেপে রাখল?"
+        },
+        "my": {
+          "explain": "ဘာလုပ်ရမှန်း မသိဘူးလို့သာ ပြောခဲ့ရင် ကူညီနိုင်မှာကို။ ဘာလို့ တစ်ယောက်တည်း စိတ်ထဲထားခဲ့တာပါလိမ့်။"
+        },
+        "zh": {
+          "explain": "只要肯告诉我自己拿不定主意，我本来就能帮忙。为什么非要一个人扛着呢？"
+        },
+        "zh2": {
+          "explain": "只要肯告訴我自己拿不定主意，我本來就能幫忙。為什麼非要一個人扛著呢？"
         }
       }
     },
@@ -990,6 +1892,39 @@
       "i18n": {
         "ja": {
           "explain": "留守中に蛇口が壊れたせいで、水が出放題だった。"
+        },
+        "en": {
+          "explain": "The faucet broke while we were away, so the water just kept running."
+        },
+        "ne": {
+          "explain": "हामी घरमा नभएको बेला धारा बिग्रेर पानी बगेको बग्यै भयो।"
+        },
+        "vi": {
+          "explain": "Vòi nước hỏng lúc chúng tôi vắng nhà nên nước cứ chảy mãi."
+        },
+        "ko": {
+          "explain": "집을 비운 사이 수도꼭지가 고장 나 물이 계속 쏟아졌다."
+        },
+        "id": {
+          "explain": "Keran rusak saat kami tidak di rumah sehingga air terus mengalir tanpa henti."
+        },
+        "th": {
+          "explain": "ก๊อกพังตอนที่ไม่อยู่บ้าน น้ำจึงไหลไม่หยุด"
+        },
+        "hi": {
+          "explain": "घर से बाहर थे तो नल टूट गया और पानी लगातार बहता रहा।"
+        },
+        "bn": {
+          "explain": "বাড়ি ফাঁকা থাকতেই কল নষ্ট হওয়ায় পানি একটানা পড়েছে।"
+        },
+        "my": {
+          "explain": "အိမ်မှာ မရှိတုန်း ရေပိုက်ခေါင်း ပျက်သွားလို့ ရေ အဆက်မပြတ် ထွက်နေခဲ့တယ်။"
+        },
+        "zh": {
+          "explain": "不在家时水龙头坏了，水就一直流个不停。"
+        },
+        "zh2": {
+          "explain": "不在家時水龍頭壞了，水就一直流個不停。"
         }
       }
     },
@@ -1027,6 +1962,39 @@
       "i18n": {
         "ja": {
           "explain": "近くに誰もいなかったからいいようなものの、人通りのある時間だったら大事故になっていた。"
+        },
+        "en": {
+          "explain": "It’s lucky no one was nearby. If it had happened when people were passing by, it would have been a serious accident."
+        },
+        "ne": {
+          "explain": "नजिक कोही नभएकाले धन्न भयो। मानिस ओहोरदोहोर गर्ने बेला भएको भए ठूलो दुर्घटना हुन्थ्यो।"
+        },
+        "vi": {
+          "explain": "May mà không có ai ở gần. Nếu xảy ra lúc đông người qua lại thì đã thành tai nạn nghiêm trọng."
+        },
+        "ko": {
+          "explain": "근처에 아무도 없어서 다행이지, 사람이 다니는 시간이었다면 큰 사고가 났을 것이다."
+        },
+        "id": {
+          "explain": "Untung tak ada orang di dekatnya. Kalau terjadi saat orang lalu-lalang, pasti timbul kecelakaan besar."
+        },
+        "th": {
+          "explain": "ยังดีที่ไม่มีใครอยู่ใกล้ ๆ ถ้าเป็นเวลาที่คนเดินผ่าน คงกลายเป็นอุบัติเหตุใหญ่"
+        },
+        "hi": {
+          "explain": "गनीमत है आसपास कोई नहीं था। आने-जाने का समय होता तो बड़ा हादसा हो जाता।"
+        },
+        "bn": {
+          "explain": "ভাগ্যিস কাছে কেউ ছিল না। লোক চলাচলের সময় হলে বড় দুর্ঘটনা ঘটত।"
+        },
+        "my": {
+          "explain": "အနီးမှာ ဘယ်သူမှ မရှိလို့သာ တော်သေးတယ်။ လူသွားလူလာ ရှိတဲ့အချိန်ဆို ကြီးမားတဲ့ မတော်တဆမှု ဖြစ်မယ်။"
+        },
+        "zh": {
+          "explain": "幸好附近没人。要是赶上有人来往的时候，就会出大事故了。"
+        },
+        "zh2": {
+          "explain": "幸好附近沒人。要是趕上有人來往的時候，就會出大事故了。"
         }
       }
     },
@@ -1064,6 +2032,39 @@
       "i18n": {
         "ja": {
           "explain": "混雑を人数を増やさずに解決できないものかと考え、皆で受付の順を見直した。"
+        },
+        "en": {
+          "explain": "Wondering whether we could relieve the crowding without adding staff, we reviewed the reception order together."
+        },
+        "ne": {
+          "explain": "कर्मचारी नबढाई भीड घटाउने उपाय होला कि भनेर सबै मिलेर दर्ताको क्रम पुनर्विचार गर्‍यौँ।"
+        },
+        "vi": {
+          "explain": "Muốn xem có thể giảm ùn tắc mà không tăng nhân sự không, chúng tôi cùng xem lại trình tự tiếp nhận."
+        },
+        "ko": {
+          "explain": "인원을 늘리지 않고 혼잡을 해결할 방법이 없을까 싶어 다 같이 접수 순서를 재검토했다."
+        },
+        "id": {
+          "explain": "Kami meninjau bersama urutan penerimaan, mencari cara mengatasi kepadatan tanpa menambah petugas."
+        },
+        "th": {
+          "explain": "เราคิดว่าจะลดความแออัดโดยไม่เพิ่มจำนวนเจ้าหน้าที่ได้ไหม จึงช่วยกันทบทวนลำดับการรับเรื่อง"
+        },
+        "hi": {
+          "explain": "सोचा, क्या कर्मचारियों की संख्या बढ़ाए बिना भीड़ सँभाली जा सकती है? इसीलिए हमने मिलकर स्वागत प्रक्रिया का क्रम फिर देखा।"
+        },
+        "bn": {
+          "explain": "কর্মী না বাড়িয়ে ভিড় সামলানো যায় কি না ভেবে আমরা সবাই মিলে কাউন্টারের কাজের ক্রম নতুন করে দেখলাম।"
+        },
+        "my": {
+          "explain": "ဝန်ထမ်း မတိုးဘဲ လူကျပ်တာကို ဖြေရှင်းနိုင်မလား စဉ်းစားပြီး ကောင်တာလက်ခံတဲ့ အစဉ်ကို အားလုံး ပြန်သုံးသပ်တယ်။"
+        },
+        "zh": {
+          "explain": "我们想，能否不增加人手就解决拥挤，于是一起重新审视了接待顺序。"
+        },
+        "zh2": {
+          "explain": "我們想，能否不增加人手就解決擁擠，於是一起重新審視了接待順序。"
         }
       }
     },
@@ -1101,6 +2102,39 @@
       "i18n": {
         "ja": {
           "explain": "検討のたびに、人が足りないだの、時間が惜しいだのと不満ばかり並べられた。"
+        },
+        "en": {
+          "explain": "Every discussion brought nothing but complaints: there weren’t enough people, time was too precious, and so on."
+        },
+        "ne": {
+          "explain": "हरेक छलफलमा मान्छे पुगेन, समय खेर जान्छ भनेर गुनासामात्रै थुपारिए।"
+        },
+        "vi": {
+          "explain": "Lần nào bàn bạc cũng toàn lời than phiền, nào là thiếu người, nào là tiếc thời gian."
+        },
+        "ko": {
+          "explain": "논의할 때마다 사람이 모자라다느니 시간이 아깝다느니 불평만 늘어놓았다."
+        },
+        "id": {
+          "explain": "Tiap pembahasan isinya cuma keluhan: tenaga kuranglah, sayang waktulah, dan sebagainya."
+        },
+        "th": {
+          "explain": "เวลาหารือกันทีไรมีแต่คำบ่น ทั้งว่าคนไม่พอ ทั้งว่าเสียดายเวลา"
+        },
+        "hi": {
+          "explain": "हर चर्चा में बस शिकायतों का ढेर लगा, कभी लोग कम हैं तो कभी समय बर्बाद होगा।"
+        },
+        "bn": {
+          "explain": "যতবার আলোচনা হলো, লোক কম, সময় নষ্ট, এমন অভিযোগের পর অভিযোগই উঠল।"
+        },
+        "my": {
+          "explain": "ဆွေးနွေးတိုင်း လူမလောက်ဘူးတို့ အချိန်ကုန်တယ်တို့နဲ့ ညည်းညူတာတွေချည်း ပြောကြတယ်။"
+        },
+        "zh": {
+          "explain": "每次讨论都尽是抱怨，说什么人手不够啦、时间宝贵啦。"
+        },
+        "zh2": {
+          "explain": "每次討論都盡是抱怨，說什麼人手不夠啦、時間寶貴啦。"
         }
       }
     },
@@ -1138,6 +2172,39 @@
       "i18n": {
         "ja": {
           "explain": "交通手段を知らない子どもではあるまいし、駅まで迎えに来なくていい。"
+        },
+        "en": {
+          "explain": "I’m hardly a child who doesn’t know how to get around, so there’s no need to meet me at the station."
+        },
+        "ne": {
+          "explain": "म सवारी कसरी चढ्ने थाहा नभएको बच्चा त होइन नि। स्टेसनसम्म लिन आउनुपर्दैन।"
+        },
+        "vi": {
+          "explain": "Tôi đâu phải trẻ con không biết đi lại, không cần ra ga đón tôi đâu."
+        },
+        "ko": {
+          "explain": "교통수단도 모르는 어린애가 아니니 역까지 마중 나오지 않아도 돼."
+        },
+        "id": {
+          "explain": "Aku bukan anak kecil yang tak tahu cara naik kendaraan. Tak usah menjemputku di stasiun."
+        },
+        "th": {
+          "explain": "ฉันไม่ใช่เด็กที่ไม่รู้จักเดินทางเองสักหน่อย ไม่ต้องมารับที่สถานีหรอก"
+        },
+        "hi": {
+          "explain": "मैं कोई बच्चा नहीं जिसे आने-जाने का साधन पता न हो। स्टेशन तक लेने आने की ज़रूरत नहीं।"
+        },
+        "bn": {
+          "explain": "আমি তো যাতায়াতের উপায় না জানা শিশু নই, স্টেশনে নিতে আসতে হবে না।"
+        },
+        "my": {
+          "explain": "သွားလာနည်း မသိတဲ့ ကလေး မဟုတ်တော့ ဘူတာအထိ လာကြိုဖို့ မလိုဘူး။"
+        },
+        "zh": {
+          "explain": "我又不是连怎么坐车都不知道的小孩，不用到车站来接我。"
+        },
+        "zh2": {
+          "explain": "我又不是連怎麼坐車都不知道的小孩，不用到車站來接我。"
         }
       }
     },
@@ -1175,6 +2242,39 @@
       "i18n": {
         "ja": {
           "explain": "応援を頼もう。この板は一人の力でどうにも動かせそうにない。"
+        },
+        "en": {
+          "explain": "Let’s ask for help. There’s no way one person can move this board alone."
+        },
+        "ne": {
+          "explain": "मद्दत मागौँ। यो फल्याक एक जनाको बलले कुनै हालतमा सार्न सकिँदैन।"
+        },
+        "vi": {
+          "explain": "Gọi người giúp đi. Một người thì có cố thế nào cũng không dịch nổi tấm ván này."
+        },
+        "ko": {
+          "explain": "도움을 청하자. 이 판자는 한 사람 힘으로는 도저히 움직일 수 없을 것 같다."
+        },
+        "id": {
+          "explain": "Ayo minta bantuan. Papan ini sepertinya sama sekali tak bisa digeser satu orang saja."
+        },
+        "th": {
+          "explain": "ขอคนมาช่วยเถอะ แผ่นนี้ใช้แรงคนเดียวอย่างไรก็ไม่น่าขยับได้"
+        },
+        "hi": {
+          "explain": "मदद माँगें। यह पट्टा एक आदमी की ताक़त से किसी तरह नहीं हिलेगा।"
+        },
+        "bn": {
+          "explain": "সাহায্য চাই। এই পাটাতন একার শক্তিতে কোনোভাবেই সরবে বলে মনে হয় না।"
+        },
+        "my": {
+          "explain": "အကူအညီ တောင်းရအောင်။ ဒီပျဉ်ပြားကို လူတစ်ယောက်အားနဲ့ ဘယ်လိုမှ ရွှေ့နိုင်မယ့်ပုံ မရှိဘူး။"
+        },
+        "zh": {
+          "explain": "请人来帮忙吧。光凭一个人的力气，这块板子怎么也挪不动。"
+        },
+        "zh2": {
+          "explain": "請人來幫忙吧。光憑一個人的力氣，這塊板子怎麼也挪不動。"
         }
       }
     },
@@ -1212,6 +2312,39 @@
       "i18n": {
         "ja": {
           "explain": "二人は初出演のときの年齢こそ違うが、ともに同じ役で大きな賞をもらった。"
+        },
+        "en": {
+          "explain": "They were different ages when they debuted, but both won a major award for the same role."
+        },
+        "ne": {
+          "explain": "पहिलोपटक अभिनय गर्दाको उमेर फरक भए पनि दुवैले उही भूमिकामा ठूलो पुरस्कार पाए।"
+        },
+        "vi": {
+          "explain": "Dù tuổi khi ra mắt khác nhau, cả hai đều nhận giải lớn với cùng một vai."
+        },
+        "ko": {
+          "explain": "두 사람은 첫 출연 당시 나이는 달랐지만 둘 다 같은 배역으로 큰 상을 받았다."
+        },
+        "id": {
+          "explain": "Usia mereka saat debut berbeda, tetapi keduanya meraih penghargaan besar untuk peran yang sama."
+        },
+        "th": {
+          "explain": "ทั้งสองอายุต่างกันตอนแสดงครั้งแรก แต่ต่างก็ได้รางวัลใหญ่จากบทเดียวกัน"
+        },
+        "hi": {
+          "explain": "पहली प्रस्तुति के समय दोनों की उम्र अलग थी, लेकिन दोनों को एक ही भूमिका के लिए बड़ा पुरस्कार मिला।"
+        },
+        "bn": {
+          "explain": "প্রথম অভিনয়ের সময় দুজনের বয়স আলাদা ছিল, তবে একই চরিত্রের জন্য দুজনেই বড় পুরস্কার পেয়েছেন।"
+        },
+        "my": {
+          "explain": "ပထမပွဲ တက်တုန်းက အသက်မတူပေမဲ့ နှစ်ယောက်လုံး ဇာတ်ရုပ်တူနဲ့ ဆုကြီး ရခဲ့တယ်။"
+        },
+        "zh": {
+          "explain": "两人初次出演时年龄不同，但都凭同一个角色获得了大奖。"
+        },
+        "zh2": {
+          "explain": "兩人初次出演時年齡不同，但都憑同一個角色獲得了大獎。"
         }
       }
     },
@@ -1249,6 +2382,39 @@
       "i18n": {
         "ja": {
           "explain": "昔よく通った店に今も行くかというと、買う物が変わり、もう足を運んでいない。"
+        },
+        "en": {
+          "explain": "Do I still go to the shop I used to frequent? I buy different things now and haven’t been back."
+        },
+        "ne": {
+          "explain": "पहिले धाउने पसलमा अहिले पनि जान्छु त? किन्ने सामान फेरिएपछि जान छाडिसकेँ।"
+        },
+        "vi": {
+          "explain": "Bây giờ tôi còn tới cửa hàng trước hay ghé không ư? Tôi mua đồ khác rồi nên không đến nữa."
+        },
+        "ko": {
+          "explain": "예전에 자주 가던 가게에 지금도 가느냐 하면, 사는 물건이 달라져 더 이상 가지 않는다."
+        },
+        "id": {
+          "explain": "Apa saya masih ke toko langganan dulu? Belanjaan saya berubah, jadi sudah tidak datang lagi."
+        },
+        "th": {
+          "explain": "ถามว่าตอนนี้ยังไปร้านที่เคยไปประจำไหม ของที่ซื้อเปลี่ยนไปแล้ว ฉันเลยไม่ได้ไปอีก"
+        },
+        "hi": {
+          "explain": "क्या मैं आज भी उस दुकान जाता हूँ जहाँ पहले अक्सर जाता था? सामान बदल गया है, इसलिए अब वहाँ नहीं जाता।"
+        },
+        "bn": {
+          "explain": "আগে যে দোকানে প্রায়ই যেতাম, এখনও কি যাই? কেনাকাটার জিনিস বদলেছে, আর যাই না।"
+        },
+        "my": {
+          "explain": "အရင်တုန်းက မကြာခဏ သွားတဲ့ဆိုင်ကို အခုလည်း သွားလားဆိုရင် ဝယ်တဲ့ပစ္စည်း ပြောင်းသွားလို့ မသွားတော့ဘူး။"
+        },
+        "zh": {
+          "explain": "要说现在还去不去过去常去的店，因为买的东西变了，我已经不去了。"
+        },
+        "zh2": {
+          "explain": "要說現在還去不去過去常去的店，因為買的東西變了，我已經不去了。"
         }
       }
     },
@@ -1286,6 +2452,39 @@
       "i18n": {
         "ja": {
           "explain": "田植えの作業に慣れていないと、たった一歩歩いただけで水田の泥まみれになってしまう。"
+        },
+        "en": {
+          "explain": "When you aren’t used to planting rice, one step can leave you covered in paddy mud."
+        },
+        "ne": {
+          "explain": "धान रोप्न बानी छैन भने एक पाइला मात्र चाल्दा पनि खेतको हिलोले पुरै ढाकिन्छ।"
+        },
+        "vi": {
+          "explain": "Chưa quen cấy lúa thì chỉ bước một bước cũng có thể lấm đầy bùn ruộng."
+        },
+        "ko": {
+          "explain": "모내기에 익숙하지 않으면 한 걸음만 내디뎌도 온몸에 논 진흙이 묻는다."
+        },
+        "id": {
+          "explain": "Kalau belum terbiasa menanam padi, satu langkah saja bisa membuat badan berlumur lumpur sawah."
+        },
+        "th": {
+          "explain": "ถ้าไม่ชินกับการดำนา แค่ก้าวเดียวก็อาจเปื้อนโคลนในนาไปทั้งตัว"
+        },
+        "hi": {
+          "explain": "धान रोपने की आदत न हो तो एक क़दम में ही खेत के कीचड़ से सन सकते हैं।"
+        },
+        "bn": {
+          "explain": "ধান রোপণে অভ্যস্ত না হলে এক পা ফেললেই ধানখেতের কাদায় মাখামাখি হয়ে যাবে।"
+        },
+        "my": {
+          "explain": "စပါးစိုက်တာ မကျွမ်းရင် တစ်လှမ်းလောက် လျှောက်လိုက်ရုံနဲ့ လယ်ရွှံ့တွေ တစ်ကိုယ်လုံး ပေကုန်မယ်။"
+        },
+        "zh": {
+          "explain": "不习惯插秧的话，在水田里只迈一步就会浑身沾满泥。"
+        },
+        "zh2": {
+          "explain": "不習慣插秧的話，在水田裡只邁一步就會渾身沾滿泥。"
         }
       }
     },
@@ -1323,6 +2522,39 @@
       "i18n": {
         "ja": {
           "explain": "同じ班の仲間から批判されこそすれ、ほめられることはないだろう。"
+        },
+        "en": {
+          "explain": "My teammates are more likely to criticize me than praise me."
+        },
+        "ne": {
+          "explain": "एउटै समूहका साथीले आलोचना त गर्लान्, प्रशंसा चाहिँ गर्ने छैनन्।"
+        },
+        "vi": {
+          "explain": "Bạn cùng nhóm có chê tôi thì có, chứ chắc sẽ không khen đâu."
+        },
+        "ko": {
+          "explain": "같은 조 동료들에게 비판을 받으면 받았지 칭찬받을 일은 없을 것이다."
+        },
+        "id": {
+          "explain": "Teman satu kelompok mungkin akan mengkritik saya, tetapi rasanya tidak akan memuji."
+        },
+        "th": {
+          "explain": "เพื่อนร่วมกลุ่มคงตำหนิเสียมากกว่า ไม่น่าจะชมกันหรอก"
+        },
+        "hi": {
+          "explain": "समूह के साथी आलोचना भले करें, तारीफ़ तो शायद नहीं करेंगे।"
+        },
+        "bn": {
+          "explain": "একই দলের সঙ্গীরা সমালোচনাই হয়তো করবেন, প্রশংসা করবেন বলে মনে হয় না।"
+        },
+        "my": {
+          "explain": "အဖွဲ့တူ အဖော်တွေက ဝေဖန်ကောင်း ဝေဖန်မယ်၊ ချီးကျူးမှာတော့ မဟုတ်လောက်ဘူး။"
+        },
+        "zh": {
+          "explain": "同组伙伴只会批评我，大概不会表扬。"
+        },
+        "zh2": {
+          "explain": "同組夥伴只會批評我，大概不會表揚。"
         }
       }
     },
@@ -1360,6 +2592,39 @@
       "i18n": {
         "ja": {
           "explain": "この道具は長く使える丈夫さもさることながら、手入れのしやすさでも評判になった。"
+        },
+        "en": {
+          "explain": "The tool became popular not just for lasting a long time, but also for being easy to maintain."
+        },
+        "ne": {
+          "explain": "यो औजार लामो समय टिक्ने बलियोपनले मात्र होइन, स्याहार्न सजिलो भएकाले पनि प्रसिद्ध भयो।"
+        },
+        "vi": {
+          "explain": "Dụng cụ này được tiếng không chỉ bền mà còn dễ bảo dưỡng."
+        },
+        "ko": {
+          "explain": "이 도구는 오래 쓰는 튼튼함뿐 아니라 관리하기 쉽다는 점으로도 호평을 받았다."
+        },
+        "id": {
+          "explain": "Alat ini terkenal bukan hanya karena tahan lama, tetapi juga karena mudah dirawat."
+        },
+        "th": {
+          "explain": "เครื่องมือนี้ได้ชื่อว่าทั้งแข็งแรงใช้ได้นานและดูแลรักษาง่าย"
+        },
+        "hi": {
+          "explain": "यह औज़ार न केवल लंबे समय तक टिकने बल्कि आसानी से रखरखाव होने के लिए भी मशहूर हुआ।"
+        },
+        "bn": {
+          "explain": "এই যন্ত্র শুধু দীর্ঘস্থায়ী বলেই নয়, দেখাশোনা সহজ বলেও সুনাম পেয়েছে।"
+        },
+        "my": {
+          "explain": "ဒီကိရိယာက ခံနိုင်ရည်ရှိပြီး ကြာကြာသုံးနိုင်တာတင်မက ထိန်းသိမ်းရလွယ်လို့လည်း နာမည်ရတယ်။"
+        },
+        "zh": {
+          "explain": "这件工具既耐用，还因容易保养而赢得了好评。"
+        },
+        "zh2": {
+          "explain": "這件工具既耐用，還因容易保養而贏得了好評。"
         }
       }
     },
@@ -1397,6 +2662,39 @@
       "i18n": {
         "ja": {
           "explain": "あと十分待ってくれさえすれば間に合っただろうに、先に出発されたのは残念だ。"
+        },
+        "en": {
+          "explain": "If only they’d waited another ten minutes, I probably would have made it. It’s a shame they left ahead of me."
+        },
+        "ne": {
+          "explain": "अर्को दस मिनेट मात्रै पर्खेको भए भ्याउँथेँ होला। उनीहरू पहिले नै गएकोमा खेद छ।"
+        },
+        "vi": {
+          "explain": "Chỉ cần họ chờ thêm mười phút là chắc tôi đã kịp. Tiếc là họ đi trước mất rồi."
+        },
+        "ko": {
+          "explain": "십 분만 더 기다려 줬더라면 맞출 수 있었을 텐데, 먼저 떠난 게 아쉽다."
+        },
+        "id": {
+          "explain": "Kalau mereka mau menunggu sepuluh menit lagi, mungkin saya sempat tiba. Sayang mereka berangkat duluan."
+        },
+        "th": {
+          "explain": "ถ้ารออีกแค่สิบนาทีฉันคงทัน เสียดายที่เขาออกไปก่อน"
+        },
+        "hi": {
+          "explain": "बस दस मिनट और रुकते तो शायद मैं पहुँच जाता। अफ़सोस कि वे पहले ही निकल गए।"
+        },
+        "bn": {
+          "explain": "আর দশ মিনিট অপেক্ষা করলেই বোধ হয় সময়ে পৌঁছতাম। আফসোস, তারা আগেই চলে গেল।"
+        },
+        "my": {
+          "explain": "နောက်ထပ် ဆယ်မိနစ်လောက်သာ စောင့်ပေးရင် မီလောက်တယ်။ အရင် ထွက်သွားတာ နှမြောစရာပဲ။"
+        },
+        "zh": {
+          "explain": "只要再等十分钟我大概就赶上了，可惜他们先出发了。"
+        },
+        "zh2": {
+          "explain": "只要再等十分鐘我大概就趕上了，可惜他們先出發了。"
         }
       }
     },
@@ -1434,6 +2732,39 @@
       "i18n": {
         "ja": {
           "explain": "日が沈むと海面は、無数の星の光を集めたかのごとく輝いた。"
+        },
+        "en": {
+          "explain": "After sunset, the sea glittered as though it held the light of countless stars."
+        },
+        "ne": {
+          "explain": "घाम डुबेपछि समुद्रको सतह अनगिन्ती ताराको उज्यालो समेटेझैँ चम्कियो।"
+        },
+        "vi": {
+          "explain": "Mặt trời lặn, mặt biển lấp lánh như gom ánh sáng của vô vàn vì sao."
+        },
+        "ko": {
+          "explain": "해가 지자 바다 표면은 수많은 별빛을 모은 듯 반짝였다."
+        },
+        "id": {
+          "explain": "Setelah matahari terbenam, permukaan laut berkilau seolah menghimpun cahaya bintang yang tak terhitung."
+        },
+        "th": {
+          "explain": "พอพระอาทิตย์ตก ผิวน้ำทะเลก็เปล่งประกายราวกับรวมแสงดาวนับไม่ถ้วนไว้"
+        },
+        "hi": {
+          "explain": "सूरज डूबा तो समुद्र की सतह ऐसे चमकी मानो अनगिनत तारों की रोशनी समेट ली हो।"
+        },
+        "bn": {
+          "explain": "সূর্য ডুবতেই সমুদ্রের পিঠ ঝিকমিক করল, যেন অগণিত তারার আলো জড়ো করেছে।"
+        },
+        "my": {
+          "explain": "နေဝင်တော့ ပင်လယ်ရေမျက်နှာပြင်က မရေမတွက်နိုင်တဲ့ ကြယ်ရောင်တွေကို စုပုံထားသလို လင်းလက်နေတယ်။"
+        },
+        "zh": {
+          "explain": "太阳落山后，海面仿佛聚集了无数星光般闪耀。"
+        },
+        "zh2": {
+          "explain": "太陽落山後，海面彷彿聚集了無數星光般閃耀。"
         }
       }
     },
@@ -1471,6 +2802,39 @@
       "i18n": {
         "ja": {
           "explain": "「原本がなくても、番号はちゃんと前の控えに残っているではないか」と、担当者は声を上げた。"
+        },
+        "en": {
+          "explain": "“Even without the original, the number is right there on the old copy, isn’t it?” the person in charge exclaimed."
+        },
+        "ne": {
+          "explain": "“मूल कागज नभए पनि नम्बर पुरानो प्रतिमा त छ नि!” भनेर जिम्मेवार व्यक्तिले ठूलो स्वरमा भने।"
+        },
+        "vi": {
+          "explain": "Người phụ trách thốt lên: “Không có bản gốc thì số vẫn còn rõ trên bản lưu trước đây đấy thôi!”"
+        },
+        "ko": {
+          "explain": "담당자는 “원본이 없어도 번호가 예전 사본에 제대로 남아 있지 않나!” 하고 소리쳤다."
+        },
+        "id": {
+          "explain": "“Walau aslinya tidak ada, nomornya jelas masih tercantum di salinan lama, kan?” seru petugas."
+        },
+        "th": {
+          "explain": "ผู้รับผิดชอบอุทานว่า “ถึงไม่มีต้นฉบับ แต่เลขก็ยังอยู่ในสำเนาเดิมชัด ๆ ไม่ใช่หรือ”"
+        },
+        "hi": {
+          "explain": "प्रभारी बोल उठा, “मूल काग़ज़ न हो तो क्या, नंबर पुरानी प्रति में साफ़ लिखा है न!”"
+        },
+        "bn": {
+          "explain": "দায়িত্বপ্রাপ্ত ব্যক্তি বলে উঠলেন, “মূল কপি না থাকলেও নম্বরটা তো আগের কপিতে ঠিকই আছে!”"
+        },
+        "my": {
+          "explain": "တာဝန်ခံက “မူရင်းမရှိပေမဲ့ နံပါတ်က မိတ္တူဟောင်းမှာ ကျန်နေတာပဲ မဟုတ်လား” လို့ အသံကျယ်ကျယ် ပြောတယ်။"
+        },
+        "zh": {
+          "explain": "负责人提高了声音：“就算没有原件，号码不还好好留在以前的副本上吗？”"
+        },
+        "zh2": {
+          "explain": "負責人提高了聲音：“就算沒有原件，號碼不還好好留在以前的副本上嗎？”"
         }
       }
     },
@@ -1508,6 +2872,39 @@
       "i18n": {
         "ja": {
           "explain": "閉館後は、いかなる事情があっても、職員用の入口からは入れません。"
+        },
+        "en": {
+          "explain": "After closing, you can’t enter by the staff entrance under any circumstances."
+        },
+        "ne": {
+          "explain": "बन्द भएपछि जुनसुकै परिस्थिति भए पनि कर्मचारीको प्रवेशद्वारबाट पस्न मिल्दैन।"
+        },
+        "vi": {
+          "explain": "Sau giờ đóng cửa, trong bất cứ hoàn cảnh nào cũng không được vào bằng cửa dành cho nhân viên."
+        },
+        "ko": {
+          "explain": "폐관 후에는 어떤 사정이 있어도 직원용 출입구로 들어갈 수 없습니다."
+        },
+        "id": {
+          "explain": "Setelah gedung tutup, dalam keadaan apa pun tidak boleh masuk lewat pintu staf."
+        },
+        "th": {
+          "explain": "หลังปิดอาคาร ไม่ว่าเหตุใดก็เข้าทางประตูสำหรับเจ้าหน้าที่ไม่ได้"
+        },
+        "hi": {
+          "explain": "बंद होने के बाद किसी भी परिस्थिति में कर्मचारी द्वार से प्रवेश नहीं कर सकते।"
+        },
+        "bn": {
+          "explain": "বন্ধের পর কোনো অবস্থাতেই কর্মীদের দরজা দিয়ে ঢোকা যাবে না।"
+        },
+        "my": {
+          "explain": "အဆောက်အအုံ ပိတ်ပြီးနောက် ဘယ်လို အခြေအနေမှာမဆို ဝန်ထမ်းဝင်ပေါက်ကနေ ဝင်လို့မရပါဘူး။"
+        },
+        "zh": {
+          "explain": "闭馆后，无论什么情况，都不能从员工入口进入。"
+        },
+        "zh2": {
+          "explain": "閉館後，無論什麼情況，都不能從員工入口進入。"
         }
       }
     },
@@ -1545,6 +2942,39 @@
       "i18n": {
         "ja": {
           "explain": "何も調べずに決めるくらいなら、一晩待つほうがましだ。"
+        },
+        "en": {
+          "explain": "Waiting a night is better than deciding without checking anything."
+        },
+        "ne": {
+          "explain": "केही नबुझी निर्णय गर्नुभन्दा एक रात पर्खनु राम्रो।"
+        },
+        "vi": {
+          "explain": "Thà đợi một đêm còn hơn quyết định mà không kiểm tra gì."
+        },
+        "ko": {
+          "explain": "아무것도 알아보지 않고 정할 바에는 하룻밤 기다리는 게 낫다."
+        },
+        "id": {
+          "explain": "Lebih baik menunggu semalam daripada memutuskan tanpa memeriksa apa pun."
+        },
+        "th": {
+          "explain": "รออีกหนึ่งคืนยังดีกว่าตัดสินใจโดยไม่ตรวจสอบอะไรเลย"
+        },
+        "hi": {
+          "explain": "बिना कुछ जाँचे तय करने से बेहतर है एक रात रुकना।"
+        },
+        "bn": {
+          "explain": "কিছু না দেখে সিদ্ধান্ত নেওয়ার চেয়ে এক রাত অপেক্ষা করা ভালো।"
+        },
+        "my": {
+          "explain": "ဘာမှမစုံစမ်းဘဲ ဆုံးဖြတ်မယ့်အစား တစ်ညစောင့်တာ ပိုကောင်းတယ်။"
+        },
+        "zh": {
+          "explain": "与其什么都不查就做决定，不如等一晚。"
+        },
+        "zh2": {
+          "explain": "與其什麼都不查就做決定，不如等一晚。"
         }
       }
     },
@@ -1582,6 +3012,39 @@
       "i18n": {
         "ja": {
           "explain": "近所を訪ねても誰も返事をしてくれず、心細いことこの上なかったと彼は話した。"
+        },
+        "en": {
+          "explain": "He said he felt utterly alone when he went around the neighborhood and found nobody would answer him."
+        },
+        "ne": {
+          "explain": "छरछिमेकमा सोध्न जाँदा कसैले जवाफ नदिएर असाध्यै असहाय महसुस गरेको उनले बताए।"
+        },
+        "vi": {
+          "explain": "Anh kể đã đến hỏi quanh xóm mà chẳng ai trả lời, cảm thấy bơ vơ vô cùng."
+        },
+        "ko": {
+          "explain": "그는 이웃집을 찾아가도 아무도 대답하지 않아 더할 나위 없이 막막했다고 말했다."
+        },
+        "id": {
+          "explain": "Ia bercerita bahwa ia merasa benar-benar tak berdaya ketika mendatangi tetangga dan tidak mendapat jawaban dari siapa pun."
+        },
+        "th": {
+          "explain": "เขาเล่าว่าไปถามคนแถวบ้านแล้วไม่มีใครตอบ รู้สึกเคว้งคว้างอย่างที่สุด"
+        },
+        "hi": {
+          "explain": "उन्होंने कहा कि आस-पड़ोस में जाने पर भी किसी ने जवाब नहीं दिया और वे बेहद असहाय महसूस कर रहे थे।"
+        },
+        "bn": {
+          "explain": "তিনি বললেন, প্রতিবেশীদের দ্বারে গিয়েও কেউ সাড়া না দেওয়ায় নিজেকে ভীষণ অসহায় মনে হয়েছিল।"
+        },
+        "my": {
+          "explain": "အိမ်နီးချင်းတွေဆီ သွားပေမဲ့ ဘယ်သူမှ မဖြေတော့ အားကိုးရာမဲ့သလို အလွန်ခံစားခဲ့ရတယ်လို့ သူက ပြောတယ်။"
+        },
+        "zh": {
+          "explain": "他说，连走访附近住户也没人应声，当时真是无助到了极点。"
+        },
+        "zh2": {
+          "explain": "他說，連走訪附近住戶也沒人應聲，當時真是無助到了極點。"
         }
       }
     },
@@ -1619,6 +3082,39 @@
       "i18n": {
         "ja": {
           "explain": "近所の店が日曜日に閉まるのはこの地域に限ったことではないそうだ。"
+        },
+        "en": {
+          "explain": "Apparently this isn’t the only area where neighborhood shops close on Sundays."
+        },
+        "ne": {
+          "explain": "छिमेकका पसल आइतबार बन्द हुने चलन यो क्षेत्रमै मात्र होइन रे।"
+        },
+        "vi": {
+          "explain": "Nghe nói các cửa hàng quanh đây đóng cửa Chủ nhật không phải chuyện riêng vùng này."
+        },
+        "ko": {
+          "explain": "동네 가게가 일요일에 문을 닫는 일이 이 지역에만 있는 건 아니라고 한다."
+        },
+        "id": {
+          "explain": "Kabarnya toko sekitar yang tutup pada hari Minggu bukan hanya ada di daerah ini."
+        },
+        "th": {
+          "explain": "ได้ยินว่าไม่ใช่แค่ย่านนี้ที่ร้านแถวบ้านปิดวันอาทิตย์"
+        },
+        "hi": {
+          "explain": "सुना है रविवार को मोहल्ले की दुकानें बंद रहना सिर्फ़ इसी इलाके की बात नहीं है।"
+        },
+        "bn": {
+          "explain": "শুনেছি রবিবার পাড়ার দোকান বন্ধ থাকা শুধু এই এলাকার ব্যাপার নয়।"
+        },
+        "my": {
+          "explain": "တနင်္ဂနွေနေ့မှာ ရပ်ကွက်ဆိုင်တွေ ပိတ်တာ ဒီဒေသတစ်ခုတည်း မဟုတ်ဘူးတဲ့။"
+        },
+        "zh": {
+          "explain": "听说附近商店星期天关门，并非这一带独有的现象。"
+        },
+        "zh2": {
+          "explain": "聽說附近商店星期天關門，並非這一帶獨有的現象。"
         }
       }
     },
@@ -1656,6 +3152,39 @@
       "i18n": {
         "ja": {
           "explain": "この紙に道順が書いてあるからと安心して覚えなければ、紙をなくせばそれまでだ、と師は戒めた。"
+        },
+        "en": {
+          "explain": "“If you rely on the directions on this sheet instead of memorizing them, one lost piece of paper and you’re stuck,” the teacher warned."
+        },
+        "ne": {
+          "explain": "गुरुले चेताए, “यस कागजमा बाटो छ भनेर ढुक्क भई याद गरेनौ भने कागज हराएपछि उपाय सकियो।”"
+        },
+        "vi": {
+          "explain": "Thầy nhắc: “Nếu yên tâm vì tờ này có chỉ đường mà không nhớ lấy, mất tờ giấy là hết cách.”"
+        },
+        "ko": {
+          "explain": "스승은 “이 종이에 길이 적혀 있다고 안심해 외우지 않으면 종이를 잃어버리는 순간 끝이다”라고 타일렀다."
+        },
+        "id": {
+          "explain": "Guru memperingatkan, “Kalau mengandalkan petunjuk di kertas ini tanpa menghafalnya, begitu kertasnya hilang kamu tak bisa berbuat apa-apa.”"
+        },
+        "th": {
+          "explain": "ครูเตือนว่า “ถ้าวางใจว่ากระดาษมีเส้นทางจนไม่จำ พอกระดาษหายก็จบกัน”"
+        },
+        "hi": {
+          "explain": "गुरु ने चेताया, “रास्ता काग़ज़ पर लिखा है सोचकर याद नहीं किया तो काग़ज़ गुम होते ही कोई उपाय नहीं बचेगा।”"
+        },
+        "bn": {
+          "explain": "গুরু সাবধান করলেন, “কাগজে পথ লেখা আছে ভেবে মুখস্থ না করলে কাগজ হারালেই আর উপায় থাকবে না।”"
+        },
+        "my": {
+          "explain": "ဆရာက “လမ်းညွှန် ဒီစာရွက်မှာ ပါတယ်ဆိုပြီး စိတ်ချလက်ချ မမှတ်ထားရင် စာရွက်ပျောက်တာနဲ့ သွားလို့မရတော့ဘူး” လို့ သတိပေးတယ်။"
+        },
+        "zh": {
+          "explain": "老师告诫：“要是仗着纸上写了路线就不记，一旦把纸弄丢，就没辙了。”"
+        },
+        "zh2": {
+          "explain": "老師告誡：“要是仗著紙上寫了路線就不記，一旦把紙弄丟，就沒轍了。”"
         }
       }
     },
@@ -1693,6 +3222,39 @@
       "i18n": {
         "ja": {
           "explain": "この仕事は、棚の間に落ちた小さな紙片に至るまで一つずつ元の場所に戻すのだ。"
+        },
+        "en": {
+          "explain": "The job is to put every item back where it belongs, right down to the tiny scraps of paper that fell between the shelves."
+        },
+        "ne": {
+          "explain": "यो काममा तख्ताबीच झरेका मसिना कागजका टुक्रासमेत एकएक गरी पुरानै ठाउँमा राख्नुपर्छ।"
+        },
+        "vi": {
+          "explain": "Việc này là đưa từng thứ về đúng chỗ, kể cả mẩu giấy nhỏ rơi giữa các kệ."
+        },
+        "ko": {
+          "explain": "선반 사이에 떨어진 조그만 종잇조각까지 하나씩 제자리에 돌려놓는 일이다."
+        },
+        "id": {
+          "explain": "Pekerjaannya adalah mengembalikan satu per satu ke tempat semula, sampai potongan kertas kecil di antara rak."
+        },
+        "th": {
+          "explain": "งานนี้ต้องเอาของคืนที่เดิมทีละชิ้น แม้แต่เศษกระดาษเล็ก ๆ ที่ตกอยู่ระหว่างชั้น"
+        },
+        "hi": {
+          "explain": "काम हर चीज़ को एक-एक करके उसकी जगह लौटाना है, यहाँ तक कि शेल्फ़ों के बीच गिरे काग़ज़ के छोटे टुकड़े भी।"
+        },
+        "bn": {
+          "explain": "কাজটা সবকিছু একে একে আগের জায়গায় ফেরানো, এমনকি তাকের ফাঁকে পড়া ছোট কাগজের টুকরোটাও।"
+        },
+        "my": {
+          "explain": "ဒီအလုပ်က စင်တွေကြား ကျသွားတဲ့ စာရွက်စလေးတွေတောင် တစ်ခုချင်း နဂိုနေရာမှာ ပြန်ထားရတာပါ။"
+        },
+        "zh": {
+          "explain": "这项工作是把物品一件件归位，连掉在架子之间的小纸片也要放回原处。"
+        },
+        "zh2": {
+          "explain": "這項工作是把物品一件件歸位，連掉在架子之間的小紙片也要放回原處。"
         }
       }
     },
@@ -1730,6 +3292,39 @@
       "i18n": {
         "ja": {
           "explain": "船が無事に着いたかと思いきや、実際には手前の別の島に着いていた。"
+        },
+        "en": {
+          "explain": "I thought the boat had arrived safely, but it had actually reached a different island short of the intended one."
+        },
+        "ne": {
+          "explain": "डुङ्गा सकुशल पुग्यो भन्ठानेँ, तर वास्तवमा गन्तव्यभन्दा वरको अर्कै टापुमा पुगेछ।"
+        },
+        "vi": {
+          "explain": "Tưởng thuyền đã tới nơi an toàn, hóa ra nó cập vào một đảo khác ở phía trước đảo cần tới."
+        },
+        "ko": {
+          "explain": "배가 무사히 도착했나 했더니 실제로는 목적지에 못 미치는 다른 섬에 닿아 있었다."
+        },
+        "id": {
+          "explain": "Saya kira kapal sudah tiba dengan selamat, ternyata kapal mencapai pulau lain sebelum pulau tujuan."
+        },
+        "th": {
+          "explain": "นึกว่าเรือถึงที่หมายอย่างปลอดภัยแล้ว ที่แท้ไปถึงเกาะอีกแห่งก่อนเกาะปลายทาง"
+        },
+        "hi": {
+          "explain": "लगा नाव सुरक्षित पहुँच गई, मगर असल में वह मंज़िल से पहले किसी दूसरे द्वीप पर पहुँची थी।"
+        },
+        "bn": {
+          "explain": "ভাবলাম নৌকা নিরাপদে পৌঁছেছে, অথচ আসলে গন্তব্যের আগের অন্য এক দ্বীপে গিয়েছে।"
+        },
+        "my": {
+          "explain": "လှေ အန္တရာယ်ကင်းကင်း ရောက်ပြီထင်တာ၊ လက်တွေ့မှာ သွားမယ့်ကျွန်းမရောက်ခင် တခြားကျွန်းကို ရောက်နေခဲ့တယ်။"
+        },
+        "zh": {
+          "explain": "还以为船平安到了目的地，谁知其实停靠的是前面另一座岛。"
+        },
+        "zh2": {
+          "explain": "還以為船平安到了目的地，誰知其實停靠的是前面另一座島。"
         }
       }
     },
@@ -1767,6 +3362,39 @@
       "i18n": {
         "ja": {
           "explain": "困っている利用者に必要な説明をせずに帰すとは、担当者にあるまじき振る舞いだ。"
+        },
+        "en": {
+          "explain": "Sending a user who needs help away without the necessary explanation is behavior unworthy of the person in charge."
+        },
+        "ne": {
+          "explain": "समस्यामा परेको प्रयोगकर्तालाई चाहिने कुरा नबुझाई फर्काउनु जिम्मेवार व्यक्तिलाई नसुहाउने व्यवहार हो।"
+        },
+        "vi": {
+          "explain": "Đuổi người dùng đang gặp khó về mà không giải thích điều cần thiết là cách cư xử không xứng với người phụ trách."
+        },
+        "ko": {
+          "explain": "곤란해하는 이용자에게 필요한 설명도 안 하고 돌려보내다니 담당자답지 못한 행동이다."
+        },
+        "id": {
+          "explain": "Menyuruh pengguna yang sedang kesulitan pulang tanpa penjelasan yang diperlukan sungguh tidak patut bagi seorang petugas."
+        },
+        "th": {
+          "explain": "ส่งผู้ใช้ที่กำลังเดือดร้อนกลับไปโดยไม่ชี้แจงสิ่งที่จำเป็น เป็นพฤติกรรมที่ไม่สมกับผู้รับผิดชอบ"
+        },
+        "hi": {
+          "explain": "परेशान उपयोगकर्ता को ज़रूरी जानकारी दिए बिना लौटा देना प्रभारी को शोभा नहीं देता।"
+        },
+        "bn": {
+          "explain": "সমস্যায় পড়া ব্যবহারকারীকে দরকারি ব্যাখ্যা না দিয়ে ফেরানো দায়িত্বপ্রাপ্ত ব্যক্তির উপযুক্ত আচরণ নয়।"
+        },
+        "my": {
+          "explain": "အခက်တွေ့နေတဲ့ အသုံးပြုသူကို လိုအပ်တာ မရှင်းပြဘဲ ပြန်လွှတ်တာဟာ တာဝန်ခံတစ်ယောက်နဲ့ မလိုက်ဖက်တဲ့ အပြုအမူပဲ။"
+        },
+        "zh": {
+          "explain": "遇到困难的用户需要解释，却不说明就打发人家回去，实在不是负责人该做的事。"
+        },
+        "zh2": {
+          "explain": "遇到困難的使用者需要解釋，卻不說明就打發人家回去，實在不是負責人該做的事。"
         }
       }
     },
@@ -1804,6 +3432,39 @@
       "i18n": {
         "ja": {
           "explain": "替えの部品はある。一度で取り付けられなければ、穴の大きさを測ってやり直すまでのことだ。"
+        },
+        "en": {
+          "explain": "We have spare parts. If it won’t go in on the first try, all we have to do is measure the hole and try again."
+        },
+        "ne": {
+          "explain": "जगेडा पुर्जा छ। पहिलोपटकै जडान भएन भने प्वाल नापेर फेरि गर्ने मात्रै हो।"
+        },
+        "vi": {
+          "explain": "Có linh kiện dự phòng. Nếu lắp lần đầu không được thì chỉ việc đo lỗ rồi làm lại."
+        },
+        "ko": {
+          "explain": "교체 부품은 있다. 한 번에 안 끼워지면 구멍 크기를 재서 다시 하면 될 일이다."
+        },
+        "id": {
+          "explain": "Ada komponen pengganti. Kalau sekali coba belum terpasang, tinggal ukur lubangnya dan ulangi."
+        },
+        "th": {
+          "explain": "มีอะไหล่สำรอง ถ้าติดครั้งเดียวไม่สำเร็จ ก็แค่วัดขนาดรูแล้วทำใหม่"
+        },
+        "hi": {
+          "explain": "अतिरिक्त पुर्ज़ा है। पहली बार में नहीं लगा तो बस छेद का आकार नापकर फिर लगा देंगे।"
+        },
+        "bn": {
+          "explain": "বাড়তি যন্ত্রাংশ আছে। একবারে বসানো না গেলে ছিদ্রের মাপ নিয়ে আবার করলেই হলো।"
+        },
+        "my": {
+          "explain": "အပိုပစ္စည်းရှိတယ်။ တစ်ခါနဲ့ တပ်လို့မရရင် အပေါက်အရွယ် တိုင်းပြီး ပြန်လုပ်ရုံပဲ။"
+        },
+        "zh": {
+          "explain": "替换零件是有的。一次装不上，量一下孔的大小再装就是了。"
+        },
+        "zh2": {
+          "explain": "替換零件是有的。一次裝不上，量一下孔的大小再裝就是了。"
         }
       }
     },
@@ -1841,6 +3502,39 @@
       "i18n": {
         "ja": {
           "explain": "集落の人が手伝ってくれることなくしては駅まで道を通せなかった。"
+        },
+        "en": {
+          "explain": "Without help from the villagers, we couldn’t have built the road to the station."
+        },
+        "ne": {
+          "explain": "बस्तीका बासिन्दाको मद्दतबिना स्टेसनसम्म बाटो बनाउन सकिँदैनथ्यो।"
+        },
+        "vi": {
+          "explain": "Không có dân làng giúp thì chúng tôi không thể mở đường tới ga."
+        },
+        "ko": {
+          "explain": "마을 사람들의 도움이 없었다면 역까지 길을 낼 수 없었다."
+        },
+        "id": {
+          "explain": "Tanpa bantuan warga desa, kami tidak akan bisa membangun jalan sampai stasiun."
+        },
+        "th": {
+          "explain": "หากไม่ได้ชาวบ้านช่วย เราคงทำถนนไปถึงสถานีไม่ได้"
+        },
+        "hi": {
+          "explain": "गाँववालों की मदद के बिना स्टेशन तक रास्ता नहीं बना पाते।"
+        },
+        "bn": {
+          "explain": "গ্রামের মানুষের সাহায্য ছাড়া স্টেশন পর্যন্ত রাস্তা করা যেত না।"
+        },
+        "my": {
+          "explain": "ရွာသားတွေ မကူညီရင် ဘူတာအထိ လမ်းဖောက်နိုင်မှာ မဟုတ်ဘူး။"
+        },
+        "zh": {
+          "explain": "没有村里人帮忙，这条路就没法修到车站。"
+        },
+        "zh2": {
+          "explain": "沒有村裡人幫忙，這條路就沒法修到車站。"
         }
       }
     },
@@ -1878,6 +3572,39 @@
       "i18n": {
         "ja": {
           "explain": "報告書だけで判断できなければ、そこの担当者に電話をかけるなり、直接会うなりして詳しい説明を求めたらどうだろう。"
+        },
+        "en": {
+          "explain": "If the report alone isn’t enough to decide, why not call the person in charge or see them in person and ask for details?"
+        },
+        "ne": {
+          "explain": "प्रतिवेदनबाट मात्र निर्णय गर्न नसके जिम्मेवार व्यक्तिलाई फोन गरेर वा भेटेरै विस्तृत जानकारी मागे कसो होला?"
+        },
+        "vi": {
+          "explain": "Nếu chỉ báo cáo không đủ để kết luận, sao không gọi hoặc gặp trực tiếp người phụ trách để hỏi kỹ hơn?"
+        },
+        "ko": {
+          "explain": "보고서만으로 판단하기 어렵다면 담당자에게 전화하거나 직접 만나 자세한 설명을 들어 보는 게 어때요?"
+        },
+        "id": {
+          "explain": "Jika laporan saja tak cukup untuk mengambil keputusan, coba telepon atau temui petugas secara langsung untuk meminta penjelasan rinci."
+        },
+        "th": {
+          "explain": "ถ้าดูรายงานอย่างเดียวแล้วตัดสินไม่ได้ ลองโทรหรือไปพบผู้รับผิดชอบเพื่อขอคำอธิบายละเอียดดีไหม"
+        },
+        "hi": {
+          "explain": "अगर केवल रिपोर्ट से फ़ैसला न हो तो प्रभारी को फ़ोन करके या सीधे मिलकर विस्तृत जानकारी क्यों न माँगें?"
+        },
+        "bn": {
+          "explain": "শুধু প্রতিবেদন দেখে সিদ্ধান্ত নিতে না পারলে দায়িত্বপ্রাপ্ত ব্যক্তিকে ফোন করে বা সরাসরি দেখা করে বিস্তারিত জানতে চাইলে কেমন হয়?"
+        },
+        "my": {
+          "explain": "အစီရင်ခံစာတစ်ခုတည်းနဲ့ မဆုံးဖြတ်နိုင်ရင် အဲဒီတာဝန်ခံကို ဖုန်းဆက်တာ၊ လူကိုယ်တိုင် တွေ့တာမျိုး လုပ်ပြီး အသေးစိတ် ရှင်းပြခိုင်းရင် ဘယ်လိုလဲ။"
+        },
+        "zh": {
+          "explain": "光凭报告无法判断的话，不如给那里的负责人打个电话或当面见见，请他详细说明。"
+        },
+        "zh2": {
+          "explain": "光憑報告無法判斷的話，不如給那裡的負責人打個電話或當面見見，請他詳細說明。"
         }
       }
     },
@@ -1915,6 +3642,39 @@
       "i18n": {
         "ja": {
           "explain": "ここでは夜にならないと見られない生き物に出会えるという、この島ならではの体験ができます。"
+        },
+        "en": {
+          "explain": "Here you can encounter creatures that only appear after dark, an experience unique to this island."
+        },
+        "ne": {
+          "explain": "यहाँ रात नपरी नदेखिने जीव भेट्न सकिन्छ। यो टापुको विशेष अनुभव हो।"
+        },
+        "vi": {
+          "explain": "Tại đây, bạn có thể gặp sinh vật chỉ thấy khi đêm xuống, một trải nghiệm riêng có của đảo này."
+        },
+        "ko": {
+          "explain": "이곳에서는 밤이 돼야 볼 수 있는 생물을 만나는, 이 섬만의 특별한 체험을 할 수 있습니다."
+        },
+        "id": {
+          "explain": "Di sini Anda bisa menjumpai makhluk yang hanya terlihat setelah gelap, pengalaman khas pulau ini."
+        },
+        "th": {
+          "explain": "ที่นี่พบสิ่งมีชีวิตที่เห็นได้เฉพาะหลังมืด เป็นประสบการณ์ที่หาได้เฉพาะเกาะนี้"
+        },
+        "hi": {
+          "explain": "यहाँ रात होने पर ही दिखने वाले जीवों से सामना हो सकता है। यह अनुभव इसी द्वीप की ख़ासियत है।"
+        },
+        "bn": {
+          "explain": "রাত না হলে দেখা যায় না এমন প্রাণী এখানে দেখা যায়, যা এই দ্বীপের নিজস্ব অভিজ্ঞতা।"
+        },
+        "my": {
+          "explain": "ဒီမှာ ညမှ မြင်လို့ရတဲ့ သတ္တဝါတွေကို တွေ့နိုင်ပါတယ်။ ဒီကျွန်းမှာသာ ရနိုင်တဲ့ အတွေ့အကြုံပါ။"
+        },
+        "zh": {
+          "explain": "在这里能遇见只有天黑才看得到的生物，享受这座岛独有的体验。"
+        },
+        "zh2": {
+          "explain": "在這裡能遇見只有天黑才看得到的生物，享受這座島獨有的體驗。"
         }
       }
     },
@@ -1952,6 +3712,39 @@
       "i18n": {
         "ja": {
           "explain": "こちらは急いで知らせねばならぬ内容なので、今日中に全員に回してください。"
+        },
+        "en": {
+          "explain": "This information must be relayed urgently, so please circulate it to everyone today."
+        },
+        "ne": {
+          "explain": "यो तुरुन्त खबर गर्नुपर्ने कुरा हो, त्यसैले आजभित्र सबैलाई पठाइदिनुहोस्।"
+        },
+        "vi": {
+          "explain": "Đây là thông tin cần báo gấp, xin chuyển cho mọi người trong hôm nay."
+        },
+        "ko": {
+          "explain": "급히 알려야 하는 내용이니 오늘 중으로 모두에게 돌려 주세요."
+        },
+        "id": {
+          "explain": "Informasi ini harus segera disampaikan, jadi mohon bagikan kepada semua orang hari ini."
+        },
+        "th": {
+          "explain": "เป็นเรื่องที่ต้องรีบแจ้ง กรุณาส่งต่อให้ทุกคนภายในวันนี้"
+        },
+        "hi": {
+          "explain": "यह बात तुरंत बतानी है, इसलिए आज ही इसे सब तक पहुँचा दें।"
+        },
+        "bn": {
+          "explain": "এ তথ্য দ্রুত জানানো দরকার, তাই আজকের মধ্যেই সবার কাছে পাঠিয়ে দিন।"
+        },
+        "my": {
+          "explain": "ဒါက အမြန် အသိပေးရမယ့် အကြောင်းအရာမို့ ဒီနေ့အတွင်း အားလုံးဆီ ဖြန့်ပေးပါ။"
+        },
+        "zh": {
+          "explain": "这是必须尽快告知的事项，请今天之内传达给所有人。"
+        },
+        "zh2": {
+          "explain": "這是必須儘快告知的事項，請今天之內傳達給所有人。"
         }
       }
     },
@@ -1989,6 +3782,39 @@
       "i18n": {
         "ja": {
           "explain": "一人で続けることを支えてくれた手紙が励ましでなくてなんだろう。"
+        },
+        "en": {
+          "explain": "If the letter that helped me keep going alone wasn’t encouragement, what was it?"
+        },
+        "ne": {
+          "explain": "एक्लै अघि बढ्न बल दिएको चिठी हौसला होइन भने अरू के हो र?"
+        },
+        "vi": {
+          "explain": "Lá thư đã giúp tôi tự mình tiếp tục, nếu đó không phải sự động viên thì là gì?"
+        },
+        "ko": {
+          "explain": "혼자서 계속해 나가도록 힘을 준 그 편지가 격려가 아니면 무엇이겠는가."
+        },
+        "id": {
+          "explain": "Kalau surat yang mendukung saya untuk terus melangkah sendiri itu bukan penyemangat, lalu apa?"
+        },
+        "th": {
+          "explain": "ถ้าจดหมายที่ช่วยให้ฉันทำต่อได้ด้วยตัวคนเดียวไม่เรียกว่ากำลังใจ แล้วจะเรียกว่าอะไร"
+        },
+        "hi": {
+          "explain": "जिस चिट्ठी ने मुझे अकेले चलते रहने का हौसला दिया, वह प्रोत्साहन नहीं तो और क्या था?"
+        },
+        "bn": {
+          "explain": "একাই চালিয়ে যেতে যে চিঠি ভরসা দিয়েছিল, তা উৎসাহ না হলে কী?"
+        },
+        "my": {
+          "explain": "တစ်ယောက်တည်း ဆက်လုပ်နိုင်ဖို့ အားပေးခဲ့တဲ့ အဲဒီစာက အားပေးမှုမဟုတ်ရင် ဘာဖြစ်မှာလဲ။"
+        },
+        "zh": {
+          "explain": "那封信支撑我独自坚持下来，这不是鼓励又是什么呢？"
+        },
+        "zh2": {
+          "explain": "那封信支撐我獨自堅持下來，這不是鼓勵又是什麼呢？"
         }
       }
     },
@@ -2026,6 +3852,39 @@
       "i18n": {
         "ja": {
           "explain": "この機械の小さな誤差が生じるたびにその原因を追い始めたら切りがないと主任は言った。"
+        },
+        "en": {
+          "explain": "The supervisor said there’d be no end to it if we investigated every tiny error this machine produced."
+        },
+        "ne": {
+          "explain": "मेसिनले हरेक सानो त्रुटि गर्दा कारण खोज्न थाले कामको अन्त्य हुँदैन भनेर प्रमुखले भने।"
+        },
+        "vi": {
+          "explain": "Trưởng nhóm nói nếu cứ truy nguyên mỗi sai số nhỏ của máy thì sẽ không bao giờ xong."
+        },
+        "ko": {
+          "explain": "이 기계에 작은 오차가 날 때마다 원인을 따지기 시작하면 끝이 없다고 주임이 말했다."
+        },
+        "id": {
+          "explain": "Pengawas bilang tak akan ada habisnya jika setiap penyimpangan kecil pada mesin ini kita telusuri penyebabnya."
+        },
+        "th": {
+          "explain": "หัวหน้าบอกว่าถ้าไล่หาสาเหตุทุกครั้งที่เครื่องคลาดเคลื่อนเล็กน้อย ก็จะไม่มีวันจบ"
+        },
+        "hi": {
+          "explain": "प्रमुख ने कहा कि मशीन की हर छोटी त्रुटि का कारण खोजने लगें तो इसका अंत नहीं होगा।"
+        },
+        "bn": {
+          "explain": "প্রধান বললেন, এই যন্ত্রে সামান্য ত্রুটি হলেই কারণ খুঁজতে শুরু করলে তার শেষ থাকবে না।"
+        },
+        "my": {
+          "explain": "စက်မှာ အမှားအသေးလေးဖြစ်တိုင်း ဘာကြောင့်လဲ လိုက်ရှာရင် ဘယ်တော့မှ မဆုံးနိုင်ဘူးလို့ အကြီးအကဲက ပြောတယ်။"
+        },
+        "zh": {
+          "explain": "主任说，这台机器每出一点小误差就追查原因的话，根本没完没了。"
+        },
+        "zh2": {
+          "explain": "主任說，這臺機器每出一點小誤差就追查原因的話，根本沒完沒了。"
         }
       }
     },
@@ -2063,6 +3922,39 @@
       "i18n": {
         "ja": {
           "explain": "まだ名前までは確かめていないとはいえ、ここには一人が入ったものと思われる形跡が残っている。"
+        },
+        "en": {
+          "explain": "We haven’t confirmed the name yet, but there are signs that someone appears to have entered here."
+        },
+        "ne": {
+          "explain": "नाम अझै पुष्टि भएको छैन, तर यहाँ कोही एक जना पसेको जस्तो निशान छ।"
+        },
+        "vi": {
+          "explain": "Dù chưa xác minh được tên, có dấu vết cho thấy dường như một người đã vào đây."
+        },
+        "ko": {
+          "explain": "이름까지는 아직 확인하지 않았지만 한 사람이 들어간 것으로 보이는 흔적이 남아 있다."
+        },
+        "id": {
+          "explain": "Meski namanya belum dipastikan, ada jejak yang menunjukkan tampaknya satu orang masuk ke sini."
+        },
+        "th": {
+          "explain": "ถึงยังไม่ได้ยืนยันชื่อ แต่มีร่องรอยที่ดูเหมือนว่ามีคนหนึ่งเข้าไปในนี้"
+        },
+        "hi": {
+          "explain": "नाम की अभी पुष्टि नहीं हुई है, फिर भी यहाँ ऐसे निशान हैं जिनसे लगता है एक व्यक्ति अंदर गया था।"
+        },
+        "bn": {
+          "explain": "নাম এখনও নিশ্চিত হয়নি, তবে এখানে একজন ঢুকেছিলেন বলে মনে হয় এমন চিহ্ন রয়ে গেছে।"
+        },
+        "my": {
+          "explain": "နာမည်ကိုတော့ မစစ်ရသေးပေမဲ့ လူတစ်ယောက် ဒီထဲ ဝင်ခဲ့တယ်လို့ ယူဆရတဲ့ အစအနတွေ ကျန်တယ်။"
+        },
+        "zh": {
+          "explain": "虽说还没确认姓名，但这里留有疑似一人进入的痕迹。"
+        },
+        "zh2": {
+          "explain": "雖說還沒確認姓名，但這裡留有疑似一人進入的痕跡。"
         }
       }
     },
@@ -2100,6 +3992,39 @@
       "i18n": {
         "ja": {
           "explain": "明らかな誤字が三か所あることは、今さら言うまでもない。"
+        },
+        "en": {
+          "explain": "At this point it goes without saying that there are three obvious typos."
+        },
+        "ne": {
+          "explain": "तीन ठाउँमा स्पष्ट अक्षर गल्ती छन् भन्ने कुरा अब भनिरहनु पर्दैन।"
+        },
+        "vi": {
+          "explain": "Giờ thì khỏi phải nói rằng có ba lỗi đánh máy rõ ràng."
+        },
+        "ko": {
+          "explain": "명백한 오자가 세 군데 있다는 건 이제 와서 말할 필요도 없다."
+        },
+        "id": {
+          "explain": "Sekarang tidak perlu lagi disebutkan bahwa ada tiga salah ketik yang jelas."
+        },
+        "th": {
+          "explain": "ไม่ต้องย้ำตอนนี้แล้วว่ามีคำพิมพ์ผิดชัด ๆ สามจุด"
+        },
+        "hi": {
+          "explain": "अब यह कहना भी ज़रूरी नहीं कि तीन जगह साफ़ टंकण-त्रुटियाँ हैं।"
+        },
+        "bn": {
+          "explain": "তিনটে স্পষ্ট ছাপার ভুল আছে, সেটা এখন আর বলার অপেক্ষা রাখে না।"
+        },
+        "my": {
+          "explain": "စာလုံးမှားတာ သိသာတဲ့ သုံးနေရာရှိကြောင်း အခုမှ ပြောနေစရာမလိုတော့ဘူး။"
+        },
+        "zh": {
+          "explain": "有三处明显的错字，现在已经无须再说。"
+        },
+        "zh2": {
+          "explain": "有三處明顯的錯字，現在已經無須再說。"
         }
       }
     },
@@ -2137,6 +4062,39 @@
       "i18n": {
         "ja": {
           "explain": "一年も通電しないまま置くのは、使える機械を捨てたも同然だ。"
+        },
+        "en": {
+          "explain": "Leaving it disconnected from power for a whole year is practically the same as throwing away a working machine."
+        },
+        "ne": {
+          "explain": "एक वर्षसम्म बिजुली नजोडी राख्नु चल्ने मेसिन फालेसरह हो।"
+        },
+        "vi": {
+          "explain": "Để máy suốt một năm không cấp điện chẳng khác nào vứt bỏ một chiếc máy còn dùng được."
+        },
+        "ko": {
+          "explain": "일 년이나 전원을 연결하지 않고 두는 건 쓸 수 있는 기계를 버린 것이나 마찬가지다."
+        },
+        "id": {
+          "explain": "Membiarkannya tanpa listrik selama setahun sama saja dengan membuang mesin yang masih bisa dipakai."
+        },
+        "th": {
+          "explain": "ปล่อยไว้โดยไม่จ่ายไฟตั้งหนึ่งปี ก็แทบไม่ต่างจากทิ้งเครื่องที่ยังใช้ได้"
+        },
+        "hi": {
+          "explain": "एक साल तक बिजली लगाए बिना रखना, चालू मशीन को फेंकने के बराबर है।"
+        },
+        "bn": {
+          "explain": "পুরো এক বছর বিদ্যুৎ না দিয়ে ফেলে রাখা মানে সচল যন্ত্রটাকে ফেলে দেওয়ারই সমান।"
+        },
+        "my": {
+          "explain": "တစ်နှစ်တောင် မီးမသွင်းဘဲ ထားတာက သုံးလို့ရတဲ့ စက်ကို လွှင့်ပစ်သလိုပဲ။"
+        },
+        "zh": {
+          "explain": "搁置整整一年不通电，等于把还能用的机器扔了。"
+        },
+        "zh2": {
+          "explain": "擱置整整一年不通電，等於把還能用的機器扔了。"
         }
       }
     },
@@ -2174,6 +4132,39 @@
       "i18n": {
         "ja": {
           "explain": "登場人物の会話というより、店が客を呼び込むときの広告じみた台詞が続き、劇の話に集中できなかった。"
+        },
+        "en": {
+          "explain": "The lines sounded less like dialogue between characters and more like shop advertising, so I couldn’t concentrate on the play."
+        },
+        "ne": {
+          "explain": "पात्रहरूको संवादभन्दा पसलले ग्राहक बोलाउँदाको विज्ञापनजस्ता संवाद लगातार आए, त्यसैले नाटकको कथामा ध्यान दिन सकिनँ।"
+        },
+        "vi": {
+          "explain": "Lời thoại cứ như lời quảng cáo cửa hàng mời khách chứ không giống đối thoại giữa nhân vật, khiến tôi không tập trung vào vở kịch được."
+        },
+        "ko": {
+          "explain": "인물 간 대화라기보다 가게에서 손님을 부를 때 쓰는 광고 같은 대사가 이어져 극에 집중할 수 없었다."
+        },
+        "id": {
+          "explain": "Dialognya terus terdengar seperti iklan toko untuk menarik pembeli, bukan percakapan tokoh, sehingga saya tidak bisa fokus pada cerita drama."
+        },
+        "th": {
+          "explain": "บทพูดฟังเหมือนโฆษณาที่ร้านใช้เรียกลูกค้ามากกว่าบทสนทนาของตัวละคร ฉันจึงจดจ่อกับเรื่องไม่ได้"
+        },
+        "hi": {
+          "explain": "संवाद पात्रों की बातचीत से ज़्यादा ग्राहकों को बुलाने वाले दुकान के विज्ञापन जैसे लगते रहे, इसलिए नाटक की कहानी पर ध्यान नहीं दे पाया।"
+        },
+        "bn": {
+          "explain": "চরিত্রদের কথোপকথনের চেয়ে দোকানে খদ্দের টানার বিজ্ঞাপনের মতো সংলাপ চলতে থাকল, তাই নাটকের গল্পে মন বসাতে পারলাম না।"
+        },
+        "my": {
+          "explain": "ဇာတ်ကောင်တွေ စကားပြောတာထက် ဆိုင်က ဖောက်သည် ခေါ်တဲ့ ကြော်ငြာမျိုး စကားတွေ ဆက်တိုက် ထွက်လာလို့ ဇာတ်လမ်းကို အာရုံမစိုက်နိုင်ဘူး။"
+        },
+        "zh": {
+          "explain": "与其说是人物之间的对话，不如说台词句句像店家招揽顾客的广告，让我没法专心看剧情。"
+        },
+        "zh2": {
+          "explain": "與其說是人物之間的對話，不如說臺詞句句像店家招攬顧客的廣告，讓我沒法專心看劇情。"
         }
       }
     },
@@ -2211,6 +4202,39 @@
       "i18n": {
         "ja": {
           "explain": "この画面に表示されている数値は、あくまでも試算にすぎないので、実際に契約した額は別の書類で確認してください。"
+        },
+        "en": {
+          "explain": "The figure on this screen is only an estimate. Please check the actual contract amount in a separate document."
+        },
+        "ne": {
+          "explain": "यो स्क्रिनको रकम अनुमान मात्र हो। सम्झौताको वास्तविक रकम अर्को कागजातबाट जाँच्नुहोस्।"
+        },
+        "vi": {
+          "explain": "Con số hiển thị chỉ là ước tính. Xin kiểm tra số tiền thực tế trong hợp đồng ở giấy tờ riêng."
+        },
+        "ko": {
+          "explain": "이 화면의 수치는 어디까지나 추산치입니다. 실제 계약 금액은 별도 서류에서 확인해 주세요."
+        },
+        "id": {
+          "explain": "Angka di layar ini hanya perkiraan. Periksa nilai kontrak sebenarnya di dokumen terpisah."
+        },
+        "th": {
+          "explain": "ตัวเลขบนหน้าจอนี้เป็นเพียงค่าประมาณ กรุณาตรวจยอดตามสัญญาจริงในเอกสารอีกฉบับ"
+        },
+        "hi": {
+          "explain": "इस स्क्रीन की राशि केवल अनुमान है। अनुबंध की असली राशि अलग दस्तावेज़ में देखिए।"
+        },
+        "bn": {
+          "explain": "পর্দার সংখ্যাটি শুধু আনুমানিক। চুক্তির প্রকৃত অঙ্ক আলাদা নথিতে দেখুন।"
+        },
+        "my": {
+          "explain": "မျက်နှာပြင်ပေါ်က ကိန်းဂဏန်းက ခန့်မှန်းချက်သက်သက်ပါ။ စာချုပ်ရဲ့ အမှန်တကယ်ပမာဏကို သီးခြား စာရွက်စာတမ်းမှာ စစ်ပါ။"
+        },
+        "zh": {
+          "explain": "屏幕上的数字只是估算，实际签约金额请另外查阅文件。"
+        },
+        "zh2": {
+          "explain": "螢幕上的數字只是估算，實際簽約金額請另外查閱檔案。"
         }
       }
     },
@@ -2248,6 +4272,39 @@
       "i18n": {
         "ja": {
           "explain": "控えの選手も小さな改善を積み重ねた結果、決勝で勝つべくして勝ったのだと思う。"
+        },
+        "en": {
+          "explain": "The reserves kept making small improvements, so I think their win in the final was well earned."
+        },
+        "ne": {
+          "explain": "जगेडा खेलाडीहरूले पनि साना सुधार गर्दै गए, त्यसैले फाइनल जित्नु उनीहरूको हक थियो जस्तो लाग्छ।"
+        },
+        "vi": {
+          "explain": "Cả cầu thủ dự bị cũng tích lũy từng cải tiến nhỏ, nên theo tôi họ thắng trận chung kết là xứng đáng."
+        },
+        "ko": {
+          "explain": "후보 선수들까지 조금씩 개선을 쌓아 왔으니 결승전에서 이길 만해서 이겼다고 생각한다."
+        },
+        "id": {
+          "explain": "Pemain cadangan pun terus melakukan perbaikan kecil, jadi menurut saya kemenangan mereka di final memang layak diraih."
+        },
+        "th": {
+          "explain": "แม้แต่ผู้เล่นสำรองก็พัฒนาทีละนิดมาเรื่อย ๆ ฉันว่าที่ชนะรอบชิงก็สมควรแล้ว"
+        },
+        "hi": {
+          "explain": "स्थानापन्न खिलाड़ी भी छोटे-छोटे सुधार करते रहे, इसलिए मेरे विचार से फ़ाइनल में उनकी जीत बनती थी।"
+        },
+        "bn": {
+          "explain": "বদলি খেলোয়াড়েরাও একটু একটু করে উন্নতি করেছেন, তাই ফাইনালে তাঁদের জয়টা প্রাপ্যই ছিল বলে মনে হয়।"
+        },
+        "my": {
+          "explain": "အရန်ကစားသမားတွေပါ နည်းနည်းစီ တိုးတက်လာခဲ့လို့ ဗိုလ်လုပွဲကို အနိုင်ရတာ ထိုက်တန်တယ်လို့ ထင်တယ်။"
+        },
+        "zh": {
+          "explain": "连替补选手也一点点积累改进，依我看，他们决赛赢得理所当然。"
+        },
+        "zh2": {
+          "explain": "連替補選手也一點點積累改進，依我看，他們決賽贏得理所當然。"
         }
       }
     },
@@ -2285,6 +4342,39 @@
       "i18n": {
         "ja": {
           "explain": "新人だからといって、必要な助言を聞かずに先輩ぶる人とは一緒に働きにくい。"
+        },
+        "en": {
+          "explain": "It’s hard to work with someone who, even though they’re new, ignores needed advice and acts like a senior colleague."
+        },
+        "ne": {
+          "explain": "नयाँ भएर पनि आवश्यक सल्लाह नसुनी आफूलाई वरिष्ठ सम्झिने मान्छेसँग काम गर्न गाह्रो छ।"
+        },
+        "vi": {
+          "explain": "Khó làm việc với người mới mà không chịu nghe lời khuyên cần thiết, còn ra vẻ đàn anh."
+        },
+        "ko": {
+          "explain": "신입이면서도 필요한 조언은 듣지 않고 선배인 척하는 사람과는 함께 일하기 어렵다."
+        },
+        "id": {
+          "explain": "Sulit bekerja dengan orang yang masih baru tetapi mengabaikan saran yang perlu dan berlagak senior."
+        },
+        "th": {
+          "explain": "ทำงานด้วยยากกับคนที่เพิ่งมาใหม่แต่ไม่ฟังคำแนะนำที่จำเป็นและทำตัวเป็นรุ่นพี่"
+        },
+        "hi": {
+          "explain": "जो नया होते हुए भी ज़रूरी सलाह नहीं सुनता और वरिष्ठ होने का ढोंग करता है, उसके साथ काम करना कठिन है।"
+        },
+        "bn": {
+          "explain": "নতুন হয়েও দরকারি পরামর্শ না শুনে যে সিনিয়রের মতো ভাব দেখায়, তার সঙ্গে কাজ করা কঠিন।"
+        },
+        "my": {
+          "explain": "လူသစ်ဖြစ်ပေမဲ့ လိုတဲ့ အကြံဉာဏ်ကို နားမထောင်ဘဲ ဝါရင့်သူလို ဟန်ဆောင်သူနဲ့ အလုပ်တွဲလုပ်ရတာ ခက်တယ်။"
+        },
+        "zh": {
+          "explain": "刚来就不肯听必要的建议，还摆出前辈架子，跟这样的人一起工作很难。"
+        },
+        "zh2": {
+          "explain": "剛來就不肯聽必要的建議，還擺出前輩架子，跟這樣的人一起工作很難。"
         }
       }
     },
@@ -2322,6 +4412,39 @@
       "i18n": {
         "ja": {
           "explain": "試作の機械は前日から長時間かけて点検した甲斐もなく、本番になると動かなかった。"
+        },
+        "en": {
+          "explain": "Despite hours of checks starting the day before, the prototype machine didn’t work when the real event began."
+        },
+        "ne": {
+          "explain": "अघिल्लो दिनदेखि घण्टौँ जाँच गरे पनि वास्तविक कार्यक्रममा नमुना मेसिन चलेन।"
+        },
+        "vi": {
+          "explain": "Dù đã tốn nhiều giờ kiểm tra từ hôm trước, máy mẫu vẫn không chạy lúc chính thức."
+        },
+        "ko": {
+          "explain": "전날부터 오랜 시간 점검한 보람도 없이 시제품 기계는 본 공연에서 작동하지 않았다."
+        },
+        "id": {
+          "explain": "Pengecekan mesin prototipe berjam-jam sejak hari sebelumnya sia-sia, karena mesin tidak bekerja saat acara sebenarnya."
+        },
+        "th": {
+          "explain": "ตรวจเครื่องต้นแบบอยู่นานตั้งแต่วันก่อนก็ไม่ได้ผล พอถึงงานจริงเครื่องกลับไม่ทำงาน"
+        },
+        "hi": {
+          "explain": "प्रोटोटाइप मशीन को पिछले दिन से घंटों जाँचना बेकार गया। असली समय पर वह चली ही नहीं।"
+        },
+        "bn": {
+          "explain": "আগের দিন থেকে ঘণ্টার পর ঘণ্টা পরীক্ষা করাও বিফলে গেল, আসল অনুষ্ঠানে নমুনা যন্ত্রটি চলল না।"
+        },
+        "my": {
+          "explain": "စမ်းသပ်စက်ကို အရင်နေ့ကတည်းက အချိန်ကြာကြာ စစ်ခဲ့ပေမဲ့ အချည်းနှီးပဲ။ တကယ်သုံးတော့ စက်က မလည်ဘူး။"
+        },
+        "zh": {
+          "explain": "从前一天起花了很长时间检查样机也白费了，正式使用时还是没动。"
+        },
+        "zh2": {
+          "explain": "從前一天起花了很長時間檢查樣機也白費了，正式使用時還是沒動。"
         }
       }
     },
@@ -2359,6 +4482,39 @@
       "i18n": {
         "ja": {
           "explain": "内容を聞き違えて別の部屋へ行くことのないように、入口にも表示を置いた。"
+        },
+        "en": {
+          "explain": "We also put a sign at the entrance so nobody would mishear the instructions and go to the wrong room."
+        },
+        "ne": {
+          "explain": "निर्देशन गलत सुनेर अर्को कोठामा नजाऊन् भनेर प्रवेशद्वारमा पनि सूचना राख्यौँ।"
+        },
+        "vi": {
+          "explain": "Chúng tôi đặt thêm biển ở lối vào để không ai nghe nhầm rồi vào phòng khác."
+        },
+        "ko": {
+          "explain": "안내를 잘못 듣고 다른 방에 가지 않도록 입구에도 표시해 두었다."
+        },
+        "id": {
+          "explain": "Kami juga menaruh papan di pintu masuk agar orang tidak salah dengar lalu ke ruangan lain."
+        },
+        "th": {
+          "explain": "เราติดป้ายตรงทางเข้าด้วย เพื่อไม่ให้ใครฟังผิดแล้วไปผิดห้อง"
+        },
+        "hi": {
+          "explain": "प्रवेश पर भी सूचना लगाई ताकि निर्देश ग़लत सुनकर कोई दूसरे कमरे में न चला जाए।"
+        },
+        "bn": {
+          "explain": "কথা ভুল শুনে কেউ যেন অন্য ঘরে না যায়, তাই দরজাতেও বোর্ড দিলাম।"
+        },
+        "my": {
+          "explain": "အကြောင်းအရာ အကြားမှားပြီး တခြားအခန်း မသွားမိအောင် ဝင်ပေါက်မှာလည်း ဆိုင်းဘုတ် တင်ထားတယ်။"
+        },
+        "zh": {
+          "explain": "为免有人听错内容走到别的房间，入口处也设置了提示牌。"
+        },
+        "zh2": {
+          "explain": "為免有人聽錯內容走到別的房間，入口處也設定了提示牌。"
         }
       }
     },
@@ -2396,6 +4552,39 @@
       "i18n": {
         "ja": {
           "explain": "会場には、わずか一円の寄付であれ受け付ける箱を置いています。"
+        },
+        "en": {
+          "explain": "There’s a donation box at the venue that accepts contributions of even one yen."
+        },
+        "ne": {
+          "explain": "कार्यक्रमस्थलमा जम्मा एक येन दान पनि स्वीकार्ने बाकस राखिएको छ।"
+        },
+        "vi": {
+          "explain": "Tại địa điểm có thùng quyên góp nhận cả khoản chỉ một yên."
+        },
+        "ko": {
+          "explain": "행사장에는 단 일 엔의 기부라도 받는 상자를 설치해 두었습니다."
+        },
+        "id": {
+          "explain": "Di lokasi ada kotak sumbangan yang menerima bahkan satu yen."
+        },
+        "th": {
+          "explain": "ที่งานมีกล่องรับบริจาค แม้เพียงหนึ่งเยนก็รับ"
+        },
+        "hi": {
+          "explain": "कार्यक्रम स्थल पर दान-पेटी है जिसमें एक येन भी दे सकते हैं।"
+        },
+        "bn": {
+          "explain": "অনুষ্ঠানস্থলে অনুদানের বাক্স আছে, মাত্র এক ইয়েনও তাতে দেওয়া যায়।"
+        },
+        "my": {
+          "explain": "ပွဲနေရာမှာ တစ်ယန်းတည်းဖြစ်ရင်တောင် လက်ခံတဲ့ အလှူပုံး ထားပါတယ်။"
+        },
+        "zh": {
+          "explain": "会场设有捐款箱，哪怕只捐一日元也接受。"
+        },
+        "zh2": {
+          "explain": "會場設有捐款箱，哪怕只捐一日元也接受。"
         }
       }
     },
@@ -2433,6 +4622,39 @@
       "i18n": {
         "ja": {
           "explain": "相手の提案内容はもう全員に配られている。来週までに相手チームが示した案の一部を採用するか否かを決めよう。"
+        },
+        "en": {
+          "explain": "Everyone already has the other team’s proposal. Let’s decide by next week whether to adopt part of it."
+        },
+        "ne": {
+          "explain": "अर्को टोलीको प्रस्ताव सबैलाई बाँडिसकिएको छ। त्यसको कुनै भाग अपनाउने कि नअपनाउने अर्को साताभित्र तय गरौँ।"
+        },
+        "vi": {
+          "explain": "Đề xuất của đội kia đã được phát cho mọi người. Hãy quyết định trước tuần sau có áp dụng một phần hay không."
+        },
+        "ko": {
+          "explain": "상대 팀 제안 내용은 이미 모두에게 배포됐다. 다음 주까지 그 안의 일부를 채택할지 말지 정하자."
+        },
+        "id": {
+          "explain": "Usulan tim lain sudah dibagikan. Mari putuskan paling lambat minggu depan apakah akan mengadopsi sebagian."
+        },
+        "th": {
+          "explain": "ข้อเสนออีกทีมแจกให้ทุกคนแล้ว ตัดสินใจกันภายในสัปดาห์หน้าว่าจะนำบางส่วนมาใช้หรือไม่"
+        },
+        "hi": {
+          "explain": "दूसरी टीम का प्रस्ताव सबको मिल चुका है। अगले हफ़्ते तक तय करें कि उसका कुछ हिस्सा अपनाएँ या नहीं।"
+        },
+        "bn": {
+          "explain": "অন্য দলের প্রস্তাব সবাই পেয়েছেন। তার একটা অংশ গ্রহণ করা হবে কি না আগামী সপ্তাহের মধ্যে ঠিক করি।"
+        },
+        "my": {
+          "explain": "တစ်ဖက်အဖွဲ့ရဲ့ အဆိုပြုချက်ကို အားလုံးကို ဝေထားပြီးပြီ။ အပိုင်းတချို့ ယူမယူ နောက်အပတ်မတိုင်ခင် ဆုံးဖြတ်ကြစို့။"
+        },
+        "zh": {
+          "explain": "对方团队的提案已发给所有人了。下周之前决定是否采纳其中一部分吧。"
+        },
+        "zh2": {
+          "explain": "對方團隊的提案已發給所有人了。下週之前決定是否採納其中一部分吧。"
         }
       }
     },
@@ -2470,6 +4692,39 @@
       "i18n": {
         "ja": {
           "explain": "彼は少しでも良い料理を作れる腕を身に付けんがために、市場の近くに部屋を借りた。"
+        },
+        "en": {
+          "explain": "He rented a room near the market in order to become even a little better at cooking."
+        },
+        "ne": {
+          "explain": "भान्सामा अलिकति भए पनि राम्रो सीप हासिल गर्न उनले बजारनजिक कोठा भाडामा लिए।"
+        },
+        "vi": {
+          "explain": "Anh thuê phòng gần chợ để rèn tay nghề nấu nướng, dù chỉ tiến bộ thêm một chút."
+        },
+        "ko": {
+          "explain": "그는 조금이라도 더 좋은 요리를 할 실력을 기르고자 시장 가까이에 방을 얻었다."
+        },
+        "id": {
+          "explain": "Ia menyewa kamar dekat pasar demi mengasah keterampilan memasaknya meski sedikit saja."
+        },
+        "th": {
+          "explain": "เขาเช่าห้องใกล้ตลาดเพื่อฝึกฝีมือให้ทำอาหารได้ดีขึ้นแม้เพียงเล็กน้อย"
+        },
+        "hi": {
+          "explain": "खाना बनाने में थोड़ा भी बेहतर बनने का हुनर हासिल करने के लिए उसने बाज़ार के पास कमरा किराए पर लिया।"
+        },
+        "bn": {
+          "explain": "রান্নার দক্ষতা সামান্য হলেও বাড়ানোর উদ্দেশ্যে তিনি বাজারের কাছে ঘর ভাড়া নিলেন।"
+        },
+        "my": {
+          "explain": "ဟင်းချက်လက်ရာ နည်းနည်းဖြစ်ဖြစ် တိုးတက်စေဖို့ သူက ဈေးနားမှာ အခန်းငှားခဲ့တယ်။"
+        },
+        "zh": {
+          "explain": "为了练就哪怕能把菜做得更好一点的本领，他在市场附近租了间房。"
+        },
+        "zh2": {
+          "explain": "為了練就哪怕能把菜做得更好一點的本領，他在市場附近租了間房。"
         }
       }
     },
@@ -2507,6 +4762,39 @@
       "i18n": {
         "ja": {
           "explain": "最後の鐘が鳴るが早いか、選手たちは一斉に出口まで走り出した。"
+        },
+        "en": {
+          "explain": "The instant the final bell rang, the players all ran for the exit."
+        },
+        "ne": {
+          "explain": "अन्तिम घण्टी बज्नेबित्तिकै खेलाडीहरू एकसाथ निकासतिर दौडे।"
+        },
+        "vi": {
+          "explain": "Chuông cuối vừa vang, các cầu thủ đồng loạt chạy về phía lối ra."
+        },
+        "ko": {
+          "explain": "마지막 종이 울리자마자 선수들은 일제히 출구로 뛰기 시작했다."
+        },
+        "id": {
+          "explain": "Begitu lonceng terakhir berbunyi, semua pemain serentak berlari ke pintu keluar."
+        },
+        "th": {
+          "explain": "ทันทีที่ระฆังใบสุดท้ายดัง นักกีฬาก็ออกวิ่งไปทางออกพร้อมกัน"
+        },
+        "hi": {
+          "explain": "आख़िरी घंटी बजते ही खिलाड़ी एक साथ निकास की ओर दौड़ पड़े।"
+        },
+        "bn": {
+          "explain": "শেষ ঘণ্টা বাজতে না বাজতেই খেলোয়াড়েরা একযোগে বেরোনোর পথে ছুটলেন।"
+        },
+        "my": {
+          "explain": "နောက်ဆုံး ခေါင်းလောင်းမြည်တာနဲ့ ကစားသမားတွေ ထွက်ပေါက်ဘက် တစ်ပြိုင်နက် ပြေးကြတယ်။"
+        },
+        "zh": {
+          "explain": "最后一声铃刚响，选手们就同时往出口跑去。"
+        },
+        "zh2": {
+          "explain": "最後一聲鈴剛響，選手們就同時往出口跑去。"
         }
       }
     },
@@ -2544,6 +4832,39 @@
       "i18n": {
         "ja": {
           "explain": "修理のためには一個で十万円からする部品を注文する必要がある。"
+        },
+        "en": {
+          "explain": "For the repair we need to order a part that costs at least a hundred thousand yen apiece."
+        },
+        "ne": {
+          "explain": "मर्मतका लागि एउटैको कम्तीमा एक लाख येन पर्ने पुर्जा मगाउनुपर्छ।"
+        },
+        "vi": {
+          "explain": "Để sửa chữa, cần đặt một linh kiện có giá từ một trăm nghìn yên mỗi chiếc."
+        },
+        "ko": {
+          "explain": "수리하려면 개당 십만 엔은 하는 부품을 주문해야 한다."
+        },
+        "id": {
+          "explain": "Untuk memperbaikinya, perlu memesan komponen seharga setidaknya seratus ribu yen per buah."
+        },
+        "th": {
+          "explain": "การซ่อมต้องสั่งอะไหล่ที่ราคาอย่างน้อยหนึ่งแสนเยนต่อชิ้น"
+        },
+        "hi": {
+          "explain": "मरम्मत के लिए ऐसा पुर्ज़ा मँगाना पड़ेगा जिसकी क़ीमत प्रति नग कम से कम एक लाख येन है।"
+        },
+        "bn": {
+          "explain": "মেরামতের জন্য এমন যন্ত্রাংশ আনাতে হবে যার প্রতিটির দাম অন্তত এক লক্ষ ইয়েন।"
+        },
+        "my": {
+          "explain": "ပြင်ဖို့ တစ်ခုကို အနည်းဆုံး ယန်းတစ်သိန်းကျတဲ့ အစိတ်အပိုင်း မှာရမယ်။"
+        },
+        "zh": {
+          "explain": "维修需要订购单件就要十万日元起的零件。"
+        },
+        "zh2": {
+          "explain": "維修需要訂購單件就要十萬日元起的零件。"
         }
       }
     },
@@ -2581,6 +4902,39 @@
       "i18n": {
         "ja": {
           "explain": "手で粉をひいていた時代にあって、この工夫は生産量を大きく変えた。"
+        },
+        "en": {
+          "explain": "In the era when flour was ground by hand, this innovation greatly changed how much could be produced."
+        },
+        "ne": {
+          "explain": "हातैले पिठो पिस्ने जमानामा यो उपायले उत्पादनको मात्रा धेरै बदल्यो।"
+        },
+        "vi": {
+          "explain": "Trong thời còn xay bột bằng tay, sáng kiến này đã làm sản lượng thay đổi rõ rệt."
+        },
+        "ko": {
+          "explain": "손으로 가루를 빻던 시대에 이 고안은 생산량을 크게 바꿨다."
+        },
+        "id": {
+          "explain": "Pada zaman tepung digiling dengan tangan, inovasi ini banyak mengubah jumlah produksi."
+        },
+        "th": {
+          "explain": "ในยุคที่ยังโม่แป้งด้วยมือ วิธีใหม่นี้เปลี่ยนปริมาณการผลิตอย่างมาก"
+        },
+        "hi": {
+          "explain": "जब आटा हाथ से पीसा जाता था, उस दौर में इस तरकीब ने उत्पादन की मात्रा में बड़ा बदलाव किया।"
+        },
+        "bn": {
+          "explain": "হাতে শস্য পিষে গুঁড়ো করার যুগে এই কৌশল উৎপাদনের পরিমাণ অনেক বদলে দিয়েছিল।"
+        },
+        "my": {
+          "explain": "လက်နဲ့ အမှုန့်ကြိတ်ခဲ့တဲ့ခေတ်မှာ ဒီတီထွင်ချက်က ထုတ်လုပ်နိုင်တဲ့ ပမာဏကို သိသိသာသာ ပြောင်းလဲစေခဲ့တယ်။"
+        },
+        "zh": {
+          "explain": "在手工磨粉的年代，这项改进大大改变了产量。"
+        },
+        "zh2": {
+          "explain": "在手工磨粉的年代，這項改進大大改變了產量。"
         }
       }
     },
@@ -2618,6 +4972,39 @@
       "i18n": {
         "ja": {
           "explain": "長い年月がたち、正確な日付が残っていない以上、事情は知るべくもない。"
+        },
+        "en": {
+          "explain": "After all these years, with no record of the exact date, there’s no way to know what happened."
+        },
+        "ne": {
+          "explain": "यति धेरै वर्ष बितेर ठ्याक्कै मिति कतै नलेखिएकाले के भएको थियो थाहा पाउने उपाय छैन।"
+        },
+        "vi": {
+          "explain": "Đã qua nhiều năm, ngày chính xác cũng không được lưu lại, nên không thể biết sự tình."
+        },
+        "ko": {
+          "explain": "오랜 세월이 흘렀고 정확한 날짜도 남지 않은 이상 사정을 알 길이 없다."
+        },
+        "id": {
+          "explain": "Sudah bertahun-tahun berlalu dan tanggal pastinya tidak tercatat, jadi keadaannya mustahil diketahui."
+        },
+        "th": {
+          "explain": "เวลาผ่านมานานและไม่มีวันที่แน่นอนบันทึกไว้ จึงไม่มีทางรู้ความเป็นมา"
+        },
+        "hi": {
+          "explain": "कई साल बीत गए और सही तारीख़ दर्ज नहीं है, इसलिए हालात जानने का कोई रास्ता नहीं है।"
+        },
+        "bn": {
+          "explain": "কত বছর পেরিয়েছে, সঠিক তারিখও লেখা নেই, তাই কী ঘটেছিল জানার উপায় নেই।"
+        },
+        "my": {
+          "explain": "နှစ်တွေအများကြီး ကြာပြီး ရက်စွဲအတိအကျ မကျန်တော့ အကြောင်းရင်းကို သိနိုင်မယ့်နည်း မရှိဘူး။"
+        },
+        "zh": {
+          "explain": "年头太久，又没留下确切日期，实在无从得知当时的情况。"
+        },
+        "zh2": {
+          "explain": "年頭太久，又沒留下確切日期，實在無從得知當時的情況。"
         }
       }
     },
@@ -2655,6 +5042,39 @@
       "i18n": {
         "ja": {
           "explain": "調べた箇所には何ら異常が見られなかったため、別の可能性を検討することになった。"
+        },
+        "en": {
+          "explain": "There was nothing unusual at the points we examined, so we decided to look into other possibilities."
+        },
+        "ne": {
+          "explain": "हेरेका ठाउँमा कुनै असामान्यता नदेखिएकाले अर्को सम्भावना हेर्ने भयौँ।"
+        },
+        "vi": {
+          "explain": "Những chỗ đã kiểm tra không có gì bất thường, nên chúng tôi sẽ xem xét khả năng khác."
+        },
+        "ko": {
+          "explain": "조사한 곳에서 아무런 이상도 발견되지 않아 다른 가능성을 검토하기로 했다."
+        },
+        "id": {
+          "explain": "Tidak ada kelainan di tempat yang diperiksa, sehingga kemungkinan lain akan ditinjau."
+        },
+        "th": {
+          "explain": "จุดที่ตรวจไม่พบสิ่งผิดปกติใด ๆ จึงหันไปพิจารณาความเป็นไปได้อื่น"
+        },
+        "hi": {
+          "explain": "जाँची गई जगहों पर कोई असामान्यता नहीं दिखी, इसलिए दूसरी संभावनाएँ देखने का निर्णय हुआ।"
+        },
+        "bn": {
+          "explain": "পরীক্ষা করা জায়গায় কোনো অস্বাভাবিকতা না দেখে অন্য সম্ভাবনা খতিয়ে দেখার সিদ্ধান্ত হলো।"
+        },
+        "my": {
+          "explain": "စစ်ဆေးထားတဲ့နေရာတွေမှာ ဘာမှ မူမမှန်တာ မတွေ့လို့ တခြားဖြစ်နိုင်ခြေကို စဉ်းစားမယ်။"
+        },
+        "zh": {
+          "explain": "查过的地方没有任何异常，因此决定考虑其他可能性。"
+        },
+        "zh2": {
+          "explain": "查過的地方沒有任何異常，因此決定考慮其他可能性。"
         }
       }
     },
@@ -2692,6 +5112,39 @@
       "i18n": {
         "ja": {
           "explain": "合併を機に売上を伸ばし、今でこそ広い工場を持つ会社になったが、出発点は町の小さな店だった。"
+        },
+        "en": {
+          "explain": "The merger boosted sales, and the company now owns a large factory, but it started out as a little shop in town."
+        },
+        "ne": {
+          "explain": "गाभिएपछि बिक्री बढेर अहिले ठूलो कारखाना भएको कम्पनी बनेको छ, तर सुरुमा सहरको सानो पसल थियो।"
+        },
+        "vi": {
+          "explain": "Sau sáp nhập, doanh số tăng và nay công ty có nhà máy lớn, nhưng khởi đầu chỉ là một cửa hàng nhỏ trong thị trấn."
+        },
+        "ko": {
+          "explain": "합병을 계기로 매출이 늘어 지금이야 넓은 공장이 있는 회사지만 출발은 동네 작은 가게였다."
+        },
+        "id": {
+          "explain": "Merger itu meningkatkan penjualan. Kini perusahaan punya pabrik besar, tetapi awalnya hanya toko kecil di kota."
+        },
+        "th": {
+          "explain": "ยอดขายเพิ่มขึ้นหลังควบรวมจนวันนี้มีโรงงานใหญ่ แต่จุดเริ่มต้นคือร้านเล็ก ๆ ในเมือง"
+        },
+        "hi": {
+          "explain": "विलय के बाद बिक्री बढ़ी और आज कंपनी के पास बड़ा कारख़ाना है, जबकि शुरुआत कस्बे की छोटी दुकान से हुई थी।"
+        },
+        "bn": {
+          "explain": "একীভূত হওয়ার পর বিক্রি বেড়েছে, এখন কোম্পানির বড় কারখানা আছে। তবে শুরুটা ছিল শহরের ছোট দোকানে।"
+        },
+        "my": {
+          "explain": "ပေါင်းစည်းတာကို အခွင့်ကောင်းယူပြီး ရောင်းအားတိုးလာလို့ အခု စက်ရုံကျယ်ကြီး ပိုင်ပေမဲ့ အစက မြို့ထဲက ဆိုင်သေးသေးလေးပဲ။"
+        },
+        "zh": {
+          "explain": "借合并之机增加了销售额，如今虽有了宽敞的工厂，但公司起步时只是镇上的一家小店。"
+        },
+        "zh2": {
+          "explain": "借合併之機增加了銷售額，如今雖有了寬敞的工廠，但公司起步時只是鎮上的一家小店。"
         }
       }
     },
@@ -2729,6 +5182,39 @@
       "i18n": {
         "ja": {
           "explain": "派手さはなくても、伝える内容が整理された見るに値する作品だと思う。"
+        },
+        "en": {
+          "explain": "It isn’t flashy, but it presents its message clearly, so I think it’s worth viewing."
+        },
+        "ne": {
+          "explain": "झिलिमिली नभए पनि भन्न खोजेको कुरा व्यवस्थित छ, त्यसैले हेर्न लायक कृति हो जस्तो लाग्छ।"
+        },
+        "vi": {
+          "explain": "Tác phẩm không hào nhoáng nhưng nội dung được sắp xếp rõ ràng, nên tôi thấy đáng xem."
+        },
+        "ko": {
+          "explain": "화려하지는 않아도 전달하려는 내용이 정리되어 있어 볼 가치가 있는 작품이라고 생각한다."
+        },
+        "id": {
+          "explain": "Karyanya tidak mencolok, tetapi pesannya tertata jelas, sehingga menurut saya layak dilihat."
+        },
+        "th": {
+          "explain": "แม้ไม่หวือหวา แต่จัดสารที่จะสื่อได้ชัดเจน ฉันว่าเป็นผลงานที่ควรชม"
+        },
+        "hi": {
+          "explain": "रचना चमकदार भले न हो, मगर संदेश व्यवस्थित है, इसलिए मेरे ख़याल से देखने लायक है।"
+        },
+        "bn": {
+          "explain": "জাঁকজমক নেই, কিন্তু বক্তব্য গুছিয়ে বলা হয়েছে, তাই আমার মনে হয় কাজটা দেখার যোগ্য।"
+        },
+        "my": {
+          "explain": "မျက်စိကျစရာ အပြင်အဆင် မရှိပေမဲ့ ဖော်ပြချင်တာ စနစ်တကျ ရှိလို့ ကြည့်ရကျိုးနပ်တဲ့ လက်ရာလို့ ထင်တယ်။"
+        },
+        "zh": {
+          "explain": "虽不华丽，但要传达的内容井井有条，我觉得是一部值得看的作品。"
+        },
+        "zh2": {
+          "explain": "雖不華麗，但要傳達的內容井井有條，我覺得是一部值得看的作品。"
         }
       }
     },
@@ -2766,6 +5252,39 @@
       "i18n": {
         "ja": {
           "explain": "二市は、川の流れを元の形に戻すべく、同時に工事を始めたそうだ。"
+        },
+        "en": {
+          "explain": "The two cities apparently started work at the same time to return the river to its former course."
+        },
+        "ne": {
+          "explain": "नदीको बहाव पहिलेकै स्वरूपमा फर्काउन दुवै सहरले एकैपटक काम थालेछन्।"
+        },
+        "vi": {
+          "explain": "Nghe nói hai thành phố khởi công đồng thời để đưa dòng sông trở về dòng chảy ban đầu."
+        },
+        "ko": {
+          "explain": "두 도시는 강의 흐름을 원래대로 되돌리고자 동시에 공사에 착수했다고 한다."
+        },
+        "id": {
+          "explain": "Kedua kota dikabarkan memulai pekerjaan serempak agar aliran sungai kembali seperti semula."
+        },
+        "th": {
+          "explain": "ได้ยินว่าทั้งสองเมืองเริ่มโครงการพร้อมกันเพื่อคืนสายน้ำให้ไหลตามแนวเดิม"
+        },
+        "hi": {
+          "explain": "सुना है दोनों शहरों ने नदी को पुराने रास्ते पर लौटाने के लिए एक साथ काम शुरू किया।"
+        },
+        "bn": {
+          "explain": "শুনেছি নদীকে আগের গতিপথে ফেরাতে দুই শহর একসঙ্গে কাজ শুরু করেছে।"
+        },
+        "my": {
+          "explain": "မြစ်ရေကို မူလလမ်းကြောင်းအတိုင်း ပြန်စီးစေဖို့ မြို့နှစ်မြို့က တစ်ပြိုင်နက် စတင်လုပ်ကိုင်ခဲ့တယ်တဲ့။"
+        },
+        "zh": {
+          "explain": "据说两市为了让河流恢复原来的流向，同时开工了。"
+        },
+        "zh2": {
+          "explain": "據說兩市為了讓河流恢復原來的流向，同時開工了。"
         }
       }
     },
@@ -2803,6 +5322,39 @@
       "i18n": {
         "ja": {
           "explain": "彼らの性格をよく知る記者の書いた冗談めいた記事には、遠回しな地元への愛情も見える。"
+        },
+        "en": {
+          "explain": "In the jokey article by a reporter who knows their personalities well, you can sense a subtle affection for the area."
+        },
+        "ne": {
+          "explain": "उनीहरूको स्वभाव राम्ररी जान्ने पत्रकारको ठट्टाजस्तो लेखमा स्थानीय ठाउँप्रतिको अप्रत्यक्ष माया पनि देखिन्छ।"
+        },
+        "vi": {
+          "explain": "Bài viết đùa đùa của phóng viên hiểu rõ tính họ cũng thấp thoáng tình cảm dành cho địa phương."
+        },
+        "ko": {
+          "explain": "그들의 성격을 잘 아는 기자가 쓴 농담조의 기사에는 고장에 대한 은근한 애정도 드러난다."
+        },
+        "id": {
+          "explain": "Artikel bernada gurauan yang ditulis wartawan yang mengenal watak mereka itu juga menyiratkan rasa sayang pada daerah setempat."
+        },
+        "th": {
+          "explain": "บทความติดตลกของนักข่าวที่รู้นิสัยพวกเขาดีแฝงความรักที่มีต่อท้องถิ่นอยู่ด้วย"
+        },
+        "hi": {
+          "explain": "उनके स्वभाव को अच्छी तरह जानने वाले पत्रकार के मज़ाकिया लेख में इलाके के लिए एक अप्रत्यक्ष लगाव भी दिखता है।"
+        },
+        "bn": {
+          "explain": "তাঁদের স্বভাব ভালো জানা সাংবাদিকের রসিক লেখায় এলাকার প্রতি পরোক্ষ মমতাও ধরা পড়ে।"
+        },
+        "my": {
+          "explain": "သူတို့စရိုက်ကို ကောင်းကောင်းသိတဲ့ သတင်းထောက်ရဲ့ နောက်ပြောင်သလို ဆောင်းပါးမှာ ဒေသအပေါ် ချစ်ခင်တာကိုလည်း သွယ်ဝိုက်ပြီး မြင်ရတယ်။"
+        },
+        "zh": {
+          "explain": "熟知他们性格的记者写了篇带玩笑意味的文章，字里行间也流露着对家乡含蓄的感情。"
+        },
+        "zh2": {
+          "explain": "熟知他們性格的記者寫了篇帶玩笑意味的文章，字裡行間也流露著對家鄉含蓄的感情。"
         }
       }
     },
@@ -2840,6 +5392,39 @@
       "i18n": {
         "ja": {
           "explain": "責任者が「自分の不注意でした」と言うだけでは済まないほどの損害だ。"
+        },
+        "en": {
+          "explain": "The damage is too serious for the person in charge to settle it by just saying, “It was my carelessness.”"
+        },
+        "ne": {
+          "explain": "क्षति यति ठूलो छ कि जिम्मेवार व्यक्तिले “मेरो लापरवाही भयो” भनेर मात्र टुङ्गिँदैन।"
+        },
+        "vi": {
+          "explain": "Thiệt hại đến mức người phụ trách không thể giải quyết chỉ bằng câu “Tôi đã bất cẩn.”"
+        },
+        "ko": {
+          "explain": "책임자가 “제 부주의였습니다”라고 말하는 것만으로는 넘어갈 수 없을 만큼 피해가 크다."
+        },
+        "id": {
+          "explain": "Kerugiannya terlalu besar untuk diselesaikan hanya dengan pernyataan petugas, “Saya kurang hati-hati.”"
+        },
+        "th": {
+          "explain": "เสียหายหนักจนผู้รับผิดชอบจะพูดแค่ว่า “ผมประมาทเอง” แล้วจบไม่ได้"
+        },
+        "hi": {
+          "explain": "नुकसान इतना है कि प्रभारी केवल “मेरी लापरवाही थी” कहकर बात ख़त्म नहीं कर सकता।"
+        },
+        "bn": {
+          "explain": "ক্ষতি এতটাই যে কর্তাব্যক্তি শুধু “আমার অসাবধানতা ছিল” বললেই মিটবে না।"
+        },
+        "my": {
+          "explain": "ပျက်စီးမှုက တာဝန်ခံ “ကျွန်တော် သတိမထားမိပါဘူး” လို့ ပြောရုံနဲ့ ပြေလည်လောက်တာထက် ကြီးတယ်။"
+        },
+        "zh": {
+          "explain": "损失严重到负责人光说一句“是我不小心”并不能了事。"
+        },
+        "zh2": {
+          "explain": "損失嚴重到負責人光說一句“是我不小心”並不能了事。"
         }
       }
     },
@@ -2877,6 +5462,39 @@
       "i18n": {
         "ja": {
           "explain": "席に空きさえあれば、来月からの参加を認めないものでもない。"
+        },
+        "en": {
+          "explain": "If there’s a seat available, we might allow you to join starting next month."
+        },
+        "ne": {
+          "explain": "सिट खाली भएसम्म अर्को महिनादेखि सहभागी हुन दिन सक्ने सम्भावना छ।"
+        },
+        "vi": {
+          "explain": "Chỉ cần còn chỗ, chúng tôi có thể cho bạn tham gia từ tháng sau."
+        },
+        "ko": {
+          "explain": "자리만 비어 있다면 다음 달부터 참가하는 걸 허락할 수도 있다."
+        },
+        "id": {
+          "explain": "Asalkan masih ada tempat, kami mungkin bisa mengizinkan Anda ikut mulai bulan depan."
+        },
+        "th": {
+          "explain": "ถ้ามีที่ว่าง ก็อาจอนุญาตให้เข้าร่วมตั้งแต่เดือนหน้าได้"
+        },
+        "hi": {
+          "explain": "अगर सीट खाली हो तो अगले महीने से भाग लेने की अनुमति दी जा सकती है।"
+        },
+        "bn": {
+          "explain": "আসন ফাঁকা থাকলেই আগামী মাস থেকে যোগ দেওয়ার অনুমতি হয়তো দেওয়া যাবে।"
+        },
+        "my": {
+          "explain": "နေရာလွတ်သာ ရှိရင် နောက်လကစပြီး ပါဝင်ခွင့်ပေးနိုင်ပါတယ်။"
+        },
+        "zh": {
+          "explain": "只要还有空位，下个月开始参加也不是不可以。"
+        },
+        "zh2": {
+          "explain": "只要還有空位，下個月開始參加也不是不可以。"
         }
       }
     },
@@ -2914,6 +5532,39 @@
       "i18n": {
         "ja": {
           "explain": "この予算の使い方を決めることなしに追加の依頼を受けるわけにはいかない。"
+        },
+        "en": {
+          "explain": "We can’t take additional requests without first deciding how to use this budget."
+        },
+        "ne": {
+          "explain": "यो बजेट कसरी प्रयोग गर्ने नतोकी थप अनुरोध स्वीकार्न मिल्दैन।"
+        },
+        "vi": {
+          "explain": "Không thể nhận thêm yêu cầu khi chưa quyết định cách sử dụng khoản ngân sách này."
+        },
+        "ko": {
+          "explain": "이 예산의 사용법을 정하지 않고 추가 의뢰를 받을 수는 없다."
+        },
+        "id": {
+          "explain": "Kami tak bisa menerima permintaan tambahan tanpa menentukan dulu cara memakai anggaran ini."
+        },
+        "th": {
+          "explain": "เรารับคำขอเพิ่มไม่ได้ถ้ายังไม่ตัดสินใจว่าจะใช้งบนี้อย่างไร"
+        },
+        "hi": {
+          "explain": "इस बजट का इस्तेमाल कैसे होगा, यह तय किए बिना अतिरिक्त अनुरोध नहीं ले सकते।"
+        },
+        "bn": {
+          "explain": "এই বাজেট কীভাবে ব্যবহার হবে ঠিক না করে বাড়তি অনুরোধ নেওয়া যাবে না।"
+        },
+        "my": {
+          "explain": "ဒီဘတ်ဂျက် သုံးပုံမဆုံးဖြတ်ဘဲ နောက်ထပ် တောင်းဆိုမှုတွေကို လက်ခံလို့မရဘူး။"
+        },
+        "zh": {
+          "explain": "如果不先决定怎么使用这笔预算，就不能接受追加委托。"
+        },
+        "zh2": {
+          "explain": "如果不先決定怎麼使用這筆預算，就不能接受追加委託。"
         }
       }
     },
@@ -2951,6 +5602,39 @@
       "i18n": {
         "ja": {
           "explain": "A「本日は先月の出張のご報告かたがた、お引き受けいただいた仕事のお礼を申し上げに参りました。」"
+        },
+        "en": {
+          "explain": "A: “I came today both to report on last month’s business trip and to thank you for taking on the work.”"
+        },
+        "ne": {
+          "explain": "क: “गत महिनाको कार्ययात्राबारे जानकारी दिनुका साथै तपाईंले लिनुभएको कामका लागि धन्यवाद भन्न आज आएको हुँ।”"
+        },
+        "vi": {
+          "explain": "A: “Hôm nay tôi đến vừa để báo cáo chuyến công tác tháng trước, vừa để cảm ơn quý vị đã nhận công việc.”"
+        },
+        "ko": {
+          "explain": "A: “오늘은 지난달 출장 보고를 겸해 맡아 주신 일에 감사 인사를 드리러 왔습니다.”"
+        },
+        "id": {
+          "explain": "A: “Saya datang hari ini untuk melaporkan perjalanan dinas bulan lalu sekaligus mengucapkan terima kasih atas pekerjaan yang Anda tangani.”"
+        },
+        "th": {
+          "explain": "ก: “วันนี้ผมมารายงานการเดินทางไปทำงานเมื่อเดือนที่แล้ว พร้อมทั้งขอบคุณที่รับงานให้ครับ”"
+        },
+        "hi": {
+          "explain": "क: “आज मैं पिछले महीने की कार्ययात्रा की रिपोर्ट देने के साथ आपने जो काम स्वीकार किया, उसके लिए धन्यवाद देने आया हूँ।”"
+        },
+        "bn": {
+          "explain": "ক: “আজ গত মাসের কর্মসূত্রের সফরের প্রতিবেদন দিতে এসেছি, সেই সঙ্গে কাজটি গ্রহণ করায় ধন্যবাদ জানাতে।”"
+        },
+        "my": {
+          "explain": "က “ဒီနေ့ ပြီးခဲ့တဲ့လက အလုပ်ခရီးအကြောင်း အစီရင်ခံရင်း လက်ခံဆောင်ရွက်ပေးတဲ့ အလုပ်အတွက် ကျေးဇူးတင်စကားပါ ပြောဖို့ လာပါတယ်။”"
+        },
+        "zh": {
+          "explain": "甲：“我今天来汇报上个月出差的情况，同时也想感谢您接下那项工作。”"
+        },
+        "zh2": {
+          "explain": "甲：“我今天來彙報上個月出差的情況，同時也想感謝您接下那項工作。”"
         }
       }
     },
@@ -2988,6 +5672,39 @@
       "i18n": {
         "ja": {
           "explain": "各社がすでに発表を行ったが、例外的な一社に至っては発表の日さえ決まっていない。"
+        },
+        "en": {
+          "explain": "The companies have already made their announcements, except for one that hasn’t even decided when to make its announcement."
+        },
+        "ne": {
+          "explain": "कम्पनीहरूले घोषणा गरिसके, तर एउटा अपवादले घोषणा गर्ने दिनसमेत तोकेको छैन।"
+        },
+        "vi": {
+          "explain": "Các công ty đều đã công bố, riêng một công ty ngoại lệ thì ngay cả ngày công bố cũng chưa quyết định."
+        },
+        "ko": {
+          "explain": "각 회사는 이미 발표했지만 예외적인 한 곳은 발표 날짜조차 정해지지 않았다."
+        },
+        "id": {
+          "explain": "Perusahaan-perusahaan sudah mengumumkan, tetapi satu perusahaan menjadi pengecualian, tanggal pengumuman pun belum ditentukan."
+        },
+        "th": {
+          "explain": "แต่ละบริษัทประกาศแล้ว มีข้อยกเว้นอยู่บริษัทหนึ่งที่ขนาดวันประกาศก็ยังไม่ได้กำหนด"
+        },
+        "hi": {
+          "explain": "कंपनियाँ पहले ही घोषणाएँ कर चुकी हैं। बस एक अपवाद है जिसने घोषणा की तारीख़ तक तय नहीं की।"
+        },
+        "bn": {
+          "explain": "সব কোম্পানিই ঘোষণা দিয়েছে, শুধু ব্যতিক্রম একটি কোম্পানি, যার ঘোষণার দিনটাও এখনও ঠিক হয়নি।"
+        },
+        "my": {
+          "explain": "ကုမ္ပဏီတွေ ကြေညာပြီးကြပေမဲ့ ခြွင်းချက် ကုမ္ပဏီတစ်ခုကတော့ ကြေညာမယ့်ရက်တောင် မသတ်မှတ်ရသေးဘူး။"
+        },
+        "zh": {
+          "explain": "各家公司已经发布了消息，唯独一家例外，连发布日期都还没有定。"
+        },
+        "zh2": {
+          "explain": "各家公司已經發布了訊息，唯獨一家例外，連發布日期都還沒有定。"
         }
       }
     },
@@ -3025,6 +5742,39 @@
       "i18n": {
         "ja": {
           "explain": "尊敬する先生にお会いできて、うれしい限りです。本日はよろしくお願いします。"
+        },
+        "en": {
+          "explain": "It’s an immense pleasure to meet a teacher I so admire. Thank you for taking the time to meet me today."
+        },
+        "ne": {
+          "explain": "आदर गर्ने गुरुलाई भेट्न पाउँदा असाध्यै खुसी छु। आजका लागि तपाईंको सहयोगको अपेक्षा गर्छु।"
+        },
+        "vi": {
+          "explain": "Được gặp người thầy tôi kính trọng, tôi vui vô cùng. Hôm nay mong được thầy chỉ bảo."
+        },
+        "ko": {
+          "explain": "존경하는 선생님을 뵙게 되어 더없이 기쁩니다. 오늘 잘 부탁드립니다."
+        },
+        "id": {
+          "explain": "Saya sangat bahagia bisa bertemu dengan guru yang saya hormati. Terima kasih telah meluangkan waktu hari ini."
+        },
+        "th": {
+          "explain": "ยินดีอย่างยิ่งที่ได้พบอาจารย์ที่ผมเคารพ วันนี้ขอฝากตัวด้วยครับ"
+        },
+        "hi": {
+          "explain": "जिन गुरु का मैं आदर करता हूँ, उनसे मिलकर मुझे अपार खुशी हुई। आज समय देने के लिए धन्यवाद।"
+        },
+        "bn": {
+          "explain": "শ্রদ্ধেয় শিক্ষককে দেখতে পেয়ে আমার আনন্দের সীমা নেই। আজ সময় দেওয়ার জন্য ধন্যবাদ।"
+        },
+        "my": {
+          "explain": "လေးစားရတဲ့ ဆရာနဲ့ တွေ့ရလို့ အတိုင်းမသိ ဝမ်းသာပါတယ်။ ဒီနေ့ လမ်းညွှန်ပေးပါဦး။"
+        },
+        "zh": {
+          "explain": "能见到敬仰的老师，我无比高兴。今天请您多多指教。"
+        },
+        "zh2": {
+          "explain": "能見到敬仰的老師，我無比高興。今天請您多多指教。"
         }
       }
     },
@@ -3062,6 +5812,39 @@
       "i18n": {
         "ja": {
           "explain": "間違って荷物を受け取ったため、隣町の窓口までわざわざ返しに行く羽目になった。"
+        },
+        "en": {
+          "explain": "I took the package by mistake and ended up having to go out of my way to return it at the counter in the next town."
+        },
+        "ne": {
+          "explain": "भूलवश सामान बुझेकाले छिमेकी सहरको काउन्टरसम्म छुट्टै गएर फर्काउनुपर्‍यो।"
+        },
+        "vi": {
+          "explain": "Vì nhận nhầm kiện hàng, tôi đành cất công đến tận quầy ở thị trấn bên cạnh để trả lại."
+        },
+        "ko": {
+          "explain": "짐을 잘못 받는 바람에 옆 동네 창구까지 일부러 돌려주러 가야 했다."
+        },
+        "id": {
+          "explain": "Karena keliru menerima paket, saya terpaksa repot-repot pergi ke loket di kota sebelah untuk mengembalikannya."
+        },
+        "th": {
+          "explain": "เพราะรับพัสดุมาผิด เลยต้องลำบากไปคืนถึงเคาน์เตอร์ในเมืองข้าง ๆ"
+        },
+        "hi": {
+          "explain": "ग़लती से पार्सल ले लिया, इसीलिए उसे लौटाने के लिए ख़ास तौर पर पड़ोसी कस्बे के काउंटर तक जाना पड़ा।"
+        },
+        "bn": {
+          "explain": "ভুল করে পার্সেল নেওয়ায় ফেরত দিতে পাশের শহরের কাউন্টারে কষ্ট করে যেতে হলো।"
+        },
+        "my": {
+          "explain": "ပစ္စည်း မှားပြီးလက်ခံမိလို့ ဘေးမြို့က ကောင်တာအထိ တကူးတက သွားပြန်ပေးရတယ်။"
+        },
+        "zh": {
+          "explain": "因为错收了包裹，结果不得不特地跑去邻镇的柜台退还。"
+        },
+        "zh2": {
+          "explain": "因為錯收了包裹，結果不得不特地跑去鄰鎮的櫃檯退還。"
         }
       }
     },
@@ -3099,6 +5882,39 @@
       "i18n": {
         "ja": {
           "explain": "閲覧は自由ですが、担当者の正式な許可なしに閲覧用の資料を外へ持ち出すことはできません。"
+        },
+        "en": {
+          "explain": "You’re free to consult the materials, but you may not take them outside without formal permission from the person in charge."
+        },
+        "ne": {
+          "explain": "सामग्री हेर्न पाइन्छ, तर जिम्मेवार व्यक्तिको औपचारिक अनुमतिबिना बाहिर लैजान पाइँदैन।"
+        },
+        "vi": {
+          "explain": "Bạn được tự do xem, nhưng không được mang tài liệu ra ngoài nếu chưa có phép chính thức của người phụ trách."
+        },
+        "ko": {
+          "explain": "열람은 자유지만 담당자의 정식 허가 없이 열람용 자료를 밖으로 가져갈 수 없습니다."
+        },
+        "id": {
+          "explain": "Bahan boleh dibaca dengan bebas, tetapi tidak boleh dibawa keluar tanpa izin resmi petugas."
+        },
+        "th": {
+          "explain": "อ่านเอกสารได้ตามสะดวก แต่ห้ามนำออกไปโดยไม่ได้รับอนุญาตอย่างเป็นทางการจากผู้รับผิดชอบ"
+        },
+        "hi": {
+          "explain": "आप सामग्री देख सकते हैं, लेकिन प्रभारी की औपचारिक अनुमति के बिना उसे बाहर नहीं ले जा सकते।"
+        },
+        "bn": {
+          "explain": "নথি পড়া যাবে, তবে দায়িত্বপ্রাপ্ত ব্যক্তির আনুষ্ঠানিক অনুমতি ছাড়া বাইরে নেওয়া যাবে না।"
+        },
+        "my": {
+          "explain": "ကြည့်ရှုလို့ ရပါတယ်။ ဒါပေမဲ့ တာဝန်ခံရဲ့ တရားဝင်ခွင့်ပြုချက် မရှိဘဲ ဖတ်ရှုဖို့ထားတဲ့ စာရွက်စာတမ်း အပြင်ထုတ်လို့မရပါဘူး။"
+        },
+        "zh": {
+          "explain": "资料可以自由阅览，但未经负责人正式许可，不得带离阅览场所。"
+        },
+        "zh2": {
+          "explain": "資料可以自由閱覽，但未經負責人正式許可，不得帶離閱覽場所。"
         }
       }
     },
@@ -3136,6 +5952,39 @@
       "i18n": {
         "ja": {
           "explain": "隠すような大変なことでも何でもないと答えた彼だったが、声は小さかった。"
+        },
+        "en": {
+          "explain": "He replied, “It’s nothing serious I need to hide,” but his voice was quiet."
+        },
+        "ne": {
+          "explain": "“लुकाउनुपर्ने किसिमको ठूलो कुरा केही होइन,” भनेर उनले जवाफ दिए, तर स्वर सानो थियो।"
+        },
+        "vi": {
+          "explain": "Anh đáp rằng chẳng có chuyện gì hệ trọng đến mức phải giấu, nhưng giọng rất nhỏ."
+        },
+        "ko": {
+          "explain": "그는 숨길 만큼 대단한 일은 아무것도 아니라고 대답했지만 목소리는 작았다."
+        },
+        "id": {
+          "explain": "Ia menjawab bahwa itu sama sekali bukan masalah serius yang harus disembunyikan, tetapi suaranya pelan."
+        },
+        "th": {
+          "explain": "เขาตอบว่าไม่มีเรื่องใหญ่โตอะไรที่ต้องปิดบัง แต่น้ำเสียงเบามาก"
+        },
+        "hi": {
+          "explain": "उसने जवाब दिया कि छिपाने लायक कोई गंभीर बात नहीं है, मगर उसकी आवाज़ धीमी थी।"
+        },
+        "bn": {
+          "explain": "তিনি বললেন লুকোনোর মতো গুরুতর কিছুই নয়, কিন্তু কণ্ঠস্বর ছিল নিচু।"
+        },
+        "my": {
+          "explain": "“ဖုံးထားရလောက်တဲ့ အရေးကြီးကိစ္စ ဘာမှ မဟုတ်ပါဘူး” လို့ သူဖြေပေမဲ့ အသံတိုးနေတယ်။"
+        },
+        "zh": {
+          "explain": "他回答说根本不是什么大事，没必要瞒着，可声音很小。"
+        },
+        "zh2": {
+          "explain": "他回答說根本不是什麼大事，沒必要瞞著，可聲音很小。"
         }
       }
     },
@@ -3173,6 +6022,39 @@
       "i18n": {
         "ja": {
           "explain": "町の外から来た人ならいざ知らず、三十年も住む私まで道に迷うとは思わなかった。"
+        },
+        "en": {
+          "explain": "A visitor from out of town might get lost, but I never expected it to happen to me after living here for thirty years."
+        },
+        "ne": {
+          "explain": "बाहिरबाट आएका मानिस अलमलिए फरक कुरा, तीस वर्षदेखि बस्ने मसमेत बाटो बिराउँछु भन्ने सोचेको थिइनँ।"
+        },
+        "vi": {
+          "explain": "Người từ nơi khác đến thì còn hiểu được, chứ tôi sống đây ba mươi năm mà cũng lạc đường thì không ngờ."
+        },
+        "ko": {
+          "explain": "외지인이라면 몰라도 삼십 년이나 살아온 나까지 길을 잃을 줄은 몰랐다."
+        },
+        "id": {
+          "explain": "Kalau pendatang dari luar kota bisa dimaklumi, tetapi saya tak menyangka saya sendiri tersesat setelah tinggal di sini tiga puluh tahun."
+        },
+        "th": {
+          "explain": "คนที่มาจากนอกเมืองหลงทางก็พอเข้าใจ แต่นึกไม่ถึงว่าฉันอยู่มาสามสิบปียังหลง"
+        },
+        "hi": {
+          "explain": "बाहर से आया कोई रास्ता भटके तो बात अलग है, मगर सोचा न था कि तीस साल से यहाँ रहने वाला मैं भी भटक जाऊँगा।"
+        },
+        "bn": {
+          "explain": "শহরের বাইরের কেউ পথ হারালে কথা ছিল, কিন্তু ত্রিশ বছর ধরে থাকা আমিও পথ হারাব ভাবিনি।"
+        },
+        "my": {
+          "explain": "မြို့ပြင်ကလာတဲ့သူ လမ်းပျောက်ရင် ထားပါတော့။ နှစ်သုံးဆယ်တောင် နေလာတဲ့ ကျွန်တော်ပါ လမ်းပျောက်မယ်လို့ မထင်ခဲ့ဘူး။"
+        },
+        "zh": {
+          "explain": "外地人迷路倒有可能，没想到连在这儿住了三十年的我也会迷路。"
+        },
+        "zh2": {
+          "explain": "外地人迷路倒有可能，沒想到連在這兒住了三十年的我也會迷路。"
         }
       }
     },
@@ -3210,6 +6092,39 @@
       "i18n": {
         "ja": {
           "explain": "昔は、人前で話をしようなどと想像だにできないほど引っ込み思案だった。"
+        },
+        "en": {
+          "explain": "I used to be so shy I couldn’t even imagine speaking in front of people."
+        },
+        "ne": {
+          "explain": "पहिले त म यति लजालु थिएँ कि मानिसका अगाडि बोल्ने त कल्पना पनि गर्न सक्दिनथेँ।"
+        },
+        "vi": {
+          "explain": "Trước kia tôi nhút nhát đến mức không dám tưởng tượng mình nói trước đám đông."
+        },
+        "ko": {
+          "explain": "예전에는 사람들 앞에서 말한다는 건 상상조차 못 할 만큼 소심했다."
+        },
+        "id": {
+          "explain": "Dulu saya begitu pemalu hingga berbicara di depan orang saja tak terbayangkan."
+        },
+        "th": {
+          "explain": "เมื่อก่อนฉันขี้อายจนแม้แต่จะจินตนาการว่าพูดต่อหน้าคนอื่นก็ยังทำไม่ได้"
+        },
+        "hi": {
+          "explain": "पहले मैं इतना संकोची था कि लोगों के सामने बोलने की कल्पना तक नहीं कर सकता था।"
+        },
+        "bn": {
+          "explain": "আগে এত লাজুক ছিলাম যে মানুষের সামনে কথা বলব, তা কল্পনাও করতে পারতাম না।"
+        },
+        "my": {
+          "explain": "အရင်က ရှက်လွန်းလို့ လူရှေ့ စကားပြောဖို့ စိတ်ကူးတောင် မယဉ်နိုင်ခဲ့ဘူး။"
+        },
+        "zh": {
+          "explain": "以前我内向得连当众讲话都不敢想象。"
+        },
+        "zh2": {
+          "explain": "以前我內向得連當眾講話都不敢想象。"
         }
       }
     },
@@ -3247,6 +6162,39 @@
       "i18n": {
         "ja": {
           "explain": "長い討議を重ねた末、ようやく新しい規約を認めるに至った。"
+        },
+        "en": {
+          "explain": "After repeated, lengthy discussions, the new rules were finally approved."
+        },
+        "ne": {
+          "explain": "लामो छलफल पटकपटक गरेपछि अन्ततः नयाँ नियम स्वीकृत भयो।"
+        },
+        "vi": {
+          "explain": "Qua nhiều vòng thảo luận kéo dài, cuối cùng quy định mới cũng được thông qua."
+        },
+        "ko": {
+          "explain": "오랜 논의를 거듭한 끝에 마침내 새 규약을 승인했다."
+        },
+        "id": {
+          "explain": "Setelah rangkaian pembahasan panjang, peraturan baru akhirnya disahkan."
+        },
+        "th": {
+          "explain": "หลังอภิปรายยืดเยื้อหลายรอบ ในที่สุดก็อนุมัติข้อบังคับใหม่"
+        },
+        "hi": {
+          "explain": "लंबी चर्चाओं के कई दौर के बाद आख़िर नए नियमों को मंज़ूरी मिली।"
+        },
+        "bn": {
+          "explain": "দফায় দফায় দীর্ঘ আলোচনার পর অবশেষে নতুন নিয়ম অনুমোদিত হলো।"
+        },
+        "my": {
+          "explain": "အကြာကြီး ဆွေးနွေးပြီးရင်း ဆွေးနွေးတဲ့နောက် နောက်ဆုံး စည်းမျဉ်းအသစ်ကို အတည်ပြုနိုင်ခဲ့တယ်။"
+        },
+        "zh": {
+          "explain": "经过一次又一次的长时间讨论，终于通过了新规章。"
+        },
+        "zh2": {
+          "explain": "經過一次又一次的長時間討論，終於透過了新規章。"
         }
       }
     },
@@ -3284,6 +6232,39 @@
       "i18n": {
         "ja": {
           "explain": "客は言い訳がましい話は聞きたくないと言い、店を出た。"
+        },
+        "en": {
+          "explain": "The customer said they didn’t want to hear anything that sounded like an excuse and walked out."
+        },
+        "ne": {
+          "explain": "ग्राहकले बहाना जस्तो कुरा सुन्न चाहन्नँ भन्दै पसल छाडे।"
+        },
+        "vi": {
+          "explain": "Khách nói không muốn nghe những lời có vẻ bao biện rồi bước ra khỏi cửa hàng."
+        },
+        "ko": {
+          "explain": "손님은 변명 같은 말은 듣고 싶지 않다며 가게를 나갔다."
+        },
+        "id": {
+          "explain": "Pelanggan berkata tidak mau mendengar dalih, lalu keluar dari toko."
+        },
+        "th": {
+          "explain": "ลูกค้าบอกว่าไม่อยากฟังคำพูดที่เหมือนแก้ตัว แล้วเดินออกจากร้าน"
+        },
+        "hi": {
+          "explain": "ग्राहक ने कहा कि वह बहाने जैसी बातें नहीं सुनना चाहता और दुकान से निकल गया।"
+        },
+        "bn": {
+          "explain": "ক্রেতা বললেন, অজুহাতের মতো কথা শুনতে চান না, তারপর দোকান ছেড়ে গেলেন।"
+        },
+        "my": {
+          "explain": "ဖောက်သည်က ဆင်ခြေလို စကားမျိုး မကြားချင်ဘူးလို့ ပြောပြီး ဆိုင်က ထွက်သွားတယ်။"
+        },
+        "zh": {
+          "explain": "顾客说不想听像是在找借口的话，随后走出了店。"
+        },
+        "zh2": {
+          "explain": "顧客說不想聽像是在找藉口的話，隨後走出了店。"
         }
       }
     },
@@ -3321,6 +6302,39 @@
       "i18n": {
         "ja": {
           "explain": "時間が足りないからといって、先を争って作りまくるしかないとは思わない。"
+        },
+        "en": {
+          "explain": "Being short of time doesn’t mean our only option is to rush to outdo each other and churn things out."
+        },
+        "ne": {
+          "explain": "समय कम छ भन्दैमा एकअर्कालाई उछिन्न होड गर्दै अन्धाधुन्ध बनाउनु मात्रै उपाय होइन जस्तो लाग्छ।"
+        },
+        "vi": {
+          "explain": "Thiếu thời gian không có nghĩa là chỉ còn cách tranh nhau làm cho thật nhiều."
+        },
+        "ko": {
+          "explain": "시간이 부족하다고 해서 서로 앞다퉈 마구 만들어 내는 방법밖에 없다고는 생각하지 않는다."
+        },
+        "id": {
+          "explain": "Kekurangan waktu bukan berarti pilihan kita cuma berlomba-lomba membuat sebanyak mungkin."
+        },
+        "th": {
+          "explain": "ฉันไม่คิดว่าแค่เวลาไม่พอแล้วจะเหลือทางเดียวคือต่างคนต่างแข่งกันเร่งทำออกมาเยอะ ๆ"
+        },
+        "hi": {
+          "explain": "समय कम है, लेकिन मुझे नहीं लगता कि होड़ लगाकर अंधाधुंध बनाने के सिवा कोई उपाय नहीं है।"
+        },
+        "bn": {
+          "explain": "সময় কম বলেই একে অন্যকে টপকাতে হুড়োহুড়ি করে জিনিস বানানো ছাড়া উপায় নেই, তা মনে করি না।"
+        },
+        "my": {
+          "explain": "အချိန်မလောက်တာနဲ့ပဲ သူ့ထက်ငါ အပြိုင် အများကြီး ထုတ်လုပ်ရုံမှတစ်ပါး နည်းမရှိဘူးလို့ မထင်ဘူး။"
+        },
+        "zh": {
+          "explain": "不能因为时间不够，就觉得只能争先恐后地拼命做。"
+        },
+        "zh2": {
+          "explain": "不能因為時間不夠，就覺得只能爭先恐後地拼命做。"
         }
       }
     },
@@ -3358,6 +6372,39 @@
       "i18n": {
         "ja": {
           "explain": "その子の話し方は年齢のわりに大人びて聞こえた。"
+        },
+        "en": {
+          "explain": "The child sounded mature for their age."
+        },
+        "ne": {
+          "explain": "त्यो बच्चाको बोल्ने शैली उमेरभन्दा परिपक्व सुनियो।"
+        },
+        "vi": {
+          "explain": "Cách đứa trẻ nói nghe chững chạc so với tuổi."
+        },
+        "ko": {
+          "explain": "그 아이는 나이에 비해 어른스럽게 말하는 것처럼 들렸다."
+        },
+        "id": {
+          "explain": "Cara bicara anak itu terdengar dewasa untuk usianya."
+        },
+        "th": {
+          "explain": "เด็กคนนั้นพูดจาฟังดูเป็นผู้ใหญ่เกินวัย"
+        },
+        "hi": {
+          "explain": "उस बच्चे के बोलने का अंदाज़ उम्र की तुलना में परिपक्व लगा।"
+        },
+        "bn": {
+          "explain": "বাচ্চাটির কথা বলার সুর বয়সের তুলনায় পরিণত শোনাল।"
+        },
+        "my": {
+          "explain": "အဲဒီကလေး စကားပြောပုံက အသက်နဲ့ မလိုက်အောင် လူကြီးဆန်တယ်။"
+        },
+        "zh": {
+          "explain": "那个孩子说起话来比实际年龄成熟。"
+        },
+        "zh2": {
+          "explain": "那個孩子說起話來比實際年齡成熟。"
         }
       }
     },
@@ -3395,6 +6442,39 @@
       "i18n": {
         "ja": {
           "explain": "今回の審査の結果いかんを問わず、応募者には資料を返送します。"
+        },
+        "en": {
+          "explain": "We’ll return the documents to applicants regardless of the outcome of this review."
+        },
+        "ne": {
+          "explain": "यो छनोटको नतिजा जस्तो भए पनि आवेदकलाई कागजात फिर्ता पठाउँछौँ।"
+        },
+        "vi": {
+          "explain": "Bất kể kết quả xét duyệt lần này thế nào, chúng tôi sẽ gửi trả tài liệu cho người nộp."
+        },
+        "ko": {
+          "explain": "이번 심사 결과와 관계없이 응모자에게 자료를 돌려보냅니다."
+        },
+        "id": {
+          "explain": "Apa pun hasil penilaian kali ini, dokumennya akan kami kirim kembali kepada pelamar."
+        },
+        "th": {
+          "explain": "ไม่ว่าผลการพิจารณาครั้งนี้จะเป็นอย่างไร เราจะส่งเอกสารคืนผู้สมัคร"
+        },
+        "hi": {
+          "explain": "इस बार की समीक्षा का परिणाम कुछ भी हो, आवेदकों को सामग्री वापस भेजेंगे।"
+        },
+        "bn": {
+          "explain": "এবারের যাচাইয়ের ফল যা-ই হোক, আবেদনকারীদের নথি ফেরত পাঠাব।"
+        },
+        "my": {
+          "explain": "ဒီတစ်ခေါက် အကဲဖြတ်ရလဒ် ဘယ်လိုပဲဖြစ်ဖြစ် လျှောက်ထားသူတွေကို စာရွက်စာတမ်း ပြန်ပို့ပေးပါမယ်။"
+        },
+        "zh": {
+          "explain": "不论这次审核结果如何，材料都会寄还给申请人。"
+        },
+        "zh2": {
+          "explain": "不論這次稽核結果如何，材料都會寄還給申請人。"
         }
       }
     },
@@ -3432,6 +6512,39 @@
       "i18n": {
         "ja": {
           "explain": "町の中心にある駅前のにぎやかさに引き換え、北口の住宅街はとても静かだ。"
+        },
+        "en": {
+          "explain": "In contrast to the bustle outside the station in the town center, the residential neighborhood by the north exit is very quiet."
+        },
+        "ne": {
+          "explain": "सहरको केन्द्रको स्टेसनअगाडिको चहलपहलको ठीक विपरीत, उत्तरद्वारको आवासीय क्षेत्र निकै शान्त छ।"
+        },
+        "vi": {
+          "explain": "Trái với cảnh sầm uất trước ga ở trung tâm thị trấn, khu dân cư cạnh cửa bắc rất yên tĩnh."
+        },
+        "ko": {
+          "explain": "마을 중심 역 앞의 북적거림과 달리 북쪽 출구 쪽 주택가는 아주 조용하다."
+        },
+        "id": {
+          "explain": "Berbeda dengan keramaian di depan stasiun pusat kota, permukiman di pintu utara sangat tenang."
+        },
+        "th": {
+          "explain": "ตรงข้ามกับความพลุกพล่านหน้าสถานีใจกลางเมือง ย่านที่พักทางออกเหนือเงียบมาก"
+        },
+        "hi": {
+          "explain": "नगर के केंद्र में स्टेशन के सामने की चहल-पहल के उलट, उत्तरी निकास वाला आवासीय इलाक़ा बहुत शांत है।"
+        },
+        "bn": {
+          "explain": "শহরের কেন্দ্রের স্টেশনের সামনে যত কোলাহল, তার বিপরীতে উত্তর দরজার আবাসিক এলাকা খুব শান্ত।"
+        },
+        "my": {
+          "explain": "မြို့လယ် ဘူတာရှေ့ စည်ကားတာနဲ့ ဆန့်ကျင်ပြီး မြောက်ထွက်ပေါက်ဘက် အိမ်ရာရပ်ကွက်က အလွန် တိတ်ဆိတ်တယ်။"
+        },
+        "zh": {
+          "explain": "与镇中心车站前的热闹形成对照，北口的住宅区十分安静。"
+        },
+        "zh2": {
+          "explain": "與鎮中心車站前的熱鬧形成對照，北口的住宅區十分安靜。"
         }
       }
     },
@@ -3469,6 +6582,39 @@
       "i18n": {
         "ja": {
           "explain": "昔からのやり方を知らない新人なりの工夫が今月の改善案のきっかけになった。"
+        },
+        "en": {
+          "explain": "The newcomer, unfamiliar with the traditional methods, devised an approach of their own that led to this month’s improvement proposal."
+        },
+        "ne": {
+          "explain": "पुरानो तरिका नजान्ने नयाँ कर्मचारीको आफ्नै उपाय यस महिनाको सुधार प्रस्तावको सुरुआत बन्यो।"
+        },
+        "vi": {
+          "explain": "Sáng kiến riêng của người mới chưa biết cách làm cũ đã khơi nguồn cho đề xuất cải tiến tháng này."
+        },
+        "ko": {
+          "explain": "예전부터 해 오던 방식을 모르는 신입만의 아이디어가 이번 달 개선안의 계기가 되었다."
+        },
+        "id": {
+          "explain": "Cara khas pegawai baru yang tidak mengenal metode lama memicu usulan perbaikan bulan ini."
+        },
+        "th": {
+          "explain": "วิธีคิดแบบของคนมาใหม่ที่ไม่รู้วิธีเดิม ๆ กลายเป็นจุดเริ่มของข้อเสนอปรับปรุงเดือนนี้"
+        },
+        "hi": {
+          "explain": "पुराना तरीका न जानने वाले नए कर्मचारी ने अपने ढंग से जो उपाय निकाला, वही इस महीने के सुधार प्रस्ताव की शुरुआत बना।"
+        },
+        "bn": {
+          "explain": "পুরোনো পদ্ধতি না জানা নতুন কর্মীর নিজের মতো করে বের করা কৌশল থেকেই এ মাসের উন্নতির প্রস্তাব এল।"
+        },
+        "my": {
+          "explain": "အစဉ်အဆက် လုပ်လာတဲ့နည်းကို မသိတဲ့ လူသစ်က သူ့ပုံစံနဲ့ ထုတ်တဲ့ အကြံက ဒီလ တိုးတက်ရေးအဆိုပြုချက်ရဲ့ အစ ဖြစ်လာတယ်။"
+        },
+        "zh": {
+          "explain": "不熟悉老方法的新人想了个自己的办法，促成了这个月的改进提案。"
+        },
+        "zh2": {
+          "explain": "不熟悉老方法的新人想了個自己的辦法，促成了這個月的改進提案。"
         }
       }
     },
@@ -3506,6 +6652,39 @@
       "i18n": {
         "ja": {
           "explain": "長く訓練をしてきた彼女にかかっては、複雑な機械の修理も短時間で終わる。"
+        },
+        "en": {
+          "explain": "In the hands of someone with her years of training, even a complex machine can be fixed quickly."
+        },
+        "ne": {
+          "explain": "लामो तालिम लिएकी उनको हातमा जटिल मेसिनको मर्मत पनि छोटो समयमै सकिन्छ।"
+        },
+        "vi": {
+          "explain": "Vào tay cô ấy, người được đào tạo lâu năm, ngay cả máy phức tạp cũng sửa xong nhanh chóng."
+        },
+        "ko": {
+          "explain": "오랜 훈련을 거친 그녀 손에 맡기면 복잡한 기계 수리도 금방 끝난다."
+        },
+        "id": {
+          "explain": "Di tangan dia yang sudah lama berlatih, perbaikan mesin rumit pun cepat selesai."
+        },
+        "th": {
+          "explain": "พออยู่ในมือเธอผู้ฝึกมานาน แม้แต่เครื่องจักรซับซ้อนก็ซ่อมเสร็จได้ในเวลาไม่นาน"
+        },
+        "hi": {
+          "explain": "जिसने इतने साल प्रशिक्षण लिया हो, उसके हाथ में जटिल मशीन की मरम्मत भी जल्दी पूरी हो जाती है।"
+        },
+        "bn": {
+          "explain": "দীর্ঘ প্রশিক্ষণ নেওয়া তাঁর হাতে জটিল যন্ত্রের মেরামতও অল্প সময়ে শেষ হয়।"
+        },
+        "my": {
+          "explain": "အကြာကြီး လေ့ကျင့်ခဲ့တဲ့ သူ့လက်ထဲ ရောက်ရင် ရှုပ်ထွေးတဲ့ စက်ကိုတောင် အချိန်တိုတိုနဲ့ ပြင်ပြီးတယ်။"
+        },
+        "zh": {
+          "explain": "到了长期受过训练的她手里，再复杂的机器也很快就能修好。"
+        },
+        "zh2": {
+          "explain": "到了長期受過訓練的她手裡，再複雜的機器也很快就能修好。"
         }
       }
     },
@@ -3543,6 +6722,39 @@
       "i18n": {
         "ja": {
           "explain": "古い渡し船の案内には「船が岸に着くまでは立つべからず」と書かれている。"
+        },
+        "en": {
+          "explain": "The old ferry notice reads, “Do not stand until the boat reaches shore.”"
+        },
+        "ne": {
+          "explain": "पुरानो डुङ्गाको सूचनामा “डुङ्गा किनारमा नपुगेसम्म नउठ्नू” लेखिएको छ।"
+        },
+        "vi": {
+          "explain": "Bảng chỉ dẫn cũ trên phà ghi: “Không được đứng dậy trước khi thuyền cập bờ.”"
+        },
+        "ko": {
+          "explain": "오래된 나룻배 안내에는 “배가 물가에 닿을 때까지 일어서지 말 것”이라고 쓰여 있다."
+        },
+        "id": {
+          "explain": "Pada petunjuk lama kapal penyeberangan tertulis, “Dilarang berdiri sebelum kapal merapat.”"
+        },
+        "th": {
+          "explain": "ป้ายเรือข้ามฟากเก่าระบุว่า “ห้ามลุกยืนจนกว่าเรือจะถึงฝั่ง”"
+        },
+        "hi": {
+          "explain": "पुरानी नौका की सूचना पर लिखा है, “नाव किनारे लगने तक खड़े न हों।”"
+        },
+        "bn": {
+          "explain": "পুরোনো ফেরির নির্দেশে লেখা, “নৌকা তীরে না পৌঁছানো পর্যন্ত দাঁড়ানো নিষেধ।”"
+        },
+        "my": {
+          "explain": "ကူးတို့လှေဟောင်းရဲ့ ဆိုင်းဘုတ်မှာ “လှေ ကမ်းမကပ်မီ မတ်တတ်မရပ်ရ” လို့ ရေးထားတယ်။"
+        },
+        "zh": {
+          "explain": "旧渡船的告示上写着：“船未靠岸，不得起立。”"
+        },
+        "zh2": {
+          "explain": "舊渡船的告示上寫著：“船未靠岸，不得起立。”"
         }
       }
     },
@@ -3580,6 +6792,39 @@
       "i18n": {
         "ja": {
           "explain": "三度も資料に誤りが見つかるに至っても、担当者は確認の仕方を変えなかった。"
+        },
+        "en": {
+          "explain": "Even when errors had been found in the materials for the third time, the person in charge didn’t change how they checked them."
+        },
+        "ne": {
+          "explain": "कागजातमा तीन पटकसम्म त्रुटि फेला पर्दा पनि जिम्मेवार व्यक्तिले जाँच्ने तरिका फेरेनन्।"
+        },
+        "vi": {
+          "explain": "Ngay cả khi tài liệu bị phát hiện sai đến lần thứ ba, người phụ trách vẫn không đổi cách kiểm tra."
+        },
+        "ko": {
+          "explain": "자료에서 세 차례나 오류가 발견되는 지경에 이르렀는데도 담당자는 확인 방식을 바꾸지 않았다."
+        },
+        "id": {
+          "explain": "Meski kesalahan pada bahan sudah ditemukan untuk ketiga kalinya, petugas tetap tidak mengubah cara pemeriksaan."
+        },
+        "th": {
+          "explain": "แม้พบข้อผิดพลาดในเอกสารถึงครั้งที่สาม ผู้รับผิดชอบก็ยังไม่เปลี่ยนวิธีตรวจ"
+        },
+        "hi": {
+          "explain": "सामग्री में तीसरी बार गलती मिलने पर भी प्रभारी ने जाँच का तरीका नहीं बदला।"
+        },
+        "bn": {
+          "explain": "নথিতে তৃতীয়বার ভুল ধরা পড়ার পরও দায়িত্বপ্রাপ্ত ব্যক্তি যাচাইয়ের পদ্ধতি বদলালেন না।"
+        },
+        "my": {
+          "explain": "စာရွက်စာတမ်းမှာ သုံးကြိမ်တောင် အမှားတွေ့တာတောင် တာဝန်ခံ စစ်ဆေးပုံ မပြောင်းခဲ့ဘူး။"
+        },
+        "zh": {
+          "explain": "资料都查出三次错误了，负责人还是没改变核对的方法。"
+        },
+        "zh2": {
+          "explain": "資料都查出三次錯誤了，負責人還是沒改變核對的方法。"
         }
       }
     },
@@ -3617,6 +6862,39 @@
       "i18n": {
         "ja": {
           "explain": "近くに使える駐車場ができたこともあって、最近は車で集会に来る人が増えた。"
+        },
+        "en": {
+          "explain": "Partly because a parking lot opened nearby, more people have been driving to the gatherings lately."
+        },
+        "ne": {
+          "explain": "नजिकै पार्किङ खुल्नु पनि एउटा कारण हो, हाल भेलामा गाडी लिएर आउने बढेका छन्।"
+        },
+        "vi": {
+          "explain": "Một phần nhờ có bãi đỗ xe gần đó, gần đây nhiều người lái xe đến buổi gặp hơn."
+        },
+        "ko": {
+          "explain": "근처에 이용할 주차장이 생긴 덕도 있어 최근에는 차로 모임에 오는 사람이 늘었다."
+        },
+        "id": {
+          "explain": "Antara lain karena ada tempat parkir baru di dekatnya, belakangan makin banyak orang datang ke pertemuan dengan mobil."
+        },
+        "th": {
+          "explain": "ส่วนหนึ่งเพราะมีที่จอดรถเปิดใกล้ ๆ ช่วงหลังคนขับรถมาร่วมงานพบปะจึงเพิ่มขึ้น"
+        },
+        "hi": {
+          "explain": "पास में पार्किंग बन जाने की वजह से भी हाल में सभा में कार से आने वाले बढ़ गए हैं।"
+        },
+        "bn": {
+          "explain": "কাছেই পার্কিং হয়েছে বলেও ইদানীং সভায় গাড়ি নিয়ে আসা লোক বেড়েছে।"
+        },
+        "my": {
+          "explain": "အနီးမှာ သုံးလို့ရတဲ့ ကားရပ်ကွက် ရှိလာတာလည်း ပါလို့ အခုတလော စုဝေးပွဲကို ကားနဲ့လာသူ များလာတယ်။"
+        },
+        "zh": {
+          "explain": "也因为附近新设了可用的停车场，最近开车来参加聚会的人多了。"
+        },
+        "zh2": {
+          "explain": "也因為附近新設了可用的停車場，最近開車來參加聚會的人多了。"
         }
       }
     },
@@ -3654,6 +6932,39 @@
       "i18n": {
         "ja": {
           "explain": "兄の選んだ新しい服は、いかにも改まった場にふさわしいものだった。"
+        },
+        "en": {
+          "explain": "The new clothes my older brother picked looked entirely appropriate for a formal occasion."
+        },
+        "ne": {
+          "explain": "दाइले छानेको नयाँ लुगा औपचारिक अवसरलाई एकदमै सुहाउँदो देखिन्थ्यो।"
+        },
+        "vi": {
+          "explain": "Bộ quần áo mới anh tôi chọn trông rất hợp với dịp trang trọng."
+        },
+        "ko": {
+          "explain": "형이 고른 새 옷은 격식을 차린 자리에 딱 어울려 보였다."
+        },
+        "id": {
+          "explain": "Pakaian baru pilihan kakak saya tampak sangat cocok untuk acara resmi."
+        },
+        "th": {
+          "explain": "ชุดใหม่ที่พี่ชายเลือกดูเหมาะกับงานทางการจริง ๆ"
+        },
+        "hi": {
+          "explain": "बड़े भाई के चुने नए कपड़े औपचारिक अवसर के लिए बिल्कुल उपयुक्त लगे।"
+        },
+        "bn": {
+          "explain": "দাদার বেছে নেওয়া নতুন পোশাকটা আনুষ্ঠানিক উপলক্ষের সঙ্গে একেবারে মানানসই।"
+        },
+        "my": {
+          "explain": "အစ်ကို ရွေးထားတဲ့ ဝတ်စုံအသစ်က တရားဝင်အခမ်းအနားနဲ့ အလွန် လိုက်ဖက်တဲ့ပုံပဲ။"
+        },
+        "zh": {
+          "explain": "哥哥挑的新衣服看上去非常适合正式场合。"
+        },
+        "zh2": {
+          "explain": "哥哥挑的新衣服看上去非常適合正式場合。"
         }
       }
     },
@@ -3691,6 +7002,39 @@
       "i18n": {
         "ja": {
           "explain": "ベルが聞こえない部屋が一室なりともあるなら、職員が直接知らせに行くこと。"
+        },
+        "en": {
+          "explain": "If there’s even one room where the bell can’t be heard, a staff member must go there and tell people in person."
+        },
+        "ne": {
+          "explain": "घण्टी नसुनिने एउटा मात्र कोठा भए पनि कर्मचारी आफैँ गएर खबर गर्नुपर्छ।"
+        },
+        "vi": {
+          "explain": "Nếu dù chỉ một phòng không nghe được chuông, nhân viên phải đến báo trực tiếp."
+        },
+        "ko": {
+          "explain": "벨이 들리지 않는 방이 단 한 곳이라도 있다면 직원이 직접 가서 알릴 것."
+        },
+        "id": {
+          "explain": "Jika ada satu ruangan saja yang tidak bisa mendengar bel, petugas harus datang langsung untuk memberi tahu."
+        },
+        "th": {
+          "explain": "ถ้ามีแม้แต่ห้องเดียวที่ไม่ได้ยินเสียงกริ่ง เจ้าหน้าที่ต้องไปแจ้งด้วยตัวเอง"
+        },
+        "hi": {
+          "explain": "अगर एक भी कमरा ऐसा है जहाँ घंटी सुनाई नहीं देती, तो कर्मचारी स्वयं जाकर सूचना दे।"
+        },
+        "bn": {
+          "explain": "একটিও ঘর থাকলে যেখানে ঘণ্টা শোনা যায় না, কর্মীকে সেখানে গিয়ে সরাসরি জানাতে হবে।"
+        },
+        "my": {
+          "explain": "ခေါင်းလောင်းသံ မကြားရတဲ့ အခန်းတစ်ခန်းတောင် ရှိရင် ဝန်ထမ်းက ကိုယ်တိုင် သွားပြောရမယ်။"
+        },
+        "zh": {
+          "explain": "哪怕有一个房间听不到铃声，也要由工作人员亲自去通知。"
+        },
+        "zh2": {
+          "explain": "哪怕有一個房間聽不到鈴聲，也要由工作人員親自去通知。"
         }
       }
     },
@@ -3728,6 +7072,39 @@
       "i18n": {
         "ja": {
           "explain": "今の段階で延期するのは早すぎるのではあるまいかと私は考えている。"
+        },
+        "en": {
+          "explain": "I’m wondering whether it’s rather too soon to postpone it at this stage."
+        },
+        "ne": {
+          "explain": "अहिलेको चरणमै सार्ने निर्णय गर्नु अलि हतार हुन्छ कि भन्ने लाग्छ।"
+        },
+        "vi": {
+          "explain": "Tôi nghĩ có lẽ còn quá sớm để quyết định hoãn ở giai đoạn này."
+        },
+        "ko": {
+          "explain": "나는 이 단계에서 연기하기에는 너무 이른 게 아닌가 생각한다."
+        },
+        "id": {
+          "explain": "Menurut saya, jangan-jangan masih terlalu dini untuk menundanya pada tahap ini."
+        },
+        "th": {
+          "explain": "ฉันคิดว่าตัดสินใจเลื่อนในขั้นนี้อาจเร็วเกินไปหรือเปล่า"
+        },
+        "hi": {
+          "explain": "मुझे लगता है इस चरण में टालने का फैसला कहीं बहुत जल्दी तो नहीं होगा।"
+        },
+        "bn": {
+          "explain": "আমার মনে হচ্ছে, এই পর্যায়ে পিছিয়ে দেওয়ার সিদ্ধান্তটা কি একটু তাড়াতাড়ি হয়ে যাচ্ছে না?"
+        },
+        "my": {
+          "explain": "ဒီအဆင့်မှာ ရွှေ့ဆိုင်းဖို့ ဆုံးဖြတ်တာ စောလွန်းနေမလားလို့ ကျွန်တော် စဉ်းစားနေတယ်။"
+        },
+        "zh": {
+          "explain": "我在想，现阶段就决定延期是不是太早了。"
+        },
+        "zh2": {
+          "explain": "我在想，現階段就決定延期是不是太早了。"
         }
       }
     },
@@ -3765,6 +7142,39 @@
       "i18n": {
         "ja": {
           "explain": "通報を受けるなり、係員は部屋を飛び出して現場へ向かった。"
+        },
+        "en": {
+          "explain": "The instant they received the report, the staff member rushed out of the room and headed to the scene."
+        },
+        "ne": {
+          "explain": "खबर पाउनेबित्तिकै कर्मचारी कोठाबाट हुत्तिएर घटनास्थलतिर लागे।"
+        },
+        "vi": {
+          "explain": "Vừa nhận tin báo, nhân viên lao khỏi phòng, đi ngay tới hiện trường."
+        },
+        "ko": {
+          "explain": "신고를 받자마자 직원은 방을 뛰쳐나가 현장으로 향했다."
+        },
+        "id": {
+          "explain": "Begitu menerima laporan, petugas bergegas keluar ruangan menuju lokasi kejadian."
+        },
+        "th": {
+          "explain": "ทันทีที่ได้รับแจ้ง เจ้าหน้าที่ก็วิ่งออกจากห้องไปยังที่เกิดเหตุ"
+        },
+        "hi": {
+          "explain": "सूचना मिलते ही कर्मचारी कमरे से दौड़कर घटनास्थल की ओर चला गया।"
+        },
+        "bn": {
+          "explain": "খবর পেতেই কর্মী ঘর থেকে ছুটে বেরিয়ে ঘটনাস্থলের দিকে গেলেন।"
+        },
+        "my": {
+          "explain": "သတင်းပေးချက် ရတာနဲ့ ဝန်ထမ်းက အခန်းထဲက ပြေးထွက်ပြီး ဖြစ်တဲ့နေရာဆီ သွားတယ်။"
+        },
+        "zh": {
+          "explain": "工作人员一接到报告就冲出房间，赶往现场。"
+        },
+        "zh2": {
+          "explain": "工作人員一接到報告就衝出房間，趕往現場。"
         }
       }
     },
@@ -3802,6 +7212,39 @@
       "i18n": {
         "ja": {
           "explain": "大きな部屋は借りられないまでも、全員が座れる場所は確保しておくべきだ。"
+        },
+        "en": {
+          "explain": "Even if we can’t rent a large room, we should at least secure somewhere everyone can sit."
+        },
+        "ne": {
+          "explain": "ठूलो कोठा भाडामा लिन नसके पनि कम्तीमा सबै बस्न मिल्ने ठाउँ मिलाउनुपर्छ।"
+        },
+        "vi": {
+          "explain": "Dù không thuê được phòng lớn, ít nhất nên đặt chỗ đủ cho mọi người ngồi."
+        },
+        "ko": {
+          "explain": "큰 방을 빌릴 수는 없더라도 모두가 앉을 자리는 확보해 둬야 한다."
+        },
+        "id": {
+          "explain": "Meski tak bisa menyewa ruangan besar, setidaknya kita harus memastikan ada tempat duduk untuk semua."
+        },
+        "th": {
+          "explain": "ถึงเช่าห้องใหญ่ไม่ได้ อย่างน้อยก็ควรจัดพื้นที่ให้ทุกคนมีที่นั่ง"
+        },
+        "hi": {
+          "explain": "बड़ा कमरा किराए पर न मिले तो भी कम से कम ऐसी जगह तय करें जहाँ सब बैठ सकें।"
+        },
+        "bn": {
+          "explain": "বড় ঘর ভাড়া না পেলেও অন্তত সবাই বসতে পারেন এমন জায়গা নিশ্চিত করে রাখা উচিত।"
+        },
+        "my": {
+          "explain": "အခန်းကြီး မငှားနိုင်ရင်တောင် လူတိုင်း ထိုင်နိုင်မယ့်နေရာကိုတော့ သေချာ စီစဉ်ထားသင့်တယ်။"
+        },
+        "zh": {
+          "explain": "即使租不到大房间，也得先确保有能让所有人坐下的地方。"
+        },
+        "zh2": {
+          "explain": "即使租不到大房間，也得先確保有能讓所有人坐下的地方。"
         }
       }
     },
@@ -3839,6 +7282,39 @@
       "i18n": {
         "ja": {
           "explain": "長く歩き続けても足に負担がかからず、気に入ること請け合いです。"
+        },
+        "en": {
+          "explain": "They don’t put strain on your feet even after a long walk. You’re sure to like them."
+        },
+        "ne": {
+          "explain": "लामो समय हिँड्दा पनि खुट्टामा भार पर्दैन। तपाईंलाई पक्कै मन पर्छ।"
+        },
+        "vi": {
+          "explain": "Đi bộ lâu vẫn không gây mỏi chân, bảo đảm bạn sẽ thích."
+        },
+        "ko": {
+          "explain": "오래 걸어도 발에 부담이 없으니 분명 마음에 드실 겁니다."
+        },
+        "id": {
+          "explain": "Kaki tidak terbebani meski berjalan lama. Dijamin Anda akan menyukainya."
+        },
+        "th": {
+          "explain": "เดินต่อเนื่องนาน ๆ ก็ไม่เป็นภาระกับเท้า รับรองว่าคุณจะชอบ"
+        },
+        "hi": {
+          "explain": "लंबी देर चलते रहने पर भी पैरों पर ज़ोर नहीं पड़ता। गारंटी है आपको पसंद आएगा।"
+        },
+        "bn": {
+          "explain": "অনেকক্ষণ হাঁটলেও পায়ে চাপ পড়ে না, নিশ্চিত আপনার ভালো লাগবে।"
+        },
+        "my": {
+          "explain": "ကြာကြာ လမ်းလျှောက်ရင်တောင် ခြေထောက်ကို ဖိအားမပေးလို့ သဘောကျမှာ အာမခံပါတယ်။"
+        },
+        "zh": {
+          "explain": "即使一直走很久也不会给脚增加负担，保证您会喜欢。"
+        },
+        "zh2": {
+          "explain": "即使一直走很久也不會給腳增加負擔，保證您會喜歡。"
         }
       }
     },
@@ -3876,6 +7352,39 @@
       "i18n": {
         "ja": {
           "explain": "一日延びたからといって、すでに確定した計画を最初から作り直すほどのことではない。"
+        },
+        "en": {
+          "explain": "A one-day extension isn’t enough reason to redo a confirmed plan from scratch."
+        },
+        "ne": {
+          "explain": "एक दिन लम्बिँदैमा निश्चित भइसकेको योजना सुरुदेखि बनाउने अवस्था होइन।"
+        },
+        "vi": {
+          "explain": "Chỉ vì kéo dài thêm một ngày thì cũng chưa đến mức phải làm lại từ đầu kế hoạch đã chốt."
+        },
+        "ko": {
+          "explain": "하루 늘었다고 해서 이미 확정한 계획을 처음부터 다시 짤 정도는 아니다."
+        },
+        "id": {
+          "explain": "Tambahan sehari bukan alasan untuk menyusun ulang rencana yang sudah pasti dari awal."
+        },
+        "th": {
+          "explain": "เลื่อนไปหนึ่งวันยังไม่ถึงขั้นต้องทำแผนที่กำหนดไว้แล้วใหม่ตั้งแต่ต้น"
+        },
+        "hi": {
+          "explain": "सिर्फ़ एक दिन बढ़ने पर तय योजना शुरू से बनाने की नौबत नहीं आती।"
+        },
+        "bn": {
+          "explain": "একদিন সময় বাড়ল বলেই পাকা পরিকল্পনা আবার গোড়া থেকে বানানোর মতো ব্যাপার নয়।"
+        },
+        "my": {
+          "explain": "တစ်ရက် တိုးသွားရုံနဲ့ သတ်မှတ်ပြီးသား အစီအစဉ်ကို အစကနေ ပြန်ဆွဲရလောက်တဲ့ ကိစ္စ မဟုတ်ဘူး။"
+        },
+        "zh": {
+          "explain": "只延长了一天，还不至于把已经敲定的计划从头重做。"
+        },
+        "zh2": {
+          "explain": "只延長了一天，還不至於把已經敲定的計劃從頭重做。"
         }
       }
     },
@@ -3913,6 +7422,39 @@
       "i18n": {
         "ja": {
           "explain": "遠くに住んでいるとはいえ、配信を使えば自宅にいながらにして会場の講義を聞ける。"
+        },
+        "en": {
+          "explain": "Even if you live far away, you can stream the lecture from the venue without leaving home."
+        },
+        "ne": {
+          "explain": "टाढा बसे पनि प्रसारणमार्फत घरमै बसेर हलको व्याख्यान सुन्न सकिन्छ।"
+        },
+        "vi": {
+          "explain": "Dù sống xa, nhờ phát trực tuyến bạn vẫn có thể nghe bài giảng tại hội trường ngay tại nhà."
+        },
+        "ko": {
+          "explain": "멀리 살더라도 온라인 중계를 이용하면 집에 있으면서 행사장 강의를 들을 수 있다."
+        },
+        "id": {
+          "explain": "Meski tinggal jauh, Anda bisa menyimak ceramah di lokasi lewat siaran langsung dari rumah."
+        },
+        "th": {
+          "explain": "แม้อยู่ไกล ก็ฟังการบรรยายจากสถานที่จัดได้จากบ้านผ่านการถ่ายทอดออนไลน์"
+        },
+        "hi": {
+          "explain": "भले आप दूर रहते हों, ऑनलाइन प्रसारण से घर बैठे स्थल का व्याख्यान सुन सकते हैं।"
+        },
+        "bn": {
+          "explain": "দূরে থাকলেও সম্প্রচার ব্যবহার করলে ঘরে বসেই অনুষ্ঠানস্থলের বক্তৃতা শুনতে পারবেন।"
+        },
+        "my": {
+          "explain": "အဝေးမှာ နေရင်တောင် အွန်လိုင်း ထုတ်လွှင့်မှုကနေ အိမ်မှာနေရင်း ပွဲနေရာက ဟောပြောချက်ကို နားထောင်နိုင်တယ်။"
+        },
+        "zh": {
+          "explain": "即便住得远，通过直播也能足不出户听到会场的讲座。"
+        },
+        "zh2": {
+          "explain": "即便住得遠，透過直播也能足不出戶聽到會場的講座。"
         }
       }
     },
@@ -3950,6 +7492,39 @@
       "i18n": {
         "ja": {
           "explain": "この施設では、使用後は備品が置かれていた場所に戻すものとする。"
+        },
+        "en": {
+          "explain": "In this facility, equipment must be put back where it was found after use."
+        },
+        "ne": {
+          "explain": "यो भवनमा सामान चलाइसकेपछि जहाँ थियो त्यहीँ फर्काएर राख्नुपर्ने नियम छ।"
+        },
+        "vi": {
+          "explain": "Tại cơ sở này, sau khi sử dụng phải trả thiết bị về chỗ cũ."
+        },
+        "ko": {
+          "explain": "이 시설에서는 사용한 비품을 원래 자리에 돌려놓아야 한다."
+        },
+        "id": {
+          "explain": "Di fasilitas ini, peralatan wajib dikembalikan ke tempat semula setelah dipakai."
+        },
+        "th": {
+          "explain": "ที่นี่กำหนดให้คืนอุปกรณ์ไว้ที่เดิมหลังใช้งาน"
+        },
+        "hi": {
+          "explain": "इस केंद्र में इस्तेमाल के बाद सामान अपनी मूल जगह पर लौटाना होगा।"
+        },
+        "bn": {
+          "explain": "এই প্রতিষ্ঠানে ব্যবহারের পর সরঞ্জাম যেখানে ছিল সেখানে ফিরিয়ে রাখতে হবে।"
+        },
+        "my": {
+          "explain": "ဒီနေရာမှာ ပစ္စည်းတွေကို သုံးပြီးရင် မူလနေရာမှာ ပြန်ထားရမယ်လို့ သတ်မှတ်ထားပါတယ်။"
+        },
+        "zh": {
+          "explain": "本设施规定，使用器材后必须放回原处。"
+        },
+        "zh2": {
+          "explain": "本設施規定，使用器材後必須放回原處。"
         }
       }
     },
@@ -3987,6 +7562,39 @@
       "i18n": {
         "ja": {
           "explain": "何もついていないように見えた箱を開けて、なんと色鮮やかだろうと声を上げた。"
+        },
+        "en": {
+          "explain": "I opened a box that looked completely plain and exclaimed, “What vivid colors!”"
+        },
+        "ne": {
+          "explain": "बाहिर केही नदेखिएको बाकस खोलेर “कति चम्किला रङ!” भनी कराएँ।"
+        },
+        "vi": {
+          "explain": "Tôi mở chiếc hộp trông trơn không có gì, rồi thốt lên: “Màu sắc rực rỡ quá!”"
+        },
+        "ko": {
+          "explain": "아무것도 붙어 있지 않아 보이는 상자를 열고 “색이 어쩜 이렇게 선명하지!” 하고 소리쳤다."
+        },
+        "id": {
+          "explain": "Saya membuka kotak yang tampak polos tanpa apa-apa, lalu berseru, “Warnanya begitu cerah!”"
+        },
+        "th": {
+          "explain": "ฉันเปิดกล่องที่ดูเหมือนไม่มีอะไรติดอยู่ แล้วอุทานว่า “สีสดอะไรอย่างนี้!”"
+        },
+        "hi": {
+          "explain": "बिल्कुल सादा दिखता डिब्बा खोला तो मेरे मुँह से निकला, “कितने चटख रंग हैं!”"
+        },
+        "bn": {
+          "explain": "বাক্সটার গায়ে কিছু নেই মনে হয়েছিল। খুলেই বলে উঠলাম, “আহা, কী উজ্জ্বল রং!”"
+        },
+        "my": {
+          "explain": "အပြင်က ဘာမှမပါတဲ့ပုံရတဲ့ သေတ္တာကို ဖွင့်ပြီး “အရောင်တွေ ဘယ်လောက်တောင် တောက်ပလိုက်သလဲ” လို့ အော်မိတယ်။"
+        },
+        "zh": {
+          "explain": "打开看似什么装饰都没有的盒子，我不禁叫道：“颜色多鲜艳啊！”"
+        },
+        "zh2": {
+          "explain": "開啟看似什麼裝飾都沒有的盒子，我不禁叫道：“顏色多鮮豔啊！”"
         }
       }
     },
@@ -4024,6 +7632,39 @@
       "i18n": {
         "ja": {
           "explain": "親が住む家の片付けを手伝いがてら、庭の壊れた戸も見てこよう。"
+        },
+        "en": {
+          "explain": "While I’m helping tidy up my parents’ house, I’ll take a look at the broken gate in the garden too."
+        },
+        "ne": {
+          "explain": "आमाबुबाको घर मिलाउन सघाउने क्रममा बगैँचाको बिग्रेको ढोका पनि हेरेर आऊँ।"
+        },
+        "vi": {
+          "explain": "Nhân tiện đến giúp dọn nhà bố mẹ, tôi sẽ xem cả cánh cổng hỏng ngoài vườn."
+        },
+        "ko": {
+          "explain": "부모님 댁 정리를 도우러 가는 김에 정원의 고장 난 문도 보고 오자."
+        },
+        "id": {
+          "explain": "Sekalian membantu merapikan rumah orang tua, saya akan memeriksa pintu kebun yang rusak."
+        },
+        "th": {
+          "explain": "ไหน ๆ จะไปช่วยเก็บบ้านพ่อแม่แล้ว แวะดูประตูสวนที่พังด้วยดีกว่า"
+        },
+        "hi": {
+          "explain": "माता-पिता के घर की सफ़ाई में हाथ बँटाने जाऊँ तो साथ ही बगीचे का टूटा दरवाज़ा भी देख आऊँ।"
+        },
+        "bn": {
+          "explain": "বাবা-মায়ের বাড়ি গোছাতে সাহায্য করতে গিয়ে বাগানের ভাঙা দরজাটাও দেখে আসি।"
+        },
+        "my": {
+          "explain": "မိဘအိမ်ကို သွားရှင်းကူရင်း ခြံထဲက ပျက်နေတဲ့ တံခါးကိုလည်း ကြည့်ခဲ့ရအောင်။"
+        },
+        "zh": {
+          "explain": "去帮父母收拾住处时，顺便看看院子里的坏门吧。"
+        },
+        "zh2": {
+          "explain": "去幫父母收拾住處時，順便看看院子裡的壞門吧。"
         }
       }
     }

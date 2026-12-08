@@ -193,6 +193,17 @@ test('上級の読解は本文と図表を保持し、設問順のまま一括�
   assert.equal(gradeSet(answers, set.questions).correctCount, source.questions.length);
 });
 
+test('上級の文法形式判断で完成文の全言語訳を回答後の表示データに渡す', () => {
+  for (const useMock of [false, true]) {
+    const question = questionForUnit('N2-G-B-0016', () => 0, useMock);
+    assert.ok(question?.promptTransTr);
+    assert.deepEqual(Object.keys(question.promptTransTr).sort(), ['bn', 'en', 'hi', 'id', 'ko', 'my', 'ne', 'th', 'vi', 'zh', 'zh2']);
+    assert.equal(question.choices[question.answerIndex], 'あるいは');
+    assert.match(question.promptTransTr.en, /this afternoon or tomorrow morning/);
+    assert.equal(question.promptTransTr.ja, undefined);
+  }
+});
+
 test('N1・N2の新しい情報検索を各20回分読み込み、図表付きの二問を採点できる', () => {
   const ids = new Set(releaseIds.infoSearchSets);
   for (const level of ['N1', 'N2'] as const) {

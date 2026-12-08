@@ -3,7 +3,18 @@
   "daimon": "kanji_read",
   "level": "N3",
   "languages": [
-    "ja"
+    "bn",
+    "en",
+    "hi",
+    "id",
+    "ja",
+    "ko",
+    "my",
+    "ne",
+    "th",
+    "vi",
+    "zh",
+    "zh2"
   ],
   "items": [
     {
@@ -1161,14 +1172,49 @@
     {
       "id": "N3-V-K-0097",
       "vocabId": "n3-v-1704",
-      "sentence": "長い 年月 が過ぎた。",
+      "sentence": "その制度が広まるまでに、長い年月を要した。",
       "underline": "年月",
       "answer": "ねんげつ",
       "choices": [
         "ねんけつ",
         "ねんげづ",
         "ねんげ"
-      ]
+      ],
+      "i18n": {
+        "bn": {
+          "sentence": "ওই ব্যবস্থাটি ব্যাপকভাবে চালু হতে বহু বছর লেগেছিল।"
+        },
+        "en": {
+          "sentence": "It took many years for that system to become widespread."
+        },
+        "hi": {
+          "sentence": "उस व्यवस्था को व्यापक रूप से अपनाए जाने में कई साल लगे।"
+        },
+        "id": {
+          "sentence": "Butuh waktu bertahun-tahun hingga sistem itu digunakan secara luas."
+        },
+        "ko": {
+          "sentence": "그 제도가 널리 퍼지기까지 오랜 세월이 걸렸습니다."
+        },
+        "my": {
+          "sentence": "အဲဒီစနစ် ကျယ်ကျယ်ပြန့်ပြန့် အသုံးပြုလာကြဖို့ နှစ်ပေါင်းများစွာ ကြာခဲ့ပါတယ်။"
+        },
+        "ne": {
+          "sentence": "त्यो व्यवस्था व्यापक रूपमा प्रचलनमा आउन धेरै वर्ष लाग्यो।"
+        },
+        "th": {
+          "sentence": "กว่าระบบนั้นจะแพร่หลายก็ใช้เวลาหลายปี"
+        },
+        "vi": {
+          "sentence": "Phải mất nhiều năm thì chế độ đó mới được áp dụng rộng rãi."
+        },
+        "zh": {
+          "sentence": "那项制度花了很多年才得到广泛推行。"
+        },
+        "zh2": {
+          "sentence": "那項制度花了很多年才得到廣泛推行。"
+        }
+      }
     },
     {
       "id": "N3-V-K-0098",

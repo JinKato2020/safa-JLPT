@@ -61,8 +61,14 @@ def digits(s):
     return set(re.findall(r"\d+", s))
 
 def item_source(it):
-    """item.body 訳(en/ne.body)の日本語ソース。聴解(課題理解)は本文が script なので body 無ければ script。"""
-    return it.get("body") if it.get("body") is not None else it.get("script")
+    """本文訳の日本語ソース。聴解は script、文章の文法は passages に本文を持つ。"""
+    body = it.get("body")
+    if body is not None:
+        return body
+    script = it.get("script")
+    if script is not None:
+        return script
+    return [passage.get("body") for passage in (it.get("passages") or [])]
 
 def explain_source(it):
     """i18n.*.explain 訳の日本語ソース = i18n.ja.explain（無ければ stem/answer/choices）。"""
@@ -93,7 +99,8 @@ def units_for_item(it):
         if any((qi.get(l) or {}).get("q") is not None for l in ("en", "ne")):
             tr = {l: (qi.get(l) or {}).get("q") for l in ("en", "ne")
                   if (qi.get(l) or {}).get("q") is not None}
-            out.append(("q:%s:q" % q.get("id"), q.get("question"), tr))
+            source_question = q.get("question")
+            out.append(("q:%s:q" % q.get("id"), q.get("q") if source_question is None else source_question, tr))
         if any((qi.get(l) or {}).get("choices") is not None for l in ("en", "ne")):
             tr = {l: (qi.get(l) or {}).get("choices") for l in ("en", "ne")
                   if (qi.get(l) or {}).get("choices") is not None}
@@ -199,6 +206,8 @@ def main():
                             summ["B_%s" % lang] += 1
                 # 数字の出入り(設問文)
                 jq = q.get("question")
+                if jq is None:
+                    jq = q.get("q")
                 for lang in ("en", "ne"):
                     tq = (qi.get(lang) or {}).get("q")
                     if jq and tq:

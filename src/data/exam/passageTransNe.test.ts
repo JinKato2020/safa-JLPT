@@ -7,11 +7,10 @@ import { isUpperLevel } from '../../engine/engine';
 const T: Record<string, string[]> = {};
 for (const [id, m] of Object.entries(PASSAGE_TRANS as Record<string, Record<string, string[]>>)) if (m.ne) T[id] = m.ne;
 
-// 期待する本文数。情報検索(joho)は図表主体で InfoSearchFigure が描画し、
-// PASSAGE_TRANS_NE(本文ネパール訳)を一切使わないので期待から除外する。
+// 情報検索(joho)の図表は、本文訳が登録されているセットだけ訳の形式を検査する。
 // 学習(READING)と模試(READING_MOCK)の両方を検査（2026-08-31 読解mock翻訳完了で mock も ne 必須）。
 const wantReading: Record<string, number> = {};
-for (const r of [...reading, ...readingMock]) if (r.subtype !== 'joho') wantReading[r.id] = 1;
+for (const r of [...reading, ...readingMock]) if (r.subtype !== 'joho' || T[r.id]) wantReading[r.id] = 1;
 const wantPg: Record<string, number> = {};
 for (const s of pg) wantPg[s.id] = s.passages.length;
 // 聴解 課題理解(kadai)/ポイント理解(point)/概要理解(gaiyou)/発話表現(hatsuwa)は台本(場面文)訳を PASSAGE_TRANS_NE へ入れる(kadai=2026-09-02 / point,gaiyou,hatsuwa=2026-09-03)。

@@ -273,7 +273,7 @@ export function formatKanjiReading(char: string, stem: string, type: 'on' | 'kun
 // choices[0]=正解(表示時にシャッフル)。生成=問題/tools/build_kanji_read_bank.py。
 // 公式形式: 文中の対象語(漢字)を下線(underline=漢字span)→正しい読み(answer=ひらがな)を4択。
 // choices=誤答読み3(紛らわしいひらがな/似た語の読み)。生成=問題/tools/build_kanjiread_bank.py。
-export interface KanjiReadBankItem { id: string; level: string; daimon: 'kanji_read'; sentence: string; underline: string; answer: string; choices: string[]; }
+export interface KanjiReadBankItem { id: string; level: string; daimon: 'kanji_read'; sentence: string; underline: string; answer: string; choices: string[]; sentenceTr?: Record<string, string>; }
 export const KANJI_READ_BANK = _R.KANJI_READ_BANK as KanjiReadBankItem[];
 // 模試専用プール(初見の別文・通常学習には出さない)。同じ語(vocabId)に別sentenceを持つ。MockScreenが exam でのみ使う。
 export const KANJI_READ_MOCK = _R.KANJI_READ_MOCK as KanjiReadBankItem[];
@@ -296,7 +296,7 @@ export const SYNONYM_BANK = _R.SYNONYM_BANK as SynonymBankItem[];
 export const SYNONYM_MOCK = _R.SYNONYM_MOCK as SynonymBankItem[];
 // 表記(大問2)の固定問題集(公式形式)。文中の対象語をかな(読み)で下線→正しい漢字/カタカナを4択。
 // 誤答=形が似た字(部首/字形の似た別漢字・字形の似たカタカナ)。生成=問題/tools/build_orthography_bank.py。
-export interface OrthographyBankItem { id: string; level: string; sentence: string; underline: string; answer: string; choices: string[]; explain?: string; explainNe?: string; }
+export interface OrthographyBankItem { id: string; level: string; sentence: string; underline: string; answer: string; choices: string[]; explain?: string; explainNe?: string; sentenceTr?: Record<string, string>; }
 export const ORTHOGRAPHY_BANK = _R.ORTHOGRAPHY_BANK as OrthographyBankItem[];
 export const ORTHOGRAPHY_MOCK = _R.ORTHOGRAPHY_MOCK as OrthographyBankItem[];
 // ①〜④問題文のふりがな(漢字（かな）)。bankId→ふりがな付き文。kuroshiro生成。レベル適応ルビの元データ。

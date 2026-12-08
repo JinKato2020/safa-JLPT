@@ -3,7 +3,18 @@
   "level": "N2",
   "daimon": "shuchou",
   "languages": [
-    "ja"
+    "bn",
+    "en",
+    "hi",
+    "id",
+    "ja",
+    "ko",
+    "my",
+    "ne",
+    "th",
+    "vi",
+    "zh",
+    "zh2"
   ],
   "items": [
     {
@@ -662,7 +673,108 @@
           "evidence": [
             "作者たちは二枚の端を重ねて確かめたが、ずれはなかった。",
             "右の画面には手を加えていないのに、見る人は光の先にある船に気づくようになった。"
-          ]
+          ],
+          "i18n": {
+            "en": {
+              "q": "Why did the artists decide that a mismatch at the seam was unlikely to be the main cause?",
+              "choices": [
+                "The artist on the left removed the roofs when the artist on the right corrected the position of the boat.",
+                "The lines matched at the edges, and changing what drew the eye on the left made people notice the boat on the right.",
+                "Even before the roofs were covered, most viewers looked at the boat first and then went back to the figures on the left.",
+                "The artists used different colours on the same sketch, making the lines thicker only at the seam."
+              ]
+            },
+            "ne": {
+              "q": "चित्र जोडिएको भाग सर्नु मुख्य कारण होइन भन्ने निष्कर्षमा दुवै चित्रकार किन पुगे?",
+              "choices": [
+                "दायाँ भाग कोर्ने व्यक्तिले डुङ्गाको ठाउँ सच्याउँदा बायाँ भाग कोर्ने व्यक्तिले पनि छाना हटाएकाले।",
+                "छेउका रेखा मिलेका थिए र बायाँमा ध्यान तान्ने ठाउँ सार्नेबित्तिकै दायाँको डुङ्गा देखिएकाले।",
+                "छाना छोप्नुअघि नै धेरैजसो दर्शकले पहिले डुङ्गा हेरेर बायाँका पात्रतिर फर्केकाले।",
+                "दुवैले एउटै खाकामा फरक रङ लगाएपछि जोडको रेखा मात्र बाक्लो भएकाले।"
+              ]
+            },
+            "vi": {
+              "q": "Vì sao các tác giả nhận định mép tranh bị lệch không phải là nguyên nhân chính?",
+              "choices": [
+                "Người vẽ nửa phải sửa vị trí thuyền thì người vẽ nửa trái cũng xóa mái nhà.",
+                "Các nét ở mép khớp nhau, và khi thay đổi điểm thu hút ánh mắt ở nửa trái, người xem nhận ra thuyền ở nửa phải.",
+                "Từ trước khi mái nhà bị che, đa số đã nhìn thuyền trước rồi mới quay lại nhìn người bên trái.",
+                "Hai người tô bản phác thảo bằng các màu khác nhau, khiến chỉ nét ở mép tranh dày lên."
+              ]
+            },
+            "ko": {
+              "q": "두 작가는 그림이 맞닿는 부분의 어긋남이 주된 원인이 아니라고 판단했다. 그 이유는 무엇인가?",
+              "choices": [
+                "오른쪽을 그린 사람이 배의 위치를 고치자 왼쪽을 그린 사람도 지붕을 지웠기 때문이다.",
+                "가장자리의 선이 맞아떨어졌고, 왼쪽에서 시선을 끄는 곳을 바꾸자 사람들이 오른쪽의 배를 알아봤기 때문이다.",
+                "지붕을 가리기 전부터 관람객 대부분이 먼저 배를 보고 왼쪽 인물 쪽으로 시선을 돌렸기 때문이다.",
+                "두 사람이 같은 밑그림에 서로 다른 색을 쓴 결과 맞닿는 부분의 선만 굵어졌기 때문이다."
+              ]
+            },
+            "id": {
+              "q": "Mengapa kedua pelukis memutuskan bahwa pergeseran pada sambungan gambar bukan penyebab utama?",
+              "choices": [
+                "Karena ketika pelukis bagian kanan mengubah posisi perahu, pelukis bagian kiri juga menghapus atap.",
+                "Karena garis di tepi sudah cocok dan perahu di kanan terlihat setelah mereka mengubah titik yang menarik perhatian di kiri.",
+                "Karena sebelum atap ditutup, kebanyakan penonton melihat perahu lebih dulu lalu kembali melihat orang-orang di kiri.",
+                "Karena setelah kedua pelukis memakai warna berbeda pada rancangan yang sama, hanya garis sambungannya yang menebal."
+              ]
+            },
+            "th": {
+              "q": "ทำไมผู้วาดจึงสรุปว่ารอยต่อของภาพที่เหลื่อมกันไม่ใช่สาเหตุหลัก",
+              "choices": [
+                "เพราะเมื่อคนวาดด้านขวาเปลี่ยนตำแหน่งเรือ คนวาดด้านซ้ายก็ลบหลังคาออกด้วย",
+                "เพราะเส้นที่ขอบตรงกัน และเมื่อเปลี่ยนจุดดึงสายตาในภาพซ้าย ผู้ชมก็พบเรือในภาพขวา",
+                "เพราะก่อนบังหลังคา ผู้ชมจำนวนมากเห็นเรือก่อนแล้วค่อยมองกลับมาที่ตัวละครทางซ้าย",
+                "เพราะผู้วาดทั้งสองใช้สีคนละสีกับแบบร่างเดียวกัน ทำให้เฉพาะเส้นรอยต่อหนาขึ้น"
+              ]
+            },
+            "hi": {
+              "q": "चित्रकारों ने क्यों तय किया कि चित्र के जोड़ का खिसकना मुख्य कारण नहीं था?",
+              "choices": [
+                "क्योंकि दायाँ हिस्सा बनाने वाले ने नाव की जगह ठीक की तो बायाँ हिस्सा बनाने वाले ने भी छतें हटा दीं।",
+                "क्योंकि किनारों की रेखाएँ मिल रही थीं और बाईं ओर ध्यान खींचने वाली जगह बदलते ही दाईं ओर की नाव दिखने लगी।",
+                "क्योंकि छतें ढकने से पहले ही अधिकतर दर्शक पहले नाव देखते और फिर बाईं ओर के पात्रों पर लौटते थे।",
+                "क्योंकि दोनों ने एक ही रेखाचित्र में अलग रंग लगाए थे और केवल जोड़ की रेखा मोटी हो गई थी।"
+              ]
+            },
+            "bn": {
+              "q": "আঁকিয়েরা কেন মনে করলেন, ছবির জোড়ের গরমিল মূল কারণ নয়?",
+              "choices": [
+                "ডান দিকের আঁকিয়ে নৌকার জায়গা বদলালে বাঁ দিকের আঁকিয়েও ছাদগুলো মুছে ফেলেছিলেন বলে।",
+                "প্রান্তের রেখাগুলো মিলে গিয়েছিল এবং বাঁ দিকে চোখ টানার জায়গা বদলালে দর্শকেরা ডান দিকের নৌকাটি দেখতে পেয়েছিলেন বলে।",
+                "ছাদ ঢাকার আগেই বেশির ভাগ দর্শক প্রথমে নৌকা দেখে পরে বাঁ দিকের মানুষগুলোর দিকে ফিরেছিলেন বলে।",
+                "একই খসড়ায় দুজন আলাদা রং ব্যবহার করায় শুধু জোড়ের রেখাটি মোটা হয়ে গিয়েছিল বলে।"
+              ]
+            },
+            "my": {
+              "q": "ပန်းချီကား ဆက်သည့်နေရာ လွဲခြင်းက အဓိကအကြောင်းမဟုတ်ဟု ပန်းချီဆရာများ ဘာကြောင့် ဆုံးဖြတ်ခဲ့သနည်း။",
+              "choices": [
+                "ညာဘက်ပုံဆွဲသူက လှေနေရာကို ပြင်သည့်အခါ ဘယ်ဘက်ပုံဆွဲသူကလည်း အမိုးများကို ဖျက်လိုက်သောကြောင့်။",
+                "အစွန်းမှ မျဉ်းကြောင်းများ တည့်နေပြီး ဘယ်ဘက်ပုံရှိ အာရုံစိုက်ရာနေရာကို ပြောင်းသောအခါ ညာဘက်က လှေကို ရှာတွေ့သောကြောင့်။",
+                "အမိုးများကို မဖုံးမီကတည်းက ကြည့်သူအများစုက လှေကို အရင်ကြည့်ပြီး ဘယ်ဘက်ရှိ ဇာတ်ကောင်များဆီ ပြန်ကြည့်သောကြောင့်။",
+                "နှစ်ဦးသည် တူညီသော ပုံကြမ်းတွင် မတူသော အရောင်သုံးသဖြင့် ဆက်ထားသည့် မျဉ်းတစ်ခုတည်း ထူလာသောကြောင့်။"
+              ]
+            },
+            "zh": {
+              "q": "作者为什么判断接缝错位并非主要原因？",
+              "choices": [
+                "画右边的人调整船的位置后，画左边的人也去掉了屋顶。",
+                "纸边的线条原本就对得上，改变左边吸引目光的地方后，观众便看见了右边的船。",
+                "遮住屋顶之前，多数观众已经先看见船，再回头看左边的人。",
+                "两人用不同的颜色画同一底稿，结果只有接缝的线条加粗了。"
+              ]
+            },
+            "zh2": {
+              "q": "作者為什麼判斷接縫錯位並非主要原因？",
+              "choices": [
+                "畫右邊的人調整船的位置後，畫左邊的人也去掉了屋頂。",
+                "紙邊的線條原本就對得上，改變左邊吸引目光的地方後，觀眾便看見了右邊的船。",
+                "遮住屋頂之前，多數觀眾已經先看見船，再回頭看左邊的人。",
+                "兩人用不同的顏色畫同一底稿，結果只有接縫的線條加粗了。"
+              ]
+            }
+          }
         },
         {
           "id": "N2-D-U-0009-q2",
@@ -683,7 +795,108 @@
           "evidence": [
             "細かな屋根があるほうが好評だった。",
             "待っている間に、窓や旗に気づき、前へ進んだとき別の人に教えたくなるという。"
-          ]
+          ],
+          "i18n": {
+            "en": {
+              "q": "Why did the exhibition at another venue prompt them to reconsider removing the roofs?",
+              "choices": [
+                "People looking at the picture while waiting in line enjoyed spending time looking at the roofs.",
+                "The artists realized that wherever the picture was hung, the roofs only distracted people from the boat.",
+                "To keep the line moving, people had to be given less opportunity to look at the details.",
+                "With the halves farther apart, fewer people noticed the roofs and more took a good look at the boat for the first time."
+              ]
+            },
+            "ne": {
+              "q": "अर्को ठाउँको प्रदर्शनीले छाना हटाउने सुझावमाथि फेरि विचार गर्न किन लगायो?",
+              "choices": [
+                "लाइनमा पर्खँदै हेर्नेहरूलाई लामो बेर छानामा आँखा अड्याउँदा रमाइलो लागेकाले।",
+                "जहाँ राखे पनि छानाले डुङ्गाबाट ध्यान अन्यत्र लैजाने मात्रै हो भनेर चित्रकार विश्वस्त भएकाले।",
+                "लाइन छिटो अघि बढाउन मसिना कुरा हेर्ने फुर्सद कम गर्नु परेकाले।",
+                "दुई चित्र अलग राख्दा छाना ध्यानमा नपरेर बल्ल डुङ्गा राम्ररी हेर्ने मानिस बढेकाले।"
+              ]
+            },
+            "vi": {
+              "q": "Vì sao buổi trưng bày ở nơi khác khiến họ xem xét lại việc bỏ mái nhà?",
+              "choices": [
+                "Người xem trong lúc xếp hàng cảm thấy thích thú khi ngắm mái nhà lâu hơn.",
+                "Các tác giả nhận ra rằng treo ở đâu mái nhà cũng chỉ làm người xem mất tập trung vào con thuyền.",
+                "Để hàng người tiến nhanh, cần bớt cơ hội để họ nhìn những thứ nhỏ.",
+                "Khi treo cách nhau, mái nhà khó được chú ý, và lần đầu có nhiều người xem xét con thuyền kỹ hơn."
+              ]
+            },
+            "ko": {
+              "q": "다른 장소에서의 전시를 계기로 지붕을 지운다는 안을 다시 생각하게 된 이유는 무엇인가?",
+              "choices": [
+                "줄을 서서 기다리며 보는 사람들에게는 지붕에 오래 눈길을 두는 즐거움이 있었기 때문이다.",
+                "어디에 걸어도 지붕은 배에서 주의를 돌릴 뿐이라고 작가들이 납득했기 때문이다.",
+                "대기 줄을 빨리 움직이려면 세밀한 부분을 볼 여유를 줄일 필요가 있었기 때문이다.",
+                "두 장을 떨어뜨려 걸면 지붕은 잘 눈에 띄지 않아 비로소 배를 자세히 보는 사람이 늘었기 때문이다."
+              ]
+            },
+            "id": {
+              "q": "Mengapa pameran di tempat lain membuat mereka mempertimbangkan kembali rencana menghapus atap?",
+              "choices": [
+                "Karena orang yang melihat gambar sambil mengantre senang mengamati atap agak lama.",
+                "Karena kedua pelukis menjadi yakin atap hanya mengalihkan perhatian dari perahu di mana pun gambar itu dipasang.",
+                "Karena waktu untuk menatap detail perlu dikurangi agar antrean lebih cepat bergerak.",
+                "Karena ketika kedua gambar dijauhkan, atap menjadi sulit disadari dan lebih banyak orang akhirnya memperhatikan perahu dengan saksama."
+              ]
+            },
+            "th": {
+              "q": "ทำไมการจัดแสดงอีกแห่งหนึ่งทำให้ผู้วาดทบทวนข้อเสนอที่จะลบหลังคา",
+              "choices": [
+                "เพราะคนที่ดูภาพระหว่างรอคิวสนุกกับการหยุดมองหลังคานาน ๆ",
+                "เพราะผู้วาดมั่นใจว่าไม่ว่าจะวางไว้ที่ไหน หลังคาก็แค่ดึงความสนใจไปจากเรือ",
+                "เพราะต้องลดโอกาสดูรายละเอียดลงเพื่อให้คนในแถวเดินเร็วขึ้น",
+                "เพราะเมื่อแยกสองภาพ หลังคาสังเกตได้ยากขึ้นและมีคนดูเรืออย่างละเอียดเป็นครั้งแรกมากขึ้น"
+              ]
+            },
+            "hi": {
+              "q": "दूसरी जगह लगी प्रदर्शनी से छतें मिटाने के प्रस्ताव पर दोबारा विचार क्यों हुआ?",
+              "choices": [
+                "क्योंकि कतार में इंतज़ार करते हुए देखने वालों को कई पल छतों को निहारने में आनंद आया।",
+                "क्योंकि चित्रकारों को यक़ीन हो गया कि चित्र कहीं भी लगाया जाए, छतें केवल नाव से ध्यान हटाती हैं।",
+                "क्योंकि कतार को जल्दी आगे बढ़ाने के लिए बारीक चीज़ें देखने का समय घटाना पड़ा।",
+                "क्योंकि दोनों हिस्से दूर रखने पर छतें कम दिखीं और पहली बार नाव को ध्यान से देखने वालों की संख्या बढ़ी।"
+              ]
+            },
+            "bn": {
+              "q": "অন্য জায়গায় প্রদর্শনটি কেন ছাদগুলো মুছে ফেলার প্রস্তাব নিয়ে আবার ভাবার কারণ হলো?",
+              "choices": [
+                "সারিতে অপেক্ষা করতে করতে যাঁরা দেখেছিলেন, তাঁরা ছাদের দিকে বেশিক্ষণ তাকিয়ে আনন্দ পেতেন বলে।",
+                "যেখানেই রাখা হোক, ছাদ শুধু নৌকা থেকে মনোযোগ সরায় বলে আঁকিয়েরা নিশ্চিত হয়েছিলেন।",
+                "সারি দ্রুত এগোতে হলে খুঁটিনাটি দেখার সুযোগ কমানো দরকার ছিল বলে।",
+                "ছবি দুটো দূরে রাখলে ছাদ সহজে চোখে পড়ত না, আর প্রথমবার নৌকাটি ভালো করে দেখার মানুষের সংখ্যা বেড়েছিল বলে।"
+              ]
+            },
+            "my": {
+              "q": "တခြားနေရာတွင် ပြသခြင်းက အမိုးများ ဖျက်ရန် အကြံကို ပြန်စဉ်းစားစေခဲ့သည်မှာ ဘာကြောင့်နည်း။",
+              "choices": [
+                "တန်းစီစောင့်ရင်း ကြည့်သူများက အမိုးများကို အချိန်ယူကြည့်ရသည်ကို နှစ်သက်သောကြောင့်။",
+                "မည်သည့်နေရာတွင်ထားသည်ဖြစ်စေ အမိုးက လှေပေါ်မှ အာရုံလွှဲရုံသာ လုပ်သည်ဟု ပန်းချီဆရာများ သဘောပေါက်သောကြောင့်။",
+                "တန်းစီသူများ မြန်မြန်တိုးစေရန် အသေးစိတ်ကြည့်ဖို့ ရသောအချိန်ကို လျှော့ရန် လိုသောကြောင့်။",
+                "နှစ်ပုံကို ခွာထားသောအခါ အမိုးများကို သတိပြုမိဖို့ ခက်ပြီး လှေကို အသေးစိတ် စကြည့်သူ များလာသောကြောင့်။"
+              ]
+            },
+            "zh": {
+              "q": "为什么在另一个地点展出后，他们重新考虑去掉屋顶的方案？",
+              "choices": [
+                "排队等候的人能从慢慢端详屋顶中获得乐趣。",
+                "作者发现无论挂在哪里，屋顶只会分散观众对船的注意力。",
+                "要让队伍走得更快，就得减少细看小东西的机会。",
+                "把两幅画分开后，屋顶不易被发现，第一次仔细看船的人变多了。"
+              ]
+            },
+            "zh2": {
+              "q": "為什麼在另一個地點展出後，他們重新考慮去掉屋頂的方案？",
+              "choices": [
+                "排隊等候的人能從慢慢端詳屋頂中獲得樂趣。",
+                "作者發現無論掛在哪裡，屋頂只會分散觀眾對船的注意力。",
+                "要讓隊伍走得更快，就得減少細看小東西的機會。",
+                "把兩幅畫分開後，屋頂不易被發現，第一次仔細看船的人變多了。"
+              ]
+            }
+          }
         },
         {
           "id": "N2-D-U-0009-q3",
@@ -703,9 +916,167 @@
           ],
           "evidence": [
             "一方の仕事を見た目がもう一方の仕事にも出会えるようにすることだろう。"
+          ],
+          "i18n": {
+            "en": {
+              "q": "What does the writer think it means for two people to make a single work?",
+              "choices": [
+                "For both artists to give up the same amount of their drawing so it looks fair to the viewer.",
+                "For the artists to learn the same way of drawing before finishing, so no boundary is visible between their contributions.",
+                "To let the viewer move on from what one artist has drawn and discover what the other has expressed.",
+                "To repeat what appears in one half in the other, so the viewer can easily recognize it as the same thing."
+              ]
+            },
+            "ne": {
+              "q": "दुई जनाले ‘एउटै रचना’ बनाउने कुरालाई लेखकले कसरी लिएका छन्?",
+              "choices": [
+                "दुवै चित्रकारले आफ्ना चित्र उति नै मात्रामा घटाएर दर्शकलाई बराबरी देखाउनु।",
+                "चित्र पूरा हुनुअघि उस्तै कोर्ने तरिका सिकेर दुई जनाको कामबीचको सीमा मेटाउनु।",
+                "एक जनाले कोरेको कुराबाट दर्शकलाई अर्को जनाको अभिव्यक्तिमा पुग्न मिल्ने बनाउनु।",
+                "एउटा चित्रमा भेटिएको कुरा अर्को चित्रमा पनि कोरेर दुवै एउटै हुन् भनेर चिन्न सजिलो बनाउनु।"
+              ]
+            },
+            "vi": {
+              "q": "Theo tác giả, hai người cùng làm ra “một tác phẩm” nghĩa là gì?",
+              "choices": [
+                "Mỗi tác giả bớt đi một lượng như nhau để tạo cảm giác công bằng cho người xem.",
+                "Học cùng một cách vẽ trước khi tranh hoàn thành, xóa ranh giới giữa phần việc của hai người.",
+                "Tạo điều kiện để người xem từ phần một người vẽ khám phá cách thể hiện của người còn lại.",
+                "Vẽ lại vật tìm thấy trong nửa này ở nửa kia để người xem dễ nhận ra đó là cùng một vật."
+              ]
+            },
+            "ko": {
+              "q": "글쓴이는 두 사람이 ‘한 작품’을 만드는 일을 어떻게 보고 있는가?",
+              "choices": [
+                "두 작가가 각자 그린 부분을 비슷한 정도로 줄여 관람객에게 공평하다는 인상을 주는 일이다.",
+                "그림이 완성되기 전에 같은 화법을 익혀 두 사람의 작업 사이의 경계를 없애는 일이다.",
+                "한 사람이 그린 것에서 다른 사람의 표현으로 관람객의 시선이 옮겨 갈 수 있게 하는 일이다.",
+                "한쪽 그림에서 눈에 들어온 것을 다른 쪽에도 그려 넣어 같은 것이라고 알아보기 쉽게 하는 일이다."
+              ]
+            },
+            "id": {
+              "q": "Bagaimana penulis memandang pembuatan «sebuah karya» oleh dua orang?",
+              "choices": [
+                "Kedua pelukis mengurangi gambar mereka dengan porsi yang sama sehingga penonton melihat pembagian yang adil.",
+                "Sebelum menyelesaikan karya, keduanya mempelajari cara melukis yang sama sehingga batas antara pekerjaan mereka hilang.",
+                "Membuat pandangan penonton dapat bergerak dari gambar salah satu pelukis ke ungkapan pelukis yang lain.",
+                "Menggambar hal yang ditemukan di bagian satu pelukis pada bagian pelukis lain sehingga mudah dikenali sebagai hal yang sama."
+              ]
+            },
+            "th": {
+              "q": "ผู้เขียนมองการที่คนสองคนร่วมสร้าง “ผลงานชิ้นเดียว” อย่างไร",
+              "choices": [
+                "ให้ผู้วาดทั้งสองลดส่วนในภาพของตัวเองพอ ๆ กัน เพื่อให้ผู้ชมรู้สึกว่ายุติธรรม",
+                "ฝึกวาดด้วยวิธีเดียวกันก่อนภาพเสร็จ เพื่อลบรอยต่อระหว่างผลงานของทั้งสอง",
+                "ทำให้ผู้ชมมองต่อจากสิ่งที่คนหนึ่งวาดไปพบวิธีถ่ายทอดของอีกคนได้",
+                "วาดสิ่งที่พบในภาพของคนหนึ่งซ้ำในภาพของอีกคน เพื่อให้แยกออกง่ายว่าเป็นสิ่งเดียวกัน"
+              ]
+            },
+            "hi": {
+              "q": "दो लोगों के ‘एक ही रचना’ बनाने को लेखक कैसे देखते हैं?",
+              "choices": [
+                "दोनों अपने चित्र को बराबर घटाएँ और दर्शकों को बराबरी का अहसास दें।",
+                "चित्र पूरा होने से पहले दोनों एक ही चित्रकारी शैली सीखकर अपने काम के बीच की सीमा मिटा दें।",
+                "एक के चित्र से दर्शक की नज़र दूसरे की अभिव्यक्ति तक जा सके, ऐसी व्यवस्था करें।",
+                "एक हिस्से में दिखी चीज़ दूसरे में भी बनाएँ, ताकि उसे वही चीज़ समझना आसान हो।"
+              ]
+            },
+            "bn": {
+              "q": "দুজন মিলে ‘একটি ছবি’ তৈরি করাকে লেখক কীভাবে দেখেন?",
+              "choices": [
+                "দুজন আঁকিয়েই নিজের অংশ সমান পরিমাণে কমিয়ে দর্শকের মনে ন্যায্য ভাগের ধারণা তৈরি করবেন।",
+                "ছবি শেষ হওয়ার আগেই দুজন একইভাবে আঁকা শিখে নিজেদের কাজের সীমারেখা মুছে দেবেন।",
+                "একজনের আঁকা জিনিস থেকে দর্শক যেন অন্যজনের আঁকার প্রকাশভঙ্গির দিকে এগিয়ে যেতে পারেন।",
+                "একজনের ছবিতে চোখে পড়া জিনিস অন্যজনের ছবিতেও এঁকে সেটি একই জিনিস বলে চিনতে সুবিধা করবেন।"
+              ]
+            },
+            "my": {
+              "q": "နှစ်ယောက်အတူ “လက်ရာတစ်ခု” ဖန်တီးခြင်းကို စာရေးသူ မည်သို့ ရှုမြင်သနည်း။",
+              "choices": [
+                "ပန်းချီဆရာနှစ်ဦးစလုံး မိမိပုံထဲက အစိတ်အပိုင်းများကို တူညီသည့် ပမာဏခန့် လျှော့ပြီး ကြည့်သူအား မျှတသည်ဟု ထင်စေရန်။",
+                "ပုံမပြီးမီ တူညီသော ရေးဆွဲနည်းကို သင်ယူပြီး နှစ်ဦးလက်ရာ၏ အကူးအဆက်ကို ဖျောက်ရန်။",
+                "ကြည့်ရှုသူက တစ်ဦးဆွဲထားသည့် အရာမှ နောက်တစ်ဦး၏ ပုံဖော်မှုဆီ ဆက်လက်ရောက်နိုင်အောင် ဖန်တီးရန်။",
+                "တစ်ဦး၏ပုံ၌ တွေ့သည့်အရာကို အခြားတစ်ဦး၏ပုံ၌လည်း ဆွဲ၍ တူညီသောအရာမှန်း ခွဲခြားသိရ လွယ်စေရန်။"
+              ]
+            },
+            "zh": {
+              "q": "作者怎样理解两个人创作“一幅作品”？",
+              "choices": [
+                "两位作者各自删去同等分量，让观众觉得公平。",
+                "完成前两人学会同一种画法，消除各自工作之间的边界。",
+                "让观众从一人画的内容继续看到另一人的表达。",
+                "一边有什么，另一边也画一遍，让人容易认出是同一个东西。"
+              ]
+            },
+            "zh2": {
+              "q": "作者怎樣理解兩個人創作“一幅作品”？",
+              "choices": [
+                "兩位作者各自刪去同等分量，讓觀眾覺得公平。",
+                "完成前兩人學會同一種畫法，消除各自工作之間的邊界。",
+                "讓觀眾從一人畫的內容繼續看到另一人的表達。",
+                "一邊有什麼，另一邊也畫一遍，讓人容易認出是同一個東西。"
+              ]
+            }
+          }
+        }
+      ],
+      "i18n": {
+        "en": {
+          "body": [
+            "Suppose two people each draw half of a long, horizontal picture. You might think that lining up the sheets and joining the lines would make them one picture. Yet even if the width of the river and the positions of its banks match perfectly, the eye may never move from the left half to the right. Would it help to erase each artist’s individual style and have them draw every leaf in the same shape? A drawing displayed in a passage under a railway station helps us think about this question.\nThe two artists started by tracing the same sketch. In the left half, people on the riverbank were waiting for something. On the right, a boat was passing in front of them. People seeing the joined picture for the first time looked at the figures on the left, then stayed there, studying the detailed roofs in the upper left instead of crossing the river with their eyes. Suspecting a mismatch at the seam, the artists overlapped the edges and checked, but found none. Next they temporarily covered the roofs with paper and placed a tiny light in the direction the figures on the left were looking. Though nothing on the right had changed, viewers now noticed the boat beyond the light. The lines had joined. It was the viewer’s gaze that had stopped on the left.\nSome suggested that the quickest solution was simply to remove the roofs. But when the two halves were hung slightly apart along a long queue at another venue, the detailed roofs were more popular. As viewers waited, they spotted windows and flags, and when they moved forward, they wanted to point them out to someone else. The artists had thought of the roofs as a distraction that kept people on the left, so this surprised them. Lingering over a detail means something different when viewers stand still and take in the picture all at once than when they move along little by little and look with someone else.\nIn the end, the artists chose to keep the roofs in the underground passage. They hung a piece of cloth in one window in the same colour as the boat so that the viewer’s eye could travel beyond it. How much detail to leave is about where people enjoying one part of the picture can look next. It has little to do with working out how much each artist must give up to be fair. Perhaps making a single work together means letting the eye that has seen one artist’s work discover the other’s, while leaving each artist’s hand recognizable."
+          ]
+        },
+        "ne": {
+          "body": [
+            "तेर्सो फैलिएको एउटै चित्र दुई जनाले आधा-आधा बनाउने मानौँ। कागजहरू छेउछेउमा राखेर रेखा जोडिदिँदा एउटै चित्र बन्छ जस्तो लाग्ला। तर नदीको चौडाइ र किनारको स्थान ठ्याक्कै मिले पनि कहिलेकाहीँ हेराइ बायाँबाट दायाँतिर जाँदैन। चित्रकारको आफ्नै शैली मेटेर रूखको एउटा पातसमेत उस्तै आकारमा कोरे यो समस्या सुल्झेला? एउटा स्टेसनको भूमिगत बाटोमा सजाइएको कागजको चित्रले यो समस्या बुझ्न सघाउँछ।\nदुवैले एउटै खाका उतारेर सुरु गरे। बायाँ भागमा नदीकिनारका मानिस केही कुरा पर्खिरहेका थिए। दायाँतिर उनीहरूका अगाडिबाट एउटा डुङ्गा गुज्रन लागेको थियो। दुई भाग जोडेर पहिलो पटक देखाइँदा बायाँका मानिस हेरेपछि दर्शकको नजर नदीपारि गएन। उनीहरू बायाँको माथिल्लो कुनाका मसिना छानाहरू मात्रै हेरिरहे। जोड्ने ठाउँ सरेको हो कि भनेर चित्रकारहरूले दुवै कागजका छेउ एकअर्कामाथि राखेर जाँचे, तर स्थान फरक थिएन। त्यसपछि छाना केही बेर कागजले छोपे र बायाँका पात्रले हेरिरहेको दिशामा सानो उज्यालो राखे। दायाँ भागमा कुनै परिवर्तन नगरे पनि दर्शकले उज्यालोपारिको डुङ्गा देख्न थाले। रेखा जोडिएका थिए। रोकिएको त बायाँ भागमा दर्शकको नजर थियो।\nछाना नै हटाए छिटो हुन्छ भन्ने सुझाव पनि आयो। तर अर्कै ठाउँमा लामो लाइनको छेउमा बायाँ र दायाँ भाग अलि टाढाटाढा झुन्ड्याउँदा मसिना छाना भएको चित्र नै मन पराइयो। पर्खिँदै गर्दा झ्याल र झन्डा देखिने र अगाडि बढ्दा ती कुरा अरूलाई बताउन मन लाग्ने प्रतिक्रिया आयो। छानाले दर्शकलाई बायाँतिर रोकेर बाधा पुर्‍याउँछ भन्ने ठानेका चित्रकारहरूका लागि यो अनपेक्षित थियो। एक पाइला पनि नसरी पूरै चित्र एकैचोटि हेर्दा र बिस्तारै अघि बढ्दै अरूसँग हेर्दा कुनै भागमा केही बेर अल्मलिनुको अर्थसमेत बदलिन्छ।\nआखिरमा भूमिगत बाटोको प्रदर्शनीमा चित्रकारहरूले छानालाई हटाएनन्। उनीहरूले एउटा झ्यालमा डुङ्गाकै रङको कपडा सुकाउन राखे, जसले गर्दा त्यहाँबाट नजर अर्को भागमा जान सकोस्। कति मसिना कुरा बाँकी राख्ने भन्ने निर्णय दुवैले बराबर सम्झौता गर्ने मात्राको कुरा होइन। त्यस भागको आनन्द लिइरहेको दर्शक अब कहाँसम्म पुग्न सक्छ भन्ने कुरा हो। मिलेर एउटै रचना बनाउनु भनेको दुई जनाको हातको छाप छुट्याउन नसक्ने बनाउनु होइन, एक जनाको काम हेर्ने आँखाले अर्को जनाको काम पनि भेट्न सक्ने बनाउनु हो।"
+          ]
+        },
+        "vi": {
+          "body": [
+            "Hãy hình dung hai người chia nhau vẽ hai nửa của một bức tranh dài theo chiều ngang. Có lẽ ta nghĩ rằng đặt hai tờ giấy cạnh nhau và nối các nét là thành một bức tranh. Thế nhưng có khi con sông và hai bờ khớp hoàn toàn mà mắt người xem vẫn không chuyển từ nửa trái sang nửa phải. Liệu vấn đề có được giải quyết nếu bỏ đi nét riêng của mỗi người, đến từng chiếc lá cũng vẽ cùng một hình? Một bức tranh giấy trưng bày ở lối đi ngầm của nhà ga giúp ta suy nghĩ về điều này.\nHai người bắt đầu bằng cách chép cùng một bản phác thảo. Nửa trái có những người đang chờ gì đó bên bờ sông. Nửa phải có một con thuyền đi ngang trước mặt họ. Khi lần đầu xem hai nửa ghép lại, người xem nhìn những người bên trái rồi chỉ ngắm những mái nhà được vẽ tỉ mỉ ở góc trên bên trái, mắt không lướt qua sông. Các tác giả tưởng mép tranh bị lệch nên chồng hai mép lên kiểm tra, nhưng chúng khớp nhau. Sau đó họ tạm che mái nhà bằng giấy và đặt một đốm sáng nhỏ ở phía các nhân vật bên trái đang nhìn. Không cần sửa nửa phải, người xem đã chú ý đến con thuyền ở phía sau đốm sáng. Các nét vốn đã nối được với nhau. Chính ánh mắt đã dừng lại ở nửa trái.\nCó ý kiến cho rằng cứ bỏ mái nhà đi là nhanh nhất. Thế nhưng ở một nơi khác, khi hai nửa tranh được treo cách nhau một chút dọc theo một hàng người dài, bản có mái nhà chi tiết lại được ưa thích hơn. Trong lúc chờ, người xem phát hiện ra những ô cửa và lá cờ, rồi khi bước lên lại muốn chỉ cho người khác. Hai tác giả ngạc nhiên vì trước đó họ cho rằng mái nhà chỉ làm mắt người xem mắc lại bên trái. Khi người xem đứng yên và nhìn một lượt, việc dừng ở một chi tiết có ý nghĩa khác với khi họ vừa nhích từng bước vừa xem cùng người khác.\nCuối cùng, hai tác giả quyết định giữ lại mái nhà ở lối đi ngầm. Họ treo ở một ô cửa mảnh vải cùng màu với thuyền để người xem có thể đưa mắt xa hơn. Giữ lại bao nhiêu chi tiết là chuyện người đang thích thú với chỗ này có thể nhìn tiếp sang đâu. Không cần tính xem hai người phải nhượng bộ theo tỉ lệ nào cho công bằng. Có lẽ cùng làm một tác phẩm là để con mắt vừa xem phần của người này có dịp gặp phần của người kia, dù ta vẫn nhận ra nét riêng của mỗi người."
+          ]
+        },
+        "ko": {
+          "body": [
+            "가로로 긴 그림 한 장을 두 사람이 반씩 맡아 그린다고 하자. 종이를 나란히 놓고 선을 맞추기만 하면 한 장의 그림이 된다고 생각할지도 모른다. 그런데 강의 너비와 강기슭의 위치가 정확히 맞아도 시선이 왼쪽 그림에서 오른쪽 그림으로 옮겨 가지 않는 경우가 있다. 그리는 사람의 버릇을 없애고 나뭇잎 하나까지 똑같은 모양으로 그리면 해결될까? 이 문제를 생각하는 데에는 어느 역의 지하 통로에 걸린 종이 그림이 도움이 된다.\n두 사람은 같은 밑그림 한 장을 옮겨 그리는 데서 시작했다. 왼쪽 그림에서는 강기슭의 사람들이 무언가를 기다리고 있었다. 오른쪽에서는 그들 앞을 배 한 척이 지나가려던 참이었다. 두 장을 붙인 뒤 그림을 처음 본 사람들은 왼쪽 인물을 보고 나서 강 건너편으로 시선을 옮기지 않고 왼쪽 위의 세밀한 지붕만 바라보았다. 두 장이 맞닿는 부분이 어긋났다고 생각한 두 작가는 종이 끝을 겹쳐 확인했지만 어긋난 곳은 없었다. 다음으로 종이를 덮어 지붕을 잠시 가리고, 그 대신 왼쪽 인물의 시선이 향하는 곳에 작은 불빛을 그려 넣었다. 오른쪽 그림에는 손대지 않았는데도 관람객은 불빛 너머의 배를 알아보기 시작했다. 선이 이어지지 않은 게 아니라 시선이 왼쪽 그림 안에서 멈춰 있었던 것이다.\n그대로 지붕을 지워 버리는 게 빠르겠다는 의견도 나왔다. 그런데 다른 장소에서 긴 대기 줄을 따라 왼쪽과 오른쪽 그림을 조금 떨어뜨려 걸었더니, 세밀한 지붕이 있는 쪽이 더 좋은 반응을 얻었다. 기다리는 동안 창문이나 깃발이 눈에 들어와, 앞으로 나아갔을 때 다른 사람에게도 알려 주고 싶어진다고 했다. 지붕이 관람객을 왼쪽에 가두는 방해물이라고 여겼던 두 사람에게는 뜻밖의 반응이었다. 한 걸음도 움직이지 않고 단숨에 그림을 볼 때와 누군가와 조금씩 앞으로 나아가며 볼 때는, 딴 곳에 잠시 눈길을 주는 일의 의미까지 달라진다.\n마지막으로 두 작가가 지하 통로에서 택한 방법은 지붕을 없애는 것이 아니었다. 창문 하나에 배와 같은 색의 천을 걸어 그 너머로 눈길을 보낼 수 있게 했다. 세부를 얼마나 남길지는 두 사람이 똑같이 양보해 정할 비율의 문제가 아니다. 지금 그 자리를 즐기는 사람이 다음에 어디로 갈 수 있느냐의 문제다. 함께 한 작품을 만든다는 것은 두 사람의 손길을 구분할 수 없게 만드는 것이 아니라, 한 사람의 작업을 본 눈이 다른 사람의 작업도 만나게 해 주는 일일 것이다."
+          ]
+        },
+        "id": {
+          "body": [
+            "Bayangkan dua orang masing-masing mengerjakan separuh dari sebuah gambar yang lebar. Kita mungkin mengira cukup meletakkan kertas berdampingan dan menyambungkan garisnya supaya menjadi satu gambar. Namun, meski lebar sungai dan posisi tepiannya tepat bertemu, mata penonton terkadang tidak berpindah dari bagian kiri ke bagian kanan. Apakah masalahnya selesai jika ciri khas masing-masing pelukis dihilangkan dan bahkan setiap helai daun dibuat sama bentuknya? Sebuah gambar di atas kertas yang dipajang di lorong bawah tanah stasiun membantu kita memikirkan masalah ini.\nKedua pelukis mulai dengan menyalin satu rancangan. Di bagian kiri, orang-orang di tepi sungai sedang menunggu sesuatu. Di bagian kanan, sebuah perahu hendak melintas di depan mereka. Setelah melihat orang-orang di kiri, penonton yang pertama kali melihat kedua bagian disatukan tidak menyeberangkan pandangan ke kanan. Mereka justru terus melihat atap yang digambar terperinci di kiri atas. Kedua pelukis mengira sambungannya mungkin bergeser dan menumpuk tepi kedua kertas untuk memeriksanya, tetapi ternyata tidak meleset. Lalu, mereka sementara menutupi atap dengan kertas dan meletakkan cahaya kecil searah tatapan tokoh di kiri. Meski bagian kanan tidak diubah, penonton mulai melihat perahu di balik cahaya. Masalahnya bukan garis yang tidak menyambung, melainkan pandangan yang berhenti di bagian kiri.\nAda yang mengusulkan agar atap langsung dihapus saja. Namun, ketika bagian kiri dan kanan dipasang agak terpisah di sepanjang antrean di lokasi lain, gambar dengan atap terperinci justru lebih disukai. Sambil menunggu, penonton melihat jendela dan bendera. Saat bergerak maju, mereka ingin menunjukkannya kepada orang lain. Bagi kedua pelukis yang menganggap atap itu sebagai gangguan yang membuat pandangan tertahan di kiri, reaksi ini mengejutkan. Berhenti sejenak di sebuah detail mempunyai arti yang berbeda saat penonton melihat sekaligus tanpa bergerak dan saat mereka maju perlahan sambil melihat bersama orang lain.\nPada akhirnya, kedua pelukis tidak memilih untuk menghapus atap dari pameran di lorong bawah tanah. Mereka menggantung kain yang warnanya sama dengan perahu di salah satu jendela agar pandangan bisa berlanjut ke tempat berikutnya. Seberapa banyak detail yang dipertahankan bukan soal membagi ruang dengan adil di antara kedua pelukis. Persoalannya adalah ke mana penonton yang sedang menikmati bagian itu bisa melihat selanjutnya. Barangkali membuat sebuah karya bersama berarti memungkinkan mata yang melihat karya salah seorang pelukis berjumpa dengan karya pelukis lainnya, alih-alih mengaburkan jejak tangan mereka sampai tidak dapat dibedakan."
+          ]
+        },
+        "th": {
+          "body": [
+            "สมมติว่าคนสองคนแบ่งกันวาดภาพแนวนอนยาวคนละครึ่ง เราอาจคิดว่าแค่เอากระดาษสองแผ่นมาวางแล้วต่อเส้นเข้าด้วยกันก็กลายเป็นภาพเดียว แต่บางครั้งแม้ความกว้างของแม่น้ำและตำแหน่งริมฝั่งจะตรงกันพอดี สายตาก็ยังไม่เคลื่อนจากภาพด้านซ้ายไปด้านขวา การลบลักษณะเฉพาะของคนวาด แล้ววาดแม้แต่ใบไม้แต่ละใบให้มีรูปร่างเหมือนกันจะแก้ปัญหาได้หรือ ภาพบนกระดาษที่จัดแสดงในอุโมงค์ทางเดินของสถานีแห่งหนึ่งช่วยให้เราคิดเรื่องนี้ได้\nคนทั้งสองเริ่มจากการลอกแบบร่างแผ่นเดียวกัน ในภาพซ้าย คนที่ริมแม่น้ำกำลังรออะไรบางอย่าง ส่วนด้านขวา มีเรือลำหนึ่งกำลังแล่นผ่านหน้าพวกเขา คนที่เห็นภาพทั้งสองต่อกันเป็นครั้งแรกมองคนทางซ้ายแล้วไม่มองข้ามแม่น้ำไป แต่กลับเอาแต่จ้องหลังคาที่มีรายละเอียดทางซ้ายบน ผู้วาดคิดว่ารอยต่ออาจเหลื่อมกัน จึงนำขอบกระดาษสองแผ่นมาซ้อนกันดู แต่ก็ไม่เหลื่อม จากนั้นพวกเขาลองใช้กระดาษบังหลังคาชั่วคราว แล้ววางแสงเล็ก ๆ ไว้ในทิศที่ตัวละครทางซ้ายกำลังมอง แม้จะไม่ได้แก้ภาพด้านขวา ผู้ชมก็เริ่มสังเกตเห็นเรือที่อยู่เลยแสงนั้นไป ปัญหาเกิดจากสายตาหยุดอยู่ในภาพซ้าย ส่วนเส้นภาพนั้นต่อกันอยู่แล้ว\nมีคนเสนอว่าลบหลังคาออกไปเลยจะเร็วกว่า แต่เมื่อจัดแสดงอีกที่หนึ่ง โดยแขวนภาพซ้ายและขวาให้ห่างกันเล็กน้อยตามแนวแถวยาว ภาพที่มีหลังคาละเอียดกลับได้รับความนิยมมากกว่า ผู้ชมบอกว่าระหว่างรอได้สังเกตเห็นหน้าต่างกับธง และเมื่อเดินต่อก็อยากบอกให้คนอื่นรู้ ปฏิกิริยานี้ทำให้ผู้วาดทั้งสองประหลาดใจ เพราะเคยคิดว่าหลังคาเป็นสิ่งกีดขวางที่ขังสายตาผู้ชมไว้ด้านซ้าย การแวะดูรายละเอียดนอกเส้นทางมีความหมายต่างกันระหว่างการยืนนิ่งดูรวดเดียวโดยไม่ขยับ กับการค่อย ๆ เดินไปดูภาพกับคนอื่น\nในที่สุด สิ่งที่ผู้วาดเลือกใช้ในอุโมงค์ไม่ใช่การเอาหลังคาออก พวกเขาแขวนผ้าสีเดียวกับเรือไว้ที่หน้าต่างบานหนึ่ง เพื่อให้ผู้ชมมองต่อไปยังจุดถัดไปได้ การตัดสินใจว่าจะเหลือรายละเอียดไว้มากเพียงใดไม่ได้อยู่ที่ว่าทั้งสองคนควรยอมลดส่วนของตัวเองคนละเท่า ๆ กัน แต่อยู่ที่ว่าผู้ชมที่กำลังเพลิดเพลินอยู่ตรงนี้จะมองต่อไปยังจุดไหนได้ การร่วมกันสร้างผลงานชิ้นเดียวคงไม่ใช่การทำให้มองไม่ออกว่าตรงไหนเป็นฝีมือของใคร แต่เป็นการทำให้สายตาที่เห็นผลงานของคนหนึ่งได้พบกับผลงานของอีกคนด้วย"
+          ]
+        },
+        "hi": {
+          "body": [
+            "मान लीजिए, दो लोगों को एक चौड़े चित्र का आधा-आधा हिस्सा बनाना है। लग सकता है कि काग़ज़ साथ रखने और रेखाएँ मिलाने से एक चित्र बन जाएगा। पर कभी नदी की चौड़ाई और किनारों की जगह ठीक मिलने पर भी नज़र बाएँ से दाएँ नहीं जाती। क्या दोनों चित्रकारों की अपनी शैली मिटा देने और हरेक पत्ता एक ही आकार में बनाने से समस्या हल हो जाएगी? इस प्रश्न पर सोचने में एक स्टेशन के भूमिगत रास्ते में लगी काग़ज़ की तस्वीर मदद करती है।\nदोनों ने एक ही रेखाचित्र की नकल से शुरुआत की। बाएँ हिस्से में नदी के किनारे लोग किसी चीज़ का इंतज़ार कर रहे थे। दाएँ हिस्से में उनके सामने से एक नाव गुज़रने वाली थी। दोनों हिस्से जुड़े हुए पहली बार देखने वालों की नज़र बाएँ के लोगों को देखने के बाद नदी पार नहीं करती थी। वे ऊपर बाईं ओर बारीकी से बनी छतों को ही देखते रहे। चित्रकारों ने सोचा कि शायद जोड़ खिसक गया है। दोनों काग़ज़ों के किनारे एक-दूसरे पर रखकर देखा, मगर कोई अंतर नहीं था। फिर उन्होंने छतें कुछ देर काग़ज़ से ढक दीं और बाएँ पात्र की नज़र जिस ओर थी वहाँ एक छोटी-सी रोशनी रखी। दाएँ हिस्से को बदले बिना ही दर्शक रोशनी के आगे की नाव देखने लगे। रेखाओं का जोड़ ग़लत नहीं था, नज़र बाएँ हिस्से में अटक रही थी।\nसुझाव आया कि सीधे छतें मिटा दी जाएँ। लेकिन जब दूसरी जगह लंबी कतार के किनारे बायाँ और दायाँ हिस्सा थोड़ा दूर-दूर लगाया गया, तो बारीकी से बनी छतों वाला चित्र ज़्यादा पसंद आया। इंतज़ार करते हुए लोगों को खिड़कियाँ और झंडे दिखे और आगे बढ़ने पर उनका मन उन्हें दूसरों को दिखाने का हुआ। छतों को नज़र बाईं तरफ़ रोकने वाली बाधा समझने वाले दोनों चित्रकार इस प्रतिक्रिया से हैरान रह गए। दर्शक एक जगह खड़े होकर एक बार में पूरा चित्र देखें या किसी के साथ थोड़ा-थोड़ा आगे बढ़ते हुए देखें, किसी बारीकी पर कुछ देर ठहरने का अर्थ भी बदल जाता है।\nआख़िर में चित्रकारों ने भूमिगत रास्ते की प्रदर्शनी से छतें हटाने का निर्णय नहीं लिया। उन्होंने एक खिड़की में नाव के ही रंग का कपड़ा टाँग दिया, ताकि वहाँ से नज़र आगे जा सके। कितनी बारीकियाँ रखी जाएँ, यह दोनों चित्रकारों के बराबर समझौता करने का मामला नहीं है। सवाल यह है कि उस हिस्से का आनंद ले रहा दर्शक आगे कहाँ जा सकता है। दोनों का एक संयुक्त चित्र बनाने का अर्थ शायद दोनों की अलग-अलग छाप मिटाना नहीं, बल्कि एक का काम देखने वाली नज़र को दूसरे के काम तक पहुँचाना है।"
+          ]
+        },
+        "bn": {
+          "body": [
+            "আড়াআড়ি লম্বা একটি ছবির অর্ধেক করে আঁকার দায়িত্ব দুজনকে দেওয়া হলো। মনে হতে পারে, কাগজ দুটো পাশাপাশি রেখে রেখাগুলো মিলিয়ে দিলেই একটি ছবি হয়ে যাবে। অথচ নদীর প্রস্থ আর তীরের অবস্থান নিখুঁতভাবে মেলার পরও দর্শকের চোখ কখনো বাঁ দিকের ছবি থেকে ডান দিকে যায় না। আঁকিয়েদের নিজস্ব ধরন মুছে ফেলে গাছের একটি পাতা পর্যন্ত একই আকৃতিতে আঁকলেই কি সমস্যার সমাধান হবে? এ প্রশ্ন ভাবতে সাহায্য করে একটি স্টেশনের ভূগর্ভস্থ চলাচলের পথে টাঙানো কাগজের একটি ছবি।\nদুজনেই একই খসড়া নকল করে আঁকা শুরু করলেন। বাঁ দিকের ছবিতে নদীর ধারে কয়েকজন কিছুর অপেক্ষায় ছিল। ডান দিকে তাদের সামনে দিয়ে একটি নৌকা যেতে শুরু করেছিল। দুটো কাগজ জোড়া দেওয়ার পর যাঁরা প্রথম ছবিটি দেখলেন, তাঁরা বাঁ দিকের মানুষগুলোকে দেখার পর নদী পেরিয়ে অন্য দিকে না তাকিয়ে বাঁ দিকের ওপরের খুঁটিনাটি আঁকা ছাদগুলোর দিকেই চেয়ে রইলেন। জোড়ের জায়গা সরে গেছে ভেবে আঁকিয়েরা কাগজের প্রান্ত দুটো একটার ওপর আরেকটা রেখে দেখলেন, কিন্তু গরমিল ছিল না। এবার তাঁরা কাগজ দিয়ে সাময়িকভাবে ছাদগুলো ঢেকে বাঁ দিকের মানুষগুলো যেদিকে তাকিয়ে ছিল, সেদিকে ছোট্ট একটি আলো বসালেন। ডান দিকের ছবিতে হাত না দিলেও দর্শকেরা আলোর ওপাশে থাকা নৌকাটি দেখতে পেলেন। রেখাগুলোর জোড়ে সমস্যা ছিল না, দর্শকের দৃষ্টি বাঁ দিকেই আটকে ছিল।\nছাদগুলো একেবারে মুছে ফেললেই দ্রুত সমস্যার সমাধান হবে, এমন প্রস্তাবও এল। কিন্তু অন্য একটি জায়গায় লম্বা সারির পাশ বরাবর বাঁ আর ডান দিকের ছবি একটু দূরে টাঙানো হলে, খুঁটিনাটি ছাদসহ ছবিটিই দর্শকদের বেশি পছন্দ হলো। অপেক্ষার সময় তাঁদের চোখে জানালা আর পতাকা পড়ত, আর সামনে এগিয়ে গেলে অন্য কাউকে সেগুলোর কথা বলতে ইচ্ছে হতো। ছাদগুলো দর্শককে বাঁ দিকে আটকে রাখার বাধা বলে ভেবেছিলেন যে দুই আঁকিয়ে, তাঁদের কাছে এই প্রতিক্রিয়া অপ্রত্যাশিত ছিল। দর্শক এক পা-ও না নড়ে একবারে পুরো ছবি দেখছেন, নাকি কারও সঙ্গে একটু একটু করে এগিয়ে দেখছেন, তার ওপর নির্ভর করে মাঝপথে কিছুক্ষণ থামার অর্থও বদলে যায়।\nশেষ পর্যন্ত ভূগর্ভস্থ পথে ছবি টাঙানোর সময় আঁকিয়েরা ছাদগুলো বাদ দিলেন না। একটি জানালায় নৌকার রঙের কাপড় ঝুলিয়ে দিলেন, যাতে দর্শকের চোখ সেখান থেকে পরের জায়গায় যেতে পারে। কতটা খুঁটিনাটি রাখা হবে, তা দুজন সমানভাবে ছাড় দিয়ে যে অনুপাত ঠিক করবেন, সে প্রশ্ন নয়। প্রশ্ন হলো, যিনি এই মুহূর্তে ওই অংশটি উপভোগ করছেন, তিনি এরপর কোথায় যেতে পারেন। দুজন একসঙ্গে একটি ছবি তৈরি করার অর্থ তাঁদের হাতের কাজ আলাদা করে চেনা যাবে না এমন করা নয়। বরং, একজনের কাজের দিকে যে চোখটি তাকিয়েছে, সে যেন অন্যজনের কাজের সঙ্গেও পরিচিত হতে পারে, তার ব্যবস্থা করা।"
+          ]
+        },
+        "my": {
+          "body": [
+            "အလျားလိုက် ရှည်သော ပန်းချီကားတစ်ချပ်ကို လူနှစ်ဦးက တစ်ဝက်စီ တာဝန်ယူဆွဲမည် ဆိုကြပါစို့။ စာရွက်နှစ်ချပ် ယှဉ်ထားပြီး မျဉ်းကြောင်းများ တည့်အောင်ဆက်လိုက်လျှင် တစ်ချပ်တည်း ဖြစ်သွားမည်ဟု ထင်ကောင်းထင်နိုင်သည်။ သို့သော် မြစ်အကျယ်နှင့် ကမ်းစပ်နေရာ အတိအကျ ကိုက်ညီနေလျှင်ပင် ကြည့်သူ့အကြည့်သည် ဘယ်ဘက်ပုံမှ ညာဘက်ပုံဆီသို့ မရောက်တတ်သည့်အခါ ရှိသည်။ ပုံဆွဲသူတစ်ဦးစီ၏ ကိုယ်ပိုင်ဟန်ကို ဖျောက်ပြီး သစ်ရွက်တစ်ရွက်အထိ တူညီသောပုံစံဖြင့် ဆွဲလိုက်လျှင် ပြဿနာ ပြေလည်မည်လော။ ဘူတာရုံတစ်ခု၏ မြေအောက်လမ်းတွင် ပြသထားသည့် စက္ကူပေါ်က ပန်းချီက ဤမေးခွန်းကို စဉ်းစားရန် အထောက်အကူ ဖြစ်သည်။\nနှစ်ဦးသားသည် ပုံကြမ်းတစ်ချပ်တည်းကို ကူးဆွဲ၍ စတင်ခဲ့ကြသည်။ ဘယ်ပုံတွင် မြစ်ကမ်းစပ်မှ လူများသည် တစ်ခုခုကို စောင့်နေကြသည်။ ညာပုံတွင် သူတို့ရှေ့မှ လှေတစ်စင်း ဖြတ်သွားနေသည်။ နှစ်ချပ်ကို တွဲထားသည်အား ပထမဆုံး တွေ့သူက ဘယ်ဘက်မှလူများကို ကြည့်ပြီးနောက် မြစ်တစ်ဖက်သို့ မကြည့်ဘဲ ဘယ်ဘက်အပေါ်ထောင့်က အသေးစိတ်ဆွဲထားသည့် အမိုးများကိုသာ ငေးနေသည်။ ဆက်ထားသည့်နေရာ လွဲနေသလားဟု ပန်းချီဆရာနှစ်ဦးက အစွန်းများကို ထပ်၍ စစ်ဆေးရာ လွဲနေခြင်းမရှိပါ။ ထို့နောက် အမိုးများကို စာရွက်ဖြင့် ခဏဖုံးကာ ဘယ်ပုံထဲက ဇာတ်ကောင် ကြည့်နေသည့်ဘက်တွင် အလင်းစက်ငယ်တစ်စက် ထည့်ခဲ့သည်။ ညာပုံကို မပြင်ခဲ့သော်လည်း ကြည့်သူများက အလင်းစက်၏တစ်ဖက်မှ လှေကို သတိပြုမိလာကြသည်။ ဆက်မမိသည်မှာ မျဉ်းကြောင်းများမဟုတ်ဘဲ အကြည့်က ဘယ်ပုံထဲတွင် ရပ်နေခြင်း ဖြစ်သည်။\nအမိုးများကို ဖြုတ်ပစ်လိုက်လျှင် ပိုမြန်မည်ဟု အကြံပြုသူလည်း ရှိသည်။ သို့သော် အခြားတစ်နေရာတွင် တန်းရှည်၏ တစ်လျှောက် ဘယ်နှင့်ညာပုံကို နည်းနည်းခွာ၍ ချိတ်ကြည့်ရာ အမိုးအသေးစိတ် ပါသည့်ပုံကို ပိုကြိုက်ကြသည်။ စောင့်ရင်း ပြတင်းပေါက်များနှင့် အလံများကို တွေ့လာပြီး ရှေ့ဆက်သွားသည့်အခါ အခြားသူကို ပြောပြချင်ကြသည်ဟု ဆိုသည်။ အမိုးများက အကြည့်ကို ဘယ်ပုံ၌ ပိတ်မိစေသော အတားအဆီးဟု ယူဆခဲ့သည့် ပန်းချီဆရာတို့အတွက် မမျှော်လင့်ထားသော တုံ့ပြန်မှု ဖြစ်သည်။ ခြေတစ်လှမ်းပင် မရွှေ့ဘဲ တစ်ထိုင်တည်း ကြည့်ခြင်းနှင့် တစ်စုံတစ်ဦးနှင့်အတူ တဖြည်းဖြည်း ရှေ့တိုးရင်း ကြည့်ခြင်းတို့တွင် လမ်းခဏလွှဲ၍ တခြားအသေးစိတ် ကြည့်ခြင်း၏ အဓိပ္ပာယ်ပင် ကွာသွားသည်။\nနောက်ဆုံး မြေအောက်လမ်းအတွက် ပန်းချီဆရာများ ရွေးခဲ့သောနည်းမှာ အမိုးများကို ဖျက်ခြင်း မဟုတ်ပါ။ ပြတင်းပေါက်တစ်ခုတွင် လှေနှင့်အရောင်တူသော အဝတ်တစ်ထည်ကို ချိတ်ထားကာ ကြည့်သူ့အကြည့်ကို ထိုနေရာမှ ရှေ့ဆက်သွားစေခဲ့သည်။ အသေးစိတ်အချက် မည်မျှ ထားမည်ဆိုသည်မှာ နှစ်ဦး အညီအမျှ အလျှော့ပေးရမည့် အချိုးအစားကိစ္စ မဟုတ်ပါ။ ယခုနေရာကို နှစ်သက်စွာ ကြည့်နေသူက ထိုမှ ရှေ့ဆက်၍ ဘယ်ကို ကြည့်နိုင်မည်ဆိုသည့် ကိစ္စဖြစ်သည်။ ပူးပေါင်းပြီး လက်ရာတစ်ခု ဖန်တီးခြင်းသည် မည်သည့်အပိုင်းကို မည်သူဆွဲခဲ့သည်ကို မခွဲနိုင်စေခြင်းမဟုတ်ဘဲ တစ်ဦး၏ လက်ရာကို မြင်ခဲ့သည့် အကြည့်က နောက်တစ်ဦး၏ လက်ရာနှင့်ပါ ဆုံတွေ့နိုင်အောင် လုပ်ခြင်း ဖြစ်မည်။"
+          ]
+        },
+        "zh": {
+          "body": [
+            "假设有一幅横向很长的画，由两个人各画一半。你也许以为把纸并排、对齐线条，就能合成一幅。可是，有时河的宽度和河岸位置都严丝合缝，观众的目光却不会从左半幅移到右半幅。如果抹去两个人各自的画法，连每片树叶都画成一样的形状，问题就能解决吗？某车站地下通道里展出的一幅纸上绘画，有助于我们思考这个问题。\n两个人先临摹了同一张底稿。左半幅里，岸边的人好像在等什么。右半幅画着一艘船从他们面前驶过。第一次看拼合画面的观众看过左边的人之后，目光没有越过河面，只盯着左上角细致的屋顶。作者们怀疑接缝错位，叠起两张纸的边缘核对，发现并没有偏差。接着，他们用纸暂时遮住屋顶，改在左边人物视线所及之处加了一点微光。右半幅没动，观众却注意到了光那头的船。原来问题出在目光停在了左边，线条其实早已接上。\n也有人觉得，直接把屋顶去掉最快。但在另一个展出地点，两幅画沿着一条长队稍微分开悬挂，保留细致屋顶的版本反而更受欢迎。等候的人会发现窗户和旗子，往前走时还想指给别人看。两位作者曾以为屋顶只会把目光困在左半幅，这样的反应出乎他们的意料。站在原地一口气看完，和一步一步向前、与别人一起看，连在某个细节上多停一会儿的意义都不一样。\n最后，两位作者决定保留地下通道里的屋顶。他们在一扇窗上挂了块和船同色的布，让目光能顺势移向更远处。保留多少细节，取决于正在欣赏一处的观众能往哪里看，并非两位作者各让出多少才公平。合作完成一幅作品，大概是让看过一方作品的眼睛也有机会遇见另一方的表达，同时仍能辨认出两人的笔触。"
+          ]
+        },
+        "zh2": {
+          "body": [
+            "假設有一幅橫向很長的畫，由兩個人各畫一半。你也許以為把紙並排、對齊線條，就能合成一幅。可是，有時河的寬度和河岸位置都嚴絲合縫，觀眾的目光卻不會從左半幅移到右半幅。如果抹去兩個人各自的畫法，連每片樹葉都畫成一樣的形狀，問題就能解決嗎？某車站地下通道里展出的一幅紙上繪畫，有助於我們思考這個問題。\n兩個人先臨摹了同一張底稿。左半幅裡，岸邊的人好像在等什麼。右半幅畫著一艘船從他們面前駛過。第一次看拼合畫面的觀眾看過左邊的人之後，目光沒有越過河面，只盯著左上角細緻的屋頂。作者們懷疑接縫錯位，疊起兩張紙的邊緣核對，發現並沒有偏差。接著，他們用紙暫時遮住屋頂，改在左邊人物視線所及之處加了一點微光。右半幅沒動，觀眾卻注意到了光那頭的船。原來問題出在目光停在了左邊，線條其實早已接上。\n也有人覺得，直接把屋頂去掉最快。但在另一個展出地點，兩幅畫沿著一條長隊稍微分開懸掛，保留細緻屋頂的版本反而更受歡迎。等候的人會發現窗戶和旗子，往前走時還想指給別人看。兩位作者曾以為屋頂只會把目光困在左半幅，這樣的反應出乎他們的意料。站在原地一口氣看完，和一步一步向前、與別人一起看，連在某個細節上多停一會兒的意義都不一樣。\n最後，兩位作者決定保留地下通道里的屋頂。他們在一扇窗上掛了塊和船同色的布，讓目光能順勢移向更遠處。保留多少細節，取決於正在欣賞一處的觀眾能往哪裡看，並非兩位作者各讓出多少才公平。合作完成一幅作品，大概是讓看過一方作品的眼睛也有機會遇見另一方的表達，同時仍能辨認出兩人的筆觸。"
           ]
         }
-      ]
+      }
     },
     {
       "id": "N2-D-U-0010",
@@ -741,7 +1112,108 @@
           "evidence": [
             "そもそもどの区間を五分と考えているか、という違いだった。",
             "その差まで数字に混じってしまう。"
-          ]
+          ],
+          "i18n": {
+            "en": {
+              "q": "Why did the survey ask people to mark the start and finish on the instructions instead of actually cooking?",
+              "choices": [
+                "Writing speed reflects cooking speed, so the duration could be calculated from the sheet alone.",
+                "The researchers wanted the most detailed count possible of how often pans and plates were used so they could predict the time accurately.",
+                "The researchers did not have matching cookware, so they asked for estimates based on the kitchens people usually used.",
+                "The researchers wanted to set differences in skill and equipment aside and see where readers thought the interval began and ended."
+              ]
+            },
+            "ne": {
+              "q": "सर्वेक्षणमा साँच्चै परिकार पकाउनुको सट्टा विधिको कागजमा सुरु र अन्त्य लेखाउनुको कारण के थियो?",
+              "choices": [
+                "लेख्ने गतिले पकाउने गति देखाउने भएकाले कागजबाटै कामको अवधि पनि हिसाब गर्न।",
+                "भाँडो र थाल कति पटक चलाइए भन्ने सकेसम्म विस्तारमा टिपेर अवधि ठ्याक्कै अनुमान गर्न।",
+                "उस्तै खाना पकाउने साधन नभएकाले आफ्नै भान्सामा लाग्ने समय अनुमान गर्न लगाउन।",
+                "पकाउने सीप र साधनको फरक हटाएर पाठकले समयको सुरु र अन्त्य कहाँ मान्छन् भनी हेर्न।"
+              ]
+            },
+            "vi": {
+              "q": "Vì sao khảo sát yêu cầu người tham gia ghi điểm đầu và điểm cuối lên tờ hướng dẫn thay vì nấu thật?",
+              "choices": [
+                "Tốc độ viết thể hiện tốc độ nấu, vì vậy có thể tính thời gian chỉ từ tờ giấy.",
+                "Để đếm thật chi tiết số lần dùng chảo và đĩa, qua đó dự đoán chính xác thời gian.",
+                "Vì không có dụng cụ giống nhau, nên nhờ họ ước lượng thời gian trong căn bếp thường dùng.",
+                "Để loại bỏ khác biệt về kỹ năng và dụng cụ, rồi xem độc giả lấy đâu làm điểm đầu và điểm cuối."
+              ]
+            },
+            "ko": {
+              "q": "조사에서 실제로 요리를 하게 하는 대신 설명이 적힌 종이에 시작과 끝을 표시하게 한 이유는 무엇인가?",
+              "choices": [
+                "글을 쓰는 속도에 요리하는 속도가 드러나므로 종이에서도 작업 시간을 계산할 수 있기 때문이다.",
+                "냄비와 그릇을 쓰는 횟수를 최대한 자세히 모아 소요 시간을 정확히 예측하기 위해서다.",
+                "같은 조리 도구가 없어서 평소 사용하는 부엌에서 필요한 시간을 추정하게 하기 위해서다.",
+                "조리 기술과 도구의 차이를 빼고 읽는 사람이 어디를 시간의 시작과 끝으로 정하는지 보기 위해서다."
+              ]
+            },
+            "id": {
+              "q": "Mengapa dalam penelitian peserta diminta menulis titik awal dan akhir pada lembar petunjuk tanpa benar-benar memasak?",
+              "choices": [
+                "Karena kecepatan menulis mencerminkan kecepatan memasak, jadi lamanya kegiatan dapat dihitung dari kertas juga.",
+                "Untuk mengumpulkan catatan serinci mungkin tentang berapa kali wajan dan piring digunakan agar waktu bisa diperkirakan secara akurat.",
+                "Karena alat memasak yang sama tidak tersedia, sehingga mereka diminta memperkirakan waktu yang diperlukan di dapur masing-masing.",
+                "Untuk menyingkirkan perbedaan keterampilan dan alat memasak, lalu melihat bagian mana yang ditetapkan pembaca sebagai awal dan akhir waktu."
+              ]
+            },
+            "th": {
+              "q": "ทำไมในการสำรวจจึงให้เขียนเวลาเริ่มและจบลงบนกระดาษคำอธิบายแทนการทำอาหารจริง",
+              "choices": [
+                "เพราะความเร็วในการเขียนสะท้อนความเร็วในการทำอาหาร จึงคำนวณระยะเวลาทำงานจากกระดาษได้",
+                "เพื่อเก็บจำนวนครั้งที่ใช้หม้อและจานให้ละเอียดที่สุดและคาดการณ์เวลาให้แม่นยำ",
+                "เพราะอุปกรณ์ครัวไม่เหมือนกัน จึงให้ประมาณเวลาที่ต้องใช้ในครัวที่ใช้ประจำ",
+                "เพื่อไม่ให้ความแตกต่างด้านทักษะและอุปกรณ์มีผล และดูว่าผู้อ่านใช้จุดไหนเป็นเวลาเริ่มและเวลาจบ"
+              ]
+            },
+            "hi": {
+              "q": "जाँच में असल में खाना बनवाने के बजाय निर्देश के काग़ज़ पर शुरू और अंत लिखवाने की वजह क्या थी?",
+              "choices": [
+                "लिखने की गति से खाना बनाने की गति का पता चलता है, इसलिए काग़ज़ से भी काम का समय निकाला जा सकता था।",
+                "पतीले और थाली कितनी बार इस्तेमाल होते हैं, इसकी अधिकतम बारीकी दर्ज कर सही समय का अनुमान लगाना था।",
+                "समान बर्तन मौजूद नहीं थे, इसलिए लोगों को अपनी रसोई के हिसाब से लगने वाला समय बताना था।",
+                "खाना बनाने के कौशल और उपकरणों का अंतर हटाकर यह देखना था कि पाठक समय कहाँ से गिनना शुरू और कहाँ बंद करते हैं।"
+              ]
+            },
+            "bn": {
+              "q": "সমীক্ষায় সত্যি রান্না করতে না দিয়ে কেন নির্দেশনার কাগজে শুরু আর শেষ লেখানো হলো?",
+              "choices": [
+                "লেখার গতি রান্নার গতিতে প্রকাশ পায় বলে কাগজ দেখেও কাজের সময় হিসাব করা যায়।",
+                "প্যান আর থালা কতবার ব্যবহার হয়, তার যতটা সম্ভব বিস্তারিত তথ্য নিয়ে সময়ের দৈর্ঘ্য নির্ভুলভাবে অনুমান করা যাবে।",
+                "সবার একই সরঞ্জাম ছিল না বলে তাঁদের নিজেদের রান্নাঘরে কত সময় লাগবে তা অনুমান করতে বলা হয়েছিল।",
+                "রান্নার দক্ষতা ও সরঞ্জামের প্রভাব বাদ দিয়ে পাঠকেরা কোন জায়গাগুলোকে সময়ের শুরু আর শেষ ধরেন, তা দেখতে।"
+              ]
+            },
+            "my": {
+              "q": "လေ့လာရာတွင် ဟင်းချက်မည့်အစား လုပ်နည်းရေးထားသည့် စာရွက်ပေါ်တွင် အစနှင့်အဆုံးကို ရေးခိုင်းခဲ့သော အကြောင်းရင်းမှာ အဘယ်နည်း။",
+              "choices": [
+                "စာရေးမြန်နှုန်းက ဟင်းချက်မြန်နှုန်းကို ဖော်ပြသဖြင့် စာရွက်မှလည်း လုပ်ငန်းကြာချိန်ကို တွက်နိုင်သောကြောင့်။",
+                "အိုးနှင့်ပန်းကန် သုံးသည့်အကြိမ်ရေကို တတ်နိုင်သမျှ အသေးစိတ် စုစည်းကာ ကြာချိန် အတိအကျ ခန့်မှန်းရန်။",
+                "တူညီသည့် ချက်ပြုတ်ကိရိယာ မရှိသောကြောင့် ပုံမှန်အသုံးပြုသည့် မီးဖိုချောင်၌ လိုအပ်သော အချိန်ကို ခန့်မှန်းစေရန်။",
+                "ချက်ပြုတ်ကျွမ်းကျင်မှုနှင့် ကိရိယာ ကွာခြားချက်များကို မထည့်ဘဲ ဖတ်သူက ဘယ်အချိန်ကို အစ၊ ဘယ်အချိန်ကို အဆုံး သတ်မှတ်သည်ကို ကြည့်ရန်။"
+              ]
+            },
+            "zh": {
+              "q": "调查为什么让人把开始和结束写在食谱上，而不让大家实际做菜？",
+              "choices": [
+                "书写速度体现做菜速度，所以从纸上就能算出用时。",
+                "为尽可能细致地统计使用锅和盘子的次数，从而准确预测用时。",
+                "因为没有相同的厨具，所以请大家根据平时用的厨房估算时间。",
+                "为了排除手艺和厨具的差异，看读者把哪一步当作时间的起点和终点。"
+              ]
+            },
+            "zh2": {
+              "q": "調查為什麼讓人把開始和結束寫在食譜上，而不讓大家實際做菜？",
+              "choices": [
+                "書寫速度體現做菜速度，所以從紙上就能算出用時。",
+                "為儘可能細緻地統計使用鍋和盤子的次數，從而準確預測用時。",
+                "因為沒有相同的廚具，所以請大家根據平時用的廚房估算時間。",
+                "為了排除手藝和廚具的差異，看讀者把哪一步當作時間的起點和終點。"
+              ]
+            }
+          }
         },
         {
           "id": "N2-D-U-0010-q2",
@@ -762,7 +1234,108 @@
           "evidence": [
             "鍋から手を離して次のおかずに取りかかれる時刻を知りたい",
             "家族を食卓に呼んだ後、何分待たせるかを知りたい"
-          ]
+          ],
+          "i18n": {
+            "en": {
+              "q": "Why did some people stop timing when the heat was turned off, while others stopped once the dish was plated?",
+              "choices": [
+                "Everyone turns off the heat sooner when making a packed lunch in the morning and can wait longer for plating in the evening.",
+                "Beginners find it hard to tell from the instructions when the heat was turned off.",
+                "Even for the same dish, people were reading the time in order to plan different things.",
+                "Readers differed in their ability to count the five minutes in the instructions correctly."
+              ]
+            },
+            "ne": {
+              "q": "कसैले आगो निभाएको बेलालाई र अरूले पस्केको बेलालाई अन्तिम बिन्दु किन माने?",
+              "choices": [
+                "बिहान खाजाको बट्टा तयार गर्दा जोकसैले आगो चाँडै निभाउँछन् र बेलुका पस्कने बेलासम्म लामो समय पर्खन सक्छन्।",
+                "भर्खर खाना बनाउन थाल्नेहरूलाई निर्देशनबाट आगो निभाउने समय ठम्याउन गाह्रो हुन्छ।",
+                "परिकार एउटै भए पनि पाठकले फरक कामको योजना बनाउन विधि पढेका थिए।",
+                "पाठकहरूमा लेखिएको पाँच मिनेट ठीकसँग गन्न सक्ने क्षमता फरक थियो।"
+              ]
+            },
+            "vi": {
+              "q": "Vì sao có người lấy lúc tắt bếp làm điểm cuối, còn người khác lấy lúc bày ra đĩa?",
+              "choices": [
+                "Sáng làm cơm hộp ai cũng tắt bếp sớm hơn, còn tối có thể đợi bày món lâu hơn.",
+                "Người mới học nấu khó xác định lúc tắt bếp dựa trên hướng dẫn.",
+                "Dù cùng một món, mỗi người đọc để sắp xếp một việc khác nhau.",
+                "Khả năng đếm đúng năm phút trong văn bản khác nhau tùy người đọc."
+              ]
+            },
+            "ko": {
+              "q": "불을 끈 때를 끝으로 본 사람과 그릇에 담은 때를 끝으로 본 사람이 있었던 이유는 무엇인가?",
+              "choices": [
+                "아침에 도시락을 쌀 때는 누구나 불을 일찍 끄고 저녁에는 그릇에 담을 때까지 더 오래 기다릴 수 있기 때문이다.",
+                "요리 초보자는 설명을 보고 불을 끈 시점을 판단하기 어렵기 때문이다.",
+                "같은 요리라도 무엇을 계획하려고 설명을 읽는지가 사람마다 달랐기 때문이다.",
+                "글에 나온 5분을 제대로 셀 수 있는지가 읽는 사람에 따라 달랐기 때문이다."
+              ]
+            },
+            "id": {
+              "q": "Mengapa ada yang memilih saat api dimatikan sebagai titik akhir dan ada yang memilih saat makanan sudah disajikan di piring?",
+              "choices": [
+                "Karena semua orang ingin mematikan api lebih cepat saat menyiapkan bekal pagi dan dapat menunggu penyajian lebih lama pada malam hari.",
+                "Karena bagi pemula, saat api dimatikan sulit ditentukan dari petunjuk.",
+                "Karena, meski hidangannya sama, setiap orang membaca petunjuk untuk membuat rencana yang berbeda.",
+                "Karena tiap pembaca berbeda dalam kemampuannya menghitung lima menit pada teks dengan tepat."
+              ]
+            },
+            "th": {
+              "q": "ทำไมบางคนจึงให้เวลาปิดไฟเป็นจุดสิ้นสุด แต่บางคนใช้เวลาที่จัดใส่จานแล้ว",
+              "choices": [
+                "เพราะตอนเช้าที่ทำข้าวกล่องทุกคนปิดไฟเร็ว ส่วนตอนเย็นรอจนจัดใส่จานได้นานกว่า",
+                "เพราะคนที่เพิ่งหัดทำอาหารดูจากคำอธิบายแล้วตัดสินยากว่าปิดไฟตอนไหน",
+                "เพราะแม้จะเป็นอาหารอย่างเดียวกัน แต่แต่ละคนอ่านเพื่อวางแผนคนละเรื่อง",
+                "เพราะผู้อ่านแต่ละคนมีความสามารถในการนับห้านาทีที่เขียนไว้ในข้อความต่างกัน"
+              ]
+            },
+            "hi": {
+              "q": "कुछ लोगों ने आँच बंद करने को और कुछ ने खाना परोसने को अंत क्यों माना?",
+              "choices": [
+                "क्योंकि सुबह डिब्बा तैयार करते समय सभी जल्दी आँच बंद करते हैं, और रात को परोसने के लिए देर तक इंतज़ार कर सकते हैं।",
+                "क्योंकि नए रसोइयों के लिए निर्देशों से आँच बंद करने का समय समझना मुश्किल है।",
+                "क्योंकि पकवान एक ही होते हुए भी हर व्यक्ति अलग काम की योजना बनाने के लिए निर्देश पढ़ रहा था।",
+                "क्योंकि पाठकों की निर्देशों में लिखे पाँच मिनट सही गिनने की क्षमता अलग-अलग थी।"
+              ]
+            },
+            "bn": {
+              "q": "কেউ চুলা বন্ধ করাকে আর কেউ পাত্রে তুলে পরিবেশন করাকে শেষ ধরলেন কেন?",
+              "choices": [
+                "সকালে খাবারের বাক্স তৈরি করার সময় সবাই তাড়াতাড়ি চুলা বন্ধ করেন, আর রাতে পরিবেশন পর্যন্ত বেশি অপেক্ষা করতে পারেন বলে।",
+                "নতুন রাঁধুনিদের পক্ষে নির্দেশনা থেকে চুলা বন্ধের সময় বুঝে নেওয়া কঠিন বলে।",
+                "একই পদ হলেও কী পরিকল্পনা করার জন্য নির্দেশনা পড়ছেন, তা ব্যক্তিভেদে আলাদা ছিল বলে।",
+                "বাক্যের পাঁচ মিনিট ঠিকমতো গুনতে পারার ক্ষমতা পাঠকভেদে আলাদা ছিল বলে।"
+              ]
+            },
+            "my": {
+              "q": "အချို့က မီးပိတ်ချိန်၊ အချို့က ပန်းကန်ထဲပြင်ပြီးချိန်ကို အဆုံးဟု ယူခဲ့သည်မှာ ဘာကြောင့်နည်း။",
+              "choices": [
+                "ထမင်းဘူးပြင်ရသော မနက်တွင် လူတိုင်း မီးစောစောပိတ်ပြီး ညဘက်တွင် ပန်းကန်ထဲ ပြင်ပြီးသည်အထိ ကြာကြာစောင့်နိုင်သောကြောင့်။",
+                "ဟင်းချက်စသင်သူများအတွက် လုပ်နည်းဖတ်ပြီး မီးပိတ်ချိန်ကို သိဖို့ ခက်သောကြောင့်။",
+                "ဟင်းတစ်မျိုးတည်းကိုပင် မည်သည့်အရာအတွက် စီစဉ်ရန် ဖတ်သည်မှာ လူအလိုက် ကွာခြားသောကြောင့်။",
+                "စာထဲရှိ ငါးမိနစ်ကို မှန်မှန်ရေတွက်နိုင်မနိုင်မှာ စာဖတ်သူအလိုက် ကွာခြားသောကြောင့်။"
+              ]
+            },
+            "zh": {
+              "q": "为什么有人把关火当作终点，有人把装盘当作终点？",
+              "choices": [
+                "早上做便当时人人都会提前关火，晚上却可以多等一会儿再装盘。",
+                "新手很难从说明里判断什么时候关火。",
+                "即便做的是同一道菜，不同读者查看时间所要安排的事情也不同。",
+                "读者能否准确数出文中五分钟，各有差异。"
+              ]
+            },
+            "zh2": {
+              "q": "為什麼有人把關火當作終點，有人把裝盤當作終點？",
+              "choices": [
+                "早上做便當時人人都會提前關火，晚上卻可以多等一會兒再裝盤。",
+                "新手很難從說明裡判斷什麼時候關火。",
+                "即便做的是同一道菜，不同讀者檢視時間所要安排的事情也不同。",
+                "讀者能否準確數出文中五分鐘，各有差異。"
+              ]
+            }
+          }
         },
         {
           "id": "N2-D-U-0010-q3",
@@ -783,9 +1356,167 @@
           "evidence": [
             "秒の単位まで詳しく書いた数字のことではなかったのだ。",
             "その数字がどこからどこまでを結んでいるかが読み手にもたどれること。"
+          ],
+          "i18n": {
+            "en": {
+              "q": "What matters most to this report in deciding whether a time expression is accurate?",
+              "choices": [
+                "Whether the cook can shorten the time to suit the people waiting to eat.",
+                "Whether the people using the number can tell which steps mark its beginning and end.",
+                "Whether each minute is broken into finer units so the dish can be compared with others more easily.",
+                "Whether the slowest person is identified and their interval is published."
+              ]
+            },
+            "ne": {
+              "q": "समय बताउने वाक्य कति सही छ भन्ने विषयमा यस प्रतिवेदनले कुन कुरालाई विशेष महत्त्व दिएको छ?",
+              "choices": [
+                "पकाउन भनिएको व्यक्तिले खाना पर्खनेको इच्छाअनुसार समय छोट्याउनु।",
+                "अङ्कले कुन कामको सुरुदेखि कुन कामको अन्त्यसम्म जनाउँछ भनी प्रयोग गर्नेले ठम्याउन सक्नु।",
+                "अरू परिकारसँग तुलना गर्न सजिलो होस् भनेर प्रत्येक मिनेटको अङ्कलाई अझै साना एकाइमा लेख्नु।",
+                "सबैभन्दा धेरै समय लगाउने व्यक्ति छानेर त्यही व्यक्तिले मानेको अवधि लेख्नु।"
+              ]
+            },
+            "vi": {
+              "q": "Báo cáo đặc biệt coi trọng điều gì khi xét độ chính xác của cách ghi thời gian?",
+              "choices": [
+                "Người nấu rút ngắn thời gian theo nguyện vọng của người chờ ăn.",
+                "Người dùng con số xác định được con số đó tính từ đầu đến cuối bước nào.",
+                "Chia nhỏ con số của từng phút hơn nữa để dễ so sánh với các món khác.",
+                "Chọn người mất nhiều thời gian nhất và ghi khoảng thời gian của người đó."
+              ]
+            },
+            "ko": {
+              "q": "시간을 나타내는 표현의 정확성에 대해 이 보고서는 무엇을 특히 중요하게 보는가?",
+              "choices": [
+                "요리를 부탁받은 사람이 식사를 기다리는 사람의 희망에 맞춰 시간을 줄이는 것이다.",
+                "그 숫자가 어느 작업의 시작과 끝을 가리키는지 사용하는 사람이 판단할 수 있는 것이다.",
+                "분 단위 숫자를 더 잘게 나누어 다른 요리와 비교하기 쉽게 하는 것이다.",
+                "여러 사람 중 가장 오래 걸린 사람을 골라 그 사람의 시작과 끝 사이의 시간을 적는 것이다."
+              ]
+            },
+            "id": {
+              "q": "Apa yang terutama dianggap penting oleh laporan ini tentang keakuratan ungkapan waktu?",
+              "choices": [
+                "Orang yang diminta memasak mempersingkat waktu sesuai keinginan orang yang menunggu hidangan.",
+                "Pengguna bisa mengetahui awal dan akhir pekerjaan mana yang diwakili angka itu.",
+                "Angka per menit dibuat lebih terperinci supaya lebih mudah dibandingkan dengan hidangan lain.",
+                "Orang yang memerlukan waktu paling lama dipilih, kemudian rentang waktu orang itu dicantumkan."
+              ]
+            },
+            "th": {
+              "q": "ในเรื่องความแม่นยำของถ้อยคำบอกเวลา รายงานนี้ให้ความสำคัญเป็นพิเศษกับอะไร",
+              "choices": [
+                "คนที่ได้รับมอบหมายให้ทำอาหารลดเวลาลงตามความต้องการของคนที่รอรับประทาน",
+                "ผู้ใช้ตัดสินได้ว่าตัวเลขแทนช่วงตั้งแต่ต้นจนจบของงานส่วนใด",
+                "ระบุตัวเลขให้ละเอียดกว่านาทีเพื่อให้เทียบกับอาหารอย่างอื่นได้ง่ายขึ้น",
+                "เลือกคนที่ใช้เวลานานที่สุดจากคนหลากหลาย แล้วนำช่วงเวลาของคนนั้นมาเขียนไว้"
+              ]
+            },
+            "hi": {
+              "q": "समय बताने वाली अभिव्यक्ति की सटीकता के लिए इस रिपोर्ट में किस बात को विशेष महत्त्व दिया गया है?",
+              "choices": [
+                "जिसे खाना बनाने को कहा गया है, वह इंतज़ार करने वालों की इच्छा के अनुसार समय घटाए।",
+                "इस्तेमाल करने वाला पहचान सके कि संख्या किस काम के आरंभ से किस काम के अंत तक का समय है।",
+                "हर मिनट के आँकड़ों को और बारीक लिखें ताकि दूसरे पकवानों से तुलना आसान हो।",
+                "अलग-अलग लोगों में सबसे ज़्यादा समय लेने वाले को चुनकर उसका मापा हुआ अंतराल लिखें।"
+              ]
+            },
+            "bn": {
+              "q": "সময় বোঝানো কথার নির্ভুলতা সম্পর্কে প্রতিবেদনে বিশেষভাবে কোন বিষয়টি গুরুত্ব পেয়েছে?",
+              "choices": [
+                "যাঁকে রান্না করতে বলা হয়েছে, তিনি যেন খাবারের জন্য অপেক্ষারত মানুষের ইচ্ছা অনুযায়ী সময় কমিয়ে দেন।",
+                "ব্যবহারকারী যেন বুঝতে পারেন সংখ্যাটি কোন কাজের শুরু ও শেষ বোঝায়।",
+                "প্রতি মিনিটের সংখ্যাকে আরও সূক্ষ্ম ভাগে লিখে অন্য পদের সঙ্গে তুলনা সহজ করা।",
+                "বিভিন্ন মানুষের মধ্যে যাঁর সবচেয়ে বেশি সময় লেগেছে, তাঁর শুরু থেকে শেষ পর্যন্ত সময়টি জানানো।"
+              ]
+            },
+            "my": {
+              "q": "အချိန်ဖော်ပြသော စကား၏ တိကျမှုနှင့်ပတ်သက်၍ ဤအစီရင်ခံစာ ဘာကို အထူးအလေးထားသနည်း။",
+              "choices": [
+                "ဟင်းချက်ပေးရန် တောင်းဆိုခံရသူက စားရန် စောင့်သူ၏ဆန္ဒနှင့် ကိုက်ညီအောင် အချိန်တိုစေခြင်း။",
+                "ကိန်းဂဏန်းသည် မည်သည့်အလုပ်၏ အစနှင့်အဆုံးကို ဖော်ပြကြောင်း အသုံးပြုသူက သိနိုင်ခြင်း။",
+                "အခြားဟင်းများနှင့်လည်း နှိုင်းယှဉ်ရ လွယ်ကူစေရန် တစ်မိနစ်ထက် ပိုအသေးစိတ်သော ကိန်းဂဏန်းများ ထည့်ခြင်း။",
+                "လူအမျိုးမျိုးထဲမှ အချိန်အကြာဆုံးယူသူကို ရွေးပြီး ထိုသူ၏ အချိန်အပိုင်းအခြားကို ဖော်ပြခြင်း။"
+              ]
+            },
+            "zh": {
+              "q": "对于时间表述的准确性，这份报告特别重视什么？",
+              "choices": [
+                "负责做饭的人按等饭者的希望缩短时间。",
+                "使用这个数字的人能判断它代表哪项操作的起点和终点。",
+                "把每分钟再细分，以便与其他菜的用时比较。",
+                "选出最慢的人，写出那个人的起止区间。"
+              ]
+            },
+            "zh2": {
+              "q": "對於時間表述的準確性，這份報告特別重視什麼？",
+              "choices": [
+                "負責做飯的人按等飯者的希望縮短時間。",
+                "使用這個數字的人能判斷它代表哪項操作的起點和終點。",
+                "把每分鐘再細分，以便與其他菜的用時比較。",
+                "選出最慢的人，寫出那個人的起止區間。"
+              ]
+            }
+          }
+        }
+      ],
+      "i18n": {
+        "en": {
+          "body": [
+            "We investigated what five minutes means to people reading the phrase “ready in five minutes” in a cookbook. We gave twenty people the same instructions for an egg dish and asked each to mark on the sheet when they would start and stop a timer. Some argued that we ought to have people actually cook if we were comparing how fast they cooked. But we wanted to know which interval people reading the same words understood as five minutes. The difference between fast and slow cooks was beside the point. In a real kitchen, the time spent finding the eggs or washing a plate would also vary from person to person and affect the numbers.\nMany answers started when the eggs were cracked. The answers differed on when to stop. Some stopped when the heat was turned off. Others stopped once the dish was plated and ready to eat. The former wanted to know when they could leave the pan and start the next dish. The latter wanted to know how long their family would have to wait after being called to the table. Some said even the same person might want different information in the morning when packing lunch and at night when serving dinner to someone who got home late.\nOne objection was that giving the longest interval ought to cover readers who had a shorter one in mind too. Yet when we tried showing that information to someone making two dishes at once, they still could not tell when the pan for the eggs would be free. The idea that no one will be left waiting if you give the longer time only works for someone who wants to know when they can start eating. Conversely, giving only the time when the pan becomes free leaves out the extra time needed by someone waiting to eat.\nAfter the survey, we rewrote the instructions: “Five minutes until you turn off the heat. Plate the dish afterward.” This does not guarantee five minutes in every home. The “accurate time” we originally asked about had little to do with giving a figure precise to the second. What mattered was whether readers could tell where that interval began and ended. When judging a short phrase that gives a time, this is the first thing we would look at."
+          ]
+        },
+        "ne": {
+          "body": [
+            "पाककलाको पुस्तकमा लेखिएको ‘पाँच मिनेटमा तयार हुन्छ’ भन्ने वाक्यांश पढ्दा मानिसले कस्ता पाँच मिनेट सम्झन्छन्, हामीले त्यो जाँच्यौँ। बीस जनालाई अन्डाको एउटै परिकार बनाउने विधि देखायौँ। समय नाप्नुपरे कुन बिन्दुमा घडी सुरु गर्ने र कहाँ रोक्ने भनेर उनीहरूलाई त्यही कागजमा छुट्टाछुट्टै लेख्न भन्यौँ। पकाउने गति तुलना गर्ने हो भने साँच्चै भान्सामा काम गराउनुपर्छ भन्ने सुझाव पनि आयो। तर हामी छिटो र ढिलो पकाउने मानिसबीचको अन्तर जाँच्न खोजिरहेका थिएनौँ। एउटै वाक्य पढ्दा उनीहरूले कुन हिस्सालाई पाँच मिनेट मान्छन् भन्ने फरक हेर्न खोज्दै थियौँ। साँच्चै भान्सामा अन्डा खोज्ने र थाल माझ्ने समय मान्छेपिच्छे फरक हुन्छ, र ती अन्तर पनि आँकडामा मिसिन्छन्।\nधेरै उत्तरमा अन्डा फुटाउने बेलाबाट समय सुरु भएको थियो। तर अन्तिम बिन्दुमा मत फरक पर्‍यो। कसैले आगो निभाएको बेलालाई अन्त्य माने, कसैले भाँडोमा पस्केर खान तयार भएको बेलालाई। पहिलो समूहले कुन बेला पकाउने भाँडो छाडेर अर्को परिकार सुरु गर्न सकिन्छ भन्ने जान्न चाहेको बताए। दोस्रो समूहको भनाइमा परिवारलाई खान बोलाएपछि कति मिनेट पर्खाउनुपर्छ भन्ने जान्नु थियो। एउटै व्यक्तिलाई बिहान खाजा बट्टा तयार गर्दा र बेलुका ढिलो फर्कनेलाई खाना दिँदा चाहिने सूचना फरक हुन्छ भन्ने विचार पनि थियो।\nसबैभन्दा लामो अवधि लेखिदिए थोरै समय सोचेका मानिसलाई पनि अप्ठ्यारो पर्दैन भन्ने प्रतिवाद आयो। जाँच्नका लागि त्यो समय एकैपटक दुई परिकार बनाउने व्यक्तिलाई देखाउँदा उनले अन्डा पकाएको भाँडो कहिले खाली हुन्छ भन्ने अझै थाहा नपाएको बताए। लामो अवधि रोजे कोही पर्खनुपर्दैन भन्ने तर्क खाना सुरु गर्ने समय जान्न चाहनेलाई मात्रै लागू हुन्छ। उल्टातिर, भाँडो कहिले खाली हुन्छ भन्ने मात्र बताए खाना खाने टेबलमा पर्खने मानिसका लागि अर्कै समयको सूचना पुग्दैन।\nसर्वेक्षणपछि विधिलाई ‘आगो निभाउँदासम्म पाँच मिनेट। त्यसपछि पस्कनुहोस्’ भनेर फेरि लेख्यौँ। यसले हरेक घरमा ठ्याक्कै पाँच मिनेट नै लाग्ने ग्यारेन्टी गर्दैन। सुरुमा प्रश्न उठाएको ‘ठीक समय’ भनेको सेकेन्डसम्म विस्तृत अङ्क होइन। त्यो अङ्कले कुन बिन्दुबाट कुन बिन्दुसम्मको समय जोड्छ भनेर पाठकले पनि पत्ता लगाउन सक्नुपर्छ। समय बताउने छोटो वाक्यको मूल्याङ्कन गर्दा म पहिले यही कुरा जाँच्न चाहन्छु।"
+          ]
+        },
+        "vi": {
+          "body": [
+            "Chúng tôi khảo sát xem độc giả hiểu khoảng năm phút trong cụm “làm xong trong năm phút” của sách dạy nấu ăn như thế nào. Hai mươi người được xem cùng một công thức món trứng và được yêu cầu ghi ngay trên tờ hướng dẫn lúc nào họ sẽ bấm đồng hồ và lúc nào sẽ dừng. Có người cho rằng nếu so tốc độ nấu thì tốt nhất là để mọi người vào bếp thật. Nhưng chúng tôi muốn biết người đọc cùng một câu hiểu đoạn nào là năm phút. Sự chênh lệch giữa người làm nhanh và người làm chậm không phải là điều cần khảo sát. Trong bếp thật, thời gian tìm trứng hay rửa đĩa cũng khác nhau tùy người và sẽ ảnh hưởng đến con số.\nNhiều người bắt đầu tính khi đập trứng, nhưng ý kiến chia làm hai ở điểm kết thúc. Người thì dừng khi tắt bếp, người thì dừng khi đã bày ra đĩa và có thể ăn. Nhóm đầu muốn biết lúc nào rảnh tay để bỏ chảo xuống và làm món tiếp theo. Nhóm sau muốn biết gia đình phải chờ bao lâu sau khi được gọi ra bàn. Có ý kiến rằng ngay cả cùng một người cũng cần thông tin khác nhau khi chuẩn bị cơm hộp buổi sáng và khi dọn bữa tối cho người về muộn.\nCó người phản biện rằng chỉ cần ghi khoảng dài nhất thì người nghĩ tới khoảng ngắn cũng chẳng gặp khó khăn. Chúng tôi thử đưa cách viết ấy cho một người nấu hai món cùng lúc. Người đó nói rốt cuộc vẫn không biết bao giờ chảo trứng mới rảnh. Lập luận “ghi khoảng dài hơn thì không ai phải chờ” chỉ đúng với người muốn biết lúc nào có thể bắt đầu ăn. Ngược lại, nếu chỉ báo chừng nào chảo rảnh, người đang chờ ở bàn vẫn thiếu thông tin về khoảng thời gian còn lại.\nSau khảo sát, chúng tôi sửa hướng dẫn thành “Năm phút đến khi tắt bếp. Bày ra đĩa sau đó.” Cách này không bảo đảm nhà nào cũng mất đúng năm phút. “Thời gian chính xác” mà chúng tôi hỏi từ đầu không phải là một con số tỉ mỉ tới từng giây. Điều đáng quan tâm là độc giả có theo được con số ấy tính từ bước nào đến bước nào hay không. Khi đánh giá một cách diễn đạt ngắn về thời gian, chúng tôi muốn kiểm tra điểm ấy trước."
+          ]
+        },
+        "ko": {
+          "body": [
+            "요리책에 나오는 ‘5분이면 완성’이라는 표현을 읽는 사람들이 어떤 5분을 떠올리는지 조사했다. 스무 명에게 같은 달걀 요리 설명을 보여 주고, 시간을 잰다면 어디서 초시계를 누르고 어디서 멈출지 각자 설명이 적힌 종이에 표시하게 했다. 요리하는 속도를 비교하는 일이니 실제로 부엌에 서게 하는 편이 좋겠다는 의견도 있었다. 하지만 우리가 알아보려는 것은 손이 빠른 사람과 느린 사람의 차이가 아니었다. 같은 문장을 읽었을 때 도대체 어느 구간을 5분이라고 보는지의 차이였다. 실제 부엌에서는 달걀을 찾거나 그릇을 씻는 데 드는 시간도 사람마다 달라, 그 차이까지 수치에 섞여 버린다.\n응답의 대부분은 달걀을 깨는 데서 시작했다. 반면 끝나는 시점에 대해서는 의견이 갈렸다. 불을 끈 때로 보는 사람도 있었고, 그릇에 담아 먹을 수 있게 된 때로 보는 사람도 있었다. 앞쪽에는 언제 냄비에서 손을 떼고 다음 반찬을 만들 수 있는지 알고 싶다는 설명이 있었다. 뒤쪽에는 가족을 식탁으로 부른 뒤 몇 분을 기다리게 할지 알고 싶다는 설명이 있었다. 같은 사람이라도 아침에 도시락을 쌀 때와 밤늦게 돌아오는 사람에게 저녁을 차려 줄 때는 필요한 정보가 달라진다는 의견도 있었다.\n그렇다면 가장 긴 구간을 적어 두면 더 짧게 생각한 사람도 곤란하지 않겠느냐는 반론이 있다. 시험 삼아 음식을 두 가지 동시에 만드는 사람에게 그렇게 적은 설명을 보여 줬더니, 결국 달걀을 조리하던 냄비가 언제 비는지 알 수 없다고 답했다. 더 긴 쪽을 알려 주면 아무도 기다리지 않는다는 논리는 언제 식사를 시작할지 알고 싶은 사람에게만 통한다. 반대로 냄비가 비는 때만 알려 주면 식탁에서 기다리는 사람에게는 또 다른 시간 정보가 빠지게 된다.\n조사를 마친 뒤 설명을 ‘불을 끌 때까지 5분. 그다음에 그릇에 담습니다’라고 고쳐 썼다. 그렇다고 어느 집에서나 5분이라는 시간이 보장되는 것은 아니다. 처음에 문제 삼았던 ‘정확한 시간’은 초 단위까지 자세하게 적은 숫자를 뜻하지 않았다. 그 숫자가 어디서부터 어디까지를 나타내는지 읽는 사람도 알 수 있어야 한다는 것이다. 시간을 나타내는 짧은 표현을 평가할 때는 먼저 그 점을 확인하고 싶다."
+          ]
+        },
+        "id": {
+          "body": [
+            "Kami meneliti apa yang dibayangkan pembaca sebagai lima menit dalam ungkapan «siap dalam lima menit» di buku masak. Kami menunjukkan petunjuk memasak telur yang sama kepada dua puluh orang. Masing-masing diminta menuliskan di lembar itu kapan mereka akan menyalakan dan menghentikan pengukur waktu. Ada juga yang menyarankan agar mereka benar-benar memasak, karena yang dibandingkan dianggap kecepatan memasak. Namun, kami ingin mengetahui hal yang berbeda dari selisih keterampilan memasak. Kami ingin mengetahui rentang mana yang dianggap lima menit oleh pembaca ketika membaca kalimat yang sama. Di dapur sungguhan, waktu untuk mencari telur dan mencuci piring berbeda pada tiap orang, sehingga perbedaan itu pun tercampur dalam angka.\nBanyak peserta memulai hitungan saat memecahkan telur. Akan tetapi, pendapat tentang titik akhir terbelah. Ada yang memilih saat api dimatikan, ada juga yang memilih saat makanan sudah disajikan di piring dan siap disantap. Kelompok pertama menjelaskan bahwa mereka ingin tahu kapan bisa meninggalkan wajan dan mulai mengerjakan hidangan berikutnya. Kelompok kedua ingin tahu berapa menit keluarga akan menunggu setelah dipanggil ke meja makan. Ada pula yang mengatakan bahwa orang yang sama pun memerlukan informasi berbeda ketika menyiapkan bekal pada pagi hari dan ketika menyajikan makan malam untuk orang yang pulang terlambat.\nAda sanggahan bahwa cukup menuliskan rentang terpanjang agar orang yang semula memperkirakan waktu lebih singkat juga tidak kesulitan. Saat kami menunjukkan rentang itu kepada seseorang yang memasak dua hidangan sekaligus, ia menjawab bahwa ia tetap tidak tahu kapan wajan untuk telur bisa dipakai lagi. Anggapan bahwa tidak ada yang perlu menunggu jika dipilih rentang lebih panjang hanya berlaku bagi orang yang ingin tahu kapan mulai makan. Sebaliknya, jika kita hanya memberi tahu kapan wajan tersedia kembali, orang yang menunggu di meja makan masih kekurangan informasi waktu yang lain.\nSeusai penelitian, kami mengubah petunjuknya menjadi «Lima menit sampai api dimatikan. Makanan disajikan di piring setelah itu.» Kalimat ini tidak menjamin waktu tepat lima menit di setiap rumah. «Waktu yang akurat» yang kami persoalkan sejak awal bukanlah angka yang ditulis hingga satuan detik. Yang penting, pembaca bisa mengetahui awal dan akhir rentang yang diwakili angka tersebut. Itulah hal pertama yang ingin kami periksa saat menilai ungkapan singkat mengenai waktu."
+          ]
+        },
+        "th": {
+          "body": [
+            "เราสำรวจว่าคำว่า “ทำเสร็จในห้านาที” ในตำราอาหารทำให้ผู้อ่านนึกถึงห้านาทีช่วงใด เราให้คนยี่สิบคนดูคำอธิบายเมนูไข่เดียวกัน แล้วให้แต่ละคนเขียนลงบนกระดาษแผ่นนั้นว่า หากจับเวลา จะเริ่มกดนาฬิกาตอนไหนและจะหยุดตอนไหน มีเสียงเสนอว่าหากจะเทียบความเร็วในการทำอาหาร ก็ควรให้ลงมือทำจริงในครัว แต่สิ่งที่เราต้องการตรวจสอบไม่ใช่ความแตกต่างระหว่างคนทำเร็วกับคนทำช้า เราต้องการรู้ว่าเมื่ออ่านประโยคเดียวกัน แต่ละคนถือว่าห้านาทีนั้นเริ่มตรงไหนและจบตรงไหน ในครัวจริง เวลาหาไข่หรือเวลาล้างจานของแต่ละคนไม่เท่ากัน และความแตกต่างนั้นก็จะปะปนอยู่ในตัวเลขด้วย\nคำตอบส่วนใหญ่เริ่มที่การตอกไข่ แต่เมื่อถึงจุดสิ้นสุด ความเห็นแตกต่างกัน บางคนบอกว่าเมื่อปิดไฟ บางคนบอกว่าเมื่อจัดใส่จานพร้อมรับประทาน คนกลุ่มแรกอธิบายว่าอยากรู้ว่าเมื่อใดจะวางมือจากหม้อแล้วเริ่มทำกับข้าวอย่างอื่นได้ ส่วนกลุ่มหลังอยากรู้ว่าหลังเรียกครอบครัวมาที่โต๊ะแล้วจะต้องให้รออีกกี่นาที ยังมีความเห็นว่าแม้เป็นคนคนเดียวกัน ข้อมูลที่อยากได้ในตอนเช้าที่ต้องเตรียมข้าวกล่องกับตอนค่ำที่ต้องจัดอาหารให้คนกลับบ้านดึกก็เปลี่ยนไป\nมีคนโต้แย้งว่าถ้าเขียนช่วงที่ยาวที่สุดไว้ก่อน คนที่คิดว่าช่วงนั้นสั้นกว่าก็คงไม่เดือดร้อน เมื่อเราลองให้คนที่ทำอาหารสองอย่างพร้อมกันดู เขาตอบว่าสุดท้ายก็ยังไม่รู้ว่าหม้อทำไข่จะว่างเมื่อใด เหตุผลที่ว่าใช้ช่วงยาวกว่าจะได้ไม่มีใครต้องรอ ใช้ได้เฉพาะกับคนที่อยากรู้ว่าจะเริ่มกินได้ตอนไหน ในทางกลับกัน หากบอกเฉพาะเวลาที่หม้อจะว่าง ก็ยังขาดข้อมูลอีกช่วงสำหรับคนที่รออยู่ที่โต๊ะอาหาร\nหลังสำรวจเสร็จ เราแก้คำอธิบายเป็น “ห้านาทีจนถึงตอนปิดไฟ แล้วจึงจัดใส่จาน” คำนี้ไม่ได้รับประกันว่าทุกบ้านจะใช้เวลาห้านาทีเท่ากัน “เวลาที่แม่นยำ” ซึ่งเราตั้งเป็นคำถามแต่แรก จึงไม่ได้หมายถึงตัวเลขที่ระบุละเอียดถึงวินาที แต่หมายถึงการที่ผู้อ่านรู้ว่าตัวเลขนั้นครอบคลุมตั้งแต่จุดไหนถึงจุดไหน เวลาประเมินถ้อยคำสั้น ๆ ที่บอกเวลา เราอยากตรวจสอบจุดนี้เป็นอันดับแรก"
+          ]
+        },
+        "hi": {
+          "body": [
+            "हमने जाँचा कि रसोई की किताब में ‘पाँच मिनट में तैयार’ पढ़कर लोग किन पाँच मिनटों की कल्पना करते हैं। बीस लोगों को अंडे की एक ही रेसिपी दिखाई और हर व्यक्ति को उसी काग़ज़ पर लिखने को कहा कि समय मापना हो तो घड़ी कहाँ शुरू करेंगे और कहाँ रोकेंगे। किसी ने सुझाव दिया कि खाना बनाने की गति की तुलना करनी है, इसलिए उन्हें सच में रसोई में काम करने देना चाहिए। लेकिन हम तेज़ और धीमे काम करने वालों का अंतर नहीं जानना चाहते थे। हमें यह देखना था कि एक ही वाक्य पढ़कर अलग-अलग लोग किस हिस्से को पाँच मिनट मानते हैं। असली रसोई में अंडा ढूँढ़ने और बर्तन धोने का समय भी हर व्यक्ति का अलग होता है। वह अंतर भी आँकड़ों में मिल जाता।\nअधिकतर लोगों ने अंडा तोड़ने से समय गिना। लेकिन अंत कहाँ था, इस पर राय बँट गई। किसी के लिए आँच बंद करना अंत था, तो किसी के लिए पकवान बर्तन में परोसकर खाने लायक़ हो जाना। पहले समूह का कहना था कि उसे यह जानना था कि पतीले से हाथ हटाकर दूसरा पकवान कब शुरू कर सकते हैं। दूसरे समूह को जानना था कि परिवार को खाने की मेज़ पर बुलाने के बाद कितने मिनट इंतज़ार करवाना पड़ेगा। किसी ने कहा कि एक ही व्यक्ति को सुबह डिब्बे में खाना भरने और रात को देर से घर आने वाले को खाना परोसने के लिए अलग जानकारी चाहिए।\nइस पर आपत्ति हो सकती है कि सबसे लंबा समय लिख दें तो कम समय मानने वालों को भी दिक़्क़त नहीं होगी। हमने ऐसा ही समय दो पकवान एक साथ बनाने वाले को दिखाया। उसने कहा कि इससे भी पता नहीं चलता कि अंडे वाला बर्तन कब खाली होगा। ‘लंबा समय लिखें तो किसी को इंतज़ार नहीं होगा’ का तर्क केवल उनके लिए ठीक है जो जानना चाहते हैं कि खाना कब शुरू हो सकेगा। उलटे, अगर केवल बर्तन खाली होने का समय बताएँ तो मेज़ पर इंतज़ार कर रहे लोगों को एक और समय की जानकारी नहीं मिलेगी।\nजाँच के बाद हमने निर्देश इस तरह लिखे, ‘आँच बंद करने तक पाँच मिनट। परोसना उसके बाद है।’ इससे हर घर में पाँच मिनट लगने की गारंटी नहीं मिलती। ‘सही समय’ से हमारा मतलब शुरू से सेकंड तक लिखा हुआ आँकड़ा नहीं था। ज़रूरी बात यह है कि पाठक समझ सके यह संख्या किस बिंदु से किस बिंदु तक का समय बताती है। समय बताने वाली छोटी अभिव्यक्ति को परखते हुए मैं सबसे पहले यही देखना चाहता हूँ।"
+          ]
+        },
+        "bn": {
+          "body": [
+            "রান্নার বইয়ের ‘পাঁচ মিনিটে তৈরি’ কথাটি পড়ে পাঠকেরা কোন পাঁচ মিনিট কল্পনা করেন, তা আমরা খতিয়ে দেখলাম। কুড়িজনকে একই ডিমের পদ তৈরির নির্দেশনা দেখিয়ে বললাম, সময় মাপতে হলে কোথায় ঘড়ি চালু করবেন আর কোথায় থামাবেন, কাগজটিতে লিখে দিন। কেউ কেউ বললেন, রান্না করার গতি তুলনা করতে হলে তাঁদের সত্যিই রান্নাঘরে দাঁড় করানো ভালো। কিন্তু আমরা দ্রুত আর ধীরে কাজ করা মানুষের পার্থক্য যাচাই করতে চাইনি। একই বাক্য পড়ে তাঁরা কোন কাজের শুরু থেকে কোন কাজের শেষ পর্যন্ত পাঁচ মিনিট ধরেন, সেই পার্থক্যই জানতে চেয়েছিলাম। সত্যিকারের রান্নাঘরে ডিম খুঁজতে বা থালা ধুতে কত সময় লাগে, তা ব্যক্তিভেদে বদলায়। সেই পার্থক্যও মাপা সংখ্যায় মিশে যেত।\nবেশির ভাগের উত্তরে ডিম ভাঙার সময় থেকে গণনা শুরু হয়েছে। কিন্তু কোথায় শেষ হবে, তা নিয়ে মতভেদ ছিল। কেউ ধরে নিয়েছেন চুলা বন্ধ করার সময়, অন্যরা ধরেছেন পাত্রে তুলে খাওয়ার উপযোগী করার সময়। প্রথম দলের কেউ বলেছেন, কখন প্যান ছেড়ে পরের পদটি শুরু করতে পারবেন, তা জানতে চান। দ্বিতীয় দলের কেউ বলেছেন, পরিবারের লোকদের খাবার টেবিলে ডাকার পর কতক্ষণ অপেক্ষা করাতে হবে, তা জানতে চান। কেউ আরও বলেছেন, একই মানুষেরও সকালে খাবারের বাক্স তৈরি করার সময় আর রাতে দেরি করে বাড়ি ফেরা কাউকে রাতের খাবার দেওয়ার সময় আলাদা তথ্য দরকার হয়।\nতাহলে সবচেয়ে দীর্ঘ সময়টিই লিখে দিলে, যাঁরা কম সময় ধরেছিলেন তাঁদেরও সমস্যা হবে না, এমন আপত্তি ওঠে। পরীক্ষা করে একসঙ্গে দুই পদ রান্না করেন এমন একজনকে তা দেখালে তিনি বললেন, ডিমের প্যানটি কখন খালি হবে, তা শেষ পর্যন্ত বোঝা যাচ্ছে না। বেশি সময় ধরে নিলে কাউকে অপেক্ষা করতে হবে না, এই যুক্তি শুধু তাঁদের জন্য খাটে, যাঁরা কখন খাওয়া শুরু করতে পারবেন সেটি জানতে চান। উল্টো দিকে, শুধু প্যান খালি হওয়ার সময় বললে খাবার টেবিলে যাঁরা অপেক্ষা করেন, তাঁদের দরকারি পরের সময়টির হিসাব পাওয়া যাবে না।\nসমীক্ষা শেষে নির্দেশনাটি আমরা এভাবে লিখলাম, ‘চুলা বন্ধ করা পর্যন্ত পাঁচ মিনিট। তার পর পাত্রে তুলে পরিবেশন করুন।’ এতে সব বাড়িতেই ঠিক পাঁচ মিনিট লাগবে, এমন নিশ্চয়তা হয় না। শুরুতে যে ‘সঠিক সময়’ নিয়ে প্রশ্ন তুলেছিলাম, তার অর্থ সেকেন্ড পর্যন্ত নিখুঁত করে সংখ্যা লেখা ছিল না। সংখ্যাটি কোন শুরু আর কোন শেষকে জুড়ছে, তা পাঠক যেন বুঝে নিতে পারেন। সময় বোঝানো ছোট কোনো বাক্য বিচার করতে গেলে প্রথমে সেটিই যাচাই করা দরকার।"
+          ]
+        },
+        "my": {
+          "body": [
+            "ချက်ပြုတ်နည်းစာအုပ်ထဲရှိ “ငါးမိနစ်အတွင်း ပြီးသည်” ဟူသော စကားကို ဖတ်သူက ဘယ်အချိန်ပိုင်းကို ငါးမိနစ်ဟု တွေးမိသလဲ လေ့လာခဲ့သည်။ လူနှစ်ဆယ်ကို ကြက်ဥဟင်းတစ်မျိုးတည်း၏ လုပ်နည်းကို ပြပြီး အချိန်တိုင်းမည်ဆိုလျှင် နာရီကို ဘယ်အချိန် စဖိ၍ ဘယ်အချိန်တွင် ရပ်မည်ကို ထိုစာရွက်ပေါ်တွင် တစ်ဦးစီ ရေးခိုင်းခဲ့သည်။ ဟင်းချက်မြန်နှုန်းကို နှိုင်းမည်ဆိုတော့ မီးဖိုချောင်ထဲ၌ တကယ်ချက်ခိုင်းတာ ပိုကောင်းမည်ဟု ပြောသူလည်း ရှိခဲ့သည်။ သို့သော် ကျွန်ုပ်တို့ စစ်ဆေးချင်သည်မှာ အလုပ်မြန်သူနှင့် နှေးသူ၏ ကွာခြားချက် မဟုတ်ပါ။ တူညီသော စာကြောင်းကို ဖတ်သောအခါ မူလကတည်းက ဘယ်အချိန်မှ ဘယ်အချိန်အထိကို ငါးမိနစ်ဟု သတ်မှတ်သလဲဆိုသည့် ကွာခြားချက် ဖြစ်သည်။ တကယ့် မီးဖိုချောင်တွင် ကြက်ဥရှာချိန်ရော ပန်းကန်ဆေးချိန်ပါ တစ်ယောက်နှင့်တစ်ယောက် မတူရာ ထိုကွာခြားချက်များပါ ကိန်းဂဏန်းထဲ ရောပါသွားမည်။\nအဖြေ အများစုတွင် ကြက်ဥခွဲချိန်မှ စခဲ့သည်။ အဆုံးသတ်ချိန်မှာမူ သဘောကွဲကြသည်။ မီးပိတ်သည့်အချိန်ဟု ဆိုသူများ ရှိသလို ပန်းကန်ထဲပြင်ဆင်ပြီး စားနိုင်သည့်အချိန်ဟု ဆိုသူလည်း ရှိသည်။ ပထမအုပ်စုက အိုးကို လက်လွှတ်၍ နောက်ဟင်းတစ်မျိုး စလုပ်နိုင်မည့်အချိန်ကို သိလိုသည်ဟု ရှင်းပြသည်။ ဒုတိယအုပ်စုကမူ မိသားစုကို ထမင်းစားပွဲဆီ ခေါ်ပြီးမှ မိနစ်မည်မျှ ထပ်စောင့်ခိုင်းရမည်ကို သိလိုသည်။ တစ်ဦးတည်းမှာပင် ထမင်းဘူးပြင်ရသော မနက်နှင့် အိမ်ပြန်နောက်ကျသူအတွက် ညစာပြင်ရသော ညတို့တွင် သိလိုသည့်အချက် ပြောင်းသည်ဟု ပြောသူလည်း ရှိခဲ့သည်။\nသို့ဖြစ်၍ အရှည်ဆုံး အချိန်အပိုင်းအခြားကို ရေးပြထားလျှင် တိုမည်ဟု ထင်ထားသူလည်း အခက်မတွေ့နိုင်တော့ဟု ကန့်ကွက်သူ ရှိသည်။ ဟင်းနှစ်မျိုး တစ်ပြိုင်နက် ချက်သူကို ထိုသို့ ရေးပြလိုက်သည့်အခါ ကြက်ဥချက်နေသည့်အိုး ဘယ်တော့ လွတ်မည်ကို မသိရသေးဟု ဖြေသည်။ အချိန်ပိုရှည်တာကို သတ်မှတ်ပေးလျှင် ဘယ်သူမှ မစောင့်ရဟူသော အကြောင်းပြချက်သည် စစားရမည့်အချိန်ကို သိချင်သူအတွက်သာ အကျုံးဝင်သည်။ အပြန်အလှန်အားဖြင့် အိုးလွတ်မည့်အချိန်ကိုသာ အသိပေးလျှင် ထမင်းစားပွဲမှာ စောင့်နေသူအတွက် နောက်အချိန်တစ်ခု ကျန်နေပြန်မည်။\nလေ့လာမှု ပြီးသောအခါ “မီးပိတ်သည်အထိ ငါးမိနစ်။ ထို့နောက်မှ ပန်းကန်ထဲ ပြင်ပါ” ဟု လုပ်နည်းကို ပြန်ရေးခဲ့သည်။ ဤသို့ ရေးခြင်းသည် အိမ်တိုင်းတွင် အတိအကျ ငါးမိနစ်ကြာမည်ဟု အာမခံခြင်း မဟုတ်ပါ။ အစကတည်းက ပြဿနာအဖြစ် တင်ပြခဲ့သော “တိကျသောအချိန်” ဆိုသည်မှာ စက္ကန့်အထိ အသေးစိတ်ရေးထားသည့် ကိန်းဂဏန်းကို မဆိုလိုခဲ့ပါ။ ထိုကိန်းဂဏန်းက မည်သည့်နေရာမှ မည်သည့်နေရာအထိကို ဆိုလိုကြောင်း စာဖတ်သူလည်း လိုက်၍ သိနိုင်စေရန် ဖြစ်သည်။ အချိန်ဖော်ပြသည့် စကားတိုကို အကဲဖြတ်သည့်အခါ ထိုအချက်ကို အရင် စစ်ဆေးချင်သည်။"
+          ]
+        },
+        "zh": {
+          "body": [
+            "我们调查了读者看到食谱上的“五分钟就能做好”时，在心里是怎样理解这五分钟的。我们给二十个人看同一份鸡蛋料理的做法，请他们各自在纸上写下会从哪里开始计时、到哪里停止。有人认为，既然要比较做菜的速度，更应该让大家实际下厨。但我们想知道的是，看到同一句话的人究竟把哪一段当作五分钟。谁做得快、谁做得慢并非调查重点。在实际的厨房里，找鸡蛋和洗盘子的时间也因人而异，这些差别会混入结果。\n很多人从打鸡蛋时开始计时，终点却意见不一。有人以关火为终点，有人以装盘、可以开吃为终点。前者说想知道何时可以放下锅去做下一道菜；后者说想知道叫家人来吃饭后，还要让他们等几分钟。也有人指出，同一个人早上准备便当和晚上给晚归的人做晚饭时，所需要的信息也会不同。\n有人反驳说，只写最长的一段，把时间想得较短的人应该也不会有困难。我们把这种写法给同时做两道菜的人看，对方说，自己还是不知道煎鸡蛋的锅何时能腾出来。“写长一点就不会让人等”的道理，只适用于想知道何时能开吃的人。反过来，如果只告诉大家何时能腾出锅，坐在餐桌边等开饭的人仍不知道还要多久。\n调查结束后，我们把说明改为“到关火为止需要五分钟，装盘另计”。这并不能保证每家都恰好用五分钟。我们一开始追问的“准确时间”，不是一个精确到秒的数字，而是读者能不能判断这个数字从哪一步算到哪一步。评价简短的时间表述时，我们想先确认这一点。"
+          ]
+        },
+        "zh2": {
+          "body": [
+            "我們調查了讀者看到食譜上的“五分鐘就能做好”時，在心裡是怎樣理解這五分鐘的。我們給二十個人看同一份雞蛋料理的做法，請他們各自在紙上寫下會從哪裡開始計時、到哪裡停止。有人認為，既然要比較做菜的速度，更應該讓大家實際下廚。但我們想知道的是，看到同一句話的人究竟把哪一段當作五分鐘。誰做得快、誰做得慢並非調查重點。在實際的廚房裡，找雞蛋和洗盤子的時間也因人而異，這些差別會混入結果。\n很多人從打雞蛋時開始計時，終點卻意見不一。有人以關火為終點，有人以裝盤、可以開吃為終點。前者說想知道何時可以放下鍋去做下一道菜；後者說想知道叫家人來吃飯後，還要讓他們等幾分鐘。也有人指出，同一個人早上準備便當和晚上給晚歸的人做晚飯時，所需要的資訊也會不同。\n有人反駁說，只寫最長的一段，把時間想得較短的人應該也不會有困難。我們把這種寫法給同時做兩道菜的人看，對方說，自己還是不知道煎雞蛋的鍋何時能騰出來。“寫長一點就不會讓人等”的道理，只適用於想知道何時能開吃的人。反過來，如果只告訴大家何時能騰出鍋，坐在餐桌邊等開飯的人仍不知道還要多久。\n調查結束後，我們把說明改為“到關火為止需要五分鐘，裝盤另計”。這並不能保證每家都恰好用五分鐘。我們一開始追問的“準確時間”，不是一個精確到秒的數字，而是讀者能不能判斷這個數字從哪一步算到哪一步。評價簡短的時間表述時，我們想先確認這一點。"
           ]
         }
-      ]
+      }
     },
     {
       "id": "N2-D-U-0011",

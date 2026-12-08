@@ -98,7 +98,12 @@ const bankOf = (level: string, daimon: Daimon): BankUnit[] => BANK_BY.get(`${lev
 const BANK_INDEX = new Map(BANK.map((b) => [b.id, b] as const));
 // 知識バンクid(kb-NNNNNN) → 級。skillWeight等、状態キーだけから難易度を逆引きしたい呼び出し元向け。
 const BANK_LEVEL = new Map(BANK.map((b) => [b.id, b.level] as const));
-type UpperChoice = BankUnit & {
+type SynonymTranslations = {
+  sentenceTr?: Record<string, string>;
+  answerTr?: Record<string, string>;
+  choicesTr?: Record<string, string[]>;
+};
+type UpperChoice = BankUnit & SynonymTranslations & {
   sentence?: string; underline?: string; prompt?: string; orderSentence?: string;
 };
 const UPPER_CHOICES = UPPER_CHOICE_BANK as UpperChoice[];
@@ -305,6 +310,19 @@ export function build4Choices(answer: string, pool: string[], rng: Rng): { choic
   return shuffleChoices([answer, ...picked].slice(0, 4), 0, rng);
 }
 
+function synonymQuestionTranslations(source: { answer: string; choices: string[] } & SynonymTranslations, choices: string[]) {
+  const langs = new Set([...Object.keys(source.answerTr ?? {}), ...Object.keys(source.choicesTr ?? {})]);
+  const choiceTransTr: Record<string, (string | undefined)[]> = {};
+  for (const lang of langs) {
+    const translated = source.choicesTr?.[lang];
+    const answer = source.answerTr?.[lang];
+    choiceTransTr[lang] = choices.map((choice) => choice === source.answer && answer
+      ? answer
+      : translated?.[source.choices.indexOf(choice)]);
+  }
+  return { synonymSentenceTr: source.sentenceTr, choiceTransTr };
+}
+
 // 漢字読み・表記のヘッダー表示専用タグ。「（漢字/N4）」等＝この大問は漢字(class=kanji)/カタカナ(class=katakana)で級が決まることを可視化。
 // itemId(=状態/採点キー)は変えず、表示文字列にだけ付ける。級は漢字級(testLevel)/語彙級(katakana)。
 function kanjiLevelTag(unit: string): string {
@@ -340,12 +358,17 @@ export function questionForUnit(unit: string, rng: Rng = Math.random, useMock = 
   const upper = UPPER_BY_ID.get(unit);
   if (upper) {
     if (exactProblemId && exactProblemId !== upper.id) return null;
+    const { choices, answerIndex } = build4Choices(upper.answer, upper.choices, rng);
+    const synonymTr = upper.daimon === 'synonym' && Object.keys(upper.sentenceTr ?? {}).length
+      ? synonymQuestionTranslations(upper, choices) : {};
     return {
       itemId: unit, problemId: upper.id, prompt: upper.prompt ?? upper.stem ?? '', question: upper.question,
       format: DAIMON_QFORMAT[upper.daimon],
-      ...build4Choices(upper.answer, upper.choices, rng),
+      choices, answerIndex,
       ...(upper.sentence ? { example: underlineSegments(upper.sentence, upper.underline ?? '') } : {}),
-      orderSentence: upper.orderSentence, saveRef: upperQuestionRef(unit),
+      orderSentence: upper.orderSentence, orderMeaningTr: upper.explainTr,
+      promptTransTr: upper.promptTr, answerTransTr: upper.daimon === 'usage' ? upper.answerTr : undefined,
+      ...synonymTr, saveRef: upperQuestionRef(unit),
     };
   }
   // useMock=模試: 用法は模試専用プール(初見)を優先。無ければ学習バンクへフォールバック。
@@ -370,7 +393,7 @@ export function questionForUnit(unit: string, rng: Rng = Math.random, useMock = 
     const og = exactProblemId ? ogPool.find((problem) => problem.id === exactProblemId) : ogPool[Math.floor(rng() * ogPool.length)];
     if (!og) return null;
     const { choices, answerIndex } = build4Choices(og.answer, og.choices, rng);
-    return { itemId: unit, problemId: og.id, idLabel: og.id + kanjiLevelTag(unit), prompt: '', example: underlineSegments(og.sentence, og.underline), furi: SENTENCE_FURI[og.id], furiTarget: og.underline, question: '下線の言葉を漢字・カタカナで書くと？', format: 'orthography', choices, answerIndex, saveRef: saveRefForTestedReading(og.answer, og.underline, vocabOf(og)) };
+    return { itemId: unit, problemId: og.id, idLabel: og.id + kanjiLevelTag(unit), prompt: '', example: underlineSegments(og.sentence, og.underline), furi: SENTENCE_FURI[og.id], furiTarget: og.underline, question: '下線の言葉を漢字・カタカナで書くと？', format: 'orthography', choices, answerIndex, promptTransTr: og.sentenceTr, saveRef: saveRefForTestedReading(og.answer, og.underline, vocabOf(og)) };
   }
   // 漢字読み=固定問題集(公式形式・文中の漢字を下線→読み方を4択)。prompt空・exampleに下線付き文。
   // useMock=模試: 模試専用プール(初見)から。無ければ学習プールへフォールバック。1語複数問は rng で1つ選ぶ(多様化)。
@@ -379,7 +402,7 @@ export function questionForUnit(unit: string, rng: Rng = Math.random, useMock = 
     const kr = exactProblemId ? krPool.find((problem) => problem.id === exactProblemId) : krPool[Math.floor(rng() * krPool.length)];
     if (!kr) return null;
     const { choices, answerIndex } = build4Choices(kr.answer, kr.choices, rng);
-    return { itemId: unit, problemId: kr.id, idLabel: kr.id + kanjiLevelTag(unit), prompt: '', example: underlineSegments(kr.sentence, kr.underline), furi: SENTENCE_FURI[kr.id], furiTarget: kr.underline, noTargetRuby: true, question: '下線の言葉の読み方は？', format: 'reading', choices, answerIndex, saveRef: saveRefForTestedReading(kr.underline, kr.answer, vocabOf(kr)) };
+    return { itemId: unit, problemId: kr.id, idLabel: kr.id + kanjiLevelTag(unit), prompt: '', example: underlineSegments(kr.sentence, kr.underline), furi: SENTENCE_FURI[kr.id], furiTarget: kr.underline, noTargetRuby: true, question: '下線の言葉の読み方は？', format: 'reading', choices, answerIndex, promptTransTr: kr.sentenceTr, saveRef: saveRefForTestedReading(kr.underline, kr.answer, vocabOf(kr)) };
   }
   // 文脈規定=固定問題集(全内容語のオリジナル文＋非競合誤答)。
   // useMock=模試: 文脈規定も模試専用プール(初見)から。無ければ学習プールへフォールバック。
@@ -400,16 +423,7 @@ export function questionForUnit(unit: string, rng: Rng = Math.random, useMock = 
     const { choices, answerIndex } = build4Choices(sy.answer, sy.choices, rng);
     // 回答後の復習: 本文の意味(synonymSentence)＋各選択肢の意味。choicesEn/Ne は content の choices と同順なので
     // 表示順(shuffle後の choices)へ JA文字列で引き直す(誤答も正当な日本語ゆえ訳あり)。
-    // 各言語について choices(表示順)へ JA文字列で訳を引き直す(誤答も正当な日本語ゆえ訳あり)。lang は content にある言語すべて。
-    const trLangs = new Set<string>([...Object.keys(sy.answerTr ?? {}), ...Object.keys(sy.choicesTr ?? {})]);
-    const choiceTransTr: Record<string, (string | undefined)[]> = {};
-    for (const l of trLangs) {
-      const m = new Map<string, string>();
-      if (sy.answerTr?.[l]) m.set(sy.answer, sy.answerTr[l]);
-      (sy.choices ?? []).forEach((c: string, i: number) => { const v = sy.choicesTr?.[l]?.[i]; if (v) m.set(c, v); });
-      choiceTransTr[l] = choices.map((c) => m.get(c));
-    }
-    const syX = { synonymSentenceTr: sy.sentenceTr, choiceTransTr };
+    const syX = synonymQuestionTranslations(sy, choices);
     // N4公式=文レベル: 提示文と「だいたい同じ意味の文」を4文から選ぶ(選択肢が文)。
     // stem/選択肢のカッコふりがなは RubyText が自動でルビ化する(用法と同じ描画経路)。
     if (sy.stem) {

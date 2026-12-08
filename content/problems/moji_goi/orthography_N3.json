@@ -3,7 +3,18 @@
   "daimon": "orthography",
   "level": "N3",
   "languages": [
-    "ja"
+    "bn",
+    "en",
+    "hi",
+    "id",
+    "ja",
+    "ko",
+    "my",
+    "ne",
+    "th",
+    "vi",
+    "zh",
+    "zh2"
   ],
   "items": [
     {
@@ -22521,14 +22532,49 @@
     {
       "id": "N3-V-H-1877",
       "vocabId": "n3-v-1971",
-      "sentence": "畑に種をまく。",
+      "sentence": "庭に水をまく。",
       "underline": "まく",
       "answer": "撒く",
       "choices": [
         "撤く",
         "散く",
         "摘く"
-      ]
+      ],
+      "i18n": {
+        "bn": {
+          "sentence": "আমি বাগানে জল ছিটাই।"
+        },
+        "en": {
+          "sentence": "I sprinkle water in the garden."
+        },
+        "hi": {
+          "sentence": "मैं बगीचे में पानी छिड़कता हूँ।"
+        },
+        "id": {
+          "sentence": "Saya memercikkan air di halaman."
+        },
+        "ko": {
+          "sentence": "마당에 물을 뿌립니다."
+        },
+        "my": {
+          "sentence": "ခြံထဲမှာ ရေဖြန်းပါတယ်။"
+        },
+        "ne": {
+          "sentence": "म आँगनमा पानी छर्कन्छु।"
+        },
+        "th": {
+          "sentence": "ฉันพรมน้ำในสวน"
+        },
+        "vi": {
+          "sentence": "Tôi rảy nước trong sân."
+        },
+        "zh": {
+          "sentence": "我在院子里洒水。"
+        },
+        "zh2": {
+          "sentence": "我在院子裡灑水。"
+        }
+      }
     },
     {
       "id": "N3-V-H-1878",

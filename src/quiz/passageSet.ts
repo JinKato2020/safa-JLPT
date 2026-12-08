@@ -55,7 +55,7 @@ interface ReadingRaw {
   figure?: Figure;
 }
 
-function releasedTableFigure(body: string): Figure | undefined {
+export function readingTableFigure(body: string): Figure | undefined {
   const blocks: FigureBlock[] = [];
   let text: string[] = [];
   let table: string[][] = [];
@@ -84,7 +84,7 @@ function releasedTableFigure(body: string): Figure | undefined {
 /** reading.json の1エントリを PassageSet に写像（データ改変なし）。情報検索は figure/table と設問の解説も持ち越す。 */
 export function readingToSet(p: ReadingRaw): PassageSet {
   const level = p.level as Level;
-  const figure = p.figure ?? (isUpperLevel(level) && p.subtype === 'joho' ? releasedTableFigure(p.body ?? '') : undefined);
+  const figure = p.figure ?? (isUpperLevel(level) && p.subtype === 'joho' ? readingTableFigure(p.body ?? '') : undefined);
   return {
     id: p.id,
     level,

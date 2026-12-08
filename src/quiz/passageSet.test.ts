@@ -1,7 +1,7 @@
 import { test } from 'node:test';
 import assert from 'node:assert/strict';
 import { READING as reading } from '../data'; // 旧 exam/reading.json 相当(rehydrate由来)
-import { readingToSet, presentPassageSet, gradeSet, type SetQuestion } from './passageSet';
+import { readingTableFigure, readingToSet, presentPassageSet, gradeSet, type SetQuestion } from './passageSet';
 import { presentListeningQuestions, shuffleChoices } from './choiceOrder';
 import { exactHighlightHits } from './highlight';
 
@@ -24,6 +24,16 @@ test('読解の図表も出題時に並べ、同じセットで採点・見直�
   assert.equal(gradeSet([shown.answerIndex], exam.questions).correctCount, 1);
   assert.equal(shown.sourceIndices?.[shown.answerIndex], 2);
   assert.deepEqual(set.questions[0].choices, ['甲', '乙', '丙']);
+});
+
+test('情報検索の図表訳でも、案内と料金表の順序を保つ', () => {
+  const body = 'Pay at check-in.\n|Category|Fee|\n|---|---|\n|Local|800 yen|\n|Other|1100 yen|\nBring your own bags.';
+  assert.deepEqual(readingTableFigure(body)?.blocks, [
+    { type: 'notice', lines: ['Pay at check-in.'] },
+    { type: 'table', table: { columns: ['Category', 'Fee'], rows: [['Local', '800 yen'], ['Other', '1100 yen']] } },
+    { type: 'notice', lines: ['Bring your own bags.'] },
+  ]);
+  assert.equal(readingTableFigure('Pay at check-in.'), undefined);
 });
 
 test('紙で読む肢は並べ替え、音声番号と統合理解の共通候補は維持する', () => {

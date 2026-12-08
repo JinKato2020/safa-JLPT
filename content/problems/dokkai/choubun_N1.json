@@ -3,7 +3,18 @@
   "level": "N1",
   "daimon": "choubun",
   "languages": [
-    "ja"
+    "bn",
+    "en",
+    "hi",
+    "id",
+    "ja",
+    "ko",
+    "my",
+    "ne",
+    "th",
+    "vi",
+    "zh",
+    "zh2"
   ],
   "items": [
     {
@@ -725,7 +736,108 @@
           ],
           "evidence": [
             "それとも、冷めた椀を出したくないという私の用事を引き受けてくれたのか。"
-          ]
+          ],
+          "i18n": {
+            "en": {
+              "q": "What is the second way of looking at it that the writer agreed with?",
+              "choices": [
+                "The cousin had already prepared a bowl for the late guest before the writer left the table.",
+                "The cousin changed how the soup was served but carried on the writer’s aim of serving it hot.",
+                "The cousin took the job away, leaving more work reheating the bowl the writer had prepared.",
+                "At the writer’s request, the cousin served everyone in the same order."
+              ]
+            },
+            "ne": {
+              "q": "‘यो दोस्रो दृष्टिकोण’ भन्नाले कस्तो बुझाइ जनाउँछ?",
+              "choices": [
+                "म उठ्नुअघि नै मेरा दाजुभाइले ढिलो आउने पाहुनाको कचौरा तयार पारिसकेका थिए।",
+                "पस्किने तरिका बदले पनि मेरा दाजुभाइले झोल तातै दिने मेरो इच्छा पूरा गर्ने जिम्मा लिए।",
+                "मेरा दाजुभाइले काम खोसेकाले मैले तयार पारेका कचौराका झोल फेरि तताउने झन्झट बढ्यो।",
+                "मैले पहिल्यै अनुरोध गरेकाले मेरा दाजुभाइले उही क्रममा सबैको कचौरामा झोल बाँडे।"
+              ]
+            },
+            "vi": {
+              "q": "‘Cách hiểu thứ hai’ là cách hiểu như thế nào?",
+              "choices": [
+                "Người anh em họ đã chuẩn bị bát cho khách đến muộn từ trước khi tôi rời chỗ ngồi.",
+                "Dù thay đổi cách chia canh, người anh em họ vẫn tiếp nối mong muốn của tôi là dọn canh khi còn nóng.",
+                "Vì người anh em họ giành mất việc nên tôi phải mất công hâm lại canh trong bát đã chuẩn bị.",
+                "Do tôi đã nhờ trước nên người anh em họ múc canh cho mọi người theo đúng thứ tự cũ."
+              ]
+            },
+            "ko": {
+              "q": "‘이 해석’은 어떤 해석인가?",
+              "choices": [
+                "내가 자리에서 일어나기 전에 사촌이 늦게 오는 손님의 그릇을 이미 준비해 두었다는 해석이다.",
+                "사촌이 국을 돌리는 방식을 바꾸고도 따뜻하게 대접하고 싶다는 내 바람을 이어받았다는 해석이다.",
+                "사촌이 일을 가로채는 바람에 내가 준비한 그릇의 국을 다시 데울 수고가 늘었다는 해석이다.",
+                "내가 먼저 부탁해 두었기 때문에 사촌이 같은 순서로 모두의 그릇에 국을 떴다는 해석이다."
+              ]
+            },
+            "id": {
+              "q": "Apa yang dimaksud dengan «pandangan kedua»?",
+              "choices": [
+                "Sebelum penulis meninggalkan meja, sepupunya sudah menyiapkan mangkuk untuk tamu yang terlambat.",
+                "Sekalipun cara membagikan sup berbeda, sepupunya meneruskan keinginan penulis untuk menyajikan sup selagi hangat.",
+                "Karena sepupunya mengambil alih tugas, penulis harus bersusah payah menghangatkan kembali isi mangkuk yang sudah disiapkan.",
+                "Karena sudah diminta sebelumnya oleh penulis, sepupunya membagikan sup ke mangkuk setiap orang menurut urutan yang sama."
+              ]
+            },
+            "th": {
+              "q": "“มุมมองอย่างหลัง” หมายถึงมุมมองแบบใด",
+              "choices": [
+                "มองว่าลูกพี่ลูกน้องเตรียมชามสำหรับแขกที่มาช้าไว้แล้วก่อนฉันจะลุกจากที่",
+                "มองว่าแม้ลูกพี่ลูกน้องจะเปลี่ยนวิธีแจก แต่ก็สานต่อความตั้งใจของฉันที่จะเสิร์ฟซุปร้อน ๆ",
+                "มองว่าลูกพี่ลูกน้องแย่งงานไป ทำให้ฉันต้องเสียเวลาอุ่นชามที่เตรียมไว้ใหม่",
+                "มองว่าเพราะฉันขอไว้ก่อน ลูกพี่ลูกน้องจึงตักซุปแจกทุกคนตามลำดับเดิม"
+              ]
+            },
+            "hi": {
+              "q": "‘दूसरे विचार’ में स्थिति को कैसे देखा गया है?",
+              "choices": [
+                "मेरे उठने से पहले कुज़िन ने देर से आने वाले मेहमान की कटोरी तैयार कर रखी थी।",
+                "परोसने का ढंग बदलकर भी कुज़िन ने गर्म सूप देने की मेरी इच्छा को आगे बढ़ाया।",
+                "कुज़िन ने काम छीन लिया, इसलिए मेरी पहले से तैयार कटोरियाँ फिर गरम करने की मेहनत बढ़ गई।",
+                "मैंने पहले से कहा था, इसलिए कुज़िन ने सभी की कटोरियों में उसी क्रम से सूप बाँटा।"
+              ]
+            },
+            "bn": {
+              "q": "‘দ্বিতীয় ব্যাখ্যাটি’ কোন দৃষ্টিভঙ্গিকে বোঝায়?",
+              "choices": [
+                "আমি টেবিল ছেড়ে ওঠার আগেই আমার আত্মীয় দেরিতে আসা অতিথির বাটি প্রস্তুত করে রেখেছিল।",
+                "আমার আত্মীয় পরিবেশনের ধরন বদলালেও গরম ঝোল দেওয়ার যে ইচ্ছে আমার ছিল, সেটিই ধরে রেখেছিল।",
+                "আমার আত্মীয় কাজ কেড়ে নিয়েছিল বলে আমার সাজানো বাটিগুলো আবার গরম করার কাজ বেড়েছিল।",
+                "আমি আগেই বলে রেখেছিলাম বলে আমার আত্মীয় একই ক্রমে সবার বাটিতে ঝোল ঢেলেছিল।"
+              ]
+            },
+            "my": {
+              "q": "“နောက်ဆုံးအမြင်” က မည်သည့် အမြင်ကို ဆိုလိုသနည်း။",
+              "choices": [
+                "မိမိ မထမီကတည်းက ဝမ်းကွဲက နောက်ကျလာမည့် ဧည့်သည်အတွက် ပန်းကန် ကြိုပြင်ထားပြီးဖြစ်သည်ဟူသော အမြင်။",
+                "ဝမ်းကွဲသည် ခွဲဝေနည်းကို ပြောင်းခဲ့သော်လည်း ပူပူနွေးနွေး ပေးလိုသော ကျွန်ုပ်၏ ဆန္ဒကို ဆက်လက် ဖြည့်ဆည်းခဲ့သည်ဟူသော အမြင်။",
+                "ဝမ်းကွဲက အလုပ်ကို လုယူခဲ့သဖြင့် မိမိပြင်ထားသော ဟင်းရည်ပန်းကန်ကို ပြန်နွှေးရမည့် အလုပ် ပိုလာသည်ဟူသော အမြင်။",
+                "မိမိ အရင်တောင်းဆိုခဲ့သောကြောင့် ဝမ်းကွဲက တူညီသော အစဉ်အတိုင်း လူတိုင်းကို ဟင်းရည်ခပ်ပေးသည်ဟူသော အမြင်။"
+              ]
+            },
+            "zh": {
+              "q": "“后一种看法”指怎样的看法？",
+              "choices": [
+                "表亲在我起身离开前，就已经为晚到的客人准备好了汤碗。",
+                "表亲虽然换了一种分汤的方式，却继承了我想让大家喝上热汤的心意。",
+                "表亲抢走了我的差事，让我不得不多费一道工夫，把备好的汤重新热一遍。",
+                "因为我事先拜托过，表亲才按相同的顺序给每个人盛了汤。"
+              ]
+            },
+            "zh2": {
+              "q": "“後一種看法”指怎樣的看法？",
+              "choices": [
+                "表親在我起身離開前，就已經為晚到的客人準備好了湯碗。",
+                "表親雖然換了一種分湯的方式，卻繼承了我想讓大家喝上熱湯的心意。",
+                "表親搶走了我的差事，讓我不得不多費一道工夫，把備好的湯重新熱一遍。",
+                "因為我事先拜託過，表親才按相同的順序給每個人盛了湯。"
+              ]
+            }
+          }
         },
         {
           "id": "N1-D-L-0008-q2",
@@ -746,7 +858,108 @@
           "evidence": [
             "椀を並べる盆そのものが台所に出なくなり",
             "やがて私は集まりの直前になっても、椀の数を母に確かめなくなった。"
-          ]
+          ],
+          "i18n": {
+            "en": {
+              "q": "What change is the writer referring to in the third paragraph?",
+              "choices": [
+                "After they stopped asking how many people there were, they began appointing someone new who could serve the soup before it cooled.",
+                "Because the writer’s procedure had been explained in detail, everyone could hand the bowls out from the tray as fast as the writer.",
+                "Handing over the pot changed the way soup was served, and the writer no longer needed to check the number of people beforehand.",
+                "The writer’s mother took over counting the bowls, and the cousin began checking the name of anyone who arrived late."
+              ]
+            },
+            "ne": {
+              "q": "‘यो परिवर्तन’ भन्नाले के फेरिएको हो?",
+              "choices": [
+                "मान्छे कति जना छन् भनेर सोध्न छाडेपछि तातै बाँड्न सक्ने नयाँ व्यक्तिलाई जिम्मा दिन थालियो।",
+                "लेखकको विधि सबैले विस्तारमा थाहा पाएपछि जसले पनि लेखककै गतिमा थालबाट कचौरा बाँड्न सक्ने भयो।",
+                "भाँडो जिम्मा दिएपछि पस्कने तरिका फेरियो र आगन्तुकको सङ्ख्या पहिल्यै पत्ता लगाउने लेखकको काम पनि हरायो।",
+                "आमाले लेखकको सट्टा कचौरा गन्न थाल्नुभयो र लेखकका दाजुभाइले ढिलो आउनेका नाम पक्का गर्न थाले।"
+              ]
+            },
+            "vi": {
+              "q": "‘Sự thay đổi ấy’ là thay đổi như thế nào?",
+              "choices": [
+                "Sau khi thôi hỏi số người, người viết bắt đầu chỉ định người có thể chia canh khi còn nóng.",
+                "Do quy trình của người viết được phổ biến cặn kẽ, ai cũng có thể chia canh từ khay nhanh như người viết.",
+                "Sau khi giao nồi cho người khác, cách dọn canh thay đổi và việc đếm trước số người để chuẩn bị của người viết cũng không còn.",
+                "Mẹ bắt đầu đếm bát thay người viết, còn người anh em họ bắt đầu kiểm tra tên những người đến muộn."
+              ]
+            },
+            "ko": {
+              "q": "‘이런 변화’란 어떤 변화인가?",
+              "choices": [
+                "사람 수를 묻지 않게 된 뒤, 따뜻할 때 나눠 줄 능력이 있는 사람을 새로 지명하게 된 것이다.",
+                "글쓴이의 절차가 모두에게 자세히 전달되어 누구나 글쓴이와 같은 속도로 쟁반의 국을 나눌 수 있게 된 것이다.",
+                "냄비를 맡긴 뒤 대접하는 방식이 달라졌고, 인원수를 미리 파악해 준비하던 글쓴이의 일도 사라진 것이다.",
+                "어머니가 대신 그릇 수를 세게 되고 사촌은 늦게 온 사람의 이름을 확인하게 된 것이다."
+              ]
+            },
+            "id": {
+              "q": "Perubahan apa yang dimaksud dengan «perubahan ini»?",
+              "choices": [
+                "Setelah berhenti menanyakan jumlah orang, penulis menunjuk orang baru yang bisa membagikan sup selagi hangat.",
+                "Karena prosedur penulis dijelaskan secara rinci kepada semua orang, siapa pun bisa membagikan mangkuk dari nampan secepat penulis.",
+                "Setelah panci dititipkan, cara menyajikan sup berubah dan penulis tidak lagi harus mengetahui jumlah orang sebelumnya.",
+                "Ibu mulai menghitung mangkuk untuk menggantikan penulis dan sepupu mulai memeriksa nama orang yang datang terlambat."
+              ]
+            },
+            "th": {
+              "q": "“การเปลี่ยนแปลงเช่นนี้” หมายถึงการเปลี่ยนแปลงแบบใด",
+              "choices": [
+                "พอเลิกถามจำนวนคน ก็แต่งตั้งคนใหม่ที่แจกได้ทันก่อนซุปเย็น",
+                "พอทุกคนรู้ขั้นตอนละเอียด ก็สามารถยกถาดไปแจกได้เร็วเท่าผู้เขียน",
+                "พอฝากหม้อให้คนอื่น วิธีเสิร์ฟก็เปลี่ยน และผู้เขียนไม่ต้องนับคนให้ครบก่อนอีก",
+                "แม่รับหน้าที่นับชามแทน ส่วนลูกพี่ลูกน้องเริ่มตรวจชื่อคนที่มาช้า"
+              ]
+            },
+            "hi": {
+              "q": "‘यह बदलाव’ किस परिवर्तन की ओर इशारा करता है?",
+              "choices": [
+                "लोगों की संख्या पूछना रोकने के बाद लेखक ने किसी नए व्यक्ति को चुना जो सूप गरम रहते बाँट सके।",
+                "लेखक ने सबको प्रक्रिया विस्तार से बताई, इसलिए कोई भी ट्रे से कटोरियाँ उतनी ही जल्दी बाँट सकता था।",
+                "बर्तन सौंपने के बाद परोसने का तरीका बदल गया और पहले से लोगों की संख्या जानने का लेखक का काम भी ग़ायब हो गया।",
+                "माँ ने लेखक की जगह कटोरियाँ गिननी शुरू कीं और कुज़िन ने देर से आए लोगों के नाम की पुष्टि करनी शुरू की।"
+              ]
+            },
+            "bn": {
+              "q": "‘এ পরিবর্তন’ বলতে কেমন পরিবর্তন বোঝানো হয়েছে?",
+              "choices": [
+                "কতজন আসবেন তা জিজ্ঞেস করা বন্ধ করার পর গরম থাকতে থাকতে পরিবেশন করতে পারেন এমন একজনকে নতুন করে দায়িত্ব দেওয়া শুরু হয়।",
+                "লেখকের পদ্ধতি সবাইকে খুঁটিয়ে জানানোয় যে কেউ লেখকের মতো দ্রুত ট্রে থেকে পরিবেশন করতে পারেন।",
+                "হাঁড়ির দায়িত্ব অন্যকে দেওয়ার পর পরিবেশনের পদ্ধতি বদলেছে, আর লেখকের আগেভাগে লোক গুনে প্রস্তুতি নেওয়ার কাজটিও উঠে গেছে।",
+                "মা বদলে বাটিগুলো গুনতে শুরু করেছেন, আর লেখকের আত্মীয় দেরিতে আসা লোকজনের নাম যাচাই করতে শুরু করেছেন।"
+              ]
+            },
+            "my": {
+              "q": "“ဤအပြောင်းအလဲ” ဆိုသည်မှာ မည်သည့် ပြောင်းလဲမှုနည်း။",
+              "choices": [
+                "လူဦးရေ မမေးတော့သည့်နောက် ပူနေစဉ် ခွဲပေးနိုင်သူကို အသစ် ထပ်ရွေးချယ်လာခြင်း။",
+                "စာရေးသူ၏ လုပ်နည်းကို အားလုံးထံ အသေးစိတ် ရောက်ရှိသဖြင့် မည်သူမဆို စာရေးသူကဲ့သို့ မြန်မြန် ဗန်းဖြင့် လိုက်ဝေနိုင်လာခြင်း။",
+                "အိုးကို အပ်ထားပြီးနောက် ဧည့်ခံပုံ ပြောင်းသွားကာ လူဦးရေ ကြိုရေတွက်ရသော စာရေးသူ၏အလုပ် ပျောက်သွားခြင်း။",
+                "အမေက ပန်းကန်အရေအတွက်ကို အစားထိုး ရေတွက်ပြီး ဝမ်းကွဲက နောက်ကျလာသူများ၏ အမည်ကို စစ်လာခြင်း။"
+              ]
+            },
+            "zh": {
+              "q": "“这样的转变”指怎样的变化？",
+              "choices": [
+                "不再问人数之后，重新指定了一个能趁热把汤分完的人。",
+                "大家详细了解了作者的步骤后，都能以同样的速度用托盘分汤。",
+                "把锅交给别人后，上汤的办法变了，作者也无须事先数齐人数。",
+                "母亲代替作者数碗，表亲则开始确认晚到者的名字。"
+              ]
+            },
+            "zh2": {
+              "q": "“這樣的轉變”指怎樣的變化？",
+              "choices": [
+                "不再問人數之後，重新指定了一個能趁熱把湯分完的人。",
+                "大家詳細瞭解了作者的步驟後，都能以同樣的速度用托盤分湯。",
+                "把鍋交給別人後，上湯的辦法變了，作者也無須事先數齊人數。",
+                "母親代替作者數碗，表親則開始確認晚到者的名字。"
+              ]
+            }
+          }
         },
         {
           "id": "N1-D-L-0008-q3",
@@ -767,7 +980,108 @@
           "evidence": [
             "誰が来ても温かく食べられるという望みを、人数を先に数える以外のやり方で果たせるようになったのである。",
             "やり方が替わっても結果をその場で相手と確かめられる用事だった。"
-          ]
+          ],
+          "i18n": {
+            "en": {
+              "q": "Which example applies what the writer learned from serving soup to one’s own work?",
+              "choices": [
+                "Letting someone who has served the same dish before prepare a special meal in place of the person who checked the ingredients with the guest.",
+                "At gatherings where anyone might be even a little late, serving everyone already waiting first to prevent confusion.",
+                "When stepping away as a trial, scoring the replacement afterward on whether they followed the same procedure as before.",
+                "Giving a replacement at a screening the job of showing first-time visitors to their seats and letting that person decide how to guide them."
+              ]
+            },
+            "ne": {
+              "q": "झोल पस्कँदाको अनुभवबाट सिकेको कुरा आफ्नै काममा अपनाएको उदाहरण कुन हो?",
+              "choices": [
+                "खाने व्यक्तिसँग सामग्रीबारे पक्का गरेका जिम्मेवार व्यक्तिको सट्टा, पहिले उही परिकार बोकेर ल्याएका व्यक्तिले विशेष खाना तयार पार्छन्।",
+                "कोही थोरै पनि ढिलो आउने सम्भावना भएको भेलामा अलमल रोक्न पर्खिरहेका जतिलाई पहिल्यै बाँडिन्छ।",
+                "काम छाडेर परीक्षण गरेको दिन, काम गर्न लगाएको व्यक्तिले अघिल्लै क्रम अपनाए कि अपनाएनन् भनी पछि अङ्क दिइन्छ।",
+                "चलचित्र प्रदर्शनको स्वागतमा आफ्नो सट्टा काम गर्नेलाई पहिलो पटक आउने दर्शकलाई सिटसम्म पुर्‍याउने जिम्मा दिनुका साथै बाटो देखाउने तरिका पनि उनैलाई छाडिन्छ।"
+              ]
+            },
+            "vi": {
+              "q": "Đâu là ví dụ áp dụng vào công việc của mình điều người viết rút ra từ kinh nghiệm múc canh?",
+              "choices": [
+                "Thay người đã kiểm tra nguyên liệu với từng người ăn bằng người từng mang món đó đến để chuẩn bị suất ăn đặc biệt.",
+                "Tại buổi họp có người có thể tới muộn dù chỉ đôi chút, chia trước cho tất cả những ai đang chờ để tránh lộn xộn.",
+                "Vào ngày thử rời công việc, sau đó chấm điểm xem người được nhờ có làm theo đúng quy trình cũ không.",
+                "Giao cho người thay quầy đón tiếp ở buổi chiếu phim việc dẫn khách đến lần đầu về chỗ ngồi và để họ tự nghĩ cách chỉ dẫn."
+              ]
+            },
+            "ko": {
+              "q": "국을 뜬 경험에서 얻은 글쓴이의 생각을 자기 일에 살린 예는 어느 것인가?",
+              "choices": [
+                "당사자와 식재료를 확인한 담당자 대신, 같은 음식을 전에 가져다 준 사람이 특별식을 준비한다.",
+                "조금이라도 늦을 듯한 사람이 있는 모임에서는 혼란을 막기 위해 기다리는 사람 모두에게 먼저 음식을 나눠 준다.",
+                "시험 삼아 일을 비운 날에는 부탁받은 사람이 예전과 같은 절차를 밟았는지 나중에 평가한다.",
+                "상영회 접수를 대신 맡은 사람에게 처음 온 관객을 좌석으로 이끄는 역할을 주고, 안내 방법도 그 사람이 궁리하게 한다."
+              ]
+            },
+            "id": {
+              "q": "Manakah penerapan gagasan yang diperoleh penulis dari pengalamannya membagikan sup?",
+              "choices": [
+                "Orang yang pernah mengantar hidangan yang sama menggantikan petugas yang sudah membicarakan bahan makanan dengan penerimanya untuk menyiapkan makanan khusus.",
+                "Dalam pertemuan yang mungkin dihadiri orang yang sedikit terlambat, sajikan makanan terlebih dahulu kepada semua yang menunggu untuk menghindari kebingungan.",
+                "Pada hari kita mencoba meninggalkan tugas, nilai kemudian apakah penggantinya mengikuti langkah yang sama seperti sebelumnya.",
+                "Serahkan tugas mengantar pengunjung baru ke tempat duduk kepada pengganti petugas penerima tamu pemutaran film, sekaligus beri ia kebebasan mencari cara memandu mereka."
+              ]
+            },
+            "th": {
+              "q": "ข้อใดนำแนวคิดที่ผู้เขียนได้จากประสบการณ์ตักซุปไปใช้กับงานของตน",
+              "choices": [
+                "ให้คนที่เคยยกอาหารแบบเดียวกันมาจัดอาหารพิเศษแทนคนที่ตรวจสอบวัตถุดิบโดยตรงกับผู้รับประทานแล้ว",
+                "ในงานที่มีคนอาจมาช้า เพื่อไม่ให้เกิดความสับสน ให้เสิร์ฟทุกคนที่กำลังรอก่อน",
+                "วันที่ลองถอยจากงาน ให้คะแนนภายหลังว่าคนที่มาทำแทนทำตามขั้นตอนเดิมได้หรือไม่",
+                "ฝากให้คนที่มาแทนที่จุดต้อนรับงานฉายภาพยนตร์พาผู้ชมครั้งแรกไปที่นั่ง และให้คิดวิธีแนะนำเองด้วย"
+              ]
+            },
+            "hi": {
+              "q": "सूप परोसने के अनुभव से लेखक को जो विचार मिला, उसे अपने काम में लागू करने का कौन-सा उदाहरण है?",
+              "choices": [
+                "सामग्री के बारे में खाने वाले से पुष्टि करने वाले व्यक्ति के बदले, पहले वही पकवान पहुँचा चुके व्यक्ति से विशेष आहार तैयार करवाना।",
+                "जहाँ कोई थोड़ा भी देर से आ सकता हो, वहाँ उलझन रोकने के लिए सब इंतज़ार कर रहे लोगों को पहले परोस देना।",
+                "जिस दिन आज़माने के लिए काम से हटें, बाद में अपने बदले काम करने वाले को इस आधार पर अंक देना कि उसने पुरानी प्रक्रिया अपनाई या नहीं।",
+                "फ़िल्म प्रदर्शन में स्वागत करने वाले के बदले आने वाले व्यक्ति को पहली बार आए दर्शकों को उनकी सीट तक पहुँचाने का काम और उसका ढंग तय करने की छूट देना।"
+              ]
+            },
+            "bn": {
+              "q": "ঝোল পরিবেশন করার অভিজ্ঞতা থেকে লেখক যা শিখেছেন, তা নিজের কাজে প্রয়োগ করার উদাহরণ কোনটি?",
+              "choices": [
+                "খাদ্য গ্রহণকারীর সঙ্গে উপকরণ মিলিয়ে নেওয়া ব্যক্তির বদলে, যিনি ওই পদটি আগে বয়ে এনেছেন, তিনি বিশেষ খাবার তৈরি করেন।",
+                "সামান্য দেরি করতে পারেন এমন কেউ থাকলেই সভায় বিশৃঙ্খলা ঠেকাতে যাঁরা অপেক্ষা করছেন তাঁদের সবাইকে আগে পরিবেশন করা হয়।",
+                "পরীক্ষা করে যে দিন কাজ থেকে সরে থাকা হয়, সে দিন দায়িত্ব পাওয়া ব্যক্তি আগের মতো একই ধাপ মানতে পেরেছেন কি না, পরে নম্বর দেওয়া হয়।",
+                "চলচ্চিত্র প্রদর্শনীর অভ্যর্থনায় বদলি ব্যক্তিকে প্রথমবারের দর্শকদের আসনে পৌঁছে দেওয়ার দায়িত্ব দিয়ে পথ দেখানোর উপায়টিও তাঁর ওপর ছেড়ে দেওয়া হয়।"
+              ]
+            },
+            "my": {
+              "q": "ဟင်းရည်ခပ်ရသည့် အတွေ့အကြုံမှ စာရေးသူ ရရှိသည့်အမြင်ကို ကိုယ့်အလုပ်၌ အသုံးချသည့် ဥပမာ မည်သည်နည်း။",
+              "choices": [
+                "သက်ဆိုင်သူနှင့် ပါဝင်ပစ္စည်းများ စစ်ထားသည့် တာဝန်ခံအစား အလားတူ ဟင်းပွဲ ယခင်က သယ်ခဲ့ဖူးသူကို အထူးအစားအစာ ပြင်ခိုင်းသည်။",
+                "အနည်းငယ်ပင် နောက်ကျနိုင်သူ ရှိသည့်ပွဲတွင် ရှုပ်ထွေးမှု မဖြစ်စေရန် စောင့်နေသူအားလုံးကို အရင် ခွဲဝေပေးသည်။",
+                "တာဝန်မှ ခဏခွာစမ်းသည့်နေ့တွင် အစားထိုးသူက ယခင်နည်း အဆင့်ဆင့်အတိုင်း လုပ်နိုင်ခဲ့သလား နောက်မှ အမှတ်ပေးသည်။",
+                "ရုပ်ရှင်ပြပွဲ ဧည့်ကြိုနေရာကို အစားထိုးယူသူအား ပထမဆုံးလာသူများကို ထိုင်ခုံသို့ လမ်းပြရန် အပ်ပြီး လမ်းပြပုံကိုလည်း သူကိုယ်တိုင် ကြံဆစေသည်။"
+              ]
+            },
+            "zh": {
+              "q": "哪一项把作者从盛汤经历中得到的想法用在了自己的工作中？",
+              "choices": [
+                "让以前端过同一道菜的人接替已经和用餐者核对过食材的负责人，来准备特殊餐食。",
+                "只要聚会中有人可能迟到，就为了避免混乱先给正在等待的所有人上菜。",
+                "试着离开工作的那天，事后给接手人打分，判断他是否按原来的步骤做事。",
+                "让代管放映会接待处的人把第一次来的观众领到座位，同时也让他自己决定怎么引导。"
+              ]
+            },
+            "zh2": {
+              "q": "哪一項把作者從盛湯經歷中得到的想法用在了自己的工作中？",
+              "choices": [
+                "讓以前端過同一道菜的人接替已經和用餐者核對過食材的負責人，來準備特殊餐食。",
+                "只要聚會中有人可能遲到，就為了避免混亂先給正在等待的所有人上菜。",
+                "試著離開工作的那天，事後給接手人打分，判斷他是否按原來的步驟做事。",
+                "讓代管放映會接待處的人把第一次來的觀眾領到座位，同時也讓他自己決定怎麼引導。"
+              ]
+            }
+          }
         },
         {
           "id": "N1-D-L-0008-q4",
@@ -787,9 +1101,167 @@
           ],
           "evidence": [
             "惜しくなるほど好きな役にこそ、いったん離れて、その役の中に誰でも工夫できる部分を見つける余地がある。"
+          ],
+          "i18n": {
+            "en": {
+              "q": "What did the writer conclude from the experience of serving soup?",
+              "choices": [
+                "Stepping back from a long-held role for a time can show where the person who takes it on has room to decide for themselves.",
+                "Handing over a role can reveal its purpose only if the next person can follow every step of the previous method.",
+                "Others can begin to use their ingenuity only after the person who held the role has explained its purpose in full.",
+                "If everyone takes turns looking after a gathering, each person will be able to judge special cases on the spot."
+              ]
+            },
+            "ne": {
+              "q": "झोल पस्कने अनुभवबाट लेखकले के विचार गरे?",
+              "choices": [
+                "लामो समयदेखि सम्हालेको जिम्माबाट एकछिन हट्दा त्यो काम गर्ने अर्को व्यक्तिलाई कति आफ्नै ढङ्गले काम गर्ने ठाउँ बाँकी छ भन्ने देखिन्छ।",
+                "नयाँ जिम्मेवार व्यक्तिले पुरानो विधिका सबै चरण पालना गर्न सक्दा मात्र जिम्मा सुम्पेर कामको उद्देश्य देखिन्छ।",
+                "लामो समय काम गर्ने व्यक्तिले उद्देश्य पूर्ण रूपमा बुझाएपछि मात्र अरूले स्वतन्त्र रूपमा नयाँ उपाय सोच्न सक्छन्।",
+                "भेलाको हेरचाह सबैले पालैपालो गरे हरेकले अलग परिस्थितिमा के गर्ने त्यहीँ निर्णय गर्न सक्छन्।"
+              ]
+            },
+            "vi": {
+              "q": "Người viết đã suy nghĩ gì từ kinh nghiệm múc canh?",
+              "choices": [
+                "Khi tạm lùi khỏi vai trò mình đảm nhiệm lâu nay, ta thấy được người tiếp nhận có thể tự quyết đến đâu.",
+                "Chỉ khi người kế nhiệm giữ được toàn bộ cách làm cũ thì việc giao vai trò mới giúp ta thấy mục đích của công việc.",
+                "Chỉ sau khi người đảm nhiệm lâu năm giải thích đầy đủ mục đích của vai trò thì mọi người xung quanh mới bắt đầu tùy ý tìm cách làm.",
+                "Nếu ai cũng lần lượt trải qua việc lo liệu buổi họp mặt, từng người sẽ có thể phán đoán hoàn cảnh riêng của người khác ngay tại chỗ."
+              ]
+            },
+            "ko": {
+              "q": "글쓴이는 국을 뜬 경험을 통해 무엇을 생각했는가?",
+              "choices": [
+                "오래 맡아 온 역할에서 한 번 물러나면 이어받은 사람이 자기 판단으로 할 수 있는 범위가 보인다.",
+                "다음 담당자가 이전 방식을 모두 지킬 수 있는 경우에만 역할을 맡기면 일의 목적이 보인다.",
+                "오래 맡았던 본인이 역할의 목적을 완벽하게 설명한 뒤에야 주위 사람들이 자유롭게 궁리하기 시작한다.",
+                "모임을 돌보는 일을 모두가 돌아가며 경험하면, 개인 사정도 그 자리에서 각자 판단할 수 있게 된다."
+              ]
+            },
+            "id": {
+              "q": "Apa yang disimpulkan penulis dari pengalaman membagikan sup?",
+              "choices": [
+                "Mundur sejenak dari tugas yang lama dipercayakan kepada kita akan memperlihatkan ruang untuk berinisiatif yang dimiliki pengganti.",
+                "Tujuan tugas baru terlihat ketika tugas itu didelegasikan jika pengganti dapat mengikuti semua cara kerja sebelumnya.",
+                "Orang di sekeliling baru bisa berinisiatif setelah petugas lama menjelaskan seluruh tujuan tugas secara lengkap.",
+                "Jika semua orang bergiliran mengurus pertemuan, masing-masing bisa langsung memutuskan apa yang harus dilakukan dalam setiap keadaan khusus."
+              ]
+            },
+            "th": {
+              "q": "ผู้เขียนคิดอะไรจากประสบการณ์ตักซุป",
+              "choices": [
+                "เมื่อถอยจากหน้าที่ที่รับมานานสักครั้ง จะเห็นว่าผู้รับหน้าที่ต่อมีพื้นที่ให้ตัดสินใจเองตรงไหน",
+                "การส่งต่อหน้าที่ทำให้เห็นเป้าหมายของงานได้ก็ต่อเมื่อผู้รับทำตามวิธีเดิมครบทุกอย่าง",
+                "คนรอบข้างจะเริ่มคิดและลองปรับวิธีได้อิสระเมื่อคนที่ทำมานานอธิบายเป้าหมายครบถ้วนแล้วเท่านั้น",
+                "ถ้าทุกคนได้ผลัดกันดูแลงานรวมญาติ ก็จะตัดสินใจตามความต้องการเฉพาะบุคคลในแต่ละครั้งได้"
+              ]
+            },
+            "hi": {
+              "q": "सूप परोसने के अनुभव से लेखक ने क्या समझा?",
+              "choices": [
+                "लंबे समय से निभाई भूमिका से कुछ समय हटकर देखना बताता है कि वह काम लेने वाले को अपने निर्णय से काम करने की कितनी गुंजाइश है।",
+                "काम सौंपने पर उसका उद्देश्य तभी समझ आता है जब नया व्यक्ति पुराना तरीका पूरी तरह अपना सके।",
+                "लंबे समय से काम करने वाला व्यक्ति पूरा उद्देश्य पहले समझा दे, उसके बाद ही दूसरे लोग अपने सुझाव अपना सकते हैं।",
+                "सभी बारी-बारी से आयोजन सँभालें तो हर व्यक्ति उसी समय हरेक की अलग परिस्थिति का फ़ैसला कर सकेगा।"
+              ]
+            },
+            "bn": {
+              "q": "ঝোল পরিবেশনের অভিজ্ঞতা থেকে লেখক কী ভেবেছেন?",
+              "choices": [
+                "দীর্ঘদিন ধরে পালন করা দায়িত্ব থেকে একবার সরে গেলে, যিনি তা নেবেন তাঁর নিজের মতো কাজ করার কতটা সুযোগ আছে তা দেখা যায়।",
+                "পরের দায়িত্বপ্রাপ্ত ব্যক্তি আগের পদ্ধতি পুরোটাই মেনে চলতে পারলেই, তাঁকে দায়িত্ব দিয়ে কাজটির উদ্দেশ্য বোঝা যায়।",
+                "দীর্ঘদিন কাজটি করেছেন যিনি, তিনি উদ্দেশ্য পুরোটা ব্যাখ্যা করার পরই অন্যরা স্বাধীনভাবে নতুন উপায় ভাবতে শুরু করেন।",
+                "জমায়েত সামলানোর কাজ সবাই পালা করে করলে, ব্যক্তিগত পরিস্থিতিও প্রত্যেকে তখনই বিচার করতে শেখেন।"
+              ]
+            },
+            "my": {
+              "q": "ဟင်းရည်ခပ်ရသည့် အတွေ့အကြုံမှ စာရေးသူ ဘာကို တွေးမိသနည်း။",
+              "choices": [
+                "အချိန်ကြာကြာ တာဝန်ယူခဲ့သော အလုပ်မှ ခဏဆုတ်လိုက်လျှင် ဆက်ခံသူက ဘာကို ကိုယ်ပိုင်ဆုံးဖြတ်နိုင်သလဲ ပေါ်လွင်လာသည်။",
+                "နောက်တာဝန်ခံက ရှေ့က နည်းအားလုံးကို လိုက်နာနိုင်မှသာ လွှဲအပ်သည့်အခါ အလုပ်၏ ရည်ရွယ်ချက်ကို မြင်လာမည်။",
+                "ပါဝင်ခဲ့သူက တာဝန်၏ ရည်ရွယ်ချက်ကို အပြည့်အဝ ရှင်းပြပြီးမှ ပတ်ဝန်းကျင်ရှိသူများ လွတ်လပ်စွာ စမ်းလုပ်နိုင်သည်။",
+                "ပွဲအတွက် ပြင်ဆင်သည့်အလုပ်ကို လူတိုင်း အလှည့်ကျ လုပ်ဖူးပါက တစ်ဦးချင်း၏ အခြေအနေကိုလည်း ထိုနေရာမှာပင် ကိုယ်စီ ဆုံးဖြတ်နိုင်မည်။"
+              ]
+            },
+            "zh": {
+              "q": "作者从盛汤的经历中想到了什么？",
+              "choices": [
+                "暂时放下承担已久的职责，就能看清接手的人在哪些地方可以自行决定。",
+                "只有接手的人能遵守以前所有做法时，交托职责才能让人看出事情的目的。",
+                "只有做了很久的人把职责的目的讲得一清二楚，周围的人才能自由地想办法。",
+                "如果所有人轮流照料聚会，每个人都将能当场判断他人的特殊情况。"
+              ]
+            },
+            "zh2": {
+              "q": "作者從盛湯的經歷中想到了什麼？",
+              "choices": [
+                "暫時放下承擔已久的職責，就能看清接手的人在哪些地方可以自行決定。",
+                "只有接手的人能遵守以前所有做法時，交託職責才能讓人看出事情的目的。",
+                "只有做了很久的人把職責的目的講得一清二楚，周圍的人才能自由地想辦法。",
+                "如果所有人輪流照料聚會，每個人都將能當場判斷他人的特殊情況。"
+              ]
+            }
+          }
+        }
+      ],
+      "i18n": {
+        "en": {
+          "body": [
+            "When I am unsure whether to hand over a role, I make a point of stepping away for one day. I do this to see what remains part of the job while I am gone and what disappears because it was merely my habit. I am less interested in the relief of knowing someone could fill in and the handover was over.\nEver since I was a child, I served the soup when relatives gathered around the table. It was one of the few responsibilities the adults had given me, and I took pride in getting every bowl out before the soup cooled. One year, I left a late arrival’s bowl at the corner of a large tray and stepped away to take a phone call. When I returned, a cousin had left a small pot by the stove and was ladling out soup for the late guest after they arrived. Had my cousin taken my job away halfway through? Or had my cousin taken care of what I was trying to do, which was to avoid serving the guest a cold bowl? When my mother asked me about it later, I agreed with the second way of looking at it.\nThe next year, I tried leaving the pot with someone who arrived early. The tray for lining up the bowls stopped coming out of the kitchen at all, and serving those who arrived a little late from the small pot became the usual way. In time, I stopped asking my mother how many bowls were needed, even just before the gathering. It was not so much that I no longer had to remember because someone else had been put in charge. We had found a way other than counting people first to give everyone a hot bowl regardless of when they came. That change probably would never have happened if I had written out my steps and given them to my replacement to follow.\nOf course, I would not say that you should step away whenever you can. At the very same table, someone who once became ill from food has their portion served by the family member who checked with that person about which foods can safely go together. It would make little sense to insist that everyone take a turn away from their post and replace the person who had done those checks. What I could hand over in the story about the pot was a task whose outcome we could check with the recipient at once, even if the method changed. We should not treat what can be discovered only by stepping away and whose consent is needed before doing so as one and the same consideration.\nOn the day my seat was empty, my job did not disappear. With no one bringing out the tray, people at the table could see more clearly whom I had wanted to serve and what I wanted to give them. The more attached you are to a role, the more reason there may be to leave it for a moment and find the parts that others can make their own."
+          ]
+        },
+        "ne": {
+          "body": [
+            "आफ्नो भूमिका कसैलाई सुम्पने कि नसुम्पने भनेर दोधारमा परे, एक दिन आफैँ अनुपस्थित भएर हेर्छु। मैले यही उपाय अपनाउँदै आएको छु। कसैले मेरो ठाउँ लिन सक्यो, त्यसैले जिम्मा सुम्पने काम सकियो भनेर ढुक्क हुन यसो गरेको होइन। म नहुँदा कुन कुरा कामकै रूपमा बाँकी रहन्छ र कुन कुरा मेरो व्यक्तिगत बानी भएर हराउँछ, त्यो छुट्याउन चाहन्छु।\nसानैदेखि नातेदारहरू भेला हुँदा म खाना खाने टेबलमा झोल पस्कन्थेँ। ठूलाले मलाई सुम्पेका थोरै काममध्ये त्यो एउटा थियो। सबैलाई नसेलाउँदै बाँड्न सक्नु मेरो गर्वको कुरा थियो। एक वर्ष ढिलो आउने व्यक्तिको कचौरा ठूलो थालको कुनामा राखेकै बेला फोनमा बोलाइएकाले उठेर गएँ। फर्कँदा मेरा एक जना दाजुभाइले सानो भाँडो आगोछेउ राखेका थिए र ढिलो आउने मानिस आइपुगेपछि मात्रै पस्केका रहेछन्। उनले मेरो काम बीचमै खोसेका थिए त? कि उनले कसैलाई पनि सेलाएको झोल नदिने मेरो उद्देश्य आफ्नो जिम्मामा लिएका थिए? पछि आमाले सोध्दा मैले स्वीकार गरेको कुरा यो दोस्रो दृष्टिकोण थियो।\nअर्को वर्ष मैले पहिले आइपुगेका जोसुकै एक जनालाई भाँडो जिम्मा दिएर हेरेँ। कचौरा मिलाएर राख्ने ठूलो थाल नै भान्सामा निस्कन छाड्यो। अलि ढिलो आउनेलाई सानो भाँडोबाटै झोल दिने चलन बस्यो। पछि जमघट हुनै लाग्दा पनि मैले आमासँग कचौरा कति चाहिन्छ भनी सोध्न छाडेँ। कसलाई जिम्मा दिने तय भएर त्यो कुरा सम्झिने काम हराएको मात्र होइन। जो आए पनि तातै खान पाऊन् भन्ने इच्छा पहिले नै मान्छे नगनी अर्को तरिकाले पूरा हुन थालेको थियो। मैले विधि लेखेर मेरो ठाउँमा काम गर्नेलाई जस्ताको तस्तै दिएको भए यो परिवर्तन सायद हुने थिएन।\nअवश्य, हट्न सकिने जिम्माबाट सधैँ हट्नु राम्रो हुन्छ भन्न सक्दिनँ। त्यही टेबलमा पनि पहिले खाना खाएर बिरामी परेका व्यक्तिको भाग कुन सामग्री सँगै दिन मिल्छ भनेर उनीसँग पक्का गरेका परिवारका सदस्यले नै छुट्याउँछन्। सबै जना एक-एकपटक जिम्माबाट बाहिरिएर हेरून् भन्दै ती सामग्री पुष्टि गरेका सदस्यलाई बदल्नु ठीक हुँदैन। भाँडोको प्रसङ्गमा सुम्पन मिलेको काम चाहिँ तरिका फेरिए पनि नतिजा ठीक भयो कि भनेर खाने व्यक्तिसँग त्यहीँ जाँच्न सकिने काम थियो। बाहिरिएपछि मात्र देख्न सकिने कुरा र बाहिरिनुअघि कसको सहमति लिनुपर्छ भन्ने कुरालाई एउटै ठानेर हल्का रूपमा लिनु हुँदैन।\nम अनुपस्थित भएको दिन मेरो काम हराएको थिएन। ठूलो थाल निकाल्ने व्यक्ति नभएपछि टेबलमा बसेकाहरूले मैले कसलाई के दिन चाहेको थिएँ भनेर झन् प्रस्ट देख्न सके। छाड्नै मन नलाग्ने गरी मन परेको जिम्माबाट एकछिन पछि हट्दा त्यसमा अरू जोसुकैले सुधार गर्न सक्ने भाग देखिने सम्भावना हुन्छ।"
+          ]
+        },
+        "vi": {
+          "body": [
+            "Khi phân vân có nên giao một vai trò cho người khác hay không, tôi thử dành đúng một ngày để mình vắng mặt. Tôi đã đặt ra nguyên tắc như vậy. Mục đích của tôi không phải để thở phào rằng việc bàn giao đã xong vì có người thay được mình. Tôi muốn phân biệt xem khi mình không có mặt, điều gì vẫn còn là việc cần làm và điều gì biến mất vì vốn chỉ là thói quen của riêng mình.\nTừ nhỏ, mỗi khi họ hàng tụ họp, tôi thường múc canh ở bàn ăn. Đó là một trong số ít việc người lớn giao, và tôi tự hào vì có thể chia phần cho mọi người khi canh còn nóng. Có năm, tôi để bát của người đến muộn ở góc một chiếc khay lớn rồi đứng lên đi nghe điện thoại. Khi quay lại, tôi thấy người anh em họ của mình giữ một nồi nhỏ cạnh bếp, chờ đến khi người kia tới mới múc canh. Người ấy đã giành lấy việc tôi đang làm dở chăng? Hay người ấy đã nhận làm thay điều tôi muốn, là không dọn bát canh đã nguội? Sau đó khi mẹ hỏi, tôi gật đầu đồng ý với cách hiểu thứ hai.\nNăm sau, tôi thử giao nồi cho một người đến sớm. Chiếc khay dùng để xếp bát không còn được đem ra trong bếp, và múc từ nồi nhỏ cho người đến sau một chút trở thành cách làm thường lệ. Dần dần, ngay trước buổi họp mặt, tôi cũng thôi hỏi mẹ cần bao nhiêu bát. Điều này không hẳn vì đã có người nhận việc nên tôi không cần nhớ nữa. Đúng hơn, mong muốn ai đến cũng được ăn nóng nay có thể thực hiện bằng một cách khác ngoài việc đếm trước số người. Sự thay đổi ấy có lẽ đã không xảy ra nếu tôi viết quy trình ra giấy rồi giao nguyên xi cho người thay mình.\nDĩ nhiên tôi không thể nói hễ có thể vắng mặt thì lúc nào vắng mặt cũng tốt hơn. Ngay tại bàn ăn ấy, nếu có người từng bị khó chịu vì thức ăn, người nhà đã cùng họ kiểm tra xem những món nào có thể dùng chung sẽ chia phần cho họ. Sẽ không hợp lý nếu nói ai cũng nên thử rời vị trí một lần rồi thay người nhà đã kiểm tra. Việc có thể giao trong câu chuyện về nồi canh là việc mà dù cách làm thay đổi, vẫn có thể kiểm tra kết quả ngay tại chỗ với người nhận. Không thể gộp những điều chỉ thấy được sau khi rời vai trò với câu hỏi cần có sự đồng ý của ai trước khi rời rồi xem nhẹ cả hai.\nNgày tôi vắng mặt, việc tôi đảm nhiệm vẫn còn đó. Khi không còn ai mang khay ra, những người ở bàn ăn lại nhìn rõ hơn tôi muốn mang gì đến cho ai. Càng là vai trò mình yêu thích đến mức tiếc khi buông tay, càng có lý do tạm lùi lại để nhận ra phần việc mà bất kỳ ai cũng có thể tùy cách mà làm."
+          ]
+        },
+        "ko": {
+          "body": [
+            "어떤 역할을 남에게 맡길지 망설여지면, 딱 하루만 내가 자리를 비워 본다. 나는 그렇게 하기로 했다. 누군가 대신해 낼 수 있었으니 인수인계는 끝났다고 안심하려는 것이 아니다. 내가 없을 때 무엇이 해야 할 일로 남고 무엇이 그저 내 습관이어서 사라지는지 구분하고 싶기 때문이다.\n어릴 때부터 친척이 모이면 나는 식탁에서 국을 떠 주었다. 어른이 내게 맡긴 몇 안 되는 일이었고, 식기 전에 모두에게 돌리는 것이 자랑이었다. 어느 해에는 늦게 오는 사람의 국그릇을 큰 쟁반 한쪽에 올려 둔 채 전화를 받으러 자리에서 일어났다. 돌아왔더니 사촌은 작은 냄비를 불 가까이에 남겨 두었다가 늦은 사람이 도착한 뒤에 국을 떠 주고 있었다. 내 일을 도중에 가로챈 것일까. 아니면 식은 국을 내고 싶지 않다는 내 일을 맡아 준 것일까. 나중에 어머니가 물었을 때 내가 고개를 끄덕인 것은 이 해석에 대해서였다.\n이듬해에는 먼저 온 사람에게 냄비를 맡겨 보았다. 그릇을 늘어놓던 쟁반 자체가 부엌에서 나오지 않게 됐고 조금 늦게 오는 사람에게는 작은 냄비에서 바로 떠 주는 것이 평소의 방식이 됐다. 얼마 뒤부터 나는 모임 직전까지도 어머니에게 그릇이 몇 개 필요한지 확인하지 않았다. 맡을 사람이 정해져서 기억할 일이 없어진 것보다는, 누가 오든 따뜻하게 먹길 바라는 마음을 미리 사람 수를 세지 않고도 실현할 방법이 생긴 것이다. 내가 절차를 종이에 써서 대신하는 사람에게 그대로 건넸다면 아마 이런 변화는 일어나지 않았을 것이다.\n물론 자리를 비울 수 있다면 언제나 비우는 편이 좋다고는 할 수 없다. 같은 식탁에서도 전에 음식 때문에 몸이 아팠던 사람의 몫은, 당사자와 먹어도 되는 조합을 확인한 가족이 덜어 준다. 모두가 한 번씩 자리를 비워 보면 된다며 확인을 맡은 그 가족을 바꾸는 것은 이치에 맞지 않는다. 냄비 이야기에서 맡길 수 있었던 것은 방법을 바꿔도 그 자리에서 상대와 결과를 확인할 수 있는 일이었다. 물러난 뒤에야 발견할 수 있는 것과 물러나기 전에 누구의 동의를 얻어야 하는지를 한데 묶어 가볍게 여겨서는 안 된다.\n내 자리를 비운 날 내 일이 없어진 것은 아니었다. 쟁반을 내오는 사람이 없어지자 누구에게 무엇을 전하고 싶었던 것인지 오히려 식탁에 있는 사람들에게 보이기 시작했다. 놓기 아까울 만큼 좋아하는 역할일수록 한 번 물러나서 그 역할 속에 누구나 자기 나름의 방법을 궁리할 수 있는 부분을 찾아볼 여지가 있다."
+          ]
+        },
+        "id": {
+          "body": [
+            "Kalau ragu hendak menyerahkan sebuah tugas kepada orang lain, saya memilih satu hari untuk tidak hadir. Begitulah keputusan saya. Tujuannya bukan merasa lega bahwa serah terima selesai karena seseorang bisa menggantikan saya. Saya ingin membedakan bagian yang tetap diperlukan sebagai pekerjaan ketika saya tidak ada dari bagian yang hilang karena sekadar kebiasaan pribadi.\nSejak kecil, setiap kali kerabat berkumpul, saya menyendokkan sup di meja makan. Itu salah satu dari sedikit tugas yang dipercayakan orang dewasa kepada saya, dan saya bangga bisa membagikan semuanya selagi hangat. Suatu tahun saya meninggalkan mangkuk orang yang datang terlambat di sudut nampan besar karena dipanggil untuk menjawab telepon. Saat kembali, sepupu saya telah meninggalkan panci kecil di dekat api dan baru menuangkan sup setelah orang yang terlambat itu tiba. Apakah ia merebut tugas saya di tengah jalan? Ataukah ia meneruskan tanggung jawab saya agar tak seorang pun diberi sup dingin? Ketika Ibu kemudian menanyakannya, pandangan kedualah yang saya setujui.\nTahun berikutnya, saya mencoba menitipkan panci kepada siapa saja yang datang duluan. Nampan untuk menyusun mangkuk bahkan tidak lagi dikeluarkan di dapur. Menyajikan sup langsung dari panci kecil kepada orang yang datang belakangan menjadi kebiasaan. Lama-kelamaan, menjelang acara pun saya tidak lagi memastikan jumlah mangkuk kepada Ibu. Bukan sekadar karena tugas mengingatnya hilang setelah pengganti ditetapkan, melainkan karena sekarang keinginan agar siapa pun bisa makan selagi hangat terpenuhi tanpa menghitung jumlah orang terlebih dahulu. Perubahan ini barangkali tidak akan terjadi jika saya menuliskan prosedur di atas kertas dan menyerahkannya begitu saja kepada pengganti.\nTentu saja, saya tidak bisa mengatakan bahwa setiap peran yang dapat ditinggalkan sebaiknya selalu ditinggalkan. Di meja makan yang sama, bagian untuk orang yang pernah jatuh sakit karena makanan dipisahkan oleh anggota keluarga yang sudah memastikan kombinasi bahan dengannya. Mengganti anggota keluarga yang sudah memeriksanya dengan alasan semua orang sebaiknya bergantian tidaklah tepat. Dalam contoh panci, tugas bisa didelegasikan karena hasilnya dapat dipastikan bersama penerima di tempat, meski cara kerjanya berubah. Kita perlu membedakan hal yang baru bisa ditemukan setelah kita mundur dari pertanyaan tentang persetujuan siapa yang diperlukan sebelum kita mundur. Keduanya tidak bisa begitu saja dianggap sepele.\nTugas saya tidak hilang saat tempat saya kosong. Justru ketika tidak ada orang yang mengeluarkan nampan, orang-orang di meja makan menjadi lebih mudah memahami kepada siapa dan apa yang ingin saya berikan. Bahkan pada tugas yang begitu kita sukai hingga enggan dilepas, mundur sejenak dapat membuka kesempatan untuk melihat bagian yang bisa dikembangkan siapa saja."
+          ]
+        },
+        "th": {
+          "body": [
+            "เมื่อไม่แน่ใจว่าจะฝากหน้าที่ให้คนอื่นทำดีไหม ฉันจะลองหาเวลาสักหนึ่งวันที่ตัวเองไม่อยู่ ฉันตั้งใจไว้อย่างนั้น ไม่ใช่เพื่อจะได้โล่งใจว่ามีคนมาแทนได้แล้วก็ถือว่าส่งต่องานเสร็จ แต่เพื่อแยกให้ออกว่าเมื่อฉันไม่อยู่ อะไรยังเป็นงานที่ต้องทำ และอะไรหายไปเพราะเป็นเพียงความเคยชินส่วนตัวของฉัน\nตั้งแต่เด็ก เมื่อญาติมารวมกัน ฉันเป็นคนตักซุปที่โต๊ะอาหาร นี่เป็นหนึ่งในงานไม่กี่อย่างที่ผู้ใหญ่มอบหมาย และฉันภูมิใจที่แจกให้ทุกคนได้ก่อนซุปเย็น ปีหนึ่งฉันวางชามของคนที่จะมาสายไว้ตรงมุมถาดใหญ่ แล้วลุกไปเพราะมีคนเรียกไปรับโทรศัพท์ พอกลับมา ลูกพี่ลูกน้องวางหม้อเล็กไว้ใกล้เตา สำหรับคนที่มาช้าก็ตักให้เมื่อเขามาถึง เขาแย่งงานฉันไปกลางคันหรือ หรือว่าเขารับทำสิ่งที่ฉันตั้งใจไว้ คือไม่เสิร์ฟซุปที่เย็นแล้วให้ใคร เมื่อแม่มาถามทีหลัง ฉันพยักหน้ารับมุมมองอย่างหลัง\nปีถัดมา ฉันลองฝากหม้อไว้กับคนที่มาก่อน ถาดที่เคยใช้เรียงชามไม่ได้ถูกนำออกมาใช้ในครัวอีก และการตักจากหม้อเล็กให้คนที่มาช้ากว่าคนอื่นก็กลายเป็นวิธีปกติ ต่อมาถึงจะใกล้เวลารวมญาติ ฉันก็เลิกถามแม่ว่าต้องเตรียมกี่ชาม ไม่ใช่แค่เพราะมีคนรับหน้าที่แล้วฉันจึงไม่ต้องจำ แต่เพราะเราทำให้ทุกคนได้กินซุปร้อนไม่ว่าใครจะมา โดยไม่ต้องนับจำนวนคนล่วงหน้า การเปลี่ยนแปลงเช่นนี้คงแทบไม่เกิดถ้าฉันเขียนขั้นตอนลงกระดาษแล้วส่งให้คนที่มาทำแทนทำตามทุกอย่าง\nแน่นอน ฉันไม่ได้จะบอกว่าหน้าที่ไหนที่เว้นให้คนอื่นทำได้ ก็ควรเว้นให้คนอื่นทำเสมอ แม้จะเป็นโต๊ะอาหารเดียวกัน ส่วนของคนที่เคยไม่สบายเพราะอาหารยังต้องให้สมาชิกครอบครัวที่ยืนยันเรื่องการจับคู่ส่วนผสมกับเจ้าตัวแล้วเป็นคนแบ่งให้ การสลับคนที่ตรวจสอบแล้วโดยบอกว่าให้ทุกคนลองถอยจากหน้าที่คนละหนึ่งครั้งย่อมไม่เหมาะ ในเรื่องหม้อซุป สิ่งที่ฝากให้คนอื่นทำได้คืองานที่แม้เปลี่ยนวิธี ก็ยังตรวจผลกับอีกฝ่าย ณ ตอนนั้นได้ เราไม่ควรปนสิ่งที่พบได้ก็ต่อเมื่อถอยจากหน้าที่แล้วเข้ากับเรื่องที่ต้องขอความยินยอมจากใครก่อนถอยออก แล้วมองว่าทั้งสองอย่างเป็นเรื่องเล็ก\nวันที่ฉันเว้นตำแหน่งให้คนอื่น งานที่ฉันต้องการทำไม่ได้หายไป การไม่มีใครหยิบถาดออกมากลับทำให้คนที่โต๊ะเห็นชัดว่าเดิมฉันอยากส่งมอบอะไรให้ใคร ยิ่งเป็นหน้าที่ที่รักจนเสียดาย เราก็ยิ่งมีโอกาสค้นพบส่วนที่ใครก็ปรับปรุงได้เมื่อยอมถอยออกมาสักครั้ง"
+          ]
+        },
+        "hi": {
+          "body": [
+            "जब दुविधा होती है कि अपना काम किसी को सौंपूँ या नहीं, तो मैं एक दिन खुद उससे दूर रहकर देखने का फ़ैसला करता हूँ। यह सोचकर राहत की साँस लेना मेरा उद्देश्य नहीं कि कोई मेरी जगह आ गया, इसलिए काम सौंपना पूरा हो गया। मैं यह अलग करके देखना चाहता हूँ कि मेरी अनुपस्थिति में क्या काम के रूप में बाक़ी रहता है और क्या मेरी निजी आदत की तरह ग़ायब हो जाता है।\nबचपन से जब रिश्तेदार जमा होते थे तो भोजन की मेज़ पर सूप परोसना मेरा काम था। बड़ों ने गिने-चुने काम ही मुझे सौंपे थे। मुझे गर्व था कि सबके हिस्से का सूप ठंडा होने से पहले बाँट देता हूँ। एक साल देर से आने वाले की कटोरी बड़ी ट्रे के कोने में रखी ही थी कि फ़ोन के लिए बुलाए जाने पर मैं उठ गया। लौटा तो देखा कि मेरे एक कुज़िन ने छोटा बर्तन आग के पास रखा था, और देर से आने वाले के पहुँचने पर ही सूप परोसा। क्या उसने मेरा काम बीच में ले लिया था? या उसने ठंडा सूप न परोसने की मेरी ज़िम्मेदारी अपना ली थी? बाद में माँ ने पूछा तो मैंने दूसरे विचार पर सिर हिलाया।\nअगले साल मैंने पहले आ जाने वाले किसी व्यक्ति को बर्तन सौंपकर देखा। कटोरियाँ सजाने वाली ट्रे रसोई में निकलनी ही बंद हो गई, और थोड़ी देर से आने वालों को छोटे बर्तन से सूप देना आम तरीका बन गया। धीरे-धीरे मैं आयोजन के ठीक पहले भी माँ से कटोरियों की संख्या पूछना भूल गया। असल बात यह नहीं कि किसी और के तय हो जाने पर मुझे याद रखने की ज़रूरत न रही। असल बात यह थी कि चाहे कोई भी आए, सबको गर्म सूप मिले, यह इच्छा पहले से लोगों की गिनती किए बिना पूरी होने लगी। अगर मैंने अपनी प्रक्रिया काग़ज़ पर लिखकर ठीक वैसी ही आगे दे दी होती, तो शायद यह बदलाव नहीं होता।\nबेशक, मैं यह नहीं कह सकता कि जिस भूमिका से हट सकते हैं, उससे हमेशा हट जाना बेहतर है। उसी मेज़ पर पहले किसी खाने से तबीयत बिगड़ चुके व्यक्ति का हिस्सा वह परिवारजन अलग करता है जिसने उससे सामग्री के मेल की पुष्टि की है। यह कहकर कि सबको बारी-बारी से हटकर देखना चाहिए, उस परिवारजन को बदलना ठीक नहीं। बर्तन की मिसाल में मैंने ऐसा काम सौंपा था जिसका तरीका बदलने के बाद भी उसका नतीजा उसी समय सूप पाने वाले के साथ जाँचा जा सकता था। हटने पर ही दिखाई देने वाली बात और हटने से पहले किसकी सहमति चाहिए, इन दोनों को एक साथ हल्के में नहीं लेना चाहिए।\nजिस दिन मेरी जगह खाली थी, उस दिन मेरा काम ग़ायब नहीं हुआ। ट्रे निकालने वाला नहीं रहा तो मेज़ पर बैठे लोगों को उलटे ज़्यादा साफ़ दिखा कि मैं किसे क्या देना चाहता था। जिस भूमिका से इतना लगाव हो कि उसे छोड़ने का मन न करे, ख़ास उसी से थोड़ी देर हटना यह दिखा सकता है कि उसमें कौन-सा सुधार कोई और भी कर सकता है।"
+          ]
+        },
+        "bn": {
+          "body": [
+            "কোনো দায়িত্ব অন্য কাউকে দেব কি না ভেবে দ্বিধা হলে একটি দিন নিজে সরে দাঁড়িয়ে দেখি। আমি এই নিয়ম মেনে চলি। কেউ আমার জায়গায় কাজটা করতে পেরেছেন বলে দায়িত্ব বুঝিয়ে দেওয়া শেষ, এমন ভেবে নিশ্চিন্ত হতে চাই না। আমি না থাকলে কী কাজ হিসেবে থেকে যায় আর কী শুধু আমার অভ্যাস বলে মিলিয়ে যায়, তা আলাদা করে চিনতে চাই।\nছোটবেলা থেকে আত্মীয়েরা জড়ো হলে আমি খাবার টেবিলে বাটিতে ঝোল ঢেলে দিতাম। বড়রা যে অল্প কয়েকটা কাজ আমাকে দিতেন, এটি তার একটি। ঠান্ডা হওয়ার আগেই সবাইকে দিয়ে দিতে পারা নিয়ে আমার গর্ব ছিল। এক বছর দেরি করে আসবেন এমন একজনের বাটি বড় ট্রের কোণে রেখে ফোন ধরতে উঠে গেলাম। ফিরে দেখি, আমার এক কাজিন ছোট একটি হাঁড়ি চুলার পাশে রেখে দিয়েছে। দেরিতে আসা লোকটিকে পৌঁছোনোর পরই বাটিতে ঝোল ঢেলে দিয়েছে। মাঝপথে কি আমার কাজ কেড়ে নিয়েছিল? নাকি বাটিতে ঠান্ডা ঝোল দিতে চাই না, আমার এই উদ্দেশ্যটিই সামলে দিয়েছিল? পরে মা জানতে চাইলে দ্বিতীয় ব্যাখ্যাটিতেই আমি মাথা নেড়ে সায় দিয়েছিলাম।\nপরের বছর আগে এসেছিলেন এমন একজনের কাছে হাঁড়ির দায়িত্ব দিয়ে দেখলাম। বাটি সাজানো ট্রেটাই আর রান্নাঘরে বের করা হলো না, আর একটু দেরিতে যাঁরা আসতেন তাঁদের ছোট হাঁড়ি থেকে ঝোল দেওয়া নিয়ম হয়ে গেল। শেষে জমায়েতের ঠিক আগেও আমি মাকে আর বাটির সংখ্যা জিজ্ঞেস করতাম না। কাউকে দায়িত্ব দেওয়া হয়েছে বলে আমার মনে রাখার কাজ ফুরিয়েছে, ব্যাপারটা ঠিক তা নয়। বরং যতজনই আসুন, সবাই যেন গরম খাবার পান, সেই ইচ্ছা আগেভাগে লোক গোনা ছাড়াও পূরণ করা যাচ্ছিল। আমি যদি পদ্ধতিটা কাগজে লিখে হুবহু বদলি ব্যক্তির হাতে দিতাম, এ পরিবর্তন সম্ভবত হতো না।\nঅবশ্য শুধু সরে দাঁড়ানো সম্ভব বলেই সব সময় সরে দাঁড়ানো ভালো, এমন কথা বলতে পারি না। ওই একই টেবিলেও আগে কোনো খাবারে অসুস্থ হয়েছিলেন যিনি, তাঁর অংশ আলাদা করে দেন পরিবারের সেই সদস্য, যিনি তাঁর সঙ্গে কোন খাবার কীসের সঙ্গে চলবে তা মিলিয়ে নিয়েছেন। সবাই একবার করে সরে দাঁড়িয়ে দেখুন বলে যিনি যাচাই করেছেন তাঁকে বদলে দেওয়া যুক্তিসংগত নয়। হাঁড়ির গল্পে অন্যকে যে কাজটি দেওয়া গিয়েছিল, তার পদ্ধতি বদলালেও ফলটি সঙ্গে সঙ্গে যার জন্য কাজ, তাঁর সঙ্গে মিলিয়ে দেখা যেত। দায়িত্ব থেকে সরে গিয়েই যে বিষয়গুলো ধরা যায় এবং সরে যাওয়ার আগে কার সম্মতি দরকার, এ দুটোকে এক করে হালকাভাবে নেওয়া চলবে না।\nআমার জায়গাটি যে দিন ফাঁকা ছিল, সে দিন আমার কাজ উধাও হয়নি। ট্রে বের করার মানুষটি না থাকায় বরং খাবার টেবিলের লোকেরা বুঝতে পারলেন, কাকে কী দিতে চেয়েছিলাম। যে দায়িত্ব এতটাই ভালো লাগে যে ছেড়ে দিতে কষ্ট হয়, সেটি থেকেই একবার দূরে সরে দেখার অবকাশ আছে, যাতে তার মধ্যে এমন অংশ খুঁজে পাওয়া যায় যেখানে যে কেউ নিজের মতো করে উপায় বের করতে পারেন।"
+          ]
+        },
+        "my": {
+          "body": [
+            "တာဝန်တစ်ခုကို တခြားသူဆီ လွှဲရမလား ဝေခွဲမရလျှင် ကိုယ်မရှိသည့်နေ့ တစ်ရက် လုပ်ကြည့်မည်ဟု ကျွန်ုပ် ဆုံးဖြတ်ထားသည်။ တစ်စုံတစ်ယောက် အစားထိုးနိုင်ခဲ့ပြီဖြစ်၍ လွှဲပြောင်းမှု ပြီးပြီဟု စိတ်အေးလိုသောကြောင့် မဟုတ်ပါ။ ကိုယ်မရှိစဉ် ဘာက လုပ်ရမည့်တာဝန်အဖြစ် ကျန်နေပြီး ဘာက ကိုယ်ပိုင်အလေ့အထအဖြစ် ပျောက်သွားသည်ကို ခွဲခြားလိုသောကြောင့် ဖြစ်သည်။\nငယ်စဉ်ကတည်းက ဆွေမျိုးများ ဆုံသည့်အခါ စားပွဲမှာ ဟင်းရည်ခပ်ပေးရသူမှာ ကျွန်ုပ်ဖြစ်သည်။ လူကြီးများ အပ်နှံခဲ့သည့် တာဝန်အနည်းငယ်ထဲက တစ်ခုဖြစ်ပြီး ဟင်းရည်မအေးမီ လူတိုင်းအတွက် ခွဲဝေပေးနိုင်ခြင်းကို ဂုဏ်ယူခဲ့သည်။ တစ်နှစ်တွင် နောက်ကျလာမည့်သူ၏ ပန်းကန်လုံးကို ဗန်းကြီးထောင့်တွင် ထားခဲ့ပြီး ဖုန်းလာသည်ဆို၍ ထသွားခဲ့သည်။ ပြန်လာတော့ ဝမ်းကွဲက အိုးငယ်တစ်လုံးကို မီးဖိုအနားမှာ ထားပြီး နောက်ကျရောက်လာသူကို ရောက်မှ ခပ်ပေးနေသည်။ ကျွန်ုပ်လုပ်နေသော အလုပ်ကို လမ်းခုလတ်က လုယူခဲ့သလော။ သို့မဟုတ် အေးသွားသည့် ဟင်းရည်ကို မပေးချင်သော ကျွန်ုပ်၏ ရည်ရွယ်ချက်ကို သူက ဆက်တာဝန်ယူခဲ့သလော။ နောက်မှ အမေမေးသောအခါ ခေါင်းညိတ် သဘောတူခဲ့သည်မှာ နောက်ဆုံးအမြင်ကို ဖြစ်သည်။\nနောက်တစ်နှစ်တွင် အရင်ရောက်လာသူတစ်ဦးထံ အိုးကို အပ်ထားကြည့်သည်။ ပန်းကန်များ စီသည့်ဗန်းကို မီးဖိုချောင်ထဲ ထုတ်မလာကြတော့ဘဲ နည်းနည်းနောက်ကျရောက်သူကို အိုးငယ်မှ ခပ်ပေးခြင်းက ပုံမှန်နည်း ဖြစ်လာသည်။ နောက်တော့ ဆွေမျိုးဆုံပွဲ နီးလာသည့်အခါတွင်ပင် ပန်းကန် ဘယ်နှလုံးလိုသလဲဟု အမေ့ကို မမေးတော့ပေ။ တာဝန်ယူပေးမည့်သူ သတ်မှတ်ပြီးသားမို့ မှတ်ထားစရာ မလိုတော့ခြင်းထက် မည်သူလာလာ ပူပူနွေးနွေး စားနိုင်စေချင်သည့် ဆန္ဒကို လူရေ ကြိုရေတွက်ရုံကလွဲ၍ တခြားနည်းဖြင့် ဖြည့်ဆည်းနိုင်လာခြင်း ဖြစ်သည်။ ကျွန်ုပ်လုပ်နည်းကို စာရွက်ပေါ် ရေးပြီး အစားထိုးသူထံ ထိုအတိုင်း ပေးခဲ့လျှင် ဤအပြောင်းအလဲ ဖြစ်လာဖွယ် မရှိပါ။\nသေချာသည်မှာ ခဏလစ်လပ်ထားနိုင်သည့် တာဝန်တိုင်းကို လစ်လပ်ထားသင့်သည်ဟု မဆိုနိုင်ပါ။ ထိုစားပွဲမှာပင် အစားအသောက်ကြောင့် ယခင်က နေမကောင်းဖြစ်ခဲ့သူ၏ အပိုင်းကို သူနှင့်အတူ ပါဝင်ပစ္စည်း အတွဲအစပ်များ စစ်ဆေးထားသော မိသားစုဝင်က ခွဲပေးသည်။ လူတိုင်း တစ်ကြိမ်စီ တာဝန်မှ ခဏနားကြည့်သင့်သည်ဟု ဆိုပြီး ထိုသို့ စစ်ဆေးထားသည့် မိသားစုဝင်ကို လဲလိုက်ခြင်းက မသင့်တော်ပါ။ ဟင်းရည်အိုးကိစ္စတွင် လွှဲအပ်နိုင်ခဲ့သည်မှာ လုပ်ပုံပြောင်းလျှင်ပင် ရလဒ်ကို လက်ခံသူနှင့် ထိုနေရာမှာပင် စစ်ဆေးနိုင်သည့် အလုပ်ဖြစ်သည်။ ကိုယ်တိုင် ထွက်နားပြီးမှသာ သိနိုင်သောအရာနှင့် မထွက်နားမီ မည်သူ့ သဘောတူညီချက် ရယူရမည်ဆိုသည့်ကိစ္စကို ရောထွေး၍ ပေါ့ပေါ့တန်တန် မယူသင့်ပါ။\nကျွန်ုပ်၏နေရာ လွတ်သွားသည့်နေ့တွင် တာဝန်ပါ ပျောက်သွားသည် မဟုတ်ပါ။ ဗန်းထုတ်သူ မရှိတော့ခြင်းက ကျွန်ုပ်သည် မည်သူ့ထံ ဘာပို့ပေးလိုခဲ့သလဲဆိုသည်ကို စားပွဲရှိသူများ ပိုမြင်သာစေခဲ့သည်။ နှမြောရလောက်အောင် နှစ်သက်သော အခန်းကဏ္ဍမျိုးမှာပင် တစ်ခါ ခွာကြည့်ပြီးနောက် မည်သူမဆို ကိုယ်ပိုင်နည်းဖြင့် ပြုပြင်လုပ်ဆောင်နိုင်သည့် အပိုင်းကို တွေ့နိုင်သည်။"
+          ]
+        },
+        "zh": {
+          "body": [
+            "拿不定主意该不该把一项职责交给别人时，我就试着挑一天暂时离开自己的岗位。这是我给自己定下的做法。这样做并不是为了看到有人能代替我，就松一口气，以为交接完成了。我是想弄清，在我不在的时候，哪些事情依然需要有人做，哪些只不过是我的习惯，会随我的离开而消失。\n从小每逢亲戚聚在一起，我就在餐桌旁给大家盛汤。那是大人交给我的少数几件差事之一，我为能在汤变凉前给每个人分好而自豪。有一年，我把晚到客人的汤碗留在大托盘一角，听到有人喊我接电话，便起身离开了。回来一看，表亲把小锅留在炉旁，等晚到的人到了才给他盛汤。是他半途抢走了我的差事吗？还是说，他接过了我原本要做的事——不让客人喝凉掉的汤？后来母亲问我时，我点头赞同的是后一种看法。\n第二年，我试着把锅交给先到的人。此后厨房里连摆汤碗的托盘也不再拿出来了，稍晚到的人直接从小锅里盛汤，成了平常的做法。渐渐地，即使快到聚会的时候，我也不再向母亲确认碗的数量了。与其说是因为定好了接手的人，我不必再记这件事，不如说是我们找到了一种无须事先清点人数，也能让无论谁来都喝上热汤的办法。要是我当初把步骤写在纸上，原封不动地交给代替我的人，这样的转变大概不会发生。\n当然，并不能因此说，只要一个岗位能让出来，就总应该让出来。即使在同一张餐桌上，曾因食物而身体不适的人，其餐食也由已经同本人确认过食材搭配的家人分好。如果以“每个人都该试着离开一次”为由，把已经确认情况的家人换掉，那就不妥了。盛汤这件事之所以能够交托，是因为即使办法变了，结果也能当场与对方核实。离开后才能发现什么，以及离开前该征得谁的同意，这两件事不能混为一谈，也不能轻率对待。\n我不在的那天，我原本要做的事并没有消失。正因为没人再拿出托盘，餐桌上的其他人反倒看清了我原来想把什么送给谁。越是喜欢得舍不得放手的职责，越有可能在暂时离开之后，发现其中哪些地方人人都可以想办法做得更好。"
+          ]
+        },
+        "zh2": {
+          "body": [
+            "拿不定主意該不該把一項職責交給別人時，我就試著挑一天暫時離開自己的崗位。這是我給自己定下的做法。這樣做並不是為了看到有人能代替我，就鬆一口氣，以為交接完成了。我是想弄清，在我不在的時候，哪些事情依然需要有人做，哪些只不過是我的習慣，會隨我的離開而消失。\n從小每逢親戚聚在一起，我就在餐桌旁給大家盛湯。那是大人交給我的少數幾件差事之一，我為能在湯變涼前給每個人分好而自豪。有一年，我把晚到客人的湯碗留在大托盤一角，聽到有人喊我接電話，便起身離開了。回來一看，表親把小鍋留在爐旁，等晚到的人到了才給他盛湯。是他半途搶走了我的差事嗎？還是說，他接過了我原本要做的事——不讓客人喝涼掉的湯？後來母親問我時，我點頭贊同的是後一種看法。\n第二年，我試著把鍋交給先到的人。此後廚房裡連擺湯碗的托盤也不再拿出來了，稍晚到的人直接從小鍋裡盛湯，成了平常的做法。漸漸地，即使快到聚會的時候，我也不再向母親確認碗的數量了。與其說是因為定好了接手的人，我不必再記這件事，不如說是我們找到了一種無須事先清點人數，也能讓無論誰來都喝上熱湯的辦法。要是我當初把步驟寫在紙上，原封不動地交給代替我的人，這樣的轉變大概不會發生。\n當然，並不能因此說，只要一個崗位能讓出來，就總應該讓出來。即使在同一張餐桌上，曾因食物而身體不適的人，其餐食也由已經同本人確認過食材搭配的家人分好。如果以“每個人都該試著離開一次”為由，把已經確認情況的家人換掉，那就不妥了。盛湯這件事之所以能夠交託，是因為即使辦法變了，結果也能當場與對方核實。離開後才能發現什麼，以及離開前該徵得誰的同意，這兩件事不能混為一談，也不能輕率對待。\n我不在的那天，我原本要做的事並沒有消失。正因為沒人再拿出托盤，餐桌上的其他人反倒看清了我原來想把什麼送給誰。越是喜歡得捨不得放手的職責，越有可能在暫時離開之後，發現其中哪些地方人人都可以想辦法做得更好。"
           ]
         }
-      ]
+      }
     },
     {
       "id": "N1-D-L-0009",
@@ -825,7 +1297,108 @@
           "evidence": [
             "浅い砂地だけが大きく食い違う。",
             "一人分の線を丁寧になぞり直しても、面積の差はほとんど縮まらなかった。"
-          ]
+          ],
+          "i18n": {
+            "en": {
+              "q": "What are the two findings referred to in the first paragraph?",
+              "choices": [
+                "They found a difference only when the time of the photo changed, and both lines matched on the sand.",
+                "The differences in the lines were concentrated on the shallow stretch of sand, and there was still a difference in area after retracing a line carefully.",
+                "Both mistook the scale of the photo, and the discrepancy consequently extended outside the area of the water.",
+                "They chose the more experienced person’s line, and the other person redid that work."
+              ]
+            },
+            "ne": {
+              "q": "‘यी दुई कुरा’ भन्नाले के बुझिन्छ?",
+              "choices": [
+                "फोटो खिच्ने समय बदल्दा मात्रै फरक पर्‍यो र बलौटे भागमा दुवै रेखा मिले।",
+                "रेखा नमिलेको भाग उथलो बलौटे ठाउँमै बढी थियो र होसियारीपूर्वक रेखा फेरि कोर्दा पनि क्षेत्रफलको फरक बाँकी रह्यो।",
+                "दुवैले फोटोको मापन अनुपात गलत पढे र त्यसले पानीको सतह बाहिरसम्म फरक पार्‍यो।",
+                "बानी परेका व्यक्तिको रेखा रोजियो र अर्का जिम्मेवार व्यक्तिले एकपटक उनको काम फेरि गरे।"
+              ]
+            },
+            "vi": {
+              "q": "‘Hai điều này’ chỉ điều gì?",
+              "choices": [
+                "Chỉ khi đổi giờ chụp mới có chênh lệch, còn riêng ở bãi cát thì hai đường trùng nhau.",
+                "Hai đường lệch nhau chủ yếu ở bãi cát nông, và dù cẩn thận đồ lại nét thì chênh lệch diện tích vẫn còn.",
+                "Cả hai người đều đọc sai tỷ lệ ảnh, khiến chỗ lệch lan sang cả những nơi không phải mặt nước.",
+                "Đường vẽ của người có kinh nghiệm được chọn, và một người phụ trách khác đã làm lại công việc của người đó."
+              ]
+            },
+            "ko": {
+              "q": "‘이 두 가지’는 무엇을 가리키는가?",
+              "choices": [
+                "촬영 시각을 바꿨을 때만 차이가 났고 모래밭에서는 두 선이 일치했다는 것이다.",
+                "선의 차이가 얕은 모래밭에 집중됐고 정성스레 선을 다시 따라 그려도 면적 차이가 남았다는 것이다.",
+                "두 사람이 모두 사진의 축척을 잘못 읽었고 그 때문에 수면 말고도 여러 곳에 차이가 생겼다는 것이다.",
+                "익숙한 사람의 선을 골랐고 다른 담당자가 그 사람의 작업을 한 번 더 했다는 것이다."
+              ]
+            },
+            "id": {
+              "q": "Apa yang dimaksud dengan «kedua hal itu»?",
+              "choices": [
+                "Perbedaan baru timbul ketika waktu pengambilan berubah dan kedua garis sebenarnya berimpit di bagian berpasir.",
+                "Pergeseran garis terutama terjadi di bagian dangkal berpasir dan perbedaan luas tetap ada setelah garis digambar ulang dengan teliti.",
+                "Keduanya keliru membaca skala foto dan kesalahan itu meluas sampai ke luar permukaan air.",
+                "Garis orang yang lebih berpengalaman dipilih dan petugas lain mengerjakan kembali pekerjaan orang itu."
+              ]
+            },
+            "th": {
+              "q": "“สองข้อนี้” หมายถึงอะไร",
+              "choices": [
+                "จะมีความต่างเฉพาะเมื่อเปลี่ยนเวลาถ่ายภาพ และถ้าดูเฉพาะสันทราย เส้นทั้งสองตรงกัน",
+                "เส้นคลาดกันมากเฉพาะบริเวณสันทรายตื้น และแม้ลากทับเส้นใหม่อย่างละเอียด ความต่างของพื้นที่ก็ยังคงอยู่",
+                "ทั้งสองอ่านมาตราส่วนของภาพผิด และทำให้ความคลาดเคลื่อนขยายไปสู่พื้นที่อื่นนอกจากผิวน้ำ",
+                "เลือกเส้นของคนที่ชำนาญ แล้วให้ผู้รับผิดชอบอีกคนทำงานนั้นใหม่"
+              ]
+            },
+            "hi": {
+              "q": "‘इन दो बातों’ से क्या मतलब है?",
+              "choices": [
+                "अंतर सिर्फ़ तस्वीर लेने का समय बदलने पर आया और रेत वाले हिस्से में दोनों रेखाएँ मिली हुई थीं।",
+                "रेखाओं में अंतर ख़ासकर उथली रेतीली जगह पर था और रेखा को ध्यान से फिर उतारने पर भी क्षेत्रफल का अंतर बना रहा।",
+                "दोनों ने तस्वीर का पैमाना ग़लत पढ़ा और उसका असर पानी की सतह से बाहर भी फैल गया।",
+                "अधिक अनुभवी व्यक्ति की रेखा चुनी गई और दूसरे कर्मचारी ने उसका काम फिर से किया।"
+              ]
+            },
+            "bn": {
+              "q": "‘এই দুটি বিষয়’ কী নির্দেশ করে?",
+              "choices": [
+                "ছবি তোলার সময় বদলালেই শুধু পার্থক্য দেখা দিয়েছিল এবং বালুময় অংশে দুটো রেখা মিলেছিল।",
+                "রেখার গরমিল অগভীর বালুময় অংশেই বেশি ছিল এবং যত্ন করে আবার রেখা টানার পরও ক্ষেত্রফলের পার্থক্য থেকে গিয়েছিল।",
+                "দুজনেই ছবির অনুপাত ভুল বুঝেছিলেন, ফলে জলের পিঠ ছাড়িয়েও গরমিল ছড়িয়ে পড়েছিল।",
+                "অভিজ্ঞ ব্যক্তির রেখা বেছে নেওয়া হয়েছিল এবং তাঁর কাজ আরেকজন দায়িত্বপ্রাপ্ত ব্যক্তিও আবার করেছিলেন।"
+              ]
+            },
+            "my": {
+              "q": "“ထိုအချက်နှစ်ချက်” က ဘာကို ဆိုလိုသနည်း။",
+              "choices": [
+                "ဓာတ်ပုံရိုက်ချိန် ပြောင်းသောအခါမှသာ ကွာခြားမှုရှိခြင်းနှင့် သဲသောင်နေရာမှာတော့ မျဉ်းနှစ်ကြောင်း ကိုက်ညီခြင်း။",
+                "မျဉ်းနှစ်ခု မကိုက်ညီမှုသည် သဲသောင်တိမ်သည့် နေရာမှာ အဓိကဖြစ်ခြင်းနှင့် သေသေချာချာ ပြန်ကူးဆွဲလျှင်ပင် ဧရိယာကွာခြားချက် ကျန်ခြင်း။",
+                "နှစ်ဦးစလုံး ဓာတ်ပုံစကေးကို မှားကြည့်ခြင်းနှင့် ထိုအမှားကြောင့် ရေမျက်နှာပြင်အပြင်ဘက်ထိ လွဲမှားမှု ပျံ့နှံ့ခြင်း။",
+                "ပိုကျွမ်းကျင်သူ၏ မျဉ်းကို ရွေးထားခြင်းနှင့် အခြားတာဝန်ခံက ထိုသူ၏အလုပ်ကို ပြန်လုပ်ခြင်း။"
+              ]
+            },
+            "zh": {
+              "q": "“这两点”指的是什么？",
+              "choices": [
+                "只有改变拍摄时间才会出现差异，而且只看沙地的话，两条线完全一致。",
+                "两条线的出入集中在浅浅的沙地上，而且仔细重描线后，面积的差别仍然存在。",
+                "两人都看错了照片的比例尺，因此出入扩大到水面之外。",
+                "采用了经验丰富的人画的线，并由另一名工作人员重做了那人的工作。"
+              ]
+            },
+            "zh2": {
+              "q": "“這兩點”指的是什麼？",
+              "choices": [
+                "只有改變拍攝時間才會出現差異，而且只看沙地的話，兩條線完全一致。",
+                "兩條線的出入集中在淺淺的沙地上，而且仔細重描線後，面積的差別仍然存在。",
+                "兩人都看錯了照片的比例尺，因此出入擴大到水面之外。",
+                "採用了經驗豐富的人畫的線，並由另一名工作人員重做了那人的工作。"
+              ]
+            }
+          }
         },
         {
           "id": "N1-D-L-0009-q2",
@@ -845,7 +1418,108 @@
           ],
           "evidence": [
             "撮影時に川の本体と水がつながっていたかが知りたい。"
-          ]
+          ],
+          "i18n": {
+            "en": {
+              "q": "What did the two workers need to agree on?",
+              "choices": [
+                "If water had reached a spot the day before, that spot would be inside the shoreline regardless of whether the water was connected when the photo was taken.",
+                "When reflections and stone colour gave different indications, they would count the larger area as water.",
+                "To find how far fish could swim from the main channel at the time of the photo, they would define the shore by where the water was connected.",
+                "Where their lines disagreed, they would set the boundary halfway between the two."
+              ]
+            },
+            "ne": {
+              "q": "‘त्यो सहमति’ को विषय के हो?",
+              "choices": [
+                "हिजो त्यहाँसम्म पानी पुगेको भए फोटो खिच्दा जोडिएको भए पनि नभए पनि किनारभित्र समावेश गर्ने।",
+                "उज्यालो टल्केको र ढुङ्गाको रङमध्ये कुनलाई लिने भन्ने दोधारमा सकेसम्म फराकिलो भाग पानीभित्र मान्ने।",
+                "फोटो खिचेको बेला माछा मूल धारबाट कहाँसम्म पुग्न सक्थ्यो भन्ने जान्न पानीको जोडलाई किनार तोक्ने आधार बनाउने।",
+                "दुवैका रेखा फरक भएका ठाउँमा दुवैबाट बराबर दूरीमा पर्ने रेखालाई सीमा बनाउने।"
+              ]
+            },
+            "vi": {
+              "q": "Nội dung của ‘sự thống nhất ấy’ là gì?",
+              "choices": [
+                "Nếu hôm qua nước đã tới đó thì tính vào phạm vi đường bờ mà không xét có còn nối với sông lúc chụp hay không.",
+                "Khi phân vân giữa ánh sáng phản chiếu và màu của đá, chọn cách tính vùng nước rộng nhất có thể.",
+                "Dùng sự nối liền của nước làm tiêu chí xác định bờ, để biết lúc chụp cá có thể bơi xa đến đâu từ dòng chính.",
+                "Ở nơi hai đường vẽ khác nhau, xác định ranh giới là đường cách đều cả hai đường đó."
+              ]
+            },
+            "ko": {
+              "q": "‘그 합의’의 내용은 무엇인가?",
+              "choices": [
+                "어제 그곳까지 물이 왔다면 촬영 당시 물이 연결돼 있었는지와 관계없이 경계 안에 넣는다.",
+                "반사광과 돌의 색 가운데 어느 쪽을 따를지 망설여질 때는 되도록 더 넓은 면을 물 구역에 넣는다.",
+                "촬영 당시 물고기가 본류에서 어디까지 나아갈 수 있었는지 알기 위해 물이 이어져 있는가를 경계의 기준으로 삼는다.",
+                "두 사람의 선이 서로 다른 곳에서는 두 선으로부터 거리가 같은 선을 경계로 정한다."
+              ]
+            },
+            "id": {
+              "q": "Apa isi «kesepakatan itu»?",
+              "choices": [
+                "Jika air mencapai titik tertentu kemarin, titik itu masuk wilayah perairan tanpa mempertimbangkan apakah masih terhubung saat dipotret.",
+                "Jika ragu antara pantulan dan warna kerikil, pilih garis yang memasukkan wilayah seluas mungkin ke dalam perairan.",
+                "Untuk mengetahui sejauh mana ikan bisa bergerak dari arus utama saat foto diambil, gunakan keterhubungan air sebagai kriteria menentukan batas tepi.",
+                "Apabila garis keduanya berbeda, tetapkan batas tepat di tengah dengan jarak yang sama dari masing-masing garis."
+              ]
+            },
+            "th": {
+              "q": "“ข้อตกลงนี้” มีเนื้อหาว่าอย่างไร",
+              "choices": [
+                "ถ้าเมื่อวานน้ำมาถึงจุดนั้น ให้นับไว้ในเขตริมฝั่งโดยไม่ต้องดูว่าเวลาถ่ายยังต่อกับแม่น้ำหรือไม่",
+                "ถ้าตัดสินไม่ถูกระหว่างแสงสะท้อนกับสีหิน ให้เลือกนับพื้นที่เป็นเขตน้ำกว้างที่สุดเท่าที่ทำได้",
+                "เพื่อให้รู้ว่าเวลาถ่ายปลาว่ายจากแม่น้ำสายหลักไปได้ไกลแค่ไหน ให้ใช้ความต่อเนื่องของน้ำเป็นเกณฑ์กำหนดริมฝั่ง",
+                "ถ้าเส้นของทั้งสองคนไม่ตรงกัน ให้ลากเส้นขอบในระยะห่างเท่า ๆ กันจากทั้งสองเส้น"
+              ]
+            },
+            "hi": {
+              "q": "‘उसी सहमति’ का आशय क्या है?",
+              "choices": [
+                "कल जहाँ तक पानी था उसे किनारे में शामिल करना, चाहे तस्वीर लेते समय वहाँ का पानी नदी से जुड़ा हो या नहीं।",
+                "परावर्तन और पत्थर के रंग में संदेह हो तो यथासंभव चौड़ा हिस्सा पानी में शामिल करना।",
+                "तस्वीर लेते समय मछली मुख्य धारा से कितनी दूर जा सकती थी यह जानने के लिए पानी के जुड़ाव को किनारा तय करने का आधार बनाना।",
+                "जहाँ दोनों रेखाएँ अलग हों वहाँ दोनों से समान दूरी वाली रेखा को किनारा मानना।"
+              ]
+            },
+            "bn": {
+              "q": "‘সেই বোঝাপড়া’ কী নিয়ে?",
+              "choices": [
+                "গতকাল জল ওই পর্যন্ত এসে থাকলে, ছবি তোলার সময় সংযোগ থাকুক বা না থাকুক, জায়গাটা তীরের হিসাবের মধ্যে ধরা।",
+                "প্রতিফলিত আলো আর পাথরের রঙের মধ্যে দ্বিধা হলে যতটা সম্ভব বড় এলাকা জল হিসেবে ধরা।",
+                "ছবি তোলার সময় মাছ মূল স্রোত থেকে কত দূর যেতে পারত তা জানতে, জলের সংযোগকে তীর নির্ধারণের মাপকাঠি করা।",
+                "দুজনের টানা রেখা যেখানে আলাদা সেখানে উভয় রেখা থেকে সমান দূরত্বে থাকা রেখাটিকে সীমানা ধরা।"
+              ]
+            },
+            "my": {
+              "q": "“ထိုသဘောတူညီချက်” ၏ အကြောင်းအရာမှာ အဘယ်နည်း။",
+              "choices": [
+                "မနေ့က ထိုနေရာအထိ ရေရောက်ခဲ့လျှင် ဓာတ်ပုံရိုက်ချိန်၌ ဆက်နေမနေ မစစ်ဘဲ ကမ်းစပ်ထဲ ထည့်ရန်။",
+                "အလင်းပြန်မှုနှင့် ကျောက်အရောင် ကြားတွင် ဝေခွဲမရလျှင် တတ်နိုင်သမျှ ဧရိယာများများကို ရေဖုံးသည့်အပိုင်းထဲ ထည့်ရန်။",
+                "ရိုက်ယူသည့်အချိန်က ငါးသည် ပင်မရေကြောင်းမှ မည်မျှအထိ ကူးနိုင်သည်ကို သိရန်၊ ရေဆက်နေမနေကို ကြည့်၍ ကမ်းစပ် သတ်မှတ်ရန်။",
+                "နှစ်ဦးဆွဲသည့်မျဉ်း မတူသော နေရာများ၌ နှစ်ဖက်နှင့် အကွာအဝေးတူသော မျဉ်းကို နယ်နိမိတ်အဖြစ် သတ်မှတ်ရန်။"
+              ]
+            },
+            "zh": {
+              "q": "“这个共识”的内容是什么？",
+              "choices": [
+                "如果昨天水曾到达那里，就不管拍摄时是否与河流相连，一律划入岸线内。",
+                "遇到反光和石头颜色难以取舍时，尽量把更大的区域划入水域。",
+                "为了知道拍摄时鱼从主河道能游到多远，以水域是否相连作为确定岸线的标准。",
+                "两人画的线有出入时，把与两条线距离相等的线定作边界。"
+              ]
+            },
+            "zh2": {
+              "q": "“這個共識”的內容是什麼？",
+              "choices": [
+                "如果昨天水曾到達那裡，就不管拍攝時是否與河流相連，一律劃入岸線內。",
+                "遇到反光和石頭顏色難以取捨時，儘量把更大的區域劃入水域。",
+                "為了知道拍攝時魚從主河道能游到多遠，以水域是否相連作為確定岸線的標準。",
+                "兩人畫的線有出入時，把與兩條線距離相等的線定作邊界。"
+              ]
+            }
+          }
         },
         {
           "id": "N1-D-L-0009-q3",
@@ -866,7 +1540,108 @@
           "evidence": [
             "黒さだけでは判定を保留した。",
             "何が写っていれば別の端に変えるかを、同じ言葉で話せるところまで来た"
-          ]
+          ],
+          "i18n": {
+            "en": {
+              "q": "What does the example of following the leaves show?",
+              "choices": [
+                "If they use the midpoint method, both observers can get the right line just by following the same leaves.",
+                "Knowing how water flowed on a later day allows them to establish an accurate shoreline in any earlier photo.",
+                "Someone experienced in looking at drifting leaves never has to refer to other people’s observations.",
+                "Different judgments made from light and colour can be examined using a shared piece of evidence, the movement of the leaves."
+              ]
+            },
+            "ne": {
+              "q": "पात पछ्याएको उदाहरणले के देखाउँछ?",
+              "choices": [
+                "ठीक बीचमा रेखा तान्ने तरिका अपनाए दुवैले एउटै पात पछ्याए पुग्छ, त्यसैले सही रेखा आउँछ।",
+                "मूल फोटो खिचेपछिको दिनको बहाव थाहा भए त्यसअघिका जुनसुकै फोटोको किनार ठ्याक्कै फेरि तोक्न सकिन्छ।",
+                "धेरै पात बगेको देखेका व्यक्तिले सुरुदेखि नै अरूको अवलोकनलाई आधार बनाउनुपर्दैन।",
+                "उज्यालो र रङबाट अलग-अलग निकालिएका अनुमानलाई पात चलेको साझा प्रमाणबाट जाँच्न सकिन्छ।"
+              ]
+            },
+            "vi": {
+              "q": "Ví dụ theo dõi lá cho thấy điều gì?",
+              "choices": [
+                "Nếu theo phương pháp vẽ đường ở giữa thì cả hai người chỉ cần theo dõi cùng một chiếc lá là tìm được đường đúng.",
+                "Nếu biết dòng chảy vào ngày sau khi chụp ảnh ban đầu thì có thể xác định lại chính xác bờ sông ở mọi bức ảnh chụp trước đó.",
+                "Người từng quan sát nhiều lá trôi thì ngay từ đầu không cần tham khảo quan sát của người khác.",
+                "Có thể kiểm tra những nhận định riêng dựa vào ánh sáng và màu sắc bằng bằng chứng chung là chuyển động của lá."
+              ]
+            },
+            "ko": {
+              "q": "나뭇잎을 따라가 보는 예는 무엇을 보여 주는가?",
+              "choices": [
+                "가운데 선을 긋는 방법을 따르면 두 관찰자 모두 같은 잎을 따라가 보는 것만으로 올바른 선을 얻는다.",
+                "원래 촬영보다 뒤의 날짜에 물이 어떻게 흘렀는지 알면 그보다 이전의 어느 사진이든 경계를 정확히 다시 정할 수 있다.",
+                "잎이 흘러가는 것을 많이 봐 온 사람이라면 처음부터 다른 사람의 관찰을 참고할 필요가 없어진다.",
+                "빛이나 색을 보고 서로 다르게 내린 판단을 잎의 움직임이라는 공통의 증거로 검토할 수 있다."
+              ]
+            },
+            "id": {
+              "q": "Apa yang ditunjukkan oleh contoh mengikuti gerakan daun?",
+              "choices": [
+                "Dengan menarik garis tengah, kedua pengamat cukup mengikuti daun yang sama untuk mendapatkan garis yang benar.",
+                "Jika arus pada hari setelah foto awal diketahui, tepi sungai pada semua foto sebelumnya bisa ditentukan ulang secara tepat.",
+                "Orang yang berpengalaman melihat daun hanyut tidak perlu menggunakan pengamatan orang lain sejak awal.",
+                "Dugaan berbeda berdasarkan cahaya dan warna dapat diuji dengan bukti yang sama, yaitu gerakan daun."
+              ]
+            },
+            "th": {
+              "q": "ตัวอย่างการติดตามใบไม้แสดงให้เห็นอะไร",
+              "choices": [
+                "ถ้าใช้วิธีลากเส้นตรงกลาง ผู้สังเกตทั้งสองก็จะได้เส้นที่ถูกต้องเพียงตามใบไม้ใบเดียวกัน",
+                "ถ้ารู้ทิศทางน้ำในวันหลังจากถ่ายครั้งแรก ก็จะย้อนกำหนดริมฝั่งที่ถูกต้องได้จากภาพก่อนหน้านั้นทุกภาพ",
+                "คนที่เคยเห็นใบไม้ไหลตามน้ำมามากไม่จำเป็นต้องพิจารณาสิ่งที่คนอื่นสังเกตตั้งแต่แรก",
+                "ข้อสันนิษฐานที่ต่างกันจากแสงกับสีสามารถนำมาตรวจสอบด้วยหลักฐานร่วมกันคือการเคลื่อนไหวของใบไม้"
+              ]
+            },
+            "hi": {
+              "q": "पत्तों के बहाव को देखने का उदाहरण क्या दिखाता है?",
+              "choices": [
+                "बीच की रेखा खींचने के तरीके से, दोनों देखने वाले केवल एक ही पत्ता देखकर सही रेखा पा सकते हैं।",
+                "मूल तस्वीर के बाद के किसी दिन का बहाव पता चलने पर उससे पहले की हर तस्वीर में किनारा ठीक तय कर सकते हैं।",
+                "पत्ते बहते हुए देखने का अधिक अनुभव रखने वाले को शुरू से ही दूसरों के अवलोकन की ज़रूरत नहीं होती।",
+                "रोशनी और रंग से अलग-अलग निकाले गए अनुमान पत्तों की गति जैसे साझा प्रमाण से परखे जा सकते हैं।"
+              ]
+            },
+            "bn": {
+              "q": "পাতার গতি অনুসরণের উদাহরণটি কী দেখায়?",
+              "choices": [
+                "মাঝের রেখা টানার পদ্ধতি মানলে, দুই পর্যবেক্ষক একই পাতা অনুসরণ করলেই সঠিক রেখা পাবেন।",
+                "আগের ছবি তোলার পরের দিনের স্রোত জানা গেলেই তার আগের সব ছবির তীর নির্ভুলভাবে নতুন করে নির্ধারণ করা যাবে।",
+                "ভেসে যাওয়া পাতা দেখার অভিজ্ঞতা বেশি হলে শুরু থেকেই অন্যের পর্যবেক্ষণ আমলে নেওয়ার প্রয়োজন থাকবে না।",
+                "আলো আর রং থেকে আলাদাভাবে গড়ে ওঠা ধারণাগুলো পাতার গতি নামের অভিন্ন প্রমাণ দিয়ে যাচাই করা যায়।"
+              ]
+            },
+            "my": {
+              "q": "သစ်ရွက်များ လှုပ်ရှားပုံကို လိုက်ကြည့်သည့် ဥပမာက ဘာကို ပြသနည်း။",
+              "choices": [
+                "အလယ်မျဉ်းဆွဲနည်းကို လိုက်နာလျှင် လူနှစ်ဦးက သစ်ရွက်တစ်ရွက်တည်းကို ကြည့်ရုံနှင့် မျဉ်းမှန်ကို ရသည်။",
+                "မူလဓာတ်ပုံရိုက်ချိန်ထက် နောက်ကျသောနေ့က ရေစီးပုံကို သိလျှင် အရင်ဓာတ်ပုံတိုင်း၏ ကမ်းစပ်ကို တိတိကျကျ ပြန်သတ်မှတ်နိုင်သည်။",
+                "မျောသည့် သစ်ရွက်ကို ကြည့်ဖူးသည့် အတွေ့အကြုံများသူသည် အစကတည်းက တခြားသူ၏ လေ့လာချက်ကို ကိုးကားရန် မလိုတော့ပါ။",
+                "အလင်းနှင့် အရောင်ကို ကြည့်၍ အသီးသီး ကောက်ချက်ချထားမှုများကို သစ်ရွက်ရွေ့ပုံဟူသော တူညီသည့် သက်သေဖြင့် သုံးသပ်နိုင်သည်။"
+              ]
+            },
+            "zh": {
+              "q": "跟踪树叶的例子说明了什么？",
+              "choices": [
+                "采用画中间线的办法，两名观察者只要跟踪同一片叶子就能得到正确的线。",
+                "只要知道原先拍摄之后某天的水流情况，就能准确重新确定此前所有照片的岸线。",
+                "观察漂流树叶的经验丰富的人，一开始就不必参考别人看到的情况。",
+                "可以利用树叶移动这一共同证据，检验两人分别根据反光和颜色作出的判断。"
+              ]
+            },
+            "zh2": {
+              "q": "跟蹤樹葉的例子說明了什麼？",
+              "choices": [
+                "採用畫中間線的辦法，兩名觀察者只要跟蹤同一片葉子就能得到正確的線。",
+                "只要知道原先拍攝之後某天的水流情況，就能準確重新確定此前所有照片的岸線。",
+                "觀察漂流樹葉的經驗豐富的人，一開始就不必參考別人看到的情況。",
+                "可以利用樹葉移動這一共同證據，檢驗兩人分別根據反光和顏色作出的判斷。"
+              ]
+            }
+          }
         },
         {
           "id": "N1-D-L-0009-q4",
@@ -887,9 +1662,167 @@
           "evidence": [
             "確かめる材料が足りない時にはその不足まで共有できることだ。",
             "最後の線が二本残る場合にも、そこには合意できたことがある。"
+          ],
+          "i18n": {
+            "en": {
+              "q": "How does the writer reconsider the agreement that observation can yield?",
+              "choices": [
+                "They can agree even without choosing one conclusion if they share an understanding of why they differ.",
+                "Even where two judgments differ greatly, agreement is judged by the degree to which their final numbers get closer.",
+                "Agreement between observers is achieved once the person who commissioned the work picks a line to use.",
+                "Agreement is reached when the two observers decide in advance never to use different evidence."
+              ]
+            },
+            "ne": {
+              "q": "अवलोकनबाट पाइने सहमतिलाई लेखकले कसरी नयाँ ढङ्गबाट बुझेका छन्?",
+              "choices": [
+                "एउटै निष्कर्ष नतोके पनि मत किन फरक भयो भन्ने आधार एकअर्कासँग बाँड्न सके सहमति हुन्छ।",
+                "दुई निर्णयबीच धेरै फरक भए पनि अन्तिम अङ्क कति नजिक आए भनेर सहमति नाप्छन्।",
+                "काम लगाउनेले कुन रेखा चलाउने भनेर छान्दाकै बखत हेर्ने व्यक्तिहरूबीच सहमति हुन्छ।",
+                "दुवैले सुरुदेखि फरक प्रमाण नलिने तय गरेपछि सहमति हुन्छ।"
+              ]
+            },
+            "vi": {
+              "q": "Người viết nhìn nhận lại sự thống nhất thu được qua quan sát như thế nào?",
+              "choices": [
+                "Dù không chốt được một kết luận duy nhất, vẫn có sự nhất trí nếu có thể chia sẻ căn cứ khiến ý kiến phân ra.",
+                "Ngay cả khi hai nhận định cách nhau xa, người viết đánh giá sự nhất trí dựa trên mức độ gần nhau của các con số cuối cùng.",
+                "Ngay khi người giao việc chọn sẽ dùng đường nào, những người quan sát đã đạt được sự nhất trí.",
+                "Sự nhất trí có được khi ngay từ đầu hai người quyết định không sử dụng những bằng chứng khác nhau."
+              ]
+            },
+            "ko": {
+              "q": "글쓴이는 관찰에서 얻는 합의를 어떻게 새롭게 바라보는가?",
+              "choices": [
+                "결론을 하나로 정하지 않더라도 의견이 갈린 근거를 공유할 수 있으면 합의가 성립한다고 본다.",
+                "두 판단 사이에 큰 차이가 있어도 마지막 수치가 얼마나 가까워졌는지로 합의를 평가한다.",
+                "일을 맡긴 사람이 쓸 선을 고른 시점에 관찰자 사이의 합의가 이루어진다고 본다.",
+                "두 사람이 처음부터 다른 증거를 취하지 않기로 정하면 합의를 얻는다고 본다."
+              ]
+            },
+            "id": {
+              "q": "Bagaimana penulis menafsirkan kembali kesepakatan hasil pengamatan?",
+              "choices": [
+                "Kesepakatan bisa tercapai tanpa menetapkan satu kesimpulan jika pengamat saling memahami dasar perbedaan pendapat mereka.",
+                "Meskipun kedua penilaian terpaut jauh, kesepakatan diukur dari seberapa dekat angka akhir.",
+                "Kesepakatan antarpengamat selesai begitu pemesan memilih salah satu garis.",
+                "Kesepakatan diperoleh jika kedua petugas sejak awal memutuskan untuk tidak memakai bukti yang berbeda."
+              ]
+            },
+            "th": {
+              "q": "ผู้เขียนปรับมุมมองต่อการเห็นพ้องจากการสังเกตอย่างไร",
+              "choices": [
+                "แม้จะสรุปเป็นข้อยุติเดียวไม่ได้ แต่ถ้ามีความเข้าใจร่วมกันถึงเหตุผลที่เห็นต่าง ก็ถือว่าเห็นพ้องกันได้",
+                "แม้ข้อวินิจฉัยทั้งสองจะต่างกันมาก ก็ประเมินความเห็นพ้องจากระดับที่ตัวเลขสุดท้ายเข้าใกล้กัน",
+                "ทันทีที่ผู้มอบหมายงานเลือกว่าจะใช้เส้นไหน ก็ถือว่าผู้สังเกตเห็นพ้องกัน",
+                "ต้องตกลงกันแต่แรกว่าจะไม่ใช้หลักฐานคนละอย่างจึงจะเห็นพ้องกันได้"
+              ]
+            },
+            "hi": {
+              "q": "लेखक अवलोकन से मिलने वाली सहमति को अब किस तरह देखते हैं?",
+              "choices": [
+                "एक ही निष्कर्ष तय न हो, तब भी राय अलग होने के आधार समझकर साझा किए जा सकें तो सहमति बन सकती है।",
+                "दोनों के निर्णय में बड़ा अंतर हो तब भी अंतिम आँकड़े जितने पास आएँ उसी से सहमति आँकी जाती है।",
+                "काम देने वाला किसकी रेखा लेनी है तय कर दे, तभी देखने वालों में सहमति पूरी हो जाती है।",
+                "दोनों शुरू में तय कर लें कि अलग-अलग प्रमाण नहीं लेंगे, तभी सहमति मिलती है।"
+              ]
+            },
+            "bn": {
+              "q": "পর্যবেক্ষণের মাধ্যমে যে ঐকমত্য আসে, লেখক তাকে কীভাবে নতুন করে দেখছেন?",
+              "choices": [
+                "একটিমাত্র সিদ্ধান্তে না পৌঁছোলেও, কোন ভিত্তিতে মত আলাদা হয়েছে তা পরস্পরকে জানাতে পারলে ঐকমত্য তৈরি হয়।",
+                "দুটি বিচারের মধ্যে বড় ব্যবধান থাকলেও, শেষ সংখ্যাগুলো কতটা কাছে এসেছে তা দিয়ে ঐকমত্য বিচার করা হয়।",
+                "যিনি কাজ দিয়েছেন তিনি কোন রেখাটি ব্যবহার করবেন বেছে নেওয়ার মুহূর্তেই পর্যবেক্ষকদের মধ্যে ঐকমত্য হয়ে যায়।",
+                "দুজন শুরু থেকেই ভিন্ন প্রমাণ ব্যবহার করবেন না বলে ঠিক করলেই ঐকমত্য পাওয়া যায়।"
+              ]
+            },
+            "my": {
+              "q": "လေ့လာကြည့်ရှုခြင်းမှ ရနိုင်သော သဘောတူညီချက်ကို စာရေးသူ မည်သို့ ပြန်လည် ရှုမြင်သနည်း။",
+              "choices": [
+                "ကောက်ချက်တစ်ခုတည်း မချနိုင်လျှင်ပင် သဘောကွဲရသည့် အထောက်အထားကို အတူသိနိုင်လျှင် သဘောတူညီမှု ရှိနိုင်သည်ဟု ယူဆသည်။",
+                "ဆုံးဖြတ်ချက်နှစ်ခု အလွန်ကွာလျှင်ပင် နောက်ဆုံးကိန်းဂဏန်းများ မည်မျှ နီးလာသလဲဖြင့် သဘောတူညီမှုကို အကဲဖြတ်သည်။",
+                "အလုပ်အပ်သူက မည်သည့်မျဉ်း သုံးရမည်ကို ရွေးပြီးချိန်တွင် လေ့လာသူနှစ်ဦး သဘောတူပြီးသားဖြစ်သည်ဟု ယူဆသည်။",
+                "အစကတည်းက ထောက်ခံအထောက်အထား မတူတာ မရွေးရန် သတ်မှတ်ထားမှ သဘောတူညီမှု ရမည်ဟု ယူဆသည်။"
+              ]
+            },
+            "zh": {
+              "q": "作者如何重新理解在观察中能够达成的共识？",
+              "choices": [
+                "即使无法得出同一个结论，只要能共同理解分歧的依据，也可以达成共识。",
+                "即使两种判断差别很大，也根据最终数字接近了多少来评价共识。",
+                "委托人选定用哪一条线时，两名观察者就达成了共识。",
+                "只有事先约定两个人不能采用不同证据，才能达成共识。"
+              ]
+            },
+            "zh2": {
+              "q": "作者如何重新理解在觀察中能夠達成的共識？",
+              "choices": [
+                "即使無法得出同一個結論，只要能共同理解分歧的依據，也可以達成共識。",
+                "即使兩種判斷差別很大，也根據最終數字接近了多少來評價共識。",
+                "委託人選定用哪一條線時，兩名觀察者就達成了共識。",
+                "只有事先約定兩個人不能採用不同證據，才能達成共識。"
+              ]
+            }
+          }
+        }
+      ],
+      "i18n": {
+        "en": {
+          "body": [
+            "Two people were asked to measure the area covered by water from a photograph of a riverbank. They drew different shorelines on the same photo. One counted wet pebbles as inside the water. The other drew the line only as far as the light reflected off the surface. The time of the photo and its scale were the same, but the lines differed considerably on the shallow stretch of sand. And when one person’s line was carefully retraced, the difference in area barely shrank. Given these two findings, someone suggested using the more careful worker’s line. But would the solution be the same as it would be for a line drawn beyond its bounds by a shaky hand?\nA closer look at why a pebble might be wet showed that stones just submerged and stones merely splashed looked equally dark in the photo. Conversely, depending on reflections left out real water lying in the shade of trees. Neither person had invented what could not be seen. Each had chosen a different visible sign as their clue.\nThe person who commissioned the work originally wanted to know the width of the strip the fish could swim in at that time. They wanted to know whether the water was connected to the main river when the photo was taken, regardless of how far the river had reached the day before. The two workers could sit down and examine the disagreement only once they agreed that this was what they were looking for in a shoreline. A new line drawn directly between theirs without that agreement might give a compromise number, but no one would know what it meant for the fish.\nThe two picked several photographs from another day and followed the position of drifting leaves. If traces showed leaves moving in parallel even in the shade, the water had probably been connected to the river despite the lack of reflection. Where stones were dark but leaves stayed in place across several photos while other leaves moved downstream along the bright strip right beside them, the two withheld judgment based on darkness alone. This method did not settle the right reading of every past photo. It did get them to the point where, even working separately, they could use the same language to explain why they chose a particular boundary and what evidence would make them choose a different one.\nAgreement in observation may call to mind lines that overlap perfectly. Yet these two observers, who had seen different signs, had no need for everyone to copy the winning drawing. They needed a way to assess each other’s clues in light of the question the work was meant to answer, and to share their understanding of what was missing if they lacked evidence. Even if they finish with two lines, there is still something on which they have agreed."
+          ]
+        },
+        "ne": {
+          "body": [
+            "नदीकिनारको फोटोबाट पानीले ढाकेको क्षेत्रफल पत्ता लगाउने काममा दुई जनाले एउटै फोटोमा नदीकिनारका फरक रेखा कोरे। एक जनाले भिजेका साना ढुङ्गालाई पानीभित्र माने र अर्काले पानीमा उज्यालो टल्केको बिन्दुसम्म मात्रै रेखा कोरे। फोटो खिचेको समय र मापनको अनुपात एउटै भए पनि उथलो बलौटे भागमा मात्र ठूलो फरक पर्‍यो। त्यसमाथि एक जनाको रेखालाई होसियारीपूर्वक फेरि उतार्दा क्षेत्रफलको फरक लगभग घटेन। यी दुई कुरा देखेर दुईमध्ये बढी सावधान व्यक्तिको रेखा अपनाऊँ भन्ने प्रस्ताव आयो। तर हात काँपेर रेखा बाहिर गएको बेलाकै उपाय यहाँ पनि ठीक होला?\nसाना ढुङ्गा किन भिजेका रहेछन् भनेर नजिकबाट हेर्‍यो भने भर्खरैसम्म पानीमुनि रहेका ढुङ्गा र छालको छिटा लागेका ढुङ्गा फोटोमा उस्तै काला देखिन्छन्। उज्यालो टल्केको आधारमा मात्रै छुट्याए रूखको छायामा परेको वास्तविक पानीको सतह छुट्छ। दुवैमध्ये कसैले नदेखिएको कुरा आफैँ बनाएर भनेका थिएनन्। उनीहरूले देखिएकामध्ये फरक चिह्नलाई आधार बनाएका थिए।\nसुरुमा काम लगाउने व्यक्तिले त्यस समयमा माछा पौडिन सक्ने पट्टी कति चौडा थियो भनेर जान्न चाहेका थिए। त्यो हिजो भिजेको थियो कि थिएन भन्ने होइन, फोटो खिचेको बेला त्यहाँको पानी नदीको मूल धारसँग जोडिएको थियो कि थिएन भन्ने जान्नु थियो। यस अर्थमा किनार खोज्ने भन्ने सहमति भएपछि मात्र दुवै बसेर आ-आफ्नो भिन्नता विचार गर्न सक्छन्। त्यो सहमति बिर्सेर दुई रेखाको ठीक बीचबाट नयाँ रेखा ताने दुवै पक्षले मान्ने अङ्क आउला, तर माछाका लागि त्यो केको रेखा हो भन्ने थाहा हुँदैन।\nदुवैले अलग दिनका केही फोटो छानेर पातहरू बगेका ठाउँ लगातार हेरे। छायामा पनि पातहरू समानान्तर रूपमा अघि बढेको देखिए पानीको सतह कम चम्किए पनि त्यो नदीसँग जोडिएको हुन सक्छ। अर्कोतर्फ, ढुङ्गा कालो भए पनि केही फोटोमा पात उही ठाउँमा अड्किएको छ र छेउको चम्किलो धारका पात मात्रै तलतिर सरेका छन् भने कालोपनका भरमा उनीहरूले निर्णय गरेनन्। यस तरिकाले विगतका हरेक फोटोको सही उत्तर तोकेको होइन। दुवैले छुट्टै काम गर्न जारी राखे पनि किन यो सीमा रोजियो र के देखिए अर्को सीमा रोज्ने भन्ने कुरा उही शब्दमा बताउन सक्ने अवस्थामा भने पुगे।\nअवलोकन मिल्नु भन्नासाथ ठ्याक्कै खप्टिएका रेखाहरूको कल्पना आउला। तर फरक चिह्न हेर्ने ती दुई जनाको निर्णयमा चाहिएको कुरा जसको भनाइ जित्यो उसैको चित्र अरूले उतारून् भन्ने थिएन। कामको प्रश्नसँग दुवैका आधार दाँजेर जाँच्न सकियोस् र पक्का गर्ने सामग्री नपुग्दा त्यही कमी पनि दुवैले बुझून् भन्ने थियो। अन्त्यमा दुईवटा रेखा बाँकी रहँदा पनि सहमति भएको कुरा हुन्छ।"
+          ]
+        },
+        "vi": {
+          "body": [
+            "Trong công việc tính diện tích nước chiếm trên ảnh chụp bờ sông, hai người phụ trách đã vẽ hai đường bờ khác nhau trên cùng một bức ảnh. Một người tính cả sỏi ướt vào trong vùng nước, người kia chỉ vẽ đường tới chỗ mặt nước phản chiếu ánh sáng. Giờ chụp và tỷ lệ giống hệt nhau, nhưng riêng phần bãi cát nông lại chênh lệch lớn. Hơn nữa, dù cẩn thận đồ lại nét của một người, chênh lệch diện tích cũng hầu như không giảm. Trước hai điều này, có ý kiến nên dùng đường vẽ của người thận trọng hơn. Nhưng liệu có thể giải quyết như trường hợp tay run làm nét vẽ chệch ra ngoài không?\nNhìn gần để tìm lý do sỏi bị ướt, ta thấy trong ảnh, hòn đá vừa còn nằm dưới mặt nước và hòn đá bị sóng bắn lên đều đen như nhau. Nếu dựa vào phản xạ ánh sáng thì lại bỏ mất mặt nước thật nằm trong bóng cây. Không ai trong hai người tự bịa ra điều không nhìn thấy. Họ chỉ lấy những dấu hiệu khác nhau trong các dấu hiệu nhìn thấy được làm căn cứ.\nNgười giao việc lúc đầu nói rằng họ muốn biết dải nước mà cá có thể bơi qua vào lúc đó rộng đến đâu. Điều cần biết không phải là hôm qua nơi đó có bị ướt không, mà là nước ở đó có nối với dòng chính vào thời điểm chụp hay không. Chỉ khi thống nhất tìm đường bờ theo nghĩa đó, hai người mới có thể ngồi lại xem xét chỗ không khớp. Nếu quên sự thống nhất ấy rồi vẽ đường mới chạy chính giữa hai đường cũ thì có thể thu được một con số dung hòa, nhưng không rõ đường đó có ý nghĩa gì đối với cá.\nHai người chọn vài bức ảnh chụp vào ngày khác rồi theo dõi lần lượt vị trí của những chiếc lá trôi. Nếu có dấu vết của lá trôi song song cả trong bóng râm thì dường như nước ở đó có nối với sông, dù phản xạ trên mặt nước yếu. Trái lại, dù đá có màu đen, nếu qua vài bức ảnh lá vẫn nằm nguyên một chỗ, còn chỉ ở dải sáng sát bên mới có lá trôi về hạ lưu, thì họ chưa kết luận dựa vào màu đen. Cách làm này không xác định sẵn đáp án cho từng bức ảnh cũ. Nó giúp hai người, dù vẫn làm việc riêng, có thể dùng chung một cách diễn đạt để nói vì sao chọn mép này và nếu ảnh chụp được gì thì sẽ đổi sang mép khác.\nNói đến sự nhất trí trong quan sát, ta dễ nghĩ đến những đường vẽ trùng khít nhau. Nhưng để hai người nhìn thấy những dấu hiệu khác nhau đưa ra nhận định, điều cần thiết không phải là mọi người sao lại nét vẽ của bên thắng. Điều cần thiết là có thể xem xét căn cứ của cả hai theo câu hỏi đặt ra cho công việc và cùng nhìn nhận cả chỗ thiếu dữ liệu khi chưa có đủ để kiểm tra. Ngay cả khi cuối cùng vẫn còn hai đường vẽ, họ vẫn đã thống nhất được một số điều."
+          ]
+        },
+        "ko": {
+          "body": [
+            "강기슭 사진에서 물이 차지한 면적을 조사하는 일에서 두 담당자가 같은 사진에 서로 다른 물가 경계선을 그었다. 한 사람은 젖은 자갈을 물 안쪽에 포함했고, 다른 사람은 수면에 빛이 반사된 곳까지만 선을 그었다. 촬영 시각도 축척도 같았지만 얕은 모래밭에서만 큰 차이가 났다. 게다가 한 사람이 그은 선을 정성스레 다시 따라 그려도 면적 차이는 거의 줄지 않았다. 이 두 가지를 보고 두 사람 중 더 신중한 쪽의 선을 채택하자는 의견이 나왔다. 하지만 손이 떨려 선이 삐져나갔을 때와 같은 방법으로 해결해도 될까?\n눈을 가까이 대고 자갈이 젖은 이유를 살피면, 방금까지 물속에 있던 돌과 물결이 튀어 젖은 돌은 사진에서 똑같이 검다. 빛의 반사에 기대면 이번에는 나무 그늘 속의 실제 수면을 빠뜨리게 된다. 두 사람 모두 눈에 보이지 않는 내용을 마음대로 만들어 낸 것이 아니다. 눈에 보이는 것 가운데 서로 다른 징후를 단서로 삼은 것이다.\n처음 일을 맡긴 사람은 그때 물고기가 헤엄칠 수 있었던 띠 모양의 구역이 얼마나 넓었는지 알고 싶다고 말했다. 전날 물에 젖었는지가 아니라, 촬영한 때에 강의 본류와 물이 이어져 있었는지를 알고 싶은 것이다. 그런 의미의 물가 경계를 찾는다는 합의가 있고 나서야 두 사람은 한 책상에 둘러앉아 차이를 검토할 수 있다. 그 합의를 잊은 채 두 선의 정가운데에 새 선을 그으면 절충한 수치는 될 것이다. 그러나 물고기에게 그 선이 무슨 뜻인지는 알 수 없다.\n두 사람은 다른 날의 사진을 몇 장 골라 나뭇잎이 흘러가고 있는 위치를 연달아 살폈다. 그늘에서도 잎이 나란히 움직인 흔적이 있다면 물빛 반사가 약해도 강과 이어져 있었던 듯하다. 한편 돌이 검더라도 사진 여러 장에서 잎이 같은 곳에 머물고 바로 옆의 밝은 줄기를 따라서만 하류로 움직였다면, 검은색만으로 결론을 내리지 않았다. 이 방법으로 과거 사진 한 장 한 장의 정답을 정해 버린 것은 아니다. 두 사람이 따로 작업을 계속하더라도 왜 이쪽 끝을 골랐는지, 무엇이 찍혀 있으면 다른 쪽 끝으로 바꿀지를 같은 말로 설명할 수 있게 된 것이다.\n관찰의 일치라고 하면 정확히 겹치는 선을 떠올릴지 모른다. 그러나 다른 표시를 본 두 사람의 판단에 필요했던 것은 이긴 쪽이 그린 선을 모두가 따라 그리는 일이 아니었다. 작업의 목적에 비추어 양쪽의 단서를 살필 수 있고, 확인할 자료가 부족할 때 그 부족함까지 공유할 수 있어야 했다. 결국 선이 두 개 남더라도 그 안에는 합의한 점이 있다."
+          ]
+        },
+        "id": {
+          "body": [
+            "Dalam pekerjaan untuk mengukur luas perairan dari foto tepi sungai, dua petugas menggambar garis tepi yang berbeda pada foto yang sama. Salah seorang memasukkan kerikil basah ke dalam perairan, sedangkan yang lain menarik garis hanya sampai tempat cahaya memantul di permukaan air. Meskipun waktu pengambilan dan skala fotonya sama, hasil mereka sangat berbeda khususnya di bagian dangkal berpasir. Selain itu, menyalin ulang salah satu garis dengan saksama hampir tidak mengurangi perbedaan luas. Karena kedua hal itu, ada yang mengusulkan agar kami mengambil garis dari petugas yang lebih berhati-hati. Namun, apakah penyelesaian itu cocok seperti ketika tangan bergetar dan garis melenceng?\nJika diperhatikan dari dekat mengapa kerikil basah, terlihat bahwa batu yang baru saja terendam air dan batu yang terciprat ombak sama-sama tampak gelap di foto. Jika mengandalkan pantulan cahaya, bagian permukaan air yang tertutup bayangan pohon justru terlewat. Kedua petugas tidak mengarang apa yang tak bisa dilihat. Mereka memilih petunjuk berbeda dari hal-hal yang dapat diamati.\nOrang yang pertama meminta penelitian ingin tahu lebar jalur yang bisa dilalui ikan saat itu. Yang ingin diketahui adalah apakah air di bagian itu tersambung dengan aliran utama sungai saat dipotret, bukan apakah tempat itu basah kemarin. Baru setelah sepakat bahwa itulah yang dimaksud dengan tepi sungai, kedua petugas dapat duduk bersama membahas perbedaannya. Jika melupakan kesepakatan itu dan menggambar garis baru tepat di tengah kedua garis, angka yang dihasilkan mungkin bisa diterima keduanya, tetapi tidak jelas apa makna garis tersebut bagi ikan.\nKedua petugas memilih beberapa foto dari hari berbeda dan mengamati titik-titik tempat daun hanyut secara berurutan. Jika di bagian teduh juga tampak jejak gerak daun yang sejajar, bagian itu agaknya terhubung dengan sungai walau kurang memantulkan cahaya. Sebaliknya, jika kerikil tampak gelap tetapi daun tetap di tempat yang sama pada beberapa foto dan hanya daun di jalur terang sebelahnya yang bergerak ke hilir, warna gelap saja belum cukup untuk mengambil keputusan. Cara ini tidak menetapkan jawaban benar untuk setiap foto lama. Namun, kini meskipun bekerja terpisah, keduanya dapat menggunakan istilah yang sama untuk menjelaskan mengapa memilih batas tertentu dan bukti apa yang membuat mereka memilih batas lain.\nKetika mendengar «pengamatan yang selaras», mungkin kita membayangkan garis yang berimpit tepat. Namun, untuk menilai perbedaan antara dua orang yang melihat petunjuk berlainan, yang diperlukan bukan agar semua menyalin gambar pihak yang menang. Yang diperlukan adalah kemampuan menguji petunjuk masing-masing berdasarkan pertanyaan penelitian, dan menyepakati bahwa bukti belum mencukupi jika memang kurang. Bahkan jika akhirnya masih ada dua garis, masih ada sesuatu yang telah disepakati."
+          ]
+        },
+        "th": {
+          "body": [
+            "ในการศึกษาพื้นที่ที่มีน้ำจากภาพถ่ายริมแม่น้ำ ผู้รับผิดชอบสองคนลากเส้นริมฝั่งลงบนภาพเดียวกันคนละแบบ คนหนึ่งนับกรวดที่เปียกไว้ในเขตน้ำ อีกคนลากเส้นเพียงเท่าที่เห็นแสงสะท้อนบนผิวน้ำ แม้เวลาถ่ายและมาตราส่วนจะเหมือนกัน แต่เส้นต่างกันมากเฉพาะบริเวณสันทรายตื้น ยิ่งไปกว่านั้น แม้ลากทับเส้นของคนหนึ่งใหม่อย่างละเอียด ความต่างของพื้นที่ก็แทบไม่ลดลง เมื่อพบสองข้อนี้ มีคนเสนอให้ใช้เส้นของคนที่ระมัดระวังกว่า แต่เราควรแก้เหมือนกรณีที่มือสั่นจนลากเส้นเลยจริงหรือ\nเมื่อมองให้ใกล้เพื่อดูว่าทำไมกรวดจึงเปียก พบว่าทั้งหินที่เพิ่งอยู่ใต้ผิวน้ำกับหินที่ถูกละอองคลื่นสาดดูดำเหมือนกันในภาพ หากอาศัยแสงสะท้อน ก็จะตกหล่นบริเวณที่เป็นผิวน้ำจริงแต่อยู่ในเงาไม้ ไม่มีใครแต่งสิ่งที่มองไม่เห็นขึ้นมาเอง ทั้งสองเพียงแต่เลือกใช้คนละสัญญาณจากสิ่งที่มองเห็นเป็นเบาะแส\nผู้ที่มอบหมายงานแต่แรกบอกว่าอยากรู้ความกว้างของช่วงน้ำที่ปลาว่ายได้ในขณะนั้น สิ่งที่ต้องรู้ไม่ใช่ว่าเมื่อวานจุดนั้นเคยเปียกหรือไม่ แต่ ณ เวลาถ่ายภาพ น้ำตรงนั้นต่อถึงแม่น้ำสายหลักหรือไม่ การเห็นพ้องกันว่าจะหาริมฝั่งในความหมายนี้ช่วยให้ทั้งสองมานั่งพิจารณาความเห็นที่ต่างกันได้ หากลืมข้อตกลงนี้แล้วลากเส้นใหม่ให้อยู่กึ่งกลางของเส้นทั้งสองพอดี อาจได้ตัวเลขประนีประนอม แต่จะไม่รู้ว่าเส้นนั้นมีความหมายอะไรต่อปลา\nทั้งสองเลือกภาพถ่ายหลายภาพจากวันอื่น แล้วติดตามตำแหน่งใบไม้ที่ลอยไปตามน้ำ หากเห็นว่าใบไม้ในเงาไม้เคลื่อนไปในแนวขนานกัน แม้มีแสงสะท้อนน้อย น้ำตรงนั้นก็ดูจะต่อถึงแม่น้ำ แต่แม้หินจะดำ หากใบไม้ในหลายภาพยังค้างที่เดิมและเคลื่อนตามน้ำเฉพาะใบไม้ในแนวสว่างที่อยู่ติดกัน ทั้งสองก็ยังไม่ใช้ความดำของหินตัดสิน วิธีนี้ไม่ได้หาคำตอบที่ถูกให้กับภาพเก่าทีละภาพได้เด็ดขาด แต่ทำให้ทั้งสองพูดกันด้วยคำที่เข้าใจตรงกันได้ว่า แม้จะทำงานแยกกัน เหตุใดจึงเลือกขอบนี้ และถ้าเห็นอะไรในภาพจึงจะเลือกขอบอื่น\nพูดถึงการสังเกตที่ตรงกัน เราอาจนึกถึงเส้นที่ทับกันพอดี แต่สิ่งที่คนสองคนซึ่งเห็นคนละสัญญาณต้องการเพื่อใช้ตัดสินไม่ใช่ให้ทุกคนลอกเส้นของฝ่ายที่ชนะ สิ่งสำคัญคือพิจารณาเบาะแสของทั้งสองคนให้สอดคล้องกับคำถามของงาน และหากข้อมูลสำหรับตรวจสอบยังไม่พอ ก็สามารถรับรู้ข้อจำกัดนั้นร่วมกันได้ แม้สุดท้ายยังเหลือเส้นสองเส้น ก็ยังมีสิ่งที่ตกลงกันได้"
+          ]
+        },
+        "hi": {
+          "body": [
+            "नदी के किनारे की फ़ोटो में पानी का क्षेत्रफल निकालते समय एक ही तस्वीर पर दो कर्मचारियों ने किनारे की अलग-अलग रेखाएँ खींचीं। एक ने भीगे कंकड़ों को पानी वाले हिस्से में शामिल किया, दूसरे ने उतनी ही दूर तक रेखा खींची जहाँ पानी से रोशनी परावर्तित हो रही थी। तस्वीर का समय और उसका पैमाना समान थे, फिर भी ख़ासकर उथली रेतीली जगह पर बड़ा अंतर था। इसके अलावा एक रेखा को ध्यान से फिर उतारने पर भी क्षेत्रफल का अंतर लगभग नहीं घटा। इन दो बातों को देखकर दोनों में से अधिक सावधान व्यक्ति की रेखा चुनने की बात आई। लेकिन क्या वही उपाय ठीक होगा जो हाथ काँपने से रेखा बाहर खिंच जाने पर अपनाते हैं?\nपास से देखने पर पता चलता है कि अभी-अभी पानी के नीचे रहे पत्थर और लहरों की छींट से भीगे पत्थर फ़ोटो में एक जैसे काले दिखते हैं। रोशनी के परावर्तन पर भरोसा करें तो पेड़ की छाँह में पानी की असली सतह छूट जाती है। दोनों में से किसी ने भी न दिखने वाली बात अपनी ओर से नहीं गढ़ी। उन्होंने सामने दिख रहे अलग-अलग लक्षणों को संकेत माना था।\nजिसने शुरू में काम दिया था वह जानना चाहता था कि उस समय मछलियाँ कितनी चौड़ी पट्टी में तैर सकती थीं। यह नहीं कि वहाँ कल तक पानी लगा था, बल्कि यह कि तस्वीर लेते समय वहाँ का पानी नदी की मुख्य धारा से जुड़ा था या नहीं। उसी अर्थ में किनारा ढूँढ़ना है, इस सहमति के बाद ही दोनों फ़र्क़ पर एक साथ बैठकर विचार कर सकते थे। उसे भूलकर दोनों रेखाओं के एकदम बीच से नई रेखा खींच दें तो समझौते का एक आँकड़ा मिलेगा, पर यह नहीं समझ आएगा कि मछली के लिए वह किस चीज़ की रेखा है।\nदोनों ने अलग दिनों की कुछ फ़ोटो चुनकर बहे हुए पत्तों की जगहों को क्रम में देखा। छाँह में भी समानांतर दिशा में पत्ते आगे बढ़ने के निशान मिले, तो शायद वह पानी कम चमकने पर भी नदी से जुड़ा था। लेकिन कई तस्वीरों में काले कंकड़ों के पास पत्ते वहीं रुके रहें और बस बगल की चमकदार पट्टी के पत्ते धारा के साथ आगे जाएँ, तो केवल पत्थरों के कालेपन के आधार पर दोनों ने फ़ैसला नहीं किया। इससे हर पुरानी फ़ोटो का सही जवाब तय नहीं हुआ। लेकिन अब दोनों अलग-अलग काम करें तो भी एक ही शब्दावली में बता सकते हैं कि उन्होंने यह सीमा क्यों चुनी है और फ़ोटो में क्या दिखे तो वे सीमा बदलेंगे।\n‘अवलोकन में सहमति’ सुनकर हमारे मन में ठीक एक-दूसरे पर पड़ती रेखाएँ आ सकती हैं। पर अलग संकेत देखने वाले दोनों के निर्णय के लिए यह ज़रूरी नहीं था कि सभी उस व्यक्ति की तस्वीर की नकल करें जिसकी बात मानी गई। ज़रूरी यह था कि काम के प्रश्न के आधार पर दोनों के संकेतों को परखा जा सके और प्रमाण कम हों तो दोनों इस कमी को भी समझ सकें। आख़िर में दो रेखाएँ बाक़ी रहें, तब भी कुछ बातों पर सहमति बनी हो सकती है।"
+          ]
+        },
+        "bn": {
+          "body": [
+            "নদীর তীরের ছবি দেখে কতটা এলাকা জল ঢেকে আছে তা হিসাবের কাজে দুজন দায়িত্বপ্রাপ্ত ব্যক্তি একই ছবির ওপর দুটো আলাদা তীররেখা টানলেন। একজন ভেজা নুড়িগুলো জলের সীমানার মধ্যে ধরলেন। অন্যজন জলের পিঠে আলো প্রতিফলিত হয়েছে যতটা, ততটা পর্যন্ত রেখা টানলেন। ছবি তোলার সময় ও ছবির অনুপাত একই হলেও, শুধু অগভীর বালুময় জায়গাতেই বড় গরমিল। তার ওপর একজনের রেখাটি যত্ন করে আবার টানলেও ক্ষেত্রফলের পার্থক্য প্রায় কমলই না। এই দুটি বিষয় দেখে প্রস্তাব এল, দুজনের মধ্যে যিনি বেশি সতর্ক তাঁর রেখাটিই নেওয়া হোক। কিন্তু হাত কাঁপায় রেখা বেরিয়ে গেলে যে সমাধান নেওয়া হয়, এখানেও কি সেটিই চলবে?\nকাছে থেকে দেখলে কেন নুড়ি ভেজা বোঝার চেষ্টা করা যায়। একটু আগেও যে পাথরগুলো জলের নিচে ছিল আর যেগুলোতে কেবল ঢেউয়ের ছিটে লেগেছে, ছবিতে দুটোই একই রকম কালো। আলোর প্রতিফলনের ওপর নির্ভর করলে আবার গাছের ছায়ায় থাকা প্রকৃত জলও বাদ পড়ে। দুই ব্যক্তির কেউই নিজের মতো করে অদৃশ্য তথ্য বানিয়ে দেননি। যা চোখে দেখা গেছে, তার মধ্য থেকে তাঁরা আলাদা আলাদা লক্ষণকে সূত্র হিসেবে নিয়েছেন।\nযিনি প্রথম কাজটি দিয়েছিলেন তিনি বললেন, সেই সময় মাছ সাঁতার কাটতে পেরেছিল এমন জলপথ কতটা চওড়া ছিল, তা জানতে চান। গতকাল সেখানে জল লেগেছিল কি না, সেটা জানতে চাননি। ছবি তোলার সময় ওই জল নদীর মূল ধারার সঙ্গে যুক্ত ছিল কি না, সেটিই জানতে চেয়েছেন। এই অর্থে তীরের সীমানা খোঁজা হবে, এমন বোঝাপড়া হলেই দুজন এক টেবিলে বসে গরমিল যাচাই করতে পারেন। সেই বোঝাপড়া ভুলে দুটো রেখার ঠিক মাঝখান দিয়ে নতুন রেখা টানলে, দুপক্ষের সমঝোতার একটি সংখ্যা হয়তো পাওয়া যাবে। কিন্তু মাছের জন্য সে রেখার অর্থ কী, তা বোঝা যাবে না।\nদুজন অন্য দিনের কয়েকটি ছবি বেছে নিয়ে পরপর দেখলেন, পাতাগুলো কোথায় ভেসে যাচ্ছিল। ছায়ার মধ্যেও পাতাগুলো পাশাপাশি এগোনোর চিহ্ন থাকলে, জল খুব একটা চকচক না করলেও সম্ভবত মূল নদীর সঙ্গে সংযোগ ছিল। অন্য দিকে, পাথর কালো হলেও কয়েকটি ছবিতে পাতা একই জায়গায় থেমে থাকে, আর ঠিক পাশের উজ্জ্বল সরু পথেই শুধু ভাটির দিকে যায়, তবে দুজন শুধু কালো রং দেখে সিদ্ধান্ত নেননি। এতে আগের প্রত্যেকটি ছবির সঠিক রেখা স্থির হয়ে যায়নি। তবে আলাদা কাজ চালিয়েও কেন এই প্রান্ত বেছে নেওয়া হলো আর কী দেখা গেলে অন্য প্রান্ত বেছে নেওয়া হবে, তা তাঁরা একই ভাষায় ব্যাখ্যা করতে পারলেন।\nপর্যবেক্ষণে একমত হওয়ার কথা শুনলে নিখুঁতভাবে একে অন্যের ওপর বসে যাওয়া রেখা মনে পড়তে পারে। অথচ আলাদা লক্ষণ দেখেছেন যে দুজন, তাঁদের বিচারে দরকার ছিল না সবাই বিজয়ীর আঁকা রেখা নকল করুন। কাজের প্রশ্নটির আলোকে উভয়ের সূত্র পরীক্ষা করা যাক, আর যাচাইয়ের উপাদান কম থাকলে সেই ঘাটতিটাও সবাই বুঝতে পারুন, সেটিই দরকার ছিল। শেষে দুটো রেখা থাকলেও কিছু বিষয়ে সেখানে ঐকমত্য থাকে।"
+          ]
+        },
+        "my": {
+          "body": [
+            "မြစ်ကမ်းဓာတ်ပုံမှ ရေဖုံးသည့် ဧရိယာကို လေ့လာစဉ် တာဝန်ခံနှစ်ဦးက တူညီသော ဓာတ်ပုံတွင် ကမ်းစပ်မျဉ်းကို မတူညီစွာ ဆွဲခဲ့ကြသည်။ တစ်ဦးက စိုနေသော ကျောက်စရစ်များကို ရေဧရိယာအတွင်း ထည့်ပြီး နောက်တစ်ဦးက ရေမျက်နှာပြင်တွင် အလင်းပြန်သည့်နေရာအထိသာ မျဉ်းဆွဲသည်။ ဓာတ်ပုံရိုက်ချိန်နှင့် စကေး တူနေသော်လည်း သဲသောင်တိမ်သော နေရာ၌သာ ကြီးကြီးမားမား ကွာခဲ့သည်။ ထို့အပြင် တစ်ဦး၏မျဉ်းကို ဂရုတစိုက် ပြန်ကူးဆွဲလျှင်ပင် ဧရိယာ ကွာခြားချက်က မလျော့သလောက် ဖြစ်သည်။ ထိုအချက်နှစ်ချက်ကို တွေ့သောအခါ လူနှစ်ဦးအနက် ပိုသတိထားသူ၏ မျဉ်းကို ယူရန် အကြံပြုသူရှိခဲ့သည်။ သို့သော် လက်တုန်၍ မျဉ်းထွက်သွားသည့် ပြဿနာကို ဖြေရှင်းသည့်နည်းအတိုင်း လုပ်၍ ရပါ့မလား။\nကျောက်စရစ်များ ဘာကြောင့် စိုသလဲဆိုသည်ကို အနီးကပ်ကြည့်လျှင် ယခုလေးတင် ရေအောက်တွင် ရှိခဲ့သော ကျောက်များရော လှိုင်းရေစင်ခဲ့သော ကျောက်များပါ ဓာတ်ပုံထဲတွင် အမည်းရောင်တူတူ ပေါ်သည်။ အလင်းပြန်ခြင်းကိုသာ အားကိုးလျှင် သစ်ပင်အရိပ်အောက် ရောက်နေသော တကယ့်ရေမျက်နှာပြင်ကို ချန်ထားမိပြန်မည်။ မည်သူမျှ မမြင်ရသည့်အရာကို ကိုယ့်သဘောဖြင့် တီထွင်ခဲ့ခြင်း မရှိပါ။ မြင်ရသည့်အရာများထဲမှ မတူသော အမှတ်လက္ခဏာကို သဲလွန်စအဖြစ် ရွေးခဲ့ကြခြင်း ဖြစ်သည်။\nအလုပ်အပ်ခဲ့သူက ထိုအချိန်မှာ ငါးကူးနိုင်သော ရေပြင်အကျယ်ကို သိချင်သည်ဟု အစက ပြောခဲ့သည်။ မနေ့က ရေစိုခဲ့မစိုခဲ့ကို သိလိုခြင်း မဟုတ်ဘဲ ဓာတ်ပုံရိုက်ချိန်တွင် ထိုရေက ပင်မမြစ်ရေကြောင်းနှင့် ဆက်နေမနေကို သိလိုသည်။ ယင်းသဘောအရ သတ်မှတ်သော ကမ်းစပ်ကို ရှာမည်ဟု သဘောတူမှသာ နှစ်ဦးသား တစ်စားပွဲတည်းတွင် ထိုင်ပြီး ကွာခြားချက်ကို သုံးသပ်နိုင်သည်။ ထိုသဘောတူညီချက်ကို မေ့ပြီး မျဉ်းနှစ်ကြောင်း၏ အလယ်တည့်တည့်တွင် မျဉ်းသစ်ဆွဲလျှင် အပေးအယူ လုပ်ထားသည့် တန်ဖိုးရနိုင်သော်လည်း ငါးအတွက် ဘာကို ညွှန်ပြသည့်မျဉ်းမှန်း မသိနိုင်ပါ။\nနှစ်ဦးသား အခြားနေ့များက ဓာတ်ပုံအချို့ကို ရွေးကာ မျောနေသော သစ်ရွက်များ၏ နေရာကို အစဉ်လိုက် ကြည့်ခဲ့ကြသည်။ အရိပ်ထဲရှိ သစ်ရွက်များလည်း မျဉ်းပြိုင်အတိုင်း ရွေ့သည့် အရိပ်အယောင်ရှိလျှင် ရေမျက်နှာပြင်မှ အလင်းပြန်မှု နည်းသော်လည်း မြစ်နှင့် ဆက်နေပုံရသည်။ အခြားတစ်ဖက်၌ ကျောက်များ မည်းနေလျှင်ပင် သစ်ရွက်များက ဓာတ်ပုံအတော်များများတွင် နေရာတစ်ခုတည်း၌ ရပ်နေပြီး ကပ်လျက် အလင်းတန်းနေရာက ရွက်များသာ မြစ်အောက်ဘက်သို့ ရွေ့လျှင် ကျောက်၏အမည်းရောင် တစ်ခုတည်းနှင့် မဆုံးဖြတ်သေးဘဲ ထားခဲ့သည်။ ဤနည်းဖြင့် ယခင်ဓာတ်ပုံတိုင်း၏ အဖြေမှန်ကို အပြီးသတ် သတ်မှတ်နိုင်ခဲ့ခြင်းတော့ မဟုတ်ပါ။ နှစ်ဦး သီးခြားစီ ဆက်လုပ်နေလျှင်ပင် ဤအစွန်းကို ဘာကြောင့် ရွေးသည်၊ ပုံထဲတွင် ဘာပါလာလျှင် အခြားအစွန်းကို ပြောင်းရွေးမည်ဟူသည်ကို တူညီသော စကားလုံးများဖြင့် ဆွေးနွေးနိုင်သည့် အဆင့်သို့ ရောက်ခဲ့ကြသည်။\nလေ့လာတွေ့ရှိချက် ကိုက်ညီမှုဟု ဆိုလျှင် ကွက်တိ ထပ်နေသည့် မျဉ်းများကို စိတ်ကူးမိနိုင်သည်။ သို့သော် မတူသော အမှတ်လက္ခဏာ ကြည့်ခဲ့သူ နှစ်ဦးအတွက် လိုသည်မှာ အနိုင်ရသူ၏ ပုံကို အားလုံး ကူးဆွဲကြရန် မဟုတ်ပါ။ အလုပ်၏မေးခွန်းအရ နှစ်ဦးစလုံး၏ သဲလွန်စကို သုံးသပ်နိုင်ပြီး စစ်ဆေးရန် အထောက်အထား မလောက်သည့်အခါ မလောက်ကြောင်းကိုပါ အတူသိထားနိုင်ရန် ဖြစ်သည်။ နောက်ဆုံး မျဉ်းနှစ်ကြောင်း ဆက်ကျန်နေလျှင်ပင် သဘောတူနိုင်ခဲ့သည့်အချက် ရှိသည်။"
+          ]
+        },
+        "zh": {
+          "body": [
+            "在一项根据河岸照片研究水面面积的工作中，两名工作人员在同一张照片上画了不同的岸线。一人把湿漉漉的卵石划进水域，另一人却只画到水面反光的位置。拍摄时间和比例尺都相同，只有浅浅的沙地一带出现了很大的出入。此外，即使仔细重描其中一人的线，算出来的面积之差也几乎没有缩小。面对这两点，有人建议采用两人中较为谨慎的那位画的线。可是，这真的能用处理手抖画过界时的办法来解决吗？\n凑近看卵石为什么是湿的就会发现，刚刚还在水面下的石头和被浪花溅湿的石头，在照片上看起来同样发黑。如果依赖反光，又会漏掉树影下真正的水面。两个人都没有凭空捏造看不见的东西，只是从看得见的现象中选择了不同的迹象作为依据。\n最初委托这项工作的人说，他想知道鱼当时可以游动的那片水带有多宽。要知道的不是那里昨天有没有被水打湿，而是拍摄时那里的水是否与河流主水体相连。只有就以这种含义来确定岸线达成共识，两人才可能坐下来讨论各自判断的出入。如果忘了这个共识，另画一条正好在两条线中间的线，或许能在数字上折中，却不清楚这条线对鱼意味着什么。\n两人挑出几张其他日期的照片，连续观察漂流的树叶所在的位置。如果阴影处也有树叶并行移动的迹象，那么即使水面反光不明显，那里的水似乎也与河流相连。另一方面，即使石头是黑的，要是几张照片上的树叶都停在同一个位置，只有紧挨着的亮带里的树叶向下游移动，两人就不会仅凭石头发黑下判断。这样的做法并没有让他们确定过去每一张照片的唯一正确答案。不过，即使两人继续分别工作，他们也能用同样的说法交流：为什么选这条边界，以及照片上出现什么迹象就会改选另一条边界。\n一提到观察结果一致，人们也许会想到完全重叠的线。但是，面对看到不同迹象的两个人，要做的并不是让所有人照着胜出的一方描线。重要的是能结合这项工作的提问，检验双方的线索，并且在证据不足时也对这一不足有共同认识。即使最后仍留下两条线，也有一些事情已经达成了共识。"
+          ]
+        },
+        "zh2": {
+          "body": [
+            "在一項根據河岸照片研究水面面積的工作中，兩名工作人員在同一張照片上畫了不同的岸線。一人把溼漉漉的卵石划進水域，另一人卻只畫到水面反光的位置。拍攝時間和比例尺都相同，只有淺淺的沙地一帶出現了很大的出入。此外，即使仔細重描其中一人的線，算出來的面積之差也幾乎沒有縮小。面對這兩點，有人建議採用兩人中較為謹慎的那位畫的線。可是，這真的能用處理手抖畫過界時的辦法來解決嗎？\n湊近看卵石為什麼是溼的就會發現，剛剛還在水面下的石頭和被浪花濺溼的石頭，在照片上看起來同樣發黑。如果依賴反光，又會漏掉樹影下真正的水面。兩個人都沒有憑空捏造看不見的東西，只是從看得見的現象中選擇了不同的跡象作為依據。\n最初委託這項工作的人說，他想知道魚當時可以遊動的那片水帶有多寬。要知道的不是那裡昨天有沒有被水打溼，而是拍攝時那裡的水是否與河流主水體相連。只有就以這種含義來確定岸線達成共識，兩人才可能坐下來討論各自判斷的出入。如果忘了這個共識，另畫一條正好在兩條線中間的線，或許能在數字上折中，卻不清楚這條線對魚意味著什麼。\n兩人挑出幾張其他日期的照片，連續觀察漂流的樹葉所在的位置。如果陰影處也有樹葉並行移動的跡象，那麼即使水面反光不明顯，那裡的水似乎也與河流相連。另一方面，即使石頭是黑的，要是幾張照片上的樹葉都停在同一個位置，只有緊挨著的亮帶裡的樹葉向下遊移動，兩人就不會僅憑石頭髮黑下判斷。這樣的做法並沒有讓他們確定過去每一張照片的唯一正確答案。不過，即使兩人繼續分別工作，他們也能用同樣的說法交流：為什麼選這條邊界，以及照片上出現什麼跡象就會改選另一條邊界。\n一提到觀察結果一致，人們也許會想到完全重疊的線。但是，面對看到不同跡象的兩個人，要做的並不是讓所有人照著勝出的一方描線。重要的是能結合這項工作的提問，檢驗雙方的線索，並且在證據不足時也對這一不足有共同認識。即使最後仍留下兩條線，也有一些事情已經達成了共識。"
           ]
         }
-      ]
+      }
     },
     {
       "id": "N1-D-L-0010",
@@ -924,7 +1857,108 @@
           ],
           "evidence": [
             "時間をどれだけ使ったかと、文のどこに使ったかとを分け、後の方を調べることにした。"
-          ]
+          ],
+          "i18n": {
+            "en": {
+              "q": "What did the researchers decide to investigate?",
+              "choices": [
+                "Whether giving the wrong destination made listeners need more time for the instructions to be read out.",
+                "How many seconds listeners needed to get to the end of the recording, averaged after the reading was completed.",
+                "Whether faster readers caused more places to be left out of the destinations listeners wrote down.",
+                "How time was used in individual parts of the text, something the overall average speed does not show."
+              ]
+            },
+            "ne": {
+              "q": "‘यस’ भनेर यहाँ जाँच्न खोजेको कुरा के हो?",
+              "choices": [
+                "श्रोताले जाने ठाउँ गलत बुझ्दा पढ्न थप समय लाग्छ कि भनेर जाँच्नु।",
+                "रेकर्ड सुनेर सक्न लागेको सेकेन्ड पढिसकेपछि औसतमा निकाल्नु।",
+                "श्रोताले लेखेका गन्तव्यमा छिटो पढ्नेका कारण बढी ठाउँ छुटे कि भनेर जाँच्नु।",
+                "कुल औसत गतिबाट नदेखिने, वाक्यका छुट्टाछुट्टै भागमा समय कसरी लगाइयो भन्ने हेर्नु।"
+              ]
+            },
+            "vi": {
+              "q": "‘Điểm này’ là điều gì cần khảo sát?",
+              "choices": [
+                "Khảo sát xem việc người nghe nhầm nơi cần đến có làm cho người đọc phải mất thêm thời gian đọc hay không.",
+                "Sau khi đọc xong, tính số giây trung bình người nghe đã mất để nghe hết bản thu.",
+                "Khảo sát xem người đọc càng nhanh thì trong số các nơi người nghe ghi lại, số địa điểm bị sót có càng nhiều không.",
+                "Chú ý cách phân bổ thời gian ở từng chỗ trong câu, điều không thấy được từ tốc độ đọc trung bình của cả đoạn."
+              ]
+            },
+            "ko": {
+              "q": "‘이 점’은 무엇을 조사한다는 뜻인가?",
+              "choices": [
+                "듣는 사람이 갈 곳을 잘못 알아들은 결과 안내문을 읽는 데 시간이 더 필요한지 살피는 것이다.",
+                "녹음을 다 듣기까지 걸린 시간을 읽기가 끝난 뒤 평균 내어 조사하는 것이다.",
+                "읽는 속도가 빠를수록 듣는 사람이 받아 적은 목적지에서 빠지는 곳이 더 많은지 조사하는 것이다.",
+                "전체 평균 속도로는 알 수 없는, 문장의 각 부분에 시간이 어떻게 쓰였는지를 살피는 것이다."
+              ]
+            },
+            "id": {
+              "q": "Apa yang dimaksud dengan meneliti «hal ini»?",
+              "choices": [
+                "Memeriksa apakah kekeliruan pendengar mengenai tujuan membuat proses pembacaan memerlukan waktu lebih lama.",
+                "Menghitung waktu rata-rata untuk mendengarkan rekaman hingga selesai setelah rekaman dibacakan.",
+                "Memeriksa apakah pembaca yang lebih cepat membuat nama tempat lebih banyak terlewat dalam catatan pendengar.",
+                "Memperhatikan pemakaian waktu pada masing-masing bagian, yang tidak terlihat dari rata-rata kecepatan keseluruhan."
+              ]
+            },
+            "th": {
+              "q": "“ประเด็นนี้” หมายถึงการศึกษาอะไร",
+              "choices": [
+                "ศึกษาว่าเมื่อผู้ฟังไปผิดที่แล้ว ต้องเพิ่มเวลาในการอ่านประกาศหรือไม่",
+                "ศึกษาจำนวนวินาทีจนฟังไฟล์เสียงจบ โดยหาค่าเฉลี่ยหลังอ่านเสร็จ",
+                "ศึกษาว่ายิ่งผู้อ่านพูดเร็ว ในชื่อสถานที่ที่ผู้ฟังเขียนจะยิ่งตกหล่นมากหรือไม่",
+                "ศึกษาว่าใช้เวลากับช่วงต่าง ๆ อย่างไร ซึ่งความเร็วเฉลี่ยโดยรวมไม่แสดงให้เห็น"
+              ]
+            },
+            "hi": {
+              "q": "‘दूसरी बात’ की जाँच का क्या अर्थ है?",
+              "choices": [
+                "जाँचना कि सुनने वाले ने गंतव्य ग़लत समझ लिया तो निर्देश पढ़ने में अतिरिक्त समय लगने लगता है या नहीं।",
+                "रिकॉर्डिंग पढ़ने के बाद यह निकालना कि उसे सुनकर पूरा करने में औसतन कितने सेकंड लगे।",
+                "श्रोता के लिखे गंतव्यों में देखना कि जितना तेज़ पढ़ा गया उतनी ज़्यादा जगहें छूट गईं या नहीं।",
+                "पूरी रिकॉर्डिंग की औसत गति में न दिखने वाली बात पर ध्यान देना कि किस हिस्से में समय कैसे लगाया गया।"
+              ]
+            },
+            "bn": {
+              "q": "‘এই বিষয়টি’ বলতে কী খতিয়ে দেখার কথা বলা হয়েছে?",
+              "choices": [
+                "শ্রোতা ভুল গন্তব্য ধরার ফলে পড়ে শোনাতে বাড়তি সময় লাগে কি না, তা দেখা।",
+                "রেকর্ডিং শুনে শেষ করতে যত সেকেন্ড লেগেছে, পড়া শেষ হলে তার গড় বের করা।",
+                "শ্রোতার লেখা গন্তব্যগুলোর মধ্যে, যিনি যত দ্রুত পড়েছেন তাঁর ক্ষেত্রে তত বেশি জায়গা বাদ পড়েছে কি না, তা দেখা।",
+                "পুরো পাঠের গড় গতি দিয়ে ধরা যায় না এমন বিষয়, অর্থাৎ বাক্যের কোন অংশে কতটা সময় ব্যয় হয়েছে, তা দেখা।"
+              ]
+            },
+            "my": {
+              "q": "“ထိုအချက်” ဆိုသည်မှာ ဘာကို လေ့လာခြင်းနည်း။",
+              "choices": [
+                "နားထောင်သူ သွားရမည့်နေရာ မှားသွားမှုကြောင့် ဖတ်ပြရာတွင် အချိန်ပိုလိုလာမလို စစ်ဆေးခြင်း။",
+                "အသံဖိုင် အဆုံးထိ နားထောင်ရန် ကြာသည့် စက္ကန့်အရေအတွက်ကို ဖတ်ပြပြီးသည့်နောက် ပျမ်းမျှတွက်၍ လေ့လာခြင်း။",
+                "ဖတ်သူ ပိုမြန်လေလေ နားထောင်သူရေးသော သွားရမည့်နေရာများ ပိုကျန်ခဲ့လေလေ ဖြစ်မဖြစ် လေ့လာခြင်း။",
+                "စုစုပေါင်းဖတ်နှုန်း၏ ပျမ်းမျှဖြင့် မမြင်နိုင်သော နေရာအလိုက် အချိန်သုံးပုံကို လေ့လာခြင်း။"
+              ]
+            },
+            "zh": {
+              "q": "“这一点”是指研究什么？",
+              "choices": [
+                "研究听众弄错地点后，朗读是否就需要花费更多时间。",
+                "研究听完录音所需的秒数，并在朗读结束后求其平均值。",
+                "研究在听众写下的目的地中，朗读者读得越快，漏掉的地点是否越多。",
+                "关注朗读时间在不同位置的分配，而这种分配从平均速度里看不出来。"
+              ]
+            },
+            "zh2": {
+              "q": "“這一點”是指研究什麼？",
+              "choices": [
+                "研究聽眾弄錯地點後，朗讀是否就需要花費更多時間。",
+                "研究聽完錄音所需的秒數，並在朗讀結束後求其平均值。",
+                "研究在聽眾寫下的目的地中，朗讀者讀得越快，漏掉的地點是否越多。",
+                "關注朗讀時間在不同位置的分配，而這種分配從平均速度裡看不出來。"
+              ]
+            }
+          }
         },
         {
           "id": "N1-D-L-0010-q2",
@@ -944,7 +1978,108 @@
           ],
           "evidence": [
             "二種類の声を比べていた段階から、一つの声の中で区切り方と理解の対応を直接見られる段階へ進んだ。"
-          ]
+          ],
+          "i18n": {
+            "en": {
+              "q": "What change in method does the shift in the third paragraph refer to?",
+              "choices": [
+                "They moved from comparing different readers to editing the same speaker’s recording and comparing where listeners divided the sentence.",
+                "They stopped comparing reading times and instead picked listeners’ favourite voices to explain differences in the destinations they chose.",
+                "They moved from roughly comparing the destinations for two recordings to identifying one word every participant misunderstood.",
+                "They stopped studying where readers paused and began looking at how people who wrote the announcements revised their commas on the page."
+              ]
+            },
+            "ne": {
+              "q": "‘यो परिवर्तन’ ले जाँच्ने तरिकामा के फेरिएको जनाउँछ?",
+              "choices": [
+                "केही व्यक्तिको पढाइ तुलना गर्ने अवस्थाबाट एउटै व्यक्तिको रेकर्ड फेरबदल गरेर श्रोताले वाक्य कहाँ छुट्याए भनी तुलना गर्न थालियो।",
+                "पढ्न लगाएको समय तुलना गर्नुबाट श्रोताले मन पराउने स्वर छानेर गन्तव्यको फरक बुझाउन थालियो।",
+                "दुई रेकर्डमा सामान्य गन्तव्य तुलना गर्नुबाट सबै सहभागीले गलत बुझेको एउटा शब्द निकाल्न थालियो।",
+                "पढ्नेले विराम कहाँ लिन्छन् भनेर जाँच्नुबाट निर्देशन लेख्नेले कागजमा अल्पविराम कसरी सच्याए भनी हेर्न थालियो।"
+              ]
+            },
+            "vi": {
+              "q": "‘Sự chuyển đổi này’ chỉ thay đổi nào về phương pháp khảo sát?",
+              "choices": [
+                "Từ so sánh cách đọc của vài người sang chỉnh sửa bản thu của cùng một người để so sánh chỗ người nghe chia câu thành các phần.",
+                "Từ so sánh thời gian đọc sang chọn giọng mà người nghe thích để giải thích vì sao nơi cần đến khác nhau.",
+                "Từ so sánh các nơi mà người nghe đại khái hiểu được qua hai bản thu sang tìm một từ mà tất cả người tham gia đều nghe sai.",
+                "Từ khảo sát nơi người đọc dừng sang tìm hiểu quá trình người soạn hướng dẫn sửa dấu phẩy trên giấy."
+              ]
+            },
+            "ko": {
+              "q": "‘이 전환’이 가리키는 조사 방법의 변화는 무엇인가?",
+              "choices": [
+                "몇 사람의 읽는 방식을 비교하다가 같은 사람의 음성을 편집해 듣는 사람이 문장을 어느 곳에서 나누는지 비교하게 된 것이다.",
+                "읽는 데 드는 시간을 비교하다가 듣는 사람이 좋아하는 목소리를 골라 갈 곳의 차이를 설명하는 비교로 바뀐 것이다.",
+                "두 개의 녹음에서 대략적인 목적지를 비교하다가 참가자 모두가 틀린 단어를 하나로 좁히는 방법으로 바뀐 것이다.",
+                "읽는 사람이 쉬는 곳을 조사하다가 안내문을 쓴 사람이 종이 위의 쉼표를 고치는 과정을 조사하는 방법으로 바뀐 것이다."
+              ]
+            },
+            "id": {
+              "q": "Perubahan metode apa yang dimaksud dengan «peralihan ini»?",
+              "choices": [
+                "Dari membandingkan cara membaca beberapa orang menjadi mengolah rekaman orang yang sama untuk membandingkan di mana pendengar membagi kalimat.",
+                "Dari membandingkan durasi pembacaan menjadi memilih suara yang disukai pendengar untuk menjelaskan perbedaan tujuan.",
+                "Dari membandingkan perkiraan tempat tujuan pada dua rekaman menjadi memilih satu kata yang ditafsirkan keliru oleh seluruh peserta.",
+                "Dari meneliti posisi jeda pembaca menjadi meneliti cara penulis petunjuk memperbaiki tanda koma pada kertas."
+              ]
+            },
+            "th": {
+              "q": "“การเปลี่ยนวิธีนี้” หมายถึงการเปลี่ยนวิธีศึกษาอย่างไร",
+              "choices": [
+                "จากการเปรียบเทียบวิธีอ่านของหลายคน มาเป็นการปรับไฟล์เสียงของคนเดียวแล้วเทียบตำแหน่งที่ผู้ฟังแบ่งประโยค",
+                "จากการเปรียบเทียบเวลาที่ใช้อ่าน มาเป็นการเลือกเสียงที่ผู้ฟังชอบเพื่ออธิบายว่าสถานที่ที่ตอบต่างกันอย่างไร",
+                "จากการเปรียบเทียบสถานที่คร่าว ๆ จากไฟล์เสียงสองไฟล์ มาเป็นการหาคำเดียวที่ผู้ร่วมทดสอบทุกคนฟังผิด",
+                "จากการดูว่าคนอ่านเว้นจังหวะตรงไหน มาเป็นการดูว่าผู้เขียนประกาศแก้จุลภาคบนกระดาษอย่างไร"
+              ]
+            },
+            "hi": {
+              "q": "‘इस बदलाव’ से जाँच की किस विधि में परिवर्तन का संदर्भ है?",
+              "choices": [
+                "अलग-अलग लोगों के पढ़ने की तुलना से एक ही व्यक्ति की रिकॉर्डिंग संपादित कर यह देखने पर आए कि श्रोता ने वाक्य कहाँ बाँटा।",
+                "पढ़ने में लगा समय देखने के बजाय श्रोताओं की पसंद की आवाज़ के आधार पर गंतव्य का अंतर समझाने लगे।",
+                "दो रिकॉर्डिंग में मोटे तौर पर गंतव्य की तुलना करने के बजाय एक ऐसा शब्द ढूँढ़ने लगे जिसे सभी ने ग़लत समझा।",
+                "पढ़ने वाला कहाँ रुकता है, इसे जाँचने के बजाय देखने लगे कि निर्देश लिखने वाला काग़ज़ पर अल्पविराम कैसे सुधारता है।"
+              ]
+            },
+            "bn": {
+              "q": "‘এই পরিবর্তন’ বলতে অনুসন্ধানের পদ্ধতিতে কী বদল বোঝায়?",
+              "choices": [
+                "কয়েকজনের পড়ার ভঙ্গি তুলনা করা থেকে একই ব্যক্তির রেকর্ডিং সম্পাদনা করে শ্রোতা কোথায় বাক্যটিকে ভাগ করছেন তা তুলনা করায় যাওয়া।",
+                "পড়তে কতটা সময় লাগে তার তুলনা ছেড়ে শ্রোতার পছন্দের স্বর বেছে নিয়ে গন্তব্য কেন বদলেছে তা ব্যাখ্যা করা।",
+                "দুটো রেকর্ডিংয়ে মোটামুটি কোন গন্তব্য বোঝা গেছে তা তুলনার বদলে, অংশগ্রহণকারী সবাই ভুল করেছেন এমন একটি শব্দ বেছে নেওয়া।",
+                "পাঠক কোথায় বিরতি দেন তা খতিয়ে দেখার বদলে, নির্দেশনার লেখক কাগজের যতিচিহ্ন কীভাবে বদলান তা দেখা।"
+              ]
+            },
+            "my": {
+              "q": "“ဤပြောင်းလဲမှု” က စမ်းသပ်နည်း မည်သို့ ပြောင်းသည်ကို ညွှန်းသနည်း။",
+              "choices": [
+                "လူအချို့၏ ဖတ်ပုံကို နှိုင်းယှဉ်ခြင်းမှ လူတစ်ဦးတည်း၏ အသံဖိုင်ကို ပြုပြင်ပြီး နားထောင်သူ စာကြောင်းပိုင်းခြားသောနေရာများကို နှိုင်းယှဉ်ခြင်းသို့ ပြောင်းသည်။",
+                "ဖတ်ရန် ကြာချိန်ကို နှိုင်းယှဉ်ခြင်းမှ နားထောင်သူ ကြိုက်သည့်အသံကို ရွေးပြီး သွားမည့်နေရာ ဘာကြောင့် ကွာသည်ကို ရှင်းပြခြင်းသို့ ပြောင်းသည်။",
+                "အသံဖိုင်နှစ်ခုအရ အကြမ်းဖျင်း သွားမည့်နေရာကို နှိုင်းခြင်းမှ ပါဝင်သူတိုင်း မှားမည့် စကားလုံး တစ်လုံးကို ရှာခြင်းသို့ ပြောင်းသည်။",
+                "ဖတ်သူ ဘယ်နေရာ ခဏရပ်သလဲ လေ့လာခြင်းမှ ကြေညာချက်ရေးသူက စာရွက်ပေါ်ရှိ ကော်မာများကို ပြင်သည့် လုပ်ငန်းစဉ်အား လေ့လာခြင်းသို့ ပြောင်းသည်။"
+              ]
+            },
+            "zh": {
+              "q": "“这一转变”指研究方法怎样变化？",
+              "choices": [
+                "从比较几个人的读法，变成调整同一个人的录音，然后比较听众在什么地方断句。",
+                "从比较朗读用时，变成挑选听众喜欢的声音来解释目的地的不同。",
+                "从比较两段录音中听到的大致目的地，变成挑出一个每位参与者都听错的词。",
+                "从研究朗读者在哪里停顿，变成研究写说明的人如何修改纸上的逗号。"
+              ]
+            },
+            "zh2": {
+              "q": "“這一轉變”指研究方法怎樣變化？",
+              "choices": [
+                "從比較幾個人的讀法，變成調整同一個人的錄音，然後比較聽眾在什麼地方斷句。",
+                "從比較朗讀用時，變成挑選聽眾喜歡的聲音來解釋目的地的不同。",
+                "從比較兩段錄音中聽到的大致目的地，變成挑出一個每位參與者都聽錯的詞。",
+                "從研究朗讀者在哪裡停頓，變成研究寫說明的人如何修改紙上的逗號。"
+              ]
+            }
+          }
         },
         {
           "id": "N1-D-L-0010-q3",
@@ -964,7 +2099,108 @@
           ],
           "evidence": [
             "耳で聞く境目は聞き手が意味をつなぎながら仮に置く。"
-          ]
+          ],
+          "i18n": {
+            "en": {
+              "q": "Which example applies what the researchers considered to a classroom announcement?",
+              "choices": [
+                "Rereading the whole notice slowly and deciding it was easy to follow because everyone received the same number of seconds.",
+                "After someone mishears the class name, assuming the cause can be found by asking whether every pupil likes the teacher’s voice.",
+                "Moving a pause after a class name in a recording of the same notice, then comparing which class the pupils thought the instruction was for.",
+                "Keeping the same number of lines in posted notices and comparing them on the assumption that equal reading times would reach the same class."
+              ]
+            },
+            "ne": {
+              "q": "यो अनुसन्धानको विचार कक्षाको सूचनामा लागू गरेको उदाहरण कुन हो?",
+              "choices": [
+                "सम्पूर्ण सूचना बिस्तारै फेरि पढेर सबैलाई बराबर सेकेन्ड सुन्न दिइए त्यसलाई बुझ्न सजिलो ठानियो।",
+                "एक विद्यार्थीले कक्षाको नाम गलत सुनेपछि सबैलाई कक्षा शिक्षकको स्वर मन पर्छ कि भनेर सोधे कारण थाहा हुन्छ भन्ने ठानियो।",
+                "उही सूचनाको रेकर्डमा कक्षाको नामपछिको विराम सारेर विद्यार्थीले त्यो निर्देशन कुन कक्षालाई दिइएको ठाने भनेर तुलना गरियो।",
+                "टाँसेर राखिने सूचनाका पङ्क्ति बराबर राखेर पढिसक्ने समय बराबर भए उही कक्षामा सूचना पुग्छ भन्ने मान्दै तुलना गरियो।"
+              ]
+            },
+            "vi": {
+              "q": "Đâu là ví dụ áp dụng ý tưởng của cuộc khảo sát này vào thông báo trong giờ học?",
+              "choices": [
+                "Đọc lại toàn bộ thông báo chậm rãi và lấy việc mọi học sinh nghe trong cùng số giây làm bằng chứng là dễ hiểu.",
+                "Thấy có học sinh nghe nhầm tên lớp nên cho rằng tìm hiểu xem mọi người có thích giọng giáo viên chủ nhiệm không sẽ rõ nguyên nhân.",
+                "Dời chỗ ngắt sau tên lớp trong bản thu cùng một thông báo để so sánh học sinh nghe đó là chỉ dẫn dành cho lớp nào.",
+                "Giữ số dòng của thông báo niêm yết như nhau rồi so sánh theo giả định rằng cùng thời gian đọc xong thì sẽ truyền tới cùng một lớp."
+              ]
+            },
+            "ko": {
+              "q": "이 조사에서 생각한 점을 수업 공지에 적용한 예는 어느 것인가?",
+              "choices": [
+                "공지를 전체적으로 천천히 다시 읽고 모든 학생에게 같은 길이로 들렸다는 점을 들어 쉽게 이해됐다고 확인했다.",
+                "반 이름을 잘못 알아들은 학생이 있어서 모두가 담임 목소리를 좋아하는지 조사하면 원인을 알 수 있다고 생각했다.",
+                "같은 공지를 녹음한 음성에서 반 이름 뒤의 쉼을 옮겨 학생이 어느 반에 대한 지시로 들었는지 비교했다.",
+                "게시하는 공지의 줄 수를 일정하게 하고, 다 읽는 데 걸린 시간이 같으면 같은 반에 전달된다고 보고 비교했다."
+              ]
+            },
+            "id": {
+              "q": "Manakah penerapan gagasan penelitian ini pada pengumuman pelajaran?",
+              "choices": [
+                "Membaca ulang seluruh pengumuman secara pelan dan memastikan kemudahannya berdasarkan kesamaan durasi yang didengar semua orang.",
+                "Karena seorang siswa keliru mendengar nama kelas, menduga penyebab akan ditemukan dengan memeriksa apakah semua siswa menyukai suara wali kelas.",
+                "Memindahkan jeda setelah nama kelas dalam rekaman pengumuman yang sama dan membandingkan kelas mana yang menurut siswa menerima instruksi.",
+                "Menetapkan jumlah baris pengumuman tertulis dan menganggap pengumuman sampai ke kelas yang sama jika waktu selesai membacanya sama."
+              ]
+            },
+            "th": {
+              "q": "ข้อใดนำสิ่งที่คิดได้จากการสำรวจไปใช้กับการแจ้งข่าวในห้องเรียน",
+              "choices": [
+                "อ่านประกาศใหม่ให้ช้าลงทั้งฉบับ แล้วถือว่าชัดเจนเมื่อทุกคนได้ฟังเป็นจำนวนวินาทีเท่ากัน",
+                "เมื่อมีนักเรียนฟังชื่อห้องผิด ก็คาดว่าถ้าตรวจว่าทุกคนชอบเสียงครูประจำชั้นหรือไม่จะรู้สาเหตุ",
+                "ใช้เสียงบันทึกประกาศเดียวกัน ย้ายจังหวะพักหลังชื่อห้อง แล้วเปรียบเทียบว่านักเรียนฟังว่าเป็นคำสั่งสำหรับห้องไหน",
+                "กำหนดจำนวนบรรทัดของข้อความที่ปิดประกาศให้เท่ากัน แล้วเปรียบเทียบโดยถือว่าถ้าเวลาอ่านจบเท่ากันจะสื่อถึงห้องเดียวกัน"
+              ]
+            },
+            "hi": {
+              "q": "इस जाँच के विचार को कक्षा की सूचना में लागू करने का कौन-सा उदाहरण है?",
+              "choices": [
+                "पूरी सूचना धीरे से फिर पढ़ी और सब तक बराबर सेकंड पहुँचे, इस आधार पर उसकी स्पष्टता की पुष्टि की।",
+                "एक छात्र ने कक्षा का नाम ग़लत सुना, तो सोचा कि यदि सभी से कक्षा-शिक्षक की आवाज़ की पसंद पूछें तो कारण पता चल जाएगा।",
+                "उसी सूचना की रिकॉर्डिंग में कक्षा के नाम के बाद वाला विराम दूसरी जगह किया और तुलना की कि छात्रों ने वह निर्देश किस कक्षा के लिए समझा।",
+                "लिखकर लगाने वाली सूचना की पंक्तियाँ समान रखकर तुलना की और माना कि पढ़ने का समय एक-सा हो तो सूचना उसी कक्षा तक पहुँचेगी।"
+              ]
+            },
+            "bn": {
+              "q": "এই অনুসন্ধানের ধারণাটি শ্রেণিকক্ষে ঘোষণা দেওয়ার কাজে লাগানোর উদাহরণ কোনটি?",
+              "choices": [
+                "ঘোষণাটি গোড়া থেকে শেষ পর্যন্ত ধীরে আবার পড়ে সবাই একই সংখ্যক সেকেন্ড শুনলেই তা বুঝতে সহজ হয়েছে বলে ধরে নেওয়া।",
+                "কয়েকজন শিক্ষার্থী শ্রেণির নাম ভুল শুনেছে বলে, সবাই শ্রেণিশিক্ষকের স্বর পছন্দ করে কি না দেখলে কারণ জানা যাবে বলে ভাবা।",
+                "একই ঘোষণা রেকর্ড করে শ্রেণির নামের পরের বিরতি সরিয়ে দেখা যে শিক্ষার্থীরা নির্দেশটি কোন শ্রেণির জন্য বলে শুনেছে।",
+                "টাঙিয়ে দেওয়া ঘোষণার লাইনের সংখ্যা সমান রেখে, পড়া শেষ হতে একই সময় লাগলে একই শ্রেণির কাছে খবর পৌঁছায় ধরে তুলনা করা।"
+              ]
+            },
+            "my": {
+              "q": "ဤလေ့လာမှုမှ အတွေးအမြင်ကို အတန်းကြေညာချက်၌ အသုံးချသည့် ဥပမာမှာ မည်သည်နည်း။",
+              "choices": [
+                "ကြေညာချက်တစ်ခုလုံး ဖြည်းဖြည်း ပြန်ဖတ်ပြီး အားလုံးထံ တူညီသော စက္ကန့်အရေအတွက် ရောက်သည်ကို နားလည်လွယ်ကြောင်း သတ်မှတ်သည်။",
+                "အတန်းအမည်ကို မှားကြားသူရှိသဖြင့် အတန်းပိုင်ဆရာ၏ အသံကို အားလုံး ကြိုက်မကြိုက် စစ်လျှင် အကြောင်းရင်း သိနိုင်မည်ဟု ယူဆသည်။",
+                "တူညီသော ကြေညာချက် အသံဖိုင်၌ အတန်းအမည်နောက် ရပ်သည့်နေရာကို ရွှေ့၍ ကျောင်းသားများက မည်သည့်အတန်းအတွက် ညွှန်ကြားချက်ဟု ကြားသည်ကို နှိုင်းယှဉ်သည်။",
+                "ကပ်ကြေညာမည့် စာကြောင်းအရေအတွက်ကို တူအောင်ထားပြီး ဖတ်ပြီးချိန် တူလျှင် တူညီသောအတန်းထံ ရောက်မည်ဟု ယူဆကာ နှိုင်းသည်။"
+              ]
+            },
+            "zh": {
+              "q": "哪一项把这次研究的想法用在了课堂通知上？",
+              "choices": [
+                "把整条通知放慢重新读一遍，以每个人都听到相同的秒数来确认清楚与否。",
+                "有学生听错了班级名称，便认为只要调查全班是否喜欢班主任的声音，就能查明原因。",
+                "用同一条通知的录音改变班级名称之后的停顿位置，再比较学生听成了对哪个班级的指示。",
+                "把张贴通知的行数固定下来，然后基于‘读完用时相同就会传达到同一个班级’的设想作比较。"
+              ]
+            },
+            "zh2": {
+              "q": "哪一項把這次研究的想法用在了課堂通知上？",
+              "choices": [
+                "把整條通知放慢重新讀一遍，以每個人都聽到相同的秒數來確認清楚與否。",
+                "有學生聽錯了班級名稱，便認為只要調查全班是否喜歡班主任的聲音，就能查明原因。",
+                "用同一條通知的錄音改變班級名稱之後的停頓位置，再比較學生聽成了對哪個班級的指示。",
+                "把張貼通知的行數固定下來，然後基於‘讀完用時相同就會傳達到同一個班級’的設想作比較。"
+              ]
+            }
+          }
         },
         {
           "id": "N1-D-L-0010-q4",
@@ -984,9 +2220,167 @@
           ],
           "evidence": [
             "一字に何秒ずつ与えたかという均等さより、聞いた人が自分に関わる範囲を取り出せたかに戻る"
+          ],
+          "i18n": {
+            "en": {
+              "q": "How does the writer propose evaluating how easy a reading is to follow?",
+              "choices": [
+                "Ask about voice preferences first and give weight to how they change by the end of the recording.",
+                "Look at whether recipients can pick out the relevant unit of meaning, more than whether recordings have the same length.",
+                "Only for texts listing several destinations, check whether the writer spaced commas evenly.",
+                "When the reading has been slowed down, leave out of the evaluation which words the listeners placed at the breaks."
+              ]
+            },
+            "ne": {
+              "q": "पढ्ने तरिका बुझ्न कति सजिलो छ भन्ने लेखकले कसरी मूल्याङ्कन गर्न खोजेका छन्?",
+              "choices": [
+                "पहिले स्वरको रोजाइ सोधेर सुनिसकेपछि त्यो रोजाइ कति बदलियो भन्नेमा जोड दिने।",
+                "रेकर्डको लम्बाइ कति मिल्यो भन्नेभन्दा श्रोताले आफूलाई चाहिएको विषयको खण्ड छुट्याउन सके कि भनेर हेर्ने।",
+                "धेरै गन्तव्य बताउने वाक्यमा मात्र लेख्नेले अल्पविराम उति नै अन्तरमा राखे कि भनेर आधार बनाउने।",
+                "बिस्तारै पढिएको अवस्थामा श्रोताले कुन शब्दलाई सीमा माने भन्ने कुरा मूल्याङ्कनबाट हटाउने।"
+              ]
+            },
+            "vi": {
+              "q": "Người viết muốn đánh giá độ dễ hiểu của cách đọc như thế nào?",
+              "choices": [
+                "Hỏi trước người nghe thích giọng nào, rồi coi trọng mức độ thay đổi của sở thích ấy khi nghe xong.",
+                "Xem người nghe có phân biệt được phần nội dung mình cần hay không, thay vì xem các bản thu có độ dài đều nhau hay không.",
+                "Chỉ đối với câu nêu nhiều địa điểm, đánh giá xem dấu phẩy của người viết có được đặt cách đều nhau không.",
+                "Khi đọc chậm lại, không tính việc người nghe chọn từ nào làm mốc ngắt vào tiêu chí đánh giá."
+              ]
+            },
+            "ko": {
+              "q": "글쓴이는 읽는 방식이 얼마나 이해하기 쉬운지 어떻게 평가하려 하는가?",
+              "choices": [
+                "처음에 목소리 선호를 물어 두고 다 들었을 때 그 선호가 어떻게 달라졌는지를 중요하게 본다.",
+                "녹음의 길이가 맞는지보다 듣는 사람이 필요한 내용의 덩어리를 구별했는지로 본다.",
+                "갈 곳을 여러 군데 나열하는 문장에 한해 글쓴이가 찍은 쉼표가 같은 간격에 있는지를 기준으로 삼는다.",
+                "읽는 속도를 늦췄다면 듣는 사람이 끊기는 곳으로 어떤 단어를 골랐는지는 평가에서 제외한다."
+              ]
+            },
+            "id": {
+              "q": "Bagaimana penulis hendak menilai kemudahan suatu cara membaca?",
+              "choices": [
+                "Meminta pendengar memilih suara yang disukai terlebih dahulu dan memperhatikan perubahan selera mereka setelah mendengar rekaman.",
+                "Menilai apakah pendengar dapat membedakan bagian informasi yang mereka perlukan, melebihi sekadar keseragaman durasi rekaman.",
+                "Hanya jika teks menyebutkan beberapa tujuan, menilai apakah tanda koma tulisan berjarak sama.",
+                "Jika pembacaan diperlambat, mengabaikan kata yang dipilih pendengar sebagai batas ketika menilai hasil."
+              ]
+            },
+            "th": {
+              "q": "ผู้เขียนจะประเมินว่าวิธีอ่านเข้าใจง่ายอย่างไร",
+              "choices": [
+                "ถามความชอบเกี่ยวกับเสียงก่อน แล้วเน้นว่าความชอบนั้นเปลี่ยนไปอย่างไรเมื่อฟังจบ",
+                "ดูว่าผู้ฟังแยกกลุ่มใจความที่จำเป็นสำหรับตัวเองได้หรือไม่ มากกว่าดูว่าความยาวของไฟล์เท่ากันหรือไม่",
+                "เฉพาะประโยคที่มีหลายจุดหมาย ให้ใช้ระยะห่างเท่า ๆ กันของจุลภาคในต้นฉบับเป็นเกณฑ์",
+                "เมื่ออ่านช้าลง ให้ตัดเรื่องที่ว่าผู้ฟังเลือกให้คำใดเป็นจุดแบ่งออกจากการประเมิน"
+              ]
+            },
+            "hi": {
+              "q": "लेखक पढ़ने के ढंग की स्पष्टता का मूल्यांकन कैसे करना चाहते हैं?",
+              "choices": [
+                "पहले श्रोताओं से उनकी पसंद की आवाज़ पूछें और सुनने के बाद पसंद में आए बदलाव को महत्त्व दें।",
+                "रिकॉर्डिंग की लंबाई की समानता से ज़्यादा यह देखें कि सुनने वाले ने अपनी ज़रूरत की जानकारी का हिस्सा अलग पहचाना या नहीं।",
+                "जब वाक्य में कई गंतव्य हों, केवल तभी कसौटी रखें कि लिखे हुए अल्पविराम समान अंतर पर थे या नहीं।",
+                "पढ़ने की गति घटाने पर श्रोता ने किस शब्द को सीमा माना, इसे मूल्यांकन से निकाल दें।"
+              ]
+            },
+            "bn": {
+              "q": "লেখক পড়ে শোনানো কতটা সহজবোধ্য তা কীভাবে বিচার করতে চান?",
+              "choices": [
+                "শুরুতে শ্রোতার স্বর পছন্দ কি না জিজ্ঞেস করে শুনে শেষ করার পর পছন্দে কী বদল এসেছে, তাকে গুরুত্ব দিতে চান।",
+                "রেকর্ডিংয়ের দৈর্ঘ্য মেলে কি না তার চেয়ে, শ্রোতা দরকারি কথার অংশটি আলাদা করে শুনতে পেরেছেন কি না দিয়ে বিচার করতে চান।",
+                "শুধু একাধিক গন্তব্যের নাম থাকা বাক্যে লেখকের যতিচিহ্ন সমান ব্যবধানে বসেছে কি না, সেটিকে মানদণ্ড করতে চান।",
+                "পড়ার গতি কমানো হলে শ্রোতা সীমানা হিসেবে কোন শব্দ বেছে নিয়েছেন, তা বিচার থেকে বাদ দিতে চান।"
+              ]
+            },
+            "my": {
+              "q": "စာရေးသူက နားလည်လွယ်စေသော ဖတ်ပုံကို မည်သို့ အကဲဖြတ်လိုသနည်း။",
+              "choices": [
+                "နားထောင်သူ ကြိုက်သော အသံကို အရင်မေးပြီး နားထောင်ပြီးချိန်မှာ ယင်းအကြိုက် မည်သို့ပြောင်းသည်ကို အလေးထားသည်။",
+                "အသံဖိုင် ကြာချိန်များ တူမတူထက် နားထောင်သူက မိမိလိုသော အကြောင်းအရာအစုကို ခွဲခြားကြားနိုင်မနိုင် ကြည့်သည်။",
+                "သွားရမည့်နေရာ အများအပြား ဖော်ပြသော စာကြောင်းများမှာသာ ရေးသူ ထည့်ထားသည့် ကော်မာများ အကွာအဝေး ညီမညီကို စံထားသည်။",
+                "ပိုဖြည်းဖြည်း ဖတ်ထားလျှင် နားထောင်သူက ဘယ်စကားလုံးနောက် အပိုင်းခြားခဲ့သလဲ ဆိုသည်ကို အကဲဖြတ်မှုမှ ဖယ်ထားသည်။"
+              ]
+            },
+            "zh": {
+              "q": "作者打算怎样评价读法是否容易理解？",
+              "choices": [
+                "先问听众喜欢怎样的声音，再着重观察其喜好在听完后有什么变化。",
+                "与其看录音时长是否相同，不如看听众能不能分辨出自己需要的信息段落。",
+                "只针对有多个目的地的句子，以撰写者是否等距标出逗号作为标准。",
+                "把朗读放慢时，不再评价听众选了哪个词作为分界。"
+              ]
+            },
+            "zh2": {
+              "q": "作者打算怎樣評價讀法是否容易理解？",
+              "choices": [
+                "先問聽眾喜歡怎樣的聲音，再著重觀察其喜好在聽完後有什麼變化。",
+                "與其看錄音時長是否相同，不如看聽眾能不能分辨出自己需要的資訊段落。",
+                "只針對有多個目的地的句子，以撰寫者是否等距標出逗號作為標準。",
+                "把朗讀放慢時，不再評價聽眾選了哪個詞作為分界。"
+              ]
+            }
+          }
+        }
+      ],
+      "i18n": {
+        "en": {
+          "body": [
+            "When different people read out the same station instructions for retrieving a lost item, first-time visitors understood them differently. We first wondered if the readers were speaking too quickly, and measured the length of the text and how long each recording lasted. Yet even when two recordings had the same overall speed, listeners wrote down different destinations. We therefore distinguished how much time was used from where in the text it was used, and decided to investigate the latter. To study that, an average time per character would tell us little.\nOne sentence in the announcement was: “If you’ve checked your number, at the counter on the right, and if you haven’t, at reception, please collect your form.” One reader left a long pause after the phrase “at the counter on the right”; the other took a breath after the phrase “if you haven’t.” Listeners had already been told to imagine that they had checked their numbers. Many who heard the first recording wrote that they would go to the counter on the right. Some who heard the other wrote that they would check again at reception. There was no change in the number of characters or the names of the destinations. We thought that when listeners treated what they had heard up to the pause as a single unit, the boundary between the place relevant to them and the place for other people might shift.\n“A different reader also means a different tone of voice. Can you really say the position of the pause itself is the cause?” That objection at the meeting was fair. We took one recording, left the spoken material alone, shortened a silent gap, and moved the same amount of silence to a different break. Each new listener heard only one version. After noting their destination, they were also asked to mark where the part describing their own situation ended. Marks from people who wrote “the counter on the right” clustered after “at the counter on the right.” For some who wrote “reception,” the marks clustered after “if you haven’t.” We had moved from comparing two voices to examining directly how phrasing corresponded to comprehension within one voice. This shift clarified something other than which voices listeners liked.\nThis does not establish a reading rule that you must always take a breath after a certain word. The writer puts commas on a page, but listeners set provisional boundaries as they piece together the meaning. Even someone who thinks they are reading slowly enough may spend their time on parts unrelated to those boundaries. If we want to assess how easy a reading is to follow, we would do well to return to whether listeners could pick out what applied to them. This matters more than an equal number of seconds per character."
+          ]
+        },
+        "ne": {
+          "body": [
+            "स्टेसनमा हराएको सामान फिर्ता लिने तरिका पहिलो पटक आउने व्यक्तिलाई बताउँदा एउटै निर्देशन पढे पनि पढ्ने व्यक्ति फेरिएसँगै सुनेर बुझ्ने तरिका फरक पर्‍यो। हामीले पहिले छिटो पढेकाले यस्तो भयो कि भन्ठानेर पाठ कति लामो थियो र सम्पूर्ण रेकर्डमा कति सेकेन्ड लागेको थियो भनेर नाप्यौँ। तर दुई रेकर्डको कुल गति उस्तै बनाए पनि मानिसले टिपेका गन्तव्य उस्तै भएनन्। त्यसपछि कति समय लगाइयो र वाक्यको कुन भागमा लगाइयो भन्ने छुट्याएर दोस्रो कुरा जाँच्ने निधो गर्‍यौँ। यसका लागि प्रतिअक्षर औसत समय निकालेर मात्रै केही हुँदैन।\nनिर्देशनमा एउटा अंश यस्तो थियो, ‘नम्बर जाँचिसकेकाहरूले दायाँको टेबलमा र नजाँचेकाहरूले स्वागत कक्षमा फाराम लिनुहोस्।’ एक जनाले ‘दायाँको टेबलमा’ पछि लामो विराम लिए। अर्काले ‘नजाँचेकाहरूले’ पछि एकछिन सास फेरे। श्रोताहरूलाई आफ्नो नम्बर पहिल्यै जाँचिसकेको अवस्था दिइएको थियो। पहिलो रेकर्ड सुन्ने धेरैले दायाँको टेबलमा जाने भनेर टिपे। दोस्रो रेकर्ड सुन्नेमध्ये केहीले स्वागत कक्षमा गएर फेरि जाँच्ने भनेर लेखे। अक्षरको सङ्ख्या र जाने ठाउँका नाम उस्तै थिए। जहाँ रोकियो त्यहाँसम्मको कुरा एउटै खण्ड मानेर सुन्दा आफूलाई र अरूलाई लागू हुने ठाउँबीचको सीमा सरेको हुन सक्छ भन्ने हामीले सोच्यौँ।\nप्रतिवेदन छलफलमा उचित प्रतिवाद आयो, ‘अपरिचित व्यक्तिले पढ्दा स्वरको उतारचढाव पनि फरक पर्छ। विरामको ठाउँलाई नै कारण मान्न सकिन्छ र?’ त्यसपछि हामीले एउटै रेकर्ड लिएर स्वर भएको भाग नफेरी एक ठाउँको मौन छोट्यायौँ र त्यति नै समय अर्को खण्डको सीमामा सार्‍यौँ। नयाँ श्रोताहरूले दुईमध्ये एउटा मात्र सुने। यस पटक गन्तव्य लेखेपछि आफ्नो अवस्थाबारे बताउने अंश कहाँसम्म थियो भनेर चिह्न पनि लगाउन भन्यौँ। दायाँको टेबल भन्नेहरूका चिह्न ‘दायाँको टेबलमा’ पछि थिए, र स्वागत कक्ष भन्नेहरूमध्ये केहीका चिह्न ‘नजाँचेकाहरूले’ पछि थिए। दुई आवाज तुलना गरिरहेको चरणबाट हामी एउटै आवाजका अंश विभाजन र बुझाइको सम्बन्ध सोझै हेर्न मिल्ने चरणमा पुग्यौँ। यो परिवर्तनले सजिलै बताउन सकिएको कुरा श्रोतालाई कुन स्वर मन पर्‍यो भन्ने होइन।\nअवश्य, यसबाट कुनै शब्दपछि अनिवार्य सास फेर्नुपर्छ भन्ने नियम बनेको होइन। कागजमा अल्पविराम लेख्नेले राख्छन्, तर कानले सुन्ने सीमा श्रोताले अर्थ जोड्ने क्रममा अस्थायी रूपमा राख्छन्। पढ्नेले पर्याप्त बिस्तारै पढेको ठाने पनि त्यस्तो सीमासँग सम्बन्ध नभएको भागमा समय खर्च गरेको हुन सक्छ। बुझ्न सजिलो पढाइको जाँच गर्दा हरेक अक्षरलाई उति नै सेकेन्ड दिइयो कि भन्नेभन्दा श्रोताले आफूसँग सम्बन्धित अंश छुट्याउन सके कि भनेर फेरि हेर्नु ठीक हुन्छ।"
+          ]
+        },
+        "vi": {
+          "body": [
+            "Khi giải thích thủ tục nhận lại đồ thất lạc ở ga cho người mới đến, dù đọc cùng một đoạn hướng dẫn, người nghe vẫn hiểu khác nhau tùy người đọc. Trước tiên chúng tôi nghi có người đọc quá nhanh, nên đo độ dài câu và số giây của toàn bộ bản thu. Thế nhưng ngay cả với hai bản thu đã được cân bằng về tốc độ chung, nơi người nghe ghi lại cũng không giống nhau. Vì thế, chúng tôi tách lượng thời gian đã dùng khỏi vị trí thời gian ấy được dùng trong câu và quyết định khảo sát điểm thứ hai. Để tìm hiểu điểm này, chỉ tính thời gian trung bình trên mỗi chữ thì không có ích.\nMột đoạn trong hướng dẫn là ‘Quý khách đã kiểm tra mã số thì tại bàn bên phải, còn quý khách chưa kiểm tra thì tại quầy tiếp nhận, vui lòng nhận phiếu.’ Một người dừng lâu sau cụm chỉ bàn bên phải, còn người kia lấy hơi sau cụm chỉ những người chưa kiểm tra. Người nghe đã được báo trước rằng họ ở trong tình huống đã kiểm tra mã số của mình. Trong giấy ghi của những người nghe bản thứ nhất, nhiều người viết rằng họ đến bàn bên phải. Trong những người nghe bản thứ hai, có người viết sẽ đến quầy tiếp nhận để kiểm tra lại. Số chữ và tên các địa điểm đều như nhau. Chúng tôi nghĩ rằng có lẽ vì coi đoạn đến chỗ ngắt là một cụm hoàn chỉnh, người nghe đã dịch chuyển ranh giới giữa địa điểm liên quan đến mình và địa điểm liên quan đến người khác.\n‘Nếu do một người không quen đọc thì giọng điệu cũng khác. Liệu có thể coi vị trí ngắt là nguyên nhân không?’ Phản biện này tại buổi báo cáo có lý. Vì thế, từ một bản thu, chúng tôi rút ngắn quãng im lặng ở một vị trí rồi chuyển đúng khoảng thời gian đó sang một chỗ ngắt khác mà không chỉnh sửa phần có tiếng nói. Mỗi người nghe mới chỉ nghe một trong hai bản và lần này, sau khi ghi nơi cần đến, họ đánh dấu cả chỗ kết thúc phần câu nói về trường hợp của mình. Những người ghi bàn bên phải chủ yếu đánh dấu sau cụm chỉ bàn bên phải, còn một số người ghi quầy tiếp nhận chủ yếu đánh dấu sau cụm chỉ những người chưa kiểm tra. Từ chỗ so sánh hai giọng khác nhau, chúng tôi chuyển sang quan sát trực tiếp cách ngắt câu liên hệ với cách hiểu ra sao ngay trong cùng một giọng. Điều dễ giải thích hơn nhờ sự chuyển đổi này không phải bản thân việc người nghe thích hay không thích giọng nào.\nDĩ nhiên, như vậy không có nghĩa đã xác định được quy tắc phải lấy hơi sau một từ nào đó. Trên giấy, người viết đặt dấu phẩy. Khi nghe bằng tai, chính người nghe tạm đặt ranh giới trong lúc nối các ý lại với nhau. Người đọc có thể nghĩ mình đã đọc đủ chậm, nhưng vẫn có thể dành nhiều thời gian ở chỗ không liên quan đến ranh giới ấy. Để tìm hiểu cách đọc nào dễ hiểu, thay vì chú trọng xem mỗi chữ có được dành số giây đồng đều hay không, nên trở lại xem người nghe có tách ra được phần liên quan đến mình hay không."
+          ]
+        },
+        "ko": {
+          "body": [
+            "역에서 분실물을 찾아가는 절차를 처음 온 사람에게 설명할 때, 같은 안내문을 읽어도 누가 읽느냐에 따라 들은 사람이 받아들이는 내용이 달랐다. 우리는 우선 너무 빨리 읽은 것이 아닐까 의심해 문장의 길이와 녹음 전체에 걸린 시간을 쟀다. 하지만 전체 속도를 같게 맞춘 녹음 두 개에서도 받아 적은 목적지는 같지 않았다. 그래서 시간을 얼마나 썼는지와 문장의 어디에 썼는지를 나누어 뒤의 것을 조사하기로 했다. 이 점을 알아보려면 한 글자당 평균 시간만 내 봐야 소용이 없다.\n안내문의 한 구절은 ‘번호를 확인하신 분은 오른쪽 테이블에서, 아직 확인하지 않으신 분은 접수처에서, 서류를 받아 가시기 바랍니다’였다. 한 사람은 ‘오른쪽 테이블에서’ 다음에 길게 쉬었고, 다른 한 사람은 ‘아직 확인하지 않으신 분은’ 다음에서 한 번 숨을 골랐다. 듣는 사람에게는 이미 자기 번호를 확인한 상황이라고 미리 알려 주었다. 첫 녹음을 들은 사람의 종이에는 오른쪽 테이블에 간다는 문장이 많았다. 두 번째 녹음을 들은 사람 중에는 접수처에서 다시 확인한다고 적은 이도 있었다. 글자 수도 갈 곳의 명칭도 같았다. 끊긴 곳까지를 한 덩어리로 듣다 보니 자신이 갈 곳과 다른 사람이 갈 곳을 나누는 경계가 옮겨 간 것이 아닌가 생각했다.\n‘낯선 사람이 읽으면 목소리의 어조도 다릅니다. 쉬는 위치 자체를 원인으로 볼 수 있습니까?’ 보고 자리에서 나온 이 반론은 타당했다. 그래서 녹음 하나를 가지고 목소리에는 손대지 않은 채 한 곳의 무음을 짧게 줄이고, 그만큼의 시간을 다른 끊기는 곳으로 옮겼다. 새로 참여한 사람에게는 각각 한쪽 녹음만 들려주고 이번에는 갈 곳을 적은 다음 어디까지가 자기 상황을 설명한 부분인지에도 표시하게 했다. 오른쪽 테이블이라고 쓴 사람의 표시는 ‘오른쪽 테이블에서’ 뒤에, 접수처라고 쓴 사람 중 일부의 표시는 ‘아직 확인하지 않으신 분은’ 뒤에 모였다. 두 종류의 목소리를 비교하던 단계에서 한 목소리 안의 끊는 위치와 이해 사이의 관계를 직접 볼 수 있는 단계로 나아갔다. 이 전환으로 설명하기 쉬워진 것은 목소리를 좋아하느냐 싫어하느냐 자체가 아니다.\n물론 그렇다고 어떤 단어 뒤에서 반드시 숨을 골라야 한다는 규칙이 정해진 것은 아니다. 종이 위의 쉼표는 쓴 사람이 찍지만, 귀로 들을 때의 경계는 듣는 사람이 뜻을 이어 가며 잠정적으로 정한다. 읽는 사람이 충분히 천천히 읽었다고 생각해도 그 경계와 관계없는 곳에 시간을 들일 수 있다. 알아듣기 쉬운 읽는 방식을 조사한다면 한 글자에 몇 초씩을 주었냐는 균일함보다, 들은 사람이 자신에게 해당하는 범위를 골라낼 수 있었는지를 다시 살피는 것이 적절할 것이다."
+          ]
+        },
+        "id": {
+          "body": [
+            "Ketika petunjuk pengambilan barang hilang di stasiun dibacakan kepada orang yang baru pertama datang, pemahaman pendengar berbeda menurut pembacanya, padahal teksnya sama. Awalnya kami menduga pembacanya berbicara terlalu cepat, lalu mengukur panjang teks dan jumlah detik seluruh rekaman. Namun, meski kecepatan keseluruhan dua rekaman disamakan, tempat tujuan yang dituliskan para pendengar tetap berbeda. Kami pun membedakan berapa lama waktu yang digunakan dan di mana waktu itu digunakan dalam kalimat, lalu meneliti yang kedua. Untuk meneliti hal ini, hanya menghitung waktu rata-rata per karakter tidak berguna.\nSalah satu bagian petunjuk berbunyi, «Yang sudah memeriksa nomor silakan mengambil formulir di meja sebelah kanan, sedangkan yang belum silakan mengambilnya di loket.» Seorang pembaca memberi jeda lama setelah «di meja sebelah kanan». Yang lain mengambil napas sesaat setelah «yang belum». Pendengar sebelumnya diberi tahu bahwa mereka sudah memeriksa nomor sendiri. Banyak orang yang mendengar rekaman pertama menulis bahwa mereka akan pergi ke meja kanan. Di antara orang yang mendengar rekaman kedua, ada yang menulis akan memeriksa lagi di loket. Jumlah karakter dan nama tempat tujuan sama. Kami menduga jika bagian sebelum jeda dipahami sebagai satu kesatuan, batas antara tempat yang berkaitan dengan dirinya dan tempat yang berkaitan dengan orang lain mungkin ikut bergeser.\nDalam pertemuan laporan, seseorang mengajukan sanggahan yang masuk akal, «Jika yang membacakan orang yang belum akrab bagi pendengar, nada suaranya pun berbeda. Apa letak jeda sungguh bisa dianggap penyebab?» Kami lalu memakai satu rekaman, memendekkan sebuah jeda dan memindahkan durasi hening yang sama ke batas lain tanpa mengubah bagian yang bersuara. Tiap pendengar baru hanya mendengar salah satu versi. Kali ini, setelah mencatat tempat tujuan, mereka juga diminta menandai sampai di mana bagian yang berlaku untuk mereka. Tanda orang yang memilih meja kanan terkumpul setelah «di meja sebelah kanan», sedangkan sebagian orang yang memilih loket menandai bagian setelah «yang belum». Kami beralih dari membandingkan dua suara ke mengamati langsung hubungan antara pemenggalan dan pemahaman dalam satu suara yang sama. Peralihan ini bukan terutama memudahkan kami menjelaskan suara mana yang disukai.\nTentu saja, hasil ini tidak menetapkan aturan untuk mengambil napas setelah kata tertentu. Koma di atas kertas diletakkan penulis, tetapi batas yang didengar dibuat sementara oleh pendengar ketika mereka menghubungkan makna. Meskipun pembaca merasa sudah membaca cukup pelan, bisa saja ia menghabiskan waktu di bagian yang tidak memengaruhi batas itu. Untuk meneliti cara membaca yang mudah dipahami, sebaiknya kita kembali melihat apakah pendengar dapat memisahkan bagian yang berlaku baginya, bukan sekadar apakah setiap karakter mendapat jumlah detik yang sama."
+          ]
+        },
+        "th": {
+          "body": [
+            "เมื่ออธิบายขั้นตอนรับคืนของหายที่สถานีให้ผู้ที่มาเป็นครั้งแรก แม้จะอ่านประกาศข้อความเดียวกัน ผู้ฟังก็เข้าใจต่างกันตามคนอ่าน ในตอนแรกเราสงสัยว่าเป็นเพราะอ่านเร็ว จึงวัดความยาวของข้อความและจำนวนวินาทีของเสียงบันทึกทั้งหมด แต่แม้ปรับความเร็วโดยรวมของไฟล์เสียงสองไฟล์ให้เท่ากัน สถานที่ที่ผู้ฟังเขียนก็ยังไม่ตรงกัน เราจึงแยกเรื่องที่ว่าใช้เวลาเท่าใดออกจากเรื่องที่ว่าใช้เวลาไปกับส่วนไหนของข้อความ แล้วเลือกศึกษาข้อหลัง การหาค่าเฉลี่ยเวลาต่อตัวอักษรเพียงอย่างเดียวไม่ช่วยตอบประเด็นนี้\nข้อความหนึ่งในประกาศคือ “ผู้ที่ตรวจสอบหมายเลขแล้ว กรุณารับแบบฟอร์มที่โต๊ะด้านขวา ส่วนผู้ที่ยังไม่ได้ตรวจสอบ กรุณารับที่จุดติดต่อ” คนหนึ่งเว้นจังหวะยาวหลัง “ที่โต๊ะด้านขวา” อีกคนพักหายใจหลัง “ส่วนผู้ที่ยังไม่ได้ตรวจสอบ” เราบอกผู้ฟังไว้ก่อนว่าให้สมมติว่าตรวจหมายเลขของตัวเองแล้ว บนกระดาษของผู้ฟังไฟล์แรก ส่วนใหญ่เขียนว่าจะไปโต๊ะขวา ในกลุ่มผู้ฟังไฟล์หลัง บางคนเขียนว่าจะไปตรวจอีกครั้งที่จุดติดต่อ จำนวนตัวอักษรและชื่อสถานที่เหมือนกันทุกอย่าง เราคิดว่าเมื่อผู้ฟังจับส่วนที่ได้ยินก่อนหยุดเป็นใจความเดียวกัน เส้นแบ่งระหว่างสถานที่ของตนกับสถานที่ของคนอื่นอาจเลื่อนไป\nในการประชุมรายงานผล มีคนแย้งว่า “ถ้าคนที่เราไม่คุ้นมาอ่าน ลักษณะน้ำเสียงก็จะต่างกัน จะถือว่าตำแหน่งพักเป็นสาเหตุได้หรือ” ข้อนี้สมเหตุสมผล เราจึงใช้เสียงบันทึกไฟล์เดียว ไม่แตะต้องส่วนที่มีเสียงพูด แต่ตัดช่วงเงียบจุดหนึ่งให้สั้นลง แล้วนำเวลาเท่าเดิมไปเติมที่รอยต่ออีกจุดหนึ่ง ให้ผู้ฟังกลุ่มใหม่แต่ละคนฟังเพียงแบบเดียว หลังเขียนสถานที่แล้ว คราวนี้เรายังให้ทำเครื่องหมายด้วยว่าข้อความที่กล่าวถึงกรณีของตนจบตรงไหน คนที่ตอบโต๊ะด้านขวามักทำเครื่องหมายหลัง “ที่โต๊ะด้านขวา” ส่วนคนที่ตอบจุดติดต่อบางส่วนทำเครื่องหมายหลัง “ส่วนผู้ที่ยังไม่ได้ตรวจสอบ” การศึกษาจึงเปลี่ยนจากการเปรียบเทียบเสียงสองเสียง มาเป็นการดูความสัมพันธ์ระหว่างการแบ่งประโยคกับความเข้าใจโดยตรงจากเสียงเดียว สิ่งที่อธิบายได้ง่ายขึ้นจากการเปลี่ยนวิธีนี้ไม่ใช่ความชอบหรือไม่ชอบเสียงนั้นเอง\nแน่นอน ผลไม่ได้กำหนดว่าเราต้องพักหายใจหลังคำใดคำหนึ่งเสมอ ผู้เขียนวางเครื่องหมายจุลภาคบนกระดาษ แต่ผู้ฟังกำหนดรอยต่อชั่วคราวไปพร้อมกับการเชื่อมความหมาย แม้คนอ่านคิดว่าตนอ่านช้าพอแล้ว ก็ยังอาจใช้เวลาในจุดที่ไม่ช่วยแบ่งใจความ ถ้าจะศึกษาว่าอ่านอย่างไรให้เข้าใจง่าย ควรย้อนมาดูว่าผู้ฟังแยกส่วนที่เกี่ยวกับตนได้หรือไม่ มากกว่าดูว่าแต่ละตัวอักษรได้เวลาเท่ากันกี่วินาที"
+          ]
+        },
+        "hi": {
+          "body": [
+            "स्टेशन में खोया सामान वापस लेने की प्रक्रिया पहली बार आने वाले लोगों को सुनाई गई। निर्देश एक ही थे, लेकिन पढ़ने वाला बदलने से सुनने वाले ने उसे अलग तरह से समझा। पहले हमें शक हुआ कि निर्देश जल्दी पढ़े गए थे, इसलिए हमने पाठ की लंबाई और पूरी रिकॉर्डिंग में लगे सेकंड गिने। लेकिन दो रिकॉर्डिंग की कुल गति समान करने पर भी सुनने वालों ने एक जैसी जगह नहीं लिखी। तब हमने अलग-अलग देखा कि कितना समय लगा और वाक्य में समय कहाँ लगा। हमने दूसरी बात की जाँच करने का फ़ैसला किया। इसके लिए हर अक्षर का सिर्फ़ औसत समय निकालना बेकार था।\nनिर्देश में एक हिस्सा था, ‘जिन्होंने नंबर जाँच लिया है वे दाईं मेज़ पर और जिन्होंने नहीं जाँचा है वे स्वागत काउंटर पर फ़ॉर्म लें।’ एक व्यक्ति ने ‘दाईं मेज़ पर’ के बाद लंबा विराम लिया। दूसरे ने ‘जिन्होंने नहीं जाँचा है’ के बाद एक बार साँस ली। श्रोताओं को पहले बता दिया गया था कि वे अपना नंबर जाँच चुके हैं। पहली रिकॉर्डिंग सुनने वाले बहुत-से लोगों ने लिखा कि वे दाईं मेज़ पर जाएँगे। दूसरी रिकॉर्डिंग सुनने वालों में कुछ ने लिखा कि वे स्वागत काउंटर पर दोबारा जाँचेंगे। अक्षरों की संख्या और जगहों के नाम दोनों समान थे। हमें लगा कि जहाँ आवाज़ टूटी वहाँ तक का हिस्सा एक साथ समझने से उनके लिए लागू जगह और दूसरों के लिए लागू जगह की सीमा खिसक गई होगी।\nरिपोर्ट की बैठक में उचित आपत्ति आई, ‘कोई अलग, अपरिचित व्यक्ति पढ़े तो आवाज़ का उतार-चढ़ाव भी अलग होगा। क्या विराम की जगह को ही कारण मान सकते हैं?’ तब एक ही रिकॉर्डिंग में आवाज़ वाला हिस्सा बदले बिना एक जगह का मौन छोटा किया और उतने ही समय का मौन दूसरे जोड़ पर रख दिया। नए श्रोताओं को दोनों में से केवल एक सुनाई। गंतव्य लिखने के बाद उन्हें इस बार यह भी चिह्नित करना था कि उनकी स्थिति बताने वाला हिस्सा कहाँ तक था। दाईं मेज़ लिखने वालों के निशान ज़्यादातर ‘दाईं मेज़ पर’ के बाद थे। काउंटर लिखने वाले कुछ लोगों ने ‘जिन्होंने नहीं जाँचा है’ के बाद निशान लगाया। दो आवाज़ों की तुलना के बजाय अब हम उसी आवाज़ में वाक्य के खंड और समझ का संबंध सीधे देख सकते थे। इस बदलाव से यह समझाना आसान नहीं हुआ कि किसे कौन-सी आवाज़ पसंद है।\nबेशक इससे यह नियम तय नहीं हुआ कि किसी ख़ास शब्द के बाद साँस लेनी ही चाहिए। काग़ज़ पर अल्पविराम लेखक लगाता है, लेकिन कान से सुनी सीमा श्रोता अर्थ जोड़ते हुए अस्थायी तौर पर खींचता है। पढ़ने वाले को लगे कि उसने पर्याप्त धीरे पढ़ा, तब भी उसने शायद ऐसी जगह समय लगाया हो जिसका उस सीमा से कोई संबंध नहीं है। पढ़ने का स्पष्ट तरीका जानना हो तो हर अक्षर को बराबर सेकंड मिले या नहीं, इसके बजाय यह देखना बेहतर होगा कि सुनने वाला अपने से जुड़ा हिस्सा अलग पहचान पाया या नहीं।"
+          ]
+        },
+        "bn": {
+          "body": [
+            "স্টেশনে হারানো জিনিস উদ্ধার করতে প্রথমবার আসা মানুষদের প্রক্রিয়াটি জানানোর সময়, একই নির্দেশনা পড়লেও কে পড়ছেন তার ওপর শ্রোতার বোঝা বদলে গিয়েছিল। আমরা প্রথমে সন্দেহ করলাম, কেউ হয়তো খুব দ্রুত পড়েছেন। তাই বাক্যের দৈর্ঘ্য ও পুরো রেকর্ডিংয়ের সময় কত সেকেন্ড, তা মাপলাম। কিন্তু মোট বলার গতি এক করে দেওয়া দুটো রেকর্ডিংয়েও শুনে লিখে রাখা গন্তব্য মেলেনি। তখন কতটা সময় ব্যবহার হয়েছে আর বাক্যের কোথায় সেই সময় ব্যবহার হয়েছে, এই দুটি আলাদা করে দ্বিতীয়টি পরীক্ষা করার সিদ্ধান্ত হলো। এই বিষয়টি দেখতে শুধু প্রতি অক্ষরের গড় সময় মাপলে লাভ নেই।\nনির্দেশনার একটি অংশ এ রকম, ‘যাঁরা নম্বর মিলিয়ে নিয়েছেন তাঁরা ডান দিকের টেবিল থেকে, আর যাঁরা এখনো মেলাননি তাঁরা অভ্যর্থনা কাউন্টার থেকে, ফর্মটি সংগ্রহ করুন।’ একজন ‘ডান দিকের টেবিল থেকে’ বলার পর বেশিক্ষণ থামলেন, আর অন্যজন ‘যাঁরা এখনো মেলাননি তাঁরা’ বলার পর একবার দম নিলেন। শ্রোতাদের আগেই বলা হয়েছিল, ধরে নিন নিজের নম্বর আপনি ইতিমধ্যেই দেখে নিয়েছেন। প্রথম রেকর্ডিং শোনা মানুষের কাগজে বেশির ভাগ লিখেছেন তাঁরা ডান দিকের টেবিলে যাবেন। দ্বিতীয়টি শোনা কারও কারও উত্তরে ছিল, তাঁরা কাউন্টারে গিয়ে আবার মিলিয়ে নেবেন। অক্ষরসংখ্যা ও গন্তব্যের নাম একই ছিল। বিরতি পর্যন্ত কথাগুলো এক অংশ বলে শোনায়, তাই নিজের ক্ষেত্রে প্রযোজ্য জায়গা আর অন্যের ক্ষেত্রে প্রযোজ্য জায়গার সীমানা সরে গিয়েছিল কি না, তা আমরা ভাবলাম।\n‘অভ্যস্ত নন এমন কেউ পড়লে স্বরের ভঙ্গিও বদলায়। বিরতির অবস্থানকেও কি কারণ বলা যায়?’ ফল জানাতে গিয়ে ওঠা এই আপত্তিটি যুক্তিসংগত ছিল। তাই একটি রেকর্ডিং নিয়ে কণ্ঠস্বরের অংশ অক্ষত রেখে এক জায়গার নীরবতা ছোট করলাম এবং যতটুকু কমালাম ততটুকু অন্য একটি জায়গার বিরতিতে যোগ করলাম। নতুন শ্রোতাদের প্রত্যেককে দুটির মধ্যে একটি শুনিয়ে এবার গন্তব্য লেখার পর, বাক্যের কোথা পর্যন্ত নিজের পরিস্থিতির কথা বলা হয়েছে তাতেও চিহ্ন দিতে বললাম। ‘ডান দিকের টেবিল’ লিখেছিলেন যাঁরা, তাঁদের চিহ্ন ‘ডান দিকের টেবিল থেকে’-এর পরেই বেশি পড়ল। ‘কাউন্টার’ লেখা কিছু শ্রোতার চিহ্ন জমল ‘যাঁরা এখনো মেলাননি তাঁরা’-এর পরে। দুটো আলাদা স্বর তুলনা করার ধাপ ছাড়িয়ে আমরা একটিমাত্র স্বরের ভেতরেই কোথায় ভাগ করলে কী বোঝা যায়, তার সম্পর্ক সরাসরি দেখার ধাপে পৌঁছোলাম। এই পরিবর্তনে যে বিষয়টি বুঝিয়ে বলা সহজ হয়েছে, সেটি স্বর পছন্দ হওয়া বা না হওয়া নয়।\nঅবশ্য এতে কোনো শব্দের পরে অবশ্যই দম নিতে হবে, এমন নিয়ম স্থির হয়ে যায়নি। কাগজে যতিচিহ্ন বসান লেখক, কিন্তু কানে শোনা কথায় শ্রোতা অর্থ জুড়তে জুড়তে সাময়িকভাবে সীমানা ঠিক করেন। পাঠক মনে করতে পারেন যথেষ্ট ধীরে পড়েছেন, অথচ সময় হয়তো দিয়েছেন এমন কোনো জায়গায় যার সঙ্গে ওই সীমানার সম্পর্ক নেই। কোন পাঠভঙ্গি বুঝতে সুবিধা করে তা দেখতে হলে, প্রতি অক্ষরকে সমান কত সেকেন্ড দেওয়া হয়েছে তার চেয়ে, শ্রোতা নিজের সঙ্গে সম্পর্কিত অংশটুকু আলাদা করতে পেরেছেন কি না, সেই প্রশ্নে ফেরা ভালো।"
+          ]
+        },
+        "my": {
+          "body": [
+            "ဘူတာမှ ပျောက်ဆုံးပစ္စည်း ပြန်ထုတ်ယူနည်းကို ပထမဆုံးလာသူများအား ပြောပြစဉ် တူညီသော ကြေညာချက်ကို ဖတ်ပြလျှင်ပင် ဖတ်သူပေါ်မူတည်၍ နားလည်ပုံ ကွာခဲ့သည်။ ပထမတွင် မြန်မြန်ဖတ်သလားဟု သံသယရှိ၍ စာကြောင်းအရှည်နှင့် အသံဖိုင်တစ်ခုလုံး၏ စက္ကန့်အရေအတွက်ကို တိုင်းခဲ့ကြသည်။ သို့သော် စုစုပေါင်းနှုန်း ညှိထားသော အသံဖိုင်နှစ်ခုကို နားထောင်သူများ ရေးမှတ်သည့် သွားရမည့်နေရာက အတူတူ မဖြစ်ခဲ့ပေ။ ထို့ကြောင့် အချိန် မည်မျှ သုံးခဲ့သနည်းနှင့် စာကြောင်း၏ မည်သည့်အပိုင်း၌ အချိန်သုံးခဲ့သနည်းကို ခွဲပြီး ဒုတိယအချက်ကို လေ့လာရန် ဆုံးဖြတ်ခဲ့သည်။ ထိုအချက်ကို သိရန် စာလုံးတစ်လုံးလျှင် ပျမ်းမျှ အချိန် တွက်ရုံနှင့် မဖြစ်နိုင်ပါ။\nကြေညာချက်၏ တစ်ပိုဒ်မှာ “နံပါတ် စစ်ပြီးသူများသည် ညာဘက်စားပွဲတွင်၊ မစစ်ရသေးသူများသည် လက်ခံကောင်တာတွင် စာရွက် ရယူပါ” ဟူ၍ ဖြစ်သည်။ တစ်ဦးသည် “ညာဘက်စားပွဲတွင်” ၏နောက်မှာ အချိန်အတော်ကြာ ရပ်ပြီး နောက်တစ်ဦးက “မစစ်ရသေးသူများသည်” ၏နောက်မှာ ခဏအသက်ရှူသည်။ နားထောင်သူများကို မိမိနံပါတ် စစ်ပြီးပြီဟု အစကတည်းက ပြောထားသည်။ ပထမ အသံဖိုင် နားထောင်သူများ၏ စာရွက်မှာ ညာဘက်စားပွဲသို့ သွားမည်ဟူသော စာကြောင်းများသည်။ ဒုတိယဖိုင် နားထောင်သူများထဲတွင် လက်ခံကောင်တာမှာ ပြန်စစ်မည်ဟု ရေးသူရှိသည်။ စာလုံးအရေအတွက်နှင့် နေရာအမည်များမှာ တူညီသည်။ ကြားရသည်ကို ရပ်နားသည့်နေရာအထိ တစ်စုတည်း သဘောထားမိသောအခါ မိမိနှင့်သက်ဆိုင်သောနေရာနှင့် အခြားသူအတွက် နေရာကို ပိုင်းခြားသည့်နယ်နိမိတ် ရွှေ့သွားခြင်း ဖြစ်နိုင်သည်ဟု စဉ်းစားခဲ့ကြသည်။\nရလဒ်တင်ပြပွဲမှာ “မရင်းနှီးသူက ဖတ်လျှင် အသံအနေအထားလည်း ကွာတယ်။ ရပ်တဲ့နေရာကို အကြောင်းရင်းလို့ သတ်မှတ်လို့ရမလား” ဟူသော ကန့်ကွက်ချက် ထွက်လာသည်။ ယင်းမှာ ကျိုးကြောင်းဆီလျော်သည်။ ထို့ကြောင့် အသံဖိုင်တစ်ခုတည်းကို သုံးပြီး စကားပြောသံပါသော အပိုင်းကို မပြင်ဘဲ တစ်နေရာရှိ အသံမဲ့ချိန်ကို တိုစေကာ ထိုအချိန်ပမာဏကို အခြားအဆက်တစ်နေရာသို့ ရွှေ့ခဲ့သည်။ နားထောင်သူအသစ်တစ်ဦးချင်းကို မူတစ်မျိုးသာ နားထောင်စေပြီး သွားရမည့်နေရာ ရေးပြီးလျှင် မိမိနှင့် သက်ဆိုင်သည့် စာသား မည်သည့်နေရာအထိ ဖြစ်သည်ကိုပါ အမှတ် ခြစ်ခိုင်းခဲ့သည်။ ညာဘက်စားပွဲဟု ရေးသူများ၏ အမှတ်သည် “ညာဘက်စားပွဲတွင်” ၏ နောက်၌ စုခဲ့သည်။ လက်ခံကောင်တာဟု ရေးသူအချို့၏ အမှတ်သည် “မစစ်ရသေးသူများသည်” ၏ နောက်၌ စုခဲ့သည်။ မတူသော အသံနှစ်သံကို နှိုင်းခဲ့ရာမှ အသံတစ်သံတည်းထဲတွင် ခွဲပုံနှင့် နားလည်ပုံ ဆက်နွယ်မှုကို တိုက်ရိုက် ကြည့်နိုင်သည့် အဆင့်သို့ ရောက်ခဲ့ကြသည်။ ဤပြောင်းလဲမှုကြောင့် ပိုရှင်းပြရလွယ်သည့်အရာက အသံကို ကြိုက်မကြိုက် ဆိုတာသက်သက် မဟုတ်ပါ။\nယင်းအရ စကားလုံးတစ်ခုနောက်မှာ မဖြစ်မနေ ရပ်၍ အသက်ရှူသင့်သည်ဟူသော စည်းမျဉ်း သတ်မှတ်ပြီးသားတော့ မဟုတ်ပါ။ စာရွက်ပေါ်တွင် ကော်မာထည့်သူမှာ ရေးသူဖြစ်သော်လည်း နားမှ ကြားသည့် အပိုင်းခြားရာကိုမူ နားထောင်သူက အဓိပ္ပာယ် ဆက်စပ်ရင်း ယာယီ သတ်မှတ်သည်။ ဖတ်သူက လုံလောက်အောင် ဖြည်းဖြည်း ဖတ်ခဲ့သည်ဟု ထင်လျှင်ပင် ယင်းအပိုင်းခြားရာနှင့် မဆိုင်သောနေရာတွင် အချိန်ကုန်တတ်သည်။ နားလည်လွယ်အောင် ဖတ်နည်းကို စစ်မည်ဆိုလျှင် စာလုံးတစ်လုံးစီ မည်မျှ တူတူ စက္ကန့်ပေးခဲ့သလဲထက် နားထောင်သူက မိမိနှင့်ဆိုင်သော အပိုင်းကို ခွဲထုတ်နိုင်ခဲ့သလားဟူသော အချက်ကို ပြန်ကြည့်သင့်သည်။"
+          ]
+        },
+        "zh": {
+          "body": [
+            "在车站向第一次来的人说明领取失物的步骤时，即使读的是同一份说明，听众的理解也会随朗读者而不同。我们先怀疑是不是有人读得太快，于是测了句子的长度和整个录音的秒数。然而，即使两段录音的整体速度相同，听众记下的地点也不一样。因此我们把“用了多少时间”和“时间用在句中哪个位置”分开，决定研究后者。为研究这一点，只算每个字的平均用时是不够的。\n说明中的一句是：“已经核对编号的人请在右边的桌子处，还没有核对的人请在接待处，领取表格。”一人读到“在右边的桌子处”后停了很久，另一人则是在“还没有核对的人”后歇了一口气。我们事先告诉听众，把自己设想成已经核对过编号的人。听第一段录音的人大多写着要去右边的桌子。听第二段录音的人中，有人写着去接待处重新核对。字数和地点名称完全一样。我们推测，如果听众把停顿前的内容听成一个整体，他们听到的分界就可能移动，从而把与自己有关的地点和与别人有关的地点分错。\n“换个不熟悉的人来读，语调也会不同。能把停顿的位置视为原因吗？”报告会上有人提出了这一有道理的反驳。于是我们选取一段录音，不改动有声音的部分，而是截短一处的静音，并把同样长的时间加到另一处间隔上。我们让新的听众各自只听其中一段。这次，他们除了记下要去的地方，还标出说明自己情况的部分到哪里结束。写“右边的桌子”的人，大多把记号标在“在右边的桌子处”之后。写“接待处”的一部分人，则把记号标在“还没有核对的人”之后。这样，我们就从比较两种声音，走到了能在同一个声音里直接观察断句与理解之间对应关系的阶段。这一转变让我们更容易解释的，并不是听众对声音本身的喜恶。\n当然，这不能定出某个词后面必须换气的规矩。纸上的逗号由写的人加上，听到的分界却是听众在串联语意时暂时划定的。即使读的人自认为已经足够慢，也可能把时间花在与意义分界无关的地方。要研究什么样的读法容易理解，与其关注每个字分到的时间是否均匀，不如回过头来看看听众能不能辨出与自己相关的那一段。"
+          ]
+        },
+        "zh2": {
+          "body": [
+            "在車站向第一次來的人說明領取失物的步驟時，即使讀的是同一份說明，聽眾的理解也會隨朗讀者而不同。我們先懷疑是不是有人讀得太快，於是測了句子的長度和整個錄音的秒數。然而，即使兩段錄音的整體速度相同，聽眾記下的地點也不一樣。因此我們把“用了多少時間”和“時間用在句中哪個位置”分開，決定研究後者。為研究這一點，只算每個字的平均用時是不夠的。\n說明中的一句是：“已經核對編號的人請在右邊的桌子處，還沒有核對的人請在接待處，領取表格。”一人讀到“在右邊的桌子處”後停了很久，另一人則是在“還沒有核對的人”後歇了一口氣。我們事先告訴聽眾，把自己設想成已經核對過編號的人。聽第一段錄音的人大多寫著要去右邊的桌子。聽第二段錄音的人中，有人寫著去接待處重新核對。字數和地點名稱完全一樣。我們推測，如果聽眾把停頓前的內容聽成一個整體，他們聽到的分界就可能移動，從而把與自己有關的地點和與別人有關的地點分錯。\n“換個不熟悉的人來讀，語調也會不同。能把停頓的位置視為原因嗎？”報告會上有人提出了這一有道理的反駁。於是我們選取一段錄音，不改動有聲音的部分，而是截短一處的靜音，並把同樣長的時間加到另一處間隔上。我們讓新的聽眾各自只聽其中一段。這次，他們除了記下要去的地方，還標出說明自己情況的部分到哪裡結束。寫“右邊的桌子”的人，大多把記號標在“在右邊的桌子處”之後。寫“接待處”的一部分人，則把記號標在“還沒有核對的人”之後。這樣，我們就從比較兩種聲音，走到了能在同一個聲音裡直接觀察斷句與理解之間對應關係的階段。這一轉變讓我們更容易解釋的，並不是聽眾對聲音本身的喜惡。\n當然，這不能定出某個詞後面必須換氣的規矩。紙上的逗號由寫的人加上，聽到的分界卻是聽眾在串聯語意時暫時劃定的。即使讀的人自認為已經足夠慢，也可能把時間花在與意義分界無關的地方。要研究什麼樣的讀法容易理解，與其關注每個字分到的時間是否均勻，不如回過頭來看看聽眾能不能辨出與自己相關的那一段。"
           ]
         }
-      ]
+      }
     },
     {
       "id": "N1-D-L-0011",

@@ -3,7 +3,18 @@
   "level": "N1",
   "daimon": "shuchou",
   "languages": [
-    "ja"
+    "bn",
+    "en",
+    "hi",
+    "id",
+    "ja",
+    "ko",
+    "my",
+    "ne",
+    "th",
+    "vi",
+    "zh",
+    "zh2"
   ],
   "items": [
     {
@@ -724,7 +735,108 @@
           "evidence": [
             "見る角度や手の力で結果は少しずつ違った。",
             "片方向にいつも同じだけずれる事情は、数値の散らばりには出にくいのである。"
-          ]
+          ],
+          "i18n": {
+            "en": {
+              "q": "What difference becomes apparent when we compare a reading that changes with the viewing angle and a measuring tape with a broken end?",
+              "choices": [
+                "The more times we remeasure in one place, the closer the spread of the readings comes to the actual width.",
+                "As long as the scale starts at the right place, averaging cancels any differences between the places measured.",
+                "Readings can all be identical only if the inside width is uniform from the top of the frame to the bottom.",
+                "An error at the start of the measuring tool can persist even when repeated readings match exactly."
+              ]
+            },
+            "ne": {
+              "q": "हेर्ने कोणले नाप फरक पर्नु र नाप्ने फिताको टुप्पो भाँचिनुमा के भिन्नता छ?",
+              "choices": [
+                "उही ठाउँमा आएका नापहरूको फैलावट धेरै पटक नाप्दै जाँदा वस्तुको वास्तविक चौडाइ बराबर हुन्छ।",
+                "फिताको सुरु बिन्दु सही भए स्थान फेरिँदा आएको नापको फरक पनि औसतमा समेटिन्छ।",
+                "झ्यालको चौकोसको भित्री चौडाइ माथिदेखि तलसम्म उस्तै भए मात्र हरेक पटक एउटै नाप आउँछ।",
+                "औजारको सुरु बिन्दुको त्रुटि, जति पटक पढे पनि ठ्याक्कै एउटै अङ्क आउने नापमा समेत रहन्छ।"
+              ]
+            },
+            "vi": {
+              "q": "So sánh trường hợp số đọc thay đổi theo góc nhìn với trường hợp đầu thước dây bị gãy cho thấy sự khác biệt nào?",
+              "choices": [
+                "Càng đo lại nhiều lần ở một vị trí, khoảng dao động của số đo càng bằng chiều rộng thực.",
+                "Nếu điểm bắt đầu của vạch chia đúng, sai lệch do khác vị trí đo cũng sẽ được số trung bình bù lại.",
+                "Số đo chỉ có thể luôn giống nhau khi bề rộng phía trong của khung không đổi từ trên xuống dưới.",
+                "Sai lệch ở đầu dụng cụ có thể vẫn còn dù đo đi đo lại và nhận được đúng một số."
+              ]
+            },
+            "ko": {
+              "q": "보는 각도에 따라 읽는 값이 달라지는 경우와 줄자 끝이 부러진 경우를 비교하면 어떤 차이가 드러나는가?",
+              "choices": [
+                "같은 위치에서 나온 수치가 흩어지는 폭은 다시 재는 횟수가 늘어날수록 실제 물건의 폭과 같아진다.",
+                "눈금의 시작점이 정확하면 측정한 위치가 달라서 생긴 차이도 평균값에 흡수된다.",
+                "측정값이 매번 하나로 일치하는 경우는 창틀 내부의 폭이 위아래로 균일할 때뿐이다.",
+                "도구의 시작점이 틀어져 생긴 오차는 아무리 다시 읽어도 정확히 같은 수치가 나오는 측정에도 남아 있다."
+              ]
+            },
+            "id": {
+              "q": "Apa perbedaan antara hasil yang berubah karena sudut pandang dan hasil dari pita ukur yang ujungnya patah?",
+              "choices": [
+                "Semakin sering pengukuran ulang dilakukan, semakin sama rentang sebaran angka dari satu posisi dengan lebar benda sebenarnya.",
+                "Jika titik awal skala benar, selisih akibat posisi pengukuran yang berbeda juga akan terserap ke dalam nilai rata-rata.",
+                "Hasil pengukuran selalu sama hanya jika bagian dalam bingkai memiliki lebar yang seragam dari atas ke bawah.",
+                "Galat pada titik awal alat tetap ada meskipun pembacaan diulang berkali-kali dan hasilnya selalu tepat sama."
+              ]
+            },
+            "th": {
+              "q": "เมื่อเทียบกรณีที่ค่าเปลี่ยนตามมุมที่มองกับกรณีที่ปลายสายวัดหัก จะเห็นความแตกต่างอะไร",
+              "choices": [
+                "ยิ่งวัดซ้ำมากเท่าใด ช่วงการกระจายของค่าที่วัดได้ ณ ตำแหน่งเดียวกันก็ยิ่งเท่ากับความกว้างจริง",
+                "ถ้าจุดเริ่มต้นของมาตรวัดถูกต้อง ค่าเฉลี่ยก็จะกลบความคลาดเคลื่อนจากการวัดคนละตำแหน่งได้",
+                "ค่าที่วัดได้จะตรงกันทุกครั้งก็ต่อเมื่อความกว้างด้านในของกรอบเท่ากันทั้งส่วนบนและส่วนล่าง",
+                "ความผิดพลาดที่จุดเริ่มต้นของเครื่องมือยังคงอยู่ได้ แม้จะอ่านค่าใหม่กี่ครั้งก็ได้ตัวเลขตรงกันทุกครั้ง"
+              ]
+            },
+            "hi": {
+              "q": "नज़र का कोण बदलने से नाप बदलने और नापने वाले फीते का सिरा टूटे होने में क्या अंतर है?",
+              "choices": [
+                "एक ही जगह बार-बार नापने पर मिले आँकड़ों के फैलाव की चौड़ाई, नाप की संख्या बढ़ने के साथ असली चौड़ाई के बराबर होती जाती है।",
+                "अगर फीते का शुरुआती निशान सही हो तो अलग-अलग जगह नापने से आया अंतर भी औसत में समा जाएगा।",
+                "हर बार नाप एक ही तभी आता है जब चौखट के ऊपर और नीचे की भीतरी चौड़ाई समान हो।",
+                "उपकरण के शुरुआती बिंदु की गड़बड़ी तब भी बनी रहती है जब बार-बार नापने पर ठीक एक ही आँकड़ा मिले।"
+              ]
+            },
+            "bn": {
+              "q": "দেখার কোণের কারণে মাপের মান বদলানো আর ফিতার মাথা ভাঙার ঘটনাকে তুলনা করলে কী পার্থক্য স্পষ্ট হয়?",
+              "choices": [
+                "একই স্থানে পাওয়া মানগুলোর বিস্তার যতবার মাপ নেওয়া হয়, ততই প্রকৃত বস্তুর প্রস্থের সমান হয়ে আসে।",
+                "মাপের দাগের শুরুর জায়গাটি ঠিক থাকলে, কোথায় মাপ নেওয়া হয়েছে তার পার্থক্য থেকেও যে গরমিল হয় তা গড়ে সামলে যায়।",
+                "জানালার ফ্রেমের ভেতরের প্রস্থ ওপর থেকে নিচে সমান হলেই কেবল প্রতি বারের মান একটি সংখ্যায় মেলে।",
+                "সরঞ্জামের সূচনাবিন্দুর ত্রুটি এমন মাপেও থেকে যায়, যাতে যতবার পড়া হোক ঠিক একই মান পাওয়া যায়।"
+              ]
+            },
+            "my": {
+              "q": "ကြည့်သည့်ထောင့်ကြောင့် ဖတ်ရသောတန်ဖိုး ကွာခြင်းနှင့် ပေကြိုးထိပ် ကျိုးခြင်းကို နှိုင်းယှဉ်လျှင် ဘာကွာခြားချက် ပေါ်လာသနည်း။",
+              "choices": [
+                "ပြန်တိုင်းသည့် အကြိမ်များလာလေလေ နေရာတစ်ခုတည်းတွင် ရသော တန်ဖိုးများ၏ ပြန့်ကျဲမှုက အကျယ်အမှန်နှင့် ပိုတူလာလေလေ ဖြစ်သည်။",
+                "စကေး၏ အစမှတ် မှန်လျှင် တိုင်းသော နေရာကွာခြားချက်ကြောင့် ဖြစ်သည့် လွဲမှုများကိုလည်း ပျမ်းမျှတန်ဖိုးက ဖယ်ရှားပေးမည်။",
+                "ဘောင်၏ အပေါ်နှင့်အောက်ဘက် အတွင်းအကျယ် တစ်ပြေးညီ ဖြစ်မှသာ တိုင်းတာချက်တိုင်းတွင် တန်ဖိုးတူတူ ထွက်သည်။",
+                "ကိရိယာ၏ အစမှတ်လွဲခြင်းက ဘယ်နှကြိမ် ပြန်ဖတ်ဖတ် အတိအကျ တန်ဖိုးတူနေသည့် တိုင်းတာမှုထဲမှာပင် ကျန်နေနိုင်သည်။"
+              ]
+            },
+            "zh": {
+              "q": "把视角变化导致的读数波动与卷尺端头断裂相比，可以看出什么区别？",
+              "choices": [
+                "在同一位置重复次数越多，数值的分散范围就越接近实物宽度。",
+                "只要刻度起点正确，测量位置不同造成的偏差也会被平均值抵消。",
+                "只有窗框上部和下部的内宽相同，每次读数才可能一致。",
+                "卷尺起点的误差，即使重读多次得到完全一样的数值，也会保留下来。"
+              ]
+            },
+            "zh2": {
+              "q": "把視角變化導致的讀數波動與捲尺端頭斷裂相比，可以看出什麼區別？",
+              "choices": [
+                "在同一位置重複次數越多，數值的分散範圍就越接近實物寬度。",
+                "只要刻度起點正確，測量位置不同造成的偏差也會被平均值抵消。",
+                "只有窗框上部和下部的內寬相同，每次讀數才可能一致。",
+                "捲尺起點的誤差，即使重讀多次得到完全一樣的數值，也會保留下來。"
+              ]
+            }
+          }
         },
         {
           "id": "N1-D-U-0008-q2",
@@ -744,7 +856,108 @@
           ],
           "evidence": [
             "底だけ幅が狭い窓なら、どの測り方もその場所では正しい。"
-          ]
+          ],
+          "i18n": {
+            "en": {
+              "q": "According to the passage, when can differing readings still be correct for each position?",
+              "choices": [
+                "When the frame really differs in width from top to bottom and the tape is placed and read correctly at each position.",
+                "When the person measuring has chosen a figure and the person cutting the cloth agrees to use it.",
+                "When the average of the first and last readings equals the middle reading, so there is no need to check each position.",
+                "When a tape with a displaced zero point gives consistent readings in the same place."
+              ]
+            },
+            "ne": {
+              "q": "लेखअनुसार स्थानपिच्छे फरक अङ्क आए पनि कहिले हरेक नापलाई सही भन्न सकिन्छ?",
+              "choices": [
+                "चौकोसको वास्तविक चौडाइ माथि र तल फरक छ र हरेक ठाउँमा फिता ठीकसँग लगाएर नाप पढिएको छ।",
+                "नाप लिनेले कुन अङ्क प्रयोग गर्ने तय गरेका छन् र कपडा काट्ने व्यक्ति पनि सहमत छन्।",
+                "पहिलो र अन्तिम अङ्कको औसत बीचको अङ्कसँग मिल्छ र ठाउँअनुसार फेरि जाँच्नुपर्दैन।",
+                "फिताको टुप्पो वास्तविक शून्यबाट सरे पनि एउटै ठाउँमा सधैँ उही अङ्क आउँछ।"
+              ]
+            },
+            "vi": {
+              "q": "Theo bài đọc, khi nào các kết quả khác nhau theo vị trí vẫn có thể đều đúng?",
+              "choices": [
+                "Khi chiều rộng thật ở phía trên và phía dưới khung khác nhau, và thước được đặt và đọc đúng ở mỗi vị trí.",
+                "Khi người đo đã quyết định dùng số nào và người cắt vải chấp nhận quyết định ấy.",
+                "Khi trung bình của số đo đầu và cuối bằng số đo ở giữa nên có thể bỏ qua việc kiểm tra từng vị trí.",
+                "Khi vạch số 0 trên thước bị lệch mà ở cùng một nơi vẫn luôn cho cùng một số."
+              ]
+            },
+            "ko": {
+              "q": "글에 따르면 어떤 경우에 재는 위치에 따라 수치가 달라도 각 값이 맞다고 할 수 있는가?",
+              "choices": [
+                "창틀의 위와 아래의 실제 폭이 다르며 각 위치에 줄자를 제대로 대고 값을 읽은 경우다.",
+                "재는 사람이 어떤 숫자를 쓸지 결정했고 천을 자를 사람도 그 결정에 동의한 경우다.",
+                "맨 처음 값과 맨 마지막 값의 평균이 가운데 값과 일치해 위치별 확인을 생략할 수 있는 경우다.",
+                "줄자 끝이 원래의 영점에서 벗어나 있어도 같은 자리에서는 언제나 같은 값이 나오는 경우다."
+              ]
+            },
+            "id": {
+              "q": "Menurut bacaan, kapan setiap hasil bisa dianggap benar meskipun posisinya menghasilkan angka berbeda?",
+              "choices": [
+                "Lebar sebenarnya berbeda antara bagian atas dan bawah bingkai, dan pita ukur dipasang serta dibaca dengan benar di setiap posisi.",
+                "Orang yang mengukur sudah menetapkan angka yang akan dipakai dan orang yang memotong kain menyetujuinya.",
+                "Rata-rata hasil pertama dan terakhir sama dengan hasil di bagian tengah sehingga posisi lain tidak perlu diperiksa.",
+                "Ujung pita ukur tidak berada di titik nol yang semestinya, tetapi di posisi yang sama hasilnya selalu sama."
+              ]
+            },
+            "th": {
+              "q": "ตามบทความ ในกรณีใดที่ค่าต่างกันตามตำแหน่งที่วัด แต่ยังถือได้ว่าทุกค่าถูกต้อง",
+              "choices": [
+                "ความกว้างจริงของกรอบต่างกันระหว่างส่วนบนกับส่วนล่าง และทาบสายวัดและอ่านค่าแต่ละตำแหน่งได้ถูกต้อง",
+                "ผู้วัดตัดสินใจแล้วว่าจะใช้ตัวเลขไหน และผู้ตัดผ้าก็เห็นด้วย",
+                "ค่าเฉลี่ยของการวัดครั้งแรกและครั้งสุดท้ายตรงกับค่าตรงกลาง จึงละการตรวจแต่ละตำแหน่งได้",
+                "แม้ปลายสายวัดไม่อยู่ที่ศูนย์จริง แต่เมื่อวัดจุดเดิมก็ได้ค่าเดียวกันเสมอ"
+              ]
+            },
+            "hi": {
+              "q": "पाठ के अनुसार, नापने की जगह के साथ आँकड़े बदलें तो भी किस स्थिति में हर आँकड़ा सही कहा जा सकता है?",
+              "choices": [
+                "जब चौखट के ऊपर और नीचे की वास्तविक चौड़ाई अलग हो और हर जगह फीता सही ढंग से लगाकर नाप पढ़ा गया हो।",
+                "जब नापने वाला तय कर चुका हो कि कौन-सा आँकड़ा लेना है और काटने वाला भी उससे सहमत हो।",
+                "जब पहली और आख़िरी नाप का औसत बीच की नाप के बराबर हो और हर जगह की जाँच छोड़ी जा सके।",
+                "जब फीते का सिरा असल शून्य से हटा हुआ हो, लेकिन एक ही जगह पर हर बार वही नाप निकले।"
+              ]
+            },
+            "bn": {
+              "q": "পাঠ্যাংশ অনুযায়ী, কোন অবস্থায় মাপার জায়গা বদলালে মান ভিন্ন হলেও প্রত্যেকটি সঠিক বলা যায়?",
+              "choices": [
+                "ফ্রেমের ওপর আর নিচের প্রকৃত প্রস্থ ভিন্ন এবং প্রতিটি জায়গায় ঠিকভাবে ফিতা ধরে মান পড়া হয়েছে।",
+                "মাপ নেওয়ার মানুষটি কোন সংখ্যা ব্যবহার হবে ঠিক করেছেন এবং কাপড় কাটার মানুষটিও তাতে রাজি।",
+                "প্রথম আর শেষ মানের গড় মাঝের মানের সঙ্গে মেলে এবং প্রতিটি জায়গা যাচাই না করলেও চলে।",
+                "ফিতার মাথা প্রকৃত শূন্যবিন্দু থেকে সরে গেলেও একই জায়গায় প্রতিবার একই মান পাওয়া যায়।"
+              ]
+            },
+            "my": {
+              "q": "ဤစာအရ တိုင်းသည့်နေရာအလိုက် ကိန်းဂဏန်းကွာလျှင်ပင် မည်သည့်အခြေအနေ၌ တန်ဖိုးတိုင်း မှန်သည်ဟု ဆိုနိုင်သနည်း။",
+              "choices": [
+                "ဘောင်၏ အပေါ်နှင့် အောက်တွင် အကျယ်အမှန် ကွာပြီး နေရာတစ်ခုချင်းတွင် ပေကြိုးကို မှန်ကန်စွာ ထား၍ ဖတ်ထားသည့်အခါ။",
+                "တိုင်းသူက မည်သည့်တန်ဖိုးကို အသုံးပြုရန် ဆုံးဖြတ်ထားပြီး အဝတ်ဖြတ်သူကလည်း သဘောတူသည့်အခါ။",
+                "ပထမနှင့် နောက်ဆုံး တန်ဖိုးနှစ်ခု၏ ပျမ်းမျှက အလယ်တန်ဖိုးနှင့် တူသဖြင့် နေရာအလိုက် စစ်ဆေးရန် မလိုသည့်အခါ။",
+                "ပေကြိုးထိပ်က မူလသုညနှင့် လွဲနေလျှင်ပင် တစ်နေရာတည်းမှာ အမြဲ တန်ဖိုးတူထွက်သည့်အခါ။"
+              ]
+            },
+            "zh": {
+              "q": "根据本文，什么情况下测量位置不同，所得数值却都算正确？",
+              "choices": [
+                "窗框上下的实际宽度不同，而且卷尺在各处都放对了位置，读数也正确。",
+                "量的人选定了一个数字，裁布的人也同意采用。",
+                "首尾两个数的平均值恰好等于中间所量的数，可以省去逐处确认。",
+                "即使尺头偏离本来的零点，在同一地方每次都量出同一个数字。"
+              ]
+            },
+            "zh2": {
+              "q": "根據本文，什麼情況下測量位置不同，所得數值卻都算正確？",
+              "choices": [
+                "窗框上下的實際寬度不同，而且捲尺在各處都放對了位置，讀數也正確。",
+                "量的人選定了一個數字，裁布的人也同意採用。",
+                "首尾兩個數的平均值恰好等於中間所量的數，可以省去逐處確認。",
+                "即使尺頭偏離本來的零點，在同一地方每次都量出同一個數字。"
+              ]
+            }
+          }
         },
         {
           "id": "N1-D-U-0008-q3",
@@ -764,7 +977,108 @@
           ],
           "evidence": [
             "この場所をこの道具で確かめた範囲で答えているのだ、ほかの場所まで保証したつもりはない"
-          ]
+          ],
+          "i18n": {
+            "en": {
+              "q": "What qualification can be conveyed by “It’s about ninety centimetres in the middle”?",
+              "choices": [
+                "The answer may change before the cloth is cut, so the width can be given only after the work is finished.",
+                "The answer applies to the spot actually checked and leaves the dimensions elsewhere open.",
+                "The tool is too damaged for a reliable reading, so the recipient is asked to make do with a provisional figure.",
+                "If the dimensions vary by position, the figures will be changed later to suit what the recipient asks for."
+              ]
+            },
+            "ne": {
+              "q": "‘बीचमा झन्डै ९० सेन्टिमिटर छ’ मा के सीमितता हुन सक्छ?",
+              "choices": [
+                "कपडा काट्नुअघि उत्तर बदलिन सक्छ, त्यसैले काम सकेपछि मात्र चौडाइ देखाउन सकिन्छ।",
+                "आफूले जाँचेको ठाउँको अङ्कसम्म मात्र उत्तर दिने र अरू ठाउँको नाप तोक्नबाट जोगिने।",
+                "औजार धेरै बिग्रिएकाले ठ्याक्कै पढ्न सकिँदैन, त्यसैले अहिले कामचलाउ नाप स्वीकार गरिदिनुपर्ने।",
+                "ठाउँअनुसार नाप फरक भए प्रयोगकर्ताको मागअनुसार पछि अङ्क सच्याउने।"
+              ]
+            },
+            "vi": {
+              "q": "Câu “Ở giữa rộng khoảng 90 xăng-ti-mét” có thể hàm ý dè dặt nào?",
+              "choices": [
+                "Vì câu trả lời còn có thể thay đổi trước lúc cắt vải, chỉ khi làm xong mới có thể cho biết bề ngang.",
+                "Chỉ trả lời về điểm đã kiểm tra và để ngỏ kích thước của những điểm khác.",
+                "Vì dụng cụ hỏng nặng, không thể đọc chính xác nên mong người nhận tạm dùng một con số.",
+                "Nếu kích thước thay đổi theo vị trí, sẽ sửa số sau theo yêu cầu của người dùng."
+              ]
+            },
+            "ko": {
+              "q": "‘가운데는 약 90센티미터입니다’에 담을 수 있는 단서는 무엇인가?",
+              "choices": [
+                "천을 자르기 전에는 답이 달라질 수 있으니 실제로 작업을 마친 뒤에라야 처음으로 폭을 알려 줄 수 있다는 뜻이다.",
+                "직접 확인한 곳의 수치에 한해 답하고 그 밖의 치수까지 확정하지는 않겠다는 뜻이다.",
+                "도구가 심하게 손상되어 정확히 읽을 수 없으므로 지금은 임시 값으로 만족해 달라는 뜻이다.",
+                "위치마다 치수가 다르면 사용하는 사람의 요청에 맞춰 나중에 수치를 고치겠다는 뜻이다."
+              ]
+            },
+            "id": {
+              "q": "Batasan apa yang dapat terkandung dalam kalimat «Di bagian tengah lebarnya kira-kira 90 sentimeter»?",
+              "choices": [
+                "Hasilnya bisa berubah sebelum kain dipotong, sehingga lebarnya baru bisa diketahui setelah pekerjaan selesai.",
+                "Jawaban hanya menyebut angka di bagian yang telah diukur tanpa memastikan ukuran bagian lain.",
+                "Alatnya rusak berat dan tak bisa dibaca dengan tepat sehingga untuk sementara pengguna harus menerima angka sementara.",
+                "Jika ukuran berbeda menurut posisinya, angka akan dibetulkan kemudian sesuai permintaan pengguna."
+              ]
+            },
+            "th": {
+              "q": "ประโยค “ตรงกลางกว้างประมาณเก้าสิบเซนติเมตร” อาจมีข้อสงวนอะไร",
+              "choices": [
+                "ก่อนตัดผ้าคำตอบอาจเปลี่ยนได้ จึงระบุความกว้างได้ก็ต่อเมื่อทำงานเสร็จแล้วจริง ๆ",
+                "ตอบเฉพาะค่าตรงตำแหน่งที่ตรวจสอบเอง และยังไม่ยืนยันขนาดที่ตำแหน่งอื่น",
+                "เครื่องมือชำรุดมากจนอ่านค่าแม่นยำไม่ได้ จึงขอให้ใช้ค่าคร่าว ๆ ไปก่อน",
+                "หากขนาดต่างกันตามตำแหน่ง ก็จะแก้ตัวเลขภายหลังให้ตรงตามที่ผู้ใช้สั่ง"
+              ]
+            },
+            "hi": {
+              "q": "‘बीच में लगभग 90 सेंटीमीटर है’ में कौन-सी सीमा निहित हो सकती है?",
+              "choices": [
+                "कपड़ा काटने से पहले जवाब बदल सकता है, इसलिए काम पूरा होने के बाद ही चौड़ाई बताई जा सकती है।",
+                "जवाब केवल उस जगह के माप तक सीमित है जिसे जाँचा गया है, और अन्य जगहों की नाप निश्चित नहीं की जा रही।",
+                "उपकरण बहुत ख़राब है और उसकी नाप ठीक से पढ़ी नहीं जा सकती, इसलिए अभी एक कामचलाऊ मान स्वीकार करना चाहिए।",
+                "जगह-जगह नाप में अंतर निकले तो बाद में इस्तेमाल करने वाले के आदेश के अनुसार आँकड़ा बदल देंगे।"
+              ]
+            },
+            "bn": {
+              "q": "‘মাঝখানে প্রায় নব্বই সেন্টিমিটার’ কথায় কোন শর্তটি নিহিত থাকতে পারে?",
+              "choices": [
+                "কাপড় কাটার আগে উত্তর বদলাতে পারে, তাই কাজ পুরোপুরি শেষ করার পরই কেবল প্রস্থ বলা যাবে।",
+                "নিজে যাচাই করা স্থানের মান পর্যন্তই উত্তর সীমিত রাখা হচ্ছে, অন্য স্থানের মাপ নিশ্চিত করা হচ্ছে না।",
+                "সরঞ্জাম খুব ক্ষতিগ্রস্ত হওয়ায় ঠিকভাবে মাপ পড়া যাচ্ছে না, তাই আপাতত মোটামুটি মানটিতেই মেনে নিতে হবে।",
+                "স্থানভেদে মাপ আলাদা হলে ব্যবহারকারীর অনুরোধ অনুযায়ী পরে মান বদলে দেওয়া হবে।"
+              ]
+            },
+            "my": {
+              "q": "“အလယ်မှာ ကိုးဆယ်စင်တီမီတာလောက် ရှိပါတယ်” ဟူသော စကားတွင် မည်သည့် ကန့်သတ်ချက် ပါနိုင်သနည်း။",
+              "choices": [
+                "အဝတ်မဖြတ်မီ အဖြေ ပြောင်းနိုင်သဖြင့် တကယ်အပြီးသတ်ပြီးမှ အကျယ်ကို ဖော်ပြနိုင်သည်။",
+                "ကိုယ်တိုင် စစ်ဆေးထားသည့်နေရာ၏ တန်ဖိုးကိုသာ ဖြေပြီး ကျန်နေရာများ၏ အတိုင်းအတာကို အတည်မပြုသေးခြင်း။",
+                "ကိရိယာ အလွန်ပျက်စီး၍ မှန်ကန်စွာ မဖတ်နိုင်သောကြောင့် ယခု ယာယီတန်ဖိုးဖြင့်သာ ကျေနပ်ပေးရန်။",
+                "နေရာအလိုက် အတိုင်းအတာ ကွာပါက သုံးမည့်သူ၏ မှာကြားချက်နှင့်အညီ နောက်မှ တန်ဖိုးပြင်ပေးမည်။"
+              ]
+            },
+            "zh": {
+              "q": "“中间大约是九十厘米”可以包含怎样的保留？",
+              "choices": [
+                "裁布之前答案还会变，等布做完后才能第一次报出宽度。",
+                "只就自己已确认的位置报数，不对其余地方的尺寸下定论。",
+                "工具损坏严重，无法准确读数，只好请对方暂时将就这个数值。",
+                "如果不同位置的尺寸有差异，就按使用者的要求事后改数字。"
+              ]
+            },
+            "zh2": {
+              "q": "“中間大約是九十釐米”可以包含怎樣的保留？",
+              "choices": [
+                "裁布之前答案還會變，等布做完後才能第一次報出寬度。",
+                "只就自己已確認的位置報數，不對其餘地方的尺寸下定論。",
+                "工具損壞嚴重，無法準確讀數，只好請對方暫時將就這個數值。",
+                "如果不同位置的尺寸有差異，就按使用者的要求事後改數字。"
+              ]
+            }
+          }
         },
         {
           "id": "N1-D-U-0008-q4",
@@ -785,9 +1099,167 @@
           "evidence": [
             "手の届く範囲で判断に使える数を出すことは大切だが",
             "どこから先を自分で確かめることになるかも、測った側が伝えられる形にしておきたい。"
+          ],
+          "i18n": {
+            "en": {
+              "q": "What kind of report applies the writer’s thinking to an everyday measurement?",
+              "choices": [
+                "Leave the width in each place undecided until the recipient picks a single number.",
+                "Give one very precise final number instead of explaining what was done, since precision conveys the uncertainty too.",
+                "Give a usable figure and make clear what the recipient still needs to check.",
+                "Withhold the figures until every place has been measured and ask the person who commissioned the work to wait before choosing the cloth."
+              ]
+            },
+            "ne": {
+              "q": "लेखकको विचार दैनिकीको नापमा लागू गर्दा कस्तो रिपोर्ट दिनु राम्रो हुन्छ?",
+              "choices": [
+                "प्रयोग गर्नेले एउटा अङ्क नछानेसम्म नाप्नेले हरेक ठाउँको चौडाइ नठम्याउने।",
+                "एउटा मसिनो अङ्क दिए अनिश्चितता पनि बुझिन्छ, त्यसैले विधिभन्दा अन्तिम अङ्क बताउने।",
+                "काममा प्रयोग गर्न मिल्ने अङ्क दिने र पाउने व्यक्तिले फेरि जाँच्नुपर्ने ठाउँ प्रस्ट पार्ने।",
+                "सबैतिर नापिसकेपछि मात्र अङ्क दिने र नाप्न लगाउनेलाई कपडा छान्न पनि पर्खाउने।"
+              ]
+            },
+            "vi": {
+              "q": "Nếu áp dụng suy nghĩ của tác giả vào việc đo hằng ngày, nên báo kết quả thế nào?",
+              "choices": [
+                "Để ngỏ chiều rộng ở từng vị trí cho tới khi người sử dụng chọn một con số.",
+                "Chỉ cần báo một số thật chi tiết là đã thể hiện được điểm chưa chắc chắn, nên không cần nói đến cách đo.",
+                "Đưa ra số có thể sử dụng và cho biết người nhận cần kiểm tra lại phần nào.",
+                "Chưa báo số khi chưa đo xong mọi vị trí và nhờ người yêu cầu đợi rồi hãy chọn vải."
+              ]
+            },
+            "ko": {
+              "q": "글쓴이의 생각을 일상에서 무언가를 잴 때 살리려면 어떻게 보고하는 것이 좋은가?",
+              "choices": [
+                "사용할 사람이 하나의 값을 고를 때까지 재는 쪽에서는 위치별 폭을 판단하지 않고 기다린다.",
+                "정밀하게 읽은 값을 하나 제시하면 불확실한 점도 전달되므로 절차보다 마지막 숫자를 알려 준다.",
+                "작업에 쓸 만한 값을 제시하고 상대가 다시 확인할 필요가 있는 범위를 알아볼 수 있게 한다.",
+                "모든 위치를 다 재기 전에는 값을 전하지 않고 의뢰한 사람에게도 천 고르기를 미뤄 달라고 한다."
+              ]
+            },
+            "id": {
+              "q": "Jika menerapkan gagasan penulis dalam pengukuran sehari-hari, bagaimana hasilnya sebaiknya dilaporkan?",
+              "choices": [
+                "Jangan tentukan lebar setiap posisi hingga pengguna memilih sendiri satu angka.",
+                "Cukup berikan satu angka yang sangat teliti karena keraguannya akan tersampaikan. Sampaikan angka akhirnya dan abaikan prosedurnya.",
+                "Berikan angka yang bisa digunakan untuk pekerjaan itu dan jelaskan bagian mana yang perlu diperiksa sendiri oleh penerima.",
+                "Jangan sampaikan angka sampai setiap bagian selesai diukur, dan minta pemesan menunda memilih kain."
+              ]
+            },
+            "th": {
+              "q": "ถ้าจะนำแนวคิดของผู้เขียนไปใช้กับการวัดในชีวิตประจำวัน ควรรายงานอย่างไร",
+              "choices": [
+                "ผู้วัดยังไม่พิจารณาความกว้างแต่ละจุดจนกว่าผู้ใช้จะเลือกค่าหนึ่ง",
+                "แจ้งตัวเลขสุดท้ายแทนขั้นตอน เพราะค่าที่ระบุละเอียดเพียงค่าเดียวก็สื่อความไม่แน่นอนได้แล้ว",
+                "ระบุค่าที่ใช้ทำงานได้ และบอกให้ผู้รับทราบว่ายังต้องตรวจสอบส่วนใดด้วยตัวเอง",
+                "งดแจ้งตัวเลขจนกว่าจะวัดทุกจุดเสร็จ และให้ผู้ขอข้อมูลรอเลือกผ้าด้วย"
+              ]
+            },
+            "hi": {
+              "q": "लेखक के विचार को रोज़ की नाप-जोख में लागू करें तो किस तरह की रिपोर्ट अच्छी होगी?",
+              "choices": [
+                "इस्तेमाल करने वाला एक आँकड़ा चुन ले, तब तक नापने वाला हर जगह की चौड़ाई तय न करे।",
+                "बारीकी से पढ़ा हुआ एक आँकड़ा देने से संदेह भी स्पष्ट हो जाएगा, इसलिए प्रक्रिया के बजाय केवल अंतिम आँकड़ा बताएँ।",
+                "काम के लिए उपयोगी आँकड़ा दें और स्पष्ट करें कि पाने वाले को किन जगहों पर खुद दोबारा जाँचने की ज़रूरत है।",
+                "सभी जगह की नाप पूरी होने से पहले कोई आँकड़ा न बताएँ और मँगवाने वाले को भी कपड़ा चुनने के लिए इंतज़ार करने को कहें।"
+              ]
+            },
+            "bn": {
+              "q": "লেখকের ধারণাটি দৈনন্দিন মাপে কাজে লাগাতে হলে কীভাবে ফল জানানো ভালো?",
+              "choices": [
+                "ব্যবহারকারী একটি মান বেছে না নেওয়া পর্যন্ত মাপ নেওয়ার পক্ষ থেকে বিভিন্ন জায়গার প্রস্থ সম্পর্কে কোনো সিদ্ধান্ত না দেওয়া।",
+                "একটি সূক্ষ্ম মাপ দিলেই অনিশ্চয়তাও বোঝা যায় বলে পদ্ধতির বদলে কেবল শেষ সংখ্যাটি জানানো।",
+                "কাজে লাগানোর মতো মান দেওয়া এবং গ্রহণকারীকে কোথায় নিজে আবার যাচাই করতে হবে তা স্পষ্ট করে দেওয়া।",
+                "সব স্থানের মাপ নেওয়া শেষ না হওয়া পর্যন্ত কোনো মান না জানিয়ে যিনি মাপ চেয়েছেন তাঁকেও কাপড় বাছতে অপেক্ষা করানো।"
+              ]
+            },
+            "my": {
+              "q": "စာရေးသူ၏ အမြင်ကို နေ့စဉ်တိုင်းတာမှုတွင် အသုံးချလျှင် မည်သို့ အစီရင်ခံသင့်သနည်း။",
+              "choices": [
+                "အသုံးပြုသူက တန်ဖိုးတစ်ခု မရွေးမချင်း တိုင်းသူက နေရာတစ်ခုချင်း၏ အကျယ်ကို မဆုံးဖြတ်ဘဲ ထားရန်။",
+                "အသေးစိတ်ဖတ်ထားသော တန်ဖိုးတစ်ခု ပေးလျှင် မရေရာသည့်အချက်များပါ သိနိုင်သောကြောင့် လုပ်ငန်းစဉ်ထက် နောက်ဆုံးနံပါတ်ကို ပေးရန်။",
+                "အလုပ်တွင် အသုံးချနိုင်သည့် တန်ဖိုးနှင့်အတူ လက်ခံသူ ထပ်စစ်ရန်လိုသည့် အပိုင်းကိုပါ ရှင်းပြရန်။",
+                "နေရာအားလုံး တိုင်းပြီးမှ တန်ဖိုးကို အသိပေးရန်နှင့် မှာထားသူကိုလည်း အဝတ်မရွေးဘဲ စောင့်ခိုင်းရန်။"
+              ]
+            },
+            "zh": {
+              "q": "将作者的想法用于日常测量，怎样的报告较合适？",
+              "choices": [
+                "在使用者选定一个数值之前，测量的人先不判断各处的宽度。",
+                "只给一个精细的读数，就能传达不确定性，因此报告最终数字即可，无须说明过程。",
+                "给出可以用于作业的数值，并让对方知道还需要自行确认哪些范围。",
+                "把所有地方量完才报数，并请委托人先别选布。"
+              ]
+            },
+            "zh2": {
+              "q": "將作者的想法用於日常測量，怎樣的報告較合適？",
+              "choices": [
+                "在使用者選定一個數值之前，測量的人先不判斷各處的寬度。",
+                "只給一個精細的讀數，就能傳達不確定性，因此報告最終數字即可，無須說明過程。",
+                "給出可以用於作業的數值，並讓對方知道還需要自行確認哪些範圍。",
+                "把所有地方量完才報數，並請委託人先別選布。"
+              ]
+            }
+          }
+        }
+      ],
+      "i18n": {
+        "en": {
+          "body": [
+            "I want to sew a piece of cloth to fit a window exactly. I measure the width three times: ninety centimetres and two millimetres, ninety centimetres and four millimetres, and exactly ninety centimetres. Where should I cut the cloth? If readings vary, the first idea that comes to mind is to take more readings and use a value somewhere in the middle. Here, though, there is something to check before measuring more often: why did we get three numbers? We do not even know whether the frame is the same width from top to bottom.\nThe first person held the tape near the top of the frame, the next in the middle, and the third near the bottom. If the window is narrower only at the bottom, every reading can be right for the place where it was taken. Cloth cut to the middle value might bunch up if lowered toward the bottom. What looks like an error here comes from measuring different places while thinking we were measuring the same one. It need not reflect a lack of skill. Repeating the same procedure carefully will not make the difference go away.\nConversely, even after marking two points halfway up the frame and measuring between them again, the readings changed slightly with the viewing angle and how hard we pulled. In this case it helps to repeat the measurement and see the pattern, since a one-off result need not be definitive. It would therefore go too far to rule out taking an average. But what if the end of the tape had broken, shifting the zero point away from the end? Even if a hundred measurements in the same place produced exactly the same number, that would not show that we had come closer to the true width. A constant shift in one direction rarely shows up in the spread of the readings.\nTelling the person buying the cloth, “It’s about ninety centimetres in the middle,” is useful. That “about” need not be an excuse for sloppy work. It can mean, “This is what I found in this place with this tool. I can’t vouch for other parts of the frame.” Someone trying to use every bit of the cloth and cut it in one go may act differently on that answer from someone who can leave extra cloth and finish it by fitting it to the window.\nFirst measure in different places, check the end of the tool, and then see how much the readings vary in one place. It matters to produce a number the recipient can use, given what you can check. The number of digits alone cannot stand for the quality of the work. The result should also tell the recipient where they will need to make their own checks."
+          ]
+        },
+        "ne": {
+          "body": [
+            "झ्यालमा ठ्याक्कै अट्ने एउटा कपडा सिलाउन चाहन्छु। तेर्सो चौडाइ तीन पटक नाप्दा पहिलो नाप ९० सेन्टिमिटर २ मिलिमिटर, दोस्रो ९० सेन्टिमिटर ४ मिलिमिटर र तेस्रो ठ्याक्कै ९० सेन्टिमिटर आयो। कपडा कुन नापमा काट्ने? अङ्क फेरिरहे धेरै पटक नापेर बीचतिरको मान लिने उत्तर पहिले मनमा आउँछ। तर नाप्ने पटक बढाउनुअघि किन तीनवटा अङ्क आए भनेर जाँच्न मिल्छ। झ्यालको चौकोस एक छेउबाट अर्को छेउसम्म सबै ठाउँमा उति नै चौडा छ कि छैन भन्नेसमेत अझै हेरिएको छैन।\nपहिलो व्यक्तिले चौकोसको माथितिर नाप्ने फिता लगाए, दोस्रोले बीचमा र तेस्रोले पिँधनजिक लगाए। झ्यालको पिँध मात्रै साँघुरो छ भने हरेक नाप लिएको ठाउँमा सही हुन्छ। बीचको नापमा कपडा काटेर तलसम्म झार्दा कपडा खुम्चिन सक्छ। यहाँ नापको त्रुटिजस्तो देखिएको कुरा नाप्नेको हात नचलेर भएको होइन। एउटै ठाउँ नापेको ठानेर फरक ठाउँ नापेकाले भएको हो। उही विधि होसियारीसाथ दोहोर्‍याएर मात्रै त्यो फरक हट्दैन।\nअर्कोतर्फ, चौकोसको बीचमा दुई ठाउँ चिह्न लगाएर तिनको बीचको दूरी फेरि नाप्दा पनि हेर्ने कोण र हातको बलले नतिजा अलिअलि फरक आयो। यस्तो बेला एक पटकको मानलाई नै अन्तिम नमानी दोहोर्‍याएर नापको प्रवृत्ति हेर्नु उपयोगी हुन्छ। त्यसैले औसत कहिल्यै चलाउनु हुँदैन भन्नु पनि अति हुन्छ। तर नाप्ने फिताको टुप्पो भाँचिएर शून्य छेउबाट सरेको रहेछ भने के हुन्छ? एकै ठाउँ सय पटक नाप्दा हरेक पल्ट एउटै अङ्क निस्किए पनि त्यो वास्तविक चौडाइको नजिक पुग्यो भन्न सकिँदैन। सधैँ एउटै दिशामा उति नै सर्ने कारण नापहरू कति छरिएका छन् भन्नेबाट सजिलै देखिँदैन।\nकपडा किन्ने व्यक्तिलाई ‘बीचमा झन्डै ९० सेन्टिमिटर छ’ भनियो भने त्यो काम लाग्ने उत्तर हो। ‘झन्डै’ कम सतर्क भएर गरेको कामको बहाना मात्र हुँदैन। यो औजारले यो ठाउँमा जाँचेको हदसम्म बताएको हुँ, अरू ठाउँको ग्यारेन्टी दिन खोजेको होइन भन्ने उत्तर पनि हुन सक्छ। सकेसम्म सबै कपडा उपयोग गरी एकै चोटि काट्न चाहने र केही भाग बढी राखेर झ्यालमा लगाउँदै मिलाउन सक्ने व्यक्तिले एउटै उत्तर सुने पनि फरक कदम चाल्छन्।\nपहिले ठाउँ छुट्याएर नाप्ने, औजारको छेउ जाँच्ने र त्यसपछि उही ठाउँमा अङ्क कति फरक आउँछ हेर्ने। आफूले जाँच गर्न सक्ने हदभित्र निर्णयमा काम लाग्ने अङ्क दिनु महत्त्वपूर्ण छ, तर अङ्क कति मसिनो छ भन्ने एउटै कुराले कामको गुण देखाउँदैन। प्रयोग गर्ने व्यक्तिले कुन ठाउँदेखि आफैँ फेरि जाँच्नुपर्छ भन्ने पनि नाप लिनेले स्पष्ट बताउन सक्नुपर्छ।"
+          ]
+        },
+        "vi": {
+          "body": [
+            "Tôi muốn may một tấm vải vừa khít cửa sổ. Đo bề ngang ba lần, tôi lần lượt được 90 xăng-ti-mét cộng 2 mi-li-mét, 90 xăng-ti-mét cộng 4 mi-li-mét, và đúng 90 xăng-ti-mét. Nên cắt theo số nào? Khi số đo dao động, người ta thường nghĩ đến việc đo thêm vài lần rồi chọn một giá trị ở khoảng giữa. Nhưng ở đây, trước khi đo thêm, ta có thể tìm hiểu vì sao có ba con số khác nhau. Ta còn chưa biết khung cửa có rộng đều từ trên xuống dưới hay không.\nNgười thứ nhất đặt thước dây gần phía trên, người tiếp theo đo ở giữa và người thứ ba đo gần đáy. Nếu cửa sổ chỉ hẹp ở dưới, mỗi số đo đều đúng tại vị trí của nó. Một tấm vải cắt theo số đo ở giữa có thể bị nhăn khi hạ xuống đáy. Điều trông như sai số nảy sinh vì tưởng đang đo cùng một chỗ trong khi thực ra lại đo ở những chỗ khác nhau. Nó không hẳn do người đo vụng về. Dù lặp lại cẩn thận cùng một thao tác, sự khác biệt ấy vẫn không mất đi.\nNgược lại, ngay cả sau khi đánh dấu hai điểm ở giữa khung rồi đo từ điểm này đến điểm kia, kết quả vẫn thay đổi đôi chút tùy góc nhìn và lực kéo tay. Trong trường hợp đó, thay vì coi một kết quả là tuyệt đối, việc đo lặp lại để xem xu hướng là có ích. Vì vậy, nói rằng không bao giờ được lấy trung bình cũng là quá lời. Nhưng nếu đầu thước bị gãy khiến vạch số 0 lệch khỏi mép thì sao? Dù đo cùng một nơi một trăm lần và lần nào cũng ra một con số, ta vẫn chưa thể nói rằng con số ấy gần hơn với chiều rộng thật. Một độ lệch luôn bằng nhau theo cùng một hướng khó thể hiện qua mức dao động của các số đo.\nNói với người mua vải rằng “Ở giữa rộng khoảng 90 xăng-ti-mét” là hữu ích. Từ “khoảng” chưa chắc là lời bào chữa cho việc đo thiếu chính xác. Nó cũng có thể có nghĩa rằng ta chỉ trả lời trong phạm vi đã kiểm tra bằng dụng cụ này tại vị trí này, chứ không bảo đảm những vị trí khác. Người muốn tận dụng vải đến mức tối đa và chỉ cắt một lần có thể làm khác với người để dư vải rồi vừa ướm lên cửa sổ vừa hoàn thiện.\nTrước tiên đo riêng các vị trí, kiểm tra đầu dụng cụ, rồi xem số đọc ở cùng một chỗ dao động ra sao. Đưa ra một giá trị có thể dùng để quyết định trong phạm vi mình kiểm tra được là điều quan trọng. Tuy nhiên, không thể lấy riêng mức độ chi li của con số để đại diện cho chất lượng đo. Người đo cũng cần trình bày sao cho người sử dụng biết từ đâu trở đi họ sẽ phải tự kiểm tra."
+          ]
+        },
+        "ko": {
+          "body": [
+            "창에 꼭 맞는 천 한 장을 만들어 달고 싶다. 가로 너비를 세 번 쟀더니 첫 번째는 90센티미터 2밀리미터, 두 번째는 90센티미터 4밀리미터, 세 번째는 90센티미터였다. 어느 길이에 맞춰 천을 자를까? 수치에 차이가 나면 여러 번 재고 중간쯤 되는 값을 택한다는 답이 먼저 떠오른다. 하지만 이 경우에는 횟수를 늘리기 전에 왜 세 가지 숫자가 나왔는지 확인해 볼 여지가 있다. 창틀의 양쪽 끝 사이의 간격이 위에서 아래까지 같은지조차 아직 확인하지 않았기 때문이다.\n처음 잰 사람은 창틀 위쪽에 줄자를 댔고, 다음에는 가운데, 세 번째에는 아래쪽에 댔다. 아래쪽만 폭이 좁은 창이라면 어느 측정값이든 그 위치에서는 맞다. 중간 값으로 자른 천을 아래쪽까지 내려 보면 주름이 생길지 모른다. 이때 오차처럼 보이는 것은 잰 사람이 서툴러서가 아니라, 같은 곳을 잰다고 생각하면서 다른 곳을 잰 데서 생긴 것이다. 같은 절차를 아무리 꼼꼼하게 반복해도 그 차이는 없어지지 않는다.\n반대로 창틀 가운데의 두 곳에 표시를 하고 한 표시에서 다른 표시까지 재더라도, 보는 각도나 손에 주는 힘에 따라 결과는 조금씩 달랐다. 그럴 때는 한 번 잰 값을 절대적인 것으로 보지 않고 반복해서 경향을 살피는 것이 도움이 된다. 따라서 평균을 쓰면 안 된다고 단정하는 것 역시 지나치다. 다만 줄자 끝이 부러져서 눈금의 영점이 자의 끝에서 벗어나 있다면 어떨까? 같은 곳을 백 번 재서 숫자가 한 값으로 모이더라도 실제 너비에 가까워졌다고는 할 수 없다. 한쪽 방향으로 늘 같은 만큼 어긋나게 하는 사정은 수치가 얼마나 흩어지는지만 봐서는 잘 드러나지 않는다.\n천을 사는 사람에게 ‘가운데는 약 90센티미터입니다’라고 전한다면 도움이 되는 말이다. ‘약’이라는 말이 정밀하지 못한 작업을 변명하는 데만 쓰이는 것은 아니다. 이 도구로 이곳을 확인한 범위 안에서 답하며 다른 곳까지 보장하려는 것은 아니라는 뜻도 담을 수 있다. 천을 남김없이 써서 한 번에 자르려는 사람과 여유분을 두고 창에 대어 보면서 마무리할 수 있는 사람은, 같은 답을 듣더라도 이후에 서로 다른 행동을 택한다.\n우선 위치를 나누어 재고 도구의 끝을 확인한 다음, 같은 곳에서 읽은 값이 얼마나 달라지는지 살핀다. 할 수 있는 범위 안에서 판단에 쓸 만한 수치를 내놓는 일은 중요하지만, 그 숫자의 자릿수만으로 작업의 질을 나타낼 수는 없다. 사용하는 사람이 어디서부터 직접 확인해야 할지도 잰 사람이 함께 전달할 수 있어야 한다."
+          ]
+        },
+        "id": {
+          "body": [
+            "Saya ingin menjahit kain yang pas untuk sebuah jendela. Saya mengukur lebarnya tiga kali. Hasil pertama 90 sentimeter 2 milimeter, hasil kedua 90 sentimeter 4 milimeter, dan hasil ketiga tepat 90 sentimeter. Berapa lebar kain yang perlu dipotong? Jawaban yang pertama terpikir mungkin mengukur berkali-kali dan mengambil nilai tengah jika angkanya berubah-ubah. Namun, sebelum menambah jumlah pengukuran, kita bisa memeriksa mengapa muncul tiga angka. Bahkan belum diketahui apakah jarak dari ujung ke ujung bingkai itu sama di mana-mana.\nOrang pertama menempelkan pita ukur di bagian atas bingkai, orang kedua di bagian tengah, dan orang ketiga di dekat bagian bawah. Jika jendela hanya menyempit di dasar bingkai, semua hasil itu benar untuk posisi masing-masing. Kalau kain dipotong menurut ukuran tengah dan dibentangkan sampai bawah, kain itu mungkin berkerut. Yang tampak seperti galat di sini bukan karena pengukurnya ceroboh, tetapi karena mereka mengukur bagian yang berbeda meskipun mengira bagian yang diukur sama. Mengulang prosedur yang sama dengan teliti saja tidak akan menghilangkan perbedaan itu.\nSebaliknya, setelah memberi dua tanda di bagian tengah bingkai dan mengukur ulang jarak antartanda, hasilnya tetap sedikit berbeda karena sudut pandang dan tekanan tangan. Dalam hal ini, tidak menganggap satu hasil mutlak dan mencari kecenderungan lewat pengukuran berulang memang berguna. Jadi, terlalu jauh jika menyatakan rata-rata sama sekali tidak boleh dipakai. Tetapi bagaimana jika ujung pita ukur patah sehingga posisi nol bergeser dari tepinya? Jika lokasi yang sama diukur seratus kali dan hasilnya tetap satu angka, itu tidak berarti angka tersebut mendekati lebar yang sebenarnya. Pergeseran yang selalu sebesar itu dan searah sulit tampak dalam sebaran angka.\nKalimat «Di bagian tengah lebarnya kira-kira 90 sentimeter» berguna bagi orang yang hendak membeli kain. Kata «kira-kira» tidak selalu menjadi dalih untuk pengukuran yang kurang teliti. Kata itu juga bisa berarti jawaban dibatasi pada bagian yang diukur dengan alat tersebut, tanpa menjamin bagian lain. Orang yang ingin memotong sekali saja dan memanfaatkan seluruh kain akan mengambil tindakan yang berbeda dari orang yang bisa menyisakan sedikit kain dan menyelesaikannya sambil mencocokkan kain dengan jendela, meski keduanya menerima jawaban yang sama.\nUkur dahulu di beberapa posisi yang berbeda, periksa ujung alat, lalu lihat seberapa banyak hasil di posisi yang sama berubah. Memberikan angka yang dapat dipakai untuk mengambil keputusan dalam batas kemampuan kita memang penting, tetapi ketelitian angka itu saja tidak mewakili mutu kerja. Orang yang mengukur juga perlu menyampaikan dengan jelas mulai dari bagian mana pengguna perlu memeriksa sendiri."
+          ]
+        },
+        "th": {
+          "body": [
+            "อยากเย็บผ้าหนึ่งผืนให้พอดีกับหน้าต่าง เมื่อวัดความกว้างสามครั้ง ครั้งแรกได้เก้าสิบเซนติเมตรกับสองมิลลิเมตร ครั้งที่สองเก้าสิบเซนติเมตรกับสี่มิลลิเมตร ครั้งที่สามเก้าสิบเซนติเมตร ควรตัดผ้าที่ความยาวเท่าไร คำตอบแรกที่ผุดขึ้นมาคือ ถ้าค่าแกว่งก็วัดหลาย ๆ ครั้งแล้วใช้ค่าประมาณตรงกลาง แต่กรณีนี้ ก่อนเพิ่มจำนวนครั้ง เราควรดูว่าทำไมจึงได้สามตัวเลข เพราะยังไม่ได้ตรวจด้วยซ้ำว่ากรอบหน้าต่างกว้างเท่ากันทุกตำแหน่งหรือไม่\nคนแรกทาบสายวัดกับกรอบด้านบน ครั้งถัดมาวัดตรงกลาง และครั้งที่สามวัดใกล้ด้านล่าง หากหน้าต่างแคบเฉพาะด้านล่าง ค่าที่วัดได้ก็ถูกต้องตามตำแหน่งนั้นทุกครั้ง ถ้าตัดผ้าโดยใช้ค่ากลางแล้วปล่อยผ้าลงมาด้านล่าง ผ้าอาจย่น สิ่งที่ดูเหมือนความคลาดเคลื่อนในที่นี้ไม่ได้เกิดจากคนวัดไม่ชำนาญ แต่เกิดจากการวัดคนละตำแหน่งโดยนึกว่าวัดตำแหน่งเดียวกัน ทำขั้นตอนเดิมซ้ำอย่างรอบคอบเพียงอย่างเดียวก็ไม่ได้ทำให้ความต่างนั้นหายไป\nตรงกันข้าม แม้ขีดเครื่องหมายสองจุดไว้กลางกรอบแล้ววัดซ้ำจากจุดหนึ่งถึงอีกจุดหนึ่ง ผลก็ยังต่างกันเล็กน้อยตามมุมที่มองหรือแรงมือ ในกรณีนี้ การวัดซ้ำเพื่อดูแนวโน้มแทนที่จะยึดค่าครั้งเดียวเป็นข้อยุติย่อมมีประโยชน์ การฟันธงว่าไม่ควรใช้ค่าเฉลี่ยเลยจึงสุดโต่งเกินไป แต่ถ้าปลายสายวัดหักจนตำแหน่งเลขศูนย์ไม่อยู่ที่ปลายล่ะ ต่อให้วัดจุดเดิมร้อยครั้งแล้วได้ตัวเลขค่าเดียวกันทุกครั้ง ก็ยังบอกไม่ได้ว่าเข้าใกล้ความกว้างจริง สาเหตุที่ทำให้ค่าเบี่ยงไปทิศเดียวกันเท่าเดิมทุกครั้งมักไม่ปรากฏให้เห็นจากการกระจายตัวของตัวเลข\nถ้าจะบอกคนซื้อผ้าว่า “ตรงกลางกว้างประมาณเก้าสิบเซนติเมตร” ก็เป็นคำบอกที่มีประโยชน์ คำว่า “ประมาณ” ไม่ได้เป็นข้อแก้ตัวสำหรับงานที่ขาดความแม่นยำเสมอไป แต่อาจหมายความว่าตอบเท่าที่ตรวจสอบตำแหน่งนี้ด้วยเครื่องมือนี้ได้ โดยไม่ได้รับรองตำแหน่งอื่น คนที่ต้องใช้ผ้าให้คุ้มทุกส่วนและตัดครั้งเดียว กับคนที่เผื่อผ้าไว้แล้วเก็บงานไปพร้อมกับทาบหน้าต่างได้ อาจเลือกทำคนละอย่างจากคำตอบเดียวกัน\nให้วัดแยกตามตำแหน่ง ตรวจปลายเครื่องมือ แล้วค่อยดูว่าค่าที่อ่านจากตำแหน่งเดียวกันเปลี่ยนไปเท่าใด การให้ตัวเลขที่ใช้ตัดสินใจได้ภายในขอบเขตที่ตรวจสอบถึงเป็นเรื่องสำคัญ แต่ความละเอียดของตัวเลขเพียงอย่างเดียวบอกคุณภาพงานทั้งหมดไม่ได้ ผู้วัดควรบอกได้ด้วยว่าจากจุดใดเป็นต้นไปผู้ใช้ต้องตรวจสอบเอง"
+          ]
+        },
+        "hi": {
+          "body": [
+            "मैं खिड़की में ठीक बैठने वाला कपड़ा सिलना चाहता हूँ। चौड़ाई तीन बार नापी। पहली बार 90 सेंटीमीटर 2 मिलीमीटर, दूसरी बार 90 सेंटीमीटर 4 मिलीमीटर और तीसरी बार ठीक 90 सेंटीमीटर निकली। कपड़ा कितनी चौड़ाई में काटूँ? आँकड़े बदल रहे हों तो कई बार नापकर बीच के आसपास का मान ले लेने का जवाब पहले सूझता है। लेकिन नाप की संख्या बढ़ाने से पहले देख सकते हैं कि तीन अलग-अलग नाप आए ही क्यों। अभी यह भी नहीं जाँचा कि चौखट के दोनों सिरों के बीच की दूरी हर जगह समान है या नहीं।\nपहले व्यक्ति ने नापने वाला फीता चौखट के ऊपरी हिस्से में लगाया, दूसरे ने बीच में और तीसरे ने नीचे के पास लगाया। अगर खिड़की सिर्फ़ नीचे संकरी है तो हर नाप अपनी जगह सही है। बीच के माप पर कपड़ा काटकर नीचे तक फैलाएँ तो उसमें सिलवट पड़ सकती है। यहाँ जो चीज़ माप की त्रुटि जैसी दिखती है, वह नापने वाले की अकुशलता से नहीं, एक ही जगह समझकर अलग-अलग जगह नापने से पैदा हुई है। उसी प्रक्रिया को सावधानी से दोहराने भर से यह अंतर नहीं मिटेगा।\nउलटे, चौखट के बीच दो निशान लगाकर उनके बीच की दूरी फिर नापने पर भी देखने के कोण और हाथ के दबाव से थोड़ा अंतर आया। ऐसे में एक बार का मान अंतिम न मानकर बार-बार नापते हुए रुझान देखना काम आता है। इसलिए यह कह देना भी हद से ज़्यादा होगा कि औसत का कभी उपयोग न करें। लेकिन अगर नापने वाले फीते का सिरा टूट चुका है और शून्य का निशान किनारे से खिसका हुआ है, तब क्या होगा? एक ही जगह सौ बार नापकर हर बार एक ही अंक मिले, तो भी असल चौड़ाई के अधिक निकट पहुँचने की बात नहीं कह सकते। हर बार एक ही दिशा और मात्रा में होने वाला अंतर आँकड़ों के फैलाव में आसानी से नहीं दिखता।\nकपड़ा खरीदने वाले से कहें, ‘बीच में लगभग 90 सेंटीमीटर है’, तो जवाब उपयोगी है। ‘लगभग’ केवल कम सटीक मेहनत का बहाना नहीं होता। इसका अर्थ यह भी हो सकता है कि जवाब इस उपकरण से जाँची हुई इसी जगह तक सीमित है और बाकी जगहों की गारंटी नहीं दी गई है। सारा कपड़ा इस्तेमाल करके एक ही बार काटने वाले और कुछ अतिरिक्त कपड़ा छोड़कर खिड़की से मिलाते हुए काम पूरा कर सकने वाले लोग एक ही जवाब के आधार पर अलग कदम उठाएँगे।\nपहले अलग-अलग जगह नापें, उपकरण का सिरा जाँचें और फिर देखें कि एक ही जगह की नाप कितनी बदलती है। अपने बस में रहते हुए निर्णय लेने लायक़ आँकड़ा देना ज़रूरी है, लेकिन सिर्फ़ आँकड़े की बारीकी से काम की गुणवत्ता तय नहीं होती। नापने वाला ऐसी जानकारी दे, जिससे इस्तेमाल करने वाले को भी साफ़ हो कि आगे कहाँ से उसे खुद जाँच शुरू करनी है।"
+          ]
+        },
+        "bn": {
+          "body": [
+            "জানালায় ঠিকমতো বসবে এমন এক টুকরো কাপড় সেলাই করতে চাই। আড়াআড়ি প্রস্থ তিনবার মাপলাম। প্রথমবার নব্বই সেন্টিমিটার দুই মিলিমিটার, দ্বিতীয়বার নব্বই সেন্টিমিটার চার মিলিমিটার, তৃতীয়বার নব্বই সেন্টিমিটার পেলাম। কোন মাপে কাপড় কাটব? সংখ্যাগুলো ওঠানামা করলে বারবার মেপে মাঝামাঝি একটি মান নেওয়ার কথা প্রথমেই মনে আসে। তবে এবার মাপার সংখ্যা বাড়ানোর আগেই কেন তিনটি মান এল, তা যাচাই করা যায়। জানালার ফ্রেমের দুই পাশের ফাঁক ওপর থেকে নিচ পর্যন্ত সমান কি না, সেটিই এখনো দেখা হয়নি।\nপ্রথমবার ফ্রেমের ওপরের দিকে, পরের বার মাঝখানে, আর তৃতীয়বার তলার কাছে ফিতা ধরে মাপা হয়েছিল। জানালার তলার দিকটুকুই সরু হলে, মাপ তিনটিই নিজ নিজ জায়গার জন্য সঠিক। মাঝামাঝি মানে কাটা কাপড়টি তলার দিকে নামালে ভাঁজ পড়তে পারে। এখানে যেটি ভুলের মতো দেখাচ্ছে, তা মাপতে গিয়ে কারও অনভিজ্ঞতা থেকে আসেনি। একই জায়গা মাপছি ভেবে আলাদা আলাদা জায়গায় মাপ নেওয়া হয়েছিল। একই পদ্ধতি যত যত্ন করেই বারবার অনুসরণ করা হোক, সেই পার্থক্য মিলিয়ে যাবে না।\nঅন্যদিকে, ফ্রেমের মাঝ বরাবর দুটো চিহ্ন দিয়ে এক চিহ্ন থেকে অন্যটি পর্যন্ত আবার মাপ নিলেও, কোন কোণ থেকে দেখা হচ্ছে বা হাতে কতটা টান দেওয়া হচ্ছে, তার কারণে মান একটু একটু করে বদলাল। এ ক্ষেত্রে একবারের মানকে চূড়ান্ত ধরে না নিয়ে বারবার মেপে প্রবণতা দেখা কাজে দেয়। তাই গড় কোনোভাবেই নেওয়া যাবে না বলাও বাড়াবাড়ি। কিন্তু ফিতার মাথা ভেঙে শূন্যের দাগ যদি প্রান্ত থেকে সরে যায়? একই জায়গা একশবার মেপে সব কটি সংখ্যা এক মানে এসে মিললেও, তাতে প্রকৃত প্রস্থের কাছাকাছি পৌঁছেছি বলা যায় না। প্রতিবার একই দিকে সমান পরিমাণে মাপ সরে যাওয়ার কারণটি সংখ্যাগুলোর ছড়িয়ে থাকার ধরন থেকে সহজে বোঝা যায় না।\nকাপড় কিনবেন যিনি, তাঁকে ‘মাঝখানে প্রায় নব্বই সেন্টিমিটার’ বলা কাজের কথা। ‘প্রায়’ সব সময়ই কম নির্ভুলভাবে কাজ করার অজুহাত নয়। কথাটি দিয়ে এও বোঝানো যায়, এই জায়গায় এই সরঞ্জাম দিয়ে যতটা যাচাই করেছি, উত্তর ততটুকুতেই সীমিত, অন্য জায়গার মাপের নিশ্চয়তা দিচ্ছি না। কাপড় একটুও নষ্ট না করে একবারে কাটতে চান যিনি, আর যিনি খানিকটা বাড়তি রেখে জানালায় ধরতে ধরতে শেষ মাপ নিতে পারবেন, তাঁরা একই উত্তর থেকে পরের পদক্ষেপ হিসেবে আলাদা কাজ বেছে নিতে পারেন।\nআগে বিভিন্ন জায়গা আলাদা করে মাপুন, সরঞ্জামের মাথা পরীক্ষা করুন, তারপর একই জায়গায় পাওয়া মান কতটা বদলায় দেখুন। হাতের নাগালের উপায়ে সিদ্ধান্ত নেওয়ার মতো একটি সংখ্যা দেওয়া জরুরি, কিন্তু শুধু সংখ্যাটি কত সূক্ষ্ম, তা দিয়ে কাজের মান বোঝানো যায় না। ঠিক কোন জায়গা থেকে ব্যবহারকারীকে নিজে আবার যাচাই করতে হবে, মাপ নিয়েছেন যিনি, তিনিও যেন তা বুঝিয়ে বলতে পারেন।"
+          ]
+        },
+        "my": {
+          "body": [
+            "ပြတင်းပေါက်မှာ ကွက်တိကျမည့် အဝတ်တစ်ထည် ချုပ်ချင်သည်။ အကျယ်ကို သုံးကြိမ် တိုင်းကြည့်ရာ ပထမအကြိမ်တွင် ကိုးဆယ်စင်တီမီတာနှင့် နှစ်မီလီမီတာ၊ ဒုတိယအကြိမ်တွင် ကိုးဆယ်စင်တီမီတာနှင့် လေးမီလီမီတာ၊ တတိယအကြိမ်တွင် ကိုးဆယ်စင်တီမီတာ ဖြစ်သည်။ မည်သည့်အလျားအတိုင်း အဝတ်ကို ဖြတ်မည်နည်း။ တိုင်းတာချက်များ မငြိမ်လျှင် အကြိမ်ကြိမ် ပြန်တိုင်းပြီး အလယ်ဝန်းကျင်က တန်ဖိုးကို သုံးရန်ဟူသော အဖြေကို အရင်စဉ်းစားမိမည်။ သို့သော် ယခုဖြစ်ရပ်၌ အကြိမ်ရေ မတိုးမီ တန်ဖိုးသုံးမျိုး ဘာကြောင့် ထွက်လာသည်ကို စစ်ဆေးကြည့်နိုင်သည်။ ပြတင်းပေါက်ဘောင်က တစ်နေရာနှင့်တစ်နေရာ အကျယ် တူမတူကိုပင် မစစ်ရသေးသောကြောင့် ဖြစ်သည်။\nပထမလူက ပေကြိုးကို ဘောင်အပေါ်နားတွင် ထားသည်။ နောက်တစ်ကြိမ်၌ အလယ်တွင်၊ တတိယအကြိမ်၌ အောက်ခြေအနီးတွင် ထားသည်။ အောက်ခြေတစ်နေရာတည်း ကျဉ်းသည့် ပြတင်းပေါက်ဆိုလျှင် တိုင်းနည်းအားလုံး မိမိတိုင်းခဲ့သည့် နေရာ၌ မှန်သည်။ အလယ်တန်ဖိုးနှင့် ဖြတ်ထားသော အဝတ်ကို အောက်ဘက်အထိ ချလိုက်ပါက တွန့်သွားနိုင်သည်။ ဤနေရာတွင် အမှားဟန်တူသည့်အရာသည် တိုင်းသူ လက်မသွက်သောကြောင့် မဟုတ်ဘဲ နေရာတစ်ခုတည်းကို တိုင်းနေသည်ဟု ထင်လျက် မတူသော နေရာများကို တိုင်းခဲ့ခြင်းကြောင့် ဖြစ်လာသည်။ တူညီသော လုပ်ငန်းစဉ်ကို ဂရုတစိုက် ထပ်လုပ်ရုံဖြင့် ထိုကွာခြားချက် မပျောက်ပေ။\nအပြန်အလှန်အားဖြင့် ဘောင်အလယ်တွင် အမှတ်နှစ်ခုလုပ်၍ အမှတ်တစ်ခုမှ နောက်တစ်ခုအထိ ပြန်တိုင်းလျှင်ပင် ကြည့်သောထောင့် သို့မဟုတ် လက်ဖြင့် ဖိသည့်အားပေါ်မူတည်၍ ရလဒ်သည် အနည်းငယ်စီ ကွာသည်။ ယင်းအခြေအနေတွင် တစ်ကြိမ်သာ ရသည့်တန်ဖိုးကို အတည်ယူမည့်အစား ထပ်တိုင်း၍ တန်ဖိုးများ၏ အလားအလာကို ကြည့်ခြင်းက အသုံးဝင်သည်။ ထို့ကြောင့် ပျမ်းမျှကို လုံးဝမသုံးရဟု ဆိုခြင်းလည်း လွန်ကဲသည်။ သို့သော် သုံးနေသည့် ပေကြိုးထိပ် ကျိုးနေပြီး သုညအမှတ်က အစွန်းမှ ရွေ့နေလျှင်ရော။ နေရာတစ်ခုတည်းကို အကြိမ်တစ်ရာ တိုင်း၍ တန်ဖိုးတစ်ခုတည်း ထွက်လျှင်ပင် အကျယ်အမှန်နှင့် နီးလာသည်ဟု မဆိုနိုင်ပါ။ ဦးတည်ချက်တစ်ခုတည်းတွင် အမြဲ ပမာဏတူတူ လွဲစေသည့် အကြောင်းတစ်ခုသည် တန်ဖိုးများ ပြန့်ကျဲပုံတွင် ပေါ်လာခဲသည်။\nအဝတ်ဝယ်မည့်သူကို “အလယ်မှာ ကိုးဆယ်စင်တီမီတာလောက် ရှိပါတယ်” ဟု ပြောခြင်းက အသုံးဝင်သည်။ “လောက်” ဟူသော စကားသည် တိကျမှုနည်းသော အလုပ်အတွက် ဆင်ခြေဖြစ်နေသည်ချည်း မဟုတ်ပါ။ ဤနေရာကို ဤကိရိယာဖြင့် စစ်နိုင်သလောက်ကိုသာ ဖြေပြီး အခြားနေရာများအတွက် အာမခံပေးခြင်း မရှိကြောင်းလည်း ဆိုလိုနိုင်သည်။ အဝတ်ကို တစ်စမျှ မဖြုန်းဘဲ တစ်ခါတည်း ဖြတ်လိုသူနှင့် အဝတ်ပို ချန်၍ ပြတင်းပေါက်မှာ တိုက်ကြည့်ရင်း အပြီးသတ်နိုင်သူတို့က တူညီသော အဖြေကို ရလျှင်ပင် နောက်တစ်ဆင့်၌ မတူသော လုပ်ရပ်များကို ရွေးကြမည်။\nပထမဆုံး နေရာခွဲ၍ တိုင်းပါ။ ကိရိယာ၏ ထိပ်ကို စစ်ပါ။ ထို့နောက် နေရာတစ်ခုတည်းမှ ဖတ်ရသောတန်ဖိုး မည်မျှ ကွာသလဲ ကြည့်ပါ။ ကိုယ်တိုင် စစ်ဆေးနိုင်သည့် အတိုင်းအတာအတွင်း ဆုံးဖြတ်ချက်ချရာတွင် အသုံးဝင်သော တန်ဖိုးကို ထုတ်ပေးရန် အရေးကြီးသည်။ သို့သော် ကိန်းဂဏန်း၏ အသေးစိတ်တိကျမှု တစ်ခုတည်းဖြင့် အလုပ်အရည်အသွေးကို ကိုယ်စားမပြုနိုင်ပါ။ အသုံးပြုသူက ဘယ်အပိုင်းမှစ၍ ကိုယ်တိုင် ထပ်စစ်ရမည်ဆိုသည်ကိုလည်း တိုင်းသူဘက်က အသိပေးနိုင်သည့် ပုံစံထားချင်သည်။"
+          ]
+        },
+        "zh": {
+          "body": [
+            "我想缝一块正好嵌进窗框的布。横向量了三次，第一次是九十厘米零两毫米，第二次是九十厘米零四毫米，第三次是整九十厘米。该按哪个尺寸裁呢？数值波动时先多量几次，再取个中间值，这是最先想到的办法。但在这种情况下，还可以先弄清为什么会出现三个数字。我们甚至还不知道，窗框从上到下是否一样宽。\n第一个人把卷尺放在窗框上部，第二个人量中间，第三个人量靠近下沿的地方。如果窗户只有底部较窄，他们在各自的位置量出的数都没有错。按中间值裁出的布，挪到底部时可能会起皱。这里看似误差的东西，来自大家自以为量的是同一处，实际上量了不同的地方，并非量的人手笨。再仔细地重复同样的操作，也不会消除这个差别。\n反过来，即使在窗框中间标出两个点，重测两点之间的距离，读数也会随视角和用力大小略有不同。这时多量几次观察趋势，胜过认定一次读数就绝对可靠。所以一口咬定不能取平均值，也过于武断。但如果卷尺端头断了，零点离开了边缘，情况又如何？即使在同一位置量一百次，数字都一样，也不能说更接近实际宽度。始终朝同一方向偏移的误差，很难从读数的分散程度看出来。\n告诉买布的人“中间大约是九十厘米”，这种说法很实用。“大约”不一定是为测得不准找借口，也可以表示，我只按这件工具在这个位置所量到的范围作答，其他地方无法保证。恨不得把布用到最后一点、一次裁完的人，和能留出余量、贴着窗框慢慢修整的人，听到同一句话后，也会采取不同做法。\n先分别量不同的位置，确认工具的端头，再看同一位置的读数会变动多少。给出在现有条件下可供判断的数值很重要，但读数的精细程度不足以代表工作质量。测量的人还应该把结果说清楚，让使用者知道从哪里开始需要自己再确认。"
+          ]
+        },
+        "zh2": {
+          "body": [
+            "我想縫一塊正好嵌進窗框的布。橫向量了三次，第一次是九十釐米零兩毫米，第二次是九十釐米零四毫米，第三次是整九十釐米。該按哪個尺寸裁呢？數值波動時先多量幾次，再取箇中間值，這是最先想到的辦法。但在這種情況下，還可以先弄清為什麼會出現三個數字。我們甚至還不知道，窗框從上到下是否一樣寬。\n第一個人把卷尺放在窗框上部，第二個人量中間，第三個人量靠近下沿的地方。如果窗戶只有底部較窄，他們在各自的位置量出的數都沒有錯。按中間值裁出的布，挪到底部時可能會起皺。這裡看似誤差的東西，來自大家自以為量的是同一處，實際上量了不同的地方，並非量的人手笨。再仔細地重複同樣的操作，也不會消除這個差別。\n反過來，即使在窗框中間標出兩個點，重測兩點之間的距離，讀數也會隨視角和用力大小略有不同。這時多量幾次觀察趨勢，勝過認定一次讀數就絕對可靠。所以一口咬定不能取平均值，也過於武斷。但如果捲尺端頭斷了，零點離開了邊緣，情況又如何？即使在同一位置量一百次，數字都一樣，也不能說更接近實際寬度。始終朝同一方向偏移的誤差，很難從讀數的分散程度看出來。\n告訴買布的人“中間大約是九十釐米”，這種說法很實用。“大約”不一定是為測得不準找藉口，也可以表示，我只按這件工具在這個位置所量到的範圍作答，其他地方無法保證。恨不得把布用到最後一點、一次裁完的人，和能留出餘量、貼著窗框慢慢修整的人，聽到同一句話後，也會採取不同做法。\n先分別量不同的位置，確認工具的端頭，再看同一位置的讀數會變動多少。給出在現有條件下可供判斷的數值很重要，但讀數的精細程度不足以代表工作質量。測量的人還應該把結果說清楚，讓使用者知道從哪裡開始需要自己再確認。"
           ]
         }
-      ]
+      }
     },
     {
       "id": "N1-D-U-0009",
@@ -822,7 +1294,108 @@
           ],
           "evidence": [
             "半年を合計すると使った枚数は三人ともほぼ同じだったにもかかわらず、一人の出費が大きくなった"
-          ]
+          ],
+          "i18n": {
+            "en": {
+              "q": "What does the case of the binder who bought extra sheets individually show?",
+              "choices": [
+                "Unused paper automatically goes up to a higher purchase price in the following month.",
+                "Someone who uses many more sheets than the other two must buy up the spare paper.",
+                "Even when long-term usage is about the same, someone who cannot use paper when needed can incur an extra expense.",
+                "Ordering more often keeps total spending unchanged even when the three work to different schedules."
+              ]
+            },
+            "ne": {
+              "q": "खुला पाना थप किन्नुपरेको व्यक्तिको उदाहरणले के देखाउँछ?",
+              "choices": [
+                "पहिले नचलाएर बाँकी राखेको कागजलाई अर्को महिनादेखि आफैँ बढी खरिद मूल्य लाग्छ।",
+                "अरू दुईभन्दा धेरै पाना चलाउँदा बाँकी कागज किन्नुपर्छ।",
+                "लामो अवधिमा चलाएको मात्रा उस्तै भए पनि चाहिएका बेला पाना चलाउन नपाउनेको अतिरिक्त खर्च हुन्छ।",
+                "अर्डर दिने पटक बढाइदिए तीनैको काम गर्ने समय फरक हुँदा पनि खरिद रकम बदलिँदैन।"
+              ]
+            },
+            "vi": {
+              "q": "Ví dụ về người phải mua thêm giấy lẻ cho thấy điều gì?",
+              "choices": [
+                "Số giấy chưa dùng và để lại tự động có giá mua cao hơn từ tháng sau.",
+                "Người dùng nhiều tờ hơn hẳn hai người kia phải mua lại phần giấy dư.",
+                "Ngay cả khi dùng gần như bằng nhau trong thời gian dài, người không có giấy lúc cần vẫn có thể tốn thêm tiền.",
+                "Nếu tăng số lần đặt hàng thì chi phí mua không đổi dù lịch làm việc của ba người khác nhau."
+              ]
+            },
+            "ko": {
+              "q": "낱장을 추가로 산 사람의 사례는 무엇을 보여 주는가?",
+              "choices": [
+                "먼저 쓰지 않고 남겨 둔 종이에는 다음 달부터 자동으로 더 비싼 매입가가 붙는다.",
+                "다른 두 사람보다 훨씬 많은 장수를 쓴 경우에는 남는 종이를 사들여야 한다.",
+                "오랜 기간 사용량이 비슷해도 필요할 때 쓸 수 없었던 사람에게 추가 지출이 생긴다.",
+                "주문 횟수를 늘려 두면 세 사람이 작업하는 시기가 다르더라도 구입액은 달라지지 않는다."
+              ]
+            },
+            "id": {
+              "q": "Apa yang ditunjukkan oleh pengalaman orang yang membeli tambahan kertas secara eceran?",
+              "choices": [
+                "Kertas yang sebelumnya disisakan secara otomatis memperoleh harga beli yang lebih tinggi pada bulan berikutnya.",
+                "Orang yang menggunakan jauh lebih banyak lembar daripada kedua rekannya perlu membeli kertas yang tersisa.",
+                "Meski jumlah pemakaian jangka panjang hampir sama, orang yang tidak bisa memakai kertas saat membutuhkannya harus mengeluarkan biaya tambahan.",
+                "Jika frekuensi pemesanan ditambah, perbedaan jadwal pekerjaan ketiganya tidak akan memengaruhi biaya pembelian."
+              ]
+            },
+            "th": {
+              "q": "กรณีคนที่ต้องซื้อกระดาษแยกแผ่นเพิ่มแสดงให้เห็นอะไร",
+              "choices": [
+                "ราคาจัดซื้อของกระดาษที่ไม่ได้ใช้ในตอนแรกแต่เก็บไว้จะสูงขึ้นเองในเดือนต่อมา",
+                "คนที่ใช้มากกว่าอีกสองคนมากจะต้องซื้อกระดาษส่วนที่เหลือมารับไว้",
+                "แม้จะใช้กระดาษพอ ๆ กันในระยะยาว คนที่ใช้ไม่ได้ตอนที่ต้องการก็อาจเสียเงินเพิ่ม",
+                "ถ้าเพิ่มจำนวนครั้งที่สั่งซื้อ ราคาที่ทั้งสามคนจ่ายจะไม่เปลี่ยน แม้ช่วงทำงานไม่ตรงกัน"
+              ]
+            },
+            "hi": {
+              "q": "खुले पन्ने अलग से खरीदने वाले का उदाहरण क्या दिखाता है?",
+              "choices": [
+                "जो काग़ज़ पहले इस्तेमाल न करके छोड़ा गया, उसकी खरीद की कीमत अगले महीने अपने आप बढ़ जाती है।",
+                "जिसने दूसरे दोनों से कहीं ज़्यादा पन्ने इस्तेमाल किए, उसे बचा काग़ज़ खरीदना पड़ता है।",
+                "लंबे समय में इस्तेमाल लगभग बराबर हो तब भी ज़रूरत के समय काग़ज़ न मिलने वाले का अतिरिक्त खर्च होता है।",
+                "ऑर्डर करने की संख्या बढ़ा दें, तो तीनों के काम का समय अलग होने पर भी खरीद का खर्च नहीं बदलेगा।"
+              ]
+            },
+            "bn": {
+              "q": "যিনি বাড়তি খুচরো কাগজ কিনেছিলেন, তাঁর উদাহরণটি কী দেখায়?",
+              "choices": [
+                "আগে ব্যবহার না করে যে কাগজ ফেলে রাখা হয়েছিল, স্বয়ংক্রিয়ভাবে পরের মাস থেকে তার ক্রয়মূল্য বাড়ে।",
+                "অন্য দুজনের চেয়ে অনেক বেশি শিট ব্যবহার করলে বাকি কাগজ কিনে নিতে হয়।",
+                "দীর্ঘ সময়ে ব্যবহারের পরিমাণ কাছাকাছি হলেও দরকারের সময় কাগজ না পেলে কারও বাড়তি খরচ হয়।",
+                "অর্ডারের সংখ্যা বাড়িয়ে দিলে তিনজনের কাজের সময় আলাদা হলেও মোট ক্রয়মূল্য বদলায় না।"
+              ]
+            },
+            "my": {
+              "q": "စက္ကူ တစ်ရွက်ချင်း ထပ်ဝယ်ရသူ၏ ဥပမာသည် ဘာကို ပြသနည်း။",
+              "choices": [
+                "အစတွင် မသုံးဘဲ ချန်ထားသော စက္ကူကို နောက်လမှစ၍ အလိုအလျောက် ပိုမြင့်သော ဝယ်ဈေး သတ်မှတ်သည်။",
+                "အခြားနှစ်ယောက်ထက် အများကြီး ပိုသုံးခဲ့သောသူက ကျန်သည့်စက္ကူကို ဝယ်ယူရမည်။",
+                "ရေရှည်တွင် တူညီသည့် ပမာဏခန့် သုံးသော်လည်း လိုအပ်ချိန်၌ မသုံးရသူသည် အပိုငွေကုန်နိုင်သည်။",
+                "မှာယူသည့် အကြိမ်တိုးထားလျှင် သုံးဦး၏ အလုပ်လုပ်ချိန် မတူလျှင်ပင် ဝယ်ဈေး မပြောင်းပါ။"
+              ]
+            },
+            "zh": {
+              "q": "有位工匠补买了散张，这个例子说明什么？",
+              "choices": [
+                "原先没有用完而留下的纸，从下个月起会自动涨到更高的采购价。",
+                "比另外两人用得多得多的人，需要买下剩余的纸。",
+                "即使长期用量相当，需要用时没有纸的人仍会多花钱。",
+                "只要多订几次，三人的工作时间就算有差异，采购金额也不会变。"
+              ]
+            },
+            "zh2": {
+              "q": "有位工匠補買了散張，這個例子說明什麼？",
+              "choices": [
+                "原先沒有用完而留下的紙，從下個月起會自動漲到更高的採購價。",
+                "比另外兩人用得多得多的人，需要買下剩餘的紙。",
+                "即使長期用量相當，需要用時沒有紙的人仍會多花錢。",
+                "只要多訂幾次，三人的工作時間就算有差異，採購金額也不會變。"
+              ]
+            }
+          }
         },
         {
           "id": "N1-D-U-0009-q2",
@@ -843,7 +1416,108 @@
           "evidence": [
             "代金を割り勘で先に払う習慣を残し",
             "次の注文を配る前に、札の分から先に貸した側へ戻す。"
-          ]
+          ],
+          "i18n": {
+            "en": {
+              "q": "What continued after the discussion, and what was introduced?",
+              "choices": [
+                "They kept paying in advance only when changing paper colours. At other times, each person paid straight after using the paper.",
+                "They allowed only one person to take paper, so expenditure became equal, and started sending slips to bill one another.",
+                "They kept an agreement to use the same number of sheets and began splitting the price of extra sheets bought individually.",
+                "They continued to split the cost in advance and began counting sheets taken from someone else’s share in the next allocation."
+              ]
+            },
+            "ne": {
+              "q": "छलफलपछि के कुरा कायम रह्यो र के कुरा नयाँ थपियो?",
+              "choices": [
+                "कागजको रङ फेर्दा मात्रै पहिल्यै तिर्ने नियम राखियो, अरू बेला चलाउनासाथ आ-आफ्नो पैसा तिर्न थालियो।",
+                "निकाल्न पाउने व्यक्ति एक जना मात्र बनाइएकाले खर्च बराबर भयो र तीन जनाले रकम माग्ने पर्ची चलाउन थाले।",
+                "उस्तै सङ्ख्याका पाना चलाउने सहमति कायम राखेर पछि खुला पाना किन्न लागेको खर्च तीन जनाले बाँड्न थाले।",
+                "खरिद गर्दा रकम पहिल्यै बाँडेर तिर्ने चलन राखियो र अरूको हिस्साबाट लिइएको पाना अर्को बाँडफाँटमा हिसाब हुन थाल्यो।"
+              ]
+            },
+            "vi": {
+              "q": "Sau khi bàn bạc, điều gì được giữ lại và điều gì mới được đưa vào?",
+              "choices": [
+                "Chỉ giữ cách trả trước khi đổi màu giấy, còn bình thường ai dùng xong thì trả tiền ngay.",
+                "Chỉ cho một người lấy giấy nên chi phí trở nên ngang nhau, rồi ba người bắt đầu truyền thẻ để đòi tiền.",
+                "Giữ cam kết dùng số tờ giống nhau và chia ba tiền mua lẻ về sau.",
+                "Tiếp tục chia đều và trả trước khi mua, đồng thời tính số tờ đã dùng từ phần người khác vào lần chia tiếp theo."
+              ]
+            },
+            "ko": {
+              "q": "의논한 뒤에도 계속한 일과 새로 도입한 일은 무엇인가?",
+              "choices": [
+                "종이 색을 바꿀 때만 미리 돈을 내고 평소에는 사용한 직후에 각자 값을 치르게 했다.",
+                "종이를 꺼내 갈 사람을 한 명으로 정해 지출이 똑같아졌고, 세 사람은 청구 내역을 적은 표를 돌리게 됐다.",
+                "같은 장수만큼 쓴다는 약속을 지키고 나중에 산 낱장의 대금도 세 사람이 나누어 내게 했다.",
+                "구입할 때 비용을 먼저 나누어 내는 일은 그대로 두고 남의 몫에서 가져다 쓴 장수를 다음 배분에 반영했다."
+              ]
+            },
+            "id": {
+              "q": "Apa yang tetap berlaku setelah diskusi dan apa yang baru diperkenalkan?",
+              "choices": [
+                "Pembayaran di muka dipertahankan hanya ketika warna kertas diganti. Pada kesempatan lain masing-masing membayar segera setelah memakai kertas.",
+                "Hanya satu orang yang boleh mengambil kertas agar pengeluaran merata, dan mereka bertiga mulai mengedarkan kartu tagihan.",
+                "Mereka mempertahankan kesepakatan memakai jumlah lembar yang sama dan mulai membagi biaya kertas eceran yang dibeli belakangan.",
+                "Mereka tetap berbagi pembayaran di muka saat membeli, tetapi jumlah yang diambil dari bagian orang lain diperhitungkan dalam pembagian berikutnya."
+              ]
+            },
+            "th": {
+              "q": "หลังพูดคุยกัน สิ่งใดยังคงทำต่อ และสิ่งใดเริ่มทำใหม่",
+              "choices": [
+                "คงการจ่ายล่วงหน้าไว้เฉพาะตอนเปลี่ยนสี ส่วนตามปกติแต่ละคนจ่ายทันทีหลังใช้",
+                "จำกัดให้คนเดียวหยิบกระดาษได้ ค่าใช้จ่ายจึงเท่ากัน แล้วทั้งสามส่งป้ายทวงเงินเวียนกัน",
+                "รักษาข้อตกลงว่าจะใช้คนละเท่ากัน แล้วหารเงินค่ากระดาษแยกแผ่นที่ซื้อภายหลังกันสามคน",
+                "ยังคงแบ่งกันจ่ายเงินล่วงหน้าเมื่อซื้อ และนำจำนวนแผ่นที่หยิบจากส่วนของคนอื่นมาคิดตอนแบ่งรอบถัดไป"
+              ]
+            },
+            "hi": {
+              "q": "बातचीत के बाद क्या पहले की तरह चलता रहा और क्या नया शुरू हुआ?",
+              "choices": [
+                "केवल काग़ज़ का रंग बदलते समय अग्रिम भुगतान जारी रखा गया, बाकी समय हर कोई काग़ज़ इस्तेमाल करने के तुरंत बाद पैसे देने लगा।",
+                "काग़ज़ ले जा सकने वाला व्यक्ति केवल एक कर देने से खर्च बराबर हुआ और तीनों भुगतान माँगने वाली पर्ची घुमाने लगे।",
+                "तीनों ने बराबर पन्ने लेने का समझौता जारी रखा और बाद में खुले खरीदे पन्नों का खर्च बराबर बाँटने लगे।",
+                "खरीद के समय अग्रिम भुगतान बाँटने का चलन जारी रखा गया और दूसरे के हिस्से से लिए पन्नों को अगले बँटवारे में गिना जाने लगा।"
+              ]
+            },
+            "bn": {
+              "q": "আলোচনার পর কোন ব্যবস্থা চালু রইল আর নতুন কী যোগ হলো?",
+              "choices": [
+                "কাগজের রং বদলানোর সময় শুধু অগ্রিম টাকা দেওয়া রইল এবং সাধারণ সময়ে যে যার ব্যবহারের পরপরই দাম দিতে শুরু করলেন।",
+                "কাগজ নেওয়ার অধিকার একজনের মধ্যে সীমিত করায় খরচ সমান হলো এবং তিনজন বিলের টোকেন ঘোরাতে শুরু করলেন।",
+                "সমান সংখ্যক শিট ব্যবহারের চুক্তি বজায় রেখে পরে কেনা খুচরো কাগজের দাম তিনজনের মধ্যে ভাগ করা হলো।",
+                "কেনার সময় আগেই দাম ভাগ করে দেওয়া চলতে থাকল এবং অন্যের ভাগ থেকে কত শিট নেওয়া হয়েছে তা পরের বণ্টনে ধরা হলো।"
+              ]
+            },
+            "my": {
+              "q": "ဆွေးနွေးပြီးနောက် မည်သည့်အရာကို ဆက်ခဲ့၍ မည်သည့်အရာကို အသစ် စတင်ခဲ့သနည်း။",
+              "choices": [
+                "စက္ကူအရောင် ပြောင်းသည့်အခါမှာသာ ကြိုတင်ပေးခြင်းကို ထားပြီး သာမန်အချိန်မှာ ကျန်သူတစ်ဦးစီ အသုံးပြုပြီးချင်း ငွေပေးသည်။",
+                "စက္ကူယူသွားနိုင်သူကို တစ်ဦးတည်း သတ်မှတ်သဖြင့် အသုံးစရိတ် ညီသွားကာ သုံးဦးစလုံး ငွေတောင်းသည့်ကတ်များ အလှည့်ကျ ပို့သည်။",
+                "အရွက်ရေ အတူတူ သုံးရန် ကတိကို ထိန်းထားပြီး နောက်မှ တစ်ရွက်ချင်းဝယ်ရသော စရိတ်ကို သုံးဦး မျှပေးသည်။",
+                "ဝယ်ယူချိန်မှာ ကြိုပေးရမည့် ဝန်ကို မျှဝေခြင်း ဆက်ထားပြီး တခြားသူ၏ အပိုင်းမှ ယူသုံးခဲ့သည့် အရွက်ရေကို နောက်တစ်ကြိမ် ခွဲဝေရာတွင် ထည့်တွက်သည်။"
+              ]
+            },
+            "zh": {
+              "q": "商量后，哪种做法保留下来，又新增加了什么？",
+              "choices": [
+                "只在换纸色时保留先付款的做法，平时各人用完后立即付钱。",
+                "由于只许一人取纸，支出因此相等，三人开始互传催款签条。",
+                "保留每人用同样张数的约定，后来买散张的钱也由三人平摊。",
+                "继续先分摊采购款，并在下次分配时计入使用过的他人份额。"
+              ]
+            },
+            "zh2": {
+              "q": "商量後，哪種做法保留下來，又新增加了什麼？",
+              "choices": [
+                "只在換紙色時保留先付款的做法，平時各人用完後立即付錢。",
+                "由於只許一人取紙，支出因此相等，三人開始互傳催款籤條。",
+                "保留每人用同樣張數的約定，後來買散張的錢也由三人平攤。",
+                "繼續先分攤採購款，並在下次分配時計入使用過的他人份額。"
+              ]
+            }
+          }
         },
         {
           "id": "N1-D-U-0009-q3",
@@ -863,7 +1537,108 @@
           ],
           "evidence": [
             "座っていない間にも、その人が戻ったときの場所は残る。"
-          ]
+          ],
+          "i18n": {
+            "en": {
+              "q": "What role of the slip does “a chair that remembers whose turn it is” describe?",
+              "choices": [
+                "Keeping a place for someone who was delayed in using the paper so they can get it when they actually need it.",
+                "Recording the name of anyone who borrows sheets for a long time and keeping them from receiving more until they promise in front of the others to repay.",
+                "Dividing what is in the drawers in arrival order when everyone can pick up paper on the same day.",
+                "Sending the order of someone with many slips to the supplier first so they can freely choose a new colour."
+              ]
+            },
+            "ne": {
+              "q": "‘पालो सम्झने कुर्सी’ ले पर्चीको कुन काम जनाउँछ?",
+              "choices": [
+                "कागज चलाउन ढिलो भएको व्यक्तिले साँच्चै चाहिएका बेला पाउन सकून् भनी उनको ठाउँ सुरक्षित राख्ने।",
+                "लामो समय कागज सापटी लिनेको नाम राख्ने र साथीका अगाडि फर्काउने वाचा नगरेसम्म अर्को पालो नदिने।",
+                "सबैले एकै दिन पाना लिन आउन सक्दा आइपुगेको क्रमअनुसार दराजका पाना बाँड्ने।",
+                "धेरै पर्ची भएका व्यक्तिको अर्डर पसलमा पहिले पठाएर नयाँ रङ स्वतन्त्र रूपमा छान्न दिने।"
+              ]
+            },
+            "vi": {
+              "q": "“Chiếc ghế nhớ thứ tự” diễn tả công dụng nào của chiếc thẻ?",
+              "choices": [
+                "Giữ chỗ cho người dùng giấy muộn để họ nhận được giấy khi thực sự cần.",
+                "Ghi tên người mượn giấy lâu và không cho họ đến lượt cho đến khi họ hứa trả trước mặt đồng nghiệp.",
+                "Khi mọi người cùng đến nhận giấy trong một ngày, chia giấy trong ngăn theo thứ tự đến.",
+                "Báo đơn hàng của người có nhiều thẻ cho cửa hàng trước để họ tự do chọn màu giấy mới."
+              ]
+            },
+            "ko": {
+              "q": "‘순서를 기억하는 의자’는 표의 어떤 역할을 나타내는가?",
+              "choices": [
+                "종이를 늦게 쓰는 사람이 실제로 필요해졌을 때 자기 몫을 받을 수 있도록 자리를 남겨 두는 역할이다.",
+                "오랫동안 빌린 사람의 이름을 남겨 두고 동료 앞에서 반납을 약속할 때까지 다음 순서를 주지 않는 역할이다.",
+                "모두 같은 날 종이를 가지러 올 수 있을 때 온 순서대로 서랍 속 종이를 나누는 역할이다.",
+                "표를 많이 가진 사람의 주문을 가게에 먼저 전해 새로운 색상을 자유롭게 고르게 하는 역할이다."
+              ]
+            },
+            "id": {
+              "q": "Fungsi kartu manakah yang digambarkan sebagai «kursi yang mengingat giliran»?",
+              "choices": [
+                "Menyisakan tempat bagi orang yang terlambat memakai kertas agar ia tetap bisa menerimanya saat benar-benar membutuhkan.",
+                "Mencatat nama orang yang meminjam kertas lama dan menahan giliran berikutnya hingga ia berjanji mengembalikannya di depan rekan-rekan.",
+                "Membagi isi laci berdasarkan urutan kedatangan apabila semuanya bisa datang mengambil kertas pada hari yang sama.",
+                "Menyampaikan pesanan orang yang memegang banyak kartu lebih dulu kepada toko agar ia bebas memilih warna baru."
+              ]
+            },
+            "th": {
+              "q": "“เก้าอี้ที่จำคิวได้” สื่อถึงหน้าที่ใดของป้าย",
+              "choices": [
+                "รักษาสิทธิ์รับกระดาษไว้ให้คนที่ใช้ช้ากว่า เพื่อให้เขาได้รับเมื่อมีความจำเป็นจริง",
+                "เก็บชื่อคนที่ยืมกระดาษไว้นาน และไม่ให้คิวถัดไปจนกว่าเขาจะสัญญาต่อหน้าคนอื่นว่าจะคืน",
+                "เมื่อทุกคนมารับกระดาษได้ในวันเดียวกัน ให้แบ่งของในลิ้นชักตามลำดับที่แต่ละคนมาถึง",
+                "ส่งคำสั่งซื้อของคนที่มีป้ายจำนวนมากให้ร้านก่อน เพื่อให้เลือกสีใหม่ได้ตามใจ"
+              ]
+            },
+            "hi": {
+              "q": "‘बारी याद रखने वाली कुर्सी’ से पर्ची की कौन-सी भूमिका समझाई गई है?",
+              "choices": [
+                "जिसके काग़ज़ इस्तेमाल करने की बारी देर से आई, उसके लिए जगह बनाए रखना ताकि असली ज़रूरत के समय वह काग़ज़ पा सके।",
+                "लंबे समय तक पन्ने उधार रखने वाले का नाम दर्ज करना और साथियों के सामने लौटाने का वादा करने तक अगली बारी न देना।",
+                "जब सब एक दिन पन्ने लेने आ सकें, तो आने के क्रम में दराज़ों का काग़ज़ बाँटना।",
+                "बहुत पर्चियों वाले व्यक्ति का ऑर्डर पहले दुकान को बताना ताकि वह अपनी पसंद का नया रंग चुन सके।"
+              ]
+            },
+            "bn": {
+              "q": "‘কার পালা মনে রাখা একটি চেয়ার’ টোকেনের কোন কাজ বোঝায়?",
+              "choices": [
+                "যাঁর কাগজ ব্যবহার করতে দেরি হয়েছে, সত্যিই দরকার হলে তিনি যেন তা পেতে পারেন, সে জন্য তাঁর জায়গাটি ধরে রাখা।",
+                "যিনি দীর্ঘদিন কাগজ ধার রেখেছেন তাঁর নাম রাখা, যাতে সবার সামনে ফেরত দেওয়ার অঙ্গীকার না করা পর্যন্ত তাঁর পরের পালা না আসে।",
+                "সবাই একই দিনে কাগজ নিতে পারলে, আসার ক্রম অনুযায়ী ড্রয়ারের কাগজ ভাগ করা।",
+                "যাঁর কাছে অনেক টোকেন আছে, তাঁর অর্ডার আগে দোকানকে জানিয়ে নতুন রং ইচ্ছেমতো বেছে নিতে দেওয়া।"
+              ]
+            },
+            "my": {
+              "q": "“အလှည့်ကို မှတ်ထားသော ကုလားထိုင်” က စက္ကူကတ်၏ ဘာလုပ်ဆောင်ချက်ကို ဖော်ပြသနည်း။",
+              "choices": [
+                "စက္ကူသုံးရန် နောက်ကျသွားသူအတွက် တကယ်လိုအပ်လာသည့်အချိန်တွင် လက်ခံရယူနိုင်မည့် အလှည့်ကို ချန်ထားပေးခြင်း။",
+                "စက္ကူကို ကြာကြာချေးထားသူ၏ အမည်ကို မှတ်သားပြီး အဖော်များရှေ့ ပြန်ဆပ်ရန် ကတိမပေးမချင်း နောက်အလှည့်မပေးခြင်း။",
+                "အားလုံး တစ်ရက်တည်း လာယူနိုင်ပါက အရင်ရောက်သူ အစဉ်အတိုင်း အံဆွဲထဲရှိ စက္ကူကို ခွဲပေးခြင်း။",
+                "ကတ်များစွာ ရှိသူ၏ အမှာကို ဆိုင်သို့ အရင်ပို့ပြီး အရောင်သစ်ကို စိတ်ကြိုက် ရွေးစေခြင်း။"
+              ]
+            },
+            "zh": {
+              "q": "“一把记得轮到谁的椅子”形容的是签条的哪项作用？",
+              "choices": [
+                "为用纸推迟的人留个位置，让他实际需要时还能领到纸。",
+                "记下长期借纸者的姓名，对方未当众承诺归还，就不让他参加下一次分配。",
+                "大家能同一天来拿纸时，按到场先后分配抽屉里的纸。",
+                "先把签条最多的人的订单报给商店，让他自由挑选新的颜色。"
+              ]
+            },
+            "zh2": {
+              "q": "“一把記得輪到誰的椅子”形容的是籤條的哪項作用？",
+              "choices": [
+                "為用紙推遲的人留個位置，讓他實際需要時還能領到紙。",
+                "記下長期借紙者的姓名，對方未當眾承諾歸還，就不讓他參加下一次分配。",
+                "大家能同一天來拿紙時，按到場先後分配抽屜裡的紙。",
+                "先把籤條最多的人的訂單報給商店，讓他自由挑選新的顏色。"
+              ]
+            }
+          }
         },
         {
           "id": "N1-D-U-0009-q4",
@@ -883,9 +1658,167 @@
           ],
           "evidence": [
             "同じ枚数でも、どの日に使える権利として渡されるかで値打ちが変わることだった。"
+          ],
+          "i18n": {
+            "en": {
+              "q": "How does the writer understand sharing costs fairly?",
+              "choices": [
+                "Making sure the shop quotes all three the same price and then leaving usage to each person.",
+                "Looking beyond equal payments to whether everyone can use their share when they need it.",
+                "Removing differences in work schedules by putting the same monthly cap on everyone’s usage.",
+                "Having the person who received the paper when the price changed cover the entire difference."
+              ]
+            },
+            "ne": {
+              "q": "‘निष्पक्ष रूपमा भार बाँड्नु’ लाई लेखकले कसरी बुझेका छन्?",
+              "choices": [
+                "पसलले तीनै जनालाई उही मूल्य दिएको निश्चित गर्ने र त्यसपछिको प्रयोग उनीहरूकै जिम्मामा छाड्ने।",
+                "तिरेको रकम बराबर छ कि भन्दा अघि बढेर सबैले चाहिएको बेला आफ्नो हिस्सा चलाउन पाउँछन् कि हेर्ने।",
+                "चलाउने मात्रामा प्रत्येक महिना समान सीमा राखेर कामको समय फरक हुने समस्या हटाउने।",
+                "मूल्य फेरिएका बेला कागज पाउने व्यक्तिले पूरै फरक रकम बेहोर्ने।"
+              ]
+            },
+            "vi": {
+              "q": "Tác giả hiểu thế nào về việc chia chi phí công bằng?",
+              "choices": [
+                "Xác nhận cửa hàng báo cùng một giá cho cả ba rồi để từng người tự quyết định cách dùng.",
+                "Ngoài số tiền đóng bằng nhau, còn xét liệu mỗi người có thể dùng phần mình đúng lúc cần hay không.",
+                "Ấn định giới hạn sử dụng giống nhau hằng tháng để xóa cả khác biệt về lịch làm việc.",
+                "Người nhận giấy vào lúc giá đổi chịu toàn bộ khoản chênh lệch."
+              ]
+            },
+            "ko": {
+              "q": "글쓴이는 ‘공평하게 부담한다’는 것을 어떻게 바라보는가?",
+              "choices": [
+                "가게가 세 사람에게 같은 가격을 제시하는지 확인하고 이후의 사용은 각자에게 맡기는 것이다.",
+                "지불액이 같은지에 그치지 않고 각자가 필요한 시기에 자기 몫을 쓸 수 있는지까지 살피는 것이다.",
+                "매달 쓸 수 있는 양에 같은 상한을 두어 작업 시기가 다른 데서 오는 차이까지 없애는 것이다.",
+                "가격이 바뀌었을 때 종이를 받은 사람이 차액을 모두 부담하는 것이다."
+              ]
+            },
+            "id": {
+              "q": "Bagaimana penulis memahami «membagi beban secara adil»?",
+              "choices": [
+                "Memastikan toko menawarkan harga yang sama kepada ketiga orang, lalu menyerahkan pemakaian kepada masing-masing.",
+                "Mempertimbangkan pembayaran yang sama sekaligus memastikan setiap orang bisa menggunakan bagiannya pada saat dibutuhkan.",
+                "Menghapus pengaruh perbedaan jadwal kerja dengan menetapkan batas pemakaian bulanan yang sama.",
+                "Meminta orang yang menerima kertas ketika harga berubah untuk menanggung seluruh selisih harganya."
+              ]
+            },
+            "th": {
+              "q": "ผู้เขียนมองการ “แบ่งภาระอย่างยุติธรรม” อย่างไร",
+              "choices": [
+                "ตรวจสอบว่าร้านเสนอราคาเท่ากันแก่ทั้งสามคน แล้วปล่อยให้แต่ละคนจัดการการใช้ตามใจ",
+                "พิจารณาเลยไปกว่ายอดจ่ายที่เท่ากัน ว่าแต่ละคนใช้ส่วนของตัวเองได้ในเวลาที่จำเป็นหรือไม่",
+                "กำหนดเพดานการใช้ต่อเดือนเท่ากัน เพื่อขจัดความแตกต่างของช่วงเวลาที่แต่ละคนทำงานด้วย",
+                "ให้คนที่รับกระดาษตอนที่ราคาเปลี่ยนเป็นผู้จ่ายส่วนต่างทั้งหมด"
+              ]
+            },
+            "hi": {
+              "q": "लेखक ‘न्यायपूर्ण बँटवारे’ को कैसे देखते हैं?",
+              "choices": [
+                "देखना कि दुकान तीनों को एक ही कीमत बता रही है, फिर काग़ज़ का इस्तेमाल हर व्यक्ति पर छोड़ देना।",
+                "समान भुगतान से आगे बढ़कर यह पूछना कि हर व्यक्ति ज़रूरत के समय अपना हिस्सा इस्तेमाल कर सकता है या नहीं।",
+                "हर महीने उपयोग की एक ही सीमा रखकर काम की समय-सारिणी का अंतर मिटा देना।",
+                "कीमत बदलने के समय काग़ज़ पाने वाले से पूरा अंतर चुकवाना।"
+              ]
+            },
+            "bn": {
+              "q": "লেখক ‘ন্যায্যভাবে ব্যয় বহন’ করাকে কীভাবে দেখেন?",
+              "choices": [
+                "দোকান তিনজনকেই একই দাম দিচ্ছে কি না দেখে নেওয়া, তারপর ব্যবহারের সিদ্ধান্ত যে যার ওপর ছেড়ে দেওয়া।",
+                "টাকার অঙ্ক সমান কি না ছাড়াও, প্রত্যেকে দরকারের সময় নিজের ভাগ ব্যবহার করতে পারছেন কি না দেখা।",
+                "প্রতি মাসে ব্যবহারের পরিমাণে একই সীমা বসিয়ে কাজের সময়ের পার্থক্যও দূর করা।",
+                "দাম বদলানোর সময় যে কাগজ পেয়েছেন, তাঁকেই পুরো দামের পার্থক্য বহন করতে দেওয়া।"
+              ]
+            },
+            "my": {
+              "q": "စာရေးသူက “ဝန်ကို မျှတစွာ ခွဲယူခြင်း” ကို မည်သို့ ရှုမြင်သနည်း။",
+              "choices": [
+                "ဆိုင်က သုံးဦးစလုံးအား ဈေးတူ ပေးကြောင်း စစ်ဆေးပြီး ထို့နောက် အသုံးပြုမှုကို တစ်ဦးချင်း စိတ်ကြိုက် လုပ်စေခြင်း။",
+                "ပေးချေငွေ တူညီရုံထက် ပို၍ လူတစ်ဦးစီ လိုအပ်သည့် အချိန်တွင် မိမိပိုင်အပိုင်းကို သုံးနိုင်မနိုင်အထိ ထည့်တွက်ခြင်း။",
+                "သုံးစွဲမှုအတွက် လစဉ် အတူတူ အများဆုံးပမာဏ သတ်မှတ်၍ အလုပ်လုပ်ချိန် ကွာခြားချက်ကိုပါ ဖယ်ရှားပေးခြင်း။",
+                "ဈေးပြောင်းသည့်အခါ စက္ကူလက်ခံသူက ကွာဟငွေအားလုံးကို တာဝန်ယူခြင်း။"
+              ]
+            },
+            "zh": {
+              "q": "作者怎样理解“公平分担”？",
+              "choices": [
+                "确认店家给三个人报一样的价格，之后怎么使用便由各人决定。",
+                "除了付款数额是否相同，还要看各人能否在需要的时候用到自己的份额。",
+                "规定每人每月的用量上限相同，从而消除工作时间的差异。",
+                "由涨价时收到纸的人承担全部差额。"
+              ]
+            },
+            "zh2": {
+              "q": "作者怎樣理解“公平分擔”？",
+              "choices": [
+                "確認店家給三個人報一樣的價格，之後怎麼使用便由各人決定。",
+                "除了付款數額是否相同，還要看各人能否在需要的時候用到自己的份額。",
+                "規定每人每月的用量上限相同，從而消除工作時間的差異。",
+                "由漲價時收到紙的人承擔全部差額。"
+              ]
+            }
+          }
+        }
+      ],
+      "i18n": {
+        "en": {
+          "body": [
+            "Three bookbinders buy a specially coloured paper together. A pack costs less than ordering sheets individually, but the amount they use varies from month to month. The arrangement is sometimes cited as a sign of their good relations. I looked at six months of records and interviewed them to see what rules actually made it work.\nIn the early records, each paid one third when a pack arrived. The paper went into one place, and anyone who needed it took some. This caused no shortage while all three used the same number of sheets in the same month. One month, one binder’s deadline was postponed, and that binder used hardly any paper. The other two used some of the unused share. The following month, there was not enough paper, and only the binder whose deadline had moved had to buy extra sheets at the higher single-sheet price. This explains why one person spent more, although over six months the three used nearly the same amount.\nAfter discussing the matter, they kept paying equal shares up front but provisionally put the paper in three drawers. They could still take paper from someone else’s drawer if it contained spare sheets. The change was that the person taking them put a slip in the other person’s drawer recording the number borrowed. Before the next order was divided up, the lenders were given the sheets on their slips first. Only when changing paper colours did they settle the difference immediately instead of leaving the slip as a reminder of what was owed. From then on, there was no need for lenders to chase someone who had borrowed many sheets. The number on the slips in a lender’s drawer was precisely the number of sheets that lender would receive first next time.\nThe slip might seem like a little watchdog collecting debts. One binder, however, called it “a chair that remembers whose turn it is.” The others leave a seat at the table for someone who will be sitting down later. Even while the seat is empty, it is kept for that person’s return. The people who borrowed sheets had benefited too. They could finish urgent jobs without buying single sheets, so they still had a reason to make their paper available to one another.\nIf the disagreement had been understood solely as unequal usage, the solution might have been a monthly limit on the number of sheets. What the records revealed was that even the same number of sheets has a different value depending on when you have the right to use them. Sharing costs fairly among colleagues goes beyond seeing the same figures on the page. It also means arranging things so that each person can use their agreed share when the time comes, even when their schedules differ."
+          ]
+        },
+        "ne": {
+          "body": [
+            "किताब बाँध्ने तीन कारीगरले विशेष रङको कागज सँगै किन्छन्। एक-एक पाना मगाउनुभन्दा एक प्याकेट किन्दा सस्तो पर्छ, तर हरेक महिना प्रयोग हुने मात्रा फरक हुन्छ। बेलाबेला तीन जनाको मेलमिलापको उदाहरण भनेर बताइने यस खरिद विधिलाई वास्तवमा कस्ता समझदारीले चलाएको छ, हामीले छ महिनाको लेखा हेरेर र उनीहरूलाई सोधेर जाँच्यौँ।\nसुरुको लेखामा कागजको प्याकेट आइपुगेको दिन तीनै जनाले एकतिहाइका दरले तिर्थे। कागज एउटै ठाउँमा राखिन्थ्यो र चलाउने व्यक्तिले लिएर जान्थे। तीनै जनाले एउटै महिना बराबर पाना प्रयोग गर्दा अभाव भएन। एक महिना एक जनाको काम बुझाउने मिति सरेकाले उनले कागज लगभग चलाएनन्। बाँकी दुईले उनको हिस्साबाट केही कागज लिए। अर्को महिना कागज पुगेन र ती एक जनाले मात्र महँगो मूल्यमा खुला पाना किन्नुपर्‍यो। छ महिनामा तीनैले झन्डै बराबर पाना चलाए पनि एक जनाको खर्च बढी हुनुको कारण यही थियो।\nछलफलपछि तीनै जनाले पहिले रकम बराबर बाँडेर तिर्ने चलन कायम राखे, तर आएको कागज अस्थायी रूपमा तीन दराजमा बाँडे। अरूको दराजमा बाँकी रहेको कागज निकाल्न पाउने नियम पनि उस्तै रह्यो। फरक यति भयो कि निकाल्नेले सापटी लिएको पानाको सङ्ख्या लेखेको पर्ची कागजधनीको दराजमा हाल्थे। अर्को अर्डर बाँड्नुअघि पर्चीमा लेखिएको पाना सापटी दिनेलाई पहिला फर्काइन्थ्यो। कागजको रङ फेर्दा मात्रै फिर्ता सम्झाउन पर्ची राख्नुको सट्टा त्यही बेला मूल्यको फरक तिरिन्थ्यो। त्यसपछि धेरै पाना सापटी लिनेलाई दिनेले फिर्ता गर्न भनिरहनु परेन। उनको आफ्नै दराजमा बाँकी पर्चीअनुसार अर्को अर्डरमा पाना पहिला पाइन्थ्यो।\nयो लेनदेनमा कागजको पर्ची सापटी उठाउने सानो पहरेदार जस्तो देखिन सक्छ। तर एक कारीगरले त्यसलाई ‘पालो सम्झने कुर्सी’ भने। बस्न ढिलो गर्ने व्यक्तिका लागि साथीहरूले टेबलको छेउमा एउटा सिट खाली राख्छन्। त्यहाँ नबस्दासमेत उनी फर्केपछि बस्ने ठाउँ बाँकी रहन्छ। सापटी लिएर चलाउनेलाई पनि नोक्सान भएन। हतारको काम गर्न महँगो खुला पाना किन्न नपरेकाले कागज दिएर सघाउन सकिने सम्भावना उल्टै जोगियो।\nझगडाको कारण प्रयोगको मात्रा असमान हुनुमा मात्रै खोजिएको भए महिनैपिच्छे चलाउन मिल्ने पानाको सीमा राख्ने प्रस्ताव आउँथ्यो होला। लेखाले देखाएको कुरा एउटै सङ्ख्याका पानाको पनि ती पाना चलाउने अधिकार कुन दिन पाइन्छ भन्नेअनुसार मूल्य फरक हुने रहेछ। साथीहरूबीच खर्च निष्पक्ष रूपमा बाँड्नु भनेको सधैँ उस्तै रकम लेखिएको देखिनु मात्र होइन। आ-आफ्ना परिस्थिति फरक हुँदाहुँदै पनि सहमति भएको समयमा सबैले आफ्नो हिस्सा चलाउन सक्ने व्यवस्था बनाउनु पनि रकम बाँड्ने कामकै भाग हो।"
+          ]
+        },
+        "vi": {
+          "body": [
+            "Ba thợ đóng sách cùng mua một loại giấy màu đặc biệt. Mua cả gói rẻ hơn đặt từng tờ, nhưng lượng giấy họ sử dụng thay đổi theo từng tháng. Cách mua này đôi khi được dẫn làm ví dụ về tình đồng nghiệp thân thiết. Tôi xem sổ sách nửa năm và hỏi họ để tìm hiểu những thỏa thuận thực sự giúp cách làm ấy vận hành.\nTheo sổ lúc đầu, mỗi người trả một phần ba vào ngày gói giấy được giao. Giấy để chung một chỗ, ai cần thì lấy. Khi cả ba dùng số tờ như nhau trong cùng một tháng, không xảy ra thiếu giấy. Có tháng một người được lùi hạn giao việc nên hầu như không dùng giấy. Hai người kia dùng một phần giấy của người ấy. Sang tháng sau, giấy không đủ, và chỉ người ấy phải mua thêm giấy bán lẻ với giá cao. Đó là lý do một người tốn nhiều hơn mặc dù cộng nửa năm lại thì cả ba dùng gần như nhau.\nSau khi bàn bạc, họ vẫn trả đều trước tiền mua, nhưng tạm chia giấy mới về vào ba ngăn kéo. Họ vẫn được lấy giấy còn dư trong ngăn của người khác. Điểm thay đổi là người lấy phải bỏ một thẻ ghi số tờ đã mượn vào ngăn của người kia. Trước khi chia đơn hàng tiếp theo, giấy được trả cho người cho mượn trước theo số ghi trên thẻ. Chỉ khi đổi màu giấy, họ mới thanh toán khoản chênh lệch ngay, thay vì để thẻ lại làm dấu nhắc trả. Từ đó người cho mượn không cần giục người đã mượn nhiều tờ. Số ghi trên thẻ trong ngăn của mình chính là số tờ mình được nhận trước lần sau.\nTấm thẻ thoạt trông như một người gác nhỏ đi đòi nợ. Nhưng một người thợ ví nó như “chiếc ghế nhớ thứ tự”. Những người bạn chừa một chỗ ở bàn cho ai đó đến ngồi muộn. Trong lúc ghế còn trống, chỗ ngồi vẫn được giữ cho người ấy khi quay lại. Người mượn giấy cũng không thiệt. Họ không phải mua lẻ để xoay xở với việc gấp, và vẫn có lý do để chia sẻ giấy cho nhau.\nNếu chỉ quy mâu thuẫn cho lượng dùng không công bằng, giải pháp có lẽ sẽ là đặt giới hạn số tờ mỗi tháng. Nhưng sổ sách cho thấy ngay cả cùng một số tờ, giá trị cũng đổi tùy ngày mà người ta có quyền dùng chúng. Chia chi phí công bằng giữa đồng nghiệp có nghĩa rộng hơn việc các khoản tiền trông bằng nhau trên sổ. Dù công việc mỗi người có lịch khác nhau, họ vẫn phải sắp xếp để ai cũng dùng được phần của mình vào lúc đã hẹn."
+          ]
+        },
+        "ko": {
+          "body": [
+            "제본 기술자 세 사람이 특별한 색상의 종이를 함께 사들인다. 한 묶음으로 사면 낱장으로 주문하는 것보다 싸지만, 쓰는 양은 달마다 다르다. 세 사람의 사이가 좋다는 예로도 소개되는 이 구매 방식이 실제로 어떤 합의에 따라 돌아가는지, 반년 치 장부와 인터뷰를 통해 알아보았다.\n초기의 장부를 보면 묶음이 도착하는 날 세 사람이 3분의 1씩 돈을 냈다. 종이는 한곳에 두고 필요한 사람이 가져갔다. 세 사람이 같은 달에 같은 장수를 쓰는 동안에는 그렇게 해도 모자라지 않았다. 어느 달에 한 사람의 납기가 늦춰져 그 사람은 종이를 거의 쓰지 않았다. 나머지 두 사람이 그 사람 몫을 조금 쓰고 나자 다음 달에는 종이가 모자라 그 사람만 비싼 낱장을 추가로 샀다. 반년을 합하면 세 사람이 거의 같은 장수를 썼는데도 한 사람의 지출이 더 많아진 이유다.\n의논한 끝에 세 사람은 대금을 똑같이 나누어 미리 지불하는 관행을 유지하면서 들어온 종이를 서랍 세 개에 임시로 나누어 두었다. 다른 이의 서랍에 여분이 있으면 거기서 빼 써도 되는 점은 그대로였다. 달라진 것은 가져다 쓴 사람이 빌린 장수가 적힌 표를 상대의 서랍에 넣는다는 점이다. 다음 주문분을 나누기 전에 표에 적힌 장수부터 빌려준 사람에게 돌려준다. 종이 색을 바꿀 때만은 그 표를 아직 갚지 않았다는 표시로 남겨 두지 않고 그 자리에서 차액을 지불한다. 이후 여러 장을 빌려 간 사람에게 빌려준 쪽이 돌려 달라고 재촉할 필요는 없었다. 자기 서랍에 남은 표에 적힌 수량만큼 다음번에 먼저 받을 수 있기 때문이다.\n이 거래에서 종이로 만든 표는 빚을 받아 내는 작은 감시인처럼 보일지도 모른다. 하지만 한 기술자가 든 비유는 ‘순서를 기억하는 의자’였다. 자리에 늦게 오는 사람을 위해 동료들이 탁자 옆에 한 자리를 비워 둔다. 그 사람이 앉아 있지 않아도 돌아왔을 때 앉을 자리는 남는다. 빌려 쓴 사람도 손해를 본 것은 아니다. 급한 작업을 하느라 비싼 낱장으로 버틸 필요가 없어졌으니, 오히려 서로 종이를 융통하고자 하는 마음이 유지됐다.\n갈등의 원인을 사용량의 불공평에만 돌렸다면 월별 사용 장수에 상한선을 두자는 안이 나왔을 것이다. 장부가 보여 준 것은 같은 장수라도 어느 날에 쓸 수 있는 권리로 받느냐에 따라 가치가 달라진다는 점이었다. 동료끼리 공평하게 부담한다는 것은 언제나 같은 금액이 적혀 있다는 겉모습만을 뜻하지 않는다. 각자의 사정이 다른 날들을 보내더라도 약속한 때에 자기 몫을 쓸 수 있는 방식을 마련하는 일도 대금을 나누는 일에 들어간다."
+          ]
+        },
+        "id": {
+          "body": [
+            "Tiga penjilid buku membeli kertas berwarna khusus secara bersama-sama. Membeli satu pak lebih murah daripada memesan lembar demi lembar, tetapi jumlah yang mereka gunakan berbeda setiap bulan. Cara membeli ini kadang disebut sebagai contoh keakraban mereka. Kami melihat catatan enam bulan dan mewawancarai mereka untuk mengetahui kesepakatan yang sebenarnya menjalankan sistem tersebut.\nPada catatan awal, ketiganya membayar masing-masing sepertiga saat paket tiba. Kertas ditempatkan di satu lokasi dan diambil oleh orang yang menggunakannya. Selama ketiganya menggunakan jumlah yang sama pada bulan yang sama, mereka tidak kekurangan. Pada suatu bulan, tenggat salah seorang diundur sehingga ia hampir tidak memakai kertas. Dua orang lain memakai sebagian bagiannya. Bulan berikutnya, kertas habis dan hanya orang yang tadi itu yang harus menambah kertas dengan harga eceran yang mahal. Itulah sebabnya pengeluaran salah seorang lebih besar, padahal selama enam bulan ketiganya memakai hampir sama banyaknya.\nSetelah berdiskusi, mereka tetap membagi harga beli dan membayar di muka, tetapi kertas yang tiba dibagi sementara ke tiga laci. Setiap orang tetap boleh mengambil kelebihan dari laci orang lain. Bedanya, orang yang mengambil kertas memasukkan kartu yang mencantumkan jumlah pinjaman ke laci pemiliknya. Sebelum pesanan berikutnya dibagi, jumlah sesuai kartu dikembalikan lebih dahulu kepada pemberi pinjaman. Hanya ketika mengganti warna kertas, mereka tidak memakai kartu sebagai pengingat pengembalian, tetapi membayar selisihnya saat itu juga. Setelah itu, pihak yang meminjamkan tidak lagi perlu mengingatkan orang yang meminjam banyak lembar. Saat pembagian berikutnya, ia akan lebih dulu menerima sejumlah lembar sesuai kartu di lacinya.\nDalam hubungan ini, kartu kertas mungkin tampak seperti penjaga kecil yang menagih utang. Namun, salah seorang penjilid menyebutnya «kursi yang mengingat giliran». Teman-teman menyisakan satu kursi di dekat meja untuk orang yang terlambat duduk. Meskipun kursi belum diduduki, tempatnya tetap ada saat ia kembali. Pihak yang meminjam pun tidak dirugikan. Karena ia tidak perlu mengandalkan pembelian eceran untuk pekerjaan mendesak, kemungkinan saling membantu dengan berbagi kertas justru tetap terjaga.\nJika penyebab konflik hanya dicari pada ketidakadilan jumlah pemakaian, mungkin usulnya berupa batas jumlah lembar setiap bulan. Catatan tadi menunjukkan bahwa jumlah lembar yang sama memiliki nilai berbeda menurut kapan orang berhak menggunakannya. Membagi beban secara adil tidak sekadar berarti angka yang tercatat selalu sama. Mengatur agar setiap orang bisa memakai bagiannya pada waktu yang dijanjikan, meskipun keadaan mereka berbeda dari hari ke hari, juga merupakan bagian dari pekerjaan berbagi biaya."
+          ]
+        },
+        "th": {
+          "body": [
+            "ช่างเข้าเล่มสามคนซื้อกระดาษสีพิเศษร่วมกัน ซื้อเป็นห่อถูกกว่าสั่งทีละแผ่น แต่แต่ละเดือนทั้งสามคนใช้ไม่เท่ากัน วิธีซื้อนี้บางครั้งถูกยกเป็นตัวอย่างว่าทั้งสามสนิทกัน เราจึงใช้สมุดบัญชีหกเดือนและการสัมภาษณ์มาศึกษาว่าจริง ๆ แล้วพวกเขาตกลงกันอย่างไร\nในบัญชีช่วงแรก ทั้งสามจ่ายคนละหนึ่งในสามในวันที่ห่อกระดาษมาถึง แล้ววางกระดาษไว้จุดเดียว ใครจะใช้ก็หยิบไป เมื่อทุกคนใช้จำนวนเท่ากันในเดือนเดียวกันก็ไม่มีของขาด เดือนหนึ่งกำหนดส่งงานของคนหนึ่งเลื่อนออกไป เขาจึงแทบไม่ได้ใช้กระดาษ อีกสองคนหยิบส่วนของเขาไปใช้เล็กน้อย พอเดือนต่อมากระดาษไม่พอ มีเพียงเขาที่ต้องซื้อกระดาษแยกแผ่นราคาแพงมาเพิ่ม ด้วยเหตุนี้ แม้ยอดใช้สะสมครึ่งปีของทั้งสามเกือบเท่ากัน แต่คนหนึ่งกลับจ่ายมากกว่า\nหลังคุยกัน ทั้งสามยังคงหารค่าใช้จ่ายจ่ายล่วงหน้าเหมือนเดิม แต่แบ่งกระดาษที่มาถึงไว้ในลิ้นชักสามช่องเป็นการชั่วคราว คนอื่นยังหยิบกระดาษที่เหลือในลิ้นชักของเพื่อนได้เหมือนก่อน สิ่งที่เปลี่ยนคือคนที่หยิบจะใส่ป้ายระบุจำนวนแผ่นที่ยืมไว้ในลิ้นชักของเจ้าของ ก่อนแบ่งกระดาษที่สั่งรอบถัดไป จะคืนให้ผู้ให้ยืมตามจำนวนบนป้ายก่อน เฉพาะเมื่อเปลี่ยนสีกระดาษเท่านั้น พวกเขาจะไม่ใช้ป้ายเป็นเครื่องเตือนให้คืนภายหลัง แต่จะจ่ายส่วนต่างทันที หลังจากนั้น ผู้ให้ยืมไม่ต้องทวงจากคนที่ยืมหลายแผ่น เพราะตนจะได้สิทธิ์รับก่อนตามจำนวนที่ระบุบนป้ายในลิ้นชัก\nในการแลกเปลี่ยนแบบนี้ ป้ายกระดาษอาจดูเหมือนผู้คุมตัวเล็ก ๆ ที่คอยทวงหนี้ แต่ช่างคนหนึ่งเปรียบว่าเป็น “เก้าอี้ที่จำคิวได้” เพื่อนร่วมงานเว้นเก้าอี้ไว้ข้างโต๊ะให้คนที่มานั่งทีหลัง ถึงตอนนี้จะยังไม่มีคนนั่ง ที่นั่งสำหรับเขาตอนกลับมาก็ยังอยู่ คนที่ยืมไปใช้ก็ไม่ได้เสียประโยชน์ เพราะสามารถทำงานด่วนได้โดยไม่ต้องซื้อกระดาษแยกแผ่นมาแก้ขัด ความต้องการที่จะช่วยแบ่งกระดาษให้กันจึงยังคงอยู่\nถ้ามองว่าต้นเหตุความขัดแย้งอยู่เพียงที่ปริมาณการใช้ไม่เป็นธรรม ก็คงเสนอให้จำกัดจำนวนแผ่นในแต่ละเดือน แต่สิ่งที่สมุดบัญชีบอกคือแม้จะมีจำนวนแผ่นเท่ากัน มูลค่าก็เปลี่ยนไปตามวันที่แต่ละคนได้รับสิทธิ์ใช้ การแบ่งภาระอย่างยุติธรรมในหมู่เพื่อนไม่ได้มีเพียงการเขียนยอดเท่ากันทุกครั้ง การสร้างวิธีให้ทุกคนใช้ส่วนของตนตามเวลาที่ตกลงกันแม้แต่ละคนจะมีสถานการณ์ต่างกันในแต่ละวัน ก็เป็นส่วนหนึ่งของการแบ่งค่าใช้จ่าย"
+          ]
+        },
+        "hi": {
+          "body": [
+            "किताबों की जिल्द बनाने वाले तीन कारीगर एक ख़ास रंग का काग़ज़ मिलकर खरीदते हैं। एक-एक पन्ना मँगाने से एक पैकेट खरीदना सस्ता पड़ता है, लेकिन हर महीने इस्तेमाल की मात्रा बदलती है। कभी उनके मेल-जोल का उदाहरण बताकर इस साझा खरीद की चर्चा होती है। हमने छह महीनों के हिसाब और बातचीत से जाँचा कि वास्तव में यह व्यवस्था किन समझौतों के तहत चलती है।\nशुरू के हिसाब में पैकेट आने के दिन तीनों एक-तिहाई हिस्सा देते थे। काग़ज़ एक जगह रखा जाता और जिसे ज़रूरत पड़ती वह उसमें से ले जाता। जब तक तीनों एक ही महीने में समान संख्या में पन्ने लेते रहे, कमी नहीं हुई। एक महीने एक कारीगर को काम की समय-सीमा बढ़ जाने से काग़ज़ की ज़रूरत लगभग नहीं पड़ी। बाकी दोनों ने उसके हिस्से का थोड़ा काग़ज़ ले लिया। अगले महीने काग़ज़ कम पड़ गया और उसी व्यक्ति को महँगे दाम पर खुले पन्ने खरीदने पड़े। इसी वजह से छह महीनों में लगभग बराबर पन्ने इस्तेमाल करने के बावजूद एक का खर्च ज़्यादा हो गया।\nबातचीत के बाद तीनों ने पहले से पैसे बराबर बाँटकर देने की आदत रखी, लेकिन आए हुए पन्ने कुछ समय के लिए तीन दराज़ों में बाँट दिए। किसी और की दराज़ में बचा काग़ज़ लेने की छूट भी पहले जैसी रही। बदलाव यह था कि काग़ज़ लेने वाला दूसरे की दराज़ में उधार के पन्नों की संख्या लिखी पर्ची रखता। अगला ऑर्डर बाँटने से पहले पर्ची के हिसाब से पन्ने उधार देने वाले को लौटते। सिर्फ़ काग़ज़ का रंग बदलने पर पर्ची को लौटाना याद दिलाने के लिए रखने के बजाय उसी समय कीमत का फ़र्क़ चुकाया जाता। फिर उधार देने वाले को कई पन्ने लेने वाले से लौटाने की माँग नहीं करनी पड़ी। उसकी अपनी दराज़ में रखी पर्चियों के हिसाब से अगले बँटवारे में उसे पहले पन्ने मिलने थे।\nइस व्यवस्था में काग़ज़ की पर्ची उधार वसूलने वाला छोटा चौकीदार लग सकती है। लेकिन एक कारीगर ने उसे ‘बारी याद रखने वाली कुर्सी’ कहा। जो देर से बैठने आए, उसके लिए साथी मेज़ के पास एक जगह खाली रखते हैं। उसके बैठे न होने पर भी उसके वापस आने की जगह बनी रहती है। उधार लेकर काग़ज़ इस्तेमाल करने वाले का भी कोई नुकसान नहीं हुआ। उसे ज़रूरी काम के लिए महँगे खुले पन्नों का सहारा नहीं लेना पड़ा और काग़ज़ बाँटकर एक-दूसरे की मदद करने की इच्छा भी बची रही।\nअगर झगड़े का कारण केवल इस्तेमाल की मात्रा का अन्याय मानते, तो हर महीने पन्नों की अधिकतम संख्या तय करने की योजना बनती। हिसाब से यह पता चला कि समान संख्या में पन्ने भी इस पर अलग मूल्य रखते हैं कि उनके उपयोग का अधिकार किस दिन मिलता है। साथियों के बीच बोझ का न्यायपूर्ण बँटवारा केवल हर बार बराबर रकम दर्ज होने का मामला नहीं है। अपनी-अपनी परिस्थितियाँ अलग होने पर भी तय समय पर हर कोई अपना हिस्सा इस्तेमाल कर सके, ऐसी व्यवस्था बनाना भी खर्च बाँटने का हिस्सा है।"
+          ]
+        },
+        "bn": {
+          "body": [
+            "তিনজন বই বাঁধাইয়ের কারিগর মিলে বিশেষ রঙের কাগজ কেনেন। খুচরো একেকটি শিট আনানোর চেয়ে এক প্যাকেট কিনলে সস্তা পড়ে, তবে ব্যবহারের পরিমাণ মাসে মাসে বদলায়। এই কেনার পদ্ধতিকে কখনো তাঁদের মিলমিশের উদাহরণ হিসেবে তুলে ধরা হয়। বাস্তবে কেমন বন্দোবস্তে তা চলে, ছয় মাসের হিসাবের খাতা ও কথাবার্তা থেকে তা খতিয়ে দেখা হলো।\nপ্রথম দিকের খাতায় দেখা গেল, প্যাকেট আসার দিন তিনজনেই এক-তৃতীয়াংশ করে টাকা দিতেন। কাগজ এক জায়গায় থাকত, যাঁর দরকার তিনি নিয়ে যেতেন। একই মাসে তিনজন সমান সংখ্যক শিট ব্যবহার করলে তাতে কোনো ঘাটতি হতো না। এক মাসে একজনের কাজ জমা দেওয়ার সময় পিছিয়ে গেল, তিনি প্রায় কাগজ ব্যবহারই করলেন না। অন্য দুজন তাঁর ভাগ থেকে কিছু নিলেন। পরের মাসে কাগজ কম পড়লে শুধু সেই একজনই বেশি দামের খুচরো কাগজ কিনতে বাধ্য হলেন। ছয় মাস জুড়ে তিনজন প্রায় সমান সংখ্যক শিট ব্যবহার করলেও এই কারণেই একজনের খরচ বেশি হলো।\nআলোচনার পর তিনজন কাগজের দাম সমান ভাগ করে আগেই মেটানোর অভ্যাস রাখলেন। আসা কাগজ সাময়িকভাবে তিনটি ড্রয়ারে ভাগ হলো। অন্যের ড্রয়ারে বাড়তি থাকলে সেখান থেকে নেওয়ার নিয়মটিও রইল। বদল হলো এই যে, যিনি নেবেন, তিনি যতটি শিট ধার নিয়েছেন তার হিসাব লেখা একটি কাগজের টোকেন অন্যজনের ড্রয়ারে রাখবেন। পরের অর্ডারের কাগজ ভাগ করার আগে টোকেনে লেখা সংখ্যক শিট প্রথমেই ধারদাতাকে ফেরত দেওয়া হবে। কাগজের রং বদলানোর সময়ই শুধু টোকেনকে বাকি ফেরতের চিহ্ন হিসেবে রেখে না দিয়ে দামের পার্থক্য তখনই মিটিয়ে দেওয়া হয়। তারপর অনেকগুলো শিট ধার নিয়েছেন এমন কাউকেও ধারদাতার আর তাগাদা দিতে হয়নি। কারণ নিজের ড্রয়ারে থাকা টোকেন অনুযায়ী পরের বার তার প্রাপ্য আগে পাওয়া যায়।\nএই লেনদেনে কাগজের টোকেনকে ঋণ আদায়ে বসানো ছোট প্রহরীর মতো মনে হতে পারে। কিন্তু একজন কারিগর তুলনা করেছিলেন ‘কার পালা মনে রাখা একটি চেয়ার’-এর সঙ্গে। বসতে দেরি হচ্ছে যাঁর, সঙ্গীরা তাঁর জন্য টেবিলের পাশে একটি আসন খালি রাখেন। সেখানে বসে না থাকার সময়ও, ফিরে এলে তাঁর বসার জায়গাটি থেকে যায়। যিনি ধার নিয়ে কাগজ ব্যবহার করেছেন, তিনিও ক্ষতিগ্রস্ত হননি। জরুরি কাজ সামলাতে তাঁকে খুচরো কাগজ কিনতে হয়নি বলে একে অপরকে কাগজ জোগানোর ইচ্ছাই বরং বজায় রইল।\nবিরোধের কারণ শুধু কে কত কাগজ ব্যবহার করেন সেই অসমতায় খুঁজলে, প্রতি মাসে শিটের সংখ্যার সীমা বেঁধে দেওয়ার প্রস্তাব আসত। কিন্তু খাতা দেখাল, শিটের সংখ্যা সমান হলেও কোন দিনে তা ব্যবহারের অধিকার মিলবে, তার ওপর তার মূল্য বদলায়। সঙ্গীদের মধ্যে ন্যায্যভাবে ব্যয় বহন করার মানে শুধু খাতায় সব সময় একই অঙ্ক লেখা থাকা নয়। বিভিন্ন দিনে প্রত্যেকের পরিস্থিতি বদলালেও যে সময়ের কথা ঠিক হয়েছে, সে সময় নিজের ভাগ ব্যবহার করা যাবে এমন ব্যবস্থা তৈরি করাও দাম ভাগ করার কাজের অংশ।"
+          ]
+        },
+        "my": {
+          "body": [
+            "စာအုပ်ချုပ်သမား သုံးဦးက အထူးအရောင်ရှိသော စက္ကူကို စုပေါင်းဝယ်ယူကြသည်။ တစ်ထုပ်လိုက် ဝယ်လျှင် တစ်ရွက်စီ မှာသည်ထက် ဈေးချိုသည်။ သို့သော် သုံးစွဲသည့်ပမာဏက လစဉ်ကွာသည်။ သုံးဦး အချင်းချင်း ရင်းနှီးပုံပြသည့် ဥပမာအဖြစ် တစ်ခါတစ်ရံ ပြောကြသော ဤဝယ်ယူနည်းသည် လက်တွေ့တွင် မည်သည့် သဘောတူညီချက်များအတိုင်း လည်ပတ်သည်ကို ခြောက်လစာ စာရင်းနှင့် မေးမြန်းချက်များအရ လေ့လာခဲ့သည်။\nအစပိုင်း စာရင်းတွင် စက္ကူထုပ်ရောက်လာသည့်နေ့က သုံးဦးစလုံး သုံးပုံတစ်ပုံစီ ပေးသည်။ စက္ကူကို တစ်နေရာတည်းတွင် ထားပြီး သုံးမည့်သူက ယူသွားသည်။ သုံးဦးစလုံး တစ်လတည်း ရွက်ရေတူ သုံးနေစဉ်တွင် ပြတ်လပ်မှု မရှိခဲ့ပါ။ တစ်လ၌ တစ်ဦး၏ အလုပ်ပို့ရက် နောက်ကျသွားသဖြင့် စက္ကူ မဆိုစလောက်သာ သုံးခဲ့သည်။ အခြားနှစ်ဦးက ထိုသူ့အပိုင်းမှ အနည်းငယ် သုံးလိုက်သောအခါ နောက်လတွင် စက္ကူ မလောက်တော့ဘဲ ထိုတစ်ဦးတည်း ဈေးကြီးသော တစ်ရွက်ချင်းရောင်းသည့် စက္ကူကို ထပ်ဝယ်ခဲ့ရသည်။ ခြောက်လပေါင်းလျှင် သုံးဦး၏ စက္ကူသုံးစွဲမှုမှာ အတော်တူသော်လည်း တစ်ဦးတည်းက ပိုငွေကုန်ခဲ့သည်မှာ ယင်းကြောင့်ပင် ဖြစ်သည်။\nဆွေးနွေးပြီးနောက် သုံးဦးက ကုန်ကျငွေကို အညီအမျှ ကြိုပေးသည့် အလေ့အထကို ဆက်ထားကာ ရောက်လာသော စက္ကူကို အံဆွဲသုံးခုထဲ ယာယီ ခွဲထည့်ခဲ့သည်။ အခြားတစ်ဦး၏ အံဆွဲထဲတွင် ပိုနေသော စက္ကူကို ယူသုံးနိုင်ခြင်းက မပြောင်းလဲပါ။ ပြောင်းသွားသည်မှာ ယူသူက ယူခဲ့သည့် အရွက်ရေကို ရေးထားသော ကတ်ကို တစ်ဖက်လူ၏ အံဆွဲထဲ ထည့်ပေးခြင်းဖြစ်သည်။ နောက်ထပ်ရောက်လာသော ပစ္စည်းများ မဝေမီ ကတ်ပါ အရွက်ရေအတိုင်း စက္ကူချေးပေးသူအား အရင်ပြန်ပေးသည်။ စက္ကူအရောင် ပြောင်းသည့်အခါတွင်သာ ကတ်ကို စက္ကူပြန်ပေးရန် သတိပေးချက်အဖြစ် မထားဘဲ ကွာဟငွေကို ချက်ချင်း ပေးချေသည်။ ထို့နောက် စက္ကူအရွက်များစွာ ယူထားသူကို ချေးပေးသူက ပြန်ပေးရန် မနှိုးဆော်ရတော့ပေ။ မိမိအံဆွဲထဲ ကျန်သည့် ကတ်ပါ အရေအတွက်အတိုင်း နောက်တစ်ခါ ဦးစားပေး လက်ခံရသောကြောင့် ဖြစ်သည်။\nဤအပေးအယူ၌ စက္ကူကတ်ကို အကြွေး လိုက်တောင်းသော ကင်းစောင့်လေးတစ်ယောက်နှင့် တူသည်ဟု ထင်နိုင်သည်။ သို့သော် စာအုပ်ချုပ်သမားတစ်ဦးက “အလှည့်ကို မှတ်ထားသော ကုလားထိုင်” ဟု တင်စားခဲ့သည်။ နောက်ကျမှ လာထိုင်မည့်သူအတွက် အဖော်များက စားပွဲဘေးတွင် ထိုင်ခုံတစ်ခုံ ချန်ထားပေးသည်။ မထိုင်ရသေးချိန်မှာပင် သူပြန်ရောက်လာသည့်အခါ ထိုင်ရမည့် နေရာက ရှိနေသည်။ ချေးယူသုံးသူအတွက်လည်း ဆုံးရှုံးနစ်နာသည်တော့ မဟုတ်ပါ။ အရေးပေါ်အလုပ်အတွက် တစ်ရွက်ချင်း ဝယ်ပြီး ဖြေရှင်းရန် မလိုခဲ့သောကြောင့် စက္ကူကို အချင်းချင်း အဆင်ပြေသလို မျှသုံးလိုသော ရည်ရွယ်ချက်ကိုပင် ဆက်လက်ထိန်းထားနိုင်ခဲ့သည်။\nပဋိပက္ခ၏ အကြောင်းရင်းကို သုံးစွဲမှုပမာဏ မမျှတခြင်းတစ်ခုတည်းဟု ရှာခဲ့လျှင် လစဉ် အရွက်ရေကို ကန့်သတ်ရန် အကြံပြုဖြစ်မည်။ စာရင်းက ပြောနေသည်မှာ အရွက်ရေတူလျှင်ပင် ဘယ်နေ့တွင် သုံးခွင့်ရသလဲဆိုသည်နှင့်အမျှ တန်ဖိုးက ပြောင်းလဲတတ်ခြင်းဖြစ်သည်။ အဖော်များကြား မျှတစွာ ဝန်ခွဲယူခြင်းသည် စာရင်းတွင် အမြဲ တူညီသောငွေပမာဏ ရေးထားသလို မြင်ရရုံမျှ မဟုတ်ပါ။ နေ့ရက်အလိုက် အခြေအနေချင်း မတူလျှင်ပင် ကတိပြုထားသည့်အချိန်တွင် မိမိအပိုင်းကို အသုံးပြုနိုင်စေမည့် စနစ် ဖန်တီးခြင်းလည်း ငွေခွဲပေးသည့် အလုပ်ထဲတွင် ပါဝင်သည်။"
+          ]
+        },
+        "zh": {
+          "body": [
+            "三位装订工匠合购一种特制色纸。整包比一张张订购便宜，但他们每个月的用量都不同。人们有时用这种买法说明三人的关系好。我查看了半年的账本并访问他们，想知道其中实际遵循着怎样的约定。\n早期账本记载，整包纸到手当天，三人各付三分之一。纸集中放在一起，谁要用谁就取。三人在同一个月用同样多时，纸从来够用。有一个月，其中一人的交货期推迟，几乎没用纸。另两人用了他的一些纸，次月纸不够了，只有这位延期的人不得不以较高的单张价格补买。半年算下来，三人用的张数几乎相同，其中一人的开支却较大，原因就在这里。\n商量之后，他们保留了先平摊货款的习惯，把到货的纸暂时放进三个抽屉。谁都仍可从有余纸的别人的抽屉里取用。改动是，取纸的人要把写有借用张数的签条放进对方抽屉。在分配下一次到货的纸之前，先按签条上的张数把纸还给出借人。只有换纸色时才当场结算差额，不再留签条提醒还纸。之后，出借人无须催那些借了许多张的同伴还纸，因为下次他能按自己抽屉里的签条所记的数目优先领取。\n这些签条看起来可能像个讨债的小看守。但一位工匠把它比作“一把记得轮到谁的椅子”。同伴们在桌旁给来得晚的人空出一个座位。这个人还没坐下，回来时的位置也仍然在。借纸的人也没有吃亏，他们不用为了赶工而临时高价买散张，彼此调剂用纸的意愿反而得以保留。\n如果只把冲突归结为用量不公，想出的办法大概是限制每月张数。但账本说的是，即使张数相同，什么时候能拿到使用权也会改变它的价值。伙伴之间公平分担，不能只看账面数字是否相等。各人的工作进度不一样时，也能让大家在约定的时间用到自己的份额，这同样是分摊费用时该安排好的事。"
+          ]
+        },
+        "zh2": {
+          "body": [
+            "三位裝訂工匠合購一種特製色紙。整包比一張張訂購便宜，但他們每個月的用量都不同。人們有時用這種買法說明三人的關係好。我檢視了半年的賬本並訪問他們，想知道其中實際遵循著怎樣的約定。\n早期賬本記載，整包紙到手當天，三人各付三分之一。紙集中放在一起，誰要用誰就取。三人在同一個月用同樣多時，紙從來夠用。有一個月，其中一人的交貨期推遲，幾乎沒用紙。另兩人用了他的一些紙，次月紙不夠了，只有這位延期的人不得不以較高的單張價格補買。半年算下來，三人用的張數幾乎相同，其中一人的開支卻較大，原因就在這裡。\n商量之後，他們保留了先平攤貨款的習慣，把到貨的紙暫時放進三個抽屜。誰都仍可從有餘紙的別人的抽屜裡取用。改動是，取紙的人要把寫有借用張數的籤條放進對方抽屜。在分配下一次到貨的紙之前，先按籤條上的張數把紙還給出借人。只有換紙色時才當場結算差額，不再留籤條提醒還紙。之後，出借人無須催那些借了許多張的同伴還紙，因為下次他能按自己抽屜裡的籤條所記的數目優先領取。\n這些籤條看起來可能像個討債的小看守。但一位工匠把它比作“一把記得輪到誰的椅子”。同伴們在桌旁給來得晚的人空出一個座位。這個人還沒坐下，回來時的位置也仍然在。借紙的人也沒有吃虧，他們不用為了趕工而臨時高價買散張，彼此調劑用紙的意願反而得以保留。\n如果只把衝突歸結為用量不公，想出的辦法大概是限制每月張數。但賬本說的是，即使張數相同，什麼時候能拿到使用權也會改變它的價值。夥伴之間公平分擔，不能只看賬面數字是否相等。各人的工作進度不一樣時，也能讓大家在約定的時間用到自己的份額，這同樣是分攤費用時該安排好的事。"
           ]
         }
-      ]
+      }
     },
     {
       "id": "N1-D-U-0010",
@@ -920,7 +1853,108 @@
           ],
           "evidence": [
             "初めに出会った形が次に見る形への問いを作り、その問いを持ったまま足を運べるとき"
-          ]
+          ],
+          "i18n": {
+            "en": {
+              "q": "Which display of another work applies the writer’s idea?",
+              "choices": [
+                "For people looking at marks left on a vessel after it was made, have them first learn the order in which the work was done, starting with the earliest step.",
+                "Put visitors where they can see the greatest area of the vessel all at once from a distance.",
+                "Point out the angle chosen by the person who knows the vessel best so that every visitor can remember the shape from that spot.",
+                "Set the vessel’s plinth at a height that lets people who want to follow a line along the rim look down to see where it leads at the base."
+              ]
+            },
+            "ne": {
+              "q": "लेखकको विचार अर्को रचनाको प्रदर्शनीमा लागू गरेको उदाहरण कुन हो?",
+              "choices": [
+                "भाँडो बनिसकेपछि लगाइएको चिह्नमा ध्यान दिने दर्शकलाई पहिले निर्माणको पुरानो क्रम याद गर्न लगाइयो।",
+                "सिङ्गो भाँडो टाढाबाट एकैपटक देख्ने गरी राखेर सबैभन्दा ठूलो भाग देखिने ठाउँमा दर्शक भेला गराइयो।",
+                "भाँडोको सबैभन्दा जानकार व्यक्तिले छानेको कोण देखाएर सबै दर्शकलाई त्यही स्थानबाट त्यसको आकार सम्झन मिल्ने बनाइयो।",
+                "भाँडोको मुखमा चलेको धर्सो कहाँसम्म पुग्छ भनेर पछ्याउन चाहने व्यक्तिले पिँधतिर नजर लैजान सक्ने उचाइमा आधार राखियो।"
+              ]
+            },
+            "vi": {
+              "q": "Cách trưng bày tác phẩm khác nào vận dụng ý tưởng của tác giả?",
+              "choices": [
+                "Để người xem chú ý các dấu xuất hiện sau khi chế tác đồ đựng, cho họ ghi nhớ trước thứ tự chế tác từ bước cũ nhất.",
+                "Tập trung khách ở nơi nhìn từ xa có thể thấy toàn bộ vật đựng cùng lúc với phần hiện ra lớn nhất.",
+                "Chỉ góc nhìn do người hiểu món đồ nhất chọn để mọi khách có thể nhớ hình dáng từ đó.",
+                "Chỉnh độ cao của bệ sao cho người muốn biết đường chạy quanh miệng vật đựng dẫn đi đâu có thể đưa mắt xuống phía đáy."
+              ]
+            },
+            "ko": {
+              "q": "글쓴이의 생각을 다른 작품의 전시에 살린 예는 어느 것인가?",
+              "choices": [
+                "그릇을 만든 뒤 붙은 자국에 주목하는 사람을 위해 제작된 순서를 오래된 것부터 먼저 익히게 했다.",
+                "멀리서 그릇 전체가 한꺼번에 눈에 들어오도록 하고, 보이는 부분이 가장 많은 위치에 관람객을 모았다.",
+                "그릇을 가장 자세히 아는 사람이 고른 각도를 알려 주어 모든 관람객이 그 자리에서 형태를 기억하게 했다.",
+                "그릇의 입구를 따라 난 선이 어디로 이어지는지 따라가 보고 싶은 사람이 바닥 쪽으로 시선을 옮길 수 있도록 받침대 높이를 맞췄다."
+              ]
+            },
+            "id": {
+              "q": "Manakah contoh penerapan gagasan penulis saat memamerkan karya lain?",
+              "choices": [
+                "Untuk orang yang memperhatikan tanda yang ditambahkan setelah wadah selesai dibuat, mereka terlebih dahulu diminta menghafal urutan tahun pembuatannya.",
+                "Seluruh wadah dibuat terlihat sekaligus dari jauh dan pengunjung dikumpulkan di titik yang memperlihatkan bagian terbanyak.",
+                "Sudut pandang pilihan ahli wadah ditunjukkan agar semua pengunjung bisa mengingat bentuknya dari posisi tersebut.",
+                "Tinggi alas disesuaikan agar orang yang ingin mengikuti ke mana garis pada bibir wadah berlanjut dapat melihat ke arah bagian bawahnya."
+              ]
+            },
+            "th": {
+              "q": "ข้อใดเป็นตัวอย่างของการนำแนวคิดของผู้เขียนไปใช้จัดแสดงผลงานชิ้นอื่น",
+              "choices": [
+                "ให้คนที่สนใจรอยซึ่งเกิดหลังทำภาชนะเสร็จจดจำลำดับอายุการผลิตก่อน",
+                "จัดให้มองเห็นภาชนะทั้งใบได้พร้อมกันจากไกล ๆ แล้วรวมผู้ชมไว้ตรงที่เห็นพื้นที่ผิวมากที่สุด",
+                "แสดงมุมที่ผู้รู้เรื่องภาชนะดีที่สุดเลือก เพื่อให้ผู้ชมทุกคนจดจำรูปทรงจากจุดนั้น",
+                "ปรับความสูงของแท่นให้คนที่อยากตามดูว่าเส้นบนปากภาชนะไปจบที่ไหนสามารถเลื่อนสายตาลงไปดูก้นภาชนะได้"
+              ]
+            },
+            "hi": {
+              "q": "लेखक का विचार किसी दूसरी कला-रचना की प्रदर्शनी में लागू करने का कौन-सा उदाहरण है?",
+              "choices": [
+                "बर्तन बनने के बाद लगाए गए निशान में रुचि रखने वालों को पहले निर्माण का पुराना क्रम याद करवाया गया।",
+                "बर्तन का पूरा आकार एक बार में दूर से दिखे, ऐसा रखा और दर्शकों को वहाँ इकट्ठा किया जहाँ अधिकतम हिस्सा दिखता था।",
+                "बर्तन के सबसे बड़े जानकार के चुने कोण को बताया, ताकि हर दर्शक उसी जगह से आकृति याद कर सके।",
+                "चबूतरे की ऊँचाई ऐसी रखी कि बर्तन के मुँह पर खिंची रेखा आगे कहाँ जाती है, यह जानने वाला नीचे की ओर भी नज़र डाल सके।"
+              ]
+            },
+            "bn": {
+              "q": "অন্য একটি শিল্পকর্ম প্রদর্শনে লেখকের ধারণা কাজে লাগানোর উদাহরণ কোনটি?",
+              "choices": [
+                "পাত্র তৈরির পর লেগে যাওয়া চিহ্নে যাঁরা নজর দেন, তাঁদের আগে কোনটি কত পুরোনো সেই উৎপাদনক্রম মুখস্থ করানো হলো।",
+                "পাত্রটির পুরোটাই যেন দূর থেকে একবারে চোখে পড়ে, সে ব্যবস্থা করে সবচেয়ে বেশি অংশ দেখা যায় এমন জায়গায় দর্শকদের জড়ো করা হলো।",
+                "পাত্রটি সবচেয়ে ভালো চেনেন যিনি, তাঁর বাছা কোণটি দেখানো হলো, যাতে সব দর্শক সেই অবস্থান থেকে আকৃতিটি মনে রাখতে পারেন।",
+                "পাত্রের মুখ বরাবর যাওয়া রেখার শেষ দেখতে চান যাঁরা, তাঁদের চোখ যেন তলার দিকে যেতে পারে এমন উচ্চতায় বেদি বসানো হলো।"
+              ]
+            },
+            "my": {
+              "q": "အခြားပစ္စည်းတစ်ခု ပြသရာတွင် စာရေးသူ၏ အမြင်ကို အသုံးချသည့် ဥပမာမှာ မည်သည်နည်း။",
+              "choices": [
+                "အိုးပြုလုပ်ပြီးမှ ထင်လာသော အမှတ်အသားကို အာရုံစိုက်သူများအတွက် အိုးများ ပြုလုပ်ခဲ့သည့် ရှေးကျသောအစဉ်ကို အရင် မှတ်သားစေသည်။",
+                "အိုးတစ်ခုလုံးကို အဝေးမှ တစ်ချက်ကြည့်ရုံနှင့် မြင်စေပြီး အများဆုံးမြင်ရသည့် နေရာ၌ ကြည့်သူများကို စုစေသည်။",
+                "အိုးအကြောင်း အသိအများဆုံးသူ ရွေးသည့်ထောင့်ကို ညွှန်ပြပြီး ကြည့်သူတိုင်း ထိုနေရာမှ ပုံသဏ္ဌာန်ကို မှတ်မိစေသည်။",
+                "အိုးနှုတ်ခမ်းမှ မျဉ်း၏ အဆုံးကို လိုက်ကြည့်ချင်လာသူက အိုးအောက်ခြေဘက်သို့ အကြည့်ရွှေ့နိုင်သည့် အမြင့်အတိုင်း စင်ညှိပေးသည်။"
+              ]
+            },
+            "zh": {
+              "q": "哪一种其他作品的展示体现了作者的想法？",
+              "choices": [
+                "为了让人注意到器皿做成后留下的印记，先请他们按时间从早到晚记住制作顺序。",
+                "让观众站到能从远处一眼看全器皿、可见部分最大的地方。",
+                "标出最了解器皿的人选的角度，让每位观众都从该处记住它的形状。",
+                "把底座调到恰当的高度，让对器口线条的走向产生好奇的人能把目光移向底部。"
+              ]
+            },
+            "zh2": {
+              "q": "哪一種其他作品的展示體現了作者的想法？",
+              "choices": [
+                "為了讓人注意到器皿做成後留下的印記，先請他們按時間從早到晚記住製作順序。",
+                "讓觀眾站到能從遠處一眼看全器皿、可見部分最大的地方。",
+                "標出最瞭解器皿的人選的角度，讓每位觀眾都從該處記住它的形狀。",
+                "把底座調到恰當的高度，讓對器口線條的走向產生好奇的人能把目光移向底部。"
+              ]
+            }
+          }
         },
         {
           "id": "N1-D-U-0010-q2",
@@ -941,7 +1975,108 @@
           "evidence": [
             "台を回した彼自身が、今度は顔を見るために壁際まで来て立ち往生した。",
             "顔は最初の案のまま入口に向け、台を窓寄りに引き出した。"
-          ]
+          ],
+          "i18n": {
+            "en": {
+              "q": "After trying out changes to the plinth together, how did they finally display the sculpture?",
+              "choices": [
+                "Because too many people walked around to the face, they turned the plinth to show the back first and restored the original distance.",
+                "They restored the face to the direction in which it was seen on entering, then moved the plinth so people could walk around the shoulder from the face.",
+                "They kept the sculpture by the wall and moved the bench toward the window so the front outline would be clear.",
+                "They chose a direction that showed both sides at once and kept the bench only where visitors could get that view."
+              ]
+            },
+            "ne": {
+              "q": "सहकर्मीसँग आधार सारेर हेरेपछि अन्त्यमा मूर्ति कसरी देखाइयो?",
+              "choices": [
+                "दर्शक अनुहारतिर धेरै घुमेकाले ढोकाबाट पहिले पछाडिको भाग देखिने गरी आधार घुमाएर दूरी पुरानै बनाइयो।",
+                "भित्र पस्नासाथ देखिने अनुहारको दिशा सुरुको जस्तै राखेर अनुहारको छेउबाट काँधतिर पछ्याउँदै हिँड्न मिल्ने ठाउँमा आधार सारियो।",
+                "अगाडिको बाहिरी आकार प्रस्ट देखाउन मूर्ति भित्ताछेउमै राखेर बेन्च झ्यालतिर तानियो।",
+                "दुवै पाटो सुरुदेखि एकैपटक देखिने दिशा रोजेर त्यस्तो दृश्य देखिने ठाउँमा मात्रै बेन्च राखियो।"
+              ]
+            },
+            "vi": {
+              "q": "Sau khi hai người thử di chuyển bệ, cuối cùng tượng được trưng bày thế nào?",
+              "choices": [
+                "Vì khách vòng về phía mặt quá nhiều, họ xoay bệ để khách thấy lưng trước ở lối vào và khôi phục khoảng cách cũ.",
+                "Họ đưa gương mặt trở lại hướng có thể thấy ngay khi vào, rồi dời bệ để có thể đi từ phía mặt vòng qua vai.",
+                "Để đường nét chính diện rõ hơn, họ giữ tượng sát tường và kéo băng ghế về phía cửa sổ.",
+                "Họ chọn hướng để thấy cả hai mặt cùng lúc và chỉ giữ băng ghế tại chỗ có góc nhìn đó."
+              ]
+            },
+            "ko": {
+              "q": "동료와 받침대를 움직여 본 뒤 최종적으로 조각상을 어떻게 보여 주었는가?",
+              "choices": [
+                "관람객이 얼굴 쪽으로 너무 많이 돌아오는 게 문제였으므로 입구에서 등부터 보이도록 받침대를 돌리고 이전의 거리로 되돌렸다.",
+                "들어오자마자 얼굴이 보이던 방향을 되살리고 얼굴 쪽에서 어깨를 따라 걸어갈 수 있는 위치로 받침대를 옮겼다.",
+                "정면 윤곽이 선명하게 보이도록 조각상은 벽 쪽에 둔 채 의자를 창 쪽으로 끌어당겼다.",
+                "처음부터 두 면을 함께 볼 수 있는 방향을 정하고 그 모습이 보이는 자리만 의자를 남겨 두었다."
+              ]
+            },
+            "id": {
+              "q": "Setelah penulis dan rekannya mencoba memindahkan alas, bagaimana patung akhirnya ditampilkan?",
+              "choices": [
+                "Karena pengunjung terlalu banyak memutari bagian wajah, alas diputar agar punggung terlihat lebih dulu dari pintu masuk, lalu jaraknya dikembalikan.",
+                "Arah wajah yang terlihat begitu masuk dikembalikan ke posisi awal, lalu alas dipindah agar orang bisa berjalan dari sisi wajah mengikuti bahu.",
+                "Agar garis luar bagian depan terlihat jelas, alas dibiarkan di dekat dinding dan bangku ditarik mendekati jendela.",
+                "Sudut dipilih agar kedua sisi terlihat bersamaan dari awal dan bangku disisakan hanya di lokasi dengan pemandangan tersebut."
+              ]
+            },
+            "th": {
+              "q": "หลังลองขยับแท่นกับเพื่อนร่วมงานแล้ว ท้ายที่สุดจัดให้เห็นรูปปั้นอย่างไร",
+              "choices": [
+                "เพราะผู้ชมเดินอ้อมมาทางใบหน้ามากเกินไป จึงหมุนแท่นให้เห็นด้านหลังก่อนจากทางเข้า แล้วเลื่อนกลับให้ได้ระยะเดิม",
+                "ให้ใบหน้าที่เห็นเมื่อเข้ามาหันกลับมาทิศเดิม แล้วย้ายแท่นไปยังตำแหน่งที่เดินจากด้านใบหน้าอ้อมตามแนวไหล่ได้",
+                "ตั้งรูปปั้นชิดผนังไว้เหมือนเดิม แล้วเลื่อนม้านั่งเข้าหาหน้าต่างเพื่อให้เส้นรอบรูปด้านหน้าชัดเจน",
+                "เลือกมุมที่เห็นสองด้านพร้อมกันตั้งแต่แรก และเหลือม้านั่งไว้เฉพาะจุดที่เห็นรูปปั้นแบบนั้น"
+              ]
+            },
+            "hi": {
+              "q": "सहकर्मी के साथ चबूतरा हिलाकर देखने के बाद आख़िर मूर्ति किस तरह लगाई गई?",
+              "choices": [
+                "दर्शक चेहरे की ओर ज़्यादा घूम जा रहे थे, इसलिए चबूतरा पलटकर दूरी पहले जैसी रखी, ताकि प्रवेश से पीठ पहले दिखे।",
+                "प्रवेश करते ही दिखने वाले चेहरे की दिशा पहले जैसी कर दी और चबूतरे को ऐसी जगह ले गए जहाँ चेहरे की तरफ़ से कंधे के पास चलते हुए आगे जा सकें।",
+                "सामने की रूपरेखा साफ़ दिखाने के लिए मूर्ति दीवार के पास रखी और बेंच खिड़की की तरफ़ खींच ली।",
+                "वह दिशा तय की जहाँ दोनों भाग शुरू से साथ दिखें और बेंच सिर्फ़ वहीं रखी जहाँ ऐसा दिखाई देता था।"
+              ]
+            },
+            "bn": {
+              "q": "সহকর্মীর সঙ্গে বেদি সরিয়ে পরীক্ষা করার পর, মূর্তিটি শেষ পর্যন্ত কীভাবে দেখানো হলো?",
+              "choices": [
+                "দর্শক মুখের দিকে অতি বেশি এগিয়ে যাচ্ছিলেন বলে প্রবেশপথ থেকে পিঠ আগে দেখার জন্য বেদি ঘোরানো হলো আর আগের দূরত্ব ফিরিয়ে আনা হলো।",
+                "ভেতরে ঢুকেই মুখ দেখা যেত যে দিকে, সেটি ফিরিয়ে এনে বেদি এমন জায়গায় সরানো হলো, যাতে মুখের দিক থেকে কাঁধ বরাবর হেঁটে যাওয়া যায়।",
+                "সামনের রেখা স্পষ্ট করার জন্য মূর্তি দেয়ালের কাছেই রেখে বেঞ্চটি জানালার দিকে টানা হলো।",
+                "গোড়াতেই দুটো দিক একসঙ্গে দেখা যায় এমন অভিমুখ বেছে নিয়ে, শুধু সেই দৃশ্য দেখা যায় এমন জায়গায় বেঞ্চ রাখা হলো।"
+              ]
+            },
+            "my": {
+              "q": "လုပ်ဖော်ကိုင်ဖက်နှင့်အတူ စင်တင်ခံကို ရွှေ့စမ်းကြည့်ပြီးနောက် နောက်ဆုံးတွင် ရုပ်တုကို မည်သို့ ပြသခဲ့သနည်း။",
+              "choices": [
+                "လာကြည့်သူ အများအပြား မျက်နှာဘက်သို့ ပတ်ဝင်နေခြင်းက ပြဿနာဖြစ်သဖြင့် ဝင်ပေါက်မှ နောက်ကျောကို အရင်မြင်အောင် စင်ကို လှည့်ကာ အကွာအဝေးကို ပြန်ထားသည်။",
+                "ဝင်သည်နှင့် မြင်ရမည့် မျက်နှာဦးတည်ရာကို မူလအတိုင်း ပြန်ထားပြီး မျက်နှာဘက်မှ ပခုံးအတိုင်း ပတ်လျှောက်နိုင်သည့်နေရာသို့ စင်တင်ခံကို ရွှေ့သည်။",
+                "ရှေ့ဘက်ပုံသဏ္ဌာန် ထင်ရှားစေရန် ရုပ်တုကို နံရံနားမှာထားပြီး ထိုင်ခုံပုကို ပြတင်းပေါက်ဆီ ဆွဲယူသည်။",
+                "အစကတည်းက နှစ်ဖက်လုံး တစ်ပြိုင်နက် မြင်ရမည့် ဦးတည်ရာကို သတ်မှတ်ပြီး ထိုပုံစံဖြင့် မြင်ရသည့်နေရာ၌သာ ထိုင်ခုံ ချန်ထားသည်။"
+              ]
+            },
+            "zh": {
+              "q": "两人移动底座试过之后，最终怎样展示这尊雕塑？",
+              "choices": [
+                "因为太多人绕去看脸，就转动底座，让入口处先看到背面，并恢复原来的间距。",
+                "把进门时先看到的脸转回原方向，把底座移到能从脸侧沿肩膀绕过去的位置。",
+                "为让正面轮廓更鲜明，让雕塑留在墙边，只把凳子移向窗户。",
+                "选定从一开始就能同时看到两面的方向，只把凳子留在能这样看的地方。"
+              ]
+            },
+            "zh2": {
+              "q": "兩人移動底座試過之後，最終怎樣展示這尊雕塑？",
+              "choices": [
+                "因為太多人繞去看臉，就轉動底座，讓入口處先看到背面，並恢復原來的間距。",
+                "把進門時先看到的臉轉回原方向，把底座移到能從臉側沿肩膀繞過去的位置。",
+                "為讓正面輪廓更鮮明，讓雕塑留在牆邊，只把凳子移向窗戶。",
+                "選定從一開始就能同時看到兩面的方向，只把凳子留在能這樣看的地方。"
+              ]
+            }
+          }
         },
         {
           "id": "N1-D-U-0010-q3",
@@ -962,7 +2097,108 @@
           "evidence": [
             "単に目の前の空間に光が通っている面を、ここで言う見える面とは呼ばない。",
             "その問いを持ったまま足を運べるとき"
-          ]
+          ],
+          "i18n": {
+            "en": {
+              "q": "What does a “visible side” mean in this passage?",
+              "choices": [
+                "A side that people can physically move to and examine because the shape they saw first made them curious about it.",
+                "A side that fills much of the viewer’s field of vision and whose full outline can be examined from anywhere.",
+                "A side that appears first to visitors regardless of which entrance they use.",
+                "A side marked with an arrow that stops visitors and holds their attention longer than the others."
+              ]
+            },
+            "ne": {
+              "q": "यस लेखमा ‘देखिने पाटो’ भन्नाले के बुझिन्छ?",
+              "choices": [
+                "पहिले देखेको आकारसँग रुचि गाँसिएपछि दर्शक आफैँ सरेर जाँच्न सक्ने पाटो।",
+                "दृष्टिको ठूलो भाग ओगट्ने र जुनसुकै ठाउँबाट सिङ्गो बाहिरी रूप विस्तारमा हेर्न सकिने पाटो।",
+                "एकभन्दा धेरै प्रवेशद्वार भए जुनबाट पसे पनि सबै दर्शकले सबैभन्दा पहिले देख्ने पाटो।",
+                "दर्शकलाई रोकेर अरू पाटोभन्दा बढी बेर ध्यान दिन लगाउने वाण लगाइएको पाटो।"
+              ]
+            },
+            "vi": {
+              "q": "“Mặt có thể nhìn thấy” trong bài nghĩa là gì?",
+              "choices": [
+                "Mặt mà hình thấy trước làm người xem tò mò, và họ thực sự có thể đi đến để kiểm tra.",
+                "Mặt chiếm phần lớn tầm nhìn và giúp quan sát rõ toàn bộ đường nét từ mọi vị trí.",
+                "Mặt xuất hiện trước tiên cho người xem dù họ đi qua lối vào nào.",
+                "Mặt có mũi tên khiến khách dừng lại và nhìn lâu hơn các mặt khác."
+              ]
+            },
+            "ko": {
+              "q": "이 글에서 말하는 ‘보이는 면’은 무엇인가?",
+              "choices": [
+                "먼저 본 형태에서 흥미가 이어져 실제로 관람객이 그쪽으로 옮겨 가 확인할 수 있는 면이다.",
+                "사람의 시야를 넓게 차지하며 어느 위치에서나 전체 윤곽을 자세히 확인하기 쉬운 면이다.",
+                "입구가 여럿일 때 어느 입구로 들어온 사람에게나 가장 먼저 모습을 드러내는 면이다.",
+                "관람객의 발걸음을 멈추게 하는 화살표를 붙여 다른 면보다 오래 주의를 끌 수 있는 작품의 면이다."
+              ]
+            },
+            "id": {
+              "q": "Apa yang dimaksud dengan «sisi yang terlihat» dalam bacaan ini?",
+              "choices": [
+                "Sisi yang menarik perhatian karena bentuk sebelumnya dan dapat benar-benar didatangi serta diperiksa oleh pengunjung.",
+                "Sisi yang memenuhi bidang pandang sehingga garis luar seluruh karya mudah diperiksa dari mana saja.",
+                "Jika pintu masuknya lebih dari satu, sisi yang pertama kali terlihat oleh pengunjung dari setiap pintu masuk.",
+                "Sisi karya yang diberi panah agar pengunjung berhenti dan memperhatikannya lebih lama daripada sisi lain."
+              ]
+            },
+            "th": {
+              "q": "“ด้านที่มองเห็นได้” ในบทความนี้หมายถึงด้านใด",
+              "choices": [
+                "ด้านที่ความสนใจจากรูปทรงแรกเชื่อมต่อมาถึง และผู้ชมสามารถเดินไปตรวจดูได้จริง",
+                "ด้านที่กินพื้นที่มากในลานสายตาและมองเส้นรอบรูปทั้งหมดได้ละเอียดจากจุดใดก็ได้",
+                "เมื่อมีทางเข้าหลายทาง เป็นด้านที่ผู้ชมเห็นเป็นอย่างแรกไม่ว่าจะเข้าทางไหน",
+                "ด้านของผลงานที่ติดลูกศรให้ผู้ชมหยุด และทำให้สนใจนานกว่าด้านอื่น"
+              ]
+            },
+            "hi": {
+              "q": "पाठ में ‘दिखने वाला भाग’ किसे कहते हैं?",
+              "choices": [
+                "ऐसा भाग जिसमें पहले दिखी आकृति से रुचि जुड़ती है और दर्शक वास्तव में वहाँ जाकर उसे देख सकता है।",
+                "ऐसा भाग जो नज़र के बड़े हिस्से में रहे और हर जगह से उसकी पूरी रूपरेखा की बारीकी दिखे।",
+                "कई प्रवेश हों तो वह भाग जो किसी भी प्रवेश से आए दर्शक को सबसे पहले दिखे।",
+                "रचना का वह भाग जिस पर ऐसा तीर लगा हो जो दर्शक को रोककर बाकी भागों से अधिक देर उसकी ओर ध्यान दिलाए।"
+              ]
+            },
+            "bn": {
+              "q": "এই লেখায় ‘দেখা যায় এমন দিক’ বলতে কী বোঝায়?",
+              "choices": [
+                "আগে দেখা আকৃতি থেকে পরেরটি নিয়ে আগ্রহ জাগে, আর দর্শক সত্যিই সেখানে গিয়ে যাচাই করতে পারেন, এমন দিক।",
+                "দর্শকের দৃষ্টিক্ষেত্রের বড় অংশ জুড়ে থাকে এবং যেকোনো জায়গা থেকে গোটা রেখা খুঁটিয়ে দেখা সহজ, এমন দিক।",
+                "প্রবেশপথ একাধিক হলে যেকোনোটি দিয়ে ঢোকা মানুষকে সবার আগে দেখা দেয়, এমন দিক।",
+                "দর্শকের পা থামানোর মতো তিরচিহ্ন বসিয়ে অন্য দিকের চেয়ে বেশিক্ষণ চোখ আটকে রাখা যায়, কাজটির এমন দিক।"
+              ]
+            },
+            "my": {
+              "q": "ဤစာတွင် “မြင်နိုင်သောဘက်” ဟုဆိုသည်မှာ အဘယ်နည်း။",
+              "choices": [
+                "အရင်မြင်ခဲ့သော ပုံသဏ္ဌာန်မှ စိတ်ဝင်စားမှု ဆက်လာပြီး ကြည့်သူလည်း ထိုနေရာသို့ တကယ် ရွှေ့သွားကာ စစ်ဆေးနိုင်သောဘက်။",
+                "မြင်ကွင်းအများစုကို ယူထားပြီး မည်သည့်နေရာကမဆို အပြင်မျဉ်း တစ်ခုလုံးကို အသေးစိတ် ကြည့်နိုင်သောဘက်။",
+                "ဝင်ပေါက်များစွာ ရှိသည့်အခါ မည်သည့်ပေါက်မှ ဝင်သူမဆို အစဆုံး မြင်ရသောဘက်။",
+                "မြားဖြင့် ထောက်ပြ၍ ဧည့်သည်၏ ခြေလှမ်းကို ရပ်စေပြီး ကျန်မျက်နှာပြင်များထက် ပိုကြာကြာ အာရုံစိုက်စေနိုင်သောဘက်။"
+              ]
+            },
+            "zh": {
+              "q": "文中所说的“可见的面”指什么？",
+              "choices": [
+                "最先看到的形状引发了兴趣，观众实际可以走过去确认的那一面。",
+                "占据大部分视野、从任何位置都容易看清整体轮廓的一面。",
+                "有多个入口时，观众从任何入口进来都先看到的那一面。",
+                "贴上让人停步的箭头，从而比其他面更能长时间留住注意力的一面。"
+              ]
+            },
+            "zh2": {
+              "q": "文中所說的“可見的面”指什麼？",
+              "choices": [
+                "最先看到的形狀引發了興趣，觀眾實際可以走過去確認的那一面。",
+                "佔據大部分視野、從任何位置都容易看清整體輪廓的一面。",
+                "有多個入口時，觀眾從任何入口進來都先看到的那一面。",
+                "貼上讓人停步的箭頭，從而比其他面更能長時間留住注意力的一面。"
+              ]
+            }
+          }
         },
         {
           "id": "N1-D-U-0010-q4",
@@ -983,9 +2219,167 @@
           "evidence": [
             "客が最初の疑問を持ち続けてもう半歩動けるかを見落としてしまう。",
             "背中に回った人の数を増やすことが最終の目的でもない。"
+          ],
+          "i18n": {
+            "en": {
+              "q": "What does the writer value in assessing how well an exhibition is arranged?",
+              "choices": [
+                "Having the maker decide which side visitors will want to see most and establishing a way to take them there first.",
+                "Taking a photo from the front after setting up the exhibition and using the photographed outline to correct where visitors walk.",
+                "Making the display accommodate the movement of visitors who have seen one side and want to explore the next.",
+                "Reducing the number of places where people can stop at the front so as many as possible pass behind the sculpture."
+              ]
+            },
+            "ne": {
+              "q": "प्रदर्शनीको गुण विचार गर्दा लेखकले कुन कुरालाई महत्त्व दिन चाहन्छन्?",
+              "choices": [
+                "रचना बनाउनेले दर्शकले सबैभन्दा बढी हेर्न चाहेको पाटो तय गरेर सुरुमै त्यहाँ पुर्‍याउने उपाय बनाउनु।",
+                "प्रदर्शनी मिलाइसकेपछि अगाडिको फोटो खिचेर देखिएको बाहिरी आकारका आधारमा दर्शकको हिँडाइ सच्याउनु।",
+                "एउटा पाटो देखेका दर्शक अर्को पाटो जाँच्न जाँदाको हिँडाइलाई प्रदर्शनीको व्यवस्थाले सम्भव बनाउनु।",
+                "सकेसम्म धेरै मानिसलाई मूर्तिको पछाडि लैजान अगाडि अडिन मिल्ने ठाउँ घटाउनु।"
+              ]
+            },
+            "vi": {
+              "q": "Tác giả muốn coi trọng điều gì khi đánh giá cách trưng bày?",
+              "choices": [
+                "Xác định mặt người xem muốn thấy nhất thay họ rồi tìm cách dẫn họ tới đó trước.",
+                "Chụp chính diện sau khi bày xong, rồi chỉnh luồng đi của khách dựa trên đường nét trong ảnh.",
+                "Cách trưng bày cho phép khách đã thấy một mặt di chuyển sang tìm hiểu mặt tiếp theo.",
+                "Bớt chỗ dừng ở phía trước để càng nhiều người đi qua sau lưng tượng càng tốt."
+              ]
+            },
+            "ko": {
+              "q": "전시의 완성도를 생각할 때 글쓴이가 중요하게 여기려는 것은 무엇인가?",
+              "choices": [
+                "제작자가 관람객이 가장 보고 싶어 할 면을 정하고 처음부터 그쪽으로 안내하는 방법을 확립하는 일이다.",
+                "전시를 구성한 뒤 정면 사진을 찍고 거기에 담긴 윤곽을 기준으로 관람객의 움직임을 조정하는 일이다.",
+                "한쪽 면을 본 관람객이 다음 면을 확인하기까지 움직일 수 있도록 전시가 그 여건을 마련하는 일이다.",
+                "되도록 많은 사람이 조각상의 뒤로 지나가게 하려고 정면에서 멈춰 설 수 있는 곳을 줄이는 일이다."
+              ]
+            },
+            "id": {
+              "q": "Apa yang ingin diutamakan penulis saat menilai mutu pameran?",
+              "choices": [
+                "Pembuat karya menentukan sisi yang paling ingin dilihat pengunjung dan menetapkan cara mengarahkan mereka ke sana lebih dahulu.",
+                "Setelah pameran ditata, foto bagian depan dipakai untuk menyesuaikan arus pengunjung berdasarkan garis luar yang tampak.",
+                "Pameran memungkinkan pengunjung bergerak dari sisi yang sudah dilihat untuk memeriksa sisi berikutnya.",
+                "Tempat untuk berhenti di depan dikurangi agar orang sebanyak mungkin lewat di belakang patung."
+              ]
+            },
+            "th": {
+              "q": "เมื่อประเมินการจัดแสดง ผู้เขียนอยากให้ความสำคัญกับอะไร",
+              "choices": [
+                "การสร้างวิธีที่ผู้จัดตัดสินว่าด้านไหนผู้ชมอยากเห็นที่สุด แล้วพาไปดูตรงนั้นก่อน",
+                "ถ่ายภาพด้านหน้าเมื่อจัดเสร็จ แล้วแก้เส้นทางของผู้ชมตามเส้นรอบรูปที่ถ่ายติด",
+                "การจัดแสดงรองรับการเคลื่อนไหวของผู้ชมจากการเห็นด้านหนึ่งไปจนถึงการตรวจดูอีกด้าน",
+                "ลดจุดที่หยุดยืนด้านหน้า เพื่อให้ผู้ชมจำนวนมากที่สุดเดินไปด้านหลังรูปปั้น"
+              ]
+            },
+            "hi": {
+              "q": "प्रदर्शनी की गुणवत्ता पर सोचते हुए लेखक किस बात को महत्त्व देते हैं?",
+              "choices": [
+                "रचनाकार तय करें कि दर्शक किस भाग को सबसे ज़्यादा देखना चाहते हैं और उन्हें पहले वहीं पहुँचाने का तरीका बनाएँ।",
+                "प्रदर्शनी लगाने के बाद सामने की तस्वीर लें और उसमें दिखने वाली रूपरेखा के हिसाब से दर्शकों का रास्ता बदलें।",
+                "प्रदर्शनी की व्यवस्था एक भाग देख चुके दर्शक को आगे बढ़कर दूसरा भाग देख पाने का अवसर दे।",
+                "मूर्ति के पीछे ज़्यादा से ज़्यादा लोगों को पहुँचाने के लिए सामने रुकने की जगहें घटाएँ।"
+              ]
+            },
+            "bn": {
+              "q": "প্রদর্শনীর মান নিয়ে ভাবার সময় লেখক কিসে গুরুত্ব দিতে চান?",
+              "choices": [
+                "নির্মাতা ঠিক করেন দর্শক কোন দিকটি সবচেয়ে বেশি দেখতে চান এবং প্রথমেই সেখানে নিয়ে যাওয়ার পদ্ধতি স্থির করেন।",
+                "প্রদর্শনী সাজানো শেষ হলে সামনের ছবি তোলা হয়, পরে তাতে ধরা রেখার ভিত্তিতে দর্শকের চলাচল বদলানো হয়।",
+                "একটি দিক দেখার পর দর্শক যে পথে পরের দিকটি দেখতে যান, প্রদর্শনীর বিন্যাসে সেই চলাচলের সুযোগ থাকে।",
+                "যত বেশি সম্ভব মানুষকে মূর্তির পেছনে দিয়ে পাঠাতে, সামনে দাঁড়িয়ে থামার জায়গা কমিয়ে দেওয়া হয়।"
+              ]
+            },
+            "my": {
+              "q": "ပြပွဲ၏ အရည်အသွေးကို စဉ်းစားရာတွင် စာရေးသူက ဘာကို အလေးထားလိုသနည်း။",
+              "choices": [
+                "ပြသသူက ကြည့်သူ အမြင်ချင်ဆုံး မျက်နှာပြင်ကို သတ်မှတ်ပြီး ထိုနေရာဆီ ဦးစွာ ညွှန်ပြသည့် နည်းတစ်ခု ထားရှိရန်။",
+                "ပြပွဲပြင်ဆင်ပြီးမှ ရှေ့မျက်နှာပြင်ကို ဓာတ်ပုံရိုက်ကာ ထွက်လာသည့် ပုံသဏ္ဌာန်ကိုအခြေခံပြီး ကြည့်သူ၏ လှုပ်ရှားမှုကို ပြင်ရန်။",
+                "တစ်ဖက်ကို မြင်ပြီးသူက နောက်တစ်ဖက်ကို သွားစစ်ဆေးသည်အထိ လုပ်ဆောင်နိုင်အောင် ပြပွဲအပြင်အဆင်က ပံ့ပိုးပေးနိုင်ရန်။",
+                "လူများနိုင်သမျှ များများ ရုပ်တု၏ နောက်ကျောဘက်ကို သွားစေရန် ရှေ့မှာ ခေတ္တရပ်နိုင်သော နေရာ အရေအတွက် လျှော့ရန်။"
+              ]
+            },
+            "zh": {
+              "q": "评判展览布置得如何时，作者希望重视什么？",
+              "choices": [
+                "由创作者决定观众最想看哪一面，再建立最先把他们引到那里的方法。",
+                "布置好后从正面拍照，再根据拍下的轮廓调整观众走动的路径。",
+                "展览的布置能让看过一面的观众接着去确认下一面。",
+                "为了尽量让更多人走到雕像背后，减少能在正面驻足的地方。"
+              ]
+            },
+            "zh2": {
+              "q": "評判展覽佈置得如何時，作者希望重視什麼？",
+              "choices": [
+                "由創作者決定觀眾最想看哪一面，再建立最先把他們引到那裡的方法。",
+                "佈置好後從正面拍照，再根據拍下的輪廓調整觀眾走動的路徑。",
+                "展覽的佈置能讓看過一面的觀眾接著去確認下一面。",
+                "為了儘量讓更多人走到雕像背後，減少能在正面駐足的地方。"
+              ]
+            }
+          }
+        }
+      ],
+      "i18n": {
+        "en": {
+          "body": [
+            "Does being able to see a sculpture well from the front mean it has been displayed well? A colleague and I disagreed about this when I helped with a small museum exhibition. The sculpture showed a person just beginning to turn around. From the front, a straight line seemed to run beside the face. Only after walking around the shoulder could I see that it was a finger on the hand left trailing behind. In a photograph the outstretched fingertip was superimposed on the outline of the nose. I said the overlap was part of what made the work interesting. My colleague said the only people who would see it as an overlap were those who had already seen the back.\nThe initial plan was to put the plinth in the middle of the wall opposite the entrance and set a low bench a little way off. Sitting there, you saw the whole face as if it were beautifully framed. Yet when you stood up, you found barely a toe’s width between the plinth and the wall. My colleague suggested turning the plinth halfway around so the finger would come into view first. After turning it, he went over to the wall to see the face and found himself stuck there. We looked at each other and finally realized where the real problem lay.\nInstead of changing the direction of the plinth, we pointed the face at the entrance as originally planned and moved the plinth outward toward the window. Someone walking between it and the wall could catch sight of the finger over the shoulder. Their companion might stay on the bench and wonder why the other person turned at that spot. If that curiosity made the companion look up, there was room to get up and walk over between the bench and plinth. The floor plan had counted the gap as unused floor space, without showing it could do this.\nHere, a visible side means more than a side with an unobstructed line of sight. A side only truly becomes visible as part of the work when the shape you saw first raises a question about what to look at next, and you can walk over with that question in mind. An arrow pointing to the finger would make it easy to find. On the way, though, you might lose sight of the very thing that first caught your eye: what is that line beside the face? Giving less guidance is not always considerate. If a passage were dark enough to be mistaken for a storage area, the question that had just arisen would have nowhere to go.\nIf you judge the exhibition by how well the front photographs, you can miss whether visitors can hold on to their first question and move another half step. Getting more people to walk behind the sculpture is no end in itself, either. I want to think of how we display a work in terms of that path: what someone sees first makes them want to see another part, and they can actually go and see it."
+          ]
+        },
+        "ne": {
+          "body": [
+            "अगाडिबाट राम्ररी देखियो भने मूर्ति राम्ररी प्रदर्शन गरियो भन्न मिल्छ? कला सङ्ग्रहालयको सानो प्रदर्शनीमा सघाउँदा यो प्रश्नमा सहकर्मी र मेरो मत मिलेन। त्यहाँ भित्र्याइएको मूर्तिमा फर्केर हेर्न लागेको मान्छे थियो। अगाडिबाट अनुहारको छेउमा एउटा सोझो धर्सो देखिन्थ्यो। काँधको वरिपरि घुमेपछि मात्र त्यो पछाडि छोडिएको हातको औँला हो भन्ने थाहा हुन्थ्यो। फोटो खिच्दा तन्किएको औँलाको टुप्पो नाकको रेखासँग खप्टिन्थ्यो। त्यो खप्टाइ पनि रचनाको आकर्षण हो भनेर मैले भन्दा सहकर्मीले पछाडि हेरिसकेकाले मात्र त्यो कुरा थाहा पाउँछन् भने।\nसुरुको योजनामा प्रवेशद्वारको सामुन्ने भित्ताको बीचमा मूर्तिको आधार राख्ने र अलि पर होचो बेन्च राख्ने भनिएको थियो। त्यहाँ बसेर हेर्दा सिङ्गो अनुहार सुन्दर गरी चौखटभित्र अटाएजस्तो देखिन्थ्यो। तर उठेर हेर्दा आधार र भित्ताबीच जुत्ताको टुप्पो अट्ने जति मात्र ठाउँ रहेछ। सहकर्मीले आधार आधा फन्को घुमाउने प्रस्ताव गरे। त्यसो गर्दा पहिले औँला देखिन्थ्यो। तर आधार घुमाउने तिनै व्यक्ति पछि अनुहार हेर्न भित्ताछेउ पुग्दा अड्के। एकअर्कालाई हेरेपछि बल्ल हामीले समस्या कहाँ रहेछ भन्ने बुझ्यौँ।\nसच्याएको कुरा आधारको दिशा थिएन। अनुहार सुरुको योजनाझैँ प्रवेशद्वारतिरै फर्काएर आधारलाई झ्यालतिर तान्यौँ। भित्ता र आधारको बीचबाट एक व्यक्ति हिँडेपछि उसको नजर काँधपारिको औँलामा पर्छ। सँगै आएका व्यक्ति भने बेन्चमै बसेर साथी त्यहाँ किन फर्केर हेर्‍यो होला भनी सोच्न सक्छन्। त्यसरी सोचेर टाउको उठाउँदा पनि बेन्च र आधारको बीचमा अगाडि हिँड्न पुग्ने ठाउँ छ। खाली भागलाई बचेको भुइँको क्षेत्रफल मात्र मानेको नक्सामा यस्तो कामबारे केही लेखिएको थिएन।\nयहाँ ‘देखिने पाटो’ भनेको आँखाअगाडिको खाली ठाउँबाट उज्यालो पुगेको कुनै सतह मात्र होइन। सुरुमा देखिएको आकारले अर्को आकारबारे प्रश्न उठाउँदा र त्यो प्रश्न मनमा राखेर दर्शक त्यहाँसम्म हिँड्न सक्दा बल्ल अर्को पाटो त्यस रचनाकै अंशका रूपमा देखिन्छ। सुरुदेखि नै औँलातिर वाण टाँसे औँला भेट्टाउन सजिलो हुन्थ्यो। तर अनुहारको छेउको धर्सो के होला भनी सुरुमा अडिनुको कारण बीचमै हराउन सक्छ। कम सङ्केत दिनु सधैँ सहयोगी हुन्छ भन्ने पनि होइन। बाटोलाई सामान थुपार्ने ठाउँ ठान्ने गरी अँध्यारो पारियो भने त्यो प्रश्न लिएर जाने दिशै रहँदैन।\nअगाडिको बाहिरी आकार फोटोमा कति राम्रो देखिन्छ भन्ने कुराले मात्रै प्रदर्शनीको गुण नापे दर्शकले पहिलो प्रश्न मनमै राखेर अझ आधा पाइला चाल्न सक्छन् कि सक्दैनन् भन्ने छुट्छ। मूर्तिको पछाडि जाने मानिसको सङ्ख्या बढाउनु पनि अन्तिम उद्देश्य होइन। देखिएको कुराले अर्को कुरा हेर्न मन जगाओस् र साँच्चै त्यहाँ पुग्न सकियोस्। म कला देखाउने तरिका सोच्दा त्यही बाटोलाई विचार गर्न चाहन्छु।"
+          ]
+        },
+        "vi": {
+          "body": [
+            "Nhìn rõ một bức tượng từ phía trước có đồng nghĩa với việc trưng bày tốt không? Khi giúp dựng một triển lãm nhỏ ở bảo tàng, tôi và một đồng nghiệp có ý kiến khác nhau về chuyện này. Tác phẩm đưa tới là tượng một người vừa chớm ngoái lại. Từ phía trước thấy một đường thẳng chạy bên cạnh mặt. Chỉ khi đi vòng qua vai mới thấy đó là ngón của bàn tay để lại phía sau. Trên ảnh chụp, đầu ngón tay duỗi ra lại chồng lên đường nét của mũi. Tôi bảo sự trùng khít ấy cũng thú vị. Đồng nghiệp đáp rằng chỉ ai đã xem phía sau mới nhận ra hai đường chồng vào nhau.\nTheo phương án đầu tiên, bệ được đặt giữa bức tường đối diện cửa vào, còn một băng ghế thấp đặt cách đó một đoạn. Ngồi xuống, cả gương mặt trông như được đóng trong một khung tranh đẹp. Nhưng khi đứng dậy mới thấy giữa bệ và tường chỉ hở bằng mũi giày. Đồng nghiệp đề nghị xoay bệ nửa vòng để mắt bắt gặp ngón tay trước. Vậy mà chính anh xoay xong lại phải ra sát tường để nhìn mặt và mắc kẹt ở đó. Hai chúng tôi nhìn nhau, lúc ấy mới hiểu vấn đề nằm ở đâu.\nChúng tôi không đổi hướng của bệ. Mặt tượng vẫn quay về phía cửa vào như dự tính ban đầu, còn bệ được kéo ra về phía cửa sổ. Người đi qua khe giữa bệ và tường có thể bắt gặp ngón tay phía bên kia vai. Người đi cùng có thể vẫn ngồi và tự hỏi vì sao bạn mình quay lại đúng chỗ đó. Khi ngẩng lên vì thắc mắc, họ vẫn có đủ lối giữa ghế và bệ để bước đi. Bản vẽ vốn chỉ coi khoảng trống ấy là phần sàn thừa, chẳng ghi nó có thể làm được việc này.\nTrong bài này, một mặt có thể nhìn thấy không chỉ là mặt nằm trong tầm mắt. Khi hình nhìn thấy trước làm nảy sinh câu hỏi về hình sẽ nhìn tiếp và người xem có thể mang câu hỏi ấy đi đến đó, mặt đó mới thật sự được nhìn thấy như một phần của tác phẩm. Nếu dán ngay một mũi tên chỉ ngón tay, việc tìm ngón tay sẽ dễ dàng. Nhưng trên đường đi, lý do khiến người ta dừng mắt lúc đầu, “Đường cạnh mặt là gì?”, có thể mất đi. Ít chỉ dẫn cũng chưa chắc luôn chu đáo. Nếu lối đi tối đến mức bị tưởng là chỗ chứa đồ, câu hỏi vừa nảy sinh sẽ không còn nơi để tìm lời giải.\nNếu lấy việc đường nét chính diện lên ảnh đẹp hay không để chấm cách trưng bày, ta dễ bỏ qua chuyện khách có thể giữ thắc mắc ban đầu và bước thêm nửa bước hay không. Tăng số người đi ra sau tượng cũng không phải đích cuối. Tôi muốn coi chính lộ trình ấy là một phần của cách trưng bày: những gì khách thấy trước khiến họ muốn thấy tiếp điều khác, và họ thực sự có thể đến đó."
+          ]
+        },
+        "ko": {
+          "body": [
+            "정면에서 잘 보이면 조각을 잘 보여 준 것일까. 미술관의 작은 전시를 도울 때, 이 문제를 두고 동료와 의견이 갈렸다. 들여온 것은 이제 막 뒤를 돌아보려는 사람의 조각상이었다. 정면에서는 얼굴 옆으로 곧은 선 하나가 지나가는 것처럼 보인다. 어깨 뒤로 돌아가고 나서야 그 선이 뒤쪽에 남아 있는 손의 손가락인 것을 알 수 있었다. 사진을 찍으면 뻗은 손가락 끝이 코의 선과 겹쳐 버린다. 내가 그 겹침도 작품의 재미라고 하자, 동료는 이미 뒤쪽을 본 사람만이 무언가 겹쳐 있는 것을 안다고 대답했다.\n처음 안은 입구와 마주 보는 벽의 한가운데에 받침대를 놓고, 조금 떨어져 낮은 의자를 두는 것이었다. 앉으면 얼굴 전체가 액자 안에 든 것처럼 아름답게 보인다. 하지만 일어나 보니 받침대와 벽 사이에는 신발 앞코만 한 틈뿐이었다. 동료는 받침대를 반 바퀴 돌리자고 했다. 그러면 손가락이 먼저 들어온다. 그런데 받침대를 돌린 동료 자신이 이번에는 얼굴을 보러 벽 쪽으로 갔다가 더 이상 움직일 수 없게 됐다. 우리는 서로 얼굴을 마주 보고서야 문제의 핵심을 알았다.\n바꾼 것은 받침대의 방향이 아니었다. 처음 안대로 얼굴이 입구를 향하게 두고 받침대를 창 쪽으로 끌어냈다. 벽과 받침대 사이로 한 사람이 지나면 어깨 너머로 손가락이 눈에 들어온다. 함께 온 사람은 의자에 앉은 채로 상대가 그 자리에서 왜 고개를 돌렸을지 생각할 수 있다. 그렇게 생각하고 고개를 들었을 때에도 의자와 받침대 사이에는 일어나 걸어갈 만큼 여유가 있다. 그 틈을 쓰고 남은 바닥으로 계산했던 도면에는 그런 기능이 적혀 있지 않았다.\n단지 눈앞의 공간에 빛이 닿는 쪽을 여기서 말하는 ‘보이는 면’이라고 하지는 않는다. 처음 만난 형태가 다음에 볼 형태에 대한 의문을 낳고, 그 의문을 품은 채 발걸음을 옮길 수 있을 때 어떤 면은 비로소 작품의 일부로 눈에 들어온다. 처음부터 손가락을 가리키는 화살표를 붙였다면 손가락은 쉽게 찾을 수 있다. 대신 얼굴 옆의 그 선이 무엇일까 하고 처음에 눈길을 멈췄던 이유는 도중에 사라질지도 모른다. 안내를 줄이는 것이 언제나 친절하다는 뜻도 아니다. 지나갈 수 있는 곳을 창고로 착각할 만큼 어둡게 해 놓으면, 모처럼 생긴 의문을 풀러 갈 길이 막힌다.\n정면 윤곽이 사진에 잘 담기는지를 전시의 완성도를 가늠하는 기준으로 삼으면, 관람객이 맨 처음 품은 의문을 간직한 채 반걸음을 더 옮길 수 있는지는 놓치고 만다. 조각상 뒤로 돌아가는 사람의 수를 늘리는 것도 최종 목적은 아니다. 처음 본 것이 다음에 보고 싶은 것을 만들어 내고, 관람객이 실제로 그곳에 갈 수 있는 그 경로를 작품을 보여 주는 방식으로 생각하고 싶다."
+          ]
+        },
+        "id": {
+          "body": [
+            "Jika patung terlihat jelas dari depan, apakah berarti patung itu sudah dipamerkan dengan baik? Saya dan seorang rekan berbeda pendapat mengenai hal ini saat membantu pameran kecil di museum seni. Patung yang dibawa masuk menggambarkan seseorang yang mulai menoleh. Dari depan terlihat satu garis lurus di samping wajahnya. Setelah bergerak memutari bahunya, barulah tampak bahwa garis itu adalah jari dari tangan yang tertinggal di belakang. Jika dipotret, ujung jari yang terulur bertumpuk dengan garis hidung. Ketika saya mengatakan bahwa tumpang tindih itu salah satu daya tarik karya, rekan saya menjawab bahwa hanya orang yang sudah melihat bagian belakang yang bisa menyadarinya.\nRencana awalnya adalah meletakkan alas patung di tengah dinding yang berhadapan dengan pintu masuk dan menaruh bangku rendah agak jauh darinya. Saat duduk, seluruh wajah terlihat indah seolah berada dalam bingkai. Namun, setelah berdiri, kami melihat hanya ada ruang sebesar ujung sepatu antara alas dan dinding. Rekan saya mengusulkan memutar alas setengah putaran agar pengunjung melihat jari lebih dulu. Namun, ia sendiri yang memutar alas kemudian terjebak di dekat dinding saat hendak melihat wajah. Kami saling berpandangan dan akhirnya memahami letak masalahnya.\nYang kami ubah bukan arah alas. Wajah tetap menghadap pintu masuk seperti rencana awal, tetapi alasnya digeser mendekati jendela. Ketika seseorang melewati ruang antara alas dan dinding, ia akan melihat jari di balik bahu. Orang yang datang bersamanya mungkin bertanya-tanya dari bangku mengapa temannya menoleh di situ. Saat ia mendongak karena rasa ingin tahu itu, antara bangku dan alas masih ada ruang yang cukup untuk berdiri dan berjalan. Denah awal menganggap celah itu sekadar sisa luas lantai dan tidak menunjukkan fungsi tersebut.\nDalam bacaan ini, sisi yang terlihat bukan semata-mata sisi yang terkena cahaya di ruang depan mata. Sebuah sisi baru terlihat sebagai bagian dari karya saat bentuk pertama yang ditemui menimbulkan pertanyaan tentang bentuk berikutnya dan orang bisa melangkah ke sana sambil membawa pertanyaan itu. Seandainya sejak awal kami memasang tanda panah yang menunjukkan jari, pengunjung akan mudah menemukannya. Sebagai gantinya, alasan mereka mula-mula terpaku pada garis di samping wajah dan bertanya apa itu bisa hilang di tengah jalan. Sedikit petunjuk pun tidak selalu lebih membantu. Jika jalur dibuat begitu gelap sehingga disangka tempat penyimpanan, pertanyaan itu tidak bisa ditelusuri.\nJika mutu pameran hanya diukur dari seberapa jelas garis luar bagian depan terlihat dalam foto, kita tidak akan melihat apakah pengunjung masih bisa membawa pertanyaan pertamanya sambil melangkah sedikit lagi. Tujuan akhirnya juga bukan memperbanyak orang yang berjalan ke belakang patung. Saya ingin memikirkan bagaimana pameran menyediakan suatu jalur sehingga bagian yang terlihat menimbulkan keinginan untuk melihat bagian berikutnya dan orang benar-benar bisa mencapainya."
+          ]
+        },
+        "th": {
+          "body": [
+            "ถ้ามองเห็นประติมากรรมชัดจากด้านหน้า จะถือว่าจัดแสดงได้ดีแล้วหรือ ตอนช่วยจัดนิทรรศการเล็ก ๆ ในพิพิธภัณฑ์ศิลปะ ฉันกับเพื่อนร่วมงานเห็นต่างกันในเรื่องนี้ สิ่งที่ยกเข้ามาคือรูปปั้นคนที่กำลังจะเหลียวกลับ เมื่อมองจากด้านหน้า จะเห็นเส้นตรงเส้นหนึ่งข้างใบหน้า ต้องอ้อมไหล่จึงจะรู้ว่าเส้นนั้นคือนิ้วของมือที่ยังอยู่ด้านหลัง เมื่อถ่ายภาพ ปลายนิ้วที่เหยียดออกไปทับกับแนวจมูก ฉันบอกว่าการซ้อนทับนั้นก็เป็นความน่าสนใจของงาน แต่เพื่อนตอบว่า มีเพียงคนที่เคยดูด้านหลังแล้วเท่านั้นที่จะรู้ว่าเป็นการซ้อนทับกัน\nแผนแรกคือวางแท่นไว้กลางผนังฝั่งตรงข้ามทางเข้า แล้ววางม้านั่งเตี้ยให้ห่างออกมาเล็กน้อย เมื่อนั่งลงจะเห็นใบหน้าทั้งหมดราวกับอยู่ในกรอบอย่างสวยงาม แต่พอลุกขึ้นก็เห็นว่าระหว่างแท่นกับผนังเหลือช่องเพียงเท่าปลายรองเท้า เพื่อนเสนอให้หมุนแท่นครึ่งรอบ แบบนี้นิ้วจะเข้าตาก่อน แต่พอเขาหมุนแท่นแล้วกลับติดอยู่ริมผนังเมื่อพยายามไปดูใบหน้า เราสองคนมองหน้ากัน จึงเพิ่งเข้าใจว่าปัญหาอยู่ตรงไหน\nสิ่งที่เราจัดใหม่ไม่ใช่ทิศทางของแท่น เรายังคงให้ใบหน้าหันเข้าหาทางเข้าตามแผนแรก แต่ดึงแท่นออกไปทางหน้าต่าง เมื่อคนหนึ่งเดินผ่านช่องระหว่างแท่นกับผนัง เขาจะเห็นนิ้วเลยไหล่ไป คนที่มาด้วยอาจยังนั่งอยู่บนม้านั่งและสงสัยว่าทำไมอีกคนจึงหันกลับตรงนั้น เมื่อนึกเช่นนั้นแล้วเงยหน้าขึ้น ก็ยังมีพื้นที่ระหว่างม้านั่งกับแท่นให้เริ่มเดินไปดูได้ ในแปลนเดิมที่นับช่องว่างเป็นเพียงพื้นที่เหลือบนพื้น ไม่ได้ระบุหน้าที่เช่นนี้ไว้\nเพียงมีแสงส่องมาถึงด้านที่อยู่ตรงหน้า ยังไม่ใช่สิ่งที่เราเรียกว่า “ด้านที่มองเห็นได้” ในที่นี้ เมื่อรูปทรงที่พบในตอนแรกทำให้สงสัยถึงรูปทรงที่จะเห็นต่อไป และสามารถก้าวเดินไปพร้อมกับคำถามนั้นได้ ด้านหนึ่งจึงจะปรากฏแก่ผู้ชมในฐานะส่วนหนึ่งของผลงาน หากติดลูกศรชี้นิ้วตั้งแต่แรก การหานิ้วก็ง่ายขึ้น แต่เหตุที่ทำให้หยุดมองในตอนแรกว่าเส้นข้างใบหน้าคืออะไร อาจหายไปกลางทาง ทั้งนี้การให้คำแนะนำน้อยก็ไม่ได้ช่วยผู้ชมเสมอไป ถ้าทำให้ทางที่เดินได้มืดจนดูเหมือนที่เก็บของ คำถามที่เกิดขึ้นก็ไม่มีทางให้ตามต่อ\nหากใช้ความชัดของเส้นรอบรูปด้านหน้าในภาพถ่ายเป็นเกณฑ์ตัดสินการจัดแสดง เราจะมองข้ามว่าผู้ชมเก็บคำถามแรกไว้และก้าวต่ออีกครึ่งก้าวได้หรือไม่ เป้าหมายสุดท้ายก็ไม่ใช่การให้คนอ้อมไปด้านหลังจำนวนมากขึ้นเช่นกัน ฉันอยากคิดถึงทางที่ทำให้สิ่งที่เห็นไปแล้วสร้างความอยากเห็นสิ่งถัดไป และทำให้ไปถึงตรงนั้นได้จริง ว่าเป็นส่วนหนึ่งของวิธีจัดแสดงงาน"
+          ]
+        },
+        "hi": {
+          "body": [
+            "क्या मूर्ति सामने से साफ़ दिखे तो कहा जा सकता है कि उसे अच्छी तरह प्रदर्शित किया गया है? एक कला संग्रहालय की छोटी प्रदर्शनी में मदद करते समय इस पर मेरी और एक सहकर्मी की राय बँट गई। वहाँ एक ऐसे व्यक्ति की मूर्ति लाई गई जो पीछे मुड़ने ही वाला था। सामने से देखने पर चेहरे के बगल में एक सीधी रेखा नज़र आती थी। कंधे के पार घूमकर देखने पर ही पता चला कि वह पीछे छूटे हाथ की उँगली थी। तस्वीर लेने पर उँगली का फैला सिरा नाक की रेखा पर आ जाता था। मैंने कहा कि यही मेल भी रचना को रोचक बनाता है, लेकिन सहकर्मी ने जवाब दिया कि यह मेल केवल उसे समझ आएगा जिसने पहले पीछे का हिस्सा देखा हो।\nपहली योजना में प्रवेश के सामने वाली दीवार के बीच मूर्ति का चबूतरा और कुछ दूर बैठने के लिए एक नीची बेंच रखनी थी। बैठकर देखने पर पूरा चेहरा एक सुंदर फ़्रेम में लगा प्रतीत होता। लेकिन खड़े होकर देखा तो चबूतरे और दीवार में जूते के सिरे जितनी ही जगह थी। सहकर्मी ने उसे आधा घुमाने को कहा, ताकि पहले उँगली दिखे। लेकिन चबूतरा घुमाने वाला वही व्यक्ति चेहरा देखने के लिए दीवार तक गया और फँस गया। हम दोनों ने एक-दूसरे की ओर देखा और आख़िर समझे कि असली समस्या कहाँ थी।\nहमने चबूतरे की दिशा नहीं बदली। चेहरा पहली योजना की तरह प्रवेश की ओर रखा और चबूतरा खिड़की की ओर खींच दिया। दीवार और चबूतरे के बीच कोई चले तो कंधे के पार उँगली देख सकता था। साथ आया व्यक्ति बेंच पर बैठा-बैठा सोच सकता था कि उसका साथी वहाँ क्यों मुड़कर देख रहा है। उस सवाल पर नज़र उठाए तो बेंच और चबूतरे के बीच आगे चलने की भी पर्याप्त जगह थी। जो नक़्शा इस जगह को सिर्फ़ बचा हुआ फ़र्श गिनता था, उसमें उसकी यह भूमिका नहीं दिखाई गई थी।\nयहाँ ‘दिखने वाला भाग’ केवल वह सतह नहीं है जिस पर सामने की खुली जगह से रोशनी पड़ती है। पहले दिखी आकृति अगली आकृति के बारे में सवाल पैदा करे और दर्शक वही सवाल लिए उसकी ओर बढ़ सके, तभी वह भाग रचना के हिस्से के रूप में दिखता है। शुरू में ही उँगली की ओर तीर लगा देते तो उसे खोजना आसान होता। मगर ‘चेहरे के पास वाली रेखा क्या है?’ यह सोचकर ठहरने की वजह बीच में गुम हो सकती थी। कम संकेत देना भी हमेशा मददगार नहीं है। जिस रास्ते पर चला जा सकता है, वहाँ इतना अँधेरा हो कि वह सामान रखने की जगह लगे, तो सवाल का पीछा करने का मौका नहीं रहता।\nअगर प्रदर्शनी को इस आधार पर परखें कि सामने की रूपरेखा तस्वीर में कितनी साफ़ आती है, तो हम यह चूक जाएँगे कि दर्शक पहला सवाल लिए आधा कदम और बढ़ सकता है या नहीं। ज़्यादा-से-ज़्यादा लोगों को मूर्ति के पीछे पहुँचाना भी अंतिम लक्ष्य नहीं है। कला को दिखाने का तरीका तय करते समय मैं ऐसी राह पर विचार करना चाहता हूँ, जिसमें पहले दिखी चीज़ अगली चीज़ देखने की इच्छा पैदा करे और दर्शक वास्तव में वहाँ जा सके।"
+          ]
+        },
+        "bn": {
+          "body": [
+            "সামনে থেকে ভালো দেখা গেলেই কি বলা চলে একটি ভাস্কর্য ভালোভাবে দেখানো হয়েছে? জাদুঘরের একটি ছোট প্রদর্শনীতে সাহায্য করতে গিয়ে এই প্রশ্নে এক সহকর্মীর সঙ্গে আমার মতভেদ হলো। যে মূর্তিটি আনা হয়েছিল, তাতে একজন যেন পেছন ফিরে তাকাতে শুরু করেছেন। সামনে থেকে দেখলে মুখের পাশ দিয়ে একটি সোজা রেখা গেছে বলে মনে হয়। কাঁধ ঘুরে পেছন দিকে গেলেই বোঝা যায়, সেটি পেছনে রেখে আসা হাতের আঙুল। ছবি তুললে বাড়িয়ে রাখা আঙুলের ডগা নাকের রেখার সঙ্গে মিলে যায়। সেই মিলটিও কাজটির আকর্ষণীয় দিক বলায় সহকর্মী বললেন, যাঁরা ইতিমধ্যে পেছন দিকটি দেখেছেন, তাঁরাই এর মিলটি বুঝতে পারবেন।\nপ্রথম পরিকল্পনায় প্রবেশপথের মুখোমুখি দেয়ালের মাঝখানে মূর্তির বেদি বসানোর কথা ছিল। কিছুটা দূরে একটি নিচু বেঞ্চ রাখা হতো। বসে দেখলে পুরো মুখটি যেন ছবির ফ্রেমে সুন্দরভাবে বসে যায়। কিন্তু উঠে দাঁড়ালে দেখি, বেদি আর দেয়ালের মাঝে জুতোর ডগার মতো সামান্য ফাঁক। সহকর্মী বেদিটা অর্ধেক ঘুরিয়ে দেওয়ার কথা বললেন। তাতে আঙুলটিই প্রথমে চোখে পড়বে। অথচ বেদি ঘোরানো সেই সহকর্মী নিজেই এবার মুখ দেখতে গিয়ে দেয়ালের কাছে এসে আটকে গেলেন। দুজন একে অন্যের মুখের দিকে তাকিয়ে অবশেষে বুঝলাম সমস্যাটি কোথায়।\nআমরা বেদির দিকটি পাল্টাইনি। প্রথম পরিকল্পনার মতোই মুখ প্রবেশপথের দিকে রেখে বেদিটা জানালার দিকে টেনে আনলাম। দেয়ালের ফাঁক দিয়ে একজন হেঁটে গেলে কাঁধের ওপাশে আঙুলটি তাঁর চোখে পড়ে। সঙ্গে থাকা মানুষটি বেঞ্চে বসেই ভাবতে পারেন, সঙ্গী কেন ওই জায়গায় ফিরে তাকালেন। ভাবতে ভাবতে চোখ তুলে তাঁকে দেখলেও বেঞ্চ আর বেদির মাঝখানে উঠে হাঁটা শুরু করার মতো ফাঁক রয়েছে। নকশায় এই ফাঁককে উদ্বৃত্ত মেঝে হিসেবে ধরা হয়েছিল, এ কাজটি সেখানে লেখা ছিল না।\nসামনে থাকা যে অংশে শুধু আলো পৌঁছায়, তাকে এখানে ‘দেখা যায় এমন দিক’ বলছি না। প্রথমে দেখা আকৃতি থেকে পরের আকৃতিটি নিয়ে প্রশ্ন জাগে, এবং সেই প্রশ্নে আগ্রহ রেখেই পা বাড়ানো যায়, তখনই কোনো দিক কাজটির অংশ হিসেবে সত্যিই দৃশ্যমান হয়। গোড়াতেই আঙুল দেখিয়ে তিরচিহ্ন বসালে আঙুল খুঁজে পাওয়া সহজ হতো। বদলে মুখের পাশে ওই রেখাটি কী, প্রথমে যে প্রশ্নটিতে চোখ আটকে ছিল তার কারণটা মাঝপথে হারিয়ে যেতে পারত। কম নির্দেশনা দেওয়া সব সময় সহায়ক, তাও নয়। যাওয়ার পথটিকে এতটাই অন্ধকার করে রাখলে যে গুদামঘর বলে ভুল হয়, প্রশ্নটা জাগলেও তার উত্তর খুঁজতে এগোনোর জায়গা থাকবে না।\nসামনের অবয়বটি ছবিতে কেমন ফুটে উঠছে, শুধু তা দিয়ে প্রদর্শনীর মান বিচার করলে, দর্শক প্রথম প্রশ্নটি মনে রেখে আরও আধ পা এগোতে পারবেন কি না, তা নজর এড়িয়ে যায়। বেশি মানুষকে মূর্তির পেছন দিকে পাঠানোই শেষ লক্ষ্য নয়। প্রথমে যা চোখে পড়ে তা থেকেই পরের জিনিসটি দেখার ইচ্ছে জাগে, আর দর্শক সত্যিই সেখানে যেতে পারেন, সেই পথকে কাজটি দেখানোর অংশ হিসেবে ভাবতে চাই।"
+          ]
+        },
+        "my": {
+          "body": [
+            "အရှေ့ဘက်မှ ကောင်းစွာ မြင်ရရုံနှင့် ပန်းပုရုပ်ကို ကောင်းစွာ ပြသထားသည်ဟု ဆိုနိုင်မည်လော။ အနုပညာပြတိုက်၏ ပြပွဲငယ်တစ်ခုကို ကူညီစဉ် ဤမေးခွန်းကြောင့် လုပ်ဖော်ကိုင်ဖက်နှင့် သဘောကွဲခဲ့သည်။ ယူလာသောပစ္စည်းမှာ နောက်ဘက်သို့ လှည့်ကြည့်လုဆဲ လူတစ်ဦး၏ ရုပ်တုဖြစ်သည်။ အရှေ့မှ ကြည့်လျှင် မျက်နှာဘေးမှာ မျဉ်းဖြောင့်တစ်ကြောင်း ဖြတ်နေသလို မြင်ရသည်။ ပခုံးကို ပတ်၍ ကြည့်မှသာ နောက်မှာကျန်ခဲ့သော လက်၏ လက်ချောင်းဖြစ်ကြောင်း သိရသည်။ ဓာတ်ပုံရိုက်လျှင် ဆန့်ထားသော လက်ချောင်းထိပ်က နှာခေါင်းမျဉ်းနှင့် ထပ်နေသည်။ ထိုသို့ ထပ်နေသည်မှာလည်း လက်ရာ၏ စိတ်ဝင်စားစရာ အစိတ်အပိုင်းဟု ကျွန်ုပ် ပြောသောအခါ လုပ်ဖော်ကိုင်ဖက်က ထပ်နေမှန်း သိမည့်သူသည် နောက်ကျောကို မြင်ဖူးပြီးသူသာ ဖြစ်သည်ဟု ဆိုသည်။\nကနဦးအစီအစဉ်မှာ အဝင်ပေါက်နှင့် မျက်နှာချင်းဆိုင် နံရံ၏အလယ်မှာ စင်တင်ခံကို ထားပြီး ခပ်လှမ်းလှမ်း၌ ခုံပုလေးတစ်လုံး ထားရန် ဖြစ်သည်။ ထိုင်၍ကြည့်လျှင် မျက်နှာတစ်ခုလုံး ဘောင်ထဲမှာ လှလှပပ ဝင်နေသကဲ့သို့ မြင်ရသည်။ သို့သော် မတ်တတ်ရပ်ကြည့်ရာ စင်တင်ခံနှင့် နံရံကြားတွင် ဖိနပ်ထိပ်စာမျှသာ နေရာကျန်ခဲ့သည်။ လုပ်ဖော်ကိုင်ဖက်က စင်တင်ခံကို တစ်ဝက်လှည့်ရန် ပြောသည်။ ထိုသို့ဆိုလျှင် လက်ချောင်းကို အရင်မြင်ရမည်။ သို့သော် စင်ကိုလှည့်ခဲ့သူ ကိုယ်တိုင် ဤတစ်ကြိမ်မှာ မျက်နှာကို ကြည့်ရန် နံရံအနား ရောက်လာပြီး ရှေ့ဆက်မသွားနိုင်တော့ပေ။ နှစ်ဦးသား မျက်နှာချင်းဆိုင် ကြည့်မိပြီး ပြဿနာ ဘယ်မှာရှိသည်ကို နောက်ဆုံး သဘောပေါက်ခဲ့ကြသည်။\nပြန်ပြင်ခဲ့သည်မှာ စင်တင်ခံ၏ ဦးတည်ရာ မဟုတ်ပါ။ ကနဦးအစီအစဉ်အတိုင်း မျက်နှာကို အဝင်ပေါက်ဘက် ထားပြီး စင်တင်ခံကို ပြတင်းပေါက်ဘက်သို့ ဆွဲထုတ်လိုက်သည်။ နံရံနှင့် စင်ကြားမှ လူတစ်ဦး ဖြတ်သွားပါက ပခုံးကိုကျော်ပြီး လက်ချောင်းကို မြင်နိုင်သည်။ အတူလာသူက ခုံပုလေးတွင် ထိုင်နေရာမှ တစ်ဖက်လူ အဘယ်ကြောင့် ထိုနေရာ၌ နောက်လှည့်ကြည့်သည်ကို စဉ်းစားမိပေမည်။ ထိုသို့တွေးရင်း မော့ကြည့်စဉ် ထိုင်ခုံနှင့် စင်တင်ခံအကြားတွင် ထ၍လျှောက်နိုင်လောက်သည့် နေရာ ရှိနေသည်။ ကွက်လပ်ကို ပိုနေသော ကြမ်းခင်းအဖြစ်သာ တွက်ထားသည့် ပုံကြမ်းတွင် ထိုသို့ လုပ်ဆောင်ပေးနိုင်ကြောင်း ရေးမထားခဲ့ပါ။\nမျက်စိရှေ့ရှိ အလင်းရောက်နေသော မျက်နှာပြင်တိုင်းကို ဤနေရာတွင် “မြင်နိုင်သောဘက်” ဟု မခေါ်ပါ။ အစဆုံး တွေ့ခဲ့သော ပုံသဏ္ဌာန်က နောက်မြင်ရမည့် ပုံသဏ္ဌာန်နှင့်ပတ်သက်၍ မေးခွန်းပေါ်စေပြီး ထိုမေးခွန်းကို စိတ်တွင်ထားရင်း ခြေလှမ်းနိုင်သည့်အခါမှ တစ်ဖက်ကို လက်ရာ၏ အစိတ်အပိုင်းအဖြစ် စတင် မြင်လာသည်။ အစကတည်းက လက်ချောင်းကို ညွှန်ပြသော မြားတစ်ခု ကပ်ထားလိုက်ပါက လက်ချောင်း ရှာတွေ့ရန် လွယ်မည်။ အစားထိုးအားဖြင့် မျက်နှာဘေးက မျဉ်းက ဘာပါလိမ့်ဟု အစတွင် ရပ်ကြည့်စေခဲ့သော အကြောင်းရင်းက လမ်းခုလတ်၌ ပျောက်သွားနိုင်သည်။ လမ်းညွှန်အနည်းငယ်သာ ထားခြင်းက အမြဲ ကြင်နာရာရောက်သည်တော့ မဟုတ်ပါ။ ဖြတ်သွားနိုင်သောနေရာကို ပစ္စည်းသိုလှောင်ခန်းဟု ထင်ရလောက်အောင် မှောင်ထားလျှင် ပေါ်လာခဲ့သည့် မေးခွန်းနောက်ကို လိုက်ရန် နေရာ မကျန်တော့ပေ။\nမျက်နှာရှေ့ဘက်၏ အပြင်မျဉ်း ကောင်းစွာ ဓာတ်ပုံထွက်ခြင်းကို ပြပွဲအရည်အသွေး၏ စံအဖြစ် သုံးနေလျှင် လာကြည့်သူက ပထမမေးခွန်းကို ဆက်တွေးရင်း ခြေတစ်လှမ်းထက်ဝက်မျှ ထပ်ရွှေ့နိုင်မနိုင်ကို မေ့သွားမည်။ နောက်ကျောဘက်ထိ ပတ်ကြည့်သူဦးရေကို တိုးမြှင့်ရန်လည်း နောက်ဆုံးရည်ရွယ်ချက် မဟုတ်ပါ။ မြင်ပြီးသည့်အရာတစ်ခုက နောက်ထပ်အရာကို မြင်ချင်စေပြီး ထိုနေရာသို့ တကယ်သွားနိုင်သည့် လမ်းကြောင်းကို လက်ရာပြသသည့် နည်းလမ်း၏ အစိတ်အပိုင်းတစ်ခုအဖြစ် စဉ်းစားလိုခြင်း ဖြစ်သည်။"
+          ]
+        },
+        "zh": {
+          "body": [
+            "从正面看得清楚，就算把雕塑展示好了吗？我在美术馆帮忙布置一个小展览时，为这个问题和同事有了分歧。搬来的是一尊正要转身的人像。从正面看，一条直线沿着脸侧掠过。绕过肩膀才看清，那是落在身后的一只手的手指。拍成照片时，伸出的指尖会和鼻子的轮廓重合。我说重合也正是作品有趣的地方。同事却说，只有已经见过背面的人才看得出那是重合。\n最初，我们打算把底座放在入口对面那面墙的正中央，稍远处放一张低凳。坐下看，整张脸就像漂亮地收进画框里。可一站起来才发现，底座和墙之间只有鞋尖那么宽的空隙。同事提议把底座转半圈，让观众先看到手指。谁知转完以后，他自己为看脸走到了墙边，反而进退两难。我们面面相觑，这才知道问题到底在哪里。\n最后调的不是底座的方向。脸仍按原方案朝向入口，底座被拉出，往窗户那边移。一个人从雕塑和墙之间走过，就能越过肩膀瞥见手指。他的同伴也许还坐在凳子上，心里好奇对方为什么在那里转身。想到这里抬起眼时，凳子与底座之间有足够的空间让他迈步。平面图上只把空隙算成剩下的地面，并未写出它也能起这个作用。\n本文说的“可见的面”，不仅是眼前视线能到达的表面。先见到的形状如果让观众对下一处产生疑问，而且观众还能带着那个问题走过去，这一面才真正作为作品的一部分被看到。如果一开始就贴个指向手指的箭头，当然容易找到手指。可是，最初让人驻足的疑问“脸旁的线是什么”，也许会在途中消失。引导越少也不一定越体贴。若把可通行处弄得太暗，暗到让人以为是杂物间，好不容易产生的问题便无处求解。\n如果拿正面的轮廓是否上相来评判展览，就会忽视观众能否保留起初的疑问，再往前挪半步。让更多人走到雕像背后，本身也不是最终目标。先看见的东西引出接下来想看的东西，而观众确实能走过去看。我想把这一过程当作展示作品的一部分来考虑。"
+          ]
+        },
+        "zh2": {
+          "body": [
+            "從正面看得清楚，就算把雕塑展示好了嗎？我在美術館幫忙佈置一個小展覽時，為這個問題和同事有了分歧。搬來的是一尊正要轉身的人像。從正面看，一條直線沿著臉側掠過。繞過肩膀才看清，那是落在身後的一隻手的手指。拍成照片時，伸出的指尖會和鼻子的輪廓重合。我說重合也正是作品有趣的地方。同事卻說，只有已經見過背面的人才看得出那是重合。\n最初，我們打算把底座放在入口對面那面牆的正中央，稍遠處放一張低凳。坐下看，整張臉就像漂亮地收進畫框裡。可一站起來才發現，底座和牆之間只有鞋尖那麼寬的空隙。同事提議把底座轉半圈，讓觀眾先看到手指。誰知轉完以後，他自己為看臉走到了牆邊，反而進退兩難。我們面面相覷，這才知道問題到底在哪裡。\n最後調的不是底座的方向。臉仍按原方案朝向入口，底座被拉出，往窗戶那邊移。一個人從雕塑和牆之間走過，就能越過肩膀瞥見手指。他的同伴也許還坐在凳子上，心裡好奇對方為什麼在那裡轉身。想到這裡抬起眼時，凳子與底座之間有足夠的空間讓他邁步。平面圖上只把空隙算成剩下的地面，並未寫出它也能起這個作用。\n本文說的“可見的面”，不僅是眼前視線能到達的表面。先見到的形狀如果讓觀眾對下一處產生疑問，而且觀眾還能帶著那個問題走過去，這一面才真正作為作品的一部分被看到。如果一開始就貼個指向手指的箭頭，當然容易找到手指。可是，最初讓人駐足的疑問“臉旁的線是什麼”，也許會在途中消失。引導越少也不一定越體貼。若把可通行處弄得太暗，暗到讓人以為是雜物間，好不容易產生的問題便無處求解。\n如果拿正面的輪廓是否上相來評判展覽，就會忽視觀眾能否保留起初的疑問，再往前挪半步。讓更多人走到雕像背後，本身也不是最終目標。先看見的東西引出接下來想看的東西，而觀眾確實能走過去看。我想把這一過程當作展示作品的一部分來考慮。"
           ]
         }
-      ]
+      }
     },
     {
       "id": "N1-D-U-0011",

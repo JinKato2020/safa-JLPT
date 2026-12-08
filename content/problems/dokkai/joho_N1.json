@@ -3,7 +3,18 @@
   "level": "N1",
   "daimon": "joho",
   "languages": [
-    "ja"
+    "bn",
+    "en",
+    "hi",
+    "id",
+    "ja",
+    "ko",
+    "my",
+    "ne",
+    "th",
+    "vi",
+    "zh",
+    "zh2"
   ],
   "items": [
     {
@@ -443,7 +454,108 @@
           "evidence": [
             "|町外の世帯|1100円|世帯に一つ目の荷物。二つ目の荷物は追加500円。|",
             "|付き添い|無料|荷物の受け取りだけを手伝う人。ご自身の荷物を運ぶ場合は、ご本人の世帯の料金を適用します。|"
-          ]
+          ],
+          "i18n": {
+            "en": {
+              "q": "A household outside the neighbourhood is sending two items of its own. A relative who lives inside the neighbourhood has no items and is only helping collect them. How much do they pay?",
+              "choices": [
+                "1100 yen in total.",
+                "1600 yen in total.",
+                "1900 yen in total.",
+                "2200 yen in total."
+              ]
+            },
+            "ne": {
+              "q": "टोलबाहिरको एउटा परिवारले आफ्ना दुई सामान ढुवानी गराउँछ। टोलभित्र बस्ने आफन्तले आफ्नै सामान नल्याई सामान बुझ्न मात्र सघाउँछन्। कति पैसा तिर्नुपर्छ?",
+              "choices": [
+                "जम्मा ११०० येन।",
+                "जम्मा १६०० येन।",
+                "जम्मा १९०० येन।",
+                "जम्मा २२०० येन।"
+              ]
+            },
+            "vi": {
+              "q": "Một hộ ngoài thị trấn gửi hai kiện đồ của mình. Người thân sống trong thị trấn không mang theo kiện nào và chỉ giúp nhận đồ. Họ phải trả bao nhiêu?",
+              "choices": [
+                "Tổng cộng 1100 yên.",
+                "Tổng cộng 1600 yên.",
+                "Tổng cộng 1900 yên.",
+                "Tổng cộng 2200 yên."
+              ]
+            },
+            "ko": {
+              "q": "마을 밖의 한 가구가 자기네 짐 두 개를 보낸다. 마을 안에 사는 친척은 자기 짐을 가져오지 않고 짐을 받는 것만 돕는다. 낼 금액은 얼마인가?",
+              "choices": [
+                "총 1100엔이다.",
+                "총 1600엔이다.",
+                "총 1900엔이다.",
+                "총 2200엔이다."
+              ]
+            },
+            "id": {
+              "q": "Satu rumah tangga dari luar lingkungan setempat ingin mengangkut dua barang miliknya. Kerabat yang tinggal di lingkungan setempat membantu menerima barang dan tidak membawa barangnya sendiri. Berapa jumlah yang harus dibayar?",
+              "choices": [
+                "Total 1100 yen.",
+                "Total 1600 yen.",
+                "Total 1900 yen.",
+                "Total 2200 yen."
+              ]
+            },
+            "th": {
+              "q": "ครัวเรือนนอกเขตชุมชนจะขนสัมภาระของตนสองชิ้น ญาติที่อยู่ในเขตชุมชนจะช่วยรับของโดยไม่มีสัมภาระของตนมาด้วย ต้องชำระเท่าไร",
+              "choices": [
+                "รวม 1,100 เยน",
+                "รวม 1,600 เยน",
+                "รวม 1,900 เยน",
+                "รวม 2,200 เยน"
+              ]
+            },
+            "hi": {
+              "q": "मोहल्ले के बाहर रहने वाला एक परिवार अपने दो सामान ढोना चाहता है। मोहल्ले में रहने वाला एक रिश्तेदार अपना सामान लाए बिना उन्हें लेने में मदद करता है। कितना भुगतान करना होगा?",
+              "choices": [
+                "कुल 1100 येन।",
+                "कुल 1600 येन।",
+                "कुल 1900 येन।",
+                "कुल 2200 येन।"
+              ]
+            },
+            "bn": {
+              "q": "শহরের বাইরের একটি পরিবার তাদের নিজেদের দুটি মাল পাঠাবে। শহরের ভেতরে থাকা এক আত্মীয় কোনো মাল না এনে শুধু সেগুলো বুঝে নিতে সাহায্য করবেন। মোট কত দিতে হবে?",
+              "choices": [
+                "মোট 1100 ইয়েন।",
+                "মোট 1600 ইয়েন।",
+                "মোট 1900 ইয়েন।",
+                "মোট 2200 ইয়েন।"
+              ]
+            },
+            "my": {
+              "q": "ရပ်ကွက်ပြင်ပ အိမ်ထောင်စုတစ်စုက ကိုယ်ပိုင်ပစ္စည်း နှစ်ခုကို သယ်မည်။ ရပ်ကွက်တွင်းမှ ဆွေမျိုးက ကိုယ်ပိုင်ပစ္စည်း မယူလာဘဲ လက်ခံယူရာမှာ ကူညီမည်။ မည်မျှ ပေးရမည်နည်း။",
+              "choices": [
+                "စုစုပေါင်း ယန်း 1,100။",
+                "စုစုပေါင်း ယန်း 1,600။",
+                "စုစုပေါင်း ယန်း 1,900။",
+                "စုစုပေါင်း ယန်း 2,200။"
+              ]
+            },
+            "zh": {
+              "q": "社区外的一户要运送自家的两件物品。住在社区内的亲戚不带自己的物品，只来帮忙领取。应付多少钱？",
+              "choices": [
+                "共1100日元。",
+                "共1600日元。",
+                "共1900日元。",
+                "共2200日元。"
+              ]
+            },
+            "zh2": {
+              "q": "社群外的一戶要運送自家的兩件物品。住在社群內的親戚不帶自己的物品，只來幫忙領取。應付多少錢？",
+              "choices": [
+                "共1100日元。",
+                "共1600日元。",
+                "共1900日元。",
+                "共2200日元。"
+              ]
+            }
+          }
         },
         {
           "id": "N1-D-J-0008-q2",
@@ -463,9 +575,167 @@
           ],
           "evidence": [
             "受付完了の通知が届いた後で荷物を一個から二個に増やす場合は、通知にある番号で変更欄を開き、増やす個数を指定してください。受付時の料金は変更後の個数で決まり、初めから申し込み直す必要はありません。"
+          ],
+          "i18n": {
+            "en": {
+              "q": "A household received a confirmation for one item and wants to increase it to two. The notice is on hand and the changes section is accessible. What should they do?",
+              "choices": [
+                "Use the confirmation number to open the changes section and increase the number of items to two.",
+                "Have the person carrying the items make a new application for the additional item as a different household.",
+                "Cancel the current booking and apply again for two items because the fee changes.",
+                "Tell the check-in staff how many items they have and skip changing the application."
+              ]
+            },
+            "ne": {
+              "q": "एउटा सामानका लागि आवेदन स्वीकृत भएको सूचना पाएको परिवारले सङ्ख्या दुई बनाउन चाहन्छ। सूचना हातमै छ र परिवर्तन खण्ड पनि खुल्छ। कुन प्रक्रिया अपनाउनुपर्छ?",
+              "choices": [
+                "स्वीकृतिको सूचनामा रहेको नम्बरबाट परिवर्तन खण्ड खोलेर सामानको सङ्ख्या दुई बनाउने।",
+                "सामान ल्याउने व्यक्तिले अलग घरपरिवारको रूपमा थप सामानका लागि नयाँ आवेदन दिने।",
+                "शुल्क फेरिने भएकाले अहिलेको आरक्षण हटाएर दुई सामानका लागि फेरि आवेदन दिने।",
+                "दर्ता काउन्टरमा सामानको सङ्ख्या मुखले बताएर आवेदन नफेर्ने।"
+              ]
+            },
+            "vi": {
+              "q": "Một hộ đã nhận thông báo tiếp nhận một kiện và muốn tăng lên hai kiện. Họ có thông báo trong tay và mở được mục thay đổi. Họ cần làm thủ tục nào?",
+              "choices": [
+                "Dùng số trên thông báo tiếp nhận để mở mục thay đổi và tăng số kiện lên hai.",
+                "Người mang đồ đứng tên là một hộ khác và đăng ký mới cho kiện thêm.",
+                "Vì phí thay đổi nên hủy đặt chỗ hiện tại và đăng ký lại hai kiện.",
+                "Khi đến quầy tiếp nhận, nói miệng số kiện và bỏ qua việc sửa đăng ký."
+              ]
+            },
+            "ko": {
+              "q": "짐 한 개의 접수 통지를 받은 가구가 두 개로 늘리고 싶어 한다. 통지를 가지고 있고 변경란도 열 수 있다. 어떤 절차를 밟는가?",
+              "choices": [
+                "접수 통지의 번호로 변경란을 열어 짐을 두 개로 늘린다.",
+                "짐을 가져올 사람이 다른 가구로서 추가분을 새로 신청한다.",
+                "요금이 바뀌므로 기존 예약을 취소하고 두 개로 다시 신청한다.",
+                "현장 접수 때 입으로 수량을 알리고 신청은 변경하지 않는다."
+              ]
+            },
+            "id": {
+              "q": "Rumah tangga yang sudah menerima pemberitahuan bahwa pendaftaran untuk satu barang diterima ingin menambahnya menjadi dua. Pemberitahuannya ada dan kolom perubahan bisa dibuka. Apa yang harus dilakukan?",
+              "choices": [
+                "Membuka kolom perubahan dengan nomor pada pemberitahuan penerimaan dan menambah jumlah barang menjadi dua.",
+                "Orang yang membawa barang mendaftarkan barang tambahan sebagai rumah tangga lain.",
+                "Karena tarif berubah, membatalkan reservasi yang ada dan mendaftar ulang untuk dua barang.",
+                "Memberitahukan jumlah barang secara lisan saat tiba di meja pendaftaran tanpa mengubah formulir."
+              ]
+            },
+            "th": {
+              "q": "ครัวเรือนหนึ่งได้รับแจ้งยืนยันสัมภาระหนึ่งชิ้นแล้ว แต่อยากเพิ่มเป็นสองชิ้น มีใบแจ้งอยู่กับตัวและเปิดช่องแก้ไขได้ ต้องทำอย่างไร",
+              "choices": [
+                "ใช้หมายเลขในใบแจ้งยืนยันเปิดช่องแก้ไข แล้วเพิ่มสัมภาระเป็นสองชิ้น",
+                "ให้คนขนสัมภาระสมัครชิ้นที่เพิ่มใหม่ในฐานะอีกครัวเรือนหนึ่ง",
+                "ยกเลิกการจองเดิมเพราะค่าธรรมเนียมเปลี่ยน แล้วสมัครใหม่สำหรับสองชิ้น",
+                "แจ้งจำนวนด้วยวาจาที่จุดลงทะเบียนโดยไม่ต้องแก้ใบสมัคร"
+              ]
+            },
+            "hi": {
+              "q": "एक सामान की स्वीकृति की सूचना पा चुका परिवार संख्या बढ़ाकर दो करना चाहता है। सूचना उसके पास है और बदलाव का अनुभाग खुल सकता है। उसे क्या करना चाहिए?",
+              "choices": [
+                "स्वीकृति की सूचना के नंबर से बदलाव का अनुभाग खोलकर सामान की संख्या बढ़ाकर दो करे।",
+                "सामान लाने वाला अलग परिवार के रूप में अतिरिक्त सामान के लिए नया आवेदन दे।",
+                "शुल्क बदलने के कारण मौजूदा आरक्षण रद्द करके दो सामान के लिए फिर आवेदन करे।",
+                "काउंटर पर बोलकर संख्या बता दे और आवेदन में बदलाव न करे।"
+              ]
+            },
+            "bn": {
+              "q": "একটি মালের আবেদন গৃহীত হওয়ার বিজ্ঞপ্তি পেয়েছে এমন একটি পরিবার মালের সংখ্যা দুটিতে বাড়াতে চায়। তাদের কাছে বিজ্ঞপ্তি আছে এবং তারা পরিবর্তনের ঘরও খুলতে পারে। কী করতে হবে?",
+              "choices": [
+                "আবেদন গৃহীত হওয়ার বিজ্ঞপ্তির নম্বর দিয়ে পরিবর্তনের ঘর খুলে মালের সংখ্যা দুটিতে বাড়াতে হবে।",
+                "মাল নিয়ে যাবেন যিনি, তাঁকে আলাদা পরিবার হিসেবে অতিরিক্তটির জন্য নতুন আবেদন করতে হবে।",
+                "ফি বদলাবে বলে বর্তমান বুকিং বাতিল করে দুটির জন্য আবার আবেদন করতে হবে।",
+                "গ্রহণের সময় মুখে মালের সংখ্যা জানালেই হবে, আবেদন বদলাতে হবে না।"
+              ]
+            },
+            "my": {
+              "q": "ပစ္စည်းတစ်ခုအတွက် အကြောင်းကြားစာ ရထားသည့် အိမ်ထောင်စုက နှစ်ခုအထိ တိုးချင်သည်။ အကြောင်းကြားစာ လက်ထဲရှိပြီး ပြင်ဆင်ရန်အကွက်လည်း ဖွင့်နိုင်သည်။ ဘာလုပ်ရမည်နည်း။",
+              "choices": [
+                "လက်ခံ အကြောင်းကြားစာ၏ နံပါတ်ဖြင့် ပြင်ဆင်ရန်အကွက်ကို ဖွင့်ပြီး ပစ္စည်းအရေအတွက်ကို နှစ်ခုသို့ တိုးရန်။",
+                "ပစ္စည်းသယ်သူမှ အခြားအိမ်ထောင်စုအဖြစ် ထပ်တိုးပစ္စည်းကို အသစ် လျှောက်ရန်။",
+                "ကျသင့်ငွေ ပြောင်းသဖြင့် လက်ရှိစာရင်းကို ပယ်ဖျက်ပြီး နှစ်ခုအတွက် ပြန်လျှောက်ရန်။",
+                "ကောင်တာ၌ အရေအတွက်ကို နှုတ်ဖြင့် ပြောပြပြီး လျှောက်လွှာ ပြင်ဆင်ခြင်းကို ကျော်ရန်။"
+              ]
+            },
+            "zh": {
+              "q": "一户收到运送一件物品的受理通知，想增至两件。通知就在手边，也能打开变更栏。应办什么手续？",
+              "choices": [
+                "用受理通知上的号码打开变更栏，把物品增至两件。",
+                "由送物品的人以另一户的名义为追加的一件另行报名。",
+                "因费用有变，取消目前的预约，再按两件重新报名。",
+                "当天在接待处口头告知件数，省略报名变更。"
+              ]
+            },
+            "zh2": {
+              "q": "一戶收到運送一件物品的受理通知，想增至兩件。通知就在手邊，也能開啟變更欄。應辦什麼手續？",
+              "choices": [
+                "用受理通知上的號碼開啟變更欄，把物品增至兩件。",
+                "由送物品的人以另一戶的名義為追加的一件另行報名。",
+                "因費用有變，取消目前的預約，再按兩件重新報名。",
+                "當天在接待處口頭告知件數，省略報名變更。"
+              ]
+            }
+          }
+        }
+      ],
+      "i18n": {
+        "en": {
+          "body": [
+            "Trial transport for winter belongings: participating households wanted\n\n【We will take winter belongings to the shared storage facility】\nWe are recruiting households in apartment buildings to join a trial for transporting seasonal clothes and bedding together. Any household renting space at the destination facility can join, whether it is inside or outside the neighbourhood. Participants must be able to bring their items to the vehicle’s stop. Transport and storage are separate arrangements, so check in advance that you have room in the facility. Please provide your own bags or boxes.\n\n【Fees when booking】\n|Category|Fee|Conditions|\n|Household inside the neighbourhood|800 yen|First item for the household. A second item costs an additional 300 yen.|\n|Household outside the neighbourhood|1100 yen|First item for the household. A second item costs an additional 500 yen.|\n|Accompanying helper|Free|Someone who only helps collect the items. If you send your own belongings, the rate for your own household applies.|\nThe second item incurs one additional charge regardless of its size. Please pay at check-in on the day.\n\n【Changes after registration】\nIf you want to increase your load from one item to two after receiving your confirmation, use the number on the notice to open the changes section and specify how many items you are adding. Your fee is based on the updated quantity. There is no need to apply from scratch. A household already registered for two items cannot add any more. If the only change is who brings the items, give the new person your registration number. You need not rebook in that person’s name if they can answer questions about what is inside. Contact the office with your registration number only if you cannot open the changes section."
+          ]
+        },
+        "ne": {
+          "body": [
+            "जाडोका सामग्री ढुवानीको परीक्षण — सहभागी घरपरिवार आह्वान\n\n【जाडोका सामग्री साझा भण्डारमा लगिन्छ】\nअपार्टमेन्टमा बस्ने घरपरिवारलाई मौसमी लुगा र ओछ्यान एकैपटक ढुवानी गर्ने परीक्षणमा भाग लिन आह्वान गर्छौँ। ढुवानी पुग्ने भण्डारमा ठाउँ भाडामा लिएको घरपरिवार टोलभित्र वा बाहिर जहाँ बसे पनि भाग लिन सक्छ। सहभागीले ढुवानी गाडी रोकिने ठाउँसम्म सामान ल्याउन सक्नुपर्छ। ढुवानी र भण्डारणका सम्झौता अलग-अलग हुने भएकाले राख्ने ठाउँ खाली छ कि छैन पहिल्यै आफैँले पक्का गर्नुहोस्। बोरा वा बाकसको तयारी पनि आफैँ गर्नुहोस्।\n\n【आवेदनको शुल्क】\n|वर्ग|शुल्क|लागू हुने सर्त|\n|टोलभित्रका घरपरिवार|८०० येन|एउटा घरपरिवारको पहिलो सामानका लागि। दोस्रो सामानका लागि थप ३०० येन।|\n|टोलबाहिरका घरपरिवार|११०० येन|एउटा घरपरिवारको पहिलो सामानका लागि। दोस्रो सामानका लागि थप ५०० येन।|\n|साथै आउने सहयोगी|निःशुल्क|सामान बुझ्न मात्र सघाउनेका लागि। आफ्नै सामान पनि ढुवानी गराए आफ्नै घरपरिवारको दर लाग्छ।|\nदोस्रो सामानको आकार जस्तो भए पनि एक सामान बराबरको थप शुल्क लाग्छ। ढुवानी हुने दिन दर्ता काउन्टरमा पैसा तिर्नुहोस्।\n\n【आवेदन स्वीकृत भएपछि विवरण फेरिएमा】\nआवेदन स्वीकृत भएको सूचना पाएपछि सामान एकबाट दुई बनाउनुपरे सूचनाको नम्बरबाट परिवर्तन खण्ड खोल्नुहोस् र कति सामान थप्ने भन्ने तोक्नुहोस्। शुल्क परिवर्तनपछिको सङ्ख्याअनुसार निर्धारण हुन्छ। सुरुदेखि फेरि आवेदन दिनुपर्दैन। पहिल्यै दुई सामानका लागि स्वीकृति पाएको परिवारले अर्को सामान थप्न पाउँदैन। ल्याउने मान्छे मात्रै फेरिए नयाँ व्यक्तिलाई आवेदन नम्बर दिनुहोस्। उसले सामानभित्र के छ भन्ने प्रश्नको जवाफ दिन सक्छ भने उसको नाममा फेरि आरक्षण गर्नुपर्दैन। परिवर्तन खण्ड खोल्न नसकेमा मात्रै आवेदन नम्बर दिएर कार्यालयमा सम्पर्क गर्नुहोस्।"
+          ]
+        },
+        "vi": {
+          "body": [
+            "Tuyển hộ tham gia chương trình thí điểm vận chuyển đồ mùa đông\n\n【Chúng tôi vận chuyển đồ mùa đông đến kho chung】\nChúng tôi mời các hộ đang sống trong các khu nhà ở tập thể tham gia thí điểm vận chuyển chung quần áo và chăn đệm theo mùa. Hộ đã thuê chỗ ở kho nhận đồ có thể tham gia dù sống trong hay ngoài thị trấn. Người tham gia phải tự mang đồ đến nơi xe vận chuyển dừng. Hợp đồng vận chuyển và hợp đồng lưu kho là hai hợp đồng riêng, vì vậy vui lòng tự kiểm tra trước xem kho còn chỗ trống hay không. Quý vị tự chuẩn bị túi và thùng.\n\n【Phí khi đăng ký】\n|Đối tượng|Phí|Điều kiện áp dụng|\n|Hộ trong thị trấn|800 yên|Kiện thứ nhất của mỗi hộ. Kiện thứ hai thêm 300 yên.|\n|Hộ ngoài thị trấn|1100 yên|Kiện thứ nhất của mỗi hộ. Kiện thứ hai thêm 500 yên.|\n|Người đi cùng|Miễn phí|Chỉ giúp nhận đồ. Nếu gửi cả đồ của mình thì áp dụng mức phí của hộ mình.|\nKiện thứ hai chịu phụ phí của một kiện dù lớn hay nhỏ. Vui lòng thanh toán tại quầy tiếp nhận trong ngày vận chuyển.\n\n【Khi nội dung thay đổi sau khi hồ sơ đã được tiếp nhận】\nNếu muốn tăng từ một lên hai kiện sau khi đã nhận thông báo tiếp nhận thành công, hãy dùng số ghi trong thông báo để mở mục thay đổi và chỉ định số kiện sau khi tăng. Phí đóng tại quầy tiếp nhận được tính theo số kiện đã sửa. Quý vị không cần đăng ký lại từ đầu. Hộ đã đăng ký thành công hai kiện không thể thêm kiện nữa. Nếu chỉ đổi người mang đồ đến, hãy cho người thay biết số tiếp nhận. Chừng nào người đó có thể trả lời câu hỏi về đồ bên trong, không cần đặt lại dưới tên người đó. Chỉ khi không mở được mục thay đổi mới liên hệ với văn phòng và cung cấp số tiếp nhận."
+          ]
+        },
+        "ko": {
+          "body": [
+            "겨울용품 운반 시범 사업 참가 가구 모집\n\n【겨울용품을 공동 보관 창고로 운반합니다】\n공동주택에 사는 가구를 대상으로 계절용 의류와 침구를 한꺼번에 운반하는 시범 사업에 참여할 가구를 모집합니다. 운반 목적지인 창고의 보관 공간을 빌린 가구라면 마을 안팎을 가리지 않습니다. 운반 차량이 정차하는 곳까지 짐을 가져오실 수 있어야 합니다. 운반 계약과 보관 계약은 별개이므로 창고에 빈자리가 있는지는 각자 미리 확인해 주십시오. 자루와 상자는 직접 준비해 주십시오.\n\n【신청 요금】\n|구분|요금|적용 조건|\n|마을 안 가구|800엔|가구당 첫 번째 짐. 두 번째 짐은 300엔 추가.|\n|마을 밖 가구|1100엔|가구당 첫 번째 짐. 두 번째 짐은 500엔 추가.|\n|동행인|무료|짐을 받는 것만 돕는 사람. 본인의 짐도 운반할 경우 본인 가구의 요금을 적용합니다.|\n두 번째 짐에는 크기와 관계없이 한 개에 해당하는 추가 요금이 붙습니다. 요금은 당일 접수처에서 내 주십시오.\n\n【접수 후 내용이 바뀐 경우】\n접수 완료 통지를 받은 뒤 짐을 한 개에서 두 개로 늘리려면, 통지에 적힌 번호로 변경란을 열어 변경할 수량을 지정해 주십시오. 접수처에서 낼 요금은 변경된 수량에 따라 정해지며 처음부터 다시 신청할 필요는 없습니다. 이미 두 개로 접수된 가구는 짐을 더 추가할 수 없습니다. 짐을 가져오는 사람만 바뀌는 경우에는 새로 가져올 분에게 접수 번호를 알려 주십시오. 짐의 내용물에 관한 질문에 답할 수 있는 분이라면 그분 이름으로 예약을 다시 잡을 필요는 없습니다. 변경란을 열 수 없는 경우에 한해 접수 번호와 함께 사무실로 문의해 주십시오."
+          ]
+        },
+        "id": {
+          "body": [
+            "Uji coba pengangkutan perlengkapan musim dingin — Pendaftaran rumah tangga peserta\n\n【Pengangkutan perlengkapan musim dingin ke gudang bersama】\nKami mengundang rumah tangga penghuni apartemen untuk mengikuti uji coba pengangkutan pakaian dan perlengkapan tidur musiman secara bersama. Rumah tangga yang menyewa tempat di gudang tujuan boleh ikut, baik yang tinggal di lingkungan setempat maupun di luarnya. Peserta harus bisa membawa barang sampai ke tempat kendaraan pengangkut berhenti. Kontrak pengangkutan terpisah dari kontrak penyimpanan, jadi mohon periksa terlebih dahulu ketersediaan ruang penyimpanan masing-masing. Siapkan sendiri kantong atau kotaknya.\n\n【Tarif pendaftaran】\n|Kategori|Tarif|Ketentuan|\n|Rumah tangga dari lingkungan setempat|800 yen|Untuk barang pertama per rumah tangga. Tambahan 300 yen untuk barang kedua.|\n|Rumah tangga dari luar lingkungan setempat|1100 yen|Untuk barang pertama per rumah tangga. Tambahan 500 yen untuk barang kedua.|\n|Pendamping|Gratis|Hanya bagi orang yang membantu menerima barang. Jika juga mengangkut barang sendiri, berlaku tarif rumah tangganya sendiri.|\nBarang kedua dikenakan satu biaya tambahan terlepas dari ukurannya. Bayarlah pada hari pengangkutan di meja pendaftaran.\n\n【Jika ada perubahan setelah pendaftaran diterima】\nJika jumlah barang bertambah dari satu menjadi dua setelah konfirmasi penerimaan, buka kolom perubahan dengan nomor pada pemberitahuan dan tentukan jumlah barang yang ditambahkan. Tarif pendaftaran ditentukan oleh jumlah barang setelah perubahan. Anda tidak perlu mendaftar ulang dari awal. Rumah tangga yang sudah terdaftar untuk dua barang tidak bisa menambah satu barang lagi. Jika hanya orang yang membawa barang yang berganti, beri orang pengganti nomor pendaftaran. Asalkan ia mampu menjawab pertanyaan tentang isi barang, tidak perlu membuat reservasi baru atas namanya. Hubungi kantor dengan menyertakan nomor pendaftaran hanya jika kolom perubahan tidak dapat dibuka."
+          ]
+        },
+        "th": {
+          "body": [
+            "โครงการทดลองขนของใช้ฤดูหนาว เปิดรับสมัครครัวเรือน\n\n【ขนของใช้ฤดูหนาวไปยังคลังเก็บของส่วนกลาง】\nเรารับสมัครครัวเรือนในอาคารพักอาศัยรวมเข้าร่วมโครงการทดลองขนเสื้อผ้าและเครื่องนอนตามฤดูกาลพร้อมกัน ครัวเรือนที่เช่าพื้นที่ในคลังปลายทางเข้าร่วมได้ ไม่ว่าจะอยู่ในหรือนอกเขตชุมชน ผู้เข้าร่วมต้องสามารถนำสัมภาระมาถึงจุดจอดรถขนของได้ สัญญาขนส่งแยกจากสัญญาฝากเก็บ กรุณาตรวจสอบพื้นที่ว่างในคลังล่วงหน้าด้วยตนเอง และเตรียมถุงหรือกล่องมาด้วย\n\n【ค่าธรรมเนียมการสมัคร】\n|ประเภท|ค่าธรรมเนียม|เงื่อนไข|\n|ครัวเรือนในเขตชุมชน|800 เยน|สัมภาระชิ้นแรกของครัวเรือน ชิ้นที่สองคิดเพิ่ม 300 เยน|\n|ครัวเรือนนอกเขตชุมชน|1,100 เยน|สัมภาระชิ้นแรกของครัวเรือน ชิ้นที่สองคิดเพิ่ม 500 เยน|\n|ผู้มาช่วย|ฟรี|สำหรับผู้ที่ช่วยรับสัมภาระเท่านั้น หากขนสัมภาระของตนเอง ให้ใช้อัตราของครัวเรือนตน|\nสัมภาระชิ้นที่สองคิดค่าธรรมเนียมเพิ่มหนึ่งชิ้นโดยไม่คำนึงถึงขนาด กรุณาชำระเงินที่จุดลงทะเบียนในวันขนส่ง\n\n【เมื่อรายละเอียดเปลี่ยนหลังรับสมัครแล้ว】\nหากได้รับแจ้งยืนยันแล้วและต้องการเพิ่มสัมภาระจากหนึ่งชิ้นเป็นสองชิ้น ให้ใช้หมายเลขในใบแจ้งเปิดช่องแก้ไข แล้วระบุจำนวนชิ้นที่จะเพิ่ม ค่าธรรมเนียมที่จุดลงทะเบียนจะคิดตามจำนวนหลังแก้ไข ไม่ต้องสมัครใหม่ตั้งแต่ต้น ครัวเรือนที่ลงทะเบียนไว้สองชิ้นแล้วไม่สามารถเพิ่มสัมภาระอีกได้ หากเปลี่ยนเพียงคนที่นำสัมภาระมา ให้แจ้งหมายเลขลงทะเบียนแก่ผู้มาคนใหม่ หากเขาตอบคำถามเกี่ยวกับสิ่งที่บรรจุอยู่ได้ ก็ไม่ต้องจองใหม่ในชื่อของเขา ติดต่อสำนักงานพร้อมแจ้งหมายเลขลงทะเบียนเฉพาะเมื่อเปิดช่องแก้ไขไม่ได้เท่านั้น"
+          ]
+        },
+        "hi": {
+          "body": [
+            "सर्दियों का सामान ढोने का परीक्षण — भाग लेने वाले परिवारों के लिए आवेदन\n\n【सर्दियों का सामान साझा भंडार तक पहुँचाएँगे】\nअपार्टमेंट में रहने वाले परिवारों से मौसमी कपड़े और बिस्तर का सामान एक साथ ढोने के परीक्षण में भाग लेने के लिए आवेदन माँगे जाते हैं। जिस परिवार ने गंतव्य भंडार में जगह किराए पर ली है वह भाग ले सकता है, चाहे मोहल्ले में रहता हो या बाहर। भाग लेने वाले अपना सामान ढोने वाली गाड़ी के रुकने की जगह तक खुद ला सकें। ढुलाई और भंडारण के अनुबंध अलग हैं, इसलिए अपने भंडारण स्थान में जगह है या नहीं, इसकी पहले से पुष्टि स्वयं करें। थैले या डिब्बे भी खुद तैयार रखें।\n\n【आवेदन का शुल्क】\n|श्रेणी|शुल्क|लागू होने की शर्तें|\n|मोहल्ले के परिवार|800 येन|प्रति परिवार पहले सामान का शुल्क। दूसरे सामान के लिए अतिरिक्त 300 येन।|\n|मोहल्ले के बाहर के परिवार|1100 येन|प्रति परिवार पहले सामान का शुल्क। दूसरे सामान के लिए अतिरिक्त 500 येन।|\n|साथ आने वाला सहायक|मुफ़्त|उस व्यक्ति के लिए जो सिर्फ़ सामान लेने में मदद करे। अपना सामान भी ढुलवाए तो उसके अपने परिवार की श्रेणी वाला शुल्क लगेगा।|\nदूसरे सामान के आकार से फ़र्क़ नहीं पड़ता, एक सामान का अतिरिक्त शुल्क लगेगा। भुगतान कार्यक्रम वाले दिन पंजीकरण काउंटर पर करें।\n\n【आवेदन स्वीकार होने के बाद बदलाव होने पर】\nआवेदन स्वीकार होने की सूचना मिलने के बाद सामान की संख्या एक से दो करनी हो तो सूचना में दिए नंबर से बदलाव का अनुभाग खोलें और बताएं कि कितने सामान और जोड़ने हैं। शुल्क बदली हुई संख्या के अनुसार तय होगा और शुरू से आवेदन फिर देने की आवश्यकता नहीं है। जिन परिवारों के दो सामान पहले ही स्वीकार हो चुके हैं, वे और नहीं जोड़ सकते। केवल सामान लाने वाला बदले तो नए व्यक्ति को आवेदन का नंबर दे दें। यदि वह सामान की सामग्री के बारे में सवालों का जवाब दे सकता है, तो उसके नाम से नया आरक्षण आवश्यक नहीं है। सिर्फ़ बदलाव का अनुभाग न खुलने पर कार्यालय को आवेदन का नंबर देकर संपर्क करें।"
+          ]
+        },
+        "bn": {
+          "body": [
+            "শীতের জিনিস পরিবহনের পরীক্ষামূলক উদ্যোগ: অংশগ্রহণে আগ্রহী পরিবার আহ্বান\n\n【শীতের জিনিস যৌথ গুদামে পৌঁছে দেওয়া হবে】\nআবাসিক কমপ্লেক্সে থাকেন এমন পরিবারগুলোর কাছে মৌসুমি পোশাক ও বিছানার সামগ্রী একসঙ্গে পরিবহনের এই পরীক্ষামূলক উদ্যোগে অংশ নেওয়ার আবেদন চাওয়া হচ্ছে। যে গুদামে মাল নিয়ে যাওয়া হবে, সেখানে জায়গা ভাড়া নেওয়া থাকলে শহরের ভেতরে বা বাইরে, দুই জায়গার পরিবারই আবেদন করতে পারবে। অংশগ্রহণকারীদের মালপত্র পরিবহনের গাড়ি যেখানে থামবে, সেখানে নিয়ে আসতে হবে। পরিবহন আর গুদামে রাখার চুক্তি আলাদা, তাই গুদামে খালি জায়গা আছে কি না আগে নিজে দেখে নিন। ব্যাগ ও বাক্স নিজেরা জোগাড় করুন।\n\n【আবেদনের ফি】\n|বিভাগ|ফি|প্রযোজ্য শর্ত|\n|শহরের ভেতরের পরিবার|800 ইয়েন|পরিবারের প্রথম মালটি। দ্বিতীয়টির জন্য অতিরিক্ত 300 ইয়েন।|\n|শহরের বাইরের পরিবার|1100 ইয়েন|পরিবারের প্রথম মালটি। দ্বিতীয়টির জন্য অতিরিক্ত 500 ইয়েন।|\n|সঙ্গে আসা সহায়তাকারী|বিনা খরচে|কেবল মাল বুঝে নিতে সাহায্য করেন যিনি। নিজের মালও পাঠালে তাঁর নিজের পরিবারের জন্য প্রযোজ্য হার দিতে হবে।|\nদ্বিতীয় মালটির আকার যা-ই হোক, একটি মাল বাবদ অতিরিক্ত ফি দিতে হবে। সেদিন গ্রহণকেন্দ্রে ফি মেটান।\n\n【আবেদন গৃহীত হওয়ার পর তথ্য বদলালে】\nআবেদন গৃহীত হওয়ার বিজ্ঞপ্তি পাওয়ার পরে মালের সংখ্যা একটি থেকে দুটিতে বাড়াতে চাইলে, বিজ্ঞপ্তিতে দেওয়া নম্বর দিয়ে পরিবর্তনের ঘর খুলুন এবং সংখ্যা কত হবে তা নির্দিষ্ট করুন। গ্রহণকেন্দ্রে ফি নেওয়া হবে পরিবর্তনের পরের সংখ্যা অনুযায়ী। প্রথম থেকে আবার আবেদন করার দরকার নেই। যে পরিবারের আবেদন ইতিমধ্যে দুটি মালের জন্য গৃহীত হয়েছে, তারা আর মাল যোগ করতে পারবে না। শুধু মাল নিয়ে আসার মানুষটি বদলালে নতুন মানুষটিকে গ্রহণ নম্বরটি জানিয়ে দিন। তিনি মালগুলোর ভেতরে কী আছে, সে প্রশ্নের উত্তর দিতে পারলে তাঁর নামে আবার বুকিং করতে হবে না। শুধু পরিবর্তনের ঘর খুলতে না পারলে গ্রহণ নম্বর দিয়ে দপ্তরে যোগাযোগ করুন।"
+          ]
+        },
+        "my": {
+          "body": [
+            "ဆောင်းသုံးပစ္စည်းများ စမ်းသပ်သယ်ယူခြင်းတွင် ပါဝင်မည့် အိမ်ထောင်စုများ ခေါ်ယူခြင်း\n\n【ဆောင်းသုံးပစ္စည်းများကို ဘုံသိုလှောင်ရုံသို့ သယ်ပေးမည်】\nတိုက်ခန်းအဆောက်အအုံများတွင် နေထိုင်သူများအနက် ရာသီအလိုက် သုံးသော အဝတ်အစားနှင့် အိပ်ရာအသုံးအဆောင်များကို စုပေါင်း သယ်ယူမည့် အစမ်းအစီအစဉ်တွင် ပါဝင်မည့် အိမ်ထောင်စုများကို ခေါ်ယူပါသည်။ သယ်ယူပေးမည့် သိုလှောင်ရုံ၌ နေရာငှားထားသော အိမ်ထောင်စုဆိုလျှင် ရပ်ကွက်အတွင်း နေသူဖြစ်စေ၊ အပြင်တွင် နေသူဖြစ်စေ ပါဝင်နိုင်ပါသည်။ သယ်ယူမည့်ကား ရပ်ရာနေရာအထိ မိမိပစ္စည်းများကို ယူလာနိုင်သူများအတွက် ဖြစ်ပါသည်။ သယ်ယူရေးနှင့် သိုလှောင်ရေး စာချုပ်တို့မှာ သီးခြားစီ ဖြစ်သဖြင့် သိုလှောင်ရန် နေရာလွတ်ရှိမရှိ ကိုယ်တိုင် ကြိုတင်စစ်ဆေးပါ။ အိတ်များနှင့် သေတ္တာများကိုလည်း ကိုယ်တိုင်ပြင်ဆင်ပါ။\n\n【လျှောက်ထားခ】\n|အမျိုးအစား|ကျသင့်ငွေ|သတ်မှတ်ချက်|\n|ရပ်ကွက်အတွင်းရှိ အိမ်ထောင်စု|ယန်း 800|တစ်အိမ်ထောင်လျှင် ပထမပစ္စည်းတစ်ခုအတွက်။ ဒုတိယတစ်ခုအတွက် ယန်း 300 ထပ်ပေးရမည်။|\n|ရပ်ကွက်အပြင်ရှိ အိမ်ထောင်စု|ယန်း 1,100|တစ်အိမ်ထောင်လျှင် ပထမပစ္စည်းတစ်ခုအတွက်။ ဒုတိယတစ်ခုအတွက် ယန်း 500 ထပ်ပေးရမည်။|\n|လိုက်ပါကူညီသူ|အခမဲ့|ပစ္စည်း လက်ခံယူရာတွင်သာ ကူညီသူ။ ကိုယ်ပိုင်ပစ္စည်းကိုပါ သယ်လျှင် မိမိအိမ်ထောင်စုနှုန်းကို သုံးမည်။|\nဒုတိယပစ္စည်းအတွက် အရွယ်အစား မည်သို့ဖြစ်စေ တစ်ခုစာ အပိုငွေ ကျသင့်သည်။ ထိုနေ့တွင် လက်ခံကောင်တာ၌ ငွေပေးချေပါ။\n\n【လျှောက်လွှာ လက်ခံပြီးနောက် အကြောင်းအရာ ပြောင်းလဲလျှင်】\nလက်ခံပြီးကြောင်း အကြောင်းကြားစာ ရလာပြီးနောက် ပစ္စည်းတစ်ခုမှ နှစ်ခုသို့ တိုးလိုလျှင် အကြောင်းကြားစာပါ နံပါတ်ဖြင့် ပြင်ဆင်ရန်အကွက်ကို ဖွင့်ပြီး ထပ်တိုးမည့် အရေအတွက်ကို သတ်မှတ်ပါ။ ကောင်တာတွင် ပေးရမည့်ငွေကို ပြင်ဆင်ပြီးသော အရေအတွက်အရ တွက်မည်ဖြစ်၍ အစမှ ပြန်လျှောက်ရန် မလိုပါ။ နှစ်ခုအတွက် လက်ခံပြီးသား အိမ်ထောင်စုက ပစ္စည်းထပ်တိုး၍ မရပါ။ ပစ္စည်း ယူလာမည့်သူသာ ပြောင်းသွားပါက လက်ခံနံပါတ်ကို လူအသစ်ထံ အသိပေးပါ။ ပစ္စည်းထဲ၌ ဘာပါသလဲဟု မေးလျှင် ထိုသူ ဖြေနိုင်ပါက ထိုသူ့အမည်ဖြင့် ကြိုတင်စာရင်း ပြန်သွင်းရန် မလိုပါ။ ပြင်ဆင်ရန်အကွက်ကို ဖွင့်မရမှသာ လက်ခံနံပါတ်နှင့်အတူ ရုံးကို ဆက်သွယ်ပါ။"
+          ]
+        },
+        "zh": {
+          "body": [
+            "冬季物品试运：招募参与住户\n\n【把冬季物品运到共用仓库】\n现面向公寓楼的住户，招募参加试运的家庭，统一运送换季衣物和寝具。凡租用了目的地仓库的住户，无论在本社区内还是社区外，都可以参加。参加者须能自行把物品带到运输车辆停靠的地点。运输和存放是两项独立的合同，请事先自行确认仓库还有没有空位。请自备袋子或箱子。\n\n【报名费用】\n|类别|费用|适用条件|\n|社区内的住户|800日元|每户第一件物品。第二件另收300日元。|\n|社区外的住户|1100日元|每户第一件物品。第二件另收500日元。|\n|陪同人员|免费|只帮忙领取物品的人。若运送自己的物品，则按本人所属住户的标准收费。|\n第二件物品无论大小，都按一件另行收费。请当天在接待处付款。\n\n【受理后需要改动时】\n如果收到受理确认后想把物品从一件增至两件，请用通知中的号码打开变更栏，注明要增加的件数。按变更后的件数计算费用，无须从头报名。已经登记两件的住户不能再加。如果只是更换送物品的人，请把受理号码告诉接替者。只要此人能回答有关物品内容的询问，就不用以他的姓名重新预约。只有无法打开变更栏时，才需联系办公室，并提供受理号码。"
+          ]
+        },
+        "zh2": {
+          "body": [
+            "冬季物品試運：招募參與住戶\n\n【把冬季物品運到共用倉庫】\n現面向公寓樓的住戶，招募參加試運的家庭，統一運送換季衣物和寢具。凡租用了目的地倉庫的住戶，無論在本社群內還是社群外，都可以參加。參加者須能自行把物品帶到運輸車輛停靠的地點。運輸和存放是兩項獨立的合同，請事先自行確認倉庫還有沒有空位。請自備袋子或箱子。\n\n【報名費用】\n|類別|費用|適用條件|\n|社群內的住戶|800日元|每戶第一件物品。第二件另收300日元。|\n|社群外的住戶|1100日元|每戶第一件物品。第二件另收500日元。|\n|陪同人員|免費|只幫忙領取物品的人。若運送自己的物品，則按本人所屬住戶的標準收費。|\n第二件物品無論大小，都按一件另行收費。請當天在接待處付款。\n\n【受理後需要改動時】\n如果收到受理確認後想把物品從一件增至兩件，請用通知中的號碼開啟變更欄，註明要增加的件數。按變更後的件數計算費用，無須從頭報名。已經登記兩件的住戶不能再加。如果只是更換送物品的人，請把受理號碼告訴接替者。只要此人能回答有關物品內容的詢問，就不用以他的姓名重新預約。只有無法開啟變更欄時，才需聯絡辦公室，並提供受理號碼。"
           ]
         }
-      ]
+      }
     },
     {
       "id": "N1-D-J-0009",
@@ -501,7 +771,108 @@
           "evidence": [
             "|午前第一回|9月5日から9月18日まで|9月24日|10月3日|",
             "各回とも受付期間の開始日と終了日を含め"
-          ]
+          ],
+          "i18n": {
+            "en": {
+              "q": "How many days is the application period if you want to apply only for the October 3 session?",
+              "choices": [
+                "13 days",
+                "16 days",
+                "19 days",
+                "14 days"
+              ]
+            },
+            "ne": {
+              "q": "अक्टोबर ३ को सत्रका लागि मात्र आवेदन गर्ने हो भने आवेदन अवधि कति दिनको हो?",
+              "choices": [
+                "१३ दिन",
+                "१६ दिन",
+                "१९ दिन",
+                "१४ दिन"
+              ]
+            },
+            "vi": {
+              "q": "Nếu chỉ đăng ký buổi ngày 3 tháng 10, thời gian nhận đăng ký kéo dài bao nhiêu ngày?",
+              "choices": [
+                "13 ngày",
+                "16 ngày",
+                "19 ngày",
+                "14 ngày"
+              ]
+            },
+            "ko": {
+              "q": "10월 3일 회차에만 신청하는 경우 접수 기간은 며칠인가?",
+              "choices": [
+                "13일간",
+                "16일간",
+                "19일간",
+                "14일간"
+              ]
+            },
+            "id": {
+              "q": "Jika hanya ingin mendaftar untuk sesi 3 Oktober, berapa lama masa pendaftarannya?",
+              "choices": [
+                "13 hari",
+                "16 hari",
+                "19 hari",
+                "14 hari"
+              ]
+            },
+            "th": {
+              "q": "หากสมัครเฉพาะรอบวันที่ 3 ตุลาคม ช่วงรับสมัครมีกี่วัน",
+              "choices": [
+                "13 วัน",
+                "16 วัน",
+                "19 วัน",
+                "14 วัน"
+              ]
+            },
+            "hi": {
+              "q": "यदि केवल 3 अक्टूबर के सत्र के लिए आवेदन करना हो तो आवेदन की अवधि कितने दिन है?",
+              "choices": [
+                "13 दिन",
+                "16 दिन",
+                "19 दिन",
+                "14 दिन"
+              ]
+            },
+            "bn": {
+              "q": "শুধু 3 অক্টোবরের কর্মশালায় আবেদন করলে আবেদনের সময়সীমা কত দিন?",
+              "choices": [
+                "13 দিন",
+                "16 দিন",
+                "19 দিন",
+                "14 দিন"
+              ]
+            },
+            "my": {
+              "q": "အောက်တိုဘာ 3 ရက်အလှည့်ကိုသာ လျှောက်မည်ဆိုလျှင် လက်ခံကာလမှာ ဘယ်နှရက်နည်း။",
+              "choices": [
+                "13 ရက်။",
+                "16 ရက်။",
+                "19 ရက်။",
+                "14 ရက်။"
+              ]
+            },
+            "zh": {
+              "q": "如果只报名10月3日这一场，报名期有多少天？",
+              "choices": [
+                "13天",
+                "16天",
+                "19天",
+                "14天"
+              ]
+            },
+            "zh2": {
+              "q": "如果只報名10月3日這一場，報名期有多少天？",
+              "choices": [
+                "13天",
+                "16天",
+                "19天",
+                "14天"
+              ]
+            }
+          }
         },
         {
           "id": "N1-D-J-0009-q2",
@@ -522,9 +893,167 @@
           "evidence": [
             "中身を抜かず、表布の傷んだ部分を別布で覆うなら「第二作業台」へ。表布をほどいて新しい布と取り替え、詰め物を戻す作業は「第一作業台」の担当です。",
             "「第三作業台」では染める色を、「第四作業台」では針やはさみの貸出しを扱います。"
+          ],
+          "i18n": {
+            "en": {
+              "q": "The outer fabric of a seat cushion has worn thin in one spot. You want to patch it with fabric you already have without removing the stuffing. Who can advise on this work?",
+              "choices": [
+                "The person at Workbench 1",
+                "The person at Workbench 2",
+                "The person at Workbench 3",
+                "The person at Workbench 4"
+              ]
+            },
+            "ne": {
+              "q": "बस्ने गद्दीको बाहिरी कपडा एउटा ठाउँमा मात्र पातलो भयो। भित्रको भराइ ननिकाली च्यातिन लागेको ठाउँमा आफूसँग भएको कपडा राखेर टाल्न चाहनुहुन्छ। यो काम कसको जिम्मामा पर्छ?",
+              "choices": [
+                "पहिलो कार्य टेबलका जिम्मेवार व्यक्ति",
+                "दोस्रो कार्य टेबलका जिम्मेवार व्यक्ति",
+                "तेस्रो कार्य टेबलका जिम्मेवार व्यक्ति",
+                "चौथो कार्य टेबलका जिम्मेवार व्यक्ति"
+              ]
+            },
+            "vi": {
+              "q": "Vỏ đệm ngồi bị mỏng ở đúng một chỗ. Người học muốn dùng vải có sẵn để vá chỗ hỏng mà không lấy ruột đệm ra. Ai phụ trách việc này?",
+              "choices": [
+                "Người phụ trách bàn thực hành số 1",
+                "Người phụ trách bàn thực hành số 2",
+                "Người phụ trách bàn thực hành số 3",
+                "Người phụ trách bàn thực hành số 4"
+              ]
+            },
+            "ko": {
+              "q": "방석 겉감 한 곳만 얇아졌다. 안의 충전재를 꺼내지 않고 상한 곳에 가지고 있는 천을 대어 수선하고 싶다. 어느 창구에서 담당하는가?",
+              "choices": [
+                "제1 작업대 담당자",
+                "제2 작업대 담당자",
+                "제3 작업대 담당자",
+                "제4 작업대 담당자"
+              ]
+            },
+            "id": {
+              "q": "Kain luar bantalan duduk menipis di satu tempat saja. Anda ingin menambalnya dengan kain yang sudah dimiliki tanpa mengeluarkan isinya. Petugas mana yang menangani pekerjaan ini?",
+              "choices": [
+                "Petugas Meja Kerja 1",
+                "Petugas Meja Kerja 2",
+                "Petugas Meja Kerja 3",
+                "Petugas Meja Kerja 4"
+              ]
+            },
+            "th": {
+              "q": "ผ้าด้านนอกของเบาะรองนั่งบางลงเพียงจุดเดียว อยากใช้ผ้าที่มีอยู่ปะส่วนที่เสียโดยไม่เอาไส้ออก ต้องขอคำแนะนำจากจุดไหน",
+              "choices": [
+                "ผู้รับผิดชอบโต๊ะปฏิบัติงานที่หนึ่ง",
+                "ผู้รับผิดชอบโต๊ะปฏิบัติงานที่สอง",
+                "ผู้รับผิดชอบโต๊ะปฏิบัติงานที่สาม",
+                "ผู้รับผิดชอบโต๊ะปฏิบัติงานที่สี่"
+              ]
+            },
+            "hi": {
+              "q": "बैठने की गद्दी का बाहरी कपड़ा सिर्फ़ एक जगह पतला हुआ है। आप अंदर का भराव निकाले बिना उस जगह को अपने पास के कपड़े से ढककर ठीक करना चाहते हैं। इसके लिए किससे बात करनी चाहिए?",
+              "choices": [
+                "कार्य-मेज़ 1 के प्रभारी से",
+                "कार्य-मेज़ 2 के प्रभारी से",
+                "कार्य-मेज़ 3 के प्रभारी से",
+                "कार्य-मेज़ 4 के प्रभारी से"
+              ]
+            },
+            "bn": {
+              "q": "বসার গদির ওপরের কাপড় একটি জায়গায় পাতলা হয়ে গেছে। ভেতরের ভরাট অংশ না বের করে নিজের কাছে থাকা কাপড় দিয়ে নষ্ট অংশটি ঢেকে মেরামত করতে চান। কোন পরামর্শকেন্দ্রে এই কাজটি দেখানো হয়?",
+              "choices": [
+                "প্রথম কাজের টেবিলের দায়িত্বপ্রাপ্ত ব্যক্তি",
+                "দ্বিতীয় কাজের টেবিলের দায়িত্বপ্রাপ্ত ব্যক্তি",
+                "তৃতীয় কাজের টেবিলের দায়িত্বপ্রাপ্ত ব্যক্তি",
+                "চতুর্থ কাজের টেবিলের দায়িত্বপ্রাপ্ত ব্যক্তি"
+              ]
+            },
+            "my": {
+              "q": "ထိုင်ခုံကူရှင်၏ အပြင်အဖုံး တစ်နေရာတည်း ပါးနေသည်။ အတွင်းသားကို မထုတ်ဘဲ ပျက်စီးနေရာတွင် လက်ထဲရှိ အဝတ်စဖြင့် ဖာလိုသည်။ မည်သည့်နေရာမှ တာဝန်ယူသနည်း။",
+              "choices": [
+                "ပထမ အလုပ်စားပွဲမှ တာဝန်ခံ။",
+                "ဒုတိယ အလုပ်စားပွဲမှ တာဝန်ခံ။",
+                "တတိယ အလုပ်စားပွဲမှ တာဝန်ခံ။",
+                "စတုတ္ထ အလုပ်စားပွဲမှ တာဝန်ခံ။"
+              ]
+            },
+            "zh": {
+              "q": "坐垫的表布只有一处磨薄了。想不取出填充物，用手头的布补在磨损处。该去找哪处的负责人？",
+              "choices": [
+                "第一工作台的负责人",
+                "第二工作台的负责人",
+                "第三工作台的负责人",
+                "第四工作台的负责人"
+              ]
+            },
+            "zh2": {
+              "q": "坐墊的表布只有一處磨薄了。想不取出填充物，用手頭的布補在磨損處。該去找哪處的負責人？",
+              "choices": [
+                "第一工作臺的負責人",
+                "第二工作臺的負責人",
+                "第三工作臺的負責人",
+                "第四工作臺的負責人"
+              ]
+            }
+          }
+        }
+      ],
+      "i18n": {
+        "en": {
+          "body": [
+            "Mending old fabric workshop: applications and dates\nIn this workshop, we practise repairing worn fabric used at home with thread and scraps you already have. The two sessions both take place on Saturday mornings and cover the same work. Apply for only one. Applicants must be at least of high school age. Since we use old garments, clean any dirt off the fabric before bringing it in. Some tools can be borrowed at the venue, but participants must supply the fabric on which they will practise. Check the dates below before applying. We may provide a replacement piece of practice fabric if the fibres you bring are too damaged to sew. The purpose is to mend things you already have at home. There is no need to buy new clothes or fabric beforehand.\n◆ Application periods and workshop dates\n|Session|Application period|Results announced|Workshop date|\n|First morning session|September 5 to 18|September 24|October 3|\n|Second morning session|September 16 to 27|October 2|October 10|\nYou cannot apply separately for both sessions. For each, we accept applications throughout the period, including the first and last days and any days the venue is closed. If we reach capacity, places are assigned by lottery. We will notify people who get a place and tell participants what to bring at that point.\n◆ Which workbench should you consult?\nIf you are unsure how to sew something, choose a workbench by what you want to do that day rather than by the name of the item you are repairing. To patch worn outer fabric with another piece without taking out the contents, go to Workbench 2. Workbench 1 covers unpicking the outer fabric, replacing it with new fabric, and putting the stuffing back. This distinction applies to seat cushions and clothes alike. Workbench 3 helps with dye colours. Workbench 4 lends needles and scissors. Staff will not keep your work to finish it for you, but you can ask how to finish any remaining repairs at home."
+          ]
+        },
+        "ne": {
+          "body": [
+            "पुरानो कपडा मर्मत कार्यशाला — आवेदन र तालिका\nयस कार्यशालामा घरमा चलाउने कपडाको फुस्किएको भाग आफूसँग भएको धागो वा बाँकी कपडाले टाल्ने अभ्यास गरिन्छ। दुईवटा सत्र छन् र दुवै शनिबार बिहान हुनेछन्। दुवैमा गरिने काम एउटै हो। कुनै एउटाका लागि मात्र आवेदन दिनुहोस्। उच्च माध्यमिक तहका विद्यार्थी वा त्यसभन्दा माथिका व्यक्तिले भाग लिन सक्छन्। पुराना लुगा चलाइने हुनाले ल्याउने कपडाको मैलो पहिल्यै हटाउनुहोस्। केही औजार स्थलमै सापटी पाइन्छ, तर अभ्यास गर्ने कपडा सहभागी आफैँले ल्याउनुपर्छ। तलको तालिका हेरेर आवेदन गर्नुहोस्। कपडाको रेसा खिइएकाले सिलाउन नमिल्ने भए कार्यशालामा अभ्यासका लागि अर्को कपडा दिन सकिन्छ। घरमै भएको वस्तु ठीक गर्नु उद्देश्य भएकाले नयाँ लुगा वा कपडा किनेर आउनुपर्दैन।\n◆आवेदन अवधि र सत्रको मिति\n|सत्र|आवेदन अवधि|नतिजाको सूचना|सत्र हुने मिति|\n|बिहानको पहिलो सत्र|सेप्टेम्बर ५ देखि १८ सम्म|सेप्टेम्बर २४|अक्टोबर ३|\n|बिहानको दोस्रो सत्र|सेप्टेम्बर १६ देखि २७ सम्म|अक्टोबर २|अक्टोबर १०|\nएउटै व्यक्तिले दुवै मितिका लागि छुट्टाछुट्टै आवेदन दिन मिल्दैन। दुवै सत्रमा आवेदन खुल्ने र बन्द हुने दिनसमेत गनिन्छन्, र अवधि चलिरहँदा केन्द्र बन्द हुने दिन पनि आवेदन लिइन्छ। आवेदकको सङ्ख्या तोकिएको स्थानको सङ्ख्यामा पुगे गोलाप्रथाबाट छानिन्छ। स्थान पक्का हुनेलाई नतिजाको जानकारी दिँदा ल्याउनुपर्ने सामानबारे पुनः बताइनेछ।\n◆मर्मतको कामअनुसार परामर्श\nकसरी सिलाउने भनेर अन्योल भए मर्मत गर्न चाहेको वस्तुको नामअनुसार होइन, त्यस दिन गर्न चाहेको कामअनुसार जिम्मेवार व्यक्ति छान्नुहोस्। भित्रको भराइ ननिकाली बाहिरी कपडाको बिग्रेको भाग अर्को कपडाले छोप्न ‘दोस्रो कार्य टेबल’ मा जानुहोस्। बाहिरी कपडाको सिलाइ फुकालेर नयाँ कपडा लगाई फेरि भराइ हाल्ने काम ‘पहिलो कार्य टेबल’ ले हेर्छ। बस्ने गद्दी र लुगा दुवैमा यही वर्गीकरण लागू हुन्छ। ‘तेस्रो कार्य टेबल’ ले कुन रङ लगाउने भनेर हेर्छ, र ‘चौथो कार्य टेबल’ ले सियो र कैंची सापटी दिन्छ। जिम्मेवार व्यक्तिले तपाईंको वस्तु आफूसँग राखेर काम सक्ने छैनन्। तर त्यस दिन नसकेको भाग घरमै कसरी सक्ने भनेर उनीहरूसँग सल्लाह गर्न सकिन्छ।"
+          ]
+        },
+        "vi": {
+          "body": [
+            "Lớp sửa đồ vải cũ: tuyển học viên và lịch học\nTrong lớp này, học viên thực hành vá chỗ sờn rách trên đồ vải dùng trong nhà bằng chỉ có sẵn hoặc vải thừa. Lớp có hai buổi, đều diễn ra vào sáng thứ Bảy. Nội dung thực hành ở hai buổi giống nhau. Vui lòng chỉ đăng ký một buổi. Lớp dành cho học sinh trung học phổ thông trở lên. Vì sẽ dùng quần áo cũ, hãy giặt sạch vết bẩn trên vải trước khi mang đến. Có thể mượn một số dụng cụ tại nơi học, nhưng học viên tự chuẩn bị vải để thực hành. Hãy kiểm tra lịch bên dưới trước khi đăng ký. Nếu sợi vải đã mục đến mức không thể khâu được, ban tổ chức có thể cấp một miếng vải khác để thực hành tại chỗ. Mục đích của lớp là sửa đồ có sẵn ở nhà, nên quý vị không cần mua quần áo hay vải mới trước khi đến.\n◆ Thời gian nhận đăng ký và ngày mở lớp\n|Buổi|Thời gian nhận đăng ký|Thông báo kết quả|Ngày mở lớp|\n|Buổi sáng thứ nhất|Từ ngày 5 đến ngày 18 tháng 9|24 tháng 9|3 tháng 10|\n|Buổi sáng thứ hai|Từ ngày 16 đến ngày 27 tháng 9|2 tháng 10|10 tháng 10|\nMột người không được đăng ký riêng cho cả hai buổi. Chúng tôi nhận đăng ký suốt thời hạn của từng buổi, kể cả ngày đầu, ngày cuối và những ngày cơ sở đóng cửa. Nếu số người đăng ký đạt chỉ tiêu tuyển, chúng tôi sẽ bốc thăm. Người có chỗ sẽ được thông báo kết quả, đồng thời được nhắc lại những vật cần mang.\n◆ Nơi tư vấn theo công việc cần làm\nNếu chưa biết nên khâu thế nào, hãy chọn người tư vấn dựa vào công việc quý vị muốn làm hôm đó, thay vì tên của đồ cần sửa. Nếu muốn dùng một miếng vải khác che phần vải ngoài bị hỏng mà không lấy phần ruột ra, hãy đến ‘Bàn thực hành số 2’. Việc tháo đường khâu của vải ngoài, thay bằng vải mới rồi nhét lại ruột thuộc ‘Bàn thực hành số 1’. Đệm ngồi hay quần áo đều được phân công theo cách này. ‘Bàn thực hành số 3’ tư vấn màu nhuộm và ‘Bàn thực hành số 4’ cho mượn kim, kéo. Người phụ trách không nhận đồ để sửa nốt thay quý vị, nhưng có thể tư vấn cách hoàn thành ở nhà những chỗ chưa sửa xong trong buổi học."
+          ]
+        },
+        "ko": {
+          "body": [
+            "헌 천 수선 강좌 모집 및 일정\n이 강좌에서는 집에서 쓰는 천의 해진 부분을 가지고 있는 실이나 자투리 천으로 깁는 방법을 연습합니다. 일정은 두 가지이며, 모두 토요일 오전에 열립니다. 두 일정의 작업 내용은 같습니다. 한쪽에만 신청해 주십시오. 고등학생 이상이 대상입니다. 오래된 옷을 쓰므로 가져오는 천에 묻은 때는 미리 제거해 주십시오. 일부 도구는 현장에서 빌릴 수 있지만, 연습할 천은 참가자가 준비합니다. 아래의 일정을 확인한 뒤에 신청해 주십시오. 천의 섬유가 상해서 바느질할 수 없는 경우에는 현장에서 대신 쓸 연습용 천을 드릴 수도 있습니다. 집에 있는 물건을 수선하는 것이 목적이므로 새 옷이나 천을 사 올 필요는 없습니다.\n◆ 접수 기간 및 실시일\n|회차|접수 기간|결과 통보|실시일|\n|오전 1회차|9월 5일부터 9월 18일까지|9월 24일|10월 3일|\n|오전 2회차|9월 16일부터 9월 27일까지|10월 2일|10월 10일|\n같은 사람이 두 일정에 각각 신청할 수는 없습니다. 각 회차는 접수 시작일과 종료일을 포함해 기간 중 휴관일에도 신청을 받습니다. 모집 인원에 이르면 추첨합니다. 자리를 확보한 분에게는 결과를 알려 드리며, 참가자 준비물도 그때 다시 안내합니다.\n◆ 수선 작업에 따른 상담 창구\n바느질 방법이 고민이라면 수선할 물건의 이름보다 당일에 본인이 하고 싶은 작업을 기준으로 담당을 선택하십시오. 내용물을 빼지 않고 겉감의 상한 부분을 다른 천으로 덮고 싶다면 ‘제2 작업대’로 오십시오. 겉감의 실밥을 풀어 새 천으로 교체하고 충전재를 다시 넣는 작업은 ‘제1 작업대’에서 담당합니다. 방석과 옷 모두 같은 구분을 따릅니다. ‘제3 작업대’에서는 염색할 색상을, ‘제4 작업대’에서는 바늘과 가위의 대여를 다룹니다. 담당자가 물건을 맡아서 대신 완성해 드리지는 않지만, 당일 수선을 마치지 못한 부분을 집에서 마무리하는 방법도 상담할 수 있습니다."
+          ]
+        },
+        "id": {
+          "body": [
+            "Lokakarya memperbaiki kain lama — Pendaftaran dan jadwal\nDalam lokakarya ini, peserta berlatih memperbaiki bagian kain rumah tangga yang terurai dengan benang dan sisa kain yang sudah dimiliki. Ada dua jadwal, keduanya pada Sabtu pagi. Kegiatan kedua sesi sama. Daftarlah pada salah satu sesi saja. Lokakarya ini terbuka bagi siswa SMA ke atas. Karena menggunakan pakaian lama, bersihkan terlebih dahulu noda pada kain yang akan dibawa. Sebagian alat dapat dipinjam di tempat, tetapi peserta harus menyiapkan sendiri kain untuk latihan. Periksa jadwal berikut sebelum mendaftar. Jika serat kain rusak sehingga tidak dapat dijahit, kami mungkin memberi kain latihan pengganti di tempat. Tujuannya adalah memperbaiki barang yang sudah ada di rumah, sehingga tidak perlu membeli pakaian atau kain baru sebelum datang.\n◆Masa pendaftaran dan hari pelaksanaan\n|Sesi|Masa pendaftaran|Pemberitahuan hasil|Tanggal pelaksanaan|\n|Sesi pagi pertama|5–18 September|24 September|3 Oktober|\n|Sesi pagi kedua|16–27 September|2 Oktober|10 Oktober|\nSatu orang tidak boleh mendaftar untuk kedua jadwal. Kami menerima pendaftaran sepanjang masa pendaftaran setiap sesi, termasuk tanggal pertama, tanggal terakhir, dan hari libur fasilitas. Jika jumlah pendaftar mencapai kuota, peserta dipilih dengan undian. Orang yang mendapat tempat akan diberi tahu hasilnya sekaligus diingatkan kembali tentang barang yang perlu dibawa.\n◆Tempat konsultasi sesuai perbaikan\nJika ragu cara menjahitnya, pilih petugas berdasarkan pekerjaan yang ingin dilakukan hari itu, bukan berdasarkan nama barangnya. Jika Anda ingin menutup bagian rusak pada kain luar dengan kain lain tanpa mengeluarkan isinya, pergilah ke Meja Kerja 2. Jika Anda hendak membuka jahitan kain luar, menggantinya dengan kain baru, dan memasukkan kembali isinya, pergilah ke Meja Kerja 1. Pembagian ini sama bagi bantalan duduk maupun pakaian. Meja Kerja 3 menangani pilihan warna pewarna, sedangkan Meja Kerja 4 menangani peminjaman jarum dan gunting. Petugas tidak menerima titipan untuk menyelesaikan pekerjaan, tetapi Anda dapat berkonsultasi tentang cara menyelesaikan perbaikan yang belum tuntas pada hari itu di rumah."
+          ]
+        },
+        "th": {
+          "body": [
+            "ชั้นเรียนซ่อมผ้าเก่า กำหนดการและการสมัคร\nชั้นเรียนนี้จะฝึกซ่อมรอยปริของผ้าที่ใช้ในบ้านด้วยด้ายหรือเศษผ้าที่มีอยู่แล้ว มีสองรอบ จัดเช้าวันเสาร์ทั้งคู่ และทำกิจกรรมเหมือนกัน โปรดสมัครเพียงรอบเดียว ผู้เข้าร่วมต้องมีอายุตั้งแต่ระดับมัธยมปลายขึ้นไป เนื่องจากใช้เสื้อผ้าเก่า กรุณาทำความสะอาดผ้าที่จะนำมาล่วงหน้า อุปกรณ์บางส่วนยืมได้ที่สถานที่จัดงาน แต่ผู้เข้าร่วมต้องเตรียมผ้าฝึกมาเอง โปรดตรวจสอบกำหนดการด้านล่างก่อนสมัคร หากเส้นใยผ้าเสียหายจนเย็บไม่ได้ ผู้จัดอาจให้ผ้าฝึกชิ้นอื่นที่งาน จุดประสงค์คือซ่อมของที่มีอยู่ที่บ้าน จึงไม่จำเป็นต้องซื้อผ้าหรือเสื้อผ้าใหม่ก่อนมา\n◆ ช่วงรับสมัครและวันจัด\n|รอบ|ช่วงรับสมัคร|วันแจ้งผล|วันจัด|\n|รอบเช้าที่หนึ่ง|5–18 กันยายน|24 กันยายน|3 ตุลาคม|\n|รอบเช้าที่สอง|16–27 กันยายน|2 ตุลาคม|10 ตุลาคม|\nคนเดียวกันไม่สามารถสมัครแยกทั้งสองรอบได้ ทั้งสองรอบรับสมัครทุกวันในช่วงที่กำหนด รวมวันแรก วันสุดท้าย และวันที่สถานที่ปิด หากจำนวนผู้สมัครถึงจำนวนที่รับได้ จะจับสลาก ผู้ที่ได้ที่นั่งจะได้รับแจ้งผล และผู้จัดจะแจ้งอีกครั้งในตอนนั้นว่าต้องนำอะไรมา\n◆ จุดให้คำปรึกษาตามงานที่จะทำ\nหากไม่แน่ใจว่าจะเย็บอย่างไร ให้เลือกผู้ให้คำปรึกษาจากงานที่อยากทำในวันนั้น แทนที่จะใช้ชื่อของที่จะซ่อมเป็นเกณฑ์ หากจะใช้ผ้าชิ้นอื่นปะทับส่วนที่เสียหายของผ้าด้านนอกโดยไม่เอาไส้ออก ให้ไป “โต๊ะปฏิบัติงานที่สอง” หากจะเลาะผ้าด้านนอกออก เปลี่ยนเป็นผ้าชิ้นใหม่ แล้วใส่ไส้กลับเข้าไป ให้ไป “โต๊ะปฏิบัติงานที่หนึ่ง” เบาะรองนั่งและเสื้อผ้าใช้หลักเดียวกัน “โต๊ะปฏิบัติงานที่สาม” ให้คำปรึกษาเรื่องสีที่จะย้อม ส่วน “โต๊ะปฏิบัติงานที่สี่” ให้ยืมเข็มและกรรไกร แต่ละโต๊ะจะไม่รับงานไว้ซ่อมให้จนเสร็จ แต่สามารถขอคำแนะนำเรื่องวิธีเก็บงานที่บ้านหากทำไม่เสร็จในวันนั้นได้"
+          ]
+        },
+        "hi": {
+          "body": [
+            "पुराने कपड़े की मरम्मत की कार्यशाला — आवेदन और कार्यक्रम\nइस कार्यशाला में घर में इस्तेमाल होने वाले कपड़े के उधड़े हिस्से को अपने पास के धागे या बचे हुए कपड़े से ठीक करने का अभ्यास करेंगे। दो सत्र हैं और दोनों शनिवार की सुबह होंगे। दोनों में एक ही काम होगा। कृपया किसी एक के लिए ही आवेदन दें। हाई स्कूल या उससे ऊपर के स्तर के लोग भाग ले सकते हैं। पुराने कपड़े इस्तेमाल होंगे, इसलिए लाने वाले कपड़े के दाग पहले निकाल लें। कुछ औज़ार केंद्र से उधार मिल सकते हैं, लेकिन अभ्यास का कपड़ा प्रतिभागियों को खुद लाना है। नीचे कार्यक्रम देखकर आवेदन दें। कपड़े के रेशे इतने ख़राब हों कि सिल न सकें, तो केंद्र में अभ्यास के लिए दूसरा कपड़ा दिया जा सकता है। उद्देश्य घर में मौजूद चीज़ों को ठीक करना है, इसलिए नए कपड़े या वस्त्र खरीदकर आने की ज़रूरत नहीं है।\n◆आवेदन की अवधि और सत्र की तारीख\n|सत्र|आवेदन की अवधि|नतीजे की सूचना|सत्र की तारीख|\n|सुबह का पहला सत्र|5 से 18 सितंबर तक|24 सितंबर|3 अक्टूबर|\n|सुबह का दूसरा सत्र|16 से 27 सितंबर तक|2 अक्टूबर|10 अक्टूबर|\nएक ही व्यक्ति दोनों तारीखों के लिए अलग-अलग आवेदन नहीं दे सकता। हर सत्र की आवेदन अवधि में पहली और आख़िरी तारीख शामिल हैं। केंद्र बंद रहने वाले दिन भी आवेदन लिए जाएँगे। आवेदकों की संख्या तय सीमा तक पहुँचे तो चुनाव लॉटरी से होगा। जिनकी जगह पक्की होगी उन्हें परिणाम बताया जाएगा और उस समय साथ लाने का सामान भी फिर बता दिया जाएगा।\n◆मरम्मत के काम के अनुसार सलाह केंद्र\nयदि सिलाई के तरीके पर संदेह हो तो जिस वस्तु को ठीक करना है उसके नाम के बजाय उस दिन आप क्या काम करना चाहते हैं, उसके आधार पर सलाह देने वाला चुनें। भराव निकाले बिना बाहरी कपड़े की ख़राब जगह को दूसरे कपड़े से ढकना हो तो ‘कार्य-मेज़ 2’ पर जाएँ। बाहरी कपड़ा खोलकर उसकी जगह नया कपड़ा लगाना और फिर भराव अंदर रखना ‘कार्य-मेज़ 1’ का काम है। गद्दियों और कपड़ों, दोनों पर यही बँटवारा लागू है। ‘कार्य-मेज़ 3’ पर रंगाई के रंग की सलाह मिलती है और ‘कार्य-मेज़ 4’ पर सुई और कैंची उधार मिलती हैं। सलाह देने वाले आपका काम अपने पास रखकर पूरा नहीं करेंगे, लेकिन जो हिस्सा उस दिन पूरा न हो उसे घर पर ठीक करने के तरीके पर सलाह दी जा सकती है।"
+          ]
+        },
+        "bn": {
+          "body": [
+            "পুরোনো কাপড় মেরামতের কর্মশালা: আবেদন ও সময়সূচি\nএই কর্মশালায় ঘরে ব্যবহার করা কাপড়ের ছেঁড়া অংশ নিজের কাছে থাকা সুতো বা বাড়তি কাপড় দিয়ে মেরামত করা শিখবেন। কর্মশালার দুটি তারিখ আছে, দুটিই শনিবার সকালে। দুদিনের কাজ একই। যেকোনো একটির জন্য আবেদন করুন। উচ্চমাধ্যমিক বিদ্যালয়ের শিক্ষার্থী বা তার চেয়ে বেশি বয়সের ব্যক্তিরা অংশ নিতে পারবেন। পুরোনো পোশাক নিয়ে কাজ হবে, তাই যে কাপড় আনবেন, তার ময়লা আগেই পরিষ্কার করে নিন। কিছু সরঞ্জাম কর্মশালার স্থানে ধার পাওয়া যাবে। যে কাপড়ে অনুশীলন করবেন তা অংশগ্রহণকারীকে আনতে হবে। নিচের সময়সূচি দেখে তারপর আবেদন করুন। কাপড়ের তন্তু নষ্ট হয়ে সেলাই করার উপযোগী না থাকলে, কর্মশালার স্থানে অনুশীলনের জন্য অন্য কাপড় দেওয়া হতে পারে। উদ্দেশ্য ঘরে থাকা জিনিস মেরামত করা, তাই নতুন জামাকাপড় বা কাপড় কিনে আসার দরকার নেই।\n◆ আবেদনের সময়সীমা ও কর্মশালার তারিখ\n|পর্ব|আবেদনের সময়সীমা|ফল জানানোর দিন|কর্মশালার দিন|\n|সকালের প্রথম পর্ব|5 থেকে 18 সেপ্টেম্বর|24 সেপ্টেম্বর|3 অক্টোবর|\n|সকালের দ্বিতীয় পর্ব|16 থেকে 27 সেপ্টেম্বর|2 অক্টোবর|10 অক্টোবর|\nএকই ব্যক্তি দুটি তারিখের জন্য আলাদাভাবে আবেদন করতে পারবেন না। প্রতিটি পর্বের আবেদনের শুরুর ও শেষ দিনসহ সময়সীমার ভেতরে কেন্দ্র বন্ধ থাকার দিনও আবেদন নেওয়া হবে। নির্ধারিত অংশগ্রহণকারী সংখ্যায় পৌঁছালে লটারিতে বাছাই করা হবে। যাঁদের জন্য আসন নিশ্চিত হবে তাঁদের ফল জানানো হবে এবং তখনই আবার জানানো হবে কী সঙ্গে আনতে হবে।\n◆ মেরামতের ধরন অনুযায়ী পরামর্শকেন্দ্র\nকীভাবে সেলাই করবেন বুঝতে না পারলে, জিনিসটির নামের বদলে সেদিন কী কাজ করতে চান তা অনুযায়ী পরামর্শদাতা বেছে নিন। ভেতরের ভরাট অংশ না বের করে ওপরের কাপড়ের ক্ষতিগ্রস্ত জায়গায় অন্য কাপড় লাগাতে চাইলে ‘দ্বিতীয় কাজের টেবিলে’ যান। ওপরের কাপড়ের সেলাই খুলে নতুন কাপড় লাগিয়ে ভরাট অংশ আবার ঢোকানোর কাজটি ‘প্রথম কাজের টেবিলে’ দেখানো হয়। বসার গদি ও জামাকাপড়, উভয়ের ক্ষেত্রেই এই বিভাজন প্রযোজ্য। ‘তৃতীয় কাজের টেবিলে’ কাপড় রাঙানোর রং নিয়ে পরামর্শ দেওয়া হয়, আর ‘চতুর্থ কাজের টেবিলে’ সুই ও কাঁচি ধার দেওয়া হয়। দায়িত্বপ্রাপ্ত ব্যক্তিরা মেরামতের জিনিস রেখে নিজেরা কাজ শেষ করে দেবেন না। তবে সেদিন যে অংশের মেরামত শেষ করতে পারেননি, তা বাড়িতে কীভাবে শেষ করবেন, সে বিষয়ে পরামর্শ নিতে পারবেন।"
+          ]
+        },
+        "my": {
+          "body": [
+            "အဝတ်စဟောင်းများ ဖာထေးနည်းသင်တန်း၊ လျှောက်လွှာနှင့် အချိန်ဇယား\nဤသင်တန်းတွင် အိမ်သုံး အဝတ်အထည်များ၏ ပြဲနေရာကို အိမ်ရှိ ချည်မျှင်နှင့် အဝတ်စအပိုများဖြင့် ဖာထေးနည်း လေ့ကျင့်ပါမည်။ စနေနေ့ မနက်ပိုင်း နှစ်ရက် ဖွင့်ပါမည်။ နှစ်ရက်စလုံး လုပ်ရမည့်အကြောင်းအရာ တူညီပါသည်။ တစ်ရက်တည်း ရွေးလျှောက်ပါ။ အထက်တန်းကျောင်းသားအရွယ်နှင့် အထက်တို့ ပါဝင်နိုင်သည်။ အဝတ်ဟောင်းများကို သုံးမည်ဖြစ်၍ ယူလာသည့် အဝတ်စများကို ကြိုတင် သန့်စင်ပေးပါ။ ကိရိယာအချို့ကို သင်တန်းနေရာတွင် ငှားနိုင်သော်လည်း လေ့ကျင့်မည့်အဝတ်စကို သင်တန်းသားက ကိုယ်တိုင် ပြင်ဆင်ရမည်။ အောက်ပါရက်များကို စစ်ဆေးပြီးမှ လျှောက်ပါ။ အဝတ်စ၏ အမျှင်များ ပျက်နေ၍ ချုပ်မရပါက သင်တန်းနေရာမှာ အစားထိုး လေ့ကျင့်စ ပေးနိုင်ပါသည်။ အိမ်မှာရှိသော ပစ္စည်းကို ပြင်တတ်ရန် ရည်ရွယ်သဖြင့် အဝတ်အစား သို့မဟုတ် အဝတ်စအသစ် ဝယ်ပြီးမှ လာရန် မလိုပါ။\n◆ လျှောက်လွှာလက်ခံချိန်နှင့် ကျင်းပမည့်ရက်\n|အလှည့်|လျှောက်လွှာ လက်ခံကာလ|ရလဒ် အသိပေးရက်|သင်တန်းရက်|\n|ပထမ မနက်ပိုင်းအလှည့်|စက်တင်ဘာ 5 ရက်မှ 18 ရက်အထိ|စက်တင်ဘာ 24 ရက်|အောက်တိုဘာ 3 ရက်|\n|ဒုတိယ မနက်ပိုင်းအလှည့်|စက်တင်ဘာ 16 ရက်မှ 27 ရက်အထိ|အောက်တိုဘာ 2 ရက်|အောက်တိုဘာ 10 ရက်|\nလူတစ်ယောက်သည် ရက်နှစ်ရက်လုံး သီးသန့် လျှောက်၍ မရပါ။ အလှည့်တစ်ခုစီအတွက် လျှောက်လွှာလက်ခံကာလ၏ ပထမရက်နှင့် နောက်ဆုံးရက်အပါအဝင် သတ်မှတ်ကာလအတွင်း စင်တာပိတ်သည့်ရက်များမှာလည်း လက်ခံပါမည်။ လျှောက်သူဦးရေက လက်ခံမည့်ဦးရေအထိ ရောက်ပါက မဲနှိုက်ရွေးပါမည်။ နေရာရသူတို့အား ရလဒ် အသိပေးပြီး ထိုအချိန်တွင် ပါဝင်သူများ ယူလာရမည့် ပစ္စည်းများကိုလည်း ထပ်ပြောပါမည်။\n◆ လုပ်မည့်အရာအလိုက် တိုင်ပင်ရန်နေရာ\nချုပ်နည်းကို ဝေခွဲမရပါက မိမိပြင်လိုသောပစ္စည်း၏ အမည်ထက် ထိုနေ့တွင် လုပ်ချင်သည့် အလုပ်အလိုက် တာဝန်ခံကို ရွေးပါ။ အတွင်းသား မထုတ်ဘဲ အပြင်အဖုံး၏ ပျက်စီးနေရာကို အခြားအဝတ်စနှင့် ဖုံးချင်လျှင် “ဒုတိယ အလုပ်စားပွဲ” သို့ သွားပါ။ အပြင်အဖုံး၏ ချုပ်ရိုးကို ဖြုတ်ပြီး အဝတ်စအသစ်နှင့် အစားထိုးကာ အတွင်းသား ပြန်ထည့်ရမည့် အလုပ်မှာ “ပထမ အလုပ်စားပွဲ” ၏ တာဝန် ဖြစ်သည်။ ထိုင်ခုံကူရှင်နှင့် အဝတ်အစားတို့ကို နည်းတူ ခွဲခြားသည်။ “တတိယ အလုပ်စားပွဲ” က ဆိုးမည့်အရောင်ကို တိုင်ပင်ရန် ဖြစ်ပြီး “စတုတ္ထ အလုပ်စားပွဲ” က အပ်နှင့် ကတ်ကြေးတို့ ငှားပေးသည်။ တာဝန်ခံများက ပစ္စည်း လက်ခံထားပြီး အပြီးပြင်ပေးမည် မဟုတ်ပါ။ သို့သော် ထိုနေ့ မပြီးသေးသည့် အပိုင်းကို အိမ်မှာ အပြီးသတ်နည်းလည်း တိုင်ပင်နိုင်သည်။"
+          ]
+        },
+        "zh": {
+          "body": [
+            "旧布修补课：招募与日程\n在这门课上，我们将练习用手头的线和剩布修补家里用的布料。两期均在周六上午开课，所做的练习相同，请只选其中一期报名。高中生及以上可以参加。课程会用到旧衣服，请预先洗去所带布料上的污渍。部分工具可以在场地借用，但练习用的布请自备。报名之前，请确认以下日程。如果所带布料的纤维已经损坏，无法缝补，现场可能会发给你替代的练习布。本课程的目的是修补家里已有的物件，不用特地买新衣服或新布。\n◆ 报名时间和上课日期\n|场次|报名时间|通知结果|上课日期|\n|上午第一场|9月5日至9月18日|9月24日|10月3日|\n|上午第二场|9月16日至9月27日|10月2日|10月10日|\n同一人不能同时报名两个场次。每场的报名首日和末日都包括在内，期间即使场馆闭馆也受理报名。达到招募人数时抽签。获得名额者将收到结果，我们也会在那时再告知参加者需要带什么。\n◆ 按作业内容选择咨询处\n拿不准怎么缝的人，请根据当天想做的操作选择工作台，不必按要修的物件名称来选。如果不取出里面的填充物，只给破损的表布盖上一块别的布，请到“第二工作台”。拆开并更换表布，再把填充物放回去的作业，由“第一工作台”负责。坐垫和衣服都这样区分。“第三工作台”解答染色的问题，“第四工作台”出借针和剪刀。各处不会留下你的物品帮你做完，但可以咨询怎样在家完成当天没修好的部分。"
+          ]
+        },
+        "zh2": {
+          "body": [
+            "舊布修補課：招募與日程\n在這門課上，我們將練習用手頭的線和剩布修補家裡用的布料。兩期均在週六上午開課，所做的練習相同，請只選其中一期報名。高中生及以上可以參加。課程會用到舊衣服，請預先洗去所帶布料上的汙漬。部分工具可以在場地借用，但練習用的布請自備。報名之前，請確認以下日程。如果所帶布料的纖維已經損壞，無法縫補，現場可能會發給你替代的練習布。本課程的目的是修補家裡已有的物件，不用特地買新衣服或新布。\n◆ 報名時間和上課日期\n|場次|報名時間|通知結果|上課日期|\n|上午第一場|9月5日至9月18日|9月24日|10月3日|\n|上午第二場|9月16日至9月27日|10月2日|10月10日|\n同一人不能同時報名兩個場次。每場的報名首日和末日都包括在內，期間即使場館閉館也受理報名。達到招募人數時抽籤。獲得名額者將收到結果，我們也會在那時再告知參加者需要帶什麼。\n◆ 按作業內容選擇諮詢處\n拿不準怎麼縫的人，請根據當天想做的操作選擇工作臺，不必按要修的物件名稱來選。如果不取出裡面的填充物，只給破損的表布蓋上一塊別的布，請到“第二工作臺”。拆開並更換表布，再把填充物放回去的作業，由“第一工作臺”負責。坐墊和衣服都這樣區分。“第三工作臺”解答染色的問題，“第四工作臺”出借針和剪刀。各處不會留下你的物品幫你做完，但可以諮詢怎樣在家完成當天沒修好的部分。"
           ]
         }
-      ]
+      }
     },
     {
       "id": "N1-D-J-0010",
@@ -559,7 +1088,108 @@
           ],
           "evidence": [
             "ただし、当人の話し声をすべて取り除いた版は、元の同意が「会場のみ」でも、この会の会員用サイトに載せられます。音量を下げた結果、まだ相手の声を聞き取れるものは、声を消した版には当たりません。"
-          ]
+          ],
+          "i18n": {
+            "en": {
+              "q": "A shop owner consented to having their voice shared “at the venue only.” In one version, they are still identifiable although their voice is quieter. In the other, the voice has been removed entirely and only sounds from inside the shop remain. What can be posted on the members’ website under the existing consent?",
+              "choices": [
+                "The version with only the sounds from the shop may be posted on the members’ website as it is.",
+                "The version with the quieter voice may be posted on the members’ website.",
+                "Both edited versions may be posted on the members’ website.",
+                "Neither edited version may be posted on the members’ website."
+              ]
+            },
+            "ne": {
+              "q": "एक पसलेले आफ्नो आवाज ‘कार्यक्रमस्थलमा मात्रै’ सार्वजनिक गर्न सहमति दिए। एउटा संस्करणमा आवाज सानो छ तर कसको बोली हो चिन्न सकिन्छ। अर्कोमा उनको बोली पूरै हटाएर पसलभित्रका अरू आवाज मात्रै राखिएको छ। यही सहमतिमा कुन संस्करण सदस्य वेबसाइटमा राख्न मिल्छ?",
+              "choices": [
+                "पसलभित्रका अरू आवाज मात्र राखिएको संस्करण जस्ताको तस्तै सदस्य वेबसाइटमा राख्न मिल्छ।",
+                "बोलीको आवाज सानो पारिएको संस्करण सदस्य वेबसाइटमा राख्न मिल्छ।",
+                "सम्पादन गरिएका दुवै संस्करण सदस्य वेबसाइटमा राख्न मिल्छ।",
+                "सम्पादन गरिएका कुनै पनि संस्करण सदस्य वेबसाइटमा राख्न मिल्दैन।"
+              ]
+            },
+            "vi": {
+              "q": "Một chủ cửa hàng đồng ý công bố giọng nói của mình ‘chỉ tại địa điểm tổ chức’. Một bản giảm âm lượng giọng nói nhưng vẫn nhận ra ai nói. Bản kia xóa hẳn giọng nói, chỉ giữ lại tiếng động trong cửa hàng. Với sự đồng ý đó, có thể đăng bản nào lên trang dành cho thành viên?",
+              "choices": [
+                "Có thể đăng ngay bản chỉ còn tiếng động trong cửa hàng lên trang dành cho thành viên.",
+                "Có thể đăng bản đã giảm âm lượng giọng nói lên trang dành cho thành viên.",
+                "Có thể đăng cả hai bản đã chỉnh sửa lên trang dành cho thành viên.",
+                "Không bản nào trong hai bản đã chỉnh sửa có thể đăng lên trang dành cho thành viên."
+              ]
+            },
+            "ko": {
+              "q": "가게 주인이 자기 목소리 공개에 ‘행사장 안에서만’ 동의했다. 목소리를 작게 해도 누구인지 알 수 있는 판과 목소리를 전부 지우고 가게 안의 생활 소리만 남긴 판이 있다. 그 동의 그대로 회원용 사이트에 올릴 수 있는 것은 무엇인가?",
+              "choices": [
+                "가게 안의 소리만 남긴 판은 그대로 회원용 사이트에 올릴 수 있다.",
+                "목소리를 작게 한 판을 회원용 사이트에 올릴 수 있다.",
+                "편집한 두 판 모두 회원용 사이트에 올릴 수 있다.",
+                "편집한 두 판 모두 회원용 사이트에 올릴 수 없다."
+              ]
+            },
+            "id": {
+              "q": "Pemilik toko menyetujui publikasi suaranya «hanya di lokasi». Tersedia versi dengan suara dikecilkan tetapi masih bisa dikenali, dan versi dengan suara dihapus semua sehingga hanya derau dalam toko yang tersisa. Dengan persetujuan tersebut, versi mana yang bisa dimuat di situs anggota?",
+              "choices": [
+                "Versi yang hanya menyisakan bunyi dalam toko dapat langsung dimuat di situs anggota.",
+                "Versi dengan volume suara dikecilkan dapat dimuat di situs anggota.",
+                "Kedua versi yang sudah diedit dapat dimuat di situs anggota.",
+                "Kedua versi yang sudah diedit tidak dapat dimuat di situs anggota."
+              ]
+            },
+            "th": {
+              "q": "เจ้าของร้านยอมให้เผยแพร่เสียงตน “เฉพาะที่จัดงาน” มีฉบับที่ลดเสียงแล้วแต่ยังรู้ว่าเป็นเสียงใคร กับฉบับที่ตัดเสียงพูดออกทั้งหมด เหลือเพียงเสียงสิ่งของในร้าน ฉบับใดลงเว็บไซต์สมาชิกได้โดยใช้ความยินยอมเดิม",
+              "choices": [
+                "ฉบับที่เหลือเพียงเสียงสิ่งของลงเว็บไซต์สมาชิกได้เลย",
+                "ฉบับที่ลดเสียงพูดลงลงเว็บไซต์สมาชิกได้",
+                "ฉบับที่ตัดต่อแล้วทั้งสองฉบับลงเว็บไซต์สมาชิกได้",
+                "ฉบับที่ตัดต่อแล้วทั้งสองฉบับลงเว็บไซต์สมาชิกไม่ได้"
+              ]
+            },
+            "hi": {
+              "q": "एक दुकानदार ने अपनी आवाज़ ‘केवल आयोजन स्थल पर’ साझा करने की सहमति दी। एक रूप में आवाज़ धीमी कर दी गई है लेकिन बोलने वाला पहचाना जा सकता है। दूसरे में पूरी आवाज़ हटाकर दुकान के अंदर के दूसरे स्वर रखे हैं। इसी सहमति से सदस्य वेबसाइट पर क्या डाला जा सकता है?",
+              "choices": [
+                "केवल दुकान के अंदर की दूसरी आवाज़ों वाला रूप सीधे सदस्य वेबसाइट पर डाला जा सकता है।",
+                "आवाज़ धीमी किया हुआ रूप सदस्य वेबसाइट पर डाला जा सकता है।",
+                "संपादित दोनों रूप सदस्य वेबसाइट पर डाले जा सकते हैं।",
+                "संपादित दोनों में से कोई रूप सदस्य वेबसाइट पर नहीं डाला जा सकता।"
+              ]
+            },
+            "bn": {
+              "q": "এক দোকানমালিক তাঁর কণ্ঠ প্রকাশে ‘শুধু অনুষ্ঠানস্থলে’ সম্মতি দিয়েছেন। একটি সংস্করণে কণ্ঠের আওয়াজ কমানো হলেও কার কণ্ঠ তা বোঝা যায়, আর অন্যটিতে কণ্ঠ পুরোপুরি মুছে দোকানের ভেতরের অন্য শব্দগুলো রাখা হয়েছে। আগের সম্মতিতেই সদস্যদের ওয়েবসাইটে কোনটি দেওয়া যাবে?",
+              "choices": [
+                "শুধু দোকানের অন্যান্য শব্দ রাখা সংস্করণটি সরাসরি সদস্যদের ওয়েবসাইটে দেওয়া যাবে।",
+                "কণ্ঠের আওয়াজ কমানো সংস্করণটি সদস্যদের ওয়েবসাইটে দেওয়া যাবে।",
+                "সম্পাদনা করা দুটি সংস্করণই সদস্যদের ওয়েবসাইটে দেওয়া যাবে।",
+                "সম্পাদনা করা কোনো সংস্করণই সদস্যদের ওয়েবসাইটে দেওয়া যাবে না।"
+              ]
+            },
+            "my": {
+              "q": "ဆိုင်ရှင်က မိမိအသံကို “ကျင်းပရာနေရာတွင်သာ” ထုတ်ပြရန် ခွင့်ပြုသည်။ အသံတိုးထားသော်လည်း ဘယ်သူ့အသံမှန်း သိနိုင်သောမူနှင့် သူ၏စကားသံကို အကုန်ဖယ်ပြီး ဆိုင်ထဲရှိ ပစ္စည်းအသံများသာ ကျန်သောမူ ရှိသည်။ မူလခွင့်ပြုချက်အတိုင်း အဖွဲ့ဝင်သုံး ဝက်ဘ်ဆိုက်မှာ ဘယ်မူ တင်နိုင်သနည်း။",
+              "choices": [
+                "ပစ္စည်းအသံသာ ပါသောမူဆိုလျှင် အဖွဲ့ဝင်သုံး ဝက်ဘ်ဆိုက်တွင် ထပ်မံခွင့်တောင်းစရာမလိုဘဲ တင်နိုင်သည်။",
+                "စကားသံ တိုးထားသောမူကို အဖွဲ့ဝင်သုံး ဝက်ဘ်ဆိုက်တွင် တင်နိုင်သည်။",
+                "ပြုပြင်ထားသော မူနှစ်ခုစလုံးကို အဖွဲ့ဝင်သုံး ဝက်ဘ်ဆိုက်တွင် တင်နိုင်သည်။",
+                "ပြုပြင်ထားသော မူနှစ်ခုစလုံးကို အဖွဲ့ဝင်သုံး ဝက်ဘ်ဆိုက်တွင် မတင်နိုင်ပါ။"
+              ]
+            },
+            "zh": {
+              "q": "一位店主同意自己的声音“仅限现场”公开。一个版本降低人声后仍能听出是他，另一个删掉全部人声、只保留店里的声响。依据已有的同意，哪个能上传到会员网站？",
+              "choices": [
+                "只剩店内声响的版本可以直接上传到会员网站。",
+                "降低人声音量的版本可以上传到会员网站。",
+                "编辑过的两个版本都可以上传到会员网站。",
+                "编辑过的两个版本都不能上传到会员网站。"
+              ]
+            },
+            "zh2": {
+              "q": "一位店主同意自己的聲音“僅限現場”公開。一個版本降低人聲後仍能聽出是他，另一個刪掉全部人聲、只保留店裡的聲響。依據已有的同意，哪個能上傳到會員網站？",
+              "choices": [
+                "只剩店內聲響的版本可以直接上傳到會員網站。",
+                "降低人聲音量的版本可以上傳到會員網站。",
+                "編輯過的兩個版本都可以上傳到會員網站。",
+                "編輯過的兩個版本都不能上傳到會員網站。"
+              ]
+            }
+          }
         },
         {
           "id": "N1-D-J-0010-q2",
@@ -579,9 +1209,167 @@
           ],
           "evidence": [
             "雨の日の特別枠では、広場で当日録った音に、以前川岸で同じ人が録った音を重ね、場所による雨音の違いを伝えます。この枠で重ねる二つの音は、いずれも雨の日のものとします。川岸の録音は今回の参加者自身が録ったものに限りますが、以前のものでもかまいません。"
+          ],
+          "i18n": {
+            "en": {
+              "q": "It rains on the day, so the event moves to the square. A participant wants to share a piece about the sound of rain in the special category. What should they combine with the sounds they record in the square that day?",
+              "choices": [
+                "A friend’s recording from the riverbank on an earlier rainy day.",
+                "Their own recording from the riverbank on an earlier fine day.",
+                "Their own recording from the riverbank on an earlier rainy day.",
+                "Their own recording from the square on an earlier rainy day."
+              ]
+            },
+            "ne": {
+              "q": "कार्यक्रमको दिन पानी परेकाले कार्यक्रम चोकमा सर्‍यो। एक सहभागी विशेष समूहमा वर्षाको आवाजको रचना देखाउन चाहन्छन्। त्यही दिन चोकको आवाज आफैँ रेकर्ड गरेपछि कुन आवाजसँग मिसाउनुपर्छ?",
+              "choices": [
+                "पहिले पानी परेको दिन साथीले नदीको किनारमा रेकर्ड गरेको ध्वनि मिसाउने।",
+                "पहिले घाम लागेको दिन आफैँले नदीको किनारमा रेकर्ड गरेको ध्वनि मिसाउने।",
+                "पहिले पानी परेको दिन आफैँले नदीको किनारमा रेकर्ड गरेको ध्वनि मिसाउने।",
+                "पहिले पानी परेको दिन आफैँले चोकमा रेकर्ड गरेको ध्वनि मिसाउने।"
+              ]
+            },
+            "vi": {
+              "q": "Hôm diễn ra buổi ghi âm trời mưa, nên địa điểm được chuyển sang quảng trường. Một người tham gia muốn giới thiệu tác phẩm tiếng mưa trong hạng mục đặc biệt. Họ tự ghi âm tại quảng trường trong ngày hôm đó. Họ nên ghép với âm thanh nào?",
+              "choices": [
+                "Âm thanh bạn mình từng thu ở bờ sông vào một ngày mưa.",
+                "Âm thanh mình từng thu ở bờ sông vào một ngày trời quang.",
+                "Âm thanh mình từng thu ở bờ sông vào một ngày mưa.",
+                "Âm thanh mình từng thu ở quảng trường vào một ngày mưa."
+              ]
+            },
+            "ko": {
+              "q": "행사 당일 비가 와서 행사장이 광장으로 바뀌었다. 한 참가자가 특별 부문에서 빗소리 작품을 발표하려 한다. 당일 광장에서 자신이 직접 녹음한 소리에 어떤 소리를 겹치면 되는가?",
+              "choices": [
+                "예전에 비 오는 날에 친구가 강가에서 녹음한 소리를 겹친다.",
+                "예전에 맑은 날에 자신이 강가에서 녹음한 소리를 겹친다.",
+                "예전에 비 오는 날에 자신이 강가에서 녹음한 소리를 겹친다.",
+                "예전에 비 오는 날에 자신이 광장에서 녹음한 소리를 겹친다."
+              ]
+            },
+            "id": {
+              "q": "Pada hari kegiatan hujan sehingga tempat kegiatan dipindah ke pelataran. Seorang peserta ingin menyajikan karya bunyi hujan dalam kategori khusus. Ia merekam sendiri suara di pelataran pada hari itu. Suara apa yang harus digabungkan dengannya?",
+              "choices": [
+                "Rekaman teman yang dibuat di tepi sungai pada hari hujan sebelumnya.",
+                "Rekamannya sendiri yang dibuat di tepi sungai pada hari cerah sebelumnya.",
+                "Rekamannya sendiri yang dibuat di tepi sungai pada hari hujan sebelumnya.",
+                "Rekamannya sendiri yang dibuat di pelataran pada hari hujan sebelumnya."
+              ]
+            },
+            "th": {
+              "q": "วันงานฝนตก จึงย้ายไปจัดที่ลาน หากผู้เข้าร่วมอยากนำเสนอผลงานเสียงฝนในประเภทพิเศษ เขาต้องอัดเสียงที่ลานด้วยตนเองในวันงาน แล้วผสมกับเสียงใด",
+              "choices": [
+                "เสียงที่เพื่อนเคยอัดริมแม่น้ำในวันที่ฝนตก",
+                "เสียงที่ตนเองเคยอัดริมแม่น้ำในวันที่อากาศดี",
+                "เสียงที่ตนเองเคยอัดริมแม่น้ำในวันที่ฝนตก",
+                "เสียงที่ตนเองเคยอัดที่ลานในวันที่ฝนตก"
+              ]
+            },
+            "hi": {
+              "q": "आयोजन वाले दिन बारिश थी, इसलिए आयोजन मैदान में चला गया। एक प्रतिभागी विशेष श्रेणी में बारिश की आवाज़ों की रचना दिखाना चाहता है। वह उसी दिन मैदान की आवाज़ खुद रिकॉर्ड करे और किस आवाज़ के साथ मिलाए?",
+              "choices": [
+                "पहले किसी बारिश वाले दिन दोस्त ने नदी के किनारे जो आवाज़ रिकॉर्ड की थी, उससे।",
+                "पहले किसी साफ़ मौसम वाले दिन उसने खुद नदी के किनारे जो आवाज़ रिकॉर्ड की थी, उससे।",
+                "पहले किसी बारिश वाले दिन उसने खुद नदी के किनारे जो आवाज़ रिकॉर्ड की थी, उससे।",
+                "पहले किसी बारिश वाले दिन उसने खुद मैदान में जो आवाज़ रिकॉर्ड की थी, उससे।"
+              ]
+            },
+            "bn": {
+              "q": "অনুষ্ঠানের দিন বৃষ্টি হওয়ায় অনুষ্ঠান চত্বরে সরানো হলো। একজন অংশগ্রহণকারী বিশেষ বিভাগে বৃষ্টির শব্দের রেকর্ডিং উপস্থাপন করতে চান। সেদিন নিজের তোলা চত্বরের রেকর্ডিংয়ের সঙ্গে কোনটি মেশাবেন?",
+              "choices": [
+                "আগে এক বৃষ্টির দিনে বন্ধুর নদীর তীরে করা রেকর্ডিং মেশাবেন।",
+                "আগে এক রৌদ্রের দিনে নিজে নদীর তীরে যা রেকর্ড করেছেন, তা মেশাবেন।",
+                "আগে এক বৃষ্টির দিনে নিজে নদীর তীরে যা রেকর্ড করেছেন, তা মেশাবেন।",
+                "আগে এক বৃষ্টির দিনে নিজে চত্বরে যা রেকর্ড করেছেন, তা মেশাবেন।"
+              ]
+            },
+            "my": {
+              "q": "ပွဲနေ့မှာ မိုးရွာသဖြင့် ကျင်းပရာနေရာကို ရင်ပြင်သို့ ပြောင်းခဲ့သည်။ ပါဝင်သူတစ်ဦးက အထူးအမျိုးအစားမှာ မိုးသံလက်ရာ တင်ပြလိုသည်။ ထိုနေ့ ရင်ပြင်မှ အသံကို ကိုယ်တိုင် ဖမ်းယူပြီး မည်သည့်အသံနှင့် ပေါင်းရမည်နည်း။",
+              "choices": [
+                "ယခင် မိုးရွာသောနေ့၌ မိတ်ဆွေတစ်ဦး မြစ်ကမ်းတွင် ဖမ်းယူခဲ့သော အသံကို ထပ်ပေါင်းရန်။",
+                "ယခင် မိုးမရွာသောနေ့၌ မိမိကိုယ်တိုင် မြစ်ကမ်းတွင် ဖမ်းယူခဲ့သော အသံကို ထပ်ပေါင်းရန်။",
+                "ယခင် မိုးရွာသောနေ့၌ မိမိကိုယ်တိုင် မြစ်ကမ်းတွင် ဖမ်းယူခဲ့သော အသံကို ထပ်ပေါင်းရန်။",
+                "ယခင် မိုးရွာသောနေ့၌ မိမိကိုယ်တိုင် ရင်ပြင်တွင် ဖမ်းယူခဲ့သော အသံကို ထပ်ပေါင်းရန်။"
+              ]
+            },
+            "zh": {
+              "q": "活动当天下雨，场地改到广场。参加者想在特别类别发表一件雨声作品。自己录好当天广场的声音后，应与哪种声音合在一起？",
+              "choices": [
+                "与朋友在以前一个雨天于河岸录的声音叠加。",
+                "与本人在以前一个晴天于河岸录的声音叠加。",
+                "与本人在以前一个雨天于河岸录的声音叠加。",
+                "与本人在以前一个雨天于广场录的声音叠加。"
+              ]
+            },
+            "zh2": {
+              "q": "活動當天下雨，場地改到廣場。參加者想在特別類別發表一件雨聲作品。自己錄好當天廣場的聲音後，應與哪種聲音合在一起？",
+              "choices": [
+                "與朋友在以前一個雨天於河岸錄的聲音疊加。",
+                "與本人在以前一個晴天於河岸錄的聲音疊加。",
+                "與本人在以前一個雨天於河岸錄的聲音疊加。",
+                "與本人在以前一個雨天於廣場錄的聲音疊加。"
+              ]
+            }
+          }
+        }
+      ],
+      "i18n": {
+        "en": {
+          "body": [
+            "Record the sounds of our town: call for participants\nOn a riverside walk, we will make and share short recordings of sounds that catch our attention. All ages and experience levels are welcome. Come on your own or as a parent and child. We meet on the riverbank in fine weather and in a covered square if it rains. At either venue, where a piece may be shared depends on what it contains and the wishes of the person involved. Include the date, time and place of your recording. Please avoid blocking other people or occupying the same spot for a long time while recording. You may use your own equipment. Please do not redirect foot traffic to set up a large microphone.\n◆ Sharing pieces that contain spoken voices\nIf a speaker can be identified from a recording, it will only be shared within the limits of that person’s consent. “At the venue only” means it can be played only at the listening station that day. A version from which that person’s voice has been removed entirely may still be posted on the members’ website, even if the original consent was “at the venue only.” A version in which the voice is quieter but can still be heard does not count as one with the voice removed. Recordings cannot be borrowed from the venue or the members’ site. If someone later asks to play a recording at another event, the consent for this event does not carry over.\n◆ Category for rainy days\nThe event goes ahead in the rain. In the special rainy-day category, participants combine sounds recorded in the square that day with sounds they previously recorded on the riverbank to show how rain sounds different in the two places. Both recordings must have been made on rainy days. The recording on the riverbank must be by the same participant, but it may be an earlier recording. If the sounds in the square are from another date, the combined piece will go in the regular category. The regular category has the same time limit per person in fine weather and in rain."
+          ]
+        },
+        "ne": {
+          "body": [
+            "सहरका आवाज टिप्ने कार्यक्रम — सहभागी आह्वान\nनदीको किनारमा हिँड्दै ध्यान खिच्ने आवाज छोटकरीमा रेकर्ड गरेर बाँड्ने कार्यक्रम हो। अनुभव वा उमेरको सर्त छैन। एक्लै पनि, अभिभावक र बालबालिका सँगै पनि सहभागी हुन सकिन्छ। मौसम सफा हुँदा नदीको किनार र पानी पर्दा छानो भएको चोकमा कार्यक्रम हुन्छ। दुवै ठाउँमा रचना कहाँ सार्वजनिक गर्ने भन्ने कुरा रेकर्डमा भएको विषय र रेकर्ड गर्नेको इच्छामा भर पर्छ। रचनासँगै रेकर्ड गरेको मिति, समय र स्थान लेख्नुहोस्। रेकर्ड गर्दा अरूको बाटो नछेक्नुहोस् र एउटै ठाउँ धेरै बेर नओगट्नुहोस्। आफ्नै उपकरण चलाउन पाइन्छ। ठूलो माइक्रोफोन राख्न मानिसहरूको हिँड्ने बाटो फेर्न लगाउन पाइँदैन।\n◆बोली समेटिएका रचना सार्वजनिक गर्ने नियम\nको बोल्दै छ भन्ने चिन्न सकिने रेकर्ड उसको सहमतिको सीमाभित्र मात्रै सार्वजनिक गरिन्छ। ‘कार्यक्रमस्थलमा मात्रै’ भनेको भए त्यस दिन त्यहीँ सुन्न मिल्ने ठाउँसम्म मात्र सार्वजनिक गर्न सकिन्छ। तर सम्बन्धित व्यक्तिको बोली पूरै हटाएको संस्करण सुरुको सहमति ‘कार्यक्रमस्थलमा मात्रै’ भए पनि यस समूहको सदस्य वेबसाइटमा राख्न सकिन्छ। आवाज सानो बनाएर पनि बोली सुन्न सकिन्छ भने त्यसलाई बोली हटाइएको संस्करण मानिँदैन। कार्यक्रमस्थल वा सदस्य वेबसाइट कुनैबाट पनि रेकर्ड सापटी दिइँदैन। पछि अर्को कार्यक्रममा बजाउन मिल्छ कि भनेर सोधिए यस पटकको सहमति जस्ताको तस्तै प्रयोग गर्न पाइँदैन।\n◆पानी पर्दाको विशेष समूह\nपानी परे पनि कार्यक्रम हुन्छ। पानी परेको दिनको विशेष समूहमा, चोकमा त्यही दिन रेकर्ड गरेको ध्वनिसँग उही व्यक्तिले पहिले नदीकिनारमा रेकर्ड गरेको ध्वनि मिसाएर ठाउँ फरक हुँदा वर्षाको आवाजमा कस्तो अन्तर हुन्छ भन्ने देखाइन्छ। यस समूहमा मिसाइने दुवै ध्वनि पानी परेको दिन रेकर्ड भएको हुनुपर्छ। नदीकिनारको ध्वनि यसपटकका सहभागी आफैँले रेकर्ड गरेको हुनुपर्छ, तर पहिलेको रेकर्ड पनि चल्छ। चोकको आवाज अर्को दिनको भए मिसाइएको रचना सामान्य समूहमा लिइन्छ। सामान्य समूहमा हरेक सहभागीका लागि अधिकतम अवधि घाम लागेको र पानी परेको दिनमा उस्तै हुन्छ।"
+          ]
+        },
+        "vi": {
+          "body": [
+            "Mời tham gia buổi ghi âm thanh của thị trấn\nĐây là buổi đi bộ dọc bờ sông, ghi những đoạn âm thanh ngắn đọng lại trong tai để chia sẻ với mọi người. Không giới hạn tuổi hay kinh nghiệm. Quý vị có thể tham gia một mình hoặc cùng con. Trời quang, buổi ghi âm diễn ra ở bờ sông, còn ngày mưa thì chuyển sang quảng trường có mái che. Ở cả hai địa điểm, nơi công bố tác phẩm được quyết định dựa trên nội dung bản thu và nguyện vọng của người thu. Hãy ghi kèm ngày, giờ và địa điểm thu âm. Vui lòng không cản trở lối đi của người khác hoặc chiếm một chỗ quá lâu trong lúc thu. Quý vị có thể sử dụng thiết bị riêng. Không được đổi hướng người qua lại để lắp micrô lớn.\n◆ Công bố tác phẩm có tiếng nói\nBản thu mà người nghe có thể nhận ra ai đang nói chỉ được công bố trong phạm vi người đó đồng ý. Nếu người đó đồng ý ‘chỉ tại địa điểm tổ chức’ thì bản thu chỉ được phát ở khu vực nghe thử trong ngày diễn ra sự kiện. Tuy nhiên, nếu đã loại bỏ hoàn toàn tiếng nói của họ, bản đó có thể đăng lên trang dành cho thành viên của nhóm, dù lúc đầu họ chỉ đồng ý công bố tại địa điểm tổ chức. Nếu chỉ giảm âm lượng mà vẫn nghe được tiếng của người đó, bản ấy không được coi là đã xóa tiếng nói. Nơi tổ chức và trang dành cho thành viên đều không cho mượn bản thu. Nếu sau đó có người hỏi phát bản thu tại một sự kiện khác được không, không thể dùng lại sự đồng ý dành cho lần này.\n◆ Hạng mục tác phẩm vào ngày mưa\nBuổi ghi âm vẫn diễn ra nếu trời mưa. Trong hạng mục đặc biệt ngày mưa, người tham gia ghép âm thanh tự thu ở quảng trường hôm đó với âm thanh mình từng thu bên bờ sông để cho thấy tiếng mưa khác nhau theo địa điểm. Cả hai âm thanh ghép vào tác phẩm thuộc hạng mục này đều phải được thu vào ngày mưa. Âm thanh bên bờ sông phải do chính người tham gia lần này thu, nhưng có thể là bản thu từ trước. Nếu âm thanh ở quảng trường được thu vào ngày khác, tác phẩm ghép chỉ được nhận vào hạng mục thông thường. Thời lượng dành cho mỗi người ở hạng mục thông thường không thay đổi giữa ngày quang đãng và ngày mưa."
+          ]
+        },
+        "ko": {
+          "body": [
+            "마을의 소리를 기록하는 모임 참가자 모집\n강을 따라 걸으며 기억에 남는 소리를 짧게 녹음해 함께 듣는 모임입니다. 경험이나 나이는 상관없습니다. 혼자서도, 부모와 자녀가 함께도 참여할 수 있습니다. 맑은 날에는 강가, 비 오는 날에는 지붕이 있는 광장에서 모입니다. 어느 장소에서든 작품을 공개할 곳은 녹음 내용과 참가자 본인의 희망에 따라 정합니다. 작품에는 녹음한 날짜와 시각, 장소를 적어 주십시오. 녹음할 때 다른 사람의 통행을 막거나 같은 장소를 오래 점유하지 않도록 협조해 주십시오. 개인 장비도 쓸 수 있습니다. 큰 마이크를 설치하기 위해 사람들의 이동 경로를 바꾸는 것은 금지합니다.\n◆ 말소리가 담긴 작품 공개\n누가 말하는지 알아볼 수 있는 녹음은 그 사람이 동의한 범위에서만 공개합니다. ‘행사장 안에서만’이라는 동의라면 당일 청취석에서만 공개할 수 있습니다. 단, 그 사람의 말소리를 모두 제거한 판은 원래의 동의가 ‘행사장 안에서만’이었더라도 모임의 회원용 사이트에 올릴 수 있습니다. 음량을 줄이고도 그 사람의 목소리를 알아들을 수 있으면 목소리를 제거한 판에 해당하지 않습니다. 행사장과 회원용 사이트에서는 녹음을 대여하지 않습니다. 나중에 다른 행사에서 틀어도 되느냐는 요청을 받아도 이번 동의를 그대로 쓸 수는 없습니다.\n◆ 비 오는 날 진행하는 작품 부문\n비가 와도 모임을 엽니다. 비 오는 날의 특별 부문에서는 그날 광장에서 녹음한 소리에 같은 사람이 전에 강가에서 녹음한 소리를 겹쳐, 장소에 따라 빗소리가 어떻게 다른지 들려줍니다. 이 부문에서 겹치는 두 소리는 모두 비 오는 날에 녹음한 것이어야 합니다. 강가 녹음은 이번 참가자가 직접 한 것에 한정하지만 예전에 녹음한 것이어도 됩니다. 광장 소리가 다른 날에 녹음한 것이라면 합친 작품을 일반 부문으로 접수합니다. 일반 부문의 1인당 길이는 맑은 날과 비 오는 날에 차이가 없습니다."
+          ]
+        },
+        "id": {
+          "body": [
+            "Kegiatan merekam suara kota — Pendaftaran peserta\nDalam kegiatan ini, peserta berjalan di tepi sungai, merekam sebentar suara yang menarik perhatian, lalu membagikannya. Pengalaman dan usia tidak menjadi syarat. Anda dapat ikut sendiri atau bersama anak sebagai orang tua. Saat cuaca cerah, kegiatan berlangsung di tepi sungai. Jika hujan, kegiatan dipindahkan ke pelataran beratap. Di kedua lokasi, tempat publikasi karya ditentukan berdasarkan isi rekaman dan keinginan perekam. Cantumkan waktu dan tempat perekaman pada karya. Selama merekam, jangan menghalangi orang lain yang lewat atau menggunakan tempat yang sama terlalu lama. Peserta dapat menggunakan peralatan sendiri. Mengubah arus orang yang lewat untuk memasang mikrofon besar tidak diperbolehkan.\n◆Publikasi karya yang memuat tuturan\nRekaman yang pembicaranya dapat dikenali hanya akan dipublikasikan sejauh disetujui oleh orang tersebut. Jika ia menyetujui «hanya di lokasi», rekaman hanya dapat dibagikan di tempat dengar pada hari kegiatan. Akan tetapi, versi yang menghapus seluruh suara orang tersebut dapat dimuat di situs khusus anggota, meskipun persetujuan awal hanya berlaku di lokasi. Jika suara masih terdengar setelah volumenya dikecilkan, versi tersebut belum dianggap menghapus suara. Rekaman tidak dipinjamkan di lokasi maupun di situs anggota. Jika di kemudian hari ada yang meminta untuk memutarnya pada acara lain, persetujuan kali ini tidak bisa langsung digunakan.\n◆Kategori karya saat kegiatan berlangsung dalam hujan\nKegiatan tetap berlangsung saat hujan. Untuk kategori khusus hari hujan, lapiskan rekaman suara yang diambil hari itu di pelataran dengan rekaman lama yang dibuat orang yang sama di tepi sungai untuk menunjukkan perbedaan bunyi hujan menurut lokasi. Kedua suara yang digunakan dalam kategori ini harus direkam pada hari hujan. Rekaman di tepi sungai harus dibuat oleh peserta itu sendiri, tetapi boleh dari waktu sebelumnya. Jika suara pelataran direkam pada hari lain, karya gabungan diterima dalam kategori umum. Batas durasi kategori umum per peserta sama pada hari cerah maupun hari hujan."
+          ]
+        },
+        "th": {
+          "body": [
+            "กิจกรรมบันทึกเสียงในเมือง เปิดรับผู้เข้าร่วม\nกิจกรรมนี้ให้เดินตามริมแม่น้ำ อัดเสียงสั้น ๆ ที่สะดุดหู แล้วแบ่งปันกัน ไม่จำกัดประสบการณ์หรืออายุ จะมาคนเดียวหรือมากับลูกก็ได้ ถ้าอากาศดีจะจัดที่ริมแม่น้ำ ถ้าฝนตกจะจัดที่ลานมีหลังคา ไม่ว่าจัดที่ไหน สถานที่เผยแพร่ผลงานขึ้นอยู่กับเนื้อหาของเสียงบันทึกและความประสงค์ของเจ้าตัว โปรดระบุวัน เวลา และสถานที่บันทึกไว้กับผลงาน ขณะอัดเสียง กรุณาอย่ากีดขวางทางคนอื่นหรือใช้พื้นที่เดิมเป็นเวลานาน ใช้อุปกรณ์ส่วนตัวได้ เราไม่อนุญาตให้เปลี่ยนเส้นทางคนเดินเพื่อวางไมโครโฟนขนาดใหญ่\n◆ การเผยแพร่ผลงานที่มีเสียงพูด\nเสียงบันทึกที่ระบุได้ว่าใครพูดจะเผยแพร่ได้ภายในขอบเขตที่คนนั้นยินยอมเท่านั้น ถ้ายินยอม “เฉพาะที่จัดงาน” ก็เปิดให้ฟังได้เพียงที่นั่งทดลองฟังในวันจัดงาน อย่างไรก็ตาม ฉบับที่ตัดเสียงพูดของเจ้าตัวออกทั้งหมดลงในเว็บไซต์สำหรับสมาชิกของกิจกรรมนี้ได้ แม้ความยินยอมเดิมจะเป็น “เฉพาะที่จัดงาน” หากลดระดับเสียงแล้วแต่ยังได้ยินเสียงของคนนั้นอยู่ จะไม่ถือว่าเป็นฉบับที่ตัดเสียงพูดออก ทั้งสถานที่จัดงานและเว็บไซต์สมาชิกไม่ให้ยืมไฟล์เสียง หากมีผู้ขอให้นำไปเปิดในงานอื่นภายหลัง จะใช้ความยินยอมครั้งนี้ต่อเลยไม่ได้\n◆ ประเภทผลงานสำหรับวันฝนตก\nกิจกรรมจัดแม้ฝนตก ในประเภทพิเศษสำหรับวันฝนตก ให้นำเสียงที่อัดที่ลานในวันงานมาซ้อนกับเสียงที่คนคนเดียวกันเคยอัดที่ริมแม่น้ำ เพื่อสื่อความแตกต่างของเสียงฝนตามสถานที่ เสียงทั้งสองที่นำมาซ้อนกันในประเภทนี้ต้องมาจากวันที่ฝนตก ผู้เข้าร่วมครั้งนี้ต้องเป็นผู้อัดเสียงริมแม่น้ำด้วยตนเอง แต่ใช้เสียงที่อัดไว้ก่อนแล้วได้ ถ้าเสียงที่ลานอัดคนละวันกับวันงาน ผลงานที่นำมาผสมกันจะรับในประเภทปกติ ความยาวต่อคนในประเภทปกติไม่ต่างกันระหว่างวันที่อากาศดีกับวันที่ฝนตก"
+          ]
+        },
+        "hi": {
+          "body": [
+            "शहर की आवाज़ें रिकॉर्ड करने का आयोजन — प्रतिभागियों के लिए आवेदन\nइस आयोजन में नदी के किनारे चलते हुए ध्यान खींचने वाली आवाज़ों की छोटी रिकॉर्डिंग बनाकर साझा की जाएगी। अनुभव या उम्र की कोई शर्त नहीं है। अकेले या माता-पिता और बच्चे साथ आ सकते हैं। साफ़ मौसम में आयोजन नदी के किनारे और बारिश में छत वाले खुले मैदान में होगा। दोनों जगहों में रचना कहाँ प्रकाशित होगी, यह रिकॉर्डिंग की सामग्री और रिकॉर्ड करने वाले की इच्छा के अनुसार तय होगा। रचना के साथ रिकॉर्डिंग की तारीख, समय और जगह लिखें। रिकॉर्ड करते समय दूसरों का रास्ता न रोकें और एक ही जगह ज़्यादा देर न घेरें। अपना उपकरण इस्तेमाल कर सकते हैं। बड़ा माइक्रोफ़ोन लगाने के लिए लोगों का रास्ता बदलवाने की अनुमति नहीं है।\n◆बातचीत वाली रचनाओं का प्रकाशन\nकिसकी आवाज़ है यह पहचान में आए तो रिकॉर्डिंग उसी सीमा तक प्रकाशित होगी जिस पर उस व्यक्ति ने सहमति दी है। ‘केवल आयोजन स्थल पर’ की सहमति होने पर उसे आयोजन वाले दिन सुनने के लिए बने स्थान तक ही साझा किया जा सकता है। लेकिन उस व्यक्ति की पूरी आवाज़ हटा देने वाला रूप, मूल सहमति ‘केवल आयोजन स्थल पर’ होने पर भी, इस समूह की सदस्य वेबसाइट पर डाला जा सकता है। आवाज़ कम करने के बाद भी वह सुनाई दे तो उसे आवाज़ हटा हुआ रूप नहीं मानेंगे। न आयोजन स्थल पर, न सदस्य वेबसाइट पर रिकॉर्डिंग उधार दी जाएगी। बाद में किसी अलग आयोजन में बजाने की माँग हो, तो इस बार की सहमति उसी तरह इस्तेमाल नहीं की जा सकती।\n◆बारिश में आयोजन की विशेष श्रेणी\nबारिश में भी आयोजन होगा। बारिश के दिन की विशेष श्रेणी में, मैदान में उसी दिन रिकॉर्ड की गई आवाज़ को उसी व्यक्ति की पहले नदी किनारे रिकॉर्ड की गई आवाज़ के साथ मिलाकर बताया जाएगा कि जगह बदलने पर बारिश की आवाज़ में क्या अंतर है। इस श्रेणी की दोनों रिकॉर्डिंग बारिश के दिन की होनी चाहिए। नदी किनारे की रिकॉर्डिंग इस बार के प्रतिभागी ने ही की हो, पर पहले की हो सकती है। अगर मैदान की रिकॉर्डिंग किसी और दिन की है तो मिली हुई रचना सामान्य श्रेणी में ली जाएगी। सामान्य श्रेणी की प्रति व्यक्ति अवधि की सीमा साफ़ मौसम और बारिश में समान है।"
+          ]
+        },
+        "bn": {
+          "body": [
+            "শহরের শব্দ রেকর্ডের অনুষ্ঠানে অংশগ্রহণের আহ্বান\nনদীর ধার দিয়ে হাঁটতে হাঁটতে কানে লেগে থাকা শব্দ অল্প সময়ের জন্য রেকর্ড করে অন্যদের শোনানোর অনুষ্ঠান। অংশ নিতে অভিজ্ঞতা বা নির্দিষ্ট বয়সের প্রয়োজন নেই। একা অথবা অভিভাবক ও সন্তান একসঙ্গে অংশ নিতে পারবেন। আকাশ পরিষ্কার থাকলে নদীর তীরে, বৃষ্টি হলে ছাউনিযুক্ত চত্বরে অনুষ্ঠান হবে। দুই জায়গার ক্ষেত্রেই রেকর্ডিংয়ের বিষয়বস্তু আর রেকর্ডকারী ব্যক্তির ইচ্ছা অনুযায়ী ঠিক হবে কোথায় রেকর্ডিং প্রকাশ করা হবে। রেকর্ডিংয়ের তারিখ, সময় ও স্থান লিখে দিন। শব্দ রেকর্ড করার সময় অন্যের চলাচলে বাধা দেবেন না বা একই জায়গা বেশি সময় দখল করে রাখবেন না। নিজের যন্ত্র ব্যবহার করা যাবে। বড় মাইক্রোফোন বসানোর জন্য মানুষের চলার পথ বদলে দেওয়া যাবে না।\n◆ কথার আওয়াজ আছে এমন রেকর্ডিং প্রকাশ\nকে কথা বলছেন তা বোঝা যায় এমন রেকর্ডিং কেবল ওই ব্যক্তি যতটুকু প্রকাশে সম্মতি দিয়েছেন, ততটুকুই প্রকাশ করা হবে। সম্মতি ‘শুধু অনুষ্ঠানস্থলে’ হলে, সেটি শুধু সেদিনের রেকর্ডিং শোনার আসনেই বাজানো যাবে। তবে ব্যক্তির কথার আওয়াজ পুরোপুরি মুছে দেওয়া রেকর্ডিং, আগের সম্মতি ‘শুধু অনুষ্ঠানস্থলে’ হলেও, এই অনুষ্ঠানের সদস্যদের ওয়েবসাইটে দেওয়া যাবে। আওয়াজ কমানোর পরও যদি ওই ব্যক্তির কথা শোনা যায়, তাহলে সেটিকে কণ্ঠ মুছে দেওয়া সংস্করণ ধরা হবে না। অনুষ্ঠানস্থল বা সদস্যদের ওয়েবসাইট, কোনোটিই রেকর্ডিং ধার দেবে না। পরে অন্য কোনো অনুষ্ঠানে বাজানোর অনুমতি চাওয়া হলেও এবার পাওয়া সম্মতি সরাসরি কাজে লাগানো যাবে না।\n◆ বৃষ্টির দিনে বিশেষ বিভাগ\nবৃষ্টি হলেও অনুষ্ঠান হবে। বৃষ্টির দিনের বিশেষ বিভাগে একই ব্যক্তির আগে নদীর তীরে রেকর্ড করা শব্দের সঙ্গে সেদিন চত্বরে রেকর্ড করা শব্দ মিশিয়ে জায়গা ভেদে বৃষ্টির শব্দের পার্থক্য তুলে ধরা হবে। এই বিভাগে যে দুটি রেকর্ডিং মেলানো হবে, দুটিই বৃষ্টির দিনে রেকর্ড করা হতে হবে। নদীর তীরের রেকর্ডিংটি এবারের অংশগ্রহণকারীকে নিজেই করে থাকতে হবে, তবে আগের রেকর্ডিং হলেও চলবে। চত্বরের শব্দ অন্য দিনের হলে মিশিয়ে তৈরি করা রেকর্ডিংটি সাধারণ বিভাগে নেওয়া হবে। সাধারণ বিভাগে একজনের জন্য নির্ধারিত রেকর্ডিংয়ের দৈর্ঘ্য রৌদ্রের দিন আর বৃষ্টির দিনে বদলায় না।"
+          ]
+        },
+        "my": {
+          "body": [
+            "မြို့ထဲမှ အသံများကို ဖမ်းယူမည့်ပွဲတွင် ပါဝင်သူများ ခေါ်ယူခြင်း\nမြစ်ကမ်းတစ်လျှောက် လျှောက်ရင်း နားထဲစွဲကျန်သည့် အသံကို တိုတိုဖမ်း၍ မျှဝေကြမည့်ပွဲ ဖြစ်သည်။ အတွေ့အကြုံ ရှိမရှိ သို့မဟုတ် အသက်အရွယ် မကန့်သတ်ပါ။ တစ်ယောက်တည်းဖြစ်စေ၊ မိဘနှင့်ကလေး အတူဖြစ်စေ ပါဝင်နိုင်သည်။ မိုးမရွာလျှင် မြစ်ကမ်း၊ မိုးရွာလျှင် အမိုးပါသော ရင်ပြင်၌ ကျင်းပမည်။ မည်သည့်နေရာ၌ ကျင်းပသည်ဖြစ်စေ၊ လက်ရာကို ထုတ်ပြသည့်နေရာကို အသံထဲပါသည့် အကြောင်းအရာနှင့် ကာယကံရှင်၏ ဆန္ဒအပေါ် မူတည်၍ ဆုံးဖြတ်မည်။ ဖမ်းသည့် ရက်စွဲ၊ အချိန်နှင့် နေရာကို လက်ရာနှင့်အတူ ရေးထည့်ပါ။ အသံဖမ်းစဉ် အခြားသူများ ဖြတ်သန်းမှုကို မပိတ်ဆို့ရန်နှင့် နေရာတစ်ခုတည်းကို ကြာကြာ မယူထားရန် ကူညီပေးပါ။ ကိုယ်ပိုင်စက်ကိရိယာ သုံးနိုင်ပါသည်။ မိုက်ကရိုဖုန်းကြီး တပ်ဆင်ရန် လူသွားလမ်းကြောင်း ပြောင်းခြင်းကို ခွင့်မပြုပါ။\n◆ လူစကားသံ ပါသော လက်ရာ ထုတ်ပြခြင်း\nဘယ်သူ စကားပြောနေသည်ကို သိနိုင်သော အသံဖိုင်ကို ထိုသူ သဘောတူထားသည့် အတိုင်းအတာအတွင်းသာ ထုတ်ပြပါမည်။ “ကျင်းပရာနေရာတွင်သာ” ဆိုပါက ထိုနေ့ ကျင်းပရာနေရာရှိ အစမ်းနားထောင်ခုံများတွင်သာ ဖွင့်ပြနိုင်သည်။ သို့သော် ကာယကံရှင်၏ စကားသံကို အကုန် ဖယ်ထားသောမူကို မူလခွင့်ပြုချက်က “ကျင်းပရာနေရာတွင်သာ” ဖြစ်နေလျှင်ပင် ဤပွဲ၏ အဖွဲ့ဝင်သုံး ဝက်ဘ်ဆိုက်တွင် တင်နိုင်သည်။ အသံတိုးထားသော်လည်း ထိုသူ့အသံ ကြားနိုင်သေးလျှင် အသံဖယ်ထားသည့်မူ မဟုတ်ပါ။ ကျင်းပရာနေရာတွင်ဖြစ်စေ၊ အဖွဲ့ဝင်သုံး ဝက်ဘ်ဆိုက်တွင်ဖြစ်စေ အသံဖိုင်များ မငှားပေးပါ။ နောက်ရက် အခြားအစီအစဉ်တွင် ဖွင့်လို့ရမလား မေးလာပါက ယခုသဘောတူညီချက်ကို ဆက်အသုံးမပြုနိုင်ပါ။\n◆ မိုးရွာသည့်နေ့အတွက် လက်ရာအမျိုးအစား\nမိုးရွာလျှင်ပင် ပွဲကျင်းပပါမည်။ မိုးရွာသည့်နေ့အတွက် အထူးအမျိုးအစားတွင် ရင်ပြင်မှာ ထိုနေ့ ဖမ်းယူသောအသံနှင့် ထိုသူကိုယ်တိုင် ယခင်က မြစ်ကမ်းတွင် ဖမ်းယူခဲ့သောအသံကို ထပ်ပေါင်းပြီး နေရာအလိုက် မိုးသံ ဘယ်လိုကွာသလဲကို ဖော်ပြပါ။ ဤအမျိုးအစား၌ ထပ်ပေါင်းမည့် အသံနှစ်ခုစလုံးကို မိုးရွာသည့်နေ့မှာ ဖမ်းယူထားရမည်။ မြစ်ကမ်းအသံကို ယခုပါဝင်သူ ကိုယ်တိုင် ဖမ်းယူထားရမည်ဖြစ်သော်လည်း ယခင် အသံဖိုင်လည်း သုံးနိုင်သည်။ ရင်ပြင်ရှိ အသံကို အခြားနေ့တွင် ဖမ်းယူထားပါက ပေါင်းစပ်လက်ရာကို သာမန်အမျိုးအစားအဖြစ် လက်ခံမည်။ သာမန်အမျိုးအစားတွင် တစ်ဦးစီအတွက် သတ်မှတ်သည့် အသံဖိုင်ကြာချိန်က မိုးရွာသောနေ့နှင့် မရွာသောနေ့တွင် အတူတူပင်။"
+          ]
+        },
+        "zh": {
+          "body": [
+            "记录小镇的声响：招募参加者\n活动内容是沿河散步，把印象深刻的声音录成短片段并与他人分享。不限制年龄或经验，可以独自参加，也可以家长和孩子一同参加。晴天在河岸，雨天在有顶棚的广场。无论在哪个场地，作品能在哪里公开，取决于录音内容和当事人本人的意愿。请注明录音日期、时间和地点。录音时请勿妨碍他人通行，也不要长时间占据一处。可以用自己的设备，但请不要为了架设大型麦克风而改变行人的走向。\n◆ 含有说话声的作品如何公开\n如果能从录音认出说话的人，只能在此人同意的范围内公开。“仅限现场”指只能在当天的试听席播放。不过，把此人的说话声全部去掉的版本，即使原先的同意范围是“仅限现场”，也可以上传到活动会员的网站。把声音调低后仍能听见对方说话的，不算去掉了人声。现场和会员网站都不出借录音。如果以后有人想在别的活动中播放，也不能直接沿用这次的同意。\n◆ 雨天的特别作品类别\n下雨也照常举行。雨天特别类别要求把当天在广场录到的声音，与同一人以前在河岸录的声音叠加，体现不同地点的雨声差异。两段声音都必须在下雨时录制。河岸的录音必须是这次的参加者本人录的，之前录的也可以。如果广场录音是另外一天录的，组合后的作品按普通类别接收。普通类别中每个人的时长限制不因晴雨而变。"
+          ]
+        },
+        "zh2": {
+          "body": [
+            "記錄小鎮的聲響：招募參加者\n活動內容是沿河散步，把印象深刻的聲音錄成短片段並與他人分享。不限制年齡或經驗，可以獨自參加，也可以家長和孩子一同參加。晴天在河岸，雨天在有頂棚的廣場。無論在哪個場地，作品能在哪裡公開，取決於錄音內容和當事人本人的意願。請註明錄音日期、時間和地點。錄音時請勿妨礙他人通行，也不要長時間佔據一處。可以用自己的裝置，但請不要為了架設大型麥克風而改變行人的走向。\n◆ 含有說話聲的作品如何公開\n如果能從錄音認出說話的人，只能在此人同意的範圍內公開。“僅限現場”指只能在當天的試聽席播放。不過，把此人的說話聲全部去掉的版本，即使原先的同意範圍是“僅限現場”，也可以上傳到活動會員的網站。把聲音調低後仍能聽見對方說話的，不算去掉了人聲。現場和會員網站都不出借錄音。如果以後有人想在別的活動中播放，也不能直接沿用這次的同意。\n◆ 雨天的特別作品類別\n下雨也照常舉行。雨天特別類別要求把當天在廣場錄到的聲音，與同一人以前在河岸錄的聲音疊加，體現不同地點的雨聲差異。兩段聲音都必須在下雨時錄製。河岸的錄音必須是這次的參加者本人錄的，之前錄的也可以。如果廣場錄音是另外一天錄的，組合後的作品按普通類別接收。普通類別中每個人的時長限制不因晴雨而變。"
           ]
         }
-      ]
+      }
     },
     {
       "id": "N1-D-J-0011",
@@ -678,6 +1466,107 @@
                 ]
               }
             ]
+          },
+          "i18n": {
+            "en": {
+              "q": "You know the period and place name of the photograph but have no archive number. How should you reserve and photograph it?",
+              "choices": [
+                "Book a copy using the period and place name, and photograph it without a tripod.",
+                "Book a copy using the period and place name, and photograph it with lighting.",
+                "Order the original using the period and place name, and photograph it there.",
+                "Book the copy using its archive number, and take a handheld photograph."
+              ]
+            },
+            "ne": {
+              "q": "तस्बिर कुन समयको हो र ठाउँको नाम के हो भन्ने थाहा छ, तर अभिलेख नम्बर थाहा छैन। हेर्नका लागि समय बुक गरेर तस्बिर खिच्न के गर्ने?",
+              "choices": [
+                "तस्बिरको समय र ठाउँको नाम दिएर प्रतिलिपि बुक गर्ने अनि ट्राइपड नलगाई तस्बिर खिच्ने।",
+                "तस्बिरको समय र ठाउँको नाम दिएर प्रतिलिपि बुक गर्ने अनि बत्ती लगाएर तस्बिर खिच्ने।",
+                "तस्बिरको समय र ठाउँको नाम दिएर सक्कल मगाउने अनि त्यहीँ तस्बिर खिच्ने।",
+                "अभिलेख नम्बर दिएर प्रतिलिपि बुक गर्ने अनि क्यामेरा हातमै समातेर तस्बिर खिच्ने।"
+              ]
+            },
+            "vi": {
+              "q": "Bạn biết niên đại và địa danh của bức ảnh nhưng không biết mã tư liệu. Cần làm gì để đặt lịch xem và chụp ảnh?",
+              "choices": [
+                "Đặt lịch xem bản sao bằng niên đại và địa danh, rồi chụp mà không dùng chân máy.",
+                "Đặt lịch xem bản sao bằng niên đại và địa danh, rồi dùng đèn chiếu để chụp.",
+                "Yêu cầu lấy bản gốc bằng niên đại và địa danh, rồi chụp tại chỗ.",
+                "Dùng mã tư liệu để đặt lịch xem bản sao, rồi cầm máy chụp bằng tay."
+              ]
+            },
+            "ko": {
+              "q": "사진의 연대와 지명은 알지만 자료 번호는 모른다. 예약해서 촬영하려면 어떻게 해야 하는가?",
+              "choices": [
+                "연대와 지명으로 복제본을 예약하고 삼각대를 쓰지 않고 찍는다.",
+                "연대와 지명으로 복제본을 예약하고 조명을 비추어 찍는다.",
+                "연대와 지명으로 원본을 요청해 그 자리에서 찍는다.",
+                "자료 번호로 복제본을 예약하고 카메라를 손에 들고 찍는다."
+              ]
+            },
+            "id": {
+              "q": "Anda mengetahui periode dan nama tempat pada foto, tetapi tidak tahu nomor arsipnya. Bagaimana cara memesan dan memotretnya?",
+              "choices": [
+                "Pesan salinan dengan menyebutkan periode dan nama tempat, lalu potret tanpa tripod.",
+                "Pesan salinan dengan menyebutkan periode dan nama tempat, lalu potret dengan bantuan lampu.",
+                "Minta arsip asli dengan menyebutkan periode dan nama tempat, lalu potret di sana.",
+                "Pesan salinan berdasarkan nomor arsip, lalu potret dengan memegang kamera."
+              ]
+            },
+            "th": {
+              "q": "ทราบช่วงเวลาและชื่อสถานที่ของภาพถ่าย แต่ไม่ทราบหมายเลขเอกสาร จะจองและถ่ายภาพได้อย่างไร",
+              "choices": [
+                "จองสำเนาโดยระบุช่วงเวลาและชื่อสถานที่ แล้วถ่ายโดยไม่ใช้ขาตั้งกล้อง",
+                "จองสำเนาโดยระบุช่วงเวลาและชื่อสถานที่ แล้วใช้ไฟส่องขณะถ่าย",
+                "ขอต้นฉบับโดยระบุช่วงเวลาและชื่อสถานที่ แล้วถ่ายที่ห้องอ่านเอกสาร",
+                "ใช้หมายเลขเอกสารจองสำเนา แล้วถือกล้องถ่ายด้วยมือ"
+              ]
+            },
+            "hi": {
+              "q": "तस्वीर का काल और जगह का नाम मालूम है, लेकिन अभिलेख संख्या नहीं मालूम। तस्वीर देखने की बुकिंग करके उसकी फोटो कैसे लें?",
+              "choices": [
+                "काल और जगह का नाम देकर प्रतिलिपि बुक करें और बिना तिपाई के उसकी फोटो लें।",
+                "काल और जगह का नाम देकर प्रतिलिपि बुक करें और लाइट लगाकर उसकी फोटो लें।",
+                "काल और जगह का नाम देकर मूल तस्वीर मँगवाएँ और वहीं उसकी फोटो लें।",
+                "अभिलेख संख्या देकर प्रतिलिपि बुक करें और कैमरा हाथ में पकड़कर उसकी फोटो लें।"
+              ]
+            },
+            "bn": {
+              "q": "ছবিটি কোন সময়ের আর কোন জায়গার তা জানা আছে, কিন্তু সংগ্রহ নম্বরটি জানা নেই। সময় বুক করে ছবিটি তুলতে হলে কী করতে হবে?",
+              "choices": [
+                "সময়কাল ও জায়গার নাম দিয়ে প্রতিলিপিটি বুক করে ট্রাইপড ছাড়া ছবি তুলতে হবে।",
+                "সময়কাল ও জায়গার নাম দিয়ে প্রতিলিপিটি বুক করে আলো ফেলে ছবি তুলতে হবে।",
+                "সময়কাল ও জায়গার নাম দিয়ে মূল ছবিটি আনিয়ে সেখানে ছবি তুলতে হবে।",
+                "সংগ্রহ নম্বর দিয়ে প্রতিলিপি বুক করে ক্যামেরা হাতে ধরে ছবি তুলতে হবে।"
+              ]
+            },
+            "my": {
+              "q": "ဓာတ်ပုံရဲ့ ခေတ်ကာလနဲ့ နေရာအမည်ကို သိပေမဲ့ မှတ်တမ်းနံပါတ်ကို မသိဘူး။ ကြိုတင်စာရင်းပေးပြီး ဓာတ်ပုံရိုက်ဖို့ ဘာလုပ်ရမလဲ။",
+              "choices": [
+                "ခေတ်ကာလနဲ့ နေရာအမည်ကို အသုံးပြုပြီး မိတ္တူကို ကြိုတင်စာရင်းပေးကာ ကင်မရာထောက်တိုင် မသုံးဘဲ ရိုက်မယ်။",
+                "ခေတ်ကာလနဲ့ နေရာအမည်ကို အသုံးပြုပြီး မိတ္တူကို ကြိုတင်စာရင်းပေးကာ မီးထိုးပြီး ရိုက်မယ်။",
+                "ခေတ်ကာလနဲ့ နေရာအမည်နဲ့ မူရင်းကို တောင်းယူပြီး အဲဒီနေရာမှာ ရိုက်မယ်။",
+                "မှတ်တမ်းနံပါတ်နဲ့ မိတ္တူကို ကြိုတင်စာရင်းပေးပြီး ကင်မရာကို လက်နဲ့ကိုင်ရိုက်မယ်။"
+              ]
+            },
+            "zh": {
+              "q": "知道照片的年代和地名，但不知道资料编号。应该怎样预约并拍摄？",
+              "choices": [
+                "按年代和地名预约复制件，不用三脚架拍摄。",
+                "按年代和地名预约复制件，打光拍摄。",
+                "按年代和地名调取原件，在现场拍摄。",
+                "按资料编号预约复制件，手持相机拍摄。"
+              ]
+            },
+            "zh2": {
+              "q": "知道照片的年代和地名，但不知道資料編號。應該怎樣預約並拍攝？",
+              "choices": [
+                "按年代和地名預約複本，不用三腳架拍攝。",
+                "按年代和地名預約複本，打光拍攝。",
+                "按年代和地名調取原件，在現場拍攝。",
+                "按資料編號預約複本，手持相機拍攝。"
+              ]
+            }
           }
         },
         {
@@ -724,12 +1613,170 @@
                 ]
               }
             ]
+          },
+          "i18n": {
+            "en": {
+              "q": "You have permission to publish a photograph in a bulletin. What should you do to use it in a different booklet?",
+              "choices": [
+                "Use the bulletin permission and print the archive number in the booklet.",
+                "Apply for the new publication outlet, and put the archive number below the photograph.",
+                "Report the change after the booklet is published and print the title.",
+                "Apply to publish again, and put only the title under the photograph once permission comes through."
+              ]
+            },
+            "ne": {
+              "q": "संस्थाको समाचारपत्रमा तस्बिर छाप्ने अनुमति लिइसकिएको छ। अर्को पुस्तिकामा छाप्न के गर्ने?",
+              "choices": [
+                "संस्थाको समाचारपत्रका लागि पाएको अनुमति प्रयोग गर्ने र पुस्तिकामा अभिलेख नम्बर लेख्ने।",
+                "नयाँ प्रकाशनका लागि आवेदन दिने र छापिएको तस्बिरमुनि अभिलेख नम्बर लेख्ने।",
+                "पुस्तिका प्रकाशन भइसकेपछि अब कहाँ छापियो भनेर खबर गर्ने र तस्बिरको शीर्षक लेख्ने।",
+                "छाप्न नयाँ आवेदन दिने र अनुमति पाएपछि शीर्षक मात्रै लेख्ने।"
+              ]
+            },
+            "vi": {
+              "q": "Bạn đã được phép đăng ảnh trong bản tin nội bộ. Nếu muốn đăng ảnh trong một cuốn sách nhỏ khác, cần làm gì?",
+              "choices": [
+                "Dùng giấy phép đăng trong bản tin nội bộ và ghi mã tư liệu trong cuốn sách.",
+                "Nộp đơn ghi rõ ấn phẩm mới và ghi mã tư liệu dưới bức ảnh.",
+                "Sau khi cuốn sách được phát hành, báo nơi đăng đã thay đổi và ghi tên bức ảnh.",
+                "Nộp đơn xin đăng ảnh lại và khi được phép thì chỉ ghi tên bức ảnh."
+              ]
+            },
+            "ko": {
+              "q": "회보에 사진을 실어도 된다는 허가를 받았다. 다른 책자에 실으려면 어떻게 해야 하는가?",
+              "choices": [
+                "회보에 대한 허가를 그대로 쓰고 책자에 자료 번호를 적는다.",
+                "새 게재처를 적어 신청하고 사진 아래에 번호를 적는다.",
+                "책자를 발행한 뒤 변경된 게재처를 알리고 제목을 적는다.",
+                "게재 허가를 새로 신청하고 허가를 받은 뒤 제목만 적는다."
+              ]
+            },
+            "id": {
+              "q": "Anda sudah mendapat izin untuk memuat foto dalam buletin. Apa yang harus dilakukan jika ingin memuatnya dalam buku kecil lain?",
+              "choices": [
+                "Gunakan izin untuk buletin dan cantumkan nomor arsip di buku kecil itu.",
+                "Ajukan izin untuk terbitan baru dan cantumkan nomor arsip di bawah foto.",
+                "Setelah buku kecil terbit, laporkan perubahan terbitan dan tuliskan judulnya.",
+                "Ajukan izin penerbitan baru dan, setelah izin diberikan, cantumkan judul saja."
+              ]
+            },
+            "th": {
+              "q": "ได้รับอนุญาตให้ลงภาพในจดหมายข่าวขององค์กรแล้ว หากต้องการลงในหนังสืออีกเล่มต้องทำอย่างไร",
+              "choices": [
+                "ใช้ใบอนุญาตสำหรับจดหมายข่าว แล้วระบุหมายเลขเอกสารในหนังสือ",
+                "ยื่นคำขอโดยระบุสิ่งพิมพ์ที่จะลงภาพใหม่ แล้วเขียนหมายเลขเอกสารใต้ภาพ",
+                "หลังจากออกหนังสือแล้ว ให้แจ้งสิ่งพิมพ์ที่เปลี่ยนไปและเขียนชื่อภาพ",
+                "ยื่นขออนุญาตลงภาพใหม่ และเมื่อได้รับอนุญาตแล้วให้เขียนเฉพาะชื่อภาพ"
+              ]
+            },
+            "hi": {
+              "q": "संस्था की पत्रिका में तस्वीर छापने की अनुमति मिल गई है। उसे किसी दूसरी पुस्तिका में छापने के लिए क्या करें?",
+              "choices": [
+                "संस्था की पत्रिका के लिए मिली अनुमति का इस्तेमाल करें और पुस्तिका में अभिलेख संख्या लिखें।",
+                "तस्वीर जहाँ अब छापना चाहते हैं, उसके लिए आवेदन करें और तस्वीर के नीचे उसकी अभिलेख संख्या लिखें।",
+                "पुस्तिका जारी करने के बाद बताएँ कि तस्वीर अब कहाँ छपी है और तस्वीर का शीर्षक लिखें।",
+                "तस्वीर छापने के लिए नया आवेदन दें और अनुमति मिलने के बाद केवल शीर्षक लिखें।"
+              ]
+            },
+            "bn": {
+              "q": "সমিতির সংবাদ বুলেটিনয় ছবিটি ছাপার অনুমতি পাওয়া গেছে। অন্য একটি পুস্তিকায় ছাপতে কী করতে হবে?",
+              "choices": [
+                "সমিতির সংবাদ বুলেটিনর অনুমতিটিই ব্যবহার করে পুস্তিকায় সংগ্রহ নম্বর লিখতে হবে।",
+                "নতুন প্রকাশনার নাম জানিয়ে আবেদন করতে হবে এবং ছবির নিচে নম্বর লিখতে হবে।",
+                "পুস্তিকা প্রকাশের পরে প্রকাশনার পরিবর্তন জানাতে হবে এবং শিরোনাম লিখতে হবে।",
+                "নতুন করে প্রকাশের আবেদন করতে হবে। অনুমতি পেলে শুধু শিরোনাম লিখতে হবে।"
+              ]
+            },
+            "my": {
+              "q": "အသင်းရဲ့ သတင်းလွှာမှာ ဓာတ်ပုံဖော်ပြခွင့် ရပြီးပြီ။ တခြားစာအုပ်ငယ်တစ်အုပ်မှာ ဖော်ပြဖို့ ဘာလုပ်ရမလဲ။",
+              "choices": [
+                "အသင်းသတင်းလွှာအတွက် ရထားတဲ့ ခွင့်ပြုချက်ကို အသုံးပြုပြီး စာအုပ်ငယ်မှာ မှတ်တမ်းနံပါတ် ရေးမယ်။",
+                "ဖော်ပြမယ့် ထုတ်ဝေမှုအသစ်ကို ရေးပြီး လျှောက်ထားကာ ဓာတ်ပုံအောက်မှာ နံပါတ် ရေးမယ်။",
+                "စာအုပ်ငယ်ထုတ်ပြီးနောက် ဖော်ပြရာနေရာ ပြောင်းထားတာကို အကြောင်းကြားပြီး ခေါင်းစဉ် ရေးမယ်။",
+                "ဖော်ပြဖို့ အသစ်လျှောက်ထားပြီး ခွင့်ပြုချက်ရရင် ခေါင်းစဉ်ကိုပဲ ရေးမယ်။"
+              ]
+            },
+            "zh": {
+              "q": "已经获得在会刊上刊登照片的许可。若要刊登在另一本册子上，应怎么做？",
+              "choices": [
+                "沿用会刊的许可，在册子里注明资料编号。",
+                "按新的刊登处提出申请，并在照片下写明编号。",
+                "等册子发行后再报备变更后的刊登处，并注明标题。",
+                "重新申请刊登，获准后只写标题。"
+              ]
+            },
+            "zh2": {
+              "q": "已經獲得在會刊上刊登照片的許可。若要刊登在另一本冊子上，應怎麼做？",
+              "choices": [
+                "沿用會刊的許可，在冊子裡註明資料編號。",
+                "按新的刊登處提出申請，並在照片下寫明編號。",
+                "等冊子發行後再報備變更後的刊登處，並註明標題。",
+                "重新申請刊登，獲准後只寫標題。"
+              ]
+            }
           }
         }
       ],
       "searchDesign": {
         "layout": "利用規定",
         "topic": "文化・制作"
+      },
+      "i18n": {
+        "en": {
+          "body": [
+            "Read the notice below and choose an answer to each question.\nRules for using the photographic archive reading room\nThe municipal history office makes catalogued photographs available to the public. Viewing, taking pictures of the photographs, and publishing them are separate procedures. A viewing reservation alone does not grant permission to publish.\n\n【What you can view】\nOriginals can be handled only in the reading room. When an item is out on exhibition, a copy will be provided instead. If you want to view an original, give its archive number on the booking form and ask in advance whether it can be made available. If you are booking a copy, you may give the period and place name instead of the archive number. Up to three boxes of material can be provided per time slot. If you do not know the archive number, you can reserve a consultation and narrow down the possibilities with a member of staff.\n\n【Changing a reservation】\nBook an original no later than three reading-room open days before your visit. If you only want copies, requests are accepted up to noon on the preceding open day. One person may book two consecutive slots only if nobody else has applied for the second slot. If the person who reserved cannot come, someone from the same organization can use the reservation if reception is given their name in advance. Handing over a slot does not increase the quantity of material that can be viewed.\nIf you book two slots, enter on the form how many people will use the second slot as well. Anyone coming on an organization's behalf should tell reception which reservation they are taking over.\n\n【Photography and records】\nOnly copies may be photographed. Lights and tripods may not be used. Take your picture after staff have laid the copy on the desk. Putting the archive number in the file name makes it easier to identify the photograph later. If you want to make a record while looking at an original, you can take notes in pencil, but you cannot put the original through a photocopier. You may work in the room until your reserved slot ends.\n\n【Permission to publish】\nTo publish a photograph in a bulletin, submit a publication application at least one week before the bulletin goes out. Put the archive number below any photograph approved for publication. A print bulletin with limited circulation is subject to the same rule. If you are saving it only for your own records, you do not need to apply to publish it, but the photography rules still apply. To publish in a different outlet later, apply again naming the new outlet instead of reusing the original permission."
+          ]
+        },
+        "ne": {
+          "body": [
+            "तलको सूचना पढेर हरेक प्रश्नको उत्तर छान्नुहोस्।\nफोटो अभिलेख हेर्ने कक्षका नियम\nनगरको इतिहास सङ्कलन गर्ने कार्यालयले व्यवस्थित गरिसकेका फोटो अभिलेख सर्वसाधारणका लागि उपलब्ध गराउँछ। अभिलेख हेर्ने, त्यसको तस्बिर खिच्ने र छाप्ने प्रक्रिया अलग छन्। अभिलेख हेर्ने समय बुक गर्दैमा छाप्ने अनुमति पाइँदैन।\n\n【हेर्न पाइने अभिलेख】\nसक्कल सामग्री अभिलेख हेर्ने कक्षभित्र मात्रै चलाउन पाइन्छ। प्रदर्शनीका लागि बाहिर लगिएका सामग्रीको सट्टा प्रतिलिपि तयार गरिन्छ। सक्कल हेर्न चाहनुहुन्छ भने बुकिङ फाराममा अभिलेख नम्बर लेखेर हेर्न पाइन्छ कि पाइँदैन भनी पहिल्यै सोध्नुहोस्। प्रतिलिपि बुक गर्दा अभिलेख नम्बरको सट्टा तस्बिरको समय र ठाउँको नाम लेख्न पनि पाइन्छ। एउटा पालोमा बढीमा तीन बाकस सामग्री मगाउन सकिन्छ। अभिलेख नम्बर थाहा नभए परामर्शको पालो लिएर कर्मचारीसँग मिलेर सम्भावित सामग्री छुट्याउन सक्नुहुन्छ।\n\n【बुकिङमा परिवर्तन】\nसक्कलका लागि प्रयोग गर्ने मितिभन्दा कम्तीमा तीन दिन अगाडि बुक गर्नुहोस्। यसमा कक्ष खुल्ने दिन मात्रै गनिन्छन्। प्रतिलिपि मात्र हेर्ने हो भने त्यसअघिको खुला दिनको मध्याह्नसम्म बुकिङ स्वीकार गरिन्छ। एउटै व्यक्तिले लगातार दुई पालो त्यति बेला मात्रै बुक गर्न सक्छन् जति बेला पछिल्लो पालोका लागि अर्को आवेदन आएको हुँदैन। बुक गर्ने व्यक्ति आउन नसके, दर्ता काउन्टरमा पहिल्यै नाम बुझाएर त्यही समूहका अर्को व्यक्तिलाई आफ्नो ठाउँमा अभिलेख हेर्न पठाउन पाइन्छ। पालो अर्कालाई दिए पनि हेर्न पाइने सामग्रीको सङ्ख्या बढ्दैन।\nदुईवटा पालो बुक गर्ने बेला दोस्रो पालो कति जनाले प्रयोग गर्ने हो, त्यो पनि बुकिङ फाराममा लेख्नुहोस्। समूहका तर्फबाट हेर्न आउने व्यक्तिले आफू कुन बुकिङअन्तर्गत आएको हो भनेर दर्ता काउन्टरमा बताउनुहोस्।\n\n【तस्बिर खिच्ने र त्यसको अभिलेख राख्ने】\nप्रतिलिपिको मात्रै तस्बिर खिच्न पाइन्छ। बत्ती वा ट्राइपड प्रयोग गर्न पाइँदैन। कर्मचारीले प्रतिलिपि टेबुलमा राखेपछि तस्बिर खिच्नुहोस्। फाइलको नाममा अभिलेख नम्बर लेख्दा पछि कुन तस्बिर हो भनी चिन्न सजिलो हुन्छ। सक्कल हेरेर अभिलेख राख्न चाहनुहुन्छ भने पेन्सिलले टिपोट गर्न पाइन्छ, तर फोटोकपी गर्न पाइँदैन। कक्षभित्र बुक गरेको पालो सकिने समयसम्म मात्र काम गर्न पाइन्छ।\n\n【छाप्ने प्रक्रिया】\nसंस्थाको समाचारपत्रमा तस्बिर छाप्दा प्रकाशन हुने दिनभन्दा कम्तीमा एक हप्ता अगाडि प्रकाशनका लागि आवेदन बुझाउनुहोस्। छाप्ने अनुमति पाएको तस्बिरमुनि अभिलेख नम्बर लेख्नुहोस्। केही निश्चित मानिसले मात्रै हेर्ने कागजी समाचारपत्रमा पनि यही नियम लागू हुन्छ। आफ्नो व्यक्तिगत अभिलेखको लागि मात्र राख्दा प्रकाशनको आवेदन चाहिँदैन, तर तस्बिर खिच्ने नियम भने लागू हुन्छन्। पछि अर्कै प्रकाशनमा छाप्ने हो भने पुरानो अनुमति फेरि प्रयोग नगरी नयाँ प्रकाशनको नाम लेखेर आवेदन दिनुहोस्।"
+          ]
+        },
+        "vi": {
+          "body": [
+            "Đọc hướng dẫn sau và chọn đáp án cho từng câu hỏi.\nQuy định sử dụng phòng tra cứu tư liệu ảnh\nPhòng biên soạn lịch sử thành phố mở cho công chúng tra cứu các tư liệu ảnh đã được sắp xếp. Tra cứu, chụp ảnh và đăng ảnh là ba thủ tục khác nhau. Chỉ đặt lịch tra cứu không đồng nghĩa với được phép đăng ảnh.\n\n【Tư liệu có thể tra cứu】\nChỉ được sử dụng bản gốc trong phòng tra cứu. Nếu tư liệu đang được chuyển đi trưng bày, phòng sẽ chuẩn bị bản sao thay thế. Muốn xem bản gốc, hãy ghi mã tư liệu trong mẫu đặt lịch và hỏi trước xem có thể xem hay không. Khi đặt lịch xem bản sao, có thể ghi niên đại và địa danh thay cho mã tư liệu. Mỗi khung giờ chỉ có thể lấy ra tối đa ba hộp tư liệu. Nếu không biết mã, bạn có thể đặt lịch tư vấn để cùng nhân viên thu hẹp phạm vi tìm kiếm.\n\n【Thay đổi lịch hẹn】\nĐể xem bản gốc, hãy đặt lịch muộn nhất ba ngày mở cửa của phòng tra cứu trước ngày đến. Nếu chỉ xem bản sao, có thể đặt đến trưa ngày mở cửa liền trước. Cùng một người chỉ được đặt hai khung giờ liên tiếp nếu chưa có người khác đăng ký khung giờ sau. Nếu người đặt lịch không đến được, hãy báo họ tên trước cho quầy tiếp nhận. Người cùng đơn vị có thể đến tra cứu thay. Chuyển lượt cho người khác không làm tăng số tư liệu được xem.\nKhi đặt hai khung giờ, hãy ghi cả số người sử dụng khung giờ thứ hai vào mẫu đặt lịch. Người đến tra cứu thay mặt đơn vị cần báo tại quầy tiếp nhận mình sẽ sử dụng lượt đặt nào.\n\n【Chụp ảnh và ghi thông tin ảnh chụp】\nChỉ được phép chụp bản sao và không được dùng đèn chiếu hoặc chân máy. Hãy chụp sau khi nhân viên đặt bản sao lên bàn. Ghi mã tư liệu trong tên tệp sẽ giúp nhận biết ảnh nào về sau. Nếu xem bản gốc và muốn ghi lại thông tin, có thể dùng bút chì để ghi chú nhưng không được dùng máy photocopy. Bạn chỉ có thể làm việc trong phòng đến hết khung giờ đã đặt.\n\n【Thủ tục đăng ảnh】\nKhi đăng trong bản tin nội bộ, hãy nộp đơn xin đăng muộn nhất một tuần trước khi phát hành. Phải ghi mã tư liệu ngay dưới bức ảnh được phép đăng. Bản tin in chỉ có một nhóm độc giả nhất định cũng áp dụng quy định này. Nếu chỉ lưu ảnh làm tư liệu cá nhân, không cần xin phép đăng nhưng vẫn phải tuân thủ quy định chụp ảnh. Nếu sau đó muốn đổi nơi đăng, hãy nộp đơn ghi rõ ấn phẩm mới; không được dùng lại giấy phép cũ."
+          ]
+        },
+        "ko": {
+          "body": [
+            "다음 안내문을 읽고 각 질문의 답을 고르시오.\n사진 자료 열람실 이용 규정\n시 역사 편찬실은 정리가 끝난 사진 자료를 공개합니다. 열람·촬영·게재에는 각각 별도의 절차가 필요합니다. 열람을 예약했다고 해서 게재 허가까지 받은 것은 아닙니다.\n\n【열람할 수 있는 자료】\n원본은 열람실 안에서만 다룰 수 있습니다. 전시 때문에 외부로 반출 중인 자료는 대신 복제본을 준비합니다. 원본을 보려면 예약 양식에 자료 번호를 적고 열람할 수 있는지 미리 문의하십시오. 복제본을 예약할 때는 자료 번호 대신 연대와 지명을 적어도 됩니다. 한 차례의 예약 시간에 열람용으로 내 드릴 수 있는 자료는 상자 세 개까지입니다. 번호를 모르면 상담 시간을 예약해 직원과 함께 후보를 좁힐 수 있습니다.\n\n【예약 변경】\n원본은 이용일을 기준으로 열람실이 문을 여는 날을 거슬러 세어 세 번째 날까지 예약하십시오. 복제본만 보는 경우에는 이용일 직전에 열람실이 문을 여는 날 정오까지 접수합니다. 같은 사람이 연속된 두 시간대를 예약할 수 있는 것은 그중 두 번째 시간대에 다른 신청이 없는 경우뿐입니다. 예약자가 올 수 없게 되었을 때 미리 접수처에 이름을 알리면 같은 단체의 다른 사람이 대신 열람할 수 있습니다. 예약을 넘겨주어도 열람할 수 있는 자료 수는 늘어나지 않습니다.\n두 시간대를 예약할 때는 두 번째 시간대를 이용할 인원도 예약 양식에 적으십시오. 단체를 대신해 자료를 열람하는 사람은 접수처에서 어느 예약을 이어받는지 알려 주십시오.\n\n【촬영과 촬영 기록】\n복제본만 촬영할 수 있으며 조명이나 삼각대는 사용할 수 없습니다. 직원이 복제본을 책상에 놓은 뒤 촬영하십시오. 파일 이름에 자료 번호를 넣으면 나중에 어느 사진인지 확인하기 쉽습니다. 원본을 보면서 기록을 남기려면 연필로 메모할 수 있지만 복사기로 복사할 수는 없습니다. 열람실 안에서 작업할 수 있는 것은 예약 시간대가 끝날 때까지입니다.\n\n【게재 절차】\n회보에 실을 때는 공개 1주일 전까지 게재 신청서를 제출하십시오. 게재 허가를 받은 사진 아래에는 자료 번호를 적으십시오. 독자가 제한된 종이 회보도 규정은 같습니다. 개인 기록용으로 보관하기만 한다면 게재 신청은 필요 없지만 촬영 규정은 적용됩니다. 나중에 게재처를 바꿀 때는 기존 허가를 다시 쓰지 말고 새 게재처를 적어 신청하십시오."
+          ]
+        },
+        "id": {
+          "body": [
+            "Bacalah pemberitahuan berikut lalu pilih jawaban untuk setiap pertanyaan.\nPeraturan penggunaan ruang baca arsip foto\nKantor Penyusunan Sejarah Kota membuka arsip foto yang sudah dikatalogkan kepada masyarakat. Melihat arsip, memotretnya, dan menerbitkannya mengikuti prosedur yang berbeda. Reservasi untuk melihat arsip saja tidak memberi izin untuk menerbitkannya.\n\n【Arsip yang dapat dilihat】\nArsip asli hanya boleh ditangani di ruang baca. Jika suatu arsip sedang dibawa keluar untuk pameran, salinannya akan disediakan sebagai pengganti. Jika ingin melihat arsip asli, tulis nomor arsip pada formulir reservasi dan tanyakan lebih dulu apakah arsip itu tersedia. Untuk memesan salinan, Anda boleh mencantumkan periode dan nama tempat sebagai pengganti nomor arsip. Setiap slot dapat memuat paling banyak tiga kotak arsip. Jika tidak tahu nomornya, Anda dapat memakai slot konsultasi untuk mempersempit pencarian dengan bantuan petugas.\n\n【Perubahan reservasi】\nUntuk arsip asli, lakukan reservasi paling lambat tiga hari buka ruang baca sebelum kunjungan. Jika hanya ingin melihat salinan, permintaan diterima hingga tengah hari pada hari buka sebelumnya. Satu orang hanya dapat memesan dua slot berturut-turut jika belum ada orang lain yang mengajukan diri untuk slot kedua. Jika pemesan tidak bisa datang, anggota lain dari organisasi yang sama boleh menggantikannya asalkan nama pengganti disampaikan ke bagian penerimaan lebih dulu. Mengalihkan slot tidak menambah jumlah arsip yang bisa dilihat.\nJika memesan dua slot, tuliskan juga jumlah orang yang akan memakai slot kedua pada formulir. Orang yang datang mewakili organisasi harus menyebutkan reservasi mana yang diambil alih saat tiba di meja penerimaan.\n\n【Pemotretan dan pencatatan】\nHanya salinan yang boleh dipotret. Lampu penerangan dan tripod tidak boleh digunakan. Ambil foto setelah petugas meletakkan salinan di meja. Mencantumkan nomor arsip pada nama berkas akan memudahkan Anda mengenali foto itu di kemudian hari. Jika ingin mencatat sambil melihat arsip asli, Anda boleh menulis dengan pensil, tetapi arsip asli tidak boleh dimasukkan ke mesin fotokopi. Kegiatan di ruang baca hanya boleh berlangsung sampai slot yang dipesan berakhir.\n\n【Prosedur penerbitan】\nUntuk memuat foto dalam buletin, serahkan formulir permohonan penerbitan paling lambat satu minggu sebelum buletin disebarkan. Cantumkan nomor arsip di bawah foto yang diizinkan untuk dimuat. Aturan yang sama berlaku untuk buletin cetak dengan pembaca terbatas. Untuk catatan pribadi saja, Anda tidak perlu mengajukan izin penerbitan, tetapi aturan pemotretan tetap berlaku. Jika kemudian akan memuat foto di terbitan lain, ajukan lagi dengan menyebutkan terbitan baru itu. Izin yang lama tidak dapat digunakan kembali."
+          ]
+        },
+        "th": {
+          "body": [
+            "อ่านประกาศต่อไปนี้แล้วเลือกคำตอบสำหรับแต่ละข้อ\nระเบียบการใช้ห้องอ่านเอกสารภาพถ่าย\nฝ่ายจัดทำประวัติศาสตร์เมืองเปิดให้เข้าดูเอกสารภาพถ่ายที่จัดหมวดหมู่เรียบร้อยแล้ว การเข้าดู การถ่ายภาพ และการลงพิมพ์เป็นคนละขั้นตอนกัน การจองเข้าดูเพียงอย่างเดียวไม่ได้หมายความว่าได้รับอนุญาตให้ลงพิมพ์ด้วย\n\n【เอกสารที่เข้าดูได้】\nใช้ต้นฉบับได้เฉพาะในห้องอ่านเอกสาร หากเอกสารถูกนำออกไปจัดแสดง จะเตรียมสำเนาให้แทน หากต้องการดูต้นฉบับ ให้ระบุหมายเลขเอกสารในแบบฟอร์มจองและสอบถามล่วงหน้าว่าจะเข้าดูได้หรือไม่ การจองสำเนาสามารถใช้ช่วงเวลาและชื่อสถานที่แทนหมายเลขเอกสารได้ ในหนึ่งรอบสามารถขอดูเอกสารได้ไม่เกินสามกล่อง หากไม่ทราบหมายเลข สามารถนัดเวลาปรึกษาเพื่อคัดหาเอกสารร่วมกับเจ้าหน้าที่ได้\n\n【การเปลี่ยนแปลงการจอง】\nต้องจองต้นฉบับล่วงหน้าอย่างน้อยสามวันเปิดทำการของห้องอ่านเอกสารก่อนวันที่จะใช้บริการ หากจองเฉพาะสำเนา สามารถจองได้ถึงเที่ยงวันของวันเปิดทำการก่อนหน้า บุคคลเดียวจองสองรอบติดกันได้เฉพาะเมื่อยังไม่มีผู้อื่นจองรอบถัดไป หากผู้จองมาไม่ได้ ให้แจ้งชื่อแก่จุดรับเรื่องล่วงหน้า แล้วคนในองค์กรเดียวกันจึงสามารถเข้าดูแทนได้ การโอนสิทธิ์จองไม่ทำให้จำนวนเอกสารที่ดูได้เพิ่มขึ้น\nถ้าจองสองรอบ ให้ระบุจำนวนผู้ที่จะใช้รอบที่สองในแบบฟอร์มด้วย ผู้ที่มาเข้าดูเอกสารแทนองค์กรต้องแจ้งที่จุดรับเรื่องว่าจะใช้สิทธิ์จากการจองใด\n\n【การถ่ายภาพและการบันทึกข้อมูลภาพ】\nอนุญาตให้ถ่ายได้เฉพาะสำเนา และห้ามใช้อุปกรณ์ให้แสงหรือขาตั้งกล้อง ให้ถ่ายหลังจากเจ้าหน้าที่วางสำเนาลงบนโต๊ะแล้ว หากใส่หมายเลขเอกสารในชื่อไฟล์ ภายหลังจะตรวจได้ง่ายว่าเป็นภาพใด หากต้องการดูต้นฉบับและจดบันทึก สามารถใช้ดินสอจดได้ แต่ห้ามนำไปถ่ายเอกสาร สามารถทำงานในห้องได้จนถึงเวลาสิ้นสุดรอบที่จองไว้\n\n【ขั้นตอนการขออนุญาตลงพิมพ์】\nหากจะลงภาพในจดหมายข่าวขององค์กร ให้ยื่นแบบฟอร์มขออนุญาตอย่างช้าที่สุดหนึ่งสัปดาห์ก่อนเผยแพร่ ภาพที่ได้รับอนุญาตต้องระบุหมายเลขเอกสารไว้ข้างใต้ แม้เป็นจดหมายข่าวฉบับกระดาษที่มีผู้อ่านเฉพาะกลุ่มก็ใช้ระเบียบเดียวกัน หากเก็บไว้เป็นบันทึกส่วนตัวเท่านั้น ไม่ต้องยื่นขอลงพิมพ์ แต่ยังต้องทำตามระเบียบการถ่ายภาพ หากภายหลังเปลี่ยนสิ่งพิมพ์ที่จะลงภาพ ห้ามใช้ใบอนุญาตเดิม ให้ยื่นคำขอโดยระบุสิ่งพิมพ์ใหม่"
+          ]
+        },
+        "hi": {
+          "body": [
+            "नीचे दी गई सूचना पढ़ें और हर सवाल का सही जवाब चुनें।\nफोटो अभिलेख कक्ष के इस्तेमाल के नियम\nनगर का इतिहास संकलित करने वाला विभाग सूचीबद्ध तस्वीरों को जनता के लिए उपलब्ध कराता है। तस्वीर देखने, उसकी फोटो लेने और उसे छापने की प्रक्रियाएँ अलग-अलग हैं। तस्वीर देखने की बुकिंग कर लेने भर से उसे छापने की अनुमति नहीं मिलती।\n\n【देखने के लिए उपलब्ध सामग्री】\nमूल तस्वीरें केवल अभिलेख कक्ष में देखी जा सकती हैं। जो अभिलेख प्रदर्शनी के लिए बाहर भेजे गए हैं, उनकी जगह प्रतिलिपियाँ उपलब्ध कराई जाएँगी। मूल तस्वीर देखनी हो तो बुकिंग फॉर्म में उसकी अभिलेख संख्या लिखकर पहले पूछ लें कि उसे देखना संभव है या नहीं। प्रतिलिपि बुक करने के लिए अभिलेख संख्या की जगह तस्वीर का काल और जगह का नाम लिख सकते हैं। एक स्लॉट में अधिकतम तीन बक्से मँगवा सकते हैं। संख्या मालूम न हो तो परामर्श के लिए समय लेकर कर्मचारी के साथ संभावित तस्वीरें छाँट सकते हैं।\n\n【बुकिंग में बदलाव】\nमूल तस्वीर के लिए बुकिंग उस दिन से कम से कम तीन खुले दिनों पहले करें जिस दिन कक्ष का इस्तेमाल करना है। सिर्फ प्रतिलिपि देखनी हो, तो पिछले खुले दिन की दोपहर तक बुकिंग ली जाती है। एक व्यक्ति लगातार दो स्लॉट तभी बुक कर सकता है जब दूसरे स्लॉट के लिए किसी और ने आवेदन न किया हो। बुकिंग करने वाला व्यक्ति न आ सके, तो स्वागत कक्ष को पहले से नाम बताकर उसी दल के किसी और सदस्य को उसकी जगह तस्वीरें दिखवाई जा सकती हैं। स्लॉट किसी और को देने से देखने के लिए उपलब्ध सामग्री की संख्या नहीं बढ़ेगी।\nदो स्लॉट लेते समय बुकिंग फॉर्म में यह भी लिखें कि दूसरे स्लॉट का इस्तेमाल कितने लोग करेंगे। दल की ओर से किसी की जगह आने वाला व्यक्ति स्वागत कक्ष में बताए कि वह किस बुकिंग का इस्तेमाल करेगा।\n\n【फोटो लेना और उसका रिकॉर्ड रखना】\nसिर्फ प्रतिलिपियों की फोटो लेने की अनुमति है। लाइट या तिपाई का इस्तेमाल नहीं कर सकते। कर्मचारी के प्रतिलिपि मेज पर रखने के बाद फोटो लें। फाइल के नाम में अभिलेख संख्या लिखने से बाद में पहचानना आसान होगा कि कौन-सी तस्वीर है। मूल तस्वीर देखकर कुछ दर्ज करना हो, तो पेंसिल से नोट ले सकते हैं, लेकिन उसकी फोटोकॉपी नहीं कर सकते। कक्ष में सिर्फ बुक किए गए स्लॉट के खत्म होने तक काम कर सकते हैं।\n\n【तस्वीर छापने की प्रक्रिया】\nसंस्था की पत्रिका में तस्वीर छापनी हो, तो पत्रिका जारी होने से कम से कम एक हफ्ता पहले प्रकाशन का आवेदन दें। जिस तस्वीर की अनुमति मिली हो, उसके नीचे अभिलेख संख्या लिखें। यह नियम ऐसे छपे हुए पत्र पर भी लागू है जिसे केवल सीमित लोग देखते हैं। सिर्फ निजी रिकॉर्ड के लिए तस्वीर रखनी हो तो प्रकाशन का आवेदन जरूरी नहीं है, लेकिन फोटो लेने के नियम लागू रहेंगे। बाद में तस्वीर किसी और जगह छापनी हो, तो पुरानी अनुमति का फिर से इस्तेमाल न करें। नई प्रकाशन जगह लिखकर आवेदन दें।"
+          ]
+        },
+        "bn": {
+          "body": [
+            "নিচের বিজ্ঞপ্তি পড়ে প্রতিটি প্রশ্নের উত্তর বেছে নিন।\nফটো সংগ্রহ দেখার কক্ষের নিয়ম\nশহরের ইতিহাস সংকলন বিভাগ তালিকাভুক্ত ফটো সংগ্রহ জনসাধারণের জন্য উন্মুক্ত করে। নথি দেখা, ছবি তোলা ও প্রকাশের জন্য আলাদা আলাদা প্রক্রিয়া রয়েছে। দেখার সময় বুক করলেই প্রকাশের অনুমতি পাওয়া যায় না।\n\n【যে নথিগুলো দেখা যাবে】\nমূল ছবি শুধু দেখার কক্ষের ভেতরেই ব্যবহার করা যাবে। কোনো ছবি প্রদর্শনীর জন্য বাইরে থাকলে তার বদলে প্রতিলিপি দেওয়া হবে। মূলটি দেখতে চাইলে বুকিং ফরমে সংগ্রহ নম্বর লিখে আগেই জেনে নিন সেটি দেখা যাবে কি না। প্রতিলিপি বুক করতে সংগ্রহ নম্বরের বদলে সময়কাল ও জায়গার নাম লিখলেও চলবে। একটি বুক করা সময়ে সর্বোচ্চ তিন বাক্স নথি দেওয়া যায়। সংগ্রহ নম্বর না জানলে পরামর্শের জন্য আলাদা সময় নিয়ে কর্মীর সঙ্গে সম্ভাব্য নথিগুলো খুঁজে বাছাই করতে পারবেন।\n\n【বুকিং বদলানো】\nমূল নথি বুক করতে আসার দিন থেকে পিছিয়ে কক্ষ খোলা থাকে এমন দিন গুনুন। তার মধ্যে তৃতীয় দিনটির মধ্যেই বুকিং করতে হবে। শুধু প্রতিলিপি চাইলে, আসার দিনের আগে কক্ষটি শেষ যে দিন খোলা থাকে, সে দিন দুপুর পর্যন্ত আবেদন নেওয়া হবে। একই ব্যক্তি পরপর দুটি সময় বুক করতে পারবেন শুধু তখনই, যখন দ্বিতীয় সময়টির জন্য অন্য কারও আবেদন নেই। বুকিং করা ব্যক্তি আসতে না পারলে, গ্রহণকেন্দ্রে আগে থেকে নাম জানিয়ে একই দলের অন্য কাউকে দিয়ে নথি দেখানো যাবে। বুক করা সময় অন্যকে দিলেও নথির সংখ্যা বাড়বে না।\nদুটি সময় বুক করলে, দ্বিতীয় সময়ে কতজন ব্যবহার করবেন তাও বুকিং ফরমে লিখুন। দলের হয়ে যিনি দেখতে আসবেন, তিনি কোন বুকিংটির দায়িত্ব নিয়েছেন তা গ্রহণকেন্দ্রে জানাবেন।\n\n【ছবি তোলা ও তোলা ছবির নথি】\nশুধু প্রতিলিপির ছবি তোলা যাবে। আলোর সরঞ্জাম বা ট্রাইপড ব্যবহার করা যাবে না। কর্মী প্রতিলিপি টেবিলে রাখার পর ছবি তুলুন। ফাইলের নামে সংগ্রহ নম্বর লিখলে পরে ছবিটি চেনা সহজ হবে। মূল নথি দেখে কিছু লিখে রাখতে চাইলে পেনসিলে টুকে নিতে পারবেন, তবে ফটোকপি করতে পারবেন না। বুক করা সময় শেষ হওয়া পর্যন্তই কক্ষের ভেতর কাজ করা যাবে।\n\n【প্রকাশের প্রক্রিয়া】\nসমিতির সংবাদ বুলেটিনয় ছাপতে হলে প্রকাশের এক সপ্তাহ আগে বা তারও আগে প্রকাশের আবেদনপত্র জমা দিন। যে ছবির অনুমতি পাওয়া গেছে, তার নিচে সংগ্রহ নম্বর লিখুন। সীমিত পাঠকের জন্য ছাপানো কাগজের সংবাদপত্রিকার ক্ষেত্রেও একই নিয়ম। শুধু ব্যক্তিগত নথি হিসেবে রেখে দিলে প্রকাশের আবেদন লাগবে না, তবে ছবি তোলার নিয়ম মানতে হবে। পরে প্রকাশনা বদলাতে হলে আগের অনুমতি আবার ব্যবহার না করে, নতুন প্রকাশনার নাম লিখে আবেদন করুন।"
+          ]
+        },
+        "my": {
+          "body": [
+            "အောက်ပါ လမ်းညွှန်ချက်ကို ဖတ်ပြီး မေးခွန်းတစ်ခုစီအတွက် အဖြေကို ရွေးပါ။\nဓာတ်ပုံမှတ်တမ်းကြည့်ရှုခန်း အသုံးပြုမှု စည်းမျဉ်းများ\nမြို့သမိုင်းပြုစုရေးဌာနက စနစ်တကျ စီထားတဲ့ ဓာတ်ပုံမှတ်တမ်းတွေကို အများပြည်သူ ကြည့်ရှုနိုင်အောင် ဖွင့်ထားပါတယ်။ ကြည့်ရှုတာ၊ ဓာတ်ပုံရိုက်တာနဲ့ ထုတ်ဝေရာမှာ ဖော်ပြတာအတွက် သီးခြားလုပ်ထုံးလုပ်နည်းတွေ ရှိပါတယ်။ ကြည့်ရှုဖို့ အချိန်ကြိုယူရုံနဲ့ ထုတ်ဝေဖော်ပြခွင့်ပါ ရတာ မဟုတ်ပါဘူး။\n\n【ကြည့်ရှုနိုင်သည့် မှတ်တမ်းများ】\nမူရင်းမှတ်တမ်းတွေကို ကြည့်ရှုခန်းထဲမှာပဲ ကိုင်တွယ်နိုင်ပါတယ်။ ပြပွဲမှာပြဖို့ အပြင်ယူသွားတဲ့ မှတ်တမ်းတွေအတွက်တော့ အစားထိုးအနေနဲ့ မိတ္တူ ပြင်ထားပေးပါတယ်။ မူရင်းကို ကြည့်ချင်ရင် ကြိုတင်စာရင်းဖောင်မှာ မှတ်တမ်းနံပါတ် ရေးထည့်ပြီး ကြည့်ရှုနိုင်မနိုင် ကြိုမေးပါ။ မိတ္တူအတွက် ကြိုယူမယ်ဆိုရင် မှတ်တမ်းနံပါတ်အစား ခေတ်ကာလနဲ့ နေရာအမည်ကို ရေးနိုင်ပါတယ်။ ကြိုယူထားတဲ့ အချိန်တစ်ပိုင်းစာမှာ အများဆုံး မှတ်တမ်းသေတ္တာ သုံးလုံးအထိ ထုတ်ပေးနိုင်ပါတယ်။ နံပါတ်မသိရင် တိုင်ပင်ဆွေးနွေးဖို့ သတ်မှတ်ထားတဲ့ အချိန်မှာ ဝန်ထမ်းနဲ့အတူ ဖြစ်နိုင်တဲ့ မှတ်တမ်းတွေကို ရှာပြီး ရွေးချယ်စရာ နည်းသွားအောင် စိစစ်နိုင်ပါတယ်။\n\n【ကြိုတင်စာရင်း ပြောင်းလဲခြင်း】\nမူရင်းအတွက် ကြိုတင်စာရင်းပေးရာမှာ လာမယ့်ရက်ကနေ နောက်ပြန်ပြီး ကြည့်ရှုခန်းဖွင့်တဲ့ရက်တွေကို ရေတွက်ပါ။ တတိယမြောက်ရက်ထက် နောက်မကျဘဲ ကြိုတင်စာရင်းပေးပါ။ မိတ္တူပဲ ကြည့်မယ်ဆိုရင် လာမယ့်ရက်မတိုင်ခင် ကြည့်ရှုခန်း နောက်ဆုံးဖွင့်တဲ့နေ့ရဲ့ မွန်းတည့်ချိန်အထိ လက်ခံပါတယ်။ လူတစ်ယောက်တည်းက ဆက်တိုက် အချိန်နှစ်ပိုင်း ကြိုယူနိုင်တာဟာ ဒုတိယအချိန်ပိုင်းမှာ တခြားသူ ကြိုတင်လျှောက်ထားတာ မရှိတဲ့အခါမှ ဖြစ်ပါတယ်။ ကြိုယူထားသူ မလာနိုင်တော့ရင် ကောင်တာကို နာမည် ကြိုအသိပေးပြီး အဖွဲ့တူသူ တစ်ယောက်က အစားထိုး ကြည့်ရှုနိုင်ပါတယ်။ ကြိုယူထားတဲ့အချိန်ကို သူတစ်ပါးအား လွှဲပေးလည်း ကိုင်တွယ်နိုင်တဲ့ မှတ်တမ်းအရေအတွက် မတိုးပါဘူး။\nအချိန်နှစ်ပိုင်း ကြိုယူတဲ့အခါ ဒုတိယအချိန်ပိုင်း အသုံးပြုမယ့် လူအရေအတွက်ကိုလည်း ဖောင်ထဲ ရေးထည့်ပါ။ ကိုယ်စား လာရောက်ကြည့်ရှုသူဟာ ဘယ်ကြိုတင်စာရင်းကို ဆက်ခံမလဲဆိုတာ ကောင်တာမှာ ပြောပါ။\n\n【ဓာတ်ပုံရိုက်ခြင်းနှင့် မှတ်တမ်းတင်ခြင်း】\nမိတ္တူကိုသာ ဓာတ်ပုံရိုက်ခွင့်ရှိပြီး မီးထိုးပစ္စည်း ဒါမှမဟုတ် ကင်မရာထောက်တိုင်ကို သုံးလို့မရပါဘူး။ ဝန်ထမ်းက မိတ္တူကို စားပွဲပေါ် တင်ပေးပြီးမှ ရိုက်ပါ။ ဖိုင်အမည်ထဲမှာ မှတ်တမ်းနံပါတ် ထည့်ထားရင် နောင်မှာ ဘယ်ဓာတ်ပုံလဲဆိုတာ အတည်ပြုရလွယ်ပါတယ်။ မူရင်းကို ကြည့်ရင်း မှတ်တမ်းယူချင်ရင် ခဲတံနဲ့ မှတ်စုရေးလို့ရပေမဲ့ မိတ္တူကူးစက်နဲ့ ကူးလို့မရပါဘူး။ ကြည့်ရှုခန်းထဲမှာ အလုပ်လုပ်လို့ရတာဟာ ကြိုယူထားတဲ့ အချိန်ပိုင်း ပြီးတဲ့အထိပဲ ဖြစ်ပါတယ်။\n\n【ထုတ်ဝေဖော်ပြရန် လုပ်ထုံးလုပ်နည်း】\nအသင်းသတင်းလွှာမှာ ဖော်ပြမယ်ဆိုရင် ထုတ်ဝေမယ့်ရက်မတိုင်ခင် အနည်းဆုံး တစ်ပတ်ကြိုပြီး ဖော်ပြခွင့်လျှောက်လွှာ တင်ပါ။ ခွင့်ပြုချက်ရတဲ့ ဓာတ်ပုံအောက်မှာ မှတ်တမ်းနံပါတ်ကို ရေးပါ။ ဖတ်ရှုသူ အကန့်အသတ်ရှိတဲ့ စာရွက်နဲ့ ထုတ်ထားတဲ့ အသင်းသတင်းလွှာအတွက်လည်း စည်းမျဉ်း အတူတူပါပဲ။ ကိုယ်ပိုင်မှတ်တမ်းအနေနဲ့ သိမ်းထားရုံပဲဆိုရင် ဖော်ပြခွင့်လျှောက်ထားဖို့ မလိုပေမဲ့ ဓာတ်ပုံရိုက်တဲ့အခါ စည်းမျဉ်းတွေကို လိုက်နာရပါတယ်။ နောက်မှ ဖော်ပြမယ့်နေရာ ပြောင်းချင်ရင် အရင်ခွင့်ပြုချက်ကို ထပ်မသုံးဘဲ အသစ်ဖော်ပြမယ့်နေရာကို ရေးပြီး လျှောက်ထားပါ။"
+          ]
+        },
+        "zh": {
+          "body": [
+            "阅读以下通知，选择每道题的答案。\n照片档案阅览室使用规定\n市史编纂室将已完成整理的照片档案向公众开放。阅览、拍摄和刊登各有单独的手续。预约阅览并不等于取得刊登许可。\n\n【可阅览的资料】\n原件只能在阅览室内使用。为展出而暂时被移走的资料，会以复制件代替。如需查阅原件，请在预约表上填写资料编号，并事先确认能否阅览。预约复制件可用年代和地名代替资料编号。每个时段最多可提供三箱资料。不知道编号的人可预约咨询时段，与工作人员一起缩小查找范围。\n\n【变更预约】\n预约原件，最迟应在使用日前第三个开室日办理。只预约复制件的，受理截止时间为使用日前一个开室日的中午。只有在后一个时段无人申请时，同一个人才能预约相邻的两个时段。预约人不能到场时，提前把姓名告知接待处，同团体的其他成员就能代为阅览。转让时段并不会增加可查阅的资料数。\n预约两个时段时，须在预约表上同时填写第二个时段的使用人数。代表团体前往阅览的人，应在接待处说明接替的是哪一项预约。\n\n【拍摄与记录】\n只可拍摄复制件，不得使用照明设备或三脚架。等工作人员把复制件放到桌上以后再拍。文件名里写上资料编号，日后更容易确认是哪一张照片。查阅原件时可用铅笔记录，但不能用复印机复印。只能在预约时段结束之前在阅览室内作业。\n\n【刊登手续】\n要刊登在会刊上，须最迟在公开前一周提交刊登申请。取得许可后，要在照片下标明资料编号。读者范围有限的纸质会刊也适用同一规定。仅作为个人记录保存无需申请刊登，但仍须遵守拍摄规定。之后若改为在别处刊登，应写明新的刊登处，重新申请，原许可不能沿用。"
+          ]
+        },
+        "zh2": {
+          "body": [
+            "閱讀以下通知，選擇每道題的答案。\n照片資料閱覽室使用規定\n市史編纂室將已完成整理的照片資料向公眾開放。閱覽、拍攝和刊登各有單獨的手續。預約閱覽並不等於取得刊登許可。\n\n【可閱覽的資料】\n原件只能在閱覽室內使用。為展出而暫時被移走的資料，會以複本代替。如需查閱原件，請在預約表上填寫資料編號，並事先確認能否閱覽。預約複本可用年代和地名代替資料編號。每個時段最多可提供三箱資料。不知道編號的人可預約諮詢時段，與工作人員一起縮小查找範圍。\n\n【變更預約】\n預約原件，最遲應在使用日前第三個閱覽室開放日辦理。只預約複本的，受理期限為使用日前一個閱覽室開放日的中午。只有在後一個時段無人申請時，同一個人才能預約相鄰的兩個時段。預約人不能到場時，提前把姓名告知接待處，同一團體的其他成員就能代為閱覽。轉讓時段並不會增加可查閱的資料數。\n預約兩個時段時，須在預約表上同時填寫第二個時段的使用人數。代表團體前往閱覽的人，應在接待處說明接替的是哪一項預約。\n\n【拍攝與紀錄】\n只可拍攝複本，不得使用照明設備或三腳架。等工作人員把複本放到桌上以後再拍。檔名裡寫上資料編號，日後更容易確認是哪一張照片。查閱原件時可用鉛筆記錄，但不能用影印機影印。只能在預約時段結束之前在閱覽室內作業。\n\n【刊登手續】\n要刊登在會刊上，須最遲在對外發行前一週提出刊登申請。取得許可後，要在照片下標明資料編號。讀者範圍有限的紙本會刊也適用同一規定。僅作為個人記錄保存無需申請刊登，但仍須遵守拍攝規定。之後若改為在別處刊登，應寫明新的刊登處，重新申請，原許可不能沿用。"
+          ]
+        }
       }
     },
     {
@@ -873,6 +1920,107 @@
               }
             ],
             "format": "候補"
+          },
+          "i18n": {
+            "en": {
+              "q": "Your group will take the boat from upstream for a museum visit at 11:00 on Wednesday. Which service gets everyone to museum reception on time?",
+              "choices": [
+                "Take service A (甲) to the museum stop.",
+                "Take service C (丙) to the museum stop.",
+                "Take service B (乙) to the museum stop.",
+                "Take service D (丁) to Downstream Plaza."
+              ]
+            },
+            "ne": {
+              "q": "बुधबार 11 बजे सङ्ग्रहालय हेर्न नदीको माथिल्लो बहावबाट डुङ्गामा जाने हो। कुन डुङ्गामा जाँदा समूहका सबै जना सङ्ग्रहालयको दर्ता काउन्टरमा समयमै पुग्छन्?",
+              "choices": [
+                "डुङ्गा A (甲) बाट सङ्ग्रहालयअगाडि जाने।",
+                "डुङ्गा C (丙) बाट सङ्ग्रहालयअगाडि जाने।",
+                "डुङ्गा B (乙) बाट सङ्ग्रहालयअगाडि जाने।",
+                "डुङ्गा D (丁) बाट तल्लो बहावको चोकमा जाने।"
+              ]
+            },
+            "vi": {
+              "q": "Cả đoàn sẽ đi thuyền từ thượng nguồn để tham quan bảo tàng lúc 11 giờ thứ Tư. Chuyến nào giúp tất cả mọi người đến kịp giờ làm thủ tục tại quầy tiếp nhận của bảo tàng?",
+              "choices": [
+                "Đi chuyến A (甲) đến trước bảo tàng.",
+                "Đi chuyến C (丙) đến trước bảo tàng.",
+                "Đi chuyến B (乙) đến trước bảo tàng.",
+                "Đi chuyến D (丁) đến quảng trường hạ nguồn."
+              ]
+            },
+            "ko": {
+              "q": "수요일 11시 견학을 위해 상류에서 배를 타고 간다. 모두 함께 자료관 접수 시간에 맞춰 도착할 수 있는 편은 어느 것인가?",
+              "choices": [
+                "갑편(甲)을 타고 자료관 앞으로 간다.",
+                "병편(丙)을 타고 자료관 앞으로 간다.",
+                "을편(乙)을 타고 자료관 앞으로 간다.",
+                "정편(丁)을 타고 하류 광장으로 간다."
+              ]
+            },
+            "id": {
+              "q": "Rombongan akan naik perahu dari hulu untuk mengikuti kunjungan hari Rabu pukul 11.00. Perjalanan mana yang memungkinkan semua anggota tiba tepat waktu di meja penerimaan museum?",
+              "choices": [
+                "Naik perjalanan A (甲) ke depan museum.",
+                "Naik perjalanan C (丙) ke depan museum.",
+                "Naik perjalanan B (乙) ke depan museum.",
+                "Naik perjalanan D (丁) ke Alun-alun Hilir."
+              ]
+            },
+            "th": {
+              "q": "จะนั่งเรือจากต้นน้ำไปเข้าชมพิพิธภัณฑ์ในวันพุธเวลา 11 นาฬิกา ควรนั่งเรือเที่ยวใดจึงจะไปถึงจุดลงทะเบียนของพิพิธภัณฑ์ทันเวลาครบทุกคน",
+              "choices": [
+                "ขึ้นเรือเที่ยว A (甲) ไปหน้าพิพิธภัณฑ์",
+                "ขึ้นเรือเที่ยว C (丙) ไปหน้าพิพิธภัณฑ์",
+                "ขึ้นเรือเที่ยว B (乙) ไปหน้าพิพิธภัณฑ์",
+                "ขึ้นเรือเที่ยว D (丁) ไปยังลานปลายน้ำ"
+              ]
+            },
+            "hi": {
+              "q": "बुधवार को 11 बजे संग्रहालय देखना है और आप नदी के ऊपरी हिस्से से नाव पर जाएँगे। किस नाव से जाने पर पूरे दल के लोग संग्रहालय के स्वागत कक्ष में समय पर पहुँचेंगे?",
+              "choices": [
+                "नाव A (甲) से संग्रहालय के सामने जाएँ।",
+                "नाव C (丙) से संग्रहालय के सामने जाएँ।",
+                "नाव B (乙) से संग्रहालय के सामने जाएँ।",
+                "नाव D (丁) से निचली धारा के चौक तक जाएँ।"
+              ]
+            },
+            "bn": {
+              "q": "বুধবার 11টার পরিদর্শনে উজান থেকে নৌকায় করে যাবেন। দলের সবাই একসঙ্গে সংগ্রহশালার নিবন্ধন ডেস্কে সময়মতো পৌঁছাতে পারবেন কোন নৌযাত্রায়?",
+              "choices": [
+                "নৌযাত্রা A (甲) ধরে সংগ্রহশালার সামনে যাবেন।",
+                "নৌযাত্রা C (丙) ধরে সংগ্রহশালার সামনে যাবেন।",
+                "নৌযাত্রা B (乙) ধরে সংগ্রহশালার সামনে যাবেন।",
+                "নৌযাত্রা D (丁) ধরে ভাটির চত্বরে যাবেন।"
+              ]
+            },
+            "my": {
+              "q": "ဗုဒ္ဓဟူးနေ့ 11 နာရီမှာ လေ့လာကြည့်ရှုဖို့ မြစ်အထက်ပိုင်းကနေ သင်္ဘောစီးသွားမယ်။ အဖွဲ့ဝင်အားလုံးနဲ့အတူ ပြတိုက်ရဲ့ စာရင်းလက်ခံချိန်ကို မီနိုင်မယ့် ခရီးစဉ်က ဘယ်ဟာလဲ။",
+              "choices": [
+                "ခရီးစဉ် A (甲) နဲ့ ပြတိုက်ရှေ့ သွားမယ်။",
+                "ခရီးစဉ် C (丙) နဲ့ ပြတိုက်ရှေ့ သွားမယ်။",
+                "ခရီးစဉ် B (乙) နဲ့ ပြတိုက်ရှေ့ သွားမယ်။",
+                "ခရီးစဉ် D (丁) နဲ့ မြစ်အောက်ပိုင်း ရင်ပြင်ကို သွားမယ်။"
+              ]
+            },
+            "zh": {
+              "q": "全团从上游坐船参加周三11:00的参观活动。哪一班能让所有人按时到博物馆报到？",
+              "choices": [
+                "坐A班（甲）到博物馆前。",
+                "坐C班（丙）到博物馆前。",
+                "坐B班（乙）到博物馆前。",
+                "坐D班（丁）到下游广场。"
+              ]
+            },
+            "zh2": {
+              "q": "全團從上游坐船參加週三11:00的參觀活動。哪一班能讓所有人按時到博物館報到？",
+              "choices": [
+                "坐A班（甲）到博物館前。",
+                "坐C班（丙）到博物館前。",
+                "坐B班（乙）到博物館前。",
+                "坐D班（丁）到下游廣場。"
+              ]
+            }
           }
         },
         {
@@ -921,12 +2069,170 @@
                 ]
               }
             ]
+          },
+          "i18n": {
+            "en": {
+              "q": "You have an unused ticket for a cancelled boat service. What should you do to take a boat the following month?",
+              "choices": [
+                "Go to Upstream Pier and exchange the unused ticket directly for a ticket for the following month.",
+                "Get a refund at Downstream Plaza on the sixth day after the cancellation.",
+                "Go to Upstream Pier two weeks later to get a refund and buy a new ticket.",
+                "Go to Upstream Pier on the sixth day after the cancellation to get a refund and buy a new ticket."
+              ]
+            },
+            "ne": {
+              "q": "रद्द भएको डुङ्गा सेवाको प्रयोग नगरिएको टिकट छ। अर्को महिनाको डुङ्गा चढ्न के गर्ने?",
+              "choices": [
+                "माथिल्लो बहावको घाटमा गएर नचलाएको टिकट सीधै अर्को महिनाको टिकटसँग साट्ने।",
+                "सेवा रद्द भएको छैटौँ दिन तल्लो बहावको चोकमा टिकटको पैसा फिर्ता लिने।",
+                "दुई हप्तापछि माथिल्लो बहावको घाटमा गएर पैसा फिर्ता लिने र नयाँ टिकट किन्ने।",
+                "सेवा रद्द भएको छैटौँ दिन माथिल्लो बहावको घाटमा पैसा फिर्ता लिने र नयाँ टिकट किन्ने।"
+              ]
+            },
+            "vi": {
+              "q": "Bạn có vé chưa sử dụng của một chuyến thuyền bị hủy. Muốn đi một chuyến vào tháng sau, bạn phải làm gì?",
+              "choices": [
+                "Đến bến thượng nguồn đổi trực tiếp vé chưa sử dụng lấy vé tháng sau.",
+                "Vào ngày thứ sáu tính từ khi chuyến bị hủy, đến quảng trường hạ nguồn để hoàn tiền vé.",
+                "Hai tuần sau, đến bến thượng nguồn để được hoàn tiền rồi mua vé mới.",
+                "Vào ngày thứ sáu tính từ khi chuyến bị hủy, đến bến thượng nguồn để được hoàn tiền rồi mua vé mới."
+              ]
+            },
+            "ko": {
+              "q": "운항이 취소된 배의 미사용 승선권이 있다. 다음 달 운항편을 타려면 어떻게 해야 하는가?",
+              "choices": [
+                "상류 선착장으로 가서 미사용 승선권을 다음 달 표로 바로 교환한다.",
+                "운항 취소로부터 6일째 되는 날 하류 광장에서 표를 환불받는다.",
+                "2주 뒤 상류 선착장에 가서 환불받고 다시 산다.",
+                "운항 취소로부터 6일째 되는 날 상류 선착장에서 환불받고 다시 산다."
+              ]
+            },
+            "id": {
+              "q": "Anda memiliki tiket yang belum dipakai untuk perjalanan perahu yang dibatalkan. Apa yang harus Anda lakukan untuk naik perahu bulan depan?",
+              "choices": [
+                "Pergi ke Dermaga Hulu dan langsung menukar tiket lama dengan tiket bulan depan.",
+                "Pada hari keenam setelah pembatalan, minta pengembalian uang di Alun-alun Hilir.",
+                "Dua minggu kemudian, pergi ke Dermaga Hulu untuk meminta pengembalian uang dan membeli tiket baru.",
+                "Pada hari keenam setelah pembatalan, minta pengembalian uang di Dermaga Hulu lalu beli tiket baru."
+              ]
+            },
+            "th": {
+              "q": "มีตั๋วที่ยังไม่ได้ใช้ของเรือเที่ยวที่งดเดินเรือ หากต้องการนั่งเรือเที่ยวหนึ่งในเดือนหน้า ควรทำอย่างไร",
+              "choices": [
+                "ไปที่ท่าเรือต้นน้ำแล้วนำตั๋วที่ยังไม่ได้ใช้ไปเปลี่ยนเป็นตั๋วเดือนหน้าโดยตรง",
+                "ในวันที่หกหลังจากงดเดินเรือ ไปขอเงินคืนที่ลานปลายน้ำ",
+                "สองสัปดาห์ต่อมา ไปที่ท่าเรือต้นน้ำ ขอเงินคืน แล้วซื้อตั๋วใหม่",
+                "ในวันที่หกหลังจากงดเดินเรือ ไปขอเงินคืนที่ท่าเรือต้นน้ำ แล้วซื้อตั๋วใหม่"
+              ]
+            },
+            "hi": {
+              "q": "रद्द हुई नाव सेवा का एक अप्रयुक्त टिकट है। अगले महीने की नाव लेने के लिए क्या करें?",
+              "choices": [
+                "ऊपरी धारा की जेटी पर जाकर अप्रयुक्त टिकट सीधे अगले महीने के टिकट से बदल लें।",
+                "सेवा रद्द होने के छठे दिन निचली धारा के चौक पर टिकट की रकम वापस लें।",
+                "दो हफ्ते बाद ऊपरी धारा की जेटी पर जाकर टिकट की रकम वापस लें और फिर नया टिकट खरीदें।",
+                "सेवा रद्द होने के छठे दिन ऊपरी धारा की जेटी पर टिकट की रकम वापस लें और फिर नया टिकट खरीदें।"
+              ]
+            },
+            "bn": {
+              "q": "যে নৌযাত্রাটি বাতিল হয়েছিল, তার একটি অব্যবহৃত টিকিট আছে। পরের মাসের নৌযাত্রায় উঠতে কী করতে হবে?",
+              "choices": [
+                "উজানের ঘাটে গিয়ে অব্যবহৃত টিকিটটি সরাসরি পরের মাসের টিকিটে বদলে নিতে হবে।",
+                "নৌযাত্রা বাতিল হওয়ার পর ষষ্ঠ দিনে ভাটির চত্বরে টিকিটের টাকা ফেরত নিতে হবে।",
+                "দুই সপ্তাহ পরে উজানের ঘাটে গিয়ে টাকা ফেরত নিয়ে নতুন টিকিট কিনতে হবে।",
+                "নৌযাত্রা বাতিল হওয়ার পর ষষ্ঠ দিনে উজানের ঘাটে টাকা ফেরত নিয়ে নতুন টিকিট কিনতে হবে।"
+              ]
+            },
+            "my": {
+              "q": "ဖျက်သိမ်းခဲ့တဲ့ သင်္ဘောခရီးစဉ်အတွက် အသုံးမပြုရသေးတဲ့ လက်မှတ်ရှိတယ်။ နောက်လက ခရီးစဉ်ကို စီးနိုင်ဖို့ ဘာလုပ်ရမလဲ။",
+              "choices": [
+                "မြစ်အထက်ပိုင်း ဆိပ်ခံတံတားကို သွားပြီး အသုံးမပြုရသေးတဲ့ လက်မှတ်ကို နောက်လအတွက် လက်မှတ်နဲ့ တိုက်ရိုက်လဲမယ်။",
+                "ခရီးစဉ်ဖျက်သိမ်းပြီး ခြောက်ရက်မြောက်နေ့မှာ မြစ်အောက်ပိုင်းရင်ပြင်၌ လက်မှတ်ဖိုး ပြန်ထုတ်မယ်။",
+                "နှစ်ပတ်ကြာမှ မြစ်အထက်ပိုင်း ဆိပ်ခံတံတားကို သွားပြီး လက်မှတ်ဖိုး ပြန်ထုတ်ကာ အသစ်ဝယ်မယ်။",
+                "ခရီးစဉ်ဖျက်သိမ်းပြီး ခြောက်ရက်မြောက်နေ့မှာ မြစ်အထက်ပိုင်း ဆိပ်ခံတံတား၌ လက်မှတ်ဖိုး ပြန်ထုတ်ကာ အသစ်ဝယ်မယ်။"
+              ]
+            },
+            "zh": {
+              "q": "手上有一张因为停航而未使用的船票。如果想坐下个月的船，应怎么办？",
+              "choices": [
+                "到上游码头直接将未使用的船票换成下个月的船票。",
+                "停航后的第六天，到下游广场退票。",
+                "两周后到上游码头退票，再买新票。",
+                "停航后的第六天，到上游码头退票并购买新票。"
+              ]
+            },
+            "zh2": {
+              "q": "手上有一張因為停航而未使用的船票。如果想坐下個月的船，應怎麼辦？",
+              "choices": [
+                "到上游碼頭直接將未使用的船票換成下個月的船票。",
+                "停航後的第6天，到下游廣場退票。",
+                "兩週後到上游碼頭退票，再買新票。",
+                "停航後的第6天，到上游碼頭退票併購買新票。"
+              ]
+            }
           }
         }
       ],
       "searchDesign": {
         "layout": "日程掲示",
         "topic": "交通・生活"
+      },
+      "i18n": {
+        "en": {
+          "body": [
+            "Read the notice below and choose an answer to each question.\nRiverside sightseeing boat service\nSome services board and let passengers off at different stops. The journey times in the timetable do not include the walk after disembarking. Work to protect the riverside path from high water is under way, and some times differ from usual.\n\n【Weekday services】\n| Service | Departs Upstream Pier | Arrives at museum stop | Final stop |\n| A (甲) | 09:10 | 09:35 | Museum stop |\n| B (乙) | 10:20 | 10:45 | Museum stop |\n| C (丙) | 12:00 | Does not stop | Downstream Plaza |\n| D (丁) | 13:30 | 13:55 | Downstream Plaza |\nIf you get off along the route and want to board again, you need a separate boarding ticket for that service. The pier ticket office opens 20 minutes before the first departure.\n\n【Information for groups】\nFor a visit to the museum, allow 8 minutes to walk from the pier in front of it to its main gate. Groups going into the museum must have everyone present at reception next to the main gate at least 5 minutes before their reserved slot. Those joining along the way must check in separately. Museum admission tickets are separate from boat boarding tickets. You can use the discount once on the day regardless of where you get off.\nGroups should carry their own small bags. If a boat is delayed and you will miss the check-in time at the main gate, notify the museum of your arrival time in advance. Telling the pier staff will not update the museum booking.\n\n【Changes during construction】\nOn Wednesdays, service A (甲) runs straight to Downstream Plaza without stopping in front of the museum because of an inspection at Upstream Pier. Stops from service B (乙) onward are as shown in the weekday table. Inspection days may change. If a change is decided, the service notice will be updated by 17:00 the day before boarding. The ticket office provides the same information as the notice. Inspections do not change the departure time of service A (甲).\n\n【Boarding ticket refunds】\nWhen a boat service is cancelled, unused boarding tickets can be refunded at Upstream Pier within 10 days starting the day after cancellation. If the service ran but you missed it for personal reasons, you cannot get a refund. To travel on a different day after a cancellation, get a refund first and then buy a new ticket. A lost ticket cannot be replaced on the basis of a purchase record alone."
+          ]
+        },
+        "ne": {
+          "body": [
+            "तलको सूचना पढेर हरेक प्रश्नको उत्तर छान्नुहोस्।\nनदी किनार घुमाउने डुङ्गाको सञ्चालन सूचना\nघुमाउने डुङ्गाका केही सेवामा चढ्ने र ओर्लिने ठाउँ फरक हुन्छन्। तालिकामा दिइएको यात्राको समयमा डुङ्गाबाट ओर्लेपछि पैदल हिँड्नुपर्ने समय जोडिएको छैन। नदी किनारको बाटोमा बाढीबाट बचाउने निर्माण चलिरहेकाले केही समय सामान्य तालिकाभन्दा फरक छन्।\n\n【कार्यदिनका डुङ्गा सेवा】\n| डुङ्गा सेवा | माथिल्लो बहावको घाटबाट छुट्ने | सङ्ग्रहालयअगाडि आइपुग्ने | अन्तिम बिसौनी |\n| A (甲) | 9:10 | 9:35 | सङ्ग्रहालयअगाडि |\n| B (乙) | 10:20 | 10:45 | सङ्ग्रहालयअगाडि |\n| C (丙) | 12:00 | नरोकी जाने | तल्लो बहावको चोक |\n| D (丁) | 13:30 | 13:55 | तल्लो बहावको चोक |\nबीचमा डुङ्गाबाट ओर्लिएर फेरि चढ्न त्यस सेवाको छुट्टै टिकट चाहिन्छ। घाटको टिकट काउन्टर पहिलो डुङ्गा छुट्नुभन्दा 20 मिनेट अगाडि खुल्छ।\n\n【समूहका लागि सूचना】\nसङ्ग्रहालय हेर्न जाँदा सङ्ग्रहालयअगाडिको घाटबाट मुख्यद्वारसम्म पैदल 8 मिनेट लाग्छ। सङ्ग्रहालय पस्ने समूहका सबै सदस्य बुक गरेको पालो सुरु हुनुभन्दा कम्तीमा 5 मिनेट अगाडि मुख्यद्वारछेउको दर्ता काउन्टरमा सँगै आइपुग्नुहोस्। बाटोमा समूहमा मिसिने व्यक्तिले छुट्टै प्रक्रिया पूरा गर्नुपर्छ। सङ्ग्रहालय हेर्ने प्रवेश टिकट डुङ्गा चढ्ने टिकटभन्दा अलग हो। छुट जहाँ ओर्लिए पनि त्यही दिन 1 पटक मात्रै पाइन्छ।\nसाना झोला वा पोका समूह आफैँले बोक्नुपर्छ। डुङ्गा ढिला भएर मुख्यद्वारछेउको दर्ता काउन्टरमा समयमा पुग्न नसक्ने भए कति बेला पुग्नुहुनेछ भनेर सङ्ग्रहालयलाई पहिल्यै खबर गर्नुहोस्। घाटका कर्मचारीलाई मात्र बताए सङ्ग्रहालयको बुकिङमा परिवर्तन हुँदैन।\n\n【निर्माण चलुन्जेल हुने परिवर्तन】\nबुधबारको डुङ्गा A (甲) माथिल्लो बहावको घाटको जाँचका कारण सङ्ग्रहालयअगाडि नरोकिई सोझै तल्लो बहावको चोकमा जान्छ। डुङ्गा B (乙) र त्यसपछिका डुङ्गा रोकिने ठाउँ कार्यदिनको तालिकामा लेखिएअनुसार नै हुन्। जाँचको दिन फेरिन सक्छ। परिवर्तन तय भए डुङ्गा चढ्ने दिनको अघिल्लो दिन 17 बजेसम्म सञ्चालन सूचना सच्याइनेछ। काउन्टरमा पनि टाँसिएको सूचनाकै जानकारी दिइन्छ। जाँचका कारण डुङ्गा A (甲) छुट्ने समय भने फेरिँदैन।\n\n【टिकटको पैसा फिर्ता】\nडुङ्गा सेवा रद्द भए प्रयोग नगरिएको टिकटको पैसा अर्को दिनबाट गन्दा दस दिनभित्र माथिल्लो बहावको घाटमा फिर्ता पाइन्छ। तोकिएको डुङ्गा चले पनि आफ्नै कारणले चढ्न नसकेको हकमा पैसा फिर्ता पाइँदैन। सेवा रद्द भएर अर्को दिनको टिकट चाहिएको छ भने पहिले पैसा फिर्ता लिएर त्यसपछि नयाँ टिकट किन्नुहोस्। टिकट हराएमा किनेको अभिलेख मात्र देखाएर साट्न पाइँदैन।"
+          ]
+        },
+        "vi": {
+          "body": [
+            "Đọc hướng dẫn sau và chọn đáp án cho từng câu hỏi.\nLịch chạy thuyền tham quan dọc sông\nMột số chuyến thuyền tham quan có điểm lên và xuống khác nhau. Thời gian di chuyển trong bảng không tính thời gian đi bộ sau khi xuống thuyền. Lối đi ven sông đang được thi công để ứng phó khi nước dâng, nên một số khung giờ khác lịch thường lệ.\n\n【Các chuyến ngày thường】\n| Chuyến | Rời bến thượng nguồn | Đến trước bảo tàng | Điểm cuối |\n| A (甲) | 09:10 | 09:35 | Trước bảo tàng |\n| B (乙) | 10:20 | 10:45 | Trước bảo tàng |\n| C (丙) | 12:00 | Đi qua, không dừng | Quảng trường hạ nguồn |\n| D (丁) | 13:30 | 13:55 | Quảng trường hạ nguồn |\nNếu đã xuống thuyền dọc đường và muốn lên lại, cần có vé riêng của chuyến sẽ lên. Quầy bán vé tại bến mở trước giờ khởi hành chuyến đầu 20 phút.\n\n【Hướng dẫn dành cho đoàn】\nNếu tham quan bảo tàng, từ bến trước bảo tàng đi bộ đến cổng chính mất 8 phút. Cả đoàn phải có mặt đầy đủ ở quầy tiếp nhận cạnh cổng chính chậm nhất 5 phút trước khi bắt đầu khung giờ đã đặt. Người nhập đoàn giữa chừng làm thủ tục riêng. Vé tham quan bên trong bảo tàng khác với vé lên thuyền. Mỗi người chỉ được hưởng giảm giá 1 lần trong ngày, bất kể xuống ở bến nào.\nĐoàn tự mang theo hành lý nhỏ. Nếu thuyền đến muộn và đoàn không đến kịp giờ tiếp nhận cạnh cổng chính, hãy báo trước cho bảo tàng giờ dự kiến đến. Báo cho nhân viên ở bến không làm thay đổi thông tin đặt chỗ của bảo tàng.\n\n【Thay đổi trong thời gian thi công】\nVào thứ Tư, do kiểm tra bến thượng nguồn, chuyến A (甲) không dừng trước bảo tàng mà đi thẳng đến quảng trường hạ nguồn. Điểm dừng từ chuyến B (乙) trở đi vẫn như trong bảng ngày thường. Ngày kiểm tra có thể thay đổi. Nếu có thay đổi, thông báo lịch chạy thuyền sẽ được cập nhật chậm nhất lúc 17 giờ ngày trước ngày đi. Quầy vé cung cấp thông tin giống nội dung được niêm yết. Việc kiểm tra không làm thay đổi giờ khởi hành của chuyến A (甲).\n\n【Hoàn tiền vé】\nNếu chuyến thuyền bị hủy, vé chưa sử dụng có thể được hoàn tiền tại bến thượng nguồn trong vòng mười ngày tính từ ngày hôm sau. Nếu chuyến vẫn chạy nhưng bạn không lên được vì lý do cá nhân, vé không được hoàn tiền. Khi chuyến bị hủy, nếu muốn đổi sang vé ngày khác, hãy nhận tiền hoàn trước rồi mua vé mới. Không thể dùng chỉ thông tin mua vé để đổi vé đã mất."
+          ]
+        },
+        "ko": {
+          "body": [
+            "다음 안내문을 읽고 각 질문의 답을 고르시오.\n강변 유람선 운항 안내\n유람선 중에는 타는 곳과 내리는 곳이 다른 편이 있습니다. 운항표의 소요 시간에는 하선 후 걷는 시간이 포함되지 않습니다. 강변 통로에서는 수위 상승에 대비한 공사가 진행 중이라 일부 시간은 평소와 다릅니다.\n\n【평일 운항편】\n| 운항편 | 상류 선착장 출발 | 자료관 앞 도착 | 종점 |\n| 갑편(甲) | 9시 10분 | 9시 35분 | 자료관 앞 |\n| 을편(乙) | 10시 20분 | 10시 45분 | 자료관 앞 |\n| 병편(丙) | 12시 00분 | 정차하지 않고 통과 | 하류 광장 |\n| 정편(丁) | 13시 30분 | 13시 55분 | 하류 광장 |\n중간에 내린 사람이 다시 타려면 해당 운항편의 승선권이 별도로 필요합니다. 선착장 매표소는 첫 편 출발 20분 전에 엽니다.\n\n【단체 이용 안내】\n견학하러 자료관에 가는 경우, 자료관 앞 선착장에서 정문까지 걸어서 8분입니다. 입장하는 단체는 예약 시작 5분 전까지 전원이 정문 옆 접수처에 도착해야 합니다. 중간에 합류하는 사람은 따로 절차를 밟으십시오. 관내 견학권은 승선권과 별개이며, 할인은 어디서 배에서 내렸는지와 관계없이 당일 1회만 받을 수 있습니다.\n작은 휴대 짐은 단체에서 직접 챙기십시오. 배가 늦어 정문 옆 접수처의 접수 시간에 맞추지 못할 경우에는 도착 예정 시각을 자료관에 미리 알리십시오. 선착장 직원에게 말해도 자료관 예약에는 반영되지 않습니다.\n\n【공사 기간 변경 사항】\n수요일 갑편(甲)은 상류 선착장 점검 때문에 자료관 앞에 들르지 않고 하류 광장으로 바로 갑니다. 을편(乙)부터 그 이후 운항편의 정차 장소는 평일 표와 같습니다. 점검일은 바뀔 수 있으며, 변경이 결정되면 승선일 전날 17시까지 운항 안내를 갱신합니다. 매표소에서도 게시된 것과 같은 내용을 안내합니다. 점검 때문에 갑편(甲)의 출발 시각이 바뀌지는 않습니다.\n\n【승선권 환불】\n운항이 취소된 경우, 쓰지 않은 승선권은 운항 취소 다음 날부터 10일 이내에 상류 선착장에서 환불받을 수 있습니다. 예정된 배가 출항했지만 개인 사정으로 타지 못한 경우는 환불되지 않습니다. 운항 취소 시 다른 날짜의 표로 바꾸려면 먼저 환불받은 뒤 새로 구입하십시오. 잃어버린 표는 구매 기록만으로 교환할 수 없습니다."
+          ]
+        },
+        "id": {
+          "body": [
+            "Bacalah pemberitahuan berikut lalu pilih jawaban untuk setiap pertanyaan.\nInformasi operasional perahu wisata susur sungai\nSebagian perjalanan perahu wisata memiliki titik naik dan turun yang berbeda. Waktu tempuh pada jadwal tidak mencakup waktu berjalan kaki setelah turun. Jalur di tepi sungai sedang dikerjakan untuk menghadapi kenaikan permukaan air, sehingga beberapa waktu berbeda dari biasanya.\n\n【Perjalanan pada hari kerja】\n| Perjalanan | Berangkat dari Dermaga Hulu | Tiba di depan museum | Pemberhentian akhir |\n| A (甲) | 09.10 | 09.35 | Depan museum |\n| B (乙) | 10.20 | 10.45 | Depan museum |\n| C (丙) | 12.00 | Tidak singgah | Alun-alun Hilir |\n| D (丁) | 13.30 | 13.55 | Alun-alun Hilir |\nPenumpang yang turun di tengah perjalanan dan hendak naik lagi memerlukan tiket naik tersendiri untuk perjalanan tersebut. Loket tiket di dermaga buka 20 menit sebelum keberangkatan pertama.\n\n【Informasi bagi rombongan】\nUntuk kunjungan ke museum, waktu berjalan dari dermaga di depan museum ke gerbang utama adalah 8 menit. Seluruh anggota rombongan wajib tiba di meja penerimaan di samping gerbang utama paling lambat 5 menit sebelum awal slot reservasi. Orang yang baru bergabung dalam perjalanan harus mendaftar secara terpisah. Tiket masuk museum berbeda dari tiket naik perahu. Di mana pun Anda turun, potongan harga hanya bisa dipakai 1 kali pada hari itu.\nBarang bawaan kecil ditangani sendiri oleh rombongan. Jika perahu terlambat sehingga tidak bisa tiba tepat waktu di meja penerimaan dekat gerbang utama, beri tahu museum perkiraan waktu kedatangan sebelumnya. Memberi tahu petugas dermaga tidak akan mengubah reservasi museum.\n\n【Perubahan selama pengerjaan】\nPada hari Rabu, perjalanan A (甲) langsung menuju Alun-alun Hilir tanpa singgah di depan museum karena ada pemeriksaan di Dermaga Hulu. Tempat singgah untuk perjalanan B (乙) dan selanjutnya mengikuti tabel hari kerja. Hari pemeriksaan bisa berubah. Jika ada perubahan, pemberitahuan akan diperbarui paling lambat pukul 17.00 sehari sebelum perjalanan. Informasi di loket sama dengan yang tertera pada pengumuman. Pemeriksaan tidak membuat jam berangkat perjalanan A (甲) berubah.\n\n【Pengembalian uang tiket naik】\nJika perjalanan perahu dibatalkan, tiket yang belum terpakai dapat dikembalikan untuk mendapat pengembalian uang di Dermaga Hulu dalam waktu 10 hari terhitung sejak sehari setelah pembatalan. Jika perjalanan terlaksana tetapi Anda tidak naik karena alasan pribadi, Anda tidak berhak menerima pengembalian uang. Jika ingin pindah ke hari lain setelah pembatalan, minta pengembalian uang terlebih dahulu lalu beli tiket baru. Tiket yang hilang tidak dapat ditukar hanya dengan menunjukkan catatan pembelian."
+          ]
+        },
+        "th": {
+          "body": [
+            "อ่านประกาศต่อไปนี้แล้วเลือกคำตอบสำหรับแต่ละข้อ\nตารางเดินเรือเที่ยวชมริมแม่น้ำ\nเรือเที่ยวชมบางเที่ยวขึ้นและลงคนละจุด ระยะเวลาเดินทางในตารางไม่รวมเวลาเดินเท้าหลังลงเรือ ทางเดินริมแม่น้ำอยู่ระหว่างการก่อสร้างเพื่อป้องกันน้ำเอ่อ กำหนดเวลาบางช่วงจึงต่างจากปกติ\n\n【เที่ยวเรือวันธรรมดา】\n| เที่ยวเรือ | ออกจากท่าเรือต้นน้ำ | ถึงหน้าพิพิธภัณฑ์ | ปลายทาง |\n| A (甲) | 09:10 น. | 09:35 น. | หน้าพิพิธภัณฑ์ |\n| B (乙) | 10:20 น. | 10:45 น. | หน้าพิพิธภัณฑ์ |\n| C (丙) | 12:00 น. | ผ่านโดยไม่จอด | ลานปลายน้ำ |\n| D (丁) | 13:30 น. | 13:55 น. | ลานปลายน้ำ |\nผู้ที่ลงเรือระหว่างทางแล้วต้องการขึ้นเรืออีกครั้ง ต้องมีตั๋วขึ้นเรือของเที่ยวนั้นแยกต่างหาก จุดขายตั๋วที่ท่าเรือเปิดก่อนเรือเที่ยวแรก 20 นาที\n\n【คำแนะนำสำหรับหมู่คณะ】\nหากมาชมพิพิธภัณฑ์ ใช้เวลาเดินเท้า 8 นาทีจากท่าเรือหน้าพิพิธภัณฑ์ถึงประตูหลัก คณะที่จะเข้าพิพิธภัณฑ์ต้องมาถึงจุดลงทะเบียนข้างประตูหลักพร้อมกันทุกคนอย่างช้าที่สุด 5 นาทีก่อนเริ่มรอบที่จองไว้ ผู้ที่มาสมทบระหว่างทางต้องทำเรื่องแยกต่างหาก ตั๋วเข้าชมพิพิธภัณฑ์เป็นคนละใบกับตั๋วขึ้นเรือ และรับส่วนลดได้เพียง 1 ครั้งในวันนั้น ไม่ว่าจะลงเรือที่ไหน\nสัมภาระขนาดเล็กให้คณะถือไปเอง หากเรือล่าช้าจนมาไม่ทันเวลาลงทะเบียนข้างประตูหลัก ให้แจ้งพิพิธภัณฑ์ล่วงหน้าว่าจะมาถึงเมื่อไร การแจ้งเจ้าหน้าที่ท่าเรือจะไม่เปลี่ยนแปลงการจองพิพิธภัณฑ์\n\n【การเปลี่ยนแปลงระหว่างก่อสร้าง】\nในวันพุธ เรือเที่ยว A (甲) จะไม่จอดหน้าพิพิธภัณฑ์เนื่องจากมีการตรวจสอบท่าเรือต้นน้ำ แต่จะตรงไปที่ลานปลายน้ำ จุดจอดตั้งแต่เที่ยว B (乙) เป็นต้นไปยังคงตามตารางวันธรรมดา วันที่ตรวจสอบอาจเปลี่ยนแปลง หากมีการเปลี่ยนแปลง จะอัปเดตประกาศเดินเรือไม่เกิน 17:00 น. ของวันก่อนเดินทาง จุดบริการให้ข้อมูลเดียวกับที่ประกาศไว้ การตรวจสอบจะไม่ทำให้เวลาออกของเรือเที่ยว A (甲) เปลี่ยนไป\n\n【การขอเงินค่าตั๋วคืน】\nหากงดเดินเรือ สามารถนำตั๋วที่ยังไม่ได้ใช้ไปขอเงินคืนที่ท่าเรือต้นน้ำภายในสิบวันโดยเริ่มนับจากวันถัดไป หากเรือเที่ยวที่วางแผนไว้ยังออกตามปกติแต่ไม่ได้ขึ้นด้วยเหตุส่วนตัว จะขอเงินคืนไม่ได้ หากจะเปลี่ยนไปใช้ตั๋วของวันอื่นหลังถูกยกเลิกเที่ยวเรือ ต้องขอเงินคืนก่อนแล้วจึงซื้อใหม่ ตั๋วที่สูญหายไม่สามารถนำเพียงหลักฐานการซื้อมาแลกได้"
+          ]
+        },
+        "hi": {
+          "body": [
+            "नीचे दी गई सूचना पढ़ें और हर सवाल का सही जवाब चुनें।\nनदी किनारे सैर कराने वाली नावों की समय-सारिणी\nसैर कराने वाली कुछ नावों में चढ़ने और उतरने की जगहें अलग हैं। समय-सारिणी में दिया गया यात्रा का समय उतरने के बाद पैदल चलने का समय शामिल नहीं करता। नदी किनारे के रास्ते पर बाढ़ से बचाव का निर्माण चल रहा है, इसलिए कुछ समय सामान्य समय से अलग हैं।\n\n【कार्यदिवसों की नावें】\n| नाव सेवा | ऊपरी धारा की जेटी से प्रस्थान | संग्रहालय के सामने आगमन | आखिरी पड़ाव |\n| A (甲) | 9:10 | 9:35 | संग्रहालय के सामने |\n| B (乙) | 10:20 | 10:45 | संग्रहालय के सामने |\n| C (丙) | 12:00 | बिना रुके आगे | निचली धारा का चौक |\n| D (丁) | 13:30 | 13:55 | निचली धारा का चौक |\nबीच में उतरने के बाद दोबारा किसी नाव पर चढ़ें, तो उस नाव का अलग बोर्डिंग टिकट चाहिए। जेटी का टिकट काउंटर दिन की पहली नाव रवाना होने से 20 मिनट पहले खुलता है।\n\n【दल के साथ आने वालों के लिए सूचना】\nसंग्रहालय देखने जाएँ तो सामने की जेटी से मुख्य द्वार तक पैदल 8 मिनट लगते हैं। संग्रहालय में प्रवेश करने वाले दल के सभी सदस्य बुक किए गए स्लॉट के शुरू होने से कम से कम 5 मिनट पहले मुख्य द्वार के बगल वाले स्वागत कक्ष में साथ पहुँचें। रास्ते में दल से जुड़ने वाले व्यक्ति को अलग से औपचारिकताएँ पूरी करनी होंगी। संग्रहालय देखने का प्रवेश टिकट नाव के बोर्डिंग टिकट से अलग है। चाहे जहाँ उतरें, उस दिन केवल 1 बार छूट मिलेगी।\nछोटा सामान दल खुद सँभालेगा। नाव देर से चले और मुख्य द्वार के पास स्वागत कक्ष में तय वक्त तक पहुँचना मुमकिन न हो, तो संग्रहालय को पहले ही पहुँचने का समय बता दें। जेटी के कर्मचारी को बताने से संग्रहालय की बुकिंग में बदलाव दर्ज नहीं होगा।\n\n【निर्माण अवधि में बदलाव】\nबुधवार की नाव A (甲) ऊपरी धारा की जेटी की जाँच के कारण संग्रहालय के सामने नहीं रुकेगी और सीधे निचली धारा के चौक जाएगी। नाव B (乙) और उसके बाद की नावों के ठहराव कार्यदिवसों की तालिका के मुताबिक हैं। जाँच का दिन बदल सकता है। बदलाव तय होने पर नाव की यात्रा से एक दिन पहले 17 बजे तक यात्रा की सूचना अपडेट की जाएगी। काउंटर पर भी वही जानकारी दी जाएगी जो सूचना-पट पर है। जाँच की वजह से नाव A (甲) के रवाना होने का समय नहीं बदलेगा।\n\n【टिकट की रकम की वापसी】\nनाव सेवा रद्द हो जाए, तो अगले दिन से दस दिनों के भीतर ऊपरी धारा की जेटी पर अप्रयुक्त बोर्डिंग टिकट की रकम वापस ली जा सकती है। अगर नाव तय कार्यक्रम के अनुसार चली, लेकिन आप अपनी वजह से उस पर नहीं चढ़ सके, तो रकम वापस नहीं मिलेगी। सेवा रद्द होने पर किसी और दिन का टिकट चाहिए, तो पहले रकम वापस लें, फिर नया टिकट खरीदें। टिकट खो जाए तो केवल खरीदारी का रिकॉर्ड दिखाकर उसे बदला नहीं जा सकता।"
+          ]
+        },
+        "bn": {
+          "body": [
+            "নিচের বিজ্ঞপ্তি পড়ে প্রতিটি প্রশ্নের উত্তর বেছে নিন।\nনদীভ্রমণের নৌযাত্রার বিজ্ঞপ্তি\nনদীভ্রমণের কিছু নৌযাত্রায় ওঠার ঘাট ও নামার ঘাট আলাদা। সময়সূচিতে যে সময় লাগে বলে দেখানো হয়েছে, তার মধ্যে নৌকা থেকে নেমে হাঁটার সময় ধরা নেই। পানি বেড়ে গেলে সুরক্ষার জন্য নদীর পাশের চলার পথে নির্মাণকাজ চলছে, তাই কিছু সময় স্বাভাবিকের চেয়ে ভিন্ন।\n\n【কর্মদিবসের নৌযাত্রা】\n| নৌযাত্রা | উজানের ঘাট থেকে ছাড়ে | সংগ্রহশালার সামনে পৌঁছায় | শেষ গন্তব্য |\n| নৌযাত্রা A (甲) | 9টা 10 মিনিট | 9টা 35 মিনিট | সংগ্রহশালার সামনে |\n| নৌযাত্রা B (乙) | 10টা 20 মিনিট | 10টা 45 মিনিট | সংগ্রহশালার সামনে |\n| নৌযাত্রা C (丙) | 12টা 00 মিনিট | না থেমে চলে যায় | ভাটির চত্বর |\n| নৌযাত্রা D (丁) | 13টা 30 মিনিট | 13টা 55 মিনিট | ভাটির চত্বর |\nপথে নেমে আবার নৌকায় উঠতে চাইলে সে যাত্রার জন্য আলাদা টিকিট লাগবে। ঘাটের টিকিট কাউন্টার প্রথম নৌযাত্রার 20 মিনিট আগে খুলবে।\n\n【দলের জন্য নির্দেশনা】\nসংগ্রহশালা পরিদর্শনে গেলে তার সামনের ঘাট থেকে মূল ফটক পর্যন্ত 8 মিনিট হাঁটতে হয়। সংগ্রহশালায় ঢুকবে যে দল, তাদের সবাইকে একসঙ্গে বুক করা সময় শুরুর 5 মিনিট আগে বা তারও আগে মূল ফটকের পাশের নিবন্ধন ডেস্কে পৌঁছাতে হবে। পথে পরে যোগ দেবেন যাঁরা, তাঁদের আলাদা করে প্রক্রিয়া সারতে হবে। সংগ্রহশালা দেখার জন্য প্রবেশের টিকিট আর নৌকায় ওঠার টিকিট আলাদা। যে ঘাটেই নামুন, ছাড় পাবেন সেদিন মাত্র 1 বার।\nছোটখাটো হাতব্যাগ দলকে নিজেই বহন করতে হবে। নৌকা দেরি করায় মূল ফটকের পাশের নিবন্ধন ডেস্কে সময়মতো পৌঁছানো সম্ভব না হলে, কখন পৌঁছাবেন তা আগেই সংগ্রহশালাকে জানিয়ে দিন। ঘাটের কর্মীকে জানালেও সংগ্রহশালার বুকিংয়ে তার প্রভাব পড়বে না।\n\n【নির্মাণকাজ চলার সময় পরিবর্তন】\nবুধবার নৌযাত্রা A (甲) উজানের ঘাট পরিদর্শনের কারণে সংগ্রহশালার সামনে না থেমে সরাসরি ভাটির চত্বরে যাবে। নৌযাত্রা B (乙) থেকে পরের নৌযাত্রাগুলোর থামার জায়গা কর্মদিবসের তালিকার মতোই থাকবে। পরিদর্শনের দিন বদলাতে পারে। বদলানোর সিদ্ধান্ত হলে যাত্রার আগের দিন 17টার মধ্যে নৌযাত্রার বিজ্ঞপ্তি হালনাগাদ করা হবে। কাউন্টারেও বিজ্ঞপ্তির একই তথ্য দেওয়া হবে। পরিদর্শনের জন্য নৌযাত্রা A (甲) ছাড়ার সময় বদলাবে না।\n\n【যাত্রার টিকিটের টাকা ফেরত】\nনৌযাত্রা বাতিল হলে তার পরের দিন থেকে দশ দিনের মধ্যে অব্যবহৃত টিকিটের টাকা উজানের ঘাটে ফেরত পাওয়া যাবে। যে নৌযাত্রায় ওঠার কথা ছিল সেটি ছেড়ে গেলে, ব্যক্তিগত কারণে উঠতে না পারার জন্য টাকা ফেরত পাওয়া যাবে না। যাত্রা বাতিল হলে অন্য দিনের টিকিট পেতে প্রথমে টাকা ফেরত নিন, তারপর নতুন টিকিট কিনুন। হারানো টিকিট শুধু কেনার রেকর্ড দেখিয়ে বদলে নেওয়া যাবে না।"
+          ]
+        },
+        "my": {
+          "body": [
+            "အောက်ပါ လမ်းညွှန်ချက်ကို ဖတ်ပြီး မေးခွန်းတစ်ခုစီအတွက် အဖြေကို ရွေးပါ။\nမြစ်ကမ်းတစ်လျှောက် လည်ပတ်သင်္ဘော ပြေးဆွဲမှု လမ်းညွှန်\nလည်ပတ်သင်္ဘောမှာ တက်တဲ့ဆိပ်နဲ့ ဆင်းတဲ့ဆိပ် မတူတဲ့ ခရီးစဉ်တွေ ပါပါတယ်။ ပြေးဆွဲချိန်ဇယားမှာ ပြထားတဲ့ ကြာချိန်ထဲ သင်္ဘောပေါ်က ဆင်းပြီးနောက် လမ်းလျှောက်ရတဲ့အချိန် မပါပါဘူး။ မြစ်ကမ်းဘေး လမ်းမှာ ရေတက်လာမှုကို ကာကွယ်ဖို့ ဆောက်လုပ်ရေး လုပ်နေတဲ့အတွက် အချိန်တချို့က ပုံမှန်နဲ့ ကွာပါတယ်။\n\n【ရုံးဖွင့်ရက် ခရီးစဉ်များ】\n| ခရီးစဉ် | မြစ်အထက်ပိုင်း ဆိပ်ခံတံတားမှ ထွက်ချိန် | ပြတိုက်ရှေ့ ရောက်ချိန် | နောက်ဆုံးဆိပ် |\n| ခရီးစဉ် A (甲) | 9 နာရီ 10 မိနစ် | 9 နာရီ 35 မိနစ် | ပြတိုက်ရှေ့ |\n| ခရီးစဉ် B (乙) | 10 နာရီ 20 မိနစ် | 10 နာရီ 45 မိနစ် | ပြတိုက်ရှေ့ |\n| ခရီးစဉ် C (丙) | 12 နာရီ 00 မိနစ် | မရပ်ဘဲ ဖြတ်သွား | မြစ်အောက်ပိုင်း ရင်ပြင် |\n| ခရီးစဉ် D (丁) | 13 နာရီ 30 မိနစ် | 13 နာရီ 55 မိနစ် | မြစ်အောက်ပိုင်း ရင်ပြင် |\nလမ်းမှာ ဆင်းခဲ့သူက သင်္ဘော ပြန်တက်မယ်ဆိုရင် အဲဒီခရီးစဉ်အတွက် သီးခြားစီးခွင့်လက်မှတ် လိုပါတယ်။ ဆိပ်ခံတံတားက လက်မှတ်ရောင်းကောင်တာကို ပထမဆုံးခရီးစဉ် မထွက်ခင် မိနစ် 20 အလိုမှာ ဖွင့်ပါတယ်။\n\n【အဖွဲ့များအတွက် လမ်းညွှန်】\nပြတိုက်ကို လေ့လာကြည့်ရှုဖို့ သွားရင် ပြတိုက်ရှေ့ ဆိပ်ခံတံတားကနေ အဓိကဝင်ပေါက်အထိ လမ်းလျှောက်ချိန် 8 မိနစ် ကြာပါတယ်။ ပြတိုက်ထဲဝင်မယ့် အဖွဲ့က ကြိုယူထားတဲ့ အချိန်မစခင် အနည်းဆုံး 5 မိနစ်အလိုမှာ အဓိကဝင်ပေါက်ဘေးက စာရင်းလက်ခံတဲ့နေရာကို အားလုံး တစ်ပြိုင်တည်း ရောက်ပါစေ။ လမ်းမှာမှ အဖွဲ့နဲ့ ပေါင်းမယ့်သူက သီးခြား စာရင်းလုပ်ရပါမယ်။ ပြတိုက်အတွင်း ကြည့်ရှုခွင့်လက်မှတ်နဲ့ သင်္ဘောစီးခွင့်လက်မှတ်ဟာ သီးခြားဖြစ်ပြီး ဘယ်ဆိပ်မှာ ဆင်းဆင်း အဲဒီနေ့အတွက် လျှော့ဈေး 1 ကြိမ်ပဲ ရနိုင်ပါတယ်။\nလက်ဆွဲပစ္စည်းအသေးတွေကို အဖွဲ့က ကိုယ်တိုင် သယ်ပါ။ သင်္ဘောနောက်ကျလို့ အဓိကဝင်ပေါက်ဘေးက စာရင်းလက်ခံချိန်ကို မမီတော့ရင် ရောက်မယ့်အချိန်ကို ပြတိုက်ဆီ ကြိုအသိပေးပါ။ ဆိပ်ခံတံတားက ဝန်ထမ်းကို ပြောလည်း ပြတိုက်အတွက် ကြိုတင်စာရင်းမှာ ပြောင်းလဲမှာ မဟုတ်ပါဘူး။\n\n【ဆောက်လုပ်ရေးကာလ အပြောင်းအလဲ】\nဗုဒ္ဓဟူးနေ့မှာ ခရီးစဉ် A (甲) က မြစ်အထက်ပိုင်းဆိပ်ခံတံတားကို စစ်ဆေးနေတာကြောင့် ပြတိုက်ရှေ့မှာ မရပ်ဘဲ မြစ်အောက်ပိုင်းရင်ပြင်ကို တန်းသွားပါတယ်။ ခရီးစဉ် B (乙) ကစပြီး အဲဒီနောက်ပိုင်း ခရီးစဉ်တွေရဲ့ ရပ်မယ့်ဆိပ်တွေက ရုံးဖွင့်ရက်ဇယားအတိုင်းပါပဲ။ စစ်ဆေးမယ့်ရက် ပြောင်းနိုင်ပါတယ်။ ပြောင်းဖို့ ဆုံးဖြတ်လိုက်ရင် သင်္ဘောစီးမယ့်ရက်မတိုင်ခင် တစ်ရက်ရဲ့ 17 နာရီ နောက်ဆုံးထားပြီး ပြေးဆွဲမှုလမ်းညွှန်ကို မွမ်းမံပါမယ်။ ကောင်တာမှာလည်း ကြေညာစာနဲ့ အချက်အလက်တူတူကို အသိပေးပါမယ်။ စစ်ဆေးနေတာကြောင့် ခရီးစဉ် A (甲) ရဲ့ သင်္ဘောထွက်ချိန် ပြောင်းမှာ မဟုတ်ပါဘူး။\n\n【လက်မှတ်ဖိုး ပြန်ထုတ်ခြင်း】\nသင်္ဘောခရီးစဉ် ဖျက်သိမ်းရင် အသုံးမပြုရသေးတဲ့ လက်မှတ်ဖိုးကို ခရီးစဉ်ဖျက်သိမ်းပြီး နောက်တစ်နေ့ကစလို့ ဆယ်ရက်အတွင်း မြစ်အထက်ပိုင်းဆိပ်ခံတံတားမှာ ပြန်ထုတ်လို့ရပါတယ်။ စီစဉ်ထားတဲ့ ခရီးစဉ်ထွက်ခဲ့ပေမဲ့ ကိုယ့်အကြောင်းနဲ့ကိုယ် မစီးနိုင်ခဲ့ရင် လက်မှတ်ဖိုး ပြန်ထုတ်လို့ မရပါဘူး။ ခရီးစဉ်ဖျက်သိမ်းတဲ့အခါ တခြားရက်အတွက် လက်မှတ် ပြောင်းချင်ရင် အရင်ဆုံး လက်မှတ်ဖိုး ပြန်ထုတ်ပြီးမှ အသစ်ဝယ်ပါ။ လက်မှတ်ပျောက်သွားရင် ဝယ်ခဲ့တဲ့ မှတ်တမ်းတစ်ခုတည်းနဲ့ လဲလို့မရပါဘူး။"
+          ]
+        },
+        "zh": {
+          "body": [
+            "阅读以下通知，选择每道题的答案。\n沿河游览船航班通知\n有些游览船的上船点和下船点不同。时刻表所列的航行时间不含下船后的步行时间。由于沿河通道正在进行防涨水工程，部分时间安排与平日不同。\n\n【工作日船班】\n| 船班 | 上游码头出发 | 到达博物馆前 | 终点 |\n| A班（甲） | 09:10 | 09:35 | 博物馆前 |\n| B班（乙） | 10:20 | 10:45 | 博物馆前 |\n| C班（丙） | 12:00 | 不停靠 | 下游广场 |\n| D班（丁） | 13:30 | 13:55 | 下游广场 |\n途中下船后若要再次乘船，需要另备该班次的登船票。码头售票处于首班出发前20分钟开放。\n\n【团体须知】\n乘船参观博物馆时，从馆前码头到正门需步行8分钟。入馆团体必须在预约开始至少5分钟前，全员到正门旁的接待处报到。途中才会合的人须另行办理。参观入场券与船票是两种票。不论在何处下船，优惠当天只能享受1次。\n团体自行携带小件行李。若船班延误，无法按时到正门旁报到，请事先告知博物馆预计到达时间。告知码头工作人员并不会更新博物馆的预约。\n\n【施工期间的调整】\n周三因上游码头检查，A班（甲）不在馆前停靠，直达下游广场。B班（乙）及其后的停靠点与工作日时刻表相同。检查日期可能变更。确定有变更时，最晚在乘船前一天17:00更新航班通知。窗口会按相同内容告知。检查不会改变A班（甲）的出发时间。\n\n【登船票退款】\n船班取消时，未使用的登船票可从次日起10天内，到上游码头办理退款。若船已按计划出发，只因个人原因没赶上，则不能退款。停航后想改乘其他日期的船，须先退款再重新购买。船票丢失后，仅凭购票记录不能换票。"
+          ]
+        },
+        "zh2": {
+          "body": [
+            "閱讀以下通知，選擇每道題的答案。\n沿河遊覽船航班通知\n有些遊覽船的上船點和下船點不同。時刻表上的航行時間不含下船後的步行時間。由於沿河通道正在進行防止河水暴漲的工程，部分時間安排與平日不同。\n\n【平日船班】\n| 船班 | 上游碼頭出發 | 到達博物館前 | 終點 |\n| A班（甲） | 09:10 | 09:35 | 博物館前 |\n| B班（乙） | 10:20 | 10:45 | 博物館前 |\n| C班（丙） | 12:00 | 不停靠 | 下游廣場 |\n| D班（丁） | 13:30 | 13:55 | 下游廣場 |\n途中下船後若要再次乘船，需要另備該班次的登船票。碼頭售票處於首班出發前20分鐘開放。\n\n【團體須知】\n乘船參觀博物館時，從館前碼頭到正門需步行8分鐘。入館團體必須在預約開始至少5分鐘前，全員到正門旁的接待處報到。途中才會合的人須另行辦理。參觀入場券與船票是兩種票。不論在何處下船，優惠當天只能享受1次。\n團體自行攜帶小件行李。若船班誤點，無法按時到正門旁報到，請事先告知博物館預計到達時間。告知碼頭工作人員並不會更新博物館的預約。\n\n【施工期間的調整】\n週三因上游碼頭檢查作業，A班（甲）不在館前停靠，直達下游廣場。B班（乙）及其後的停靠點與平日時刻表相同。檢查日期可能變更。確定有變更時，最晚在乘船前一天17:00更新航班通知。窗口會按相同內容告知。檢查不會改變A班（甲）的出發時間。\n\n【登船票退款】\n船班取消時，未使用的登船票可從次日起10天內，到上游碼頭辦理退款。若船已按計畫出發，只因個人因素未搭上，則不能退款。停航後想改搭其他日期的船，須先退款再重新購買。遺失船票後，僅憑購票記錄不能換票。"
+          ]
+        }
       }
     },
     {

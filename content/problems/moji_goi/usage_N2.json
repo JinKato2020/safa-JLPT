@@ -3,7 +3,18 @@
   "level": "N2",
   "daimon": "usage",
   "languages": [
-    "ja"
+    "bn",
+    "en",
+    "hi",
+    "id",
+    "ja",
+    "ko",
+    "my",
+    "ne",
+    "th",
+    "vi",
+    "zh",
+    "zh2"
   ],
   "items": [
     {
@@ -25,7 +36,42 @@
       ],
       "targetId": "n2-v-1702",
       "vocabId": "n2-v-1702",
-      "stem": "見送る"
+      "stem": "見送る",
+      "i18n": {
+        "en": {
+          "answer": "Costs exceeded the budget, so we decided against opening a shop this year."
+        },
+        "ne": {
+          "answer": "खर्च बजेटभन्दा बढी भएपछि यस वर्ष पसल नखोल्ने निर्णय गर्‍यौँ।"
+        },
+        "vi": {
+          "answer": "Vì chi phí vượt ngân sách, năm nay chúng tôi quyết định không mở cửa hàng."
+        },
+        "ko": {
+          "answer": "비용이 예산을 초과해 올해는 매장을 열지 않기로 했다."
+        },
+        "id": {
+          "answer": "Karena biayanya melebihi anggaran, kami mengurungkan rencana membuka toko tahun ini."
+        },
+        "th": {
+          "answer": "ค่าใช้จ่ายเกินงบ เราจึงตัดสินใจไม่เปิดร้านในปีนี้"
+        },
+        "hi": {
+          "answer": "खर्च बजट से ज़्यादा था, इसलिए हमने इस साल दुकान न खोलने का फ़ैसला किया।"
+        },
+        "bn": {
+          "answer": "খরচ বাজেট ছাড়িয়ে যাওয়ায় এ বছর দোকান না খোলার সিদ্ধান্ত নিলাম।"
+        },
+        "my": {
+          "answer": "စရိတ်က ဘတ်ဂျက်ထက် ကျော်သွားလို့ ဒီနှစ် ဆိုင်မဖွင့်ဖို့ ဆုံးဖြတ်လိုက်တယ်။"
+        },
+        "zh": {
+          "answer": "由于费用超出了预算，我们决定今年暂不开店。"
+        },
+        "zh2": {
+          "answer": "由於費用超出了預算，我們決定今年暫不開店。"
+        }
+      }
     },
     {
       "id": "N2-V-Y-0002",
@@ -46,7 +92,42 @@
       ],
       "targetId": "n2-v-1070",
       "vocabId": "n2-v-1070",
-      "stem": "そそっかしい"
+      "stem": "そそっかしい",
+      "i18n": {
+        "en": {
+          "answer": "My older sister can be scatterbrained. She took a train going the opposite way without checking its destination."
+        },
+        "ne": {
+          "answer": "मेरी दिदी अलि असावधान छिन् र गन्तव्य नहेरी उल्टो दिशाको रेल चढिन्।"
+        },
+        "vi": {
+          "answer": "Chị tôi hay sơ ý nên đã lên tàu đi ngược hướng mà không xem điểm đến."
+        },
+        "ko": {
+          "answer": "언니는 덜렁대는 면이 있어 행선지를 확인하지 않고 반대 방향 전철을 탔다."
+        },
+        "id": {
+          "answer": "Kakak perempuan saya agak ceroboh. Ia naik kereta ke arah sebaliknya tanpa mengecek tujuannya."
+        },
+        "th": {
+          "answer": "พี่สาวฉันค่อนข้างเลินเล่อ เธอขึ้นรถไฟผิดทิศเพราะไม่ได้ตรวจดูปลายทาง"
+        },
+        "hi": {
+          "answer": "मेरी बड़ी बहन थोड़ी लापरवाह है। वह गंतव्य देखे बिना उलटी दिशा की ट्रेन में चढ़ गई।"
+        },
+        "bn": {
+          "answer": "আমার বড় বোন একটু অসাবধান। গন্তব্য না দেখেই উল্টো দিকের ট্রেনে উঠে গেলেন।"
+        },
+        "my": {
+          "answer": "အစ်မက နည်းနည်း ပေါ့ဆတတ်လို့ ဦးတည်ရာ မကြည့်ဘဲ ပြောင်းပြန်ဘက်သွားတဲ့ ရထား စီးသွားတယ်။"
+        },
+        "zh": {
+          "answer": "姐姐有点冒失，没核对目的地就上了开往反方向的列车。"
+        },
+        "zh2": {
+          "answer": "姐姐有點冒失，沒核對目的地就上了開往反方向的列車。"
+        }
+      }
     },
     {
       "id": "N2-V-Y-0003",
@@ -67,7 +148,42 @@
       ],
       "targetId": "n2-v-1106",
       "vocabId": "n2-v-1106",
-      "stem": "ダイヤグラム"
+      "stem": "ダイヤグラム",
+      "i18n": {
+        "en": {
+          "answer": "The person in charge spread out a train diagram linking each station's arrival and departure times and checked where the trains would pass each other."
+        },
+        "ne": {
+          "answer": "जिम्मेवार व्यक्तिले हरेक स्टेसनको आगमन र प्रस्थान समय रेखाले जोडेको तालिका फिँजाएर रेलहरू कहाँ एकअर्कालाई पार गर्छन् भनेर जाँचे।"
+        },
+        "vi": {
+          "answer": "Người phụ trách trải sơ đồ nối giờ tàu đến và đi ở từng ga để kiểm tra nơi các đoàn tàu tránh nhau."
+        },
+        "ko": {
+          "answer": "담당자는 역마다 도착 시각과 출발 시각을 선으로 이은 운행 도표를 펼쳐 열차가 교행하는 곳을 확인했다."
+        },
+        "id": {
+          "answer": "Petugas membentangkan diagram perjalanan yang menghubungkan jam tiba dan berangkat di tiap stasiun untuk memeriksa tempat kereta berpapasan."
+        },
+        "th": {
+          "answer": "เจ้าหน้าที่กางแผนผังที่ลากเส้นเชื่อมเวลาเข้าและออกแต่ละสถานี เพื่อตรวจดูจุดที่รถไฟสวนกัน"
+        },
+        "hi": {
+          "answer": "प्रभारी ने हर स्टेशन के आगमन और प्रस्थान का समय रेखाओं से जोड़ने वाला चार्ट फैलाकर देखा कि ट्रेनें कहाँ एक-दूसरे को पार करेंगी।"
+        },
+        "bn": {
+          "answer": "দায়িত্বপ্রাপ্ত ব্যক্তি স্টেশনগুলোর আগমন ও প্রস্থানের সময় রেখা দিয়ে যুক্ত করা চার্টটি মেলে ধরে দেখলেন ট্রেন কোথায় একে অপরকে পার হবে।"
+        },
+        "my": {
+          "answer": "တာဝန်ခံက ဘူတာတစ်ခုစီရဲ့ ဆိုက်ချိန်နဲ့ ထွက်ချိန်ကို မျဉ်းနဲ့ ဆက်ထားတဲ့ ရထားပြေးဆွဲပုံဇယားကို ဖြန့်ပြီး ရထားတွေ ဆုံဖြတ်မယ့်နေရာကို စစ်ကြည့်တယ်။"
+        },
+        "zh": {
+          "answer": "负责人展开用线连接各站到发时刻的列车运行图，确认了列车交会的位置。"
+        },
+        "zh2": {
+          "answer": "負責人展開用線連線各站到發時刻的列車執行圖，確認了列車交會的位置。"
+        }
+      }
     },
     {
       "id": "N2-V-Y-0004",
@@ -88,7 +204,42 @@
       ],
       "targetId": "n2-v-619",
       "vocabId": "n2-v-619",
-      "stem": "公式"
+      "stem": "公式",
+      "i18n": {
+        "en": {
+          "answer": "The person in charge only expressed a personal opinion. The association has not made an official announcement about the matter yet."
+        },
+        "ne": {
+          "answer": "जिम्मेवार व्यक्तिले आफ्नो व्यक्तिगत राय मात्र भनेका हुन्। यसबारे सङ्घले अझै आधिकारिक घोषणा गरेको छैन।"
+        },
+        "vi": {
+          "answer": "Người phụ trách chỉ nêu ý kiến cá nhân. Hiệp hội chưa có thông báo chính thức về việc này."
+        },
+        "ko": {
+          "answer": "담당자가 개인 의견을 밝혔을 뿐, 이 건에 대해 협회의 공식 발표는 아직 없다."
+        },
+        "id": {
+          "answer": "Petugas itu hanya menyampaikan pendapat pribadi. Belum ada pengumuman resmi dari asosiasi."
+        },
+        "th": {
+          "answer": "ผู้รับผิดชอบเพียงแสดงความเห็นส่วนตัว สมาคมยังไม่ได้ประกาศเรื่องนี้อย่างเป็นทางการ"
+        },
+        "hi": {
+          "answer": "प्रभारी ने सिर्फ़ अपनी निजी राय दी है। संघ ने इस मामले में अभी कोई आधिकारिक घोषणा नहीं की है।"
+        },
+        "bn": {
+          "answer": "দায়িত্বপ্রাপ্ত ব্যক্তি শুধু ব্যক্তিগত মত দিয়েছেন। সমিতি এ বিষয়ে এখনও আনুষ্ঠানিক ঘোষণা দেয়নি।"
+        },
+        "my": {
+          "answer": "တာဝန်ခံက ကိုယ်ပိုင်အမြင် ပြောရုံပဲ။ ဒီကိစ္စနဲ့ပတ်သက်ပြီး အသင်းက တရားဝင် မကြေညာသေးဘူး။"
+        },
+        "zh": {
+          "answer": "负责人只是发表了个人意见，协会还没有就此事作出正式公告。"
+        },
+        "zh2": {
+          "answer": "負責人只是發表了個人意見，協會還沒有就此事作出正式公告。"
+        }
+      }
     },
     {
       "id": "N2-V-Y-0005",
@@ -109,7 +260,42 @@
       ],
       "targetId": "n2-v-650",
       "vocabId": "n2-v-650",
-      "stem": "「焦がす」の使い方として最もよいものを選びなさい。"
+      "stem": "「焦がす」の使い方として最もよいものを選びなさい。",
+      "i18n": {
+        "en": {
+          "answer": "While talking, I forgot to turn down the heat and burned the onions at the bottom of the pot."
+        },
+        "ne": {
+          "answer": "कुराकानीमा मग्न हुँदा आगो कम गर्न बिर्सेँ र भाँडाको पिँधमा भएका प्याज डढे।"
+        },
+        "vi": {
+          "answer": "Mải trò chuyện, tôi quên vặn nhỏ lửa và làm cháy hành tây dưới đáy nồi."
+        },
+        "ko": {
+          "answer": "이야기에 빠져 불을 줄이는 것을 잊고 냄비 바닥에 있던 양파를 태웠다."
+        },
+        "id": {
+          "answer": "Asyik mengobrol, saya lupa mengecilkan api dan membuat bawang bombai di dasar panci gosong."
+        },
+        "th": {
+          "answer": "ฉันคุยเพลินจนลืมหรี่ไฟ ทำให้หอมหัวใหญ่ที่ก้นหม้อไหม้"
+        },
+        "hi": {
+          "answer": "बातों में मैं आँच कम करना भूल गया और बर्तन की तली में पड़े प्याज़ जला बैठा।"
+        },
+        "bn": {
+          "answer": "কথায় মগ্ন হয়ে আঁচ কমাতে ভুলে গেলাম, ফলে হাঁড়ির তলার পেঁয়াজ পুড়ে গেল।"
+        },
+        "my": {
+          "answer": "စကားပြောနေရင်း မီးလျှော့ဖို့ မေ့သွားလို့ အိုးအောက်ခြေက ကြက်သွန်နီတွေ တူးသွားတယ်။"
+        },
+        "zh": {
+          "answer": "聊得入神，忘了把火调小，把锅底的洋葱烧焦了。"
+        },
+        "zh2": {
+          "answer": "聊得入神，忘了把火調小，把鍋底的洋蔥燒焦了。"
+        }
+      }
     },
     {
       "id": "N2-V-Y-0006",
@@ -130,7 +316,42 @@
       ],
       "targetId": "n2-v-1198",
       "vocabId": "n2-v-1198",
-      "stem": "「ついで」の使い方として最もよいものを選びなさい。"
+      "stem": "「ついで」の使い方として最もよいものを選びなさい。",
+      "i18n": {
+        "en": {
+          "answer": "While I was out returning a book at the library, I stopped at the post office next door and bought a few stamps."
+        },
+        "ne": {
+          "answer": "पुस्तकालयमा किताब फिर्ता गर्ने सिलसिलामा छेउको हुलाकमा पसेर केही टिकट किनेर ल्याएँ।"
+        },
+        "vi": {
+          "answer": "Nhân lúc đi trả sách ở thư viện, tôi ghé bưu điện bên cạnh mua vài con tem."
+        },
+        "ko": {
+          "answer": "도서관에 책을 반납하러 간 김에 옆 우체국에 들러 우표를 몇 장 샀다."
+        },
+        "id": {
+          "answer": "Sekalian mengembalikan buku ke perpustakaan, saya mampir ke kantor pos di sebelahnya dan membeli beberapa perangko."
+        },
+        "th": {
+          "answer": "ไหน ๆ ไปคืนหนังสือที่ห้องสมุดแล้ว ฉันก็แวะไปรษณีย์ข้าง ๆ ซื้อแสตมป์มาสองสามดวง"
+        },
+        "hi": {
+          "answer": "पुस्तकालय में किताब लौटाने गया तो साथ ही बगल के डाकघर से कुछ टिकट भी ख़रीद लाया।"
+        },
+        "bn": {
+          "answer": "গ্রন্থাগারে বই ফেরত দিতে গিয়ে পাশের ডাকঘর থেকে কয়েকটি ডাকটিকিটও কিনে আনলাম।"
+        },
+        "my": {
+          "answer": "စာကြည့်တိုက်မှာ စာအုပ်ပြန်အပ်ရင်း ဘေးက စာတိုက်ဝင်ပြီး တံဆိပ်ခေါင်းတချို့ ဝယ်လာတယ်။"
+        },
+        "zh": {
+          "answer": "我去图书馆还书时，顺便到隔壁邮局买了几张邮票。"
+        },
+        "zh2": {
+          "answer": "我去圖書館還書時，順便到隔壁郵局買了幾張郵票。"
+        }
+      }
     },
     {
       "id": "N2-V-Y-0007",
@@ -151,7 +372,42 @@
       ],
       "targetId": "n2-v-1049",
       "vocabId": "n2-v-1049",
-      "stem": "「増減」の使い方として最もよいものを選びなさい。"
+      "stem": "「増減」の使い方として最もよいものを選びなさい。",
+      "i18n": {
+        "en": {
+          "answer": "We adjusted next week's staffing according to changes in the number of orders."
+        },
+        "ne": {
+          "answer": "अर्डरको सङ्ख्या घटबढ भएअनुसार हामीले अर्को साता काम गर्ने कामदारको सङ्ख्या मिलायौँ।"
+        },
+        "vi": {
+          "answer": "Chúng tôi điều chỉnh số công nhân làm việc tuần sau theo mức tăng giảm đơn hàng."
+        },
+        "ko": {
+          "answer": "주문량의 증감에 맞추어 다음 주에 일할 작업자의 수를 조정했다."
+        },
+        "id": {
+          "answer": "Kami menyesuaikan jumlah pekerja minggu berikutnya dengan naik turunnya jumlah pesanan."
+        },
+        "th": {
+          "answer": "เราปรับจำนวนคนทำงานในสัปดาห์หน้าให้เข้ากับจำนวนคำสั่งซื้อที่เพิ่มขึ้นหรือลดลง"
+        },
+        "hi": {
+          "answer": "ऑर्डर की संख्या में बढ़ोतरी या कमी के हिसाब से हमने अगले हफ़्ते काम करने वाले कर्मचारियों की संख्या बदली।"
+        },
+        "bn": {
+          "answer": "অর্ডারের সংখ্যা বাড়া-কমার সঙ্গে মিলিয়ে পরের সপ্তাহের কর্মীসংখ্যা ঠিক করলাম।"
+        },
+        "my": {
+          "answer": "အော်ဒါ အရေအတွက် အတိုးအလျော့နဲ့အညီ နောက်တစ်ပတ် အလုပ်ဆင်းမယ့် အလုပ်သမားဦးရေကို ညှိလိုက်တယ်။"
+        },
+        "zh": {
+          "answer": "我们根据订单数量的增减，调整了下周上班的工人人数。"
+        },
+        "zh2": {
+          "answer": "我們根據訂單數量的增減，調整了下週上班的工人人數。"
+        }
+      }
     },
     {
       "id": "N2-V-Y-0008",
@@ -172,7 +428,42 @@
       ],
       "targetId": "n2-v-1250",
       "vocabId": "n2-v-1250",
-      "stem": "「手首」の使い方として最もよいものを選びなさい。"
+      "stem": "「手首」の使い方として最もよいものを選びなさい。",
+      "i18n": {
+        "en": {
+          "answer": "I twisted my wrist while lifting a heavy shelf."
+        },
+        "ne": {
+          "answer": "गह्रौँ तखता उचाल्दा मेरो नाडी मर्कियो।"
+        },
+        "vi": {
+          "answer": "Tôi bị trẹo cổ tay khi nhấc một cái kệ nặng."
+        },
+        "ko": {
+          "answer": "무거운 선반을 들어 올리다가 손목을 삐었다."
+        },
+        "id": {
+          "answer": "Pergelangan tangan saya terkilir saat mengangkat rak yang berat."
+        },
+        "th": {
+          "answer": "ฉันข้อมือเคล็ดตอนยกชั้นวางหนัก ๆ"
+        },
+        "hi": {
+          "answer": "भारी शेल्फ़ उठाते समय मेरी कलाई मुड़ गई।"
+        },
+        "bn": {
+          "answer": "ভারী তাক তোলার সময় আমার কবজি মচকে গেল।"
+        },
+        "my": {
+          "answer": "လေးတဲ့ စင်ကို မလိုက်တုန်း လက်ကောက်ဝတ် လိမ်သွားတယ်။"
+        },
+        "zh": {
+          "answer": "抬起沉重的架子时，我扭伤了手腕。"
+        },
+        "zh2": {
+          "answer": "抬起沉重的架子時，我扭傷了手腕。"
+        }
+      }
     },
     {
       "id": "N2-V-Y-0009",
@@ -193,7 +484,42 @@
       ],
       "targetId": "n2-v-1716",
       "vocabId": "n2-v-1716",
-      "stem": "「見詰める」の使い方として最もよいものを選びなさい。"
+      "stem": "「見詰める」の使い方として最もよいものを選びなさい。",
+      "i18n": {
+        "en": {
+          "answer": "I looked intently at the other person's face while waiting for an answer."
+        },
+        "ne": {
+          "answer": "जवाफ पर्खँदै मैले अर्को व्यक्तिको अनुहार एकटक हेरेँ।"
+        },
+        "vi": {
+          "answer": "Trong lúc chờ câu trả lời, tôi nhìn chăm chú vào mặt người kia."
+        },
+        "ko": {
+          "answer": "답을 기다리며 상대의 얼굴을 뚫어지게 바라봤다."
+        },
+        "id": {
+          "answer": "Sambil menunggu jawaban, saya menatap wajah lawan bicara."
+        },
+        "th": {
+          "answer": "ระหว่างรอคำตอบ ฉันจ้องหน้าอีกฝ่าย"
+        },
+        "hi": {
+          "answer": "जवाब का इंतज़ार करते हुए मैंने सामने वाले के चेहरे को ध्यान से देखा।"
+        },
+        "bn": {
+          "answer": "উত্তরের অপেক্ষায় আমি অপর ব্যক্তির মুখের দিকে স্থির দৃষ্টিতে তাকিয়ে রইলাম।"
+        },
+        "my": {
+          "answer": "အဖြေကို စောင့်ရင်း တစ်ဖက်လူရဲ့ မျက်နှာကို စိုက်ကြည့်ခဲ့တယ်။"
+        },
+        "zh": {
+          "answer": "等候答复时，我凝视着对方的脸。"
+        },
+        "zh2": {
+          "answer": "等候答覆時，我凝視著對方的臉。"
+        }
+      }
     },
     {
       "id": "N2-V-Y-0010",
@@ -214,7 +540,42 @@
       ],
       "targetId": "n2-v-657",
       "vocabId": "n2-v-657",
-      "stem": "「心当たり」の使い方として最もよいものを選びなさい。"
+      "stem": "「心当たり」の使い方として最もよいものを選びなさい。",
+      "i18n": {
+        "en": {
+          "answer": "I recognized the charm on the key I had found, so I told the station attendant I had an idea who owned it."
+        },
+        "ne": {
+          "answer": "भेटेको साँचोको सजावट चिनेँ, त्यसैले मालिक को हुन सक्छ थाहा छ भनेर स्टेसनका कर्मचारीलाई भनेँ।"
+        },
+        "vi": {
+          "answer": "Tôi nhận ra vật trang trí trên chiếc chìa khóa nhặt được nên báo với nhân viên nhà ga rằng tôi đoán được chủ nhân là ai."
+        },
+        "ko": {
+          "answer": "주운 열쇠의 장식이 낯익어 주인이 누군지 짐작이 간다고 역무원에게 말했다."
+        },
+        "id": {
+          "answer": "Saya mengenali hiasan pada kunci yang saya temukan, jadi saya memberi tahu petugas stasiun bahwa saya mungkin tahu siapa pemiliknya."
+        },
+        "th": {
+          "answer": "ฉันจำเครื่องประดับบนกุญแจที่เก็บได้จึงบอกเจ้าหน้าที่สถานีว่าพอเดาได้ว่าเจ้าของเป็นใคร"
+        },
+        "hi": {
+          "answer": "मिली हुई चाबी की सजावट जानी-पहचानी लगी, इसलिए मैंने स्टेशन कर्मचारी से कहा कि मुझे उसके मालिक का अंदाज़ा है।"
+        },
+        "bn": {
+          "answer": "কুড়িয়ে পাওয়া চাবির সাজটা চেনা লাগল, তাই স্টেশন কর্মীকে বললাম, মালিক কে হতে পারেন তা আন্দাজ করতে পারছি।"
+        },
+        "my": {
+          "answer": "ကောက်ရတဲ့ သော့က အဆင်တန်ဆာကို မှတ်မိလို့ ပိုင်ရှင် ဘယ်သူဖြစ်နိုင်လဲ သိသလိုပဲလို့ ဘူတာဝန်ထမ်းကို ပြောခဲ့တယ်။"
+        },
+        "zh": {
+          "answer": "我认得捡到的钥匙上的挂饰，于是告诉车站工作人员，我大概知道失主是谁。"
+        },
+        "zh2": {
+          "answer": "我認得撿到的鑰匙上的掛飾，於是告訴車站工作人員，我大概知道失主是誰。"
+        }
+      }
     },
     {
       "id": "N2-V-Y-0011",
@@ -255,7 +616,42 @@
         }
       ],
       "vocabId": "n2-v-569",
-      "stem": "外科"
+      "stem": "外科",
+      "i18n": {
+        "en": {
+          "answer": "I broke my arm and was examined in the hospital's surgical department."
+        },
+        "ne": {
+          "answer": "हात भाँचिएकाले अस्पतालको शल्यचिकित्सा विभागमा जँचाएँ।"
+        },
+        "vi": {
+          "answer": "Vì bị gãy tay, tôi đến khoa ngoại của bệnh viện để khám."
+        },
+        "ko": {
+          "answer": "팔이 부러져 병원 외과에서 진료를 받았다."
+        },
+        "id": {
+          "answer": "Lengan saya patah, jadi saya diperiksa di bagian bedah rumah sakit."
+        },
+        "th": {
+          "answer": "แขนหักจึงไปตรวจที่แผนกศัลยกรรมของโรงพยาบาล"
+        },
+        "hi": {
+          "answer": "बाँह टूटने पर मैंने अस्पताल के शल्य विभाग में जाँच करवाई।"
+        },
+        "bn": {
+          "answer": "হাত ভাঙায় হাসপাতালের অস্ত্রোপচার বিভাগে দেখালাম।"
+        },
+        "my": {
+          "answer": "လက်ကျိုးသွားလို့ ဆေးရုံ ခွဲစိတ်ဌာနမှာ သွားပြခဲ့တယ်။"
+        },
+        "zh": {
+          "answer": "我手臂骨折，到医院外科看了病。"
+        },
+        "zh2": {
+          "answer": "我手臂骨折，到醫院外科看了病。"
+        }
+      }
     },
     {
       "id": "N2-V-Y-0012",
@@ -296,7 +692,42 @@
         }
       ],
       "vocabId": "n2-v-944",
-      "stem": "水滴"
+      "stem": "水滴",
+      "i18n": {
+        "en": {
+          "answer": "I wiped the droplets off the surface of the cold glass."
+        },
+        "ne": {
+          "answer": "चिसो सिसाको सतहमा बसेका पानीका थोपा पुछेँ।"
+        },
+        "vi": {
+          "answer": "Tôi lau những giọt nước đọng trên bề mặt kính lạnh."
+        },
+        "ko": {
+          "answer": "차가운 유리 표면에 맺힌 물방울을 닦았다."
+        },
+        "id": {
+          "answer": "Saya mengelap tetesan air pada permukaan kaca yang dingin."
+        },
+        "th": {
+          "answer": "ฉันเช็ดหยดน้ำที่เกาะผิวกระจกเย็น"
+        },
+        "hi": {
+          "answer": "मैंने ठंडे शीशे की सतह पर जमी पानी की बूँदें पोंछीं।"
+        },
+        "bn": {
+          "answer": "ঠান্ডা কাচের গায়ে জমা পানির ফোঁটা মুছে দিলাম।"
+        },
+        "my": {
+          "answer": "အေးနေတဲ့ ဖန်မျက်နှာပြင်ပေါ်က ရေစက်တွေကို သုတ်လိုက်တယ်။"
+        },
+        "zh": {
+          "answer": "我擦掉了冰凉的玻璃表面凝结的水珠。"
+        },
+        "zh2": {
+          "answer": "我擦掉了冰涼的玻璃表面凝結的水珠。"
+        }
+      }
     },
     {
       "id": "N2-V-Y-0013",
@@ -337,7 +768,42 @@
         }
       ],
       "vocabId": "n2-v-1122",
-      "stem": "たちまち"
+      "stem": "たちまち",
+      "i18n": {
+        "en": {
+          "answer": "Driven by strong winds, the fire that started in the warehouse quickly spread through the town."
+        },
+        "ne": {
+          "answer": "तीव्र हावाले गर्दा गोदाममा लागेको आगो तुरुन्तै सहरभरि फैलियो।"
+        },
+        "vi": {
+          "answer": "Do gió mạnh, lửa bùng lên từ nhà kho nhanh chóng lan khắp thị trấn."
+        },
+        "ko": {
+          "answer": "강한 바람 탓에 창고에서 난 불이 순식간에 마을로 번졌다."
+        },
+        "id": {
+          "answer": "Karena angin kencang, api dari gudang cepat menyebar ke seluruh kota."
+        },
+        "th": {
+          "answer": "ลมแรงทำให้ไฟที่ไหม้โกดังลามเข้าสู่เมืองอย่างรวดเร็ว"
+        },
+        "hi": {
+          "answer": "तेज़ हवा से गोदाम में लगी आग देखते ही देखते कस्बे में फैल गई।"
+        },
+        "bn": {
+          "answer": "জোর বাতাসে গুদামের আগুন মুহূর্তে শহরে ছড়িয়ে পড়ল।"
+        },
+        "my": {
+          "answer": "လေပြင်းကြောင့် ဂိုဒေါင်က စတဲ့မီး မြို့ထဲကို ချက်ချင်း ပြန့်သွားတယ်။"
+        },
+        "zh": {
+          "answer": "仓库起火后，火借着强风很快蔓延到镇上。"
+        },
+        "zh2": {
+          "answer": "倉庫起火後，火藉著強風很快蔓延到鎮上。"
+        }
+      }
     },
     {
       "id": "N2-V-Y-0014",
@@ -378,7 +844,42 @@
         }
       ],
       "vocabId": "n2-v-631",
-      "stem": "交代"
+      "stem": "交代",
+      "i18n": {
+        "en": {
+          "answer": "At night, I'll have another staff member take over."
+        },
+        "ne": {
+          "answer": "राति अर्को कर्मचारीलाई जिम्मा लिन लगाउँछु।"
+        },
+        "vi": {
+          "answer": "Ban đêm, tôi sẽ nhờ một nhân viên khác thay ca."
+        },
+        "ko": {
+          "answer": "밤에는 다른 담당자에게 교대를 부탁한다."
+        },
+        "id": {
+          "answer": "Pada malam hari, saya akan meminta petugas lain menggantikan saya."
+        },
+        "th": {
+          "answer": "ตอนกลางคืนจะให้เจ้าหน้าที่คนอื่นมาเปลี่ยนเวร"
+        },
+        "hi": {
+          "answer": "रात में मैं किसी दूसरे कर्मचारी से ज़िम्मेदारी सँभालने को कहूँगा।"
+        },
+        "bn": {
+          "answer": "রাতে অন্য একজন কর্মীকে বদলি হিসেবে দায়িত্ব নিতে বলব।"
+        },
+        "my": {
+          "answer": "ညဘက်မှာ တခြားဝန်ထမ်းတစ်ယောက်ကို အစားထိုး တာဝန်ယူခိုင်းမယ်။"
+        },
+        "zh": {
+          "answer": "晚上会请另一名工作人员来替班。"
+        },
+        "zh2": {
+          "answer": "晚上會請另一名工作人員來替班。"
+        }
+      }
     },
     {
       "id": "N2-V-Y-0015",
@@ -419,7 +920,42 @@
         }
       ],
       "vocabId": "n2-v-1099",
-      "stem": "体積"
+      "stem": "体積",
+      "i18n": {
+        "en": {
+          "answer": "You can calculate the box's volume from its length, width, and height."
+        },
+        "ne": {
+          "answer": "यो बाकसको आयतन लम्बाइ, चौडाइ र उचाइबाट निकाल्न सकिन्छ।"
+        },
+        "vi": {
+          "answer": "Có thể tính thể tích hộp từ chiều dài, chiều rộng và chiều cao."
+        },
+        "ko": {
+          "answer": "이 상자의 부피는 가로, 세로, 높이로 구할 수 있다."
+        },
+        "id": {
+          "answer": "Volume kotak ini dapat dihitung dari panjang, lebar, dan tingginya."
+        },
+        "th": {
+          "answer": "คำนวณปริมาตรกล่องนี้ได้จากความยาว ความกว้าง และความสูง"
+        },
+        "hi": {
+          "answer": "इस डिब्बे का आयतन उसकी लंबाई, चौड़ाई और ऊँचाई से निकाला जा सकता है।"
+        },
+        "bn": {
+          "answer": "বাক্সটির দৈর্ঘ্য, প্রস্থ ও উচ্চতা থেকে আয়তন বের করা যায়।"
+        },
+        "my": {
+          "answer": "ဒီသေတ္တာရဲ့ ထုထည်ကို အလျား၊ အနံနဲ့ အမြင့်ကနေ တွက်နိုင်တယ်။"
+        },
+        "zh": {
+          "answer": "这个盒子的体积可以根据长、宽、高计算出来。"
+        },
+        "zh2": {
+          "answer": "這個盒子的體積可以根據長、寬、高計算出來。"
+        }
+      }
     },
     {
       "id": "N2-V-Y-0016",
@@ -460,7 +996,42 @@
         }
       ],
       "vocabId": "n2-v-245",
-      "stem": "売れ行き"
+      "stem": "売れ行き",
+      "i18n": {
+        "en": {
+          "answer": "The new product sold well, so we ordered more the following week."
+        },
+        "ne": {
+          "answer": "नयाँ सामान राम्ररी बिकेकाले त्यसपछिको साता फेरि मगायौँ।"
+        },
+        "vi": {
+          "answer": "Sản phẩm mới bán chạy nên tuần sau chúng tôi đặt thêm."
+        },
+        "ko": {
+          "answer": "새 상품이 잘 팔려 다음 주에 다시 주문했다."
+        },
+        "id": {
+          "answer": "Produk baru itu laris, jadi kami memesannya lagi pada minggu berikutnya."
+        },
+        "th": {
+          "answer": "สินค้าใหม่ขายดี เราจึงสั่งเพิ่มในสัปดาห์ถัดไป"
+        },
+        "hi": {
+          "answer": "नया उत्पाद ख़ूब बिका, इसलिए अगले हफ़्ते हमने फिर ऑर्डर दिया।"
+        },
+        "bn": {
+          "answer": "নতুন পণ্যটি ভালো বিক্রি হওয়ায় পরের সপ্তাহে আবার অর্ডার দিলাম।"
+        },
+        "my": {
+          "answer": "ပစ္စည်းအသစ် ရောင်းကောင်းလို့ နောက်တစ်ပတ်မှာ ထပ်မှာခဲ့တယ်။"
+        },
+        "zh": {
+          "answer": "新品卖得很好，我们下一周又订了一批。"
+        },
+        "zh2": {
+          "answer": "新品賣得很好，我們下一週又訂了一批。"
+        }
+      }
     },
     {
       "id": "N2-V-Y-0017",
@@ -501,7 +1072,42 @@
         }
       ],
       "vocabId": "n2-v-427",
-      "stem": "加熱"
+      "stem": "加熱",
+      "i18n": {
+        "en": {
+          "answer": "I heated the meat thoroughly, all the way through to the center."
+        },
+        "ne": {
+          "answer": "मैले मासुको सतह मात्र होइन, भित्रसम्म राम्ररी तताएँ।"
+        },
+        "vi": {
+          "answer": "Tôi làm nóng kỹ cả bề mặt lẫn phần bên trong miếng thịt."
+        },
+        "ko": {
+          "answer": "고기를 겉뿐만 아니라 속까지 충분히 가열했다."
+        },
+        "id": {
+          "answer": "Saya memanaskan daging hingga matang sampai ke bagian dalam, bukan hanya permukaannya."
+        },
+        "th": {
+          "answer": "ฉันให้ความร้อนแก่เนื้อจนทั่วถึงทั้งด้านนอกและด้านใน"
+        },
+        "hi": {
+          "answer": "मैंने मांस को ऊपर से ही नहीं, अंदर तक अच्छी तरह गरम किया।"
+        },
+        "bn": {
+          "answer": "মাংস শুধু ওপর থেকে নয়, ভেতর পর্যন্ত ভালোভাবে গরম করলাম।"
+        },
+        "my": {
+          "answer": "အသားရဲ့ အပြင်ပဲမက အတွင်းထိ လုံလောက်အောင် အပူပေးခဲ့တယ်။"
+        },
+        "zh": {
+          "answer": "我不光加热了肉的表面，还充分加热到了内部。"
+        },
+        "zh2": {
+          "answer": "我不光加熱了肉的表面，還充分加熱到了內部。"
+        }
+      }
     },
     {
       "id": "N2-V-Y-0018",
@@ -542,7 +1148,42 @@
         }
       ],
       "vocabId": "n2-v-554",
-      "stem": "くれぐれも"
+      "stem": "くれぐれも",
+      "i18n": {
+        "en": {
+          "answer": "Please be especially careful where you step."
+        },
+        "ne": {
+          "answer": "हिँड्दा पाइला कहाँ राख्नुहुन्छ, विशेष ध्यान दिनुहोस्।"
+        },
+        "vi": {
+          "answer": "Khi đi, xin hết sức cẩn thận chú ý dưới chân."
+        },
+        "ko": {
+          "answer": "걸을 때 발밑에 각별히 주의해 주세요."
+        },
+        "id": {
+          "answer": "Saat berjalan, harap benar-benar memperhatikan pijakan Anda."
+        },
+        "th": {
+          "answer": "โปรดระมัดระวังพื้นตรงที่เหยียบขณะเดินเป็นพิเศษ"
+        },
+        "hi": {
+          "answer": "चलते समय अपने पैरों के नीचे ख़ास ध्यान दें।"
+        },
+        "bn": {
+          "answer": "হাঁটার সময় কোথায় পা ফেলছেন, সে দিকে বিশেষভাবে খেয়াল রাখবেন।"
+        },
+        "my": {
+          "answer": "လမ်းလျှောက်တဲ့အခါ ခြေထောက်အောက်ကို အထူး သတိထားပါ။"
+        },
+        "zh": {
+          "answer": "行走时请务必留意脚下。"
+        },
+        "zh2": {
+          "answer": "行走時請務必留意腳下。"
+        }
+      }
     },
     {
       "id": "N2-V-Y-0019",
@@ -583,7 +1224,42 @@
         }
       ],
       "vocabId": "n2-v-632",
-      "stem": "耕地"
+      "stem": "耕地",
+      "i18n": {
+        "en": {
+          "answer": "Cultivated fields spread out at the foot of the mountain."
+        },
+        "ne": {
+          "answer": "पहाडको फेदीमा बाली लगाइने खेतीयोग्य जमिन फैलिएको छ।"
+        },
+        "vi": {
+          "answer": "Đất canh tác trồng hoa màu trải rộng dưới chân núi."
+        },
+        "ko": {
+          "answer": "산기슭에 작물을 기르는 경작지가 펼쳐져 있다."
+        },
+        "id": {
+          "answer": "Lahan untuk bercocok tanam terbentang di kaki gunung."
+        },
+        "th": {
+          "answer": "พื้นที่เพาะปลูกแผ่กว้างอยู่บริเวณเชิงเขา"
+        },
+        "hi": {
+          "answer": "पहाड़ की तलहटी में फ़सल उगाने की ज़मीन फैली हुई है।"
+        },
+        "bn": {
+          "answer": "পাহাড়ের পাদদেশে ফসল ফলানোর চাষের জমি বিস্তৃত।"
+        },
+        "my": {
+          "answer": "တောင်ခြေမှာ သီးနှံစိုက်တဲ့ စိုက်ခင်းတွေ ကျယ်ပြန့်နေတယ်။"
+        },
+        "zh": {
+          "answer": "山脚下是一片片种植农作物的耕地。"
+        },
+        "zh2": {
+          "answer": "山腳下是一片片種植農作物的耕地。"
+        }
+      }
     },
     {
       "id": "N2-V-Y-0020",
@@ -624,7 +1300,42 @@
         }
       ],
       "vocabId": "n2-v-764",
-      "stem": "持参"
+      "stem": "持参",
+      "i18n": {
+        "en": {
+          "answer": "When coming to the venue, bring a license to verify your identity."
+        },
+        "ne": {
+          "answer": "कार्यक्रमस्थलमा आउँदा आफ्नो पहिचान पुष्टि गर्न प्रयोग हुने अनुमतिपत्र ल्याउनुहोस्।"
+        },
+        "vi": {
+          "answer": "Khi đến địa điểm tổ chức, hãy mang theo giấy phép dùng để xác minh danh tính của mình."
+        },
+        "ko": {
+          "answer": "행사장에 올 때 본인 확인에 쓸 면허증을 지참한다."
+        },
+        "id": {
+          "answer": "Saat datang ke lokasi, bawalah kartu lisensi untuk verifikasi identitas."
+        },
+        "th": {
+          "answer": "เมื่อมาถึงงาน ให้นำใบอนุญาตที่ใช้ยืนยันตัวตนมาด้วย"
+        },
+        "hi": {
+          "answer": "कार्यक्रम स्थल पर आते समय अपनी पहचान सत्यापित करने वाला लाइसेंस साथ लाएँ।"
+        },
+        "bn": {
+          "answer": "অনুষ্ঠানস্থলে আসার সময় নিজের পরিচয় যাচাইয়ের জন্য লাইসেন্স সঙ্গে আনবেন।"
+        },
+        "my": {
+          "answer": "ပွဲနေရာကို လာတဲ့အခါ ကိုယ့်အထောက်အထား စစ်ဖို့ သုံးမယ့် လိုင်စင် ယူလာပါ။"
+        },
+        "zh": {
+          "answer": "来会场时，请带上用于核验本人身份的执照。"
+        },
+        "zh2": {
+          "answer": "來會場時，請帶上用於核驗本人身份的執照。"
+        }
+      }
     },
     {
       "id": "N2-V-Y-0021",
@@ -665,7 +1376,42 @@
         }
       ],
       "vocabId": "n2-v-377",
-      "stem": "角度"
+      "stem": "角度",
+      "i18n": {
+        "en": {
+          "answer": "I stayed in the same spot but changed the angle of the photo."
+        },
+        "ne": {
+          "answer": "उही ठाउँबाट फोटो खिच्ने कोण बदलेँ।"
+        },
+        "vi": {
+          "answer": "Tôi đổi góc chụp ảnh dù vẫn đứng ở cùng một chỗ."
+        },
+        "ko": {
+          "answer": "같은 장소에서 사진을 찍는 각도를 바꿨다."
+        },
+        "id": {
+          "answer": "Saya tetap di tempat yang sama, tetapi mengubah sudut pengambilan foto."
+        },
+        "th": {
+          "answer": "ฉันเปลี่ยนมุมถ่ายภาพจากจุดเดิม"
+        },
+        "hi": {
+          "answer": "मैं उसी जगह पर रहा लेकिन तस्वीर लेने का कोण बदल दिया।"
+        },
+        "bn": {
+          "answer": "একই জায়গায় থেকে ছবি তোলার কোণ বদলালাম।"
+        },
+        "my": {
+          "answer": "နေရာတစ်ခုတည်းကနေ ဓာတ်ပုံရိုက်တဲ့ ထောင့်ကို ပြောင်းခဲ့တယ်။"
+        },
+        "zh": {
+          "answer": "我在同一地点改变了拍照的角度。"
+        },
+        "zh2": {
+          "answer": "我在同一地點改變了拍照的角度。"
+        }
+      }
     },
     {
       "id": "N2-V-Y-0022",
@@ -706,7 +1452,42 @@
         }
       ],
       "vocabId": "n2-v-1058",
-      "stem": "送別"
+      "stem": "送別",
+      "i18n": {
+        "en": {
+          "answer": "We held a farewell party for a senior colleague who was being transferred far away."
+        },
+        "ne": {
+          "answer": "टाढा सरुवा हुने वरिष्ठ सहकर्मीका लागि बिदाइ कार्यक्रम गर्‍यौँ।"
+        },
+        "vi": {
+          "answer": "Chúng tôi tổ chức tiệc chia tay người đồng nghiệp đi trước sắp chuyển công tác đến nơi xa."
+        },
+        "ko": {
+          "answer": "멀리 발령받은 선배를 위해 송별회를 열었다."
+        },
+        "id": {
+          "answer": "Kami mengadakan pesta perpisahan untuk senior yang akan dipindahkan ke tempat jauh."
+        },
+        "th": {
+          "answer": "เราจัดงานเลี้ยงอำลาให้รุ่นพี่ที่กำลังย้ายไปทำงานไกล"
+        },
+        "hi": {
+          "answer": "दूर तबादला होने वाले वरिष्ठ सहकर्मी के लिए विदाई समारोह रखा।"
+        },
+        "bn": {
+          "answer": "দূরে বদলি হওয়া জ্যেষ্ঠ সহকর্মীর জন্য বিদায়ের আয়োজন করলাম।"
+        },
+        "my": {
+          "answer": "အဝေးကို ပြောင်းရွှေ့ရမယ့် အထက်တန်းလုပ်ဖော်ကိုင်ဖက်အတွက် နှုတ်ဆက်ပွဲ ကျင်းပခဲ့တယ်။"
+        },
+        "zh": {
+          "answer": "我们为调到远方的前辈举办了送别会。"
+        },
+        "zh2": {
+          "answer": "我們為調到遠方的前輩舉辦了送別會。"
+        }
+      }
     },
     {
       "id": "N2-V-Y-0023",
@@ -747,7 +1528,42 @@
         }
       ],
       "vocabId": "n2-v-423",
-      "stem": "課程"
+      "stem": "課程",
+      "i18n": {
+        "en": {
+          "answer": "I completed the university's specialist program ahead of schedule."
+        },
+        "ne": {
+          "answer": "विश्वविद्यालयको विशेष पाठ्यक्रम तोकिएको समयभन्दा चाँडै पूरा गरेँ।"
+        },
+        "vi": {
+          "answer": "Tôi hoàn thành chương trình chuyên ngành ở đại học sớm hơn dự kiến."
+        },
+        "ko": {
+          "answer": "대학의 전문 과정을 예정보다 빨리 수료했다."
+        },
+        "id": {
+          "answer": "Saya menyelesaikan program spesialisasi di universitas lebih cepat dari jadwal."
+        },
+        "th": {
+          "answer": "ฉันเรียนจบหลักสูตรเฉพาะทางที่มหาวิทยาลัยเร็วกว่ากำหนด"
+        },
+        "hi": {
+          "answer": "मैंने विश्वविद्यालय का विशेष पाठ्यक्रम तय समय से पहले पूरा कर लिया।"
+        },
+        "bn": {
+          "answer": "বিশ্ববিদ্যালয়ের বিশেষায়িত পাঠ্যক্রম নির্ধারিত সময়ের আগেই শেষ করলাম।"
+        },
+        "my": {
+          "answer": "တက္ကသိုလ်က အထူးပြုသင်တန်းကို သတ်မှတ်ချိန်ထက် စောပြီး ပြီးမြောက်ခဲ့တယ်။"
+        },
+        "zh": {
+          "answer": "我提前修完了大学的专业课程。"
+        },
+        "zh2": {
+          "answer": "我提前修完了大學的專業課程。"
+        }
+      }
     },
     {
       "id": "N2-V-Y-0024",
@@ -788,7 +1604,42 @@
         }
       ],
       "vocabId": "n2-v-887",
-      "stem": "消毒"
+      "stem": "消毒",
+      "i18n": {
+        "en": {
+          "answer": "I rinsed the wound with water and then disinfected it with an antiseptic."
+        },
+        "ne": {
+          "answer": "घाउलाई पानीले पखालेर औषधि लगाई निस्सङ्क्रमण गरेँ।"
+        },
+        "vi": {
+          "answer": "Tôi rửa vết thương bằng nước rồi sát trùng bằng thuốc."
+        },
+        "ko": {
+          "answer": "상처를 물로 씻은 뒤 약으로 소독했다."
+        },
+        "id": {
+          "answer": "Saya membilas luka dengan air lalu membersihkannya dengan antiseptik."
+        },
+        "th": {
+          "answer": "ฉันล้างแผลด้วยน้ำแล้วใช้ยาฆ่าเชื้อ"
+        },
+        "hi": {
+          "answer": "घाव को पानी से धोकर दवा से कीटाणुरहित किया।"
+        },
+        "bn": {
+          "answer": "ক্ষতটি পানি দিয়ে ধুয়ে ওষুধ দিয়ে জীবাণুমুক্ত করলাম।"
+        },
+        "my": {
+          "answer": "ဒဏ်ရာကို ရေနဲ့ဆေးပြီး ဆေးနဲ့ ပိုးသတ်ခဲ့တယ်။"
+        },
+        "zh": {
+          "answer": "我用水冲洗伤口，然后用药消毒。"
+        },
+        "zh2": {
+          "answer": "我用水沖洗傷口，然後用藥消毒。"
+        }
+      }
     },
     {
       "id": "N2-V-Y-0025",
@@ -829,7 +1680,42 @@
         }
       ],
       "vocabId": "n2-v-1021",
-      "stem": "せめて"
+      "stem": "せめて",
+      "i18n": {
+        "en": {
+          "answer": "Even if I can't finish everything, I'd like to get at least half done."
+        },
+        "ne": {
+          "answer": "सबै सक्न नसके पनि कम्तीमा आधा पूरा गर्न चाहन्छु।"
+        },
+        "vi": {
+          "answer": "Dù không làm được hết, tôi muốn hoàn thành ít nhất một nửa."
+        },
+        "ko": {
+          "answer": "전부 못 하더라도 적어도 절반은 끝내고 싶다."
+        },
+        "id": {
+          "answer": "Kalaupun tidak bisa menyelesaikan semuanya, saya ingin menuntaskan setidaknya separuh."
+        },
+        "th": {
+          "answer": "แม้ทำทั้งหมดไม่ได้ ฉันก็อยากทำให้เสร็จอย่างน้อยครึ่งหนึ่ง"
+        },
+        "hi": {
+          "answer": "भले ही सब पूरा न हो सके, मैं कम से कम आधा पूरा करना चाहता हूँ।"
+        },
+        "bn": {
+          "answer": "সব শেষ করতে না পারলেও অন্তত অর্ধেকটা শেষ করতে চাই।"
+        },
+        "my": {
+          "answer": "အားလုံး မပြီးနိုင်ရင်တောင် အနည်းဆုံး တစ်ဝက် ပြီးစေချင်တယ်။"
+        },
+        "zh": {
+          "answer": "就算做不完全部，我也想至少完成一半。"
+        },
+        "zh2": {
+          "answer": "就算做不完全部，我也想至少完成一半。"
+        }
+      }
     },
     {
       "id": "N2-V-Y-0026",
@@ -870,7 +1756,42 @@
         }
       ],
       "vocabId": "n2-v-502",
-      "stem": "給与"
+      "stem": "給与",
+      "i18n": {
+        "en": {
+          "answer": "The workers were paid at the end of the month."
+        },
+        "ne": {
+          "answer": "काम गरेका मानिसहरूलाई महिनाको अन्त्यमा तलब दिइयो।"
+        },
+        "vi": {
+          "answer": "Những người đã làm việc được trả lương vào cuối tháng."
+        },
+        "ko": {
+          "answer": "월말에 일한 사람들의 급여가 지급되었다."
+        },
+        "id": {
+          "answer": "Para pekerja menerima gaji pada akhir bulan."
+        },
+        "th": {
+          "answer": "เมื่อสิ้นเดือน มีการจ่ายเงินเดือนให้คนที่ทำงาน"
+        },
+        "hi": {
+          "answer": "महीने के अंत में काम करने वालों को वेतन दिया गया।"
+        },
+        "bn": {
+          "answer": "মাসের শেষে কর্মীদের বেতন দেওয়া হলো।"
+        },
+        "my": {
+          "answer": "လကုန်မှာ အလုပ်လုပ်ခဲ့သူတွေကို လစာ ပေးခဲ့တယ်။"
+        },
+        "zh": {
+          "answer": "月底给工作人员发了工资。"
+        },
+        "zh2": {
+          "answer": "月底給工作人員發了工資。"
+        }
+      }
     },
     {
       "id": "N2-V-Y-0027",
@@ -911,7 +1832,42 @@
         }
       ],
       "vocabId": "n2-v-1831",
-      "stem": "幼児"
+      "stem": "幼児",
+      "i18n": {
+        "en": {
+          "answer": "I made a picture book for young children who have not yet started school."
+        },
+        "ne": {
+          "answer": "विद्यालय जानुअघिका साना बालबालिकाका लागि चित्रपुस्तक बनाएँ।"
+        },
+        "vi": {
+          "answer": "Tôi làm một cuốn sách tranh dành cho trẻ nhỏ chưa vào học."
+        },
+        "ko": {
+          "answer": "입학 전 유아를 위한 그림책을 만들었다."
+        },
+        "id": {
+          "answer": "Saya membuat buku bergambar untuk anak usia prasekolah."
+        },
+        "th": {
+          "answer": "ฉันทำหนังสือภาพสำหรับเด็กเล็กที่ยังไม่เข้าโรงเรียน"
+        },
+        "hi": {
+          "answer": "मैंने स्कूल जाने से पहले की उम्र के बच्चों के लिए चित्रों वाली किताब बनाई।"
+        },
+        "bn": {
+          "answer": "স্কুলে ভর্তি হওয়ার আগের বয়সের ছোটদের জন্য ছবির বই বানালাম।"
+        },
+        "my": {
+          "answer": "ကျောင်းမတက်ရသေးတဲ့ ကလေးငယ်တွေအတွက် ရုပ်ပုံစာအုပ် လုပ်ခဲ့တယ်။"
+        },
+        "zh": {
+          "answer": "我给尚未入学的幼儿制作了一本图画书。"
+        },
+        "zh2": {
+          "answer": "我給尚未入學的幼兒製作了一本圖畫書。"
+        }
+      }
     },
     {
       "id": "N2-V-Y-0028",
@@ -952,7 +1908,42 @@
         }
       ],
       "vocabId": "n2-v-1304",
-      "stem": "溶かす"
+      "stem": "溶かす",
+      "i18n": {
+        "en": {
+          "answer": "I dissolved sugar in a cup of hot water."
+        },
+        "ne": {
+          "answer": "तातो पानी भएको गिलासमा चिनी हालेर घोलेँ।"
+        },
+        "vi": {
+          "answer": "Tôi cho đường vào cốc nước nóng rồi hòa tan."
+        },
+        "ko": {
+          "answer": "뜨거운 물이 든 컵에 설탕을 넣어 녹였다."
+        },
+        "id": {
+          "answer": "Saya melarutkan gula di dalam segelas air panas."
+        },
+        "th": {
+          "answer": "ฉันละลายน้ำตาลในแก้วที่ใส่น้ำร้อนไว้"
+        },
+        "hi": {
+          "answer": "मैंने गर्म पानी वाले गिलास में चीनी डालकर घोल दी।"
+        },
+        "bn": {
+          "answer": "গরম পানিভরা কাপে চিনি দিয়ে গুলে নিলাম।"
+        },
+        "my": {
+          "answer": "ရေနွေးပါတဲ့ ခွက်ထဲကို သကြားထည့်ပြီး ပျော်အောင်လုပ်ခဲ့တယ်။"
+        },
+        "zh": {
+          "answer": "我把糖放进盛有热水的杯子里，让它溶化。"
+        },
+        "zh2": {
+          "answer": "我把糖放進盛有熱水的杯子裡，讓它溶化。"
+        }
+      }
     },
     {
       "id": "N2-V-Y-0029",
@@ -993,7 +1984,42 @@
         }
       ],
       "vocabId": "n2-v-140",
-      "stem": "温まる"
+      "stem": "温まる",
+      "i18n": {
+        "en": {
+          "answer": "A hot bath warmed me up after I had gotten cold outside."
+        },
+        "ne": {
+          "answer": "तातो पानीमा नुहाउँदा बाहिर चिसिएको शरीर न्यानो भयो।"
+        },
+        "vi": {
+          "answer": "Tắm nước nóng làm ấm cơ thể đã bị lạnh khi ở ngoài trời."
+        },
+        "ko": {
+          "answer": "뜨거운 물로 목욕하니 밖에서 차가워졌던 몸이 따뜻해졌다."
+        },
+        "id": {
+          "answer": "Berendam di air panas menghangatkan tubuh yang kedinginan di luar."
+        },
+        "th": {
+          "answer": "พอแช่น้ำอุ่นจัด ร่างกายที่เย็นจากการอยู่ข้างนอกก็อุ่นขึ้น"
+        },
+        "hi": {
+          "answer": "गर्म पानी से नहाने पर बाहर ठंडा पड़ गया शरीर फिर गरम हो गया।"
+        },
+        "bn": {
+          "answer": "গরম পানিতে স্নান করতেই বাইরে ঠান্ডা হয়ে যাওয়া শরীরটা গরম হলো।"
+        },
+        "my": {
+          "answer": "ရေနွေးနဲ့ ရေချိုးတော့ အပြင်မှာ အေးလာတဲ့ ကိုယ်ခန္ဓာ နွေးသွားတယ်။"
+        },
+        "zh": {
+          "answer": "泡了个热水澡，在外面冻凉的身体暖和了起来。"
+        },
+        "zh2": {
+          "answer": "泡了個熱水澡，在外面凍涼的身體暖和了起來。"
+        }
+      }
     },
     {
       "id": "N2-V-Y-0030",
@@ -1034,7 +2060,42 @@
         }
       ],
       "vocabId": "n2-v-420",
-      "stem": "勝手に"
+      "stem": "勝手に",
+      "i18n": {
+        "en": {
+          "answer": "The child went into the room without permission, without asking the owner."
+        },
+        "ne": {
+          "answer": "बालकले कोठाको धनीलाई नसोधी आफूखुसी कोठामा पस्यो।"
+        },
+        "vi": {
+          "answer": "Đứa trẻ tự ý vào phòng mà không hỏi chủ phòng."
+        },
+        "ko": {
+          "answer": "아이는 주인에게 아무것도 묻지 않고 제멋대로 방에 들어갔다."
+        },
+        "id": {
+          "answer": "Anak itu masuk ke kamar seenaknya tanpa bertanya kepada pemiliknya."
+        },
+        "th": {
+          "answer": "เด็กเข้าไปในห้องโดยพลการโดยไม่ขออนุญาตเจ้าของ"
+        },
+        "hi": {
+          "answer": "बच्चा मालिक से पूछे बिना अपनी मर्ज़ी से कमरे में घुस गया।"
+        },
+        "bn": {
+          "answer": "মালিককে কিছু না জিজ্ঞেস করে শিশুটি নিজের ইচ্ছায় ঘরে ঢুকে গেল।"
+        },
+        "my": {
+          "answer": "ကလေးက အခန်းပိုင်ရှင်ကို မမေးဘဲ သူ့သဘောနဲ့ ဝင်သွားတယ်။"
+        },
+        "zh": {
+          "answer": "孩子没有问房间主人，就擅自进了房间。"
+        },
+        "zh2": {
+          "answer": "孩子沒有問房間主人，就擅自進了房間。"
+        }
+      }
     },
     {
       "id": "N2-V-Y-0031",
@@ -1075,7 +2136,42 @@
         }
       ],
       "vocabId": "n2-v-1633",
-      "stem": "防止"
+      "stem": "防止",
+      "i18n": {
+        "en": {
+          "answer": "I fitted a new lock to the window to prevent theft."
+        },
+        "ne": {
+          "answer": "चोरी रोक्न झ्यालमा नयाँ ताल्चा जडान गरेँ।"
+        },
+        "vi": {
+          "answer": "Tôi lắp khóa mới cho cửa sổ để chống trộm."
+        },
+        "ko": {
+          "answer": "도난을 막으려고 창문에 새 잠금장치를 달았다."
+        },
+        "id": {
+          "answer": "Saya memasang kunci baru pada jendela untuk mencegah pencurian."
+        },
+        "th": {
+          "answer": "ฉันติดกลอนใหม่ที่หน้าต่างเพื่อป้องกันการขโมย"
+        },
+        "hi": {
+          "answer": "चोरी रोकने के लिए मैंने खिड़की पर नया ताला लगाया।"
+        },
+        "bn": {
+          "answer": "চুরি ঠেকাতে জানালায় নতুন তালা লাগালাম।"
+        },
+        "my": {
+          "answer": "ခိုးယူမှုကို ကာကွယ်ဖို့ ပြတင်းပေါက်မှာ သော့ခလောက်အသစ် တပ်ခဲ့တယ်။"
+        },
+        "zh": {
+          "answer": "为了防盗，我给窗户装了一把新锁。"
+        },
+        "zh2": {
+          "answer": "為了防盜，我給窗戶裝了一把新鎖。"
+        }
+      }
     },
     {
       "id": "N2-V-Y-0032",
@@ -1116,7 +2212,42 @@
         }
       ],
       "vocabId": "n2-v-1566",
-      "stem": "蒸す"
+      "stem": "蒸す",
+      "i18n": {
+        "en": {
+          "answer": "I put a basket over a pot of water and steamed the fish."
+        },
+        "ne": {
+          "answer": "पानी भरिएको भाँडामाथि डोको राखेर माछा बाफमा पकाएँ।"
+        },
+        "vi": {
+          "answer": "Tôi đặt xửng lên trên nồi nước rồi hấp cá."
+        },
+        "ko": {
+          "answer": "물을 담은 냄비 위에 바구니를 놓고 생선을 쪘다."
+        },
+        "id": {
+          "answer": "Saya meletakkan keranjang di atas panci berisi air dan mengukus ikan."
+        },
+        "th": {
+          "answer": "ฉันวางตะกร้านึ่งไว้บนหม้อใส่น้ำแล้วนึ่งปลา"
+        },
+        "hi": {
+          "answer": "मैंने पानी भरे बर्तन पर टोकरी रखकर मछली भाप में पकाई।"
+        },
+        "bn": {
+          "answer": "পানিভরা হাঁড়ির ওপর ঝুড়ি বসিয়ে মাছ ভাপে রান্না করলাম।"
+        },
+        "my": {
+          "answer": "ရေထည့်ထားတဲ့ အိုးပေါ်မှာ ခြင်းတောင်းတင်ပြီး ငါးပေါင်းခဲ့တယ်။"
+        },
+        "zh": {
+          "answer": "我把蒸篮放在盛了水的锅上，蒸了鱼。"
+        },
+        "zh2": {
+          "answer": "我把蒸籃放在盛了水的鍋上，蒸了魚。"
+        }
+      }
     },
     {
       "id": "N2-V-Y-0033",
@@ -1157,7 +2288,42 @@
         }
       ],
       "vocabId": "n2-v-1607",
-      "stem": "分量"
+      "stem": "分量",
+      "i18n": {
+        "en": {
+          "answer": "I cut the amount of sugar in half."
+        },
+        "ne": {
+          "answer": "चिनीको मात्रा आधा बनाएँ।"
+        },
+        "vi": {
+          "answer": "Tôi giảm lượng đường xuống còn một nửa."
+        },
+        "ko": {
+          "answer": "설탕의 분량을 절반으로 줄였다."
+        },
+        "id": {
+          "answer": "Saya mengurangi jumlah gula menjadi setengah."
+        },
+        "th": {
+          "answer": "ฉันลดปริมาณน้ำตาลลงเหลือครึ่งหนึ่ง"
+        },
+        "hi": {
+          "answer": "मैंने चीनी की मात्रा आधी कर दी।"
+        },
+        "bn": {
+          "answer": "চিনির পরিমাণ অর্ধেক করে দিলাম।"
+        },
+        "my": {
+          "answer": "သကြားပမာဏကို တစ်ဝက် လျှော့လိုက်တယ်။"
+        },
+        "zh": {
+          "answer": "我把糖的用量减到了一半。"
+        },
+        "zh2": {
+          "answer": "我把糖的用量減到了一半。"
+        }
+      }
     },
     {
       "id": "N2-V-Y-0034",
@@ -1198,7 +2364,42 @@
         }
       ],
       "vocabId": "n2-v-1852",
-      "stem": "呼び出す"
+      "stem": "呼び出す",
+      "i18n": {
+        "en": {
+          "answer": "After noticing something had been left behind, I paged the customer over the store's loudspeaker."
+        },
+        "ne": {
+          "answer": "ग्राहकले सामान छुटाएको देखेपछि पसलको उद्घोषणामार्फत उनलाई बोलाएँ।"
+        },
+        "vi": {
+          "answer": "Thấy khách để quên đồ, tôi gọi khách qua loa thông báo của cửa hàng."
+        },
+        "ko": {
+          "answer": "두고 간 물건을 발견하고 매장 방송으로 손님을 불렀다."
+        },
+        "id": {
+          "answer": "Setelah melihat barang yang tertinggal, saya memanggil pelanggan lewat pengeras suara toko."
+        },
+        "th": {
+          "answer": "พอเห็นว่าลูกค้าลืมของ ฉันก็ประกาศเรียกลูกค้าทางเครื่องกระจายเสียงของร้าน"
+        },
+        "hi": {
+          "answer": "छूटा हुआ सामान देखकर मैंने दुकान के लाउडस्पीकर से ग्राहक को बुलाया।"
+        },
+        "bn": {
+          "answer": "ফেলে যাওয়া জিনিস চোখে পড়ায় দোকানের মাইকে ক্রেতাকে ডেকে পাঠালাম।"
+        },
+        "my": {
+          "answer": "မေ့ကျန်တဲ့ ပစ္စည်းကို သတိထားမိလို့ ဆိုင်ထဲ အသံချဲ့စက်ကနေ ဖောက်သည်ကို ခေါ်လိုက်တယ်။"
+        },
+        "zh": {
+          "answer": "发现有东西被落下后，我通过店内广播呼叫了那位顾客。"
+        },
+        "zh2": {
+          "answer": "發現有東西被落下後，我透過店內廣播呼叫了那位顧客。"
+        }
+      }
     },
     {
       "id": "N2-V-Y-0035",
@@ -1239,7 +2440,42 @@
         }
       ],
       "vocabId": "n2-v-477",
-      "stem": "着替える"
+      "stem": "着替える",
+      "i18n": {
+        "en": {
+          "answer": "I changed out of my rain-soaked clothes into clothes I had in my bag."
+        },
+        "ne": {
+          "answer": "पानीले भिजेका लुगा फेरेर झोलामा राखेका लुगा लगाएँ।"
+        },
+        "vi": {
+          "answer": "Tôi thay bộ quần áo ướt mưa bằng quần áo mang theo trong túi."
+        },
+        "ko": {
+          "answer": "비에 젖은 옷을 벗고 가방에 넣어 둔 옷으로 갈아입었다."
+        },
+        "id": {
+          "answer": "Saya mengganti pakaian yang basah karena hujan dengan pakaian yang ada di tas."
+        },
+        "th": {
+          "answer": "ฉันเปลี่ยนจากชุดที่เปียกฝนเป็นชุดที่เก็บไว้ในกระเป๋า"
+        },
+        "hi": {
+          "answer": "बारिश में भीगे कपड़े बदलकर मैंने थैले में रखे कपड़े पहन लिए।"
+        },
+        "bn": {
+          "answer": "বৃষ্টিতে ভেজা পোশাক বদলে ব্যাগে রাখা পোশাক পরলাম।"
+        },
+        "my": {
+          "answer": "မိုးစိုသွားတဲ့ အဝတ်ကို ချွတ်ပြီး အိတ်ထဲက အဝတ်နဲ့ လဲဝတ်ခဲ့တယ်။"
+        },
+        "zh": {
+          "answer": "我把被雨淋湿的衣服换成了放在包里的衣服。"
+        },
+        "zh2": {
+          "answer": "我把被雨淋溼的衣服換成了放在包裡的衣服。"
+        }
+      }
     },
     {
       "id": "N2-V-Y-0036",
@@ -1280,7 +2516,42 @@
         }
       ],
       "vocabId": "n2-v-880",
-      "stem": "商社"
+      "stem": "商社",
+      "i18n": {
+        "en": {
+          "answer": "My older sister works for a trading company that imports grain from overseas."
+        },
+        "ne": {
+          "answer": "मेरी दिदी विदेशबाट अन्न आयात गर्ने व्यापार कम्पनीमा काम गर्छिन्।"
+        },
+        "vi": {
+          "answer": "Chị tôi làm việc ở công ty thương mại nhập khẩu ngũ cốc từ nước ngoài."
+        },
+        "ko": {
+          "answer": "언니는 해외에서 곡물을 수입하는 무역 회사에 다닌다."
+        },
+        "id": {
+          "answer": "Kakak perempuan saya bekerja di perusahaan dagang yang mengimpor biji-bijian dari luar negeri."
+        },
+        "th": {
+          "answer": "พี่สาวฉันทำงานที่บริษัทการค้าที่นำเข้าธัญพืชจากต่างประเทศ"
+        },
+        "hi": {
+          "answer": "मेरी बड़ी बहन विदेशों से अनाज आयात करने वाली व्यापारिक कंपनी में काम करती है।"
+        },
+        "bn": {
+          "answer": "আমার বড় বোন বিদেশ থেকে শস্য আমদানি করে এমন একটি বাণিজ্য সংস্থায় কাজ করেন।"
+        },
+        "my": {
+          "answer": "အစ်မက နိုင်ငံခြားက သီးနှံစေ့တွေ တင်သွင်းတဲ့ ကုန်သွယ်ရေးကုမ္ပဏီမှာ အလုပ်လုပ်တယ်။"
+        },
+        "zh": {
+          "answer": "姐姐在一家从国外进口谷物的贸易公司工作。"
+        },
+        "zh2": {
+          "answer": "姐姐在一家從國外進口穀物的貿易公司工作。"
+        }
+      }
     },
     {
       "id": "N2-V-Y-0037",
@@ -1321,7 +2592,42 @@
         }
       ],
       "vocabId": "n2-v-278",
-      "stem": "おおざっぱ"
+      "stem": "おおざっぱ",
+      "i18n": {
+        "en": {
+          "answer": "First we'll make a rough plan, then decide the details of the costs later."
+        },
+        "ne": {
+          "answer": "पहिले मोटामोटी योजना बनाउँछौँ, अनि खर्चका विवरण पछि तय गर्छौँ।"
+        },
+        "vi": {
+          "answer": "Trước hết lập kế hoạch sơ bộ, còn chi tiết chi phí sẽ quyết định sau."
+        },
+        "ko": {
+          "answer": "먼저 대략적인 계획을 세우고 비용의 세부 사항은 나중에 정한다."
+        },
+        "id": {
+          "answer": "Pertama buat rencana garis besarnya, lalu tetapkan rincian biaya nanti."
+        },
+        "th": {
+          "answer": "วางแผนคร่าว ๆ ก่อน ส่วนรายละเอียดค่าใช้จ่ายค่อยตัดสินใจทีหลัง"
+        },
+        "hi": {
+          "answer": "पहले एक मोटी योजना बनाएँगे, खर्च की बारीकियाँ बाद में तय करेंगे।"
+        },
+        "bn": {
+          "answer": "প্রথমে মোটামুটি পরিকল্পনা করব, খরচের খুঁটিনাটি পরে ঠিক করব।"
+        },
+        "my": {
+          "answer": "ပထမဆုံး အကြမ်းဖျင်း အစီအစဉ် ဆွဲပြီး စရိတ်အသေးစိတ်ကို နောက်မှ ဆုံးဖြတ်မယ်။"
+        },
+        "zh": {
+          "answer": "先拟一个大致的计划，费用细节以后再定。"
+        },
+        "zh2": {
+          "answer": "先擬一個大致的計劃，費用細節以後再定。"
+        }
+      }
     },
     {
       "id": "N2-V-Y-0038",
@@ -1362,7 +2668,42 @@
         }
       ],
       "vocabId": "n2-v-1376",
-      "stem": "日時"
+      "stem": "日時",
+      "i18n": {
+        "en": {
+          "answer": "Please let me know once the date and time of the next meeting are set."
+        },
+        "ne": {
+          "answer": "अर्को बैठकको मिति र समय तय भएपछि खबर गर्नुहोस्।"
+        },
+        "vi": {
+          "answer": "Hãy báo cho tôi khi ngày giờ cuộc họp tiếp theo được ấn định."
+        },
+        "ko": {
+          "answer": "다음 회의 날짜와 시간이 정해지면 연락해 주세요."
+        },
+        "id": {
+          "answer": "Tolong beri tahu saya setelah tanggal dan jam rapat berikutnya ditentukan."
+        },
+        "th": {
+          "answer": "เมื่อกำหนดวันและเวลาประชุมครั้งต่อไปแล้ว โปรดแจ้งให้ฉันทราบ"
+        },
+        "hi": {
+          "answer": "अगली बैठक की तारीख़ और समय तय हो जाएँ तो कृपया मुझे बता दें।"
+        },
+        "bn": {
+          "answer": "পরের বৈঠকের তারিখ ও সময় ঠিক হলে আমাকে জানাবেন।"
+        },
+        "my": {
+          "answer": "နောက်အစည်းအဝေးရက်နဲ့ အချိန် သတ်မှတ်ပြီးရင် အသိပေးပါ။"
+        },
+        "zh": {
+          "answer": "下次会议的日期和时间定下来后，请通知我。"
+        },
+        "zh2": {
+          "answer": "下次會議的日期和時間定下來後，請通知我。"
+        }
+      }
     },
     {
       "id": "N2-V-Y-0039",
@@ -1403,7 +2744,42 @@
         }
       ],
       "vocabId": "n2-v-1651",
-      "stem": "干す"
+      "stem": "干す",
+      "i18n": {
+        "en": {
+          "answer": "I hung the freshly drained clothes outdoors where the air could pass through."
+        },
+        "ne": {
+          "answer": "भर्खर पानी तर्काएका कपडा हावा लाग्ने ठाउँमा बाहिर सुकाएँ।"
+        },
+        "vi": {
+          "answer": "Tôi phơi quần áo vừa vắt bớt nước ở ngoài trời, nơi có gió lùa qua."
+        },
+        "ko": {
+          "answer": "물기를 뺀 옷을 바람이 통하는 바깥에 널었다."
+        },
+        "id": {
+          "answer": "Saya menjemur pakaian yang baru ditiriskan di luar, di tempat yang terkena angin."
+        },
+        "th": {
+          "answer": "ฉันตากเสื้อผ้าที่เพิ่งสะเด็ดน้ำไว้ข้างนอกตรงที่ลมพัดผ่าน"
+        },
+        "hi": {
+          "answer": "जिन कपड़ों का पानी अभी निकाला था, उन्हें बाहर हवा लगने वाली जगह टाँगकर सुखाया।"
+        },
+        "bn": {
+          "answer": "পানি ঝরানো কাপড়গুলো বাইরে হাওয়া লাগে এমন জায়গায় মেলে দিলাম।"
+        },
+        "my": {
+          "answer": "ရေစစ်ထားခါစ အဝတ်တွေကို လေဝင်လေထွက်ကောင်းတဲ့ အပြင်မှာ လှန်းခဲ့တယ်။"
+        },
+        "zh": {
+          "answer": "我把刚沥过水的衣服晾在外面通风的地方。"
+        },
+        "zh2": {
+          "answer": "我把剛瀝過水的衣服晾在外面通風的地方。"
+        }
+      }
     },
     {
       "id": "N2-V-Y-0040",
@@ -1444,7 +2820,42 @@
         }
       ],
       "vocabId": "n2-v-1268",
-      "stem": "伝記"
+      "stem": "伝記",
+      "i18n": {
+        "en": {
+          "answer": "The child read a biography of the person who invented the airplane."
+        },
+        "ne": {
+          "answer": "बालकले हवाईजहाज आविष्कार गर्ने व्यक्तिको जीवनी पढ्यो।"
+        },
+        "vi": {
+          "answer": "Đứa trẻ đọc tiểu sử của người phát minh ra máy bay."
+        },
+        "ko": {
+          "answer": "아이는 비행기를 발명한 사람의 전기를 읽었다."
+        },
+        "id": {
+          "answer": "Anak itu membaca biografi penemu pesawat terbang."
+        },
+        "th": {
+          "answer": "เด็กอ่านชีวประวัติของผู้ประดิษฐ์เครื่องบิน"
+        },
+        "hi": {
+          "answer": "बच्चे ने हवाई जहाज़ के आविष्कारक की जीवनी पढ़ी।"
+        },
+        "bn": {
+          "answer": "শিশুটি উড়োজাহাজের উদ্ভাবকের জীবনী পড়ল।"
+        },
+        "my": {
+          "answer": "ကလေးက လေယာဉ် တီထွင်သူရဲ့ အတ္ထုပ္ပတ္တိကို ဖတ်ခဲ့တယ်။"
+        },
+        "zh": {
+          "answer": "孩子读了飞机发明者的传记。"
+        },
+        "zh2": {
+          "answer": "孩子讀了飛機發明者的傳記。"
+        }
+      }
     },
     {
       "id": "N2-V-Y-0041",
@@ -1485,7 +2896,42 @@
         }
       ],
       "vocabId": "n2-v-572",
-      "stem": "下車"
+      "stem": "下車",
+      "i18n": {
+        "en": {
+          "answer": "Yesterday I got off one stop before the terminus."
+        },
+        "ne": {
+          "answer": "हिजो अन्तिम स्टेसनभन्दा एक स्टेसनअघि ओर्लेँ।"
+        },
+        "vi": {
+          "answer": "Hôm qua tôi xuống xe ở trạm ngay trước bến cuối."
+        },
+        "ko": {
+          "answer": "어제 종점 바로 전 정류장에서 내렸다."
+        },
+        "id": {
+          "answer": "Kemarin saya turun satu pemberhentian sebelum terminal terakhir."
+        },
+        "th": {
+          "answer": "เมื่อวานฉันลงก่อนถึงสถานีปลายทางหนึ่งสถานี"
+        },
+        "hi": {
+          "answer": "कल मैं आख़िरी पड़ाव से एक पड़ाव पहले उतर गया।"
+        },
+        "bn": {
+          "answer": "গতকাল শেষ স্টপের ঠিক আগের স্টপে নেমেছিলাম।"
+        },
+        "my": {
+          "answer": "မနေ့က ဂိတ်ဆုံး မရောက်ခင် တစ်မှတ်တိုင်အလိုမှာ ဆင်းခဲ့တယ်။"
+        },
+        "zh": {
+          "answer": "昨天我在终点站的前一站下了车。"
+        },
+        "zh2": {
+          "answer": "昨天我在終點站的前一站下了車。"
+        }
+      }
     },
     {
       "id": "N2-V-Y-0042",
@@ -1526,7 +2972,42 @@
         }
       ],
       "vocabId": "n2-v-501",
-      "stem": "休息"
+      "stem": "休息",
+      "i18n": {
+        "en": {
+          "answer": "After hiking in the mountains, we took a rest by the river."
+        },
+        "ne": {
+          "answer": "पहाडमा हिँडेपछि नदीको किनारमा आराम गर्‍यौँ।"
+        },
+        "vi": {
+          "answer": "Sau khi đi bộ trên núi, chúng tôi nghỉ bên bờ sông."
+        },
+        "ko": {
+          "answer": "산을 걷고 나서 강가에서 휴식을 취했다."
+        },
+        "id": {
+          "answer": "Setelah berjalan di pegunungan, kami beristirahat di tepi sungai."
+        },
+        "th": {
+          "answer": "หลังเดินเขา เราพักผ่อนริมแม่น้ำ"
+        },
+        "hi": {
+          "answer": "पहाड़ पर पैदल चलने के बाद हमने नदी किनारे आराम किया।"
+        },
+        "bn": {
+          "answer": "পাহাড়ে হাঁটার পর নদীর ধারে বিশ্রাম নিলাম।"
+        },
+        "my": {
+          "answer": "တောင်ပေါ် လျှောက်ပြီးနောက် မြစ်ကမ်းဘေးမှာ အနားယူခဲ့ကြတယ်။"
+        },
+        "zh": {
+          "answer": "在山里走了一段路后，我们在河边休息了。"
+        },
+        "zh2": {
+          "answer": "在山裡走了一段路後，我們在河邊休息了。"
+        }
+      }
     },
     {
       "id": "N2-V-Y-0043",
@@ -1567,7 +3048,42 @@
         }
       ],
       "vocabId": "n2-v-446",
-      "stem": "枯れる"
+      "stem": "枯れる",
+      "i18n": {
+        "en": {
+          "answer": "The grass in the garden withered because I hadn't watered it."
+        },
+        "ne": {
+          "answer": "पानी नहालेकाले बगैँचाको घाँस सुक्यो।"
+        },
+        "vi": {
+          "answer": "Cỏ trong vườn không được tưới nên đã héo chết."
+        },
+        "ko": {
+          "answer": "물을 주지 않은 정원의 풀이 말라 죽었다."
+        },
+        "id": {
+          "answer": "Rumput di kebun layu karena tidak saya sirami."
+        },
+        "th": {
+          "answer": "หญ้าในสวนที่ไม่ได้รดน้ำแห้งตาย"
+        },
+        "hi": {
+          "answer": "पानी न देने से बगीचे की घास सूख गई।"
+        },
+        "bn": {
+          "answer": "পানি না দেওয়ায় বাগানের ঘাস শুকিয়ে গেল।"
+        },
+        "my": {
+          "answer": "ရေမလောင်းထားတဲ့ ခြံထဲက မြက်တွေ ခြောက်သွားတယ်။"
+        },
+        "zh": {
+          "answer": "院子里的草因为没浇水而枯死了。"
+        },
+        "zh2": {
+          "answer": "院子裡的草因為沒澆水而枯死了。"
+        }
+      }
     },
     {
       "id": "N2-V-Y-0044",
@@ -1608,7 +3124,42 @@
         }
       ],
       "vocabId": "n2-v-189",
-      "stem": "いちいち"
+      "stem": "いちいち",
+      "i18n": {
+        "en": {
+          "answer": "If we check the time of every message one by one, we won't make it in time."
+        },
+        "ne": {
+          "answer": "सम्पर्कको समय एक-एक गरी जाँच्दै बस्यौँ भने समयमै पुगिँदैन।"
+        },
+        "vi": {
+          "answer": "Nếu cứ kiểm tra giờ liên lạc từng lần một thì sẽ không kịp."
+        },
+        "ko": {
+          "answer": "연락 시각을 일일이 확인하고 있으면 제때 맞출 수 없다."
+        },
+        "id": {
+          "answer": "Kalau terus memeriksa waktu tiap pesan satu per satu, kita tidak akan sempat."
+        },
+        "th": {
+          "answer": "ถ้ามัวตรวจเวลาแจ้งข่าวทีละครั้งก็จะไม่ทัน"
+        },
+        "hi": {
+          "answer": "अगर हर संदेश का समय एक-एक करके जाँचते रहे तो समय पर नहीं हो पाएगा।"
+        },
+        "bn": {
+          "answer": "যোগাযোগের সময় একে একে যাচাই করতে থাকলে সময়মতো হবে না।"
+        },
+        "my": {
+          "answer": "ဆက်သွယ်ခဲ့တဲ့ အချိန်တွေကို တစ်ခုချင်း စစ်နေရင် အချိန်မီမှာ မဟုတ်ဘူး။"
+        },
+        "zh": {
+          "answer": "如果把每次联系的时间都一一确认，就要来不及了。"
+        },
+        "zh2": {
+          "answer": "如果把每次聯絡的時間都一一確認，就要來不及了。"
+        }
+      }
     },
     {
       "id": "N2-V-Y-0045",
@@ -1649,7 +3200,42 @@
         }
       ],
       "vocabId": "n2-v-404",
-      "stem": "加速"
+      "stem": "加速",
+      "i18n": {
+        "en": {
+          "answer": "As the car reached a clear main road, it accelerated."
+        },
+        "ne": {
+          "answer": "खाली मुख्य सडकमा पुगेपछि गाडीले गति बढायो।"
+        },
+        "vi": {
+          "answer": "Ra đến đường lớn thông thoáng, xe tăng tốc chạy đi."
+        },
+        "ko": {
+          "answer": "한산한 큰길로 나오자 차가 속도를 높였다."
+        },
+        "id": {
+          "answer": "Begitu masuk ke jalan utama yang lengang, mobil itu melaju lebih cepat."
+        },
+        "th": {
+          "answer": "พอออกสู่ถนนใหญ่ที่โล่ง รถก็เร่งความเร็วไป"
+        },
+        "hi": {
+          "answer": "खाली मुख्य सड़क पर आते ही गाड़ी ने रफ़्तार बढ़ाई।"
+        },
+        "bn": {
+          "answer": "ফাঁকা বড় রাস্তায় উঠতেই গাড়ি গতি বাড়িয়ে এগোল।"
+        },
+        "my": {
+          "answer": "ယာဉ်ရှင်းတဲ့ လမ်းမကြီးပေါ် ရောက်တာနဲ့ ကားက အရှိန်မြှင့်ပြီး မောင်းသွားတယ်။"
+        },
+        "zh": {
+          "answer": "驶上畅通的大路后，汽车加速向前开去。"
+        },
+        "zh2": {
+          "answer": "駛上暢通的大路後，汽車加速向前開去。"
+        }
+      }
     },
     {
       "id": "N2-V-Y-0046",
@@ -1690,7 +3276,42 @@
         }
       ],
       "vocabId": "n2-v-475",
-      "stem": "気圧"
+      "stem": "気圧",
+      "i18n": {
+        "en": {
+          "answer": "When we climbed the high mountain, the air pressure was lower than it had been in town."
+        },
+        "ne": {
+          "answer": "अग्लो पहाड चढ्दा सहरमा हुँदाको भन्दा वायुदाब कम भयो।"
+        },
+        "vi": {
+          "answer": "Khi leo lên núi cao, áp suất không khí thấp hơn lúc còn ở thị trấn."
+        },
+        "ko": {
+          "answer": "높은 산에 오르니 마을에 있을 때보다 기압이 낮아졌다."
+        },
+        "id": {
+          "answer": "Saat mendaki gunung yang tinggi, tekanan udara lebih rendah daripada di kota."
+        },
+        "th": {
+          "answer": "เมื่อขึ้นเขาสูง ความกดอากาศต่ำลงกว่าตอนอยู่ในเมือง"
+        },
+        "hi": {
+          "answer": "ऊँचे पहाड़ पर चढ़ने पर हवा का दबाव शहर की तुलना में कम हो गया।"
+        },
+        "bn": {
+          "answer": "উঁচু পাহাড়ে উঠতেই বায়ুচাপ শহরের চেয়ে কমে গেল।"
+        },
+        "my": {
+          "answer": "မြင့်တဲ့တောင်ကို တက်လိုက်တော့ မြို့မှာ ရှိတုန်းကထက် လေဖိအား ကျဆင်းသွားတယ်။"
+        },
+        "zh": {
+          "answer": "爬上高山后，气压比在城里时低了。"
+        },
+        "zh2": {
+          "answer": "爬上高山後，氣壓比在城裡時低了。"
+        }
+      }
     },
     {
       "id": "N2-V-Y-0047",
@@ -1731,7 +3352,42 @@
         }
       ],
       "vocabId": "n2-v-358",
-      "stem": "外部"
+      "stem": "外部",
+      "i18n": {
+        "en": {
+          "answer": "We don't share the contents of the consultation outside the organization."
+        },
+        "ne": {
+          "answer": "परामर्शको विवरण संस्थाबाहिर सार्वजनिक गर्दैनौँ।"
+        },
+        "vi": {
+          "answer": "Chúng tôi không tiết lộ nội dung buổi tư vấn ra ngoài tổ chức."
+        },
+        "ko": {
+          "answer": "상담 내용은 조직 외부로 내보내지 않는다."
+        },
+        "id": {
+          "answer": "Isi konsultasi tidak kami sampaikan ke luar organisasi."
+        },
+        "th": {
+          "answer": "เราจะไม่นำเนื้อหาที่ปรึกษากันออกไปนอกองค์กร"
+        },
+        "hi": {
+          "answer": "हम परामर्श की बातें संगठन से बाहर नहीं बताते।"
+        },
+        "bn": {
+          "answer": "পরামর্শের বিষয়বস্তু সংগঠনের বাইরে জানানো হয় না।"
+        },
+        "my": {
+          "answer": "ဆွေးနွေးတိုင်ပင်ထားတဲ့ အကြောင်းအရာကို အဖွဲ့အစည်းအပြင်ဘက် မပြောပြဘူး။"
+        },
+        "zh": {
+          "answer": "我们不把咨询内容透露给机构外部。"
+        },
+        "zh2": {
+          "answer": "我們不把諮詢內容透露給機構外部。"
+        }
+      }
     },
     {
       "id": "N2-V-Y-0048",
@@ -1772,7 +3428,42 @@
         }
       ],
       "vocabId": "n2-v-354",
-      "stem": "開通"
+      "stem": "開通",
+      "i18n": {
+        "en": {
+          "answer": "The new railway opened in June."
+        },
+        "ne": {
+          "answer": "नयाँ रेलमार्ग जुनमा सञ्चालनमा आयो।"
+        },
+        "vi": {
+          "answer": "Tuyến đường sắt mới bắt đầu hoạt động vào tháng sáu."
+        },
+        "ko": {
+          "answer": "새 철도가 6월에 개통됐다."
+        },
+        "id": {
+          "answer": "Jalur kereta baru mulai beroperasi pada bulan Juni."
+        },
+        "th": {
+          "answer": "ทางรถไฟสายใหม่เปิดให้บริการในเดือนมิถุนายน"
+        },
+        "hi": {
+          "answer": "नई रेल लाइन जून में शुरू हुई।"
+        },
+        "bn": {
+          "answer": "নতুন রেলপথটি জুনে চালু হলো।"
+        },
+        "my": {
+          "answer": "မီးရထားလမ်းအသစ်ကို ဇွန်လမှာ ဖွင့်လှစ်ခဲ့တယ်။"
+        },
+        "zh": {
+          "answer": "新铁路在六月开通了。"
+        },
+        "zh2": {
+          "answer": "新鐵路在六月開通了。"
+        }
+      }
     },
     {
       "id": "N2-V-Y-0049",
@@ -1813,7 +3504,42 @@
         }
       ],
       "vocabId": "n2-v-380",
-      "stem": "格別"
+      "stem": "格別",
+      "i18n": {
+        "en": {
+          "answer": "Cold water tastes especially good when you drink it outside on a hot day."
+        },
+        "ne": {
+          "answer": "गर्मीको दिन बाहिर पिएको चिसो पानी विशेष स्वादिलो लाग्छ।"
+        },
+        "vi": {
+          "answer": "Nước lạnh uống ngoài trời vào ngày nóng ngon hơn hẳn."
+        },
+        "ko": {
+          "answer": "더운 날 야외에서 마시는 찬물은 유난히 맛있다."
+        },
+        "id": {
+          "answer": "Air dingin terasa sangat nikmat saat diminum di luar pada hari yang panas."
+        },
+        "th": {
+          "answer": "วันที่อากาศร้อน น้ำเย็นที่ดื่มข้างนอกอร่อยเป็นพิเศษ"
+        },
+        "hi": {
+          "answer": "गर्मी के दिन बाहर ठंडा पानी पीना ख़ास तौर पर अच्छा लगता है।"
+        },
+        "bn": {
+          "answer": "গরমের দিনে বাইরে ঠান্ডা পানি পান করতে বিশেষ ভালো লাগে।"
+        },
+        "my": {
+          "answer": "ပူတဲ့နေ့မှာ အပြင်မှာ သောက်တဲ့ ရေအေးက အထူး အရသာရှိတယ်။"
+        },
+        "zh": {
+          "answer": "天热时在户外喝的凉水格外好喝。"
+        },
+        "zh2": {
+          "answer": "天熱時在戶外喝的涼水格外好喝。"
+        }
+      }
     },
     {
       "id": "N2-V-Y-0050",
@@ -1854,7 +3580,42 @@
         }
       ],
       "vocabId": "n2-v-701",
-      "stem": "採点"
+      "stem": "採点",
+      "i18n": {
+        "en": {
+          "answer": "The teacher graded the answer sheets the students had handed in, one student at a time."
+        },
+        "ne": {
+          "answer": "शिक्षकले विद्यार्थीले बुझाएका उत्तरपुस्तिका एकएक गरी जाँचेर अङ्क दिनुभयो।"
+        },
+        "vi": {
+          "answer": "Giáo viên chấm bài làm đã nộp của từng học sinh."
+        },
+        "ko": {
+          "answer": "학생들이 제출한 답안을 선생님이 한 명씩 채점했다."
+        },
+        "id": {
+          "answer": "Guru menilai lembar jawaban yang dikumpulkan para siswa, satu per satu."
+        },
+        "th": {
+          "answer": "ครูตรวจให้คะแนนกระดาษคำตอบที่นักเรียนส่งมาทีละคน"
+        },
+        "hi": {
+          "answer": "शिक्षक ने छात्रों की जमा उत्तर-पुस्तिकाएँ एक-एक करके जाँचीं और अंक दिए।"
+        },
+        "bn": {
+          "answer": "শিক্ষক ছাত্রছাত্রীদের জমা দেওয়া উত্তরপত্র একে একে নম্বর দিলেন।"
+        },
+        "my": {
+          "answer": "ကျောင်းသားတွေ တင်ထားတဲ့ အဖြေလွှာကို ဆရာက တစ်ယောက်ချင်း အမှတ်ပေးခဲ့တယ်။"
+        },
+        "zh": {
+          "answer": "老师逐一给学生交上来的答卷评分。"
+        },
+        "zh2": {
+          "answer": "老師逐一給學生交上來的答卷評分。"
+        }
+      }
     },
     {
       "id": "N2-V-Y-0051",
@@ -1895,7 +3656,42 @@
         }
       ],
       "vocabId": "n2-v-759",
-      "stem": "時間割"
+      "stem": "時間割",
+      "i18n": {
+        "en": {
+          "answer": "The class timetable is posted on the classroom wall."
+        },
+        "ne": {
+          "answer": "कक्षाको भित्तामा पाठको समयतालिका टाँसिएको छ।"
+        },
+        "vi": {
+          "answer": "Thời khóa biểu được dán trên tường lớp học."
+        },
+        "ko": {
+          "answer": "교실 벽에 수업 시간표가 붙어 있다."
+        },
+        "id": {
+          "answer": "Jadwal pelajaran ditempel di dinding kelas."
+        },
+        "th": {
+          "answer": "ตารางเรียนติดอยู่บนผนังห้องเรียน"
+        },
+        "hi": {
+          "answer": "कक्षा की दीवार पर पाठों की समय-सारिणी लगी है।"
+        },
+        "bn": {
+          "answer": "শ্রেণিকক্ষের দেয়ালে ক্লাসের সময়সূচি টাঙানো আছে।"
+        },
+        "my": {
+          "answer": "စာသင်ခန်း နံရံမှာ အတန်းချိန်ဇယား ကပ်ထားတယ်။"
+        },
+        "zh": {
+          "answer": "教室墙上贴着课程表。"
+        },
+        "zh2": {
+          "answer": "教室牆上貼著課程表。"
+        }
+      }
     },
     {
       "id": "N2-V-Y-0052",
@@ -1936,7 +3732,42 @@
         }
       ],
       "vocabId": "n2-v-570",
-      "stem": "毛皮"
+      "stem": "毛皮",
+      "i18n": {
+        "en": {
+          "answer": "In this region, people make winter clothing out of animal fur."
+        },
+        "ne": {
+          "answer": "यस क्षेत्रमा जनावरको रौँसहितको छालाबाट जाडोका कपडा बनाइन्छ।"
+        },
+        "vi": {
+          "answer": "Ở vùng này người ta dùng lông thú để may quần áo chống rét."
+        },
+        "ko": {
+          "answer": "이 지역에서는 동물의 모피로 방한복을 만든다."
+        },
+        "id": {
+          "answer": "Di daerah ini, pakaian untuk cuaca dingin dibuat dari bulu hewan."
+        },
+        "th": {
+          "answer": "ในท้องถิ่นนี้ ผู้คนใช้หนังสัตว์ที่มีขนทำเสื้อกันหนาว"
+        },
+        "hi": {
+          "answer": "इस इलाके में जानवरों की रोएँदार खाल से सर्दी के कपड़े बनाए जाते हैं।"
+        },
+        "bn": {
+          "answer": "এ অঞ্চলে পশুর লোমসহ চামড়া দিয়ে শীতের পোশাক তৈরি হয়।"
+        },
+        "my": {
+          "answer": "ဒီဒေသမှာ တိရစ္ဆာန်သားမွေးနဲ့ အအေးကာ အဝတ်တွေ လုပ်ကြတယ်။"
+        },
+        "zh": {
+          "answer": "这一地区用动物毛皮制作防寒服。"
+        },
+        "zh2": {
+          "answer": "這一地區用動物毛皮製作防寒服。"
+        }
+      }
     },
     {
       "id": "N2-V-Y-0053",
@@ -1977,7 +3808,42 @@
         }
       ],
       "vocabId": "n2-v-346",
-      "stem": "解散"
+      "stem": "解散",
+      "i18n": {
+        "en": {
+          "answer": "After the match, we dismissed the players at the venue."
+        },
+        "ne": {
+          "answer": "खेलपछि खेलाडीहरूलाई खेलस्थलबाटै आआफ्नो बाटो जान दियौँ।"
+        },
+        "vi": {
+          "answer": "Sau trận đấu, chúng tôi cho các vận động viên giải tán ngay tại địa điểm thi đấu."
+        },
+        "ko": {
+          "answer": "경기가 끝난 뒤 선수들을 경기장에서 해산시켰다."
+        },
+        "id": {
+          "answer": "Setelah pertandingan, kami membubarkan para pemain di lokasi pertandingan."
+        },
+        "th": {
+          "answer": "หลังจบการแข่งขัน เราให้ผู้เล่นแยกย้ายกันที่สนาม"
+        },
+        "hi": {
+          "answer": "मैच के बाद हमने खिलाड़ियों को आयोजन स्थल पर ही जाने की छुट्टी दे दी।"
+        },
+        "bn": {
+          "answer": "ম্যাচ শেষে খেলোয়াড়দের মাঠেই যে যার মতো চলে যেতে দেওয়া হলো।"
+        },
+        "my": {
+          "answer": "ပြိုင်ပွဲပြီးတော့ ကစားသမားတွေကို ပြိုင်ပွဲနေရာမှာပဲ လူစုခွဲခိုင်းခဲ့တယ်။"
+        },
+        "zh": {
+          "answer": "比赛结束后，我们让选手们在会场就地解散。"
+        },
+        "zh2": {
+          "answer": "比賽結束後，我們讓選手們在會場就地解散。"
+        }
+      }
     },
     {
       "id": "N2-V-Y-0054",
@@ -2018,7 +3884,42 @@
         }
       ],
       "vocabId": "n2-v-392",
-      "stem": "貸し出し"
+      "stem": "貸し出し",
+      "i18n": {
+        "en": {
+          "answer": "The new library in front of the station began lending books."
+        },
+        "ne": {
+          "answer": "स्टेसनअगाडि खुलेको पुस्तकालयले किताब सापटी दिन सुरु गर्‍यो।"
+        },
+        "vi": {
+          "answer": "Thư viện mới trước ga đã bắt đầu cho mượn sách."
+        },
+        "ko": {
+          "answer": "역 앞에 새로 생긴 도서관이 도서 대출을 시작했다."
+        },
+        "id": {
+          "answer": "Perpustakaan baru di depan stasiun mulai meminjamkan buku."
+        },
+        "th": {
+          "answer": "ห้องสมุดที่เพิ่งเปิดหน้าสถานีเริ่มให้ยืมหนังสือแล้ว"
+        },
+        "hi": {
+          "answer": "स्टेशन के सामने बनी नई लाइब्रेरी ने किताबें उधार देना शुरू किया।"
+        },
+        "bn": {
+          "answer": "স্টেশনের সামনে নতুন গ্রন্থাগারটি বই ধার দেওয়া শুরু করেছে।"
+        },
+        "my": {
+          "answer": "ဘူတာရှေ့မှာ အသစ်ဖွင့်တဲ့ စာကြည့်တိုက်က စာအုပ်တွေ ငှားပေးတာ စတင်ခဲ့တယ်။"
+        },
+        "zh": {
+          "answer": "车站前新开的图书馆开始提供图书外借服务。"
+        },
+        "zh2": {
+          "answer": "車站前新開的圖書館開始提供圖書外借服務。"
+        }
+      }
     },
     {
       "id": "N2-V-Y-0055",
@@ -2059,7 +3960,42 @@
         }
       ],
       "vocabId": "n2-v-1004",
-      "stem": "成分"
+      "stem": "成分",
+      "i18n": {
+        "en": {
+          "answer": "I checked each ingredient in the medicine I'm taking by reading the label on the box."
+        },
+        "ne": {
+          "answer": "अहिले खाइरहेको औषधिको बाकसमा लेखिएका घटकहरू एक-एक गरी जाँचेँ।"
+        },
+        "vi": {
+          "answer": "Tôi kiểm tra từng thành phần của thuốc đang uống theo thông tin ghi trên hộp."
+        },
+        "ko": {
+          "answer": "지금 복용 중인 약의 성분을 상자 표기에서 하나씩 확인했다."
+        },
+        "id": {
+          "answer": "Saya memeriksa satu per satu kandungan obat yang sedang saya minum pada label kotaknya."
+        },
+        "th": {
+          "answer": "ฉันตรวจสอบส่วนประกอบของยาที่กำลังกินทีละอย่างจากฉลากบนกล่อง"
+        },
+        "hi": {
+          "answer": "मैंने जो दवा ले रहा हूँ, उसके सभी घटक डिब्बे पर लिखे लेबल से एक-एक करके जाँचे।"
+        },
+        "bn": {
+          "answer": "যে ওষুধটি এখন খাচ্ছি তার উপাদানগুলো বাক্সের লেবেল দেখে একে একে যাচাই করলাম।"
+        },
+        "my": {
+          "answer": "သောက်နေတဲ့ဆေးရဲ့ ပါဝင်ပစ္စည်းတွေကို ဘူးပေါ်က စာကိုကြည့်ပြီး တစ်မျိုးချင်း စစ်ခဲ့တယ်။"
+        },
+        "zh": {
+          "answer": "我按药盒上的标示逐一查看了正在服用的药物成分。"
+        },
+        "zh2": {
+          "answer": "我按藥盒上的標示逐一檢視了正在服用的藥物成分。"
+        }
+      }
     },
     {
       "id": "N2-V-Y-0056",
@@ -2100,7 +4036,42 @@
         }
       ],
       "vocabId": "n2-v-285",
-      "stem": "おかまいなく"
+      "stem": "おかまいなく",
+      "i18n": {
+        "en": {
+          "answer": "When I was offered tea, I said, “Please don't go to any trouble.”"
+        },
+        "ne": {
+          "answer": "चिया पिउन अनुरोध गर्दा मैले “कृपया दुःख नगर्नुहोस्” भनेँ।"
+        },
+        "vi": {
+          "answer": "Khi được mời trà, tôi nói “Xin đừng bận tâm ạ.”"
+        },
+        "ko": {
+          "answer": "차를 권받아서 “신경 쓰지 마세요”라고 말했다."
+        },
+        "id": {
+          "answer": "Saat ditawari teh, saya berkata, “Tidak perlu repot-repot.”"
+        },
+        "th": {
+          "answer": "เมื่อมีคนชวนดื่มชา ฉันตอบว่า “ไม่ต้องลำบากนะคะ”"
+        },
+        "hi": {
+          "answer": "चाय की पेशकश हुई तो मैंने कहा, “कृपया तकलीफ़ न करें।”"
+        },
+        "bn": {
+          "answer": "চা দিতে চাইলে বললাম, “দয়া করে কষ্ট করবেন না।”"
+        },
+        "my": {
+          "answer": "လက်ဖက်ရည် သောက်ဖို့ ဖိတ်တော့ “ဒုက္ခမခံပါနဲ့” လို့ ပြောခဲ့တယ်။"
+        },
+        "zh": {
+          "answer": "对方请我喝茶，我说：“您不用费心。”"
+        },
+        "zh2": {
+          "answer": "對方請我喝茶，我說：“您不用費心。”"
+        }
+      }
     },
     {
       "id": "N2-V-Y-0057",
@@ -2141,7 +4112,42 @@
         }
       ],
       "vocabId": "n2-v-463",
-      "stem": "寒帯"
+      "stem": "寒帯",
+      "i18n": {
+        "en": {
+          "answer": "I studied nature in the polar regions, where it is cold all year round."
+        },
+        "ne": {
+          "answer": "वर्षभरि चिसो रहने ध्रुवीय क्षेत्रको प्रकृतिबारे पढेँ।"
+        },
+        "vi": {
+          "answer": "Tôi tìm hiểu thiên nhiên vùng hàn đới, nơi lạnh quanh năm."
+        },
+        "ko": {
+          "answer": "일 년 내내 추운 한대 지역의 자연을 배웠다."
+        },
+        "id": {
+          "answer": "Saya mempelajari alam di zona kutub yang dingin sepanjang tahun."
+        },
+        "th": {
+          "answer": "ฉันเรียนรู้เรื่องธรรมชาติในเขตหนาวขั้วโลกที่อากาศหนาวตลอดทั้งปี"
+        },
+        "hi": {
+          "answer": "मैंने साल भर ठंडे रहने वाले ध्रुवीय क्षेत्र की प्रकृति का अध्ययन किया।"
+        },
+        "bn": {
+          "answer": "সারা বছর ঠান্ডা থাকা হিমমণ্ডলের প্রকৃতি সম্পর্কে শিখলাম।"
+        },
+        "my": {
+          "answer": "တစ်နှစ်ပတ်လုံး အေးတဲ့ ဝင်ရိုးစွန်းဒေသရဲ့ သဘာဝကို လေ့လာခဲ့တယ်။"
+        },
+        "zh": {
+          "answer": "我学习了终年寒冷的寒带地区的自然环境。"
+        },
+        "zh2": {
+          "answer": "我學習了終年寒冷的寒帶地區的自然環境。"
+        }
+      }
     },
     {
       "id": "N2-V-Y-0058",
@@ -2182,7 +4188,42 @@
         }
       ],
       "vocabId": "n2-v-1623",
-      "stem": "編集"
+      "stem": "編集",
+      "i18n": {
+        "en": {
+          "answer": "I edited manuscripts by several authors into a single book."
+        },
+        "ne": {
+          "answer": "धेरै व्यक्तिले लेखेका पाण्डुलिपिलाई सम्पादन गरी एउटै पुस्तक बनाएँ।"
+        },
+        "vi": {
+          "answer": "Tôi biên tập bản thảo của nhiều người thành một cuốn sách."
+        },
+        "ko": {
+          "answer": "여러 사람이 쓴 원고를 책 한 권으로 편집했다."
+        },
+        "id": {
+          "answer": "Saya menyunting naskah dari beberapa penulis menjadi satu buku."
+        },
+        "th": {
+          "answer": "ฉันรวบรวมและเรียบเรียงต้นฉบับจากหลายคนเป็นหนังสือหนึ่งเล่ม"
+        },
+        "hi": {
+          "answer": "मैंने कई लेखकों की पांडुलिपियों को संपादित करके एक किताब बनाई।"
+        },
+        "bn": {
+          "answer": "কয়েকজনের লেখা পাণ্ডুলিপি সম্পাদনা করে একটি বই বানালাম।"
+        },
+        "my": {
+          "answer": "လူအများ ရေးထားတဲ့ မူကြမ်းတွေကို စာအုပ်တစ်အုပ်အဖြစ် တည်းဖြတ်ခဲ့တယ်။"
+        },
+        "zh": {
+          "answer": "我把多位作者写的稿件编辑成了一本书。"
+        },
+        "zh2": {
+          "answer": "我把多位作者寫的稿件編輯成了一本書。"
+        }
+      }
     },
     {
       "id": "N2-V-Y-0059",
@@ -2223,7 +4264,42 @@
         }
       ],
       "vocabId": "n2-v-1829",
-      "stem": "用語"
+      "stem": "用語",
+      "i18n": {
+        "en": {
+          "answer": "I looked up an unfamiliar legal term in the dictionary."
+        },
+        "ne": {
+          "answer": "पहिलो पटक देखेको कानुनी शब्द शब्दकोशमा खोजेँ।"
+        },
+        "vi": {
+          "answer": "Tôi tra từ điển một thuật ngữ pháp lý mới gặp lần đầu."
+        },
+        "ko": {
+          "answer": "처음 보는 법률 용어를 사전에서 찾아봤다."
+        },
+        "id": {
+          "answer": "Saya mencari istilah hukum yang baru pertama kali saya lihat di kamus."
+        },
+        "th": {
+          "answer": "ฉันเปิดพจนานุกรมหาศัพท์กฎหมายที่เพิ่งเคยเห็น"
+        },
+        "hi": {
+          "answer": "मैंने पहली बार देखे एक कानूनी शब्द को शब्दकोश में ढूँढ़ा।"
+        },
+        "bn": {
+          "answer": "প্রথম দেখা একটি আইনি পরিভাষা অভিধানে খুঁজে দেখলাম।"
+        },
+        "my": {
+          "answer": "ပထမဆုံး မြင်ဖူးတဲ့ ဥပဒေအသုံးအနှုန်းကို အဘိဓာန်မှာ ရှာကြည့်ခဲ့တယ်။"
+        },
+        "zh": {
+          "answer": "我在词典里查了一个从没见过的法律术语。"
+        },
+        "zh2": {
+          "answer": "我在詞典裡查了一個從沒見過的法律術語。"
+        }
+      }
     },
     {
       "id": "N2-V-Y-0060",
@@ -2264,7 +4340,42 @@
         }
       ],
       "vocabId": "n2-v-602",
-      "stem": "原料"
+      "stem": "原料",
+      "i18n": {
+        "en": {
+          "answer": "This factory uses soybeans as a raw material."
+        },
+        "ne": {
+          "answer": "यो कारखानाले भटमासलाई कच्चा पदार्थका रूपमा प्रयोग गर्छ।"
+        },
+        "vi": {
+          "answer": "Nhà máy này dùng đậu nành làm nguyên liệu."
+        },
+        "ko": {
+          "answer": "이 공장에서는 콩을 원료로 사용한다."
+        },
+        "id": {
+          "answer": "Pabrik ini menggunakan kedelai sebagai bahan baku."
+        },
+        "th": {
+          "answer": "โรงงานแห่งนี้ใช้ถั่วเหลืองเป็นวัตถุดิบ"
+        },
+        "hi": {
+          "answer": "इस कारखाने में सोयाबीन को कच्चे माल के तौर पर इस्तेमाल किया जाता है।"
+        },
+        "bn": {
+          "answer": "এই কারখানায় সয়াবিন কাঁচামাল হিসেবে ব্যবহার করা হয়।"
+        },
+        "my": {
+          "answer": "ဒီစက်ရုံမှာ ပဲပိစပ်ကို ကုန်ကြမ်းအဖြစ် သုံးတယ်။"
+        },
+        "zh": {
+          "answer": "这家工厂以大豆为原料。"
+        },
+        "zh2": {
+          "answer": "這家工廠以大豆為原料。"
+        }
+      }
     },
     {
       "id": "N2-V-Y-0061",
@@ -2305,7 +4416,42 @@
         }
       ],
       "vocabId": "n2-v-164",
-      "stem": "改めて"
+      "stem": "改めて",
+      "i18n": {
+        "en": {
+          "answer": "Once all the materials are ready, we will contact you again about the schedule."
+        },
+        "ne": {
+          "answer": "सबै सामग्री तयार भएपछि तालिकाबारे फेरि जानकारी दिनेछौँ।"
+        },
+        "vi": {
+          "answer": "Khi đã có đủ tài liệu, chúng tôi sẽ thông báo lại lịch trình."
+        },
+        "ko": {
+          "answer": "자료가 다 준비되면 일정을 다시 알려 드리겠습니다."
+        },
+        "id": {
+          "answer": "Setelah semua bahan siap, kami akan menghubungi Anda lagi mengenai jadwalnya."
+        },
+        "th": {
+          "answer": "เมื่อรวบรวมเอกสารครบแล้ว เราจะแจ้งกำหนดการให้ทราบอีกครั้ง"
+        },
+        "hi": {
+          "answer": "सारी सामग्री तैयार होते ही हम कार्यक्रम की तारीख़ें फिर से सूचित करेंगे।"
+        },
+        "bn": {
+          "answer": "সব নথি প্রস্তুত হলে সময়সূচি আবার জানাব।"
+        },
+        "my": {
+          "answer": "စာရွက်စာတမ်းတွေ စုံလင်လာရင် အချိန်ဇယားကို ထပ်ပြီး အသိပေးပါမယ်။"
+        },
+        "zh": {
+          "answer": "资料备齐后，我们会另行通知日程。"
+        },
+        "zh2": {
+          "answer": "資料備齊後，我們會另行通知日程。"
+        }
+      }
     },
     {
       "id": "N2-V-Y-0062",
@@ -2346,7 +4492,42 @@
         }
       ],
       "vocabId": "n2-v-154",
-      "stem": "余る"
+      "stem": "余る",
+      "i18n": {
+        "en": {
+          "answer": "Some ingredients were left over even after everyone had been served."
+        },
+        "ne": {
+          "answer": "सबैलाई खाना दिएपछि पनि केही सामग्री उब्रियो।"
+        },
+        "vi": {
+          "answer": "Sau khi dọn thức ăn cho mọi người, nguyên liệu vẫn còn thừa."
+        },
+        "ko": {
+          "answer": "모두에게 음식을 내고 나서도 재료가 남았다."
+        },
+        "id": {
+          "answer": "Setelah makanan disajikan kepada semua orang, masih ada bahan yang tersisa."
+        },
+        "th": {
+          "answer": "เสิร์ฟอาหารให้ทุกคนแล้วก็ยังมีวัตถุดิบเหลือ"
+        },
+        "hi": {
+          "answer": "सबको खाना परोसने के बाद भी कुछ सामग्री बच गई।"
+        },
+        "bn": {
+          "answer": "সবাইকে খাবার দেওয়ার পরেও কিছু উপকরণ বেঁচে গেল।"
+        },
+        "my": {
+          "answer": "အားလုံးကို အစားအစာ ကျွေးပြီးတာတောင် ပါဝင်ပစ္စည်းတွေ ပိုကျန်ခဲ့တယ်။"
+        },
+        "zh": {
+          "answer": "给所有人上完饭后，食材还有剩余。"
+        },
+        "zh2": {
+          "answer": "給所有人上完飯後，食材還有剩餘。"
+        }
+      }
     },
     {
       "id": "N2-V-Y-0063",
@@ -2387,7 +4568,42 @@
         }
       ],
       "vocabId": "n2-v-481",
-      "stem": "期限"
+      "stem": "期限",
+      "i18n": {
+        "en": {
+          "answer": "I missed the data entry deadline by three days."
+        },
+        "ne": {
+          "answer": "तथ्याङ्क प्रविष्ट गर्ने म्याद तीन दिन नाघ्यो।"
+        },
+        "vi": {
+          "answer": "Tôi đã quá hạn nhập liệu ba ngày."
+        },
+        "ko": {
+          "answer": "입력 기한을 사흘 넘겨 버렸다."
+        },
+        "id": {
+          "answer": "Saya terlambat tiga hari dari batas waktu pengisian data."
+        },
+        "th": {
+          "answer": "ฉันเลยกำหนดกรอกข้อมูลไปสามวัน"
+        },
+        "hi": {
+          "answer": "डेटा दर्ज करने की समय-सीमा तीन दिन निकल गई।"
+        },
+        "bn": {
+          "answer": "তথ্য লেখার নির্ধারিত সময়সীমা তিন দিন পেরিয়ে গেল।"
+        },
+        "my": {
+          "answer": "အချက်အလက် ဖြည့်ရမယ့် နောက်ဆုံးရက် သုံးရက် ကျော်သွားတယ်။"
+        },
+        "zh": {
+          "answer": "我错过了录入期限，已经晚了三天。"
+        },
+        "zh2": {
+          "answer": "我錯過了錄入期限，已經晚了三天。"
+        }
+      }
     },
     {
       "id": "N2-V-Y-0064",
@@ -2428,7 +4644,42 @@
         }
       ],
       "vocabId": "n2-v-1877",
-      "stem": "留守番"
+      "stem": "留守番",
+      "i18n": {
+        "en": {
+          "answer": "While my parents were at the movies, I stayed home to look after the house with my little brother."
+        },
+        "ne": {
+          "answer": "आमाबुबा फिल्म हेर्न जानुभएको बेला म सानो भाइसँग घर कुरेर बसेँ।"
+        },
+        "vi": {
+          "answer": "Khi bố mẹ đi xem phim, tôi ở nhà trông nhà cùng em trai còn nhỏ."
+        },
+        "ko": {
+          "answer": "부모님이 영화 보러 가신 동안 어린 남동생과 함께 집을 지켰다."
+        },
+        "id": {
+          "answer": "Ketika orang tua saya pergi menonton film, saya menjaga rumah bersama adik laki-laki saya yang masih kecil."
+        },
+        "th": {
+          "answer": "ระหว่างที่พ่อแม่ออกไปดูหนัง ฉันอยู่เฝ้าบ้านกับน้องชายที่ยังเล็ก"
+        },
+        "hi": {
+          "answer": "जब माता-पिता फ़िल्म देखने गए, तब मैंने छोटे भाई के साथ घर संभाला।"
+        },
+        "bn": {
+          "answer": "বাবা-মা সিনেমা দেখতে গেলে ছোট ভাইকে সঙ্গে নিয়ে বাড়িতে থেকে বাড়ি দেখলাম।"
+        },
+        "my": {
+          "answer": "မိဘတွေ ရုပ်ရှင်သွားကြည့်နေတုန်း မောင်လေးနဲ့အတူ အိမ်မှာ အိမ်စောင့်ခဲ့တယ်။"
+        },
+        "zh": {
+          "answer": "父母出门看电影时，我和年幼的弟弟留在家里看家。"
+        },
+        "zh2": {
+          "answer": "父母出門看電影時，我和年幼的弟弟留在家裡看家。"
+        }
+      }
     },
     {
       "id": "N2-V-Y-0065",
@@ -2469,7 +4720,42 @@
         }
       ],
       "vocabId": "n2-v-366",
-      "stem": "書留"
+      "stem": "書留",
+      "i18n": {
+        "en": {
+          "answer": "I sent the important papers by registered mail so I could confirm they were delivered."
+        },
+        "ne": {
+          "answer": "महत्त्वपूर्ण कागजात प्राप्त भएको पुष्टि गर्न सकिने गरी दर्ता हुलाकबाट पठाएँ।"
+        },
+        "vi": {
+          "answer": "Tôi gửi giấy tờ quan trọng bằng thư bảo đảm để kiểm tra được việc nhận thư."
+        },
+        "ko": {
+          "answer": "중요한 서류는 수령 여부를 확인할 수 있게 등기 우편으로 보냈다."
+        },
+        "id": {
+          "answer": "Saya mengirim dokumen penting lewat pos tercatat agar penerimaannya dapat dipastikan."
+        },
+        "th": {
+          "answer": "ฉันส่งเอกสารสำคัญแบบลงทะเบียน เพื่อจะได้ตรวจสอบว่าผู้รับได้รับแล้ว"
+        },
+        "hi": {
+          "answer": "मैंने ज़रूरी काग़ज़ रजिस्टर्ड डाक से भेजे ताकि उनके पहुँचने की पुष्टि कर सकूँ।"
+        },
+        "bn": {
+          "answer": "গুরুত্বপূর্ণ কাগজপত্র রেজিস্ট্রি ডাকযোগে পাঠালাম, যাতে পৌঁছেছে কি না যাচাই করা যায়।"
+        },
+        "my": {
+          "answer": "အရေးကြီးတဲ့ စာရွက်စာတမ်းတွေ လက်ခံရရှိမရ သိနိုင်အောင် စာတိုက် မှတ်ပုံတင်နဲ့ ပို့ခဲ့တယ်။"
+        },
+        "zh": {
+          "answer": "我把重要文件用挂号信寄出，以便确认对方是否收到。"
+        },
+        "zh2": {
+          "answer": "我把重要檔案用掛號信寄出，以便確認對方是否收到。"
+        }
+      }
     },
     {
       "id": "N2-V-Y-0066",
@@ -2510,7 +4796,42 @@
         }
       ],
       "vocabId": "n2-v-343",
-      "stem": "開会"
+      "stem": "開会",
+      "i18n": {
+        "en": {
+          "answer": "In the afternoon, we will welcome guests to the venue and open the large convention."
+        },
+        "ne": {
+          "answer": "दिउँसो अतिथिहरूलाई कार्यक्रमस्थलमा स्वागत गरेर ठूलो सम्मेलन उद्घाटन गर्छौँ।"
+        },
+        "vi": {
+          "answer": "Buổi chiều, chúng tôi sẽ đón khách tại hội trường và khai mạc đại hội lớn."
+        },
+        "ko": {
+          "answer": "오후에는 손님들을 행사장에 맞이하고 큰 대회를 개회한다."
+        },
+        "id": {
+          "answer": "Pada sore hari, kami menyambut para tamu di lokasi dan membuka pertemuan besar itu."
+        },
+        "th": {
+          "answer": "ช่วงบ่ายเราจะต้อนรับแขกที่สถานที่จัดงาน แล้วเปิดการประชุมใหญ่"
+        },
+        "hi": {
+          "answer": "दोपहर में हम आयोजन स्थल पर अतिथियों का स्वागत कर बड़े सम्मेलन का उद्घाटन करेंगे।"
+        },
+        "bn": {
+          "answer": "বিকেলে অনুষ্ঠানস্থলে অতিথিদের স্বাগত জানিয়ে বড় সম্মেলনটির উদ্বোধন করব।"
+        },
+        "my": {
+          "answer": "မွန်းလွဲပိုင်းမှာ ပွဲနေရာမှာ ဧည့်သည်တွေကို ကြိုဆိုပြီး အစည်းအဝေးကြီးကို ဖွင့်လှစ်မယ်။"
+        },
+        "zh": {
+          "answer": "下午将在会场迎接来宾，并宣布大会开幕。"
+        },
+        "zh2": {
+          "answer": "下午將在會場迎接來賓，並宣佈大會開幕。"
+        }
+      }
     },
     {
       "id": "N2-V-Y-0067",
@@ -2551,7 +4872,42 @@
         }
       ],
       "vocabId": "n2-v-1737",
-      "stem": "群れ"
+      "stem": "群れ",
+      "i18n": {
+        "en": {
+          "answer": "A school of small fish moved toward the shore."
+        },
+        "ne": {
+          "answer": "साना माछाको बथान किनारतिर सर्‍यो।"
+        },
+        "vi": {
+          "answer": "Một đàn cá nhỏ bơi về phía bờ."
+        },
+        "ko": {
+          "answer": "작은 물고기 떼가 물가 쪽으로 이동했다."
+        },
+        "id": {
+          "answer": "Sekelompok ikan kecil bergerak ke arah tepi perairan."
+        },
+        "th": {
+          "answer": "ฝูงปลาตัวเล็กเคลื่อนเข้าหาฝั่ง"
+        },
+        "hi": {
+          "answer": "छोटी मछलियों का झुंड किनारे की ओर बढ़ा।"
+        },
+        "bn": {
+          "answer": "ছোট মাছের একটি ঝাঁক তীরের দিকে এগোল।"
+        },
+        "my": {
+          "answer": "ငါးသေးသေးလေးတွေ တစ်အုပ်က ကမ်းဘက်ဆီ ကူးသွားတယ်။"
+        },
+        "zh": {
+          "answer": "一群小鱼向岸边游去。"
+        },
+        "zh2": {
+          "answer": "一群小魚向岸邊游去。"
+        }
+      }
     },
     {
       "id": "N2-V-Y-0068",
@@ -2592,7 +4948,42 @@
         }
       ],
       "vocabId": "n2-v-1460",
-      "stem": "早口"
+      "stem": "早口",
+      "i18n": {
+        "en": {
+          "answer": "When he gets nervous, he speaks rapidly until he calms down."
+        },
+        "ne": {
+          "answer": "उनी आत्तिँदा शान्त नभएसम्म छिटोछिटो बोलिरहन्छन्।"
+        },
+        "vi": {
+          "answer": "Khi căng thẳng, anh ấy nói rất nhanh cho đến khi bình tĩnh lại."
+        },
+        "ko": {
+          "answer": "그는 긴장하면 진정할 때까지 계속 빠르게 말한다."
+        },
+        "id": {
+          "answer": "Saat gugup, ia terus berbicara cepat sampai tenang kembali."
+        },
+        "th": {
+          "answer": "เมื่อประหม่า เขาจะพูดเร็วตลอดจนกว่าจะใจเย็นลง"
+        },
+        "hi": {
+          "answer": "घबराने पर वह शांत होने तक तेज़-तेज़ बोलता रहता है।"
+        },
+        "bn": {
+          "answer": "ঘাবড়ে গেলে শান্ত না হওয়া পর্যন্ত তিনি দ্রুত কথা বলতে থাকেন।"
+        },
+        "my": {
+          "answer": "သူက စိတ်လှုပ်ရှားလာရင် စိတ်ငြိမ်သွားတဲ့အထိ စကားကို မြန်မြန် ဆက်ပြောတတ်တယ်။"
+        },
+        "zh": {
+          "answer": "他一紧张就说得很快，直到平静下来。"
+        },
+        "zh2": {
+          "answer": "他一緊張就說得很快，直到平靜下來。"
+        }
+      }
     },
     {
       "id": "N2-V-Y-0069",
@@ -2633,7 +5024,42 @@
         }
       ],
       "vocabId": "n2-v-1880",
-      "stem": "冷凍"
+      "stem": "冷凍",
+      "i18n": {
+        "en": {
+          "answer": "I froze the meat right after buying it so I could use it the following month too."
+        },
+        "ne": {
+          "answer": "मासु अर्को महिना पनि प्रयोग गर्न मिलोस् भनेर किनेको लगत्तै जमाएँ।"
+        },
+        "vi": {
+          "answer": "Tôi cấp đông thịt ngay sau khi mua để tháng sau vẫn dùng được."
+        },
+        "ko": {
+          "answer": "다음 달에도 쓸 수 있도록 고기를 사자마자 냉동했다."
+        },
+        "id": {
+          "answer": "Saya membekukan daging segera setelah membelinya agar masih dapat digunakan bulan depan."
+        },
+        "th": {
+          "answer": "ฉันแช่แข็งเนื้อทันทีหลังซื้อ เพื่อให้ยังใช้ได้ในเดือนถัดไป"
+        },
+        "hi": {
+          "answer": "मैंने मांस ख़रीदते ही जमा दिया ताकि अगले महीने भी इस्तेमाल कर सकूँ।"
+        },
+        "bn": {
+          "answer": "পরের মাসেও ব্যবহার করতে পারব বলে মাংস কিনেই হিমায়িত করলাম।"
+        },
+        "my": {
+          "answer": "နောက်လမှာပါ သုံးနိုင်အောင် အသားကို ဝယ်ပြီးပြီးချင်း အေးခဲထားခဲ့တယ်။"
+        },
+        "zh": {
+          "answer": "为了下个月还能用，我一买来肉就冷冻了。"
+        },
+        "zh2": {
+          "answer": "為了下個月還能用，我一買來肉就冷凍了。"
+        }
+      }
     },
     {
       "id": "N2-V-Y-0070",
@@ -2674,7 +5100,42 @@
         }
       ],
       "vocabId": "n2-v-1713",
-      "stem": "見出し"
+      "stem": "見出し",
+      "i18n": {
+        "en": {
+          "answer": "I read the newspaper headline, then checked what the article said."
+        },
+        "ne": {
+          "answer": "पत्रिकाको शीर्षक पढेपछि लेखको विषयवस्तु हेरेँ।"
+        },
+        "vi": {
+          "answer": "Tôi đọc tiêu đề trên báo rồi xem nội dung bài viết."
+        },
+        "ko": {
+          "answer": "신문 제목을 읽고 나서 기사의 내용을 확인했다."
+        },
+        "id": {
+          "answer": "Saya membaca judul berita di koran lalu memeriksa isi artikelnya."
+        },
+        "th": {
+          "answer": "ฉันอ่านพาดหัวหนังสือพิมพ์แล้วตรวจดูเนื้อหาข่าว"
+        },
+        "hi": {
+          "answer": "मैंने अख़बार की सुर्ख़ी पढ़ी, फिर लेख की बात देखी।"
+        },
+        "bn": {
+          "answer": "খবরের কাগজের শিরোনাম পড়ে তারপর প্রতিবেদনের বিষয়বস্তু দেখলাম।"
+        },
+        "my": {
+          "answer": "သတင်းစာ ခေါင်းစဉ်ဖတ်ပြီးတော့ ဆောင်းပါးထဲမှာ ဘာရေးထားလဲ ကြည့်ခဲ့တယ်။"
+        },
+        "zh": {
+          "answer": "我读完报纸标题后，查看了报道的内容。"
+        },
+        "zh2": {
+          "answer": "我讀完報紙標題後，檢視了報道的內容。"
+        }
+      }
     },
     {
       "id": "N2-V-Y-0071",
@@ -2715,7 +5176,42 @@
         }
       ],
       "vocabId": "n2-v-649",
-      "stem": "効力"
+      "stem": "効力",
+      "i18n": {
+        "en": {
+          "answer": "This permit my father received from the government office is valid until the end of this month."
+        },
+        "ne": {
+          "answer": "बुबाले सरकारी कार्यालयबाट लिनुभएको यो अनुमति यस महिनाको अन्त्यसम्म मान्य छ।"
+        },
+        "vi": {
+          "answer": "Giấy phép này mà bố tôi nhận ở cơ quan nhà nước có hiệu lực đến cuối tháng này."
+        },
+        "ko": {
+          "answer": "아버지가 관공서에서 받은 이 허가는 이번 달 말까지 효력이 있다."
+        },
+        "id": {
+          "answer": "Izin yang diterima ayah saya dari kantor pemerintah ini berlaku sampai akhir bulan ini."
+        },
+        "th": {
+          "answer": "ใบอนุญาตที่พ่อได้รับจากหน่วยงานราชการฉบับนี้มีผลถึงสิ้นเดือนนี้"
+        },
+        "hi": {
+          "answer": "पिताजी को सरकारी दफ़्तर से मिला यह परमिट इस महीने के अंत तक मान्य है।"
+        },
+        "bn": {
+          "answer": "বাবা সরকারি দপ্তর থেকে যে অনুমতিপত্রটি পেয়েছেন, তা এই মাসের শেষ পর্যন্ত বৈধ।"
+        },
+        "my": {
+          "answer": "အဖေက အစိုးရရုံးက ရခဲ့တဲ့ ဒီခွင့်ပြုချက်က ဒီလကုန်အထိ တရားဝင်တယ်။"
+        },
+        "zh": {
+          "answer": "父亲从政府部门领到的这份许可有效至本月底。"
+        },
+        "zh2": {
+          "answer": "父親從政府部門領到的這份許可有效至本月底。"
+        }
+      }
     },
     {
       "id": "N2-V-Y-0072",
@@ -2756,7 +5252,42 @@
         }
       ],
       "vocabId": "n2-v-743",
-      "stem": "産地"
+      "stem": "産地",
+      "i18n": {
+        "en": {
+          "answer": "The store clearly states where the tea was produced on the bag."
+        },
+        "ne": {
+          "answer": "पसलले चियाको प्याकेटमा उत्पादन भएको ठाउँ प्रस्ट लेखेको छ।"
+        },
+        "vi": {
+          "answer": "Cửa hàng ghi rõ nơi sản xuất trên túi trà."
+        },
+        "ko": {
+          "answer": "가게는 찻잎 봉지에 산지를 명기하고 있다."
+        },
+        "id": {
+          "answer": "Toko mencantumkan dengan jelas daerah asal teh pada kemasannya."
+        },
+        "th": {
+          "answer": "ร้านระบุแหล่งผลิตชาไว้อย่างชัดเจนบนถุง"
+        },
+        "hi": {
+          "answer": "दुकान चाय की थैली पर उत्पादन का स्थान साफ़-साफ़ लिखती है।"
+        },
+        "bn": {
+          "answer": "দোকানটি চায়ের প্যাকেটে উৎপাদনস্থল স্পষ্ট করে লেখে।"
+        },
+        "my": {
+          "answer": "ဆိုင်က လက်ဖက်ခြောက်အိတ်ပေါ်မှာ ထုတ်လုပ်ရာဒေသကို ရှင်းရှင်းလင်းလင်း ရေးထားတယ်။"
+        },
+        "zh": {
+          "answer": "店家在茶叶包装袋上明确标注了产地。"
+        },
+        "zh2": {
+          "answer": "店家在茶葉包裝袋上明確標註了產地。"
+        }
+      }
     },
     {
       "id": "N2-V-Y-0073",
@@ -2797,7 +5328,42 @@
         }
       ],
       "vocabId": "n2-v-724",
-      "stem": "差し引き"
+      "stem": "差し引き",
+      "i18n": {
+        "en": {
+          "answer": "I deducted my payments from my income and saved what was left."
+        },
+        "ne": {
+          "answer": "आम्दानीबाट भुक्तानी कटाएर बाँकी रकम बचत गरेँ।"
+        },
+        "vi": {
+          "answer": "Tôi lấy thu nhập trừ đi các khoản phải trả rồi tiết kiệm số tiền còn lại."
+        },
+        "ko": {
+          "answer": "수입에서 지불한 금액을 빼고 남은 돈을 저축했다."
+        },
+        "id": {
+          "answer": "Saya mengurangi pendapatan dengan jumlah pembayaran, lalu menabung sisanya."
+        },
+        "th": {
+          "answer": "ฉันหักเงินที่จ่ายออกจากรายรับ แล้วเก็บเงินที่เหลือเป็นเงินออม"
+        },
+        "hi": {
+          "answer": "मैंने आमदनी से भुगतान घटाकर बची रकम जमा कर ली।"
+        },
+        "bn": {
+          "answer": "আয় থেকে পরিশোধের টাকা বাদ দিয়ে বাকিটা সঞ্চয় করলাম।"
+        },
+        "my": {
+          "answer": "ဝင်ငွေထဲက ပေးချေထားတဲ့ငွေကို နုတ်ပြီး ကျန်တဲ့ငွေကို စုခဲ့တယ်။"
+        },
+        "zh": {
+          "answer": "我从收入中扣掉支出，把剩下的钱存了起来。"
+        },
+        "zh2": {
+          "answer": "我從收入中扣掉支出，把剩下的錢存了起來。"
+        }
+      }
     },
     {
       "id": "N2-V-Y-0074",
@@ -2838,7 +5404,42 @@
         }
       ],
       "vocabId": "n2-v-488",
-      "stem": "着せる"
+      "stem": "着せる",
+      "i18n": {
+        "en": {
+          "answer": "It was cold outside, so I put a thick coat on the child."
+        },
+        "ne": {
+          "answer": "बाहिर चिसो भएकाले बालकलाई बाक्लो ज्याकेट लगाइदिएँ।"
+        },
+        "vi": {
+          "answer": "Ngoài trời lạnh nên tôi mặc áo khoác dày cho đứa trẻ."
+        },
+        "ko": {
+          "answer": "밖이 추워 아이에게 두꺼운 겉옷을 입혔다."
+        },
+        "id": {
+          "answer": "Di luar dingin, jadi saya memakaikan mantel tebal kepada anak itu."
+        },
+        "th": {
+          "answer": "ข้างนอกหนาว ฉันจึงใส่เสื้อคลุมหนา ๆ ให้เด็ก"
+        },
+        "hi": {
+          "answer": "बाहर ठंड थी, इसलिए मैंने बच्चे को मोटा कोट पहनाया।"
+        },
+        "bn": {
+          "answer": "বাইরে ঠান্ডা বলে শিশুটিকে মোটা কোট পরিয়ে দিলাম।"
+        },
+        "my": {
+          "answer": "အပြင်မှာ အေးလို့ ကလေးကို အပေါ်အင်္ကျီထူထူ ဝတ်ပေးခဲ့တယ်။"
+        },
+        "zh": {
+          "answer": "外面冷，我给孩子穿上了一件厚外套。"
+        },
+        "zh2": {
+          "answer": "外面冷，我給孩子穿上了一件厚外套。"
+        }
+      }
     },
     {
       "id": "N2-V-Y-0075",
@@ -2879,7 +5480,42 @@
         }
       ],
       "vocabId": "n2-v-1507",
-      "stem": "一通り"
+      "stem": "一通り",
+      "i18n": {
+        "en": {
+          "answer": "Let's look through the whole venue once, then go back to any rooms that catch our interest."
+        },
+        "ne": {
+          "answer": "कार्यक्रमस्थल एक फन्को हेरेपछि मन परेको कोठा फेरि हेरौँ।"
+        },
+        "vi": {
+          "answer": "Sau khi xem một lượt cả địa điểm, ta hãy quay lại xem những phòng mình thấy hứng thú."
+        },
+        "ko": {
+          "answer": "행사장을 한 바퀴 둘러보고 나면 관심이 가는 방을 다시 보자."
+        },
+        "id": {
+          "answer": "Setelah melihat seluruh tempat sekali, mari kembali melihat ruangan yang menarik perhatian."
+        },
+        "th": {
+          "answer": "พอดูสถานที่จัดงานครบหนึ่งรอบแล้ว ค่อยกลับไปดูห้องที่สนใจอีกครั้ง"
+        },
+        "hi": {
+          "answer": "आयोजन स्थल एक बार पूरा देख लें, फिर जिस कमरे में दिलचस्पी हो उसे दोबारा देखेंगे।"
+        },
+        "bn": {
+          "answer": "অনুষ্ঠানস্থল একবার ঘুরে দেখে আগ্রহের ঘরগুলো আবার দেখে নিই।"
+        },
+        "my": {
+          "answer": "ပွဲနေရာကို တစ်ပတ်လောက် အရင်ကြည့်ပြီး စိတ်ဝင်စားတဲ့ အခန်းကို ထပ်ကြည့်ရအောင်။"
+        },
+        "zh": {
+          "answer": "把会场大致看一遍后，再回去看看感兴趣的房间吧。"
+        },
+        "zh2": {
+          "answer": "把會場大致看一遍後，再回去看看感興趣的房間吧。"
+        }
+      }
     },
     {
       "id": "N2-V-Y-0076",
@@ -2920,7 +5556,42 @@
         }
       ],
       "vocabId": "n2-v-461",
-      "stem": "感想"
+      "stem": "感想",
+      "i18n": {
+        "en": {
+          "answer": "When you've finished watching the film, tell me what you thought."
+        },
+        "ne": {
+          "answer": "फिल्म हेरेपछि कस्तो लाग्यो मलाई भन्नु।"
+        },
+        "vi": {
+          "answer": "Xem phim xong, cho tôi nghe cảm nghĩ của bạn nhé."
+        },
+        "ko": {
+          "answer": "영화를 다 보고 나면 감상을 들려줘."
+        },
+        "id": {
+          "answer": "Setelah selesai menonton film, ceritakan pendapatmu."
+        },
+        "th": {
+          "answer": "ดูหนังจบแล้วเล่าให้ฉันฟังด้วยว่ารู้สึกอย่างไร"
+        },
+        "hi": {
+          "answer": "फ़िल्म देख लेने के बाद मुझे बताना कि कैसी लगी।"
+        },
+        "bn": {
+          "answer": "সিনেমা দেখা হলে কেমন লাগল আমাকে বলো।"
+        },
+        "my": {
+          "answer": "ရုပ်ရှင် ကြည့်ပြီးရင် ဘယ်လို ခံစားရလဲ ပြောပြပါ။"
+        },
+        "zh": {
+          "answer": "看完电影后，跟我说说你的感想。"
+        },
+        "zh2": {
+          "answer": "看完電影后，跟我說說你的感想。"
+        }
+      }
     },
     {
       "id": "N2-V-Y-0077",
@@ -2961,7 +5632,42 @@
         }
       ],
       "vocabId": "n2-v-1742",
-      "stem": "名刺"
+      "stem": "名刺",
+      "i18n": {
+        "en": {
+          "answer": "I gave my company business card to someone I was meeting for the first time."
+        },
+        "ne": {
+          "answer": "पहिलो भेटमा मैले कम्पनीको नाम र सम्पर्क विवरण भएको कार्ड दिएँ।"
+        },
+        "vi": {
+          "answer": "Tôi đưa danh thiếp công ty cho người lần đầu gặp mặt."
+        },
+        "ko": {
+          "answer": "처음 만난 사람에게 회사 명함을 건넸다."
+        },
+        "id": {
+          "answer": "Saya memberikan kartu nama perusahaan kepada orang yang baru pertama kali saya temui."
+        },
+        "th": {
+          "answer": "ฉันยื่นนามบัตรบริษัทให้คนที่เพิ่งพบกันครั้งแรก"
+        },
+        "hi": {
+          "answer": "पहली मुलाक़ात में मैंने सामने वाले को कंपनी का बिज़नेस कार्ड दिया।"
+        },
+        "bn": {
+          "answer": "প্রথমবার দেখা হওয়া ব্যক্তিকে কোম্পানির ভিজিটিং কার্ড দিলাম।"
+        },
+        "my": {
+          "answer": "ပထမဆုံး တွေ့ဖူးတဲ့သူကို ကုမ္ပဏီ နာမည်ကတ် ပေးခဲ့တယ်။"
+        },
+        "zh": {
+          "answer": "我把公司的名片递给了初次见面的人。"
+        },
+        "zh2": {
+          "answer": "我把公司的名片遞給了初次見面的人。"
+        }
+      }
     },
     {
       "id": "N2-V-Y-0078",
@@ -3002,7 +5708,42 @@
         }
       ],
       "vocabId": "n2-v-826",
-      "stem": "車輪"
+      "stem": "車輪",
+      "i18n": {
+        "en": {
+          "answer": "The bicycle's front wheel stopped turning."
+        },
+        "ne": {
+          "answer": "साइकलको अगाडिको पाङ्ग्रा घुम्न छाड्यो।"
+        },
+        "vi": {
+          "answer": "Bánh trước của xe đạp không quay được nữa."
+        },
+        "ko": {
+          "answer": "자전거 앞바퀴가 돌아가지 않게 되었다."
+        },
+        "id": {
+          "answer": "Roda depan sepeda tidak bisa berputar lagi."
+        },
+        "th": {
+          "answer": "ล้อหน้าของจักรยานไม่หมุนแล้ว"
+        },
+        "hi": {
+          "answer": "साइकिल का अगला पहिया घूमना बंद हो गया।"
+        },
+        "bn": {
+          "answer": "সাইকেলের সামনের চাকা ঘোরা বন্ধ করল।"
+        },
+        "my": {
+          "answer": "စက်ဘီးရှေ့ဘီး မလည်တော့ဘူး။"
+        },
+        "zh": {
+          "answer": "自行车的前轮转不动了。"
+        },
+        "zh2": {
+          "answer": "腳踏車的前輪轉不動了。"
+        }
+      }
     },
     {
       "id": "N2-V-Y-0079",
@@ -3043,7 +5784,42 @@
         }
       ],
       "vocabId": "n2-v-794",
-      "stem": "指定"
+      "stem": "指定",
+      "i18n": {
+        "en": {
+          "answer": "We're meeting at the café the other party picked."
+        },
+        "ne": {
+          "answer": "भेट्ने ठाउँ अर्को पक्षले तोकेको क्याफे हो।"
+        },
+        "vi": {
+          "answer": "Chỗ hẹn là quán cà phê do bên kia chỉ định."
+        },
+        "ko": {
+          "answer": "만날 장소는 상대가 지정한 찻집이다."
+        },
+        "id": {
+          "answer": "Tempat janjian adalah kedai kopi yang ditentukan pihak lain."
+        },
+        "th": {
+          "answer": "สถานที่นัดพบคือร้านกาแฟที่อีกฝ่ายระบุไว้"
+        },
+        "hi": {
+          "answer": "मिलने की जगह वह कैफ़े है जो दूसरे पक्ष ने तय किया है।"
+        },
+        "bn": {
+          "answer": "দেখা করার জায়গা হলো অপর পক্ষের নির্ধারিত কফির দোকান।"
+        },
+        "my": {
+          "answer": "တွေ့ဆုံမယ့် နေရာက တစ်ဖက်လူ သတ်မှတ်ထားတဲ့ ကော်ဖီဆိုင်ပါ။"
+        },
+        "zh": {
+          "answer": "约见地点是对方指定的咖啡馆。"
+        },
+        "zh2": {
+          "answer": "約見地點是對方指定的咖啡館。"
+        }
+      }
     },
     {
       "id": "N2-V-Y-0080",
@@ -3084,7 +5860,42 @@
         }
       ],
       "vocabId": "n2-v-123",
-      "stem": "相変わらず"
+      "stem": "相変わらず",
+      "i18n": {
+        "en": {
+          "answer": "I hadn't seen my uncle in a long time, and he still laughed a lot, just as before."
+        },
+        "ne": {
+          "answer": "धेरै समयपछि भेटेका काका पहिलेजस्तै धेरै हाँस्नुभयो।"
+        },
+        "vi": {
+          "answer": "Lâu rồi mới gặp chú, chú vẫn hay cười như trước."
+        },
+        "ko": {
+          "answer": "오랜만에 만난 삼촌은 여전히 웃음이 많았다."
+        },
+        "id": {
+          "answer": "Saat bertemu lagi setelah lama tidak berjumpa, paman saya masih sering tertawa seperti dulu."
+        },
+        "th": {
+          "answer": "พอได้เจอคุณอาอีกครั้งหลังไม่ได้เจอกันนาน ท่านก็ยังหัวเราะง่ายเหมือนเดิม"
+        },
+        "hi": {
+          "answer": "बहुत दिनों बाद मिले चाचा पहले की तरह ही ख़ूब हँसे।"
+        },
+        "bn": {
+          "answer": "অনেক দিন পর কাকার সঙ্গে দেখা হলো, তিনি আগের মতোই খুব হাসলেন।"
+        },
+        "my": {
+          "answer": "မတွေ့တာ ကြာပြီးမှ တွေ့တဲ့ ဦးလေးက အရင်လိုပဲ မကြာမကြာ ရယ်တယ်။"
+        },
+        "zh": {
+          "answer": "许久没见的叔叔还是和以前一样爱笑。"
+        },
+        "zh2": {
+          "answer": "許久沒見的叔叔還是和以前一樣愛笑。"
+        }
+      }
     },
     {
       "id": "N2-V-Y-0081",
@@ -3125,7 +5936,42 @@
         }
       ],
       "vocabId": "n2-v-1762",
-      "stem": "面積"
+      "stem": "面積",
+      "i18n": {
+        "en": {
+          "answer": "I heard the park has the largest area of any park in the city."
+        },
+        "ne": {
+          "answer": "यो पार्क सहरभरिका पार्कमध्ये सबैभन्दा ठूलो क्षेत्रफल भएको सुनेँ।"
+        },
+        "vi": {
+          "answer": "Tôi nghe nói đây là công viên có diện tích lớn nhất thành phố."
+        },
+        "ko": {
+          "answer": "이 공원이 시내 공원 중 면적이 가장 넓다고 들었다."
+        },
+        "id": {
+          "answer": "Katanya taman itu memiliki luas terbesar di kota."
+        },
+        "th": {
+          "answer": "ได้ยินว่าสวนสาธารณะแห่งนี้มีพื้นที่กว้างที่สุดในเมือง"
+        },
+        "hi": {
+          "answer": "मैंने सुना है कि यह पार्क क्षेत्रफल में शहर का सबसे बड़ा पार्क है।"
+        },
+        "bn": {
+          "answer": "শুনেছি, এই পার্কটির আয়তন শহরের সব পার্কের মধ্যে সবচেয়ে বড়।"
+        },
+        "my": {
+          "answer": "ဒီပန်းခြံရဲ့ ဧရိယာက မြို့ထဲက ပန်းခြံတွေထဲမှာ အကျယ်ဆုံးလို့ ကြားတယ်။"
+        },
+        "zh": {
+          "answer": "听说这座公园的面积在市内的公园中最大。"
+        },
+        "zh2": {
+          "answer": "聽說這座公園的面積在市內的公園中最大。"
+        }
+      }
     },
     {
       "id": "N2-V-Y-0082",
@@ -3166,7 +6012,42 @@
         }
       ],
       "vocabId": "n2-v-1769",
-      "stem": "木材"
+      "stem": "木材",
+      "i18n": {
+        "en": {
+          "answer": "I cut and prepared the lumber for making a desk."
+        },
+        "ne": {
+          "answer": "टेबल बनाउन काठ काटेर तयार गरेँ।"
+        },
+        "vi": {
+          "answer": "Tôi cắt và chuẩn bị gỗ để làm bàn."
+        },
+        "ko": {
+          "answer": "책상을 만들려고 목재를 잘라 준비했다."
+        },
+        "id": {
+          "answer": "Saya memotong dan menyiapkan kayu untuk membuat meja."
+        },
+        "th": {
+          "answer": "ฉันตัดไม้และเตรียมไว้สำหรับทำโต๊ะ"
+        },
+        "hi": {
+          "answer": "मैंने मेज़ बनाने के लिए लकड़ी काटकर तैयार की।"
+        },
+        "bn": {
+          "answer": "টেবিল বানানোর জন্য কাঠ কেটে প্রস্তুত করলাম।"
+        },
+        "my": {
+          "answer": "စားပွဲလုပ်ဖို့ သစ်သားကို ဖြတ်ပြီး ပြင်ဆင်ခဲ့တယ်။"
+        },
+        "zh": {
+          "answer": "为了做一张书桌，我把木料锯好备齐了。"
+        },
+        "zh2": {
+          "answer": "為了做一張書桌，我把木料鋸好備齊了。"
+        }
+      }
     },
     {
       "id": "N2-V-Y-0083",
@@ -3207,7 +6088,42 @@
         }
       ],
       "vocabId": "n2-v-231",
-      "stem": "有無"
+      "stem": "有無",
+      "i18n": {
+        "en": {
+          "answer": "At reception, we checked whether people had any food allergies."
+        },
+        "ne": {
+          "answer": "स्वागत कक्षमा खानासम्बन्धी एलर्जी छ कि छैन भनेर जाँच्यौँ।"
+        },
+        "vi": {
+          "answer": "Tại quầy tiếp nhận, chúng tôi xác nhận xem có ai bị dị ứng thực phẩm không."
+        },
+        "ko": {
+          "answer": "접수처에서 식품 알레르기가 있는지 확인했다."
+        },
+        "id": {
+          "answer": "Di meja penerimaan, kami menanyakan apakah ada alergi makanan."
+        },
+        "th": {
+          "answer": "ที่จุดลงทะเบียน เราตรวจสอบว่ามีอาการแพ้อาหารหรือไม่"
+        },
+        "hi": {
+          "answer": "रिसेप्शन पर हमने पूछा कि खाने की किसी चीज़ से एलर्जी है या नहीं।"
+        },
+        "bn": {
+          "answer": "অভ্যর্থনা ডেস্কে খাবারে অ্যালার্জি আছে কি না যাচাই করলাম।"
+        },
+        "my": {
+          "answer": "ဧည့်ကြိုကောင်တာမှာ အစားအစာနဲ့ ဓာတ်မတည့်တာ ရှိမရှိ စစ်ဆေးခဲ့တယ်။"
+        },
+        "zh": {
+          "answer": "我们在接待处确认了是否有食物过敏。"
+        },
+        "zh2": {
+          "answer": "我們在接待處確認了是否有食物過敏。"
+        }
+      }
     },
     {
       "id": "N2-V-Y-0084",
@@ -3248,7 +6164,42 @@
         }
       ],
       "vocabId": "n2-v-1336",
-      "stem": "内線"
+      "stem": "内線",
+      "i18n": {
+        "en": {
+          "answer": "I called reception on the first floor from the hospital room using the internal line."
+        },
+        "ne": {
+          "answer": "अस्पतालको कोठाबाट आन्तरिक लाइनमा पहिलो तलाको स्वागत कक्षलाई फोन गरेँ।"
+        },
+        "vi": {
+          "answer": "Từ phòng bệnh, tôi dùng đường dây nội bộ liên lạc với quầy tiếp nhận ở tầng một."
+        },
+        "ko": {
+          "answer": "병실에서 내선으로 1층 접수처에 연락했다."
+        },
+        "id": {
+          "answer": "Saya menghubungi resepsionis di lantai satu melalui sambungan internal dari kamar pasien."
+        },
+        "th": {
+          "answer": "ฉันโทรสายภายในจากห้องผู้ป่วยไปที่แผนกต้อนรับชั้นหนึ่ง"
+        },
+        "hi": {
+          "answer": "अस्पताल के कमरे से आंतरिक लाइन पर पहली मंज़िल के रिसेप्शन में फ़ोन किया।"
+        },
+        "bn": {
+          "answer": "হাসপাতালের কক্ষ থেকে অভ্যন্তরীণ লাইনে একতলার অভ্যর্থনা ডেস্কে ফোন করলাম।"
+        },
+        "my": {
+          "answer": "ဆေးရုံ လူနာခန်းကနေ ပထမထပ် ဧည့်ကြိုကောင်တာကို အတွင်းလိုင်းနဲ့ ဆက်သွယ်ခဲ့တယ်။"
+        },
+        "zh": {
+          "answer": "我从病房用内线联系了一楼的接待处。"
+        },
+        "zh2": {
+          "answer": "我從病房用內線聯絡了一樓的接待處。"
+        }
+      }
     },
     {
       "id": "N2-V-Y-0085",
@@ -3289,7 +6240,42 @@
         }
       ],
       "vocabId": "n2-v-483",
-      "stem": "刻む"
+      "stem": "刻む",
+      "i18n": {
+        "en": {
+          "answer": "I finely chopped the green onions for garnish with a kitchen knife."
+        },
+        "ne": {
+          "answer": "परिकारमाथि हाल्ने हरियो प्याज भान्साको चक्कुले मसिनो गरी काटेँ।"
+        },
+        "vi": {
+          "answer": "Tôi dùng dao băm nhỏ hành lá để rắc lên món ăn."
+        },
+        "ko": {
+          "answer": "고명으로 쓸 파를 주방칼로 잘게 썰었다."
+        },
+        "id": {
+          "answer": "Saya mencincang halus daun bawang untuk taburan dengan pisau dapur."
+        },
+        "th": {
+          "answer": "ฉันใช้มีดครัวซอยต้นหอมสำหรับโรยหน้าให้ละเอียด"
+        },
+        "hi": {
+          "answer": "मैंने ऊपर से डालने के लिए हरा प्याज़ रसोई के चाकू से बारीक काटा।"
+        },
+        "bn": {
+          "answer": "খাবারের ওপর ছড়ানোর জন্য ছুরি দিয়ে পেঁয়াজপাতা মিহি করে কাটলাম।"
+        },
+        "my": {
+          "answer": "အစားအစာပေါ် ဖြူးဖို့ ကြက်သွန်မြိတ်ကို မီးဖိုချောင်သုံးဓားနဲ့ နုပ်နုပ်စင်းခဲ့တယ်။"
+        },
+        "zh": {
+          "answer": "我用菜刀把用来调味的葱切碎了。"
+        },
+        "zh2": {
+          "answer": "我用菜刀把用來調味的蔥切碎了。"
+        }
+      }
     },
     {
       "id": "N2-V-Y-0086",
@@ -3330,7 +6316,42 @@
         }
       ],
       "vocabId": "n2-v-1813",
-      "stem": "郵送"
+      "stem": "郵送",
+      "i18n": {
+        "en": {
+          "answer": "I couldn't go to the city office, so I mailed the required papers in an envelope."
+        },
+        "ne": {
+          "answer": "नगर कार्यालय जान नसकेकाले चाहिने कागजात खाममा राखेर हुलाकबाट पठाएँ।"
+        },
+        "vi": {
+          "answer": "Không thể đến quầy của thành phố nên tôi gửi giấy tờ cần thiết qua bưu điện trong một phong bì."
+        },
+        "ko": {
+          "answer": "시청 창구에 갈 수 없어 필요한 서류를 봉투에 넣어 우편으로 보냈다."
+        },
+        "id": {
+          "answer": "Karena tidak bisa datang ke loket kota, saya mengirim dokumen yang diperlukan lewat pos dalam amplop."
+        },
+        "th": {
+          "answer": "ฉันไปที่สำนักงานเทศบาลไม่ได้ จึงใส่เอกสารที่จำเป็นลงในซองส่งทางไปรษณีย์"
+        },
+        "hi": {
+          "answer": "नगर कार्यालय नहीं जा सका, इसलिए ज़रूरी काग़ज़ लिफ़ाफ़े में रखकर डाक से भेजे।"
+        },
+        "bn": {
+          "answer": "নগর কার্যালয়ে যেতে না পারায় প্রয়োজনীয় কাগজপত্র খামে ভরে ডাকযোগে পাঠালাম।"
+        },
+        "my": {
+          "answer": "မြို့တော်ရုံး ကောင်တာကို မသွားနိုင်လို့ လိုအပ်တဲ့ စာရွက်တွေကို စာအိတ်ထဲ ထည့်ပြီး စာတိုက်ကနေ ပို့ခဲ့တယ်။"
+        },
+        "zh": {
+          "answer": "因为不能去市政府窗口，我把所需文件装进信封寄了过去。"
+        },
+        "zh2": {
+          "answer": "因為不能去市政府視窗，我把所需檔案裝進信封寄了過去。"
+        }
+      }
     },
     {
       "id": "N2-V-Y-0087",
@@ -3371,7 +6392,42 @@
         }
       ],
       "vocabId": "n2-v-1111",
-      "stem": "絶えず"
+      "stem": "絶えず",
+      "i18n": {
+        "en": {
+          "answer": "This machine makes noise continuously until you turn it off."
+        },
+        "ne": {
+          "answer": "यो मेसिन बन्द नगरेसम्म निरन्तर आवाज गरिरहन्छ।"
+        },
+        "vi": {
+          "answer": "Máy này phát ra tiếng liên tục cho đến khi tắt nó đi."
+        },
+        "ko": {
+          "answer": "이 기계는 끌 때까지 끊임없이 소리를 낸다."
+        },
+        "id": {
+          "answer": "Mesin ini terus berbunyi sampai dimatikan."
+        },
+        "th": {
+          "answer": "เครื่องนี้ส่งเสียงไม่หยุดจนกว่าจะปิดเครื่อง"
+        },
+        "hi": {
+          "answer": "यह मशीन बंद किए जाने तक लगातार आवाज़ करती रहती है।"
+        },
+        "bn": {
+          "answer": "এই যন্ত্রটি বন্ধ না করা পর্যন্ত একটানা শব্দ করে।"
+        },
+        "my": {
+          "answer": "ဒီစက်က မပိတ်မချင်း အသံ မပြတ် ထွက်နေတယ်။"
+        },
+        "zh": {
+          "answer": "这台机器在关掉之前会一直发出声音。"
+        },
+        "zh2": {
+          "answer": "這臺機器在關掉之前會一直髮出聲音。"
+        }
+      }
     },
     {
       "id": "N2-V-Y-0088",
@@ -3412,7 +6468,42 @@
         }
       ],
       "vocabId": "n2-v-409",
-      "stem": "固まる"
+      "stem": "固まる",
+      "i18n": {
+        "en": {
+          "answer": "When I kept the container chilled, its contents solidified."
+        },
+        "ne": {
+          "answer": "भाँडोलाई चिसो राख्दा भित्रको पदार्थ जम्यो।"
+        },
+        "vi": {
+          "answer": "Khi tôi để lạnh hộp đựng, phần bên trong đông lại."
+        },
+        "ko": {
+          "answer": "용기를 차갑게 해 두니 내용물이 굳었다."
+        },
+        "id": {
+          "answer": "Ketika wadahnya didinginkan, isinya mengeras."
+        },
+        "th": {
+          "answer": "เมื่อแช่ภาชนะให้เย็น สิ่งที่อยู่ข้างในก็แข็งตัว"
+        },
+        "hi": {
+          "answer": "बर्तन को ठंडा रखने पर उसका अंदर का पदार्थ जम गया।"
+        },
+        "bn": {
+          "answer": "পাত্রটি ঠান্ডা করে রাখায় ভেতরের জিনিস জমে গেল।"
+        },
+        "my": {
+          "answer": "ဘူးကို အေးအောင် ထားလိုက်တော့ အထဲက အရာ ခဲသွားတယ်။"
+        },
+        "zh": {
+          "answer": "把容器冷却后，里面的东西凝固了。"
+        },
+        "zh2": {
+          "answer": "把容器冷卻後，裡面的東西凝固了。"
+        }
+      }
     },
     {
       "id": "N2-V-Y-0089",
@@ -3453,7 +6544,42 @@
         }
       ],
       "vocabId": "n2-v-1369",
-      "stem": "逃がす"
+      "stem": "逃がす",
+      "i18n": {
+        "en": {
+          "answer": "I treated the injured bird and released it into the garden when it recovered."
+        },
+        "ne": {
+          "answer": "घाइते चराको उपचार गरी निको भएपछि बगैँचामा छोडिदिएँ।"
+        },
+        "vi": {
+          "answer": "Tôi chăm sóc con chim bị thương, rồi thả nó ra vườn khi nó đã khỏe lại."
+        },
+        "ko": {
+          "answer": "다친 새를 치료하고 기운을 차렸을 때 마당에 놓아주었다."
+        },
+        "id": {
+          "answer": "Saya merawat burung yang terluka dan melepaskannya ke kebun setelah pulih."
+        },
+        "th": {
+          "answer": "ฉันรักษานกที่บาดเจ็บ แล้วปล่อยมันไปในสวนเมื่อแข็งแรงแล้ว"
+        },
+        "hi": {
+          "answer": "मैंने घायल चिड़िया का इलाज किया और ठीक होने पर उसे बगीचे में छोड़ दिया।"
+        },
+        "bn": {
+          "answer": "আহত পাখিটির চিকিৎসা করে সুস্থ হলে বাগানে ছেড়ে দিলাম।"
+        },
+        "my": {
+          "answer": "ဒဏ်ရာရတဲ့ ငှက်ကို ပြုစုပြီး ပြန်ကောင်းလာတော့ ခြံထဲမှာ လွှတ်ပေးခဲ့တယ်။"
+        },
+        "zh": {
+          "answer": "我给受伤的小鸟治了伤，等它恢复后就在院子里放飞了。"
+        },
+        "zh2": {
+          "answer": "我給受傷的小鳥治了傷，等它恢復後就在院子裡放飛了。"
+        }
+      }
     },
     {
       "id": "N2-V-Y-0090",
@@ -3494,7 +6620,42 @@
         }
       ],
       "vocabId": "n2-v-1436",
-      "stem": "肌着"
+      "stem": "肌着",
+      "i18n": {
+        "en": {
+          "answer": "I changed my undershirt because it was soaked with sweat from running outside."
+        },
+        "ne": {
+          "answer": "बाहिर दौडिँदा पसिनाले भिजेको भित्री लुगा फेरेँ।"
+        },
+        "vi": {
+          "answer": "Tôi thay áo lót vì nó đã ướt mồ hôi khi chạy ngoài trời."
+        },
+        "ko": {
+          "answer": "밖에서 달릴 때 흘린 땀으로 젖어서 속옷을 갈아입었다."
+        },
+        "id": {
+          "answer": "Saya mengganti kaus dalam karena basah oleh keringat saat berlari di luar."
+        },
+        "th": {
+          "answer": "ฉันเปลี่ยนเสื้อชั้นในเพราะเปียกเหงื่อจากการวิ่งข้างนอก"
+        },
+        "hi": {
+          "answer": "बाहर दौड़ने से बनियान पसीने में भीग गई थी, इसलिए मैंने उसे बदल लिया।"
+        },
+        "bn": {
+          "answer": "বাইরে দৌড়ে ঘামে ভিজে যাওয়ায় গেঞ্জি বদলে নিলাম।"
+        },
+        "my": {
+          "answer": "အပြင်မှာ ပြေးတုန်းက ချွေးနဲ့ စိုသွားလို့ အတွင်းခံအင်္ကျီ လဲဝတ်ခဲ့တယ်။"
+        },
+        "zh": {
+          "answer": "在外面跑步出了汗，我换掉了汗湿的贴身衣服。"
+        },
+        "zh2": {
+          "answer": "在外面跑步出了汗，我換掉了汗溼的貼身衣服。"
+        }
+      }
     },
     {
       "id": "N2-V-Y-0091",
@@ -3535,7 +6696,42 @@
         }
       ],
       "vocabId": "n2-v-353",
-      "stem": "改造"
+      "stem": "改造",
+      "i18n": {
+        "en": {
+          "answer": "I modified an old car so that I could stay overnight in it."
+        },
+        "ne": {
+          "answer": "पुरानो गाडीलाई त्यसभित्र रात बिताउन मिल्ने गरी बदलेँ।"
+        },
+        "vi": {
+          "answer": "Tôi cải tạo một chiếc xe cũ để có thể ngủ qua đêm trong đó."
+        },
+        "ko": {
+          "answer": "오래된 차를 안에서 묵을 수 있게 개조했다."
+        },
+        "id": {
+          "answer": "Saya memodifikasi mobil tua agar bisa tidur di dalamnya."
+        },
+        "th": {
+          "answer": "ฉันดัดแปลงรถเก่าให้สามารถค้างคืนข้างในได้"
+        },
+        "hi": {
+          "answer": "मैंने पुरानी गाड़ी को ऐसा बदला कि उसमें रात बिता सकूँ।"
+        },
+        "bn": {
+          "answer": "পুরোনো গাড়িটা ভেতরে রাত কাটানোর উপযোগী করে বদলালাম।"
+        },
+        "my": {
+          "answer": "ကားဟောင်းကို အထဲမှာ ညအိပ်လို့ရအောင် ပြုပြင်ခဲ့တယ်။"
+        },
+        "zh": {
+          "answer": "我把一辆旧车改装成了可以在里面过夜的样子。"
+        },
+        "zh2": {
+          "answer": "我把一輛舊車改裝成了可以在裡面過夜的樣子。"
+        }
+      }
     },
     {
       "id": "N2-V-Y-0092",
@@ -3576,7 +6772,42 @@
         }
       ],
       "vocabId": "n2-v-357",
-      "stem": "回答"
+      "stem": "回答",
+      "i18n": {
+        "en": {
+          "answer": "I replied by email to a question from the other party."
+        },
+        "ne": {
+          "answer": "अर्को पक्षबाट आएको प्रश्नको जवाफ इमेलमा दिएँ।"
+        },
+        "vi": {
+          "answer": "Tôi trả lời câu hỏi của bên kia qua thư điện tử."
+        },
+        "ko": {
+          "answer": "상대가 보낸 질문에 이메일로 답했다."
+        },
+        "id": {
+          "answer": "Saya menjawab pertanyaan dari pihak lain melalui surel."
+        },
+        "th": {
+          "answer": "ฉันตอบคำถามจากอีกฝ่ายทางอีเมล"
+        },
+        "hi": {
+          "answer": "दूसरे पक्ष की ओर से आए सवाल का जवाब मैंने ईमेल से दिया।"
+        },
+        "bn": {
+          "answer": "অপর পক্ষের প্রশ্নের জবাব ইমেইলে দিলাম।"
+        },
+        "my": {
+          "answer": "တစ်ဖက်က မေးတဲ့ မေးခွန်းကို အီးမေးလ်နဲ့ ပြန်ဖြေခဲ့တယ်။"
+        },
+        "zh": {
+          "answer": "我用邮件回答了对方提出的问题。"
+        },
+        "zh2": {
+          "answer": "我用郵件回答了對方提出的問題。"
+        }
+      }
     },
     {
       "id": "N2-V-Y-0093",
@@ -3617,7 +6848,42 @@
         }
       ],
       "vocabId": "n2-v-1407",
-      "stem": "乗り越し"
+      "stem": "乗り越し",
+      "i18n": {
+        "en": {
+          "answer": "I fell asleep on the train and rode two stops past my stop."
+        },
+        "ne": {
+          "answer": "रेलमा निदाएर ओर्लनुपर्नेभन्दा दुई स्टेसन पर पुगेँ।"
+        },
+        "vi": {
+          "answer": "Tôi ngủ quên trên tàu và đi quá ga cần xuống tới hai ga."
+        },
+        "ko": {
+          "answer": "열차에서 잠드는 바람에 내려야 할 역을 두 정거장이나 지나쳤다."
+        },
+        "id": {
+          "answer": "Saya tertidur di kereta dan kebablasan dua stasiun."
+        },
+        "th": {
+          "answer": "ฉันเผลอหลับบนรถไฟแล้วเลยสถานีที่ต้องลงไปตั้งสองสถานี"
+        },
+        "hi": {
+          "answer": "ट्रेन में नींद आ गई और मैं अपने स्टेशन से दो स्टेशन आगे निकल गया।"
+        },
+        "bn": {
+          "answer": "ট্রেনে ঘুমিয়ে পড়ে নামার স্টেশন ছাড়িয়ে আরও দুটো স্টেশন চলে গেলাম।"
+        },
+        "my": {
+          "answer": "ရထားပေါ်မှာ အိပ်ပျော်သွားလို့ ဆင်းရမယ့် ဘူတာထက် နှစ်ဘူတာတောင် ကျော်သွားတယ်။"
+        },
+        "zh": {
+          "answer": "我在车上睡着了，结果坐过了两站。"
+        },
+        "zh2": {
+          "answer": "我在車上睡著了，結果坐過了兩站。"
+        }
+      }
     },
     {
       "id": "N2-V-Y-0094",
@@ -3658,7 +6924,42 @@
         }
       ],
       "vocabId": "n2-v-1318",
-      "stem": "とっくに"
+      "stem": "とっくに",
+      "i18n": {
+        "en": {
+          "answer": "By noon, the train had already left long before."
+        },
+        "ne": {
+          "answer": "दिउँसो बाह्र बज्दासम्म रेल छुटेको धेरै बेर भइसकेको थियो।"
+        },
+        "vi": {
+          "answer": "Đến trưa thì tàu đã khởi hành từ lâu rồi."
+        },
+        "ko": {
+          "answer": "정오에는 기차가 이미 한참 전에 출발한 뒤였다."
+        },
+        "id": {
+          "answer": "Menjelang tengah hari, kereta sudah lama berangkat."
+        },
+        "th": {
+          "answer": "พอถึงเที่ยง รถไฟก็ออกไปนานแล้ว"
+        },
+        "hi": {
+          "answer": "दोपहर तक ट्रेन को रवाना हुए काफ़ी देर हो चुकी थी।"
+        },
+        "bn": {
+          "answer": "দুপুর হতে হতে ট্রেনটি অনেক আগেই ছেড়ে গিয়েছিল।"
+        },
+        "my": {
+          "answer": "မွန်းတည့်ချိန်ရောက်တော့ ရထား ထွက်သွားတာ ကြာနေပြီ။"
+        },
+        "zh": {
+          "answer": "到中午时，火车早就发车了。"
+        },
+        "zh2": {
+          "answer": "到中午時，火車早就發車了。"
+        }
+      }
     },
     {
       "id": "N2-V-Y-0095",
@@ -3699,7 +7000,42 @@
         }
       ],
       "vocabId": "n2-v-772",
-      "stem": "時速"
+      "stem": "時速",
+      "i18n": {
+        "en": {
+          "answer": "The train we're on is traveling at eighty kilometers per hour."
+        },
+        "ne": {
+          "answer": "हामी चढिरहेको रेल प्रतिघण्टा असी किलोमिटरको गतिमा गुडिरहेको छ।"
+        },
+        "vi": {
+          "answer": "Đoàn tàu chúng ta đang đi chạy với vận tốc tám mươi ki-lô-mét một giờ."
+        },
+        "ko": {
+          "answer": "우리가 타고 있는 열차는 시속 80킬로미터로 달린다."
+        },
+        "id": {
+          "answer": "Kereta yang sedang kita naiki melaju dengan kecepatan delapan puluh kilometer per jam."
+        },
+        "th": {
+          "answer": "รถไฟที่เรานั่งอยู่กำลังวิ่งด้วยความเร็วแปดสิบกิโลเมตรต่อชั่วโมง"
+        },
+        "hi": {
+          "answer": "हम जिस ट्रेन में हैं, वह अस्सी किलोमीटर प्रति घंटे की रफ़्तार से चल रही है।"
+        },
+        "bn": {
+          "answer": "আমরা যে ট্রেনে আছি, সেটি ঘণ্টায় আশি কিলোমিটার গতিতে চলছে।"
+        },
+        "my": {
+          "answer": "အခု စီးနေတဲ့ ရထားက တစ်နာရီကို ကီလိုမီတာ ရှစ်ဆယ်နှုန်းနဲ့ ပြေးနေတယ်။"
+        },
+        "zh": {
+          "answer": "我们乘坐的这趟列车正以每小时八十公里的速度行驶。"
+        },
+        "zh2": {
+          "answer": "我們乘坐的這趟列車正以每小時八十公里的速度行駛。"
+        }
+      }
     },
     {
       "id": "N2-V-Y-0096",
@@ -3740,7 +7076,42 @@
         }
       ],
       "vocabId": "n2-v-997",
-      "stem": "清掃"
+      "stem": "清掃",
+      "i18n": {
+        "en": {
+          "answer": "After closing, I cleaned the floor where the customers walk."
+        },
+        "ne": {
+          "answer": "पसल बन्द भएपछि ग्राहक हिँड्ने भुइँ सफा गरेँ।"
+        },
+        "vi": {
+          "answer": "Sau khi đóng cửa, tôi lau dọn sàn cửa hàng nơi khách đi lại."
+        },
+        "ko": {
+          "answer": "문을 닫은 뒤 손님들이 다니는 매장 바닥을 청소했다."
+        },
+        "id": {
+          "answer": "Setelah toko tutup, saya membersihkan lantai yang dilewati pelanggan."
+        },
+        "th": {
+          "answer": "หลังร้านปิด ฉันทำความสะอาดพื้นร้านส่วนที่ลูกค้าเดิน"
+        },
+        "hi": {
+          "answer": "दुकान बंद होने के बाद मैंने वह फ़र्श साफ़ किया जिस पर ग्राहक चलते हैं।"
+        },
+        "bn": {
+          "answer": "দোকান বন্ধের পর ক্রেতারা যে মেঝেতে হাঁটেন, সেটি পরিষ্কার করলাম।"
+        },
+        "my": {
+          "answer": "ဆိုင်ပိတ်ပြီးမှ ဖောက်သည်တွေ လမ်းလျှောက်တဲ့ ဆိုင်ကြမ်းခင်းကို သန့်ရှင်းရေး လုပ်ခဲ့တယ်။"
+        },
+        "zh": {
+          "answer": "关店后，我清扫了顾客走动的店内地板。"
+        },
+        "zh2": {
+          "answer": "關店後，我清掃了顧客走動的店內地板。"
+        }
+      }
     },
     {
       "id": "N2-V-Y-0097",
@@ -3781,7 +7152,42 @@
         }
       ],
       "vocabId": "n2-v-629",
-      "stem": "構造"
+      "stem": "構造",
+      "i18n": {
+        "en": {
+          "answer": "This clock has few parts and a simple structure."
+        },
+        "ne": {
+          "answer": "यो घडीमा पुर्जा थोरै छन् र बनोट सरल छ।"
+        },
+        "vi": {
+          "answer": "Đồng hồ này có ít linh kiện nên cấu tạo đơn giản."
+        },
+        "ko": {
+          "answer": "이 시계는 부품이 적고 구조가 단순하다."
+        },
+        "id": {
+          "answer": "Jam ini hanya memiliki sedikit komponen dan strukturnya sederhana."
+        },
+        "th": {
+          "answer": "นาฬิกาเรือนนี้มีชิ้นส่วนน้อยและโครงสร้างเรียบง่าย"
+        },
+        "hi": {
+          "answer": "इस घड़ी के पुर्ज़े कम हैं और बनावट सरल है।"
+        },
+        "bn": {
+          "answer": "এই ঘড়িটিতে যন্ত্রাংশ কম, গঠনও সরল।"
+        },
+        "my": {
+          "answer": "ဒီနာရီမှာ အစိတ်အပိုင်းနည်းပြီး ဖွဲ့စည်းပုံ ရိုးရှင်းတယ်။"
+        },
+        "zh": {
+          "answer": "这只钟的零件很少，结构简单。"
+        },
+        "zh2": {
+          "answer": "這隻鐘的零件很少，結構簡單。"
+        }
+      }
     },
     {
       "id": "N2-V-Y-0098",
@@ -3822,7 +7228,42 @@
         }
       ],
       "vocabId": "n2-v-1297",
-      "stem": "当番"
+      "stem": "当番",
+      "i18n": {
+        "en": {
+          "answer": "I posted the names so no one would forget whose turn it was to clean."
+        },
+        "ne": {
+          "answer": "सफाइ गर्ने पालो नबिर्सियोस् भनेर नाम टाँसेँ।"
+        },
+        "vi": {
+          "answer": "Tôi dán tên để không ai quên lượt trực dọn vệ sinh."
+        },
+        "ko": {
+          "answer": "청소 당번을 잊지 않도록 이름을 붙여 뒀다."
+        },
+        "id": {
+          "answer": "Saya menempelkan nama agar jadwal piket bersih-bersih tidak terlupakan."
+        },
+        "th": {
+          "answer": "ฉันติดรายชื่อไว้เพื่อไม่ให้ลืมว่าเป็นเวรทำความสะอาดของใคร"
+        },
+        "hi": {
+          "answer": "मैंने नाम चिपका दिए ताकि सफ़ाई की बारी याद रहे।"
+        },
+        "bn": {
+          "answer": "কার পরিষ্কারের পালা তা যেন ভুলে না যায়, সে জন্য নাম টাঙিয়ে দিলাম।"
+        },
+        "my": {
+          "answer": "သန့်ရှင်းရေး တာဝန်ကျတာ မမေ့အောင် နာမည်တွေ ကပ်ထားခဲ့တယ်။"
+        },
+        "zh": {
+          "answer": "为免忘记谁轮值打扫，我把名字贴了出来。"
+        },
+        "zh2": {
+          "answer": "為免忘記誰輪值打掃，我把名字貼了出來。"
+        }
+      }
     },
     {
       "id": "N2-V-Y-0099",
@@ -3863,7 +7304,42 @@
         }
       ],
       "vocabId": "n2-v-186",
-      "stem": "以降"
+      "stem": "以降",
+      "i18n": {
+        "en": {
+          "answer": "We'll review the documents received at the counter from April 1 onward, in the order they arrived."
+        },
+        "ne": {
+          "answer": "अप्रिल १ देखि काउन्टरमा आइपुगेका कागजात आगमनकै क्रममा हेर्नेछौँ।"
+        },
+        "vi": {
+          "answer": "Chúng tôi sẽ kiểm tra lần lượt giấy tờ đến quầy từ ngày 1 tháng 4 trở đi, theo thứ tự nhận."
+        },
+        "ko": {
+          "answer": "4월 1일부터 창구에 접수된 서류를 도착 순서대로 확인하겠습니다."
+        },
+        "id": {
+          "answer": "Kami akan memeriksa berkas yang masuk ke loket sejak 1 April secara berurutan."
+        },
+        "th": {
+          "answer": "เราจะทยอยตรวจเอกสารที่ส่งถึงเคาน์เตอร์ตั้งแต่วันที่ 1 เมษายนเป็นต้นไปตามลำดับที่ได้รับ"
+        },
+        "hi": {
+          "answer": "हम एक अप्रैल या उसके बाद काउंटर पर पहुँचे दस्तावेज़ आने के क्रम में जाँचेंगे।"
+        },
+        "bn": {
+          "answer": "১ এপ্রিল থেকে কাউন্টারে পৌঁছানো নথিগুলো পাওয়ার ক্রমে যাচাই করব।"
+        },
+        "my": {
+          "answer": "ဧပြီ ၁ ရက်ကစပြီး ကောင်တာကို ရောက်လာတဲ့ စာရွက်တွေကို ရောက်တဲ့ အစဉ်အတိုင်း စစ်ဆေးပါမယ်။"
+        },
+        "zh": {
+          "answer": "我们将按收到的顺序核查4月1日起送到窗口的文件。"
+        },
+        "zh2": {
+          "answer": "我們將按收到的順序核查4月1日起送到視窗的檔案。"
+        }
+      }
     },
     {
       "id": "N2-V-Y-0100",
@@ -3904,7 +7380,42 @@
         }
       ],
       "vocabId": "n2-v-411",
-      "stem": "傾く"
+      "stem": "傾く",
+      "i18n": {
+        "en": {
+          "answer": "A strong wind blew, and the little tree leaned away from the house."
+        },
+        "ne": {
+          "answer": "बलियो हावा चल्दा सानो रुख घरको विपरीत दिशातिर ढल्कियो।"
+        },
+        "vi": {
+          "answer": "Gió mạnh thổi qua khiến cây nhỏ nghiêng về phía ngược với căn nhà."
+        },
+        "ko": {
+          "answer": "강한 바람이 불자 작은 나무가 집 반대쪽으로 기울었다."
+        },
+        "id": {
+          "answer": "Angin kencang bertiup, lalu pohon kecil itu miring menjauhi rumah."
+        },
+        "th": {
+          "answer": "ลมแรงพัดมา ต้นไม้เล็กจึงเอนไปทางตรงข้ามกับตัวบ้าน"
+        },
+        "hi": {
+          "answer": "तेज़ हवा चली और छोटा पेड़ घर से विपरीत दिशा में झुक गया।"
+        },
+        "bn": {
+          "answer": "জোরে বাতাস বইতেই ছোট গাছটি বাড়ির বিপরীত দিকে হেলে গেল।"
+        },
+        "my": {
+          "answer": "လေပြင်းတိုက်တော့ သစ်ပင်လေးက အိမ်နဲ့ ဆန့်ကျင်တဲ့ဘက်ကို စောင်းသွားတယ်။"
+        },
+        "zh": {
+          "answer": "一阵大风吹来，小树朝房屋的反方向倾斜了。"
+        },
+        "zh2": {
+          "answer": "一陣大風吹來，小樹朝房屋的反方向傾斜了。"
+        }
+      }
     },
     {
       "id": "N2-V-Y-0101",
@@ -3945,7 +7456,42 @@
         }
       ],
       "vocabId": "n2-v-898",
-      "stem": "省略"
+      "stem": "省略",
+      "i18n": {
+        "en": {
+          "answer": "I skipped part of the explanation because there wasn't enough time."
+        },
+        "ne": {
+          "answer": "समय नपुगेर व्याख्याको केही भाग छोडेँ।"
+        },
+        "vi": {
+          "answer": "Vì không có đủ thời gian, tôi lược bỏ một phần lời giải thích."
+        },
+        "ko": {
+          "answer": "시간이 없어 설명의 일부를 생략했다."
+        },
+        "id": {
+          "answer": "Karena waktunya tidak cukup, saya melewatkan sebagian penjelasan."
+        },
+        "th": {
+          "answer": "เพราะเวลาไม่พอ ฉันจึงละคำอธิบายบางส่วนไว้"
+        },
+        "hi": {
+          "answer": "समय कम था, इसलिए मैंने समझाते समय कुछ हिस्सा छोड़ दिया।"
+        },
+        "bn": {
+          "answer": "সময় না থাকায় ব্যাখ্যার কিছু অংশ বাদ দিলাম।"
+        },
+        "my": {
+          "answer": "အချိန်မလောက်လို့ ရှင်းပြချက် တချို့ ချန်ခဲ့တယ်။"
+        },
+        "zh": {
+          "answer": "由于时间不够，我省略了部分说明。"
+        },
+        "zh2": {
+          "answer": "由於時間不夠，我省略了部分說明。"
+        }
+      }
     },
     {
       "id": "N2-V-Y-0102",
@@ -3986,7 +7532,42 @@
         }
       ],
       "vocabId": "n2-v-754",
-      "stem": "塩辛い"
+      "stem": "塩辛い",
+      "i18n": {
+        "en": {
+          "answer": "The fish was very salty because it had been cured in salt for a long time."
+        },
+        "ne": {
+          "answer": "माछा नुनमा लामो समय राखेकाले असाध्यै नुनिलो भयो।"
+        },
+        "vi": {
+          "answer": "Cá được ướp muối lâu nên rất mặn."
+        },
+        "ko": {
+          "answer": "생선을 오랫동안 소금에 절였더니 아주 짰다."
+        },
+        "id": {
+          "answer": "Ikan itu sangat asin karena lama diasinkan."
+        },
+        "th": {
+          "answer": "ปลาเค็มจัดเพราะหมักเกลือไว้เป็นเวลานาน"
+        },
+        "hi": {
+          "answer": "मछली को लंबे समय तक नमक में रखा था, इसलिए वह बहुत नमकीन थी।"
+        },
+        "bn": {
+          "answer": "মাছটি অনেকক্ষণ লবণে রাখা হয়েছিল বলে খুব নোনা হয়েছিল।"
+        },
+        "my": {
+          "answer": "ငါးကို ဆားနဲ့ ကြာကြာ နှပ်ထားလို့ အရမ်းငန်တယ်။"
+        },
+        "zh": {
+          "answer": "鱼腌在盐里的时间太久，吃起来很咸。"
+        },
+        "zh2": {
+          "answer": "魚醃在鹽裡的時間太久，吃起來很鹹。"
+        }
+      }
     },
     {
       "id": "N2-V-Y-0103",
@@ -4027,7 +7608,42 @@
         }
       ],
       "vocabId": "n2-v-1675",
-      "stem": "マスク"
+      "stem": "マスク",
+      "i18n": {
+        "en": {
+          "answer": "I coughed, so I put on a mask that covers my mouth and nose."
+        },
+        "ne": {
+          "answer": "खोकेपछि मुख र नाक छोप्ने मास्क लगाएँ।"
+        },
+        "vi": {
+          "answer": "Sau khi ho, tôi đeo khẩu trang che miệng và mũi."
+        },
+        "ko": {
+          "answer": "기침이 나서 입과 코를 가리는 마스크를 썼다."
+        },
+        "id": {
+          "answer": "Setelah batuk, saya memakai masker yang menutupi mulut dan hidung."
+        },
+        "th": {
+          "answer": "พอไอ ฉันก็ใส่หน้ากากที่ปิดปากและจมูกได้"
+        },
+        "hi": {
+          "answer": "खाँसी आने पर मैंने ऐसा मास्क लगाया जो मुँह और नाक ढक सके।"
+        },
+        "bn": {
+          "answer": "কাশি হওয়ায় মুখ ও নাক ঢাকে এমন মাস্ক পরলাম।"
+        },
+        "my": {
+          "answer": "ချောင်းဆိုးတော့ ပါးစပ်နဲ့ နှာခေါင်း ဖုံးလို့ရတဲ့ နှာခေါင်းစည်း တပ်လိုက်တယ်။"
+        },
+        "zh": {
+          "answer": "我咳嗽后戴上了能遮住口鼻的口罩。"
+        },
+        "zh2": {
+          "answer": "我咳嗽後戴上了能遮住口鼻的口罩。"
+        }
+      }
     },
     {
       "id": "N2-V-Y-0104",
@@ -4068,7 +7684,42 @@
         }
       ],
       "vocabId": "n2-v-819",
-      "stem": "車庫"
+      "stem": "車庫",
+      "i18n": {
+        "en": {
+          "answer": "The bus dropped off its passengers and then returned to the depot."
+        },
+        "ne": {
+          "answer": "बसले यात्रु ओरालेपछि बस राख्ने डिपोमा फर्कियो।"
+        },
+        "vi": {
+          "answer": "Xe buýt trả khách rồi quay về nhà xe."
+        },
+        "ko": {
+          "answer": "버스는 손님을 내려 준 뒤 차고로 돌아갔다."
+        },
+        "id": {
+          "answer": "Bus kembali ke depo setelah menurunkan penumpang."
+        },
+        "th": {
+          "answer": "รถประจำทางส่งผู้โดยสารลงแล้วกลับไปยังโรงจอด"
+        },
+        "hi": {
+          "answer": "बस यात्रियों को उतारने के बाद डिपो लौट गई।"
+        },
+        "bn": {
+          "answer": "যাত্রী নামিয়ে বাসটি ডিপোতে ফিরে গেল।"
+        },
+        "my": {
+          "answer": "ဘတ်စ်ကားက ခရီးသည်တွေ ချပေးပြီး ကားရုံကို ပြန်သွားတယ်။"
+        },
+        "zh": {
+          "answer": "公交车让乘客下车后开回了车库。"
+        },
+        "zh2": {
+          "answer": "公交車讓乘客下車後開回了車庫。"
+        }
+      }
     },
     {
       "id": "N2-V-Y-0105",
@@ -4109,7 +7760,42 @@
         }
       ],
       "vocabId": "n2-v-1487",
-      "stem": "引き止める"
+      "stem": "引き止める",
+      "i18n": {
+        "en": {
+          "answer": "I stopped my friend at the gate as they were about to go home."
+        },
+        "ne": {
+          "answer": "घर फर्कन लागेका साथीलाई ढोकानेर रोकेँ।"
+        },
+        "vi": {
+          "answer": "Tôi giữ người bạn sắp về lại ngay ở cổng."
+        },
+        "ko": {
+          "answer": "돌아가려는 친구를 대문 앞에서 붙잡았다."
+        },
+        "id": {
+          "answer": "Saya menahan teman yang hendak pulang di dekat gerbang."
+        },
+        "th": {
+          "answer": "ฉันรั้งเพื่อนที่กำลังจะกลับบ้านไว้ตรงประตูรั้ว"
+        },
+        "hi": {
+          "answer": "घर लौटने वाले दोस्त को मैंने फाटक पर रोक लिया।"
+        },
+        "bn": {
+          "answer": "বাড়ি ফিরতে যাওয়া বন্ধুকে ফটকের কাছে থামালাম।"
+        },
+        "my": {
+          "answer": "ပြန်တော့မယ့် သူငယ်ချင်းကို ခြံဝမှာ တားထားလိုက်တယ်။"
+        },
+        "zh": {
+          "answer": "朋友正要回去，我在大门口把他留住了。"
+        },
+        "zh2": {
+          "answer": "朋友正要回去，我在大門口把他留住了。"
+        }
+      }
     },
     {
       "id": "N2-V-Y-0106",
@@ -4150,7 +7836,42 @@
         }
       ],
       "vocabId": "n2-v-806",
-      "stem": "しみじみ"
+      "stem": "しみじみ",
+      "i18n": {
+        "en": {
+          "answer": "When my friend was discharged from the hospital, they felt deeply grateful."
+        },
+        "ne": {
+          "answer": "अस्पतालबाट छुट्दा साथीले मनदेखि गहिरो कृतज्ञता महसुस गरे।"
+        },
+        "vi": {
+          "answer": "Khi xuất viện, người bạn của tôi cảm thấy biết ơn sâu sắc."
+        },
+        "ko": {
+          "answer": "퇴원할 때 친구는 깊은 감사함을 느꼈다."
+        },
+        "id": {
+          "answer": "Saat keluar dari rumah sakit, teman saya merasa sangat bersyukur."
+        },
+        "th": {
+          "answer": "เมื่อออกจากโรงพยาบาล เพื่อนของฉันรู้สึกซาบซึ้งใจอย่างลึกซึ้ง"
+        },
+        "hi": {
+          "answer": "अस्पताल से छुट्टी मिलने पर मेरे दोस्त ने गहरी कृतज्ञता महसूस की।"
+        },
+        "bn": {
+          "answer": "হাসপাতাল থেকে ছাড়া পেয়ে বন্ধু গভীর কৃতজ্ঞতা অনুভব করলেন।"
+        },
+        "my": {
+          "answer": "ဆေးရုံက ဆင်းတဲ့အခါ သူငယ်ချင်းက ရင်ထဲကနေ လေးလေးနက်နက် ကျေးဇူးတင်မိတယ်။"
+        },
+        "zh": {
+          "answer": "出院时，朋友由衷地感到感激。"
+        },
+        "zh2": {
+          "answer": "出院時，朋友由衷地感到感激。"
+        }
+      }
     },
     {
       "id": "N2-V-Y-0107",
@@ -4191,7 +7912,42 @@
         }
       ],
       "vocabId": "n2-v-614",
-      "stem": "工芸"
+      "stem": "工芸",
+      "i18n": {
+        "en": {
+          "answer": "In this region, the craft of carving wooden vessels is thriving."
+        },
+        "ne": {
+          "answer": "यस क्षेत्रमा काठ कुँदेर भाँडाकुँडा बनाउने शिल्प फस्टाएको छ।"
+        },
+        "vi": {
+          "answer": "Ở vùng này, nghề thủ công gọt gỗ làm đồ đựng rất phát triển."
+        },
+        "ko": {
+          "answer": "이 지역에서는 나무를 깎아 그릇을 만드는 공예가 활발하다."
+        },
+        "id": {
+          "answer": "Di daerah ini, kerajinan mengukir kayu menjadi wadah berkembang pesat."
+        },
+        "th": {
+          "answer": "ในท้องถิ่นนี้ งานหัตถกรรมแกะไม้เป็นภาชนะรุ่งเรืองมาก"
+        },
+        "hi": {
+          "answer": "इस इलाके में लकड़ी तराशकर बर्तन बनाने का शिल्प खूब प्रचलित है।"
+        },
+        "bn": {
+          "answer": "এই অঞ্চলে কাঠ খোদাই করে পাত্র তৈরির কারুশিল্প বেশ প্রচলিত।"
+        },
+        "my": {
+          "answer": "ဒီဒေသမှာ သစ်သားကို ထွင်းပြီး အသုံးအဆောင်ခွက်တွေ လုပ်တဲ့ လက်မှုပညာ ထွန်းကားတယ်။"
+        },
+        "zh": {
+          "answer": "这一地区盛行把木头雕成器皿的手工艺。"
+        },
+        "zh2": {
+          "answer": "這一地區盛行把木頭雕成器皿的手工藝。"
+        }
+      }
     },
     {
       "id": "N2-V-Y-0108",
@@ -4232,7 +7988,42 @@
         }
       ],
       "vocabId": "n2-v-529",
-      "stem": "苦情"
+      "stem": "苦情",
+      "i18n": {
+        "en": {
+          "answer": "A nearby resident complained that the noise from the shop was too loud at night."
+        },
+        "ne": {
+          "answer": "राति पसलको आवाज धेरै भएको भनेर नजिकका बासिन्दाले गुनासो गरे।"
+        },
+        "vi": {
+          "answer": "Một cư dân gần đó phàn nàn rằng ban đêm cửa hàng quá ồn ào."
+        },
+        "ko": {
+          "answer": "인근 주민에게서 밤에 가게 소리가 시끄럽다는 불만이 들어왔다."
+        },
+        "id": {
+          "answer": "Seorang warga sekitar mengeluh karena toko itu berisik pada malam hari."
+        },
+        "th": {
+          "answer": "มีคนที่อยู่ใกล้ ๆ ร้องเรียนว่าเสียงจากร้านดังเกินไปตอนกลางคืน"
+        },
+        "hi": {
+          "answer": "पास के एक निवासी ने शिकायत की कि रात में दुकान से बहुत शोर आता है।"
+        },
+        "bn": {
+          "answer": "কাছের এক বাসিন্দা অভিযোগ করলেন, রাতে দোকান থেকে খুব শব্দ হয়।"
+        },
+        "my": {
+          "answer": "ညဘက် ဆိုင်က အသံ အရမ်းဆူတယ်ဆိုပြီး အနီးမှာ နေသူက တိုင်ကြားခဲ့တယ်။"
+        },
+        "zh": {
+          "answer": "一位附近的住户投诉说，那家店夜里的声音太吵。"
+        },
+        "zh2": {
+          "answer": "一位附近的住戶投訴說，那家店夜裡的聲音太吵。"
+        }
+      }
     },
     {
       "id": "N2-V-Y-0109",
@@ -4273,7 +8064,42 @@
         }
       ],
       "vocabId": "n2-v-1703",
-      "stem": "見下ろす"
+      "stem": "見下ろす",
+      "i18n": {
+        "en": {
+          "answer": "From the observation deck of the tall tower, I looked down at the town lit up at night."
+        },
+        "ne": {
+          "answer": "अग्लो टावरको दृश्यावलोकन मञ्चबाट राति बत्तीहरू झिलिमिली भएको सहरलाई तल हेरेँ।"
+        },
+        "vi": {
+          "answer": "Từ đài quan sát trên tháp cao, tôi nhìn xuống thị trấn rực đèn về đêm."
+        },
+        "ko": {
+          "answer": "높은 탑의 전망대에서 불빛이 늘어선 밤의 마을을 내려다봤다."
+        },
+        "id": {
+          "answer": "Dari dek observasi menara yang tinggi, saya memandang ke bawah ke arah kota yang bersinar pada malam hari."
+        },
+        "th": {
+          "answer": "ฉันมองลงไปเห็นเมืองยามค่ำคืนที่มีแสงไฟเรียงรายจากจุดชมวิวบนหอคอยสูง"
+        },
+        "hi": {
+          "answer": "ऊँचे टावर के दर्शक मंच से मैंने रात में रोशनी से जगमगाते शहर को नीचे देखा।"
+        },
+        "bn": {
+          "answer": "উঁচু টাওয়ারের দর্শনমঞ্চ থেকে নিচে রাতের আলোয় ভরা শহরটা দেখলাম।"
+        },
+        "my": {
+          "answer": "မျှော်စင်မြင့်ပေါ်က ရှုခင်းကြည့်စင်ကနေ မီးရောင်တွေ တန်းစီနေတဲ့ ညဘက်မြို့ကို ငုံ့ကြည့်ခဲ့တယ်။"
+        },
+        "zh": {
+          "answer": "我从高塔的观景台俯瞰夜里灯火成排的城镇。"
+        },
+        "zh2": {
+          "answer": "我從高塔的觀景臺俯瞰夜裡燈火成排的城鎮。"
+        }
+      }
     },
     {
       "id": "N2-V-Y-0110",
@@ -4314,7 +8140,42 @@
         }
       ],
       "vocabId": "n2-v-1146",
-      "stem": "短編"
+      "stem": "短編",
+      "i18n": {
+        "en": {
+          "answer": "The writer published a short story based on a travel experience in a magazine."
+        },
+        "ne": {
+          "answer": "लेखकले यात्राको अनुभवमा आधारित छोटो कथा पत्रिकामा छपाए।"
+        },
+        "vi": {
+          "answer": "Nhà văn đăng trên tạp chí một truyện ngắn dựa trên trải nghiệm đi du lịch."
+        },
+        "ko": {
+          "answer": "그 작가는 여행 경험을 바탕으로 한 단편을 잡지에 실었다."
+        },
+        "id": {
+          "answer": "Penulis itu menerbitkan cerita pendek berdasarkan pengalaman perjalanan di sebuah majalah."
+        },
+        "th": {
+          "answer": "นักเขียนคนนั้นลงเรื่องสั้นที่อิงจากประสบการณ์เดินทางในนิตยสาร"
+        },
+        "hi": {
+          "answer": "उस लेखक ने यात्रा के अनुभव पर आधारित एक लघुकथा पत्रिका में छपवाई।"
+        },
+        "bn": {
+          "answer": "লেখক ভ্রমণের অভিজ্ঞতা থেকে লেখা একটি ছোটগল্প পত্রিকায় প্রকাশ করলেন।"
+        },
+        "my": {
+          "answer": "စာရေးဆရာက ခရီးအတွေ့အကြုံကို အခြေခံတဲ့ ဝတ္ထုတိုကို မဂ္ဂဇင်းမှာ ထည့်ခဲ့တယ်။"
+        },
+        "zh": {
+          "answer": "那位作家在杂志上发表了一篇以旅行经历为素材的短篇小说。"
+        },
+        "zh2": {
+          "answer": "那位作家在雜誌上發表了一篇以旅行經歷為素材的短篇小說。"
+        }
+      }
     }
   ]
 }

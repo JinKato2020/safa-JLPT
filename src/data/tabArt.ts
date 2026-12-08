@@ -59,11 +59,11 @@ export function useTabScene(key: TabKey) {
   return { period, source: sceneImage(key, period) ?? TAB_BG[key][period] };
 }
 
-// ホーム背景の、いまの時刻に応じた昼/夜を返す(OTA画像を優先)。
-export function useHomeBg(): ImageSourcePropType {
-  const dl = useDaylight();
+// 背景と前景の配色を同じ時間帯にそろえる。背景はOTA画像を優先する。
+export function useHomeScene() {
+  const period = useDaylight();
   useSceneArt();
-  return sceneImage('home', dl) ?? HOME_BG_BY[dl];
+  return { period, source: sceneImage('home', period) ?? HOME_BG_BY[period] };
 }
 
 // 指定タブの、いまの時刻に応じた「閉じ目版」を返す(未登録なら undefined=まばたきなし)。

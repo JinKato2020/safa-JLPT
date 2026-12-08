@@ -10,7 +10,7 @@ import { InfoSearchFigure } from './InfoSearchFigure';
 import { rubyNeeded } from '../data';
 import { readingBodyRuby } from '../data/readingBodyRuby';
 import { useAppState, useAppActions } from '../store/store';
-import { gradeSet, type PassageGrade, type PassageSet, type Figure } from '../quiz/passageSet';
+import { gradeSet, readingTableFigure, type PassageGrade, type PassageSet, type Figure } from '../quiz/passageSet';
 import { distinctStudyRefs, passageStudyRefs, passageVocabNotes } from '../data/answerStudy';
 import AnswerStudyPanel, { VocabularyNotesPanel } from './AnswerStudyPanel';
 import { PASSAGE_TRANS, Q_TRANS } from '../data';
@@ -55,7 +55,9 @@ export default function PassageSetPlayer({ set, isLast, onNext, onGraded, mock }
   const notesLang = uiLang === 'ja' ? 'ja' : l1;
   const vocabNotes = useMemo(() => !mock && set.kind === 'reading' ? passageVocabNotes(set, notesLang) : [], [mock, set, notesLang]);
   const trans = pickTr(l1, PASSAGE_TRANS[set.id]); // 本文ごとの訳(無ければundefined)
-  const qtr = (qid: string) => pickTr(l1, Q_TRANS[qid]); // 設問・選択肢の訳(内容理解のみ・設問id→その言語の{q,choices})
+  const figureBodyTranslation = figure && showFeedback && showTrans ? trans?.[0] : undefined;
+  const translatedFigure = figureBodyTranslation ? readingTableFigure(figureBodyTranslation) : undefined;
+  const qtr = (qid: string) => pickTr(l1, Q_TRANS[qid]); // 設問IDで設問文と選択肢の訳を引く
   const hasTrans = !!trans || set.questions.some((q) => qtr(q.id)); // 訳トグルを出すか
 
   // 一括採点＝各設問の正誤を1回だけ記録（冪等）。呼び出し元(模試等)の集計も同時に1回だけ発火。
@@ -89,10 +91,17 @@ export default function PassageSetPlayer({ set, isLast, onNext, onGraded, mock }
     <ScrollView ref={scrollRef} contentContainerStyle={[s.body, showBanner && s.bodyWithBanner]}>
       {showBanner && <StudySceneBanner />}
       {figure ? (
-        <InfoSearchFigure
-          title={set.passages[0]?.title ?? ''}
-          situation={isUpperLevel(set.level) && set.figure?.blocks?.length ? '' : (set.passages[0]?.body ?? '')}
-          figure={figure} rubyGate={rubyGate} proseRuby={proseRuby} study={!mock} />
+        <>
+          <InfoSearchFigure
+            title={set.passages[0]?.title ?? ''}
+            situation={isUpperLevel(set.level) && set.figure?.blocks?.length ? '' : (set.passages[0]?.body ?? '')}
+            figure={figure} rubyGate={rubyGate} proseRuby={proseRuby} study={!mock} />
+          {translatedFigure ? (
+            <InfoSearchFigure title="" situation="" figure={translatedFigure} rubyGate={() => false} study={!mock} />
+          ) : figureBodyTranslation ? (
+            <StudyPrompt study={!mock}><Text style={s.transTxt}>{figureBodyTranslation}</Text></StudyPrompt>
+          ) : null}
+        </>
       ) : set.passages.map((p, pi) => (
         <StudyPrompt key={pi} study={!mock}>
           {p.format ? <Text style={s.fmtTag}>{p.format}</Text> : null}

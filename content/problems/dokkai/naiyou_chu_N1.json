@@ -3,7 +3,18 @@
   "level": "N1",
   "daimon": "naiyou_chu",
   "languages": [
-    "ja"
+    "bn",
+    "en",
+    "hi",
+    "id",
+    "ja",
+    "ko",
+    "my",
+    "ne",
+    "th",
+    "vi",
+    "zh",
+    "zh2"
   ],
   "items": [
     {
@@ -577,7 +588,108 @@
           ],
           "evidence": [
             "確かめたいことを、自分の暮らしに照らして判定できる一つの問いに直すのだ。"
-          ]
+          ],
+          "i18n": {
+            "en": {
+              "q": "Why does the author recommend taking along a cuff that usually takes time to finish?",
+              "choices": [
+                "Recreating a familiar difficulty during the trial lets you judge how useful the machine would be after you bought it.",
+                "If you learn to sew first and then try difficult fabric, your initial dissatisfaction will go away naturally.",
+                "Choosing a difficult task makes it easier for both the customer and the assistant to recognize the machine's high performance.",
+                "Skipping the time spent learning to use the machine in the shop allows you to make more things that day."
+              ]
+            },
+            "ne": {
+              "q": "लेखकले सधैँ सिलाउन अप्ठ्यारो पर्ने बाहुलाको मोहोरी लिएर जान किन सल्लाह दिएका छन्?",
+              "choices": [
+                "आफूले भोग्ने सिलाइको कठिनाइ परीक्षणकै बेला दोहोर्‍याउन सके किनेपछि मेसिन कति उपयोगी हुन्छ भनी ठम्याउन सकिने भएकाले।",
+                "सिलाउने तरिका सिकेपछि अप्ठ्यारो कपडा चलाउँदा सुरुमा लागेको असन्तुष्टि आफैँ हट्ने भएकाले।",
+                "पहिल्यै गाह्रो काम छानेर राखे ग्राहक र कर्मचारी दुवैलाई मेसिनको उच्च क्षमता स्वीकार गर्न सजिलो हुने भएकाले।",
+                "पसलमा प्रयोग विधि सिक्ने समय बचाए परीक्षणको दिन धेरै सामान बनाउन सकिने भएकाले।"
+              ]
+            },
+            "vi": {
+              "q": "Vì sao tác giả khuyên mang theo cổ tay áo thường mất nhiều công làm?",
+              "choices": [
+                "Tái hiện một công đoạn khó quen thuộc ngay lúc thử giúp xác định máy hữu ích đến đâu nếu mua.",
+                "Nếu học cách may trước rồi mới thử với vải khó, điều không hài lòng lúc đầu sẽ tự biến mất.",
+                "Chọn sẵn công việc khó sẽ khiến cả khách và nhân viên dễ công nhận máy có hiệu năng cao.",
+                "Bớt thời gian học cách dùng máy ở cửa hàng thì làm được nhiều sản phẩm hơn trong ngày dùng thử."
+              ]
+            },
+            "ko": {
+              "q": "글쓴이가 늘 마감하기 어려운 소맷부리를 가져가라고 권하는 이유는 무엇인가?",
+              "choices": [
+                "시험하면서 평소 어렵던 작업을 재현하면, 구매한 뒤 얼마나 유용할지 가늠할 수 있기 때문이다.",
+                "바느질 방법을 배우고 나서 다루기 힘든 천을 시험하면, 처음의 불만이 자연히 사라지기 때문이다.",
+                "어려운 작업을 골라 두면, 손님과 직원 모두 기계의 높은 성능을 인정하기 쉽기 때문이다.",
+                "매장에서 사용법을 배우는 시간을 줄이면, 시험 당일에 만들 수 있는 물건 수가 늘기 때문이다."
+              ]
+            },
+            "id": {
+              "q": "Mengapa penulis menyarankan membawa ujung lengan baju yang selalu sulit dikerjakan?",
+              "choices": [
+                "Jika kesulitan yang biasa dihadapi dapat dicoba kembali dalam uji coba, kita bisa menilai seberapa berguna mesin itu setelah dibeli.",
+                "Jika kain yang sulit baru dicoba setelah belajar cara menjahit, ketidakpuasan awal akan hilang dengan sendirinya.",
+                "Jika pekerjaan sulit dipilih sebelumnya, baik pelanggan maupun pegawai lebih mudah mengakui kemampuan tinggi mesin tersebut.",
+                "Jika waktu belajar menggunakan mesin di toko bisa dihemat, lebih banyak barang dapat dibuat pada hari uji coba."
+              ]
+            },
+            "th": {
+              "q": "เหตุใดผู้เขียนจึงแนะนำให้นำปลายแขนเสื้อที่ทำให้เสียเวลาเป็นประจำไปลอง",
+              "choices": [
+                "เพราะการจำลองจุดที่มักติดขัดในการทดลองช่วยให้เห็นชัดว่าหลังซื้อจะมีประโยชน์เพียงใด",
+                "เพราะถ้าเรียนวิธีเย็บก่อนแล้วค่อยลองกับผ้ายาก ๆ ความไม่พอใจที่รู้สึกตอนแรกจะหายไปเอง",
+                "เพราะถ้าเลือกงานที่ยากไว้ก่อน ทั้งลูกค้าและพนักงานจะยอมรับประสิทธิภาพสูงของเครื่องได้ง่ายขึ้น",
+                "เพราะถ้าไม่เสียเวลาเรียนวิธีใช้ในร้าน ก็จะทำของได้มากชิ้นขึ้นในวันทดลอง"
+              ]
+            },
+            "hi": {
+              "q": "लेखक हमेशा परेशानी देने वाला कपड़े का कफ़ साथ ले जाने की सलाह क्यों देता है?",
+              "choices": [
+                "क्योंकि आज़माते समय असली जीवन की मुश्किल को दोहराकर पता चल सकता है कि खरीदने के बाद वह मशीन कितनी काम आएगी।",
+                "क्योंकि सिलाई सीखने के बाद मुश्किल कपड़ा आज़माएँगे तो शुरू की नाराज़गी अपने आप मिट जाएगी।",
+                "क्योंकि मुश्किल काम पहले चुनने पर ग्राहक और कर्मचारी दोनों के लिए मशीन की ऊँची क्षमता मानना आसान होगा।",
+                "क्योंकि दुकान में मशीन का इस्तेमाल सीखने का समय बचाने पर उसी दिन ज़्यादा चीज़ें बनाई जा सकती हैं।"
+              ]
+            },
+            "bn": {
+              "q": "সব সময় যে কাফটির কাজ শেষ করতে কষ্ট হয়, তা সঙ্গে নেওয়ার পরামর্শ লেখক কেন দেন?",
+              "choices": [
+                "পরীক্ষার সময় রোজকার কঠিন কাজটি করে দেখলে কেনার পরে যন্ত্রটি কতটা কাজে লাগবে তা বোঝা যায় বলে।",
+                "সেলাই শেখার পরে কঠিন কাপড়ে চেষ্টা করলে শুরুতে যে অসন্তোষ ছিল তা আপনাআপনি চলে যায় বলে।",
+                "কঠিন কাজ বেছে রাখলে যন্ত্রের উচ্চ কার্যক্ষমতা ক্রেতা ও দোকানের কর্মী উভয়ের পক্ষেই মেনে নেওয়া সহজ হয় বলে।",
+                "দোকানে ব্যবহারের নিয়ম শিখতে সময় না দিলে পরীক্ষার দিনে বেশি জিনিস বানানো যায় বলে।"
+              ]
+            },
+            "my": {
+              "q": "အပြီးသတ်ချုပ်ရတိုင်း အချိန်ကုန်လေ့ရှိသော အင်္ကျီလက်အနားကို ယူလာရန် စာရေးသူက ဘာကြောင့် တိုက်တွန်းသနည်း။",
+              "choices": [
+                "စမ်းသုံးရာတွင် မိမိကြုံနေကျ အခက်အခဲကို ပြန်ဖန်တီးနိုင်လျှင် ဝယ်ပြီးနောက် မည်မျှအသုံးဝင်မည်ကို ဆုံးဖြတ်နိုင်သောကြောင့်။",
+                "ချုပ်နည်းကို သင်ယူပြီးမှ ခက်သောအထည်ဖြင့် စမ်းသပ်လျှင် အစပိုင်းက မကျေနပ်မှု သဘာဝအတိုင်း ပျောက်သွားမည်ဖြစ်သောကြောင့်။",
+                "ခက်ခဲသောအလုပ်ကို ရွေးထားပါက စက်၏စွမ်းဆောင်ရည်မြင့်ကြောင်း ဖောက်သည်ရော ဆိုင်ဝန်ထမ်းပါ အလွယ်တကူ လက်ခံနိုင်သောကြောင့်။",
+                "ဆိုင်တွင် အသုံးပြုနည်း သင်ရသည့်အချိန်ကို ချွေတာလျှင် စမ်းသုံးသည့်နေ့၌ လုပ်နိုင်သော ပစ္စည်းအရေအတွက် တိုးလာမည်ဖြစ်သောကြောင့်။"
+              ]
+            },
+            "zh": {
+              "q": "作者为什么建议带上平时缝起来费工的袖口？",
+              "choices": [
+                "在试用时重现熟悉的难处，就能判断买回去以后有多大用处。",
+                "先学会怎么缝，再试难缝的布，一开始的不满就会自然消失。",
+                "事先挑一项难做的活，更容易让顾客和店员都承认机器性能好。",
+                "省下在店里学习怎么用的时间，试用当天就能做出更多东西。"
+              ]
+            },
+            "zh2": {
+              "q": "作者為什麼建議帶上平時縫起來費工的袖口？",
+              "choices": [
+                "在試用時重現熟悉的難處，就能判斷買回去以後有多大用處。",
+                "先學會怎麼縫，再試難縫的布，一開始的不滿就會自然消失。",
+                "事先挑一項難做的活，更容易讓顧客和店員都承認機器效能好。",
+                "省下在店裡學習怎麼用的時間，試用當天就能做出更多東西。"
+              ]
+            }
+          }
         },
         {
           "id": "N1-D-M-0008-q2",
@@ -598,7 +710,108 @@
           "evidence": [
             "後で買えば返してもらえるという意味の代金ではない。",
             "買わないと決めるための材料も手元に残る。"
-          ]
+          ],
+          "i18n": {
+            "en": {
+              "q": "What is the “cost of finding out” in this passage?",
+              "choices": [
+                "Money to keep renting for a substantial period a tool that gets cheaper the longer you use it.",
+                "Money paid by someone who later decides to buy so that it can be deducted from the purchase price.",
+                "Money to gain enough experience to decide for yourself, even if you decide not to buy.",
+                "Money to receive professional help until you acquire the skills to sew by yourself."
+              ]
+            },
+            "ne": {
+              "q": "यस लेखमा ‘परीक्षण खर्च’ भन्नाले के बुझिन्छ?",
+              "choices": [
+                "जति लामो समय चलायो उति सस्तो पर्ने उपकरणलाई लामो अवधिसम्म भाडामा लिइराख्न तिर्ने रकम।",
+                "पछि किन्ने निर्णय गर्ने व्यक्तिले खरिद मूल्यबाट कटाउन पहिले तिर्ने रकम।",
+                "नकिन्ने निर्णय गरे पनि आफैँ निर्णय गर्न पुग्ने अनुभव हासिल गर्न तिर्ने रकम।",
+                "आफैँ सिलाउने सीप नसिकेसम्म विशेषज्ञबाट सहयोग लिन तिर्ने रकम।"
+              ]
+            },
+            "vi": {
+              "q": "“Tiền thử” trong bài là khoản gì?",
+              "choices": [
+                "Tiền để thuê dài ngày một dụng cụ có phí rẻ dần khi dùng lâu hơn.",
+                "Tiền mà người quyết định sẽ mua về sau trả trước để được trừ vào giá mua.",
+                "Tiền để có đủ trải nghiệm tự quyết định, kể cả khi cuối cùng không mua.",
+                "Tiền nhờ người có chuyên môn giúp đến khi có thể tự may."
+              ]
+            },
+            "ko": {
+              "q": "이 글에서 말하는 ‘시험 사용료’는 무엇인가?",
+              "choices": [
+                "오래 쓸수록 저렴해지는 도구를 일정 기간 계속 빌리기 위한 돈이다.",
+                "나중에 구매하겠다고 정한 사람이 구매 대금에서 공제받기 위해 내는 돈이다.",
+                "구매하지 않더라도 스스로 판단하기에 충분한 경험을 얻기 위해 내는 돈이다.",
+                "직접 바느질하는 기술을 익힐 때까지 전문가의 도움을 받기 위한 돈이다."
+              ]
+            },
+            "id": {
+              "q": "Apa yang dimaksud dengan «biaya uji coba» dalam bacaan ini?",
+              "choices": [
+                "Uang untuk terus menyewa dalam jangka waktu yang cukup panjang sebuah alat yang makin murah jika terus digunakan.",
+                "Uang yang dibayarkan agar orang yang kemudian memutuskan membeli dapat memotongnya dari harga pembelian.",
+                "Uang untuk mendapatkan pengalaman yang cukup agar bisa mengambil keputusan sendiri, termasuk jika akhirnya memilih tidak membeli.",
+                "Uang untuk memperoleh bantuan profesional sampai dapat menguasai teknik menjahit sendiri."
+              ]
+            },
+            "th": {
+              "q": "“ค่าทดลอง” ในบทความนี้คือเงินค่าอะไร",
+              "choices": [
+                "เงินที่จ่ายเพื่อเช่าอุปกรณ์ที่ยิ่งใช้นานยิ่งถูกลงอย่างต่อเนื่องเป็นช่วงเวลาหนึ่ง",
+                "เงินที่คนซึ่งตัดสินใจซื้อภายหลังจ่ายไว้เพื่อหักจากราคาซื้อ",
+                "เงินที่จ่ายเพื่อให้ได้ประสบการณ์มากพอตัดสินใจเอง แม้สุดท้ายจะไม่ซื้อ",
+                "เงินที่จ่ายให้ผู้เชี่ยวชาญช่วยจนกว่าจะเย็บเองเป็น"
+              ]
+            },
+            "hi": {
+              "q": "इस लेख में “आज़माने की फीस” किस रकम को कहा गया है?",
+              "choices": [
+                "ऐसा औज़ार कुछ समय तक लगातार किराए पर रखने की रकम जिसे जितना चलाएँ उतना सस्ता पड़ता है।",
+                "बाद में खरीदने का फ़ैसला करने वाले का वह भुगतान जिसकी रकम खरीद के दाम में से घटा दी जाती है।",
+                "इतना अनुभव लेने के लिए दी गई रकम कि न खरीदने की स्थिति में भी अपना फ़ैसला खुद कर सकें।",
+                "जब तक खुद सिलना नहीं सीखते, तब तक किसी विशेषज्ञ की मदद लेते रहने के लिए दी गई रकम।"
+              ]
+            },
+            "bn": {
+              "q": "এখানে “পরখের খরচ” বলতে কী বোঝানো হয়েছে?",
+              "choices": [
+                "যে যন্ত্র যত দিন ব্যবহার করা হয় তত সস্তা পড়ে, সেটি একটানা বেশ কিছুদিন ভাড়া রাখার টাকা।",
+                "যিনি পরে কিনবেন বলে স্থির করেছেন, কেনার মূল্য থেকে বাদ দেওয়ানোর জন্য তাঁর দেওয়া টাকা।",
+                "কেনা বাদ দিলেও নিজে সিদ্ধান্ত নেওয়ার মতো অভিজ্ঞতা অর্জনের জন্য দেওয়া টাকা।",
+                "নিজে সেলাই শেখা পর্যন্ত দক্ষ ব্যক্তির সাহায্য নেওয়ার টাকা।"
+              ]
+            },
+            "my": {
+              "q": "ဤစာတွင် ဆိုသော “စမ်းသုံးခ” ဆိုသည်မှာ အဘယ်နည်း။",
+              "choices": [
+                "သုံးလေလေ စရိတ်သက်သာလေလေ ဖြစ်သည့် ကိရိယာကို အချိန်အတော်ကြာ ဆက်တိုက် ငှားထားရန် ပေးရသောငွေ။",
+                "နောင်တွင် ဝယ်မည်ဟု ဆုံးဖြတ်သူက ဝယ်ဈေးထဲမှ နုတ်ယူပေးစေရန် ကြိုပေးရသောငွေ။",
+                "မဝယ်တော့ဘူးဆိုလျှင်ပင် ကိုယ်တိုင်ဆုံးဖြတ်နိုင်လောက်သည့် အတွေ့အကြုံရရန် ပေးရသောငွေ။",
+                "ကိုယ်တိုင် ချုပ်တတ်လာသည်အထိ ကျွမ်းကျင်သူထံမှ အကူအညီရရန် ပေးရသောငွေ။"
+              ]
+            },
+            "zh": {
+              "q": "文中的“试用费”指什么？",
+              "choices": [
+                "用的时间越长价格越低，为连续租用很长一段时间而付的钱。",
+                "以后决定买的人为了能从买价里扣除而预先交的钱。",
+                "即使最后不买，也能得到足以自己作判断的经验而付的钱。",
+                "在掌握自己缝纫的技术之前，为请专业人员帮忙而付的钱。"
+              ]
+            },
+            "zh2": {
+              "q": "文中的“試用費”指什麼？",
+              "choices": [
+                "用的時間越長價格越低，為連續租用很長一段時間而付的錢。",
+                "以後決定買的人為了能從買價里扣除而預先交的錢。",
+                "即使最後不買，也能得到足以自己作判斷的經驗而付的錢。",
+                "在掌握自己縫紉的技術之前，為請專業人員幫忙而付的錢。"
+              ]
+            }
+          }
         },
         {
           "id": "N1-D-M-0008-q3",
@@ -618,9 +831,167 @@
           ],
           "evidence": [
             "借りた道具でうまく作れた品の数だけで一日の元が取れたかを考えれば、その材料に払った分は見えなくなる。"
+          ],
+          "i18n": {
+            "en": {
+              "q": "How does the author view the value of borrowing the tool for one day?",
+              "choices": [
+                "It pays off as an investment in yourself only when you already plan to buy the tool.",
+                "You know before borrowing whether you can do without buying, so productivity is what matters on the day.",
+                "If borrowing improves your handwork, there are benefits even on days you do not use the tool.",
+                "Besides what you make that day, there may be something to learn that helps you decide how to buy in future."
+              ]
+            },
+            "ne": {
+              "q": "उपकरण एक दिन भाडामा लिनुको महत्त्वलाई लेखकले कसरी हेरेका छन्?",
+              "choices": [
+                "सुरुदेखि नै किन्ने योजना भएमा मात्र यसलाई आफूमाथिको लगानीका रूपमा उठाउन सकिन्छ।",
+                "नकिने पनि हुन्छ भन्ने कुरा भाडामा लिनुअघि नै थाहा हुने भएकाले परीक्षणको दिन उत्पादनको दक्षतालाई प्राथमिकता दिनुपर्छ।",
+                "भाडामा लिएपछि हातले काम गर्ने सीप बढे उपकरण नचलाएको दिन पनि लाभ हुन्छ।",
+                "तयार भएका सामानका साथै, आगामी खरिद कसरी गर्ने भन्ने निर्णयका लागि पनि उपयोगी कुरा प्राप्त हुन सक्छ।"
+              ]
+            },
+            "vi": {
+              "q": "Tác giả nhìn nhận giá trị của việc thuê dụng cụ một ngày ra sao?",
+              "choices": [
+                "Chỉ khi có ý định mua từ đầu thì mới thu lại được khoản đầu tư cho bản thân.",
+                "Có thể biết trước khi thuê rằng sẽ không phải mua, nên năng suất làm việc hôm đó mới quan trọng.",
+                "Nếu sau khi thuê, kỹ năng làm thủ công tăng lên thì ngay cả ngày không dùng dụng cụ cũng có lợi.",
+                "Ngoài sản phẩm làm được, có thể thu được kinh nghiệm để quyết định cách mua sau này."
+              ]
+            },
+            "ko": {
+              "q": "글쓴이는 도구를 하루 빌리는 가치를 어떻게 보는가?",
+              "choices": [
+                "처음부터 도구를 살 계획이 있는 경우에만, 자신을 위한 투자로서 비용을 회수할 수 있다.",
+                "사지 않아도 될지는 빌리기 전에 알 수 있으므로, 당일에는 제작 효율을 중시한다.",
+                "빌리고 나서 손으로 작업하는 기술이 늘면, 도구를 쓰지 않는 날에도 이득을 얻는다.",
+                "완성한 물건 외에도 앞으로 어떤 구매 결정을 내릴지 고르는 데 도움이 되는 것을 얻을 수 있다."
+              ]
+            },
+            "id": {
+              "q": "Bagaimana penulis memandang manfaat menyewa alat selama satu hari?",
+              "choices": [
+                "Manfaatnya hanya bisa diperoleh sebagai investasi bagi diri sendiri jika sejak awal alat itu memang hendak dibeli.",
+                "Karena kita sudah bisa tahu sebelum menyewa apakah alat itu perlu dibeli, yang terpenting pada hari uji coba adalah efisiensi produksi.",
+                "Jika keterampilan bekerja dengan tangan meningkat setelah menyewa, kita juga mendapat manfaat pada hari-hari ketika alat itu tidak digunakan.",
+                "Selain barang yang berhasil dibuat, kita bisa memperoleh pertimbangan yang berguna untuk keputusan pembelian di kemudian hari."
+              ]
+            },
+            "th": {
+              "q": "ผู้เขียนมองคุณค่าของการเช่าอุปกรณ์หนึ่งวันอย่างไร",
+              "choices": [
+                "จะคุ้มเป็นการลงทุนในตัวเองเฉพาะเมื่อมีแผนจะซื้ออุปกรณ์อยู่แต่แรก",
+                "รู้อยู่แล้วก่อนเช่าว่าไม่ซื้อก็ได้ วันที่เช่าจึงควรให้ความสำคัญกับประสิทธิภาพการผลิต",
+                "ถ้าฝีมือทำงานด้วยมือดีขึ้นหลังเช่า ต่อให้วันไหนไม่ได้ใช้เครื่องมือก็จะยังได้ประโยชน์",
+                "นอกจากชิ้นงานที่ทำเสร็จแล้ว ยังอาจได้ข้อมูลที่ช่วยตัดสินใจซื้อในอนาคต"
+              ]
+            },
+            "hi": {
+              "q": "लेखक एक दिन के लिए औज़ार किराए पर लेने की कीमत को कैसे देखता है?",
+              "choices": [
+                "पहले से खरीदने की योजना होने पर ही अपने ऊपर किया निवेश वसूल होता है।",
+                "न खरीदने की बात किराए से पहले ही पता चल सकती है, इसलिए उस दिन बनाने की कुशलता अधिक अहम है।",
+                "किराए पर लेने के बाद हाथ का हुनर बढ़ जाए तो औज़ार न चलाने वाले दिनों में भी लाभ होता है।",
+                "बनी हुई चीज़ों के अलावा, आगे खरीद के बारे में सही चुनाव करने के लिए कुछ उपयोगी जानकारी भी मिल सकती है।"
+              ]
+            },
+            "bn": {
+              "q": "এক দিনের জন্য যন্ত্র ভাড়া করার মূল্য লেখক কীভাবে দেখেন?",
+              "choices": [
+                "শুরু থেকেই যন্ত্রটি কেনার পরিকল্পনা থাকলেই কেবল নিজের জন্য বিনিয়োগ করা খরচ উঠে আসতে পারে।",
+                "না কিনেও চলবে কি না ভাড়া করার আগেই জানা যায়, তাই পরীক্ষার দিনে তৈরির দক্ষতাই মুখ্য।",
+                "ভাড়া করার পর হাতে কাজের দক্ষতা বাড়লে, যন্ত্র ব্যবহার না করা দিনেও লাভ পাওয়া যায়।",
+                "তৈরি জিনিস ছাড়াও পরে কীভাবে কিনবেন তা বাছার কাজে লাগার মতো কিছু পাওয়া যেতে পারে।"
+              ]
+            },
+            "my": {
+              "q": "ကိရိယာကို တစ်ရက် ငှားသုံးခြင်း၏တန်ဖိုးကို စာရေးသူက မည်သို့ ရှုမြင်သနည်း။",
+              "choices": [
+                "ကိရိယာကို ဝယ်ရန် အစကတည်းက ရည်ရွယ်ထားမှသာ မိမိအတွက် ရင်းနှီးမြှုပ်နှံမှုအဖြစ် အကျိုးပြန်ရနိုင်သည်။",
+                "မဝယ်ဘဲ နေနိုင်မည်ကို မငှားမီပင် သိနိုင်သောကြောင့် ငှားသည့်နေ့တွင် ထုတ်လုပ်မှုထိရောက်ခြင်းကို အဓိကထားရသည်။",
+                "ငှားသုံးပြီးနောက် လက်ဖြင့်လုပ်ရသော ကျွမ်းကျင်မှု တိုးတက်လာပါက ကိရိယာကို မသုံးသည့်နေ့များတွင်လည်း အကျိုးရသည်။",
+                "လုပ်ပြီးမြောက်ခဲ့သော ပစ္စည်းများအပြင် နောင်တွင် ကိရိယာဝယ်ယူပုံကို ရွေးချယ်ရာ၌ အသုံးဝင်သော ရလဒ်လည်း ရနိုင်သည်။"
+              ]
+            },
+            "zh": {
+              "q": "作者如何看待借用工具一天的价值？",
+              "choices": [
+                "只有一开始就打算买，才能把这笔钱作为对自己的投资收回来。",
+                "借用前就知道是否不用买，所以关键是试用当天的制作效率。",
+                "借用之后手工技巧有所提高，那么没用工具的日子也会受益。",
+                "除了做出来的东西，还可能有助于日后决定怎么买的收获。"
+              ]
+            },
+            "zh2": {
+              "q": "作者如何看待借用工具一天的價值？",
+              "choices": [
+                "只有一開始就打算買，才能把這筆錢作為對自己的投資收回來。",
+                "借用前就知道是否不用買，所以關鍵是試用當天的製作效率。",
+                "借用之後手工技巧有所提高，那麼沒用工具的日子也會受益。",
+                "除了做出來的東西，還可能有助於日後決定怎麼買的收穫。"
+              ]
+            }
+          }
+        }
+      ],
+      "i18n": {
+        "en": {
+          "body": [
+            "If you are unsure whether to buy a large tool, decide what to find out by borrowing it once before comparing the purchase price and rental fee. With a vague question such as “Will I like it when I try it?”, even your impression of how kind the shop assistant was may end up counting toward the machine's value. Instead, turn what you want to check into one question you can answer in light of your own daily life.\nFor example, if you want a machine for working on fabric at home, rather than sewing a piece of cloth you happen to like in the shop, take along a thick cuff that always takes you time to finish. After a day's trial, you might find that the machine sews quickly but is too heavy to carry from the shelf to the table every time. Has someone who then decides against buying it wasted the rental fee? I would call that money the “cost of finding out.” It does not mean a charge that will be refunded if you decide to buy the machine later.\nUnlike looking at possible purchases without actually doing any work, after a day of use you have grounds for deciding not to buy as well. To obtain such evidence, you need a question you can answer once the tool is returned. If you judge whether the day paid for itself only by how many things you made successfully, you will lose sight of what you paid to learn."
+          ]
+        },
+        "ne": {
+          "body": [
+            "ठूलो उपकरण किन्ने कि नकिन्ने भन्ने दोधारमा हुँदा सामानको मूल्य र भाडा तुलना गर्नुअघि एक पटक भाडामा लिएर के जाँच्ने हो, त्यो तय गर्नु राम्रो हुन्छ। ‘चलाएपछि मन पर्ला कि?’ भन्ने अस्पष्ट प्रश्न राख्दा पसलका कर्मचारीको मिलनसार व्यवहारबाट परेको छापसमेत मेसिनको उपयोगितामा जोडिन सक्छ। जाँच्न चाहेको कुरालाई आफ्नो दैनिकीसँग दाँजेर जवाफ दिन मिल्ने एउटा निश्चित प्रश्नमा बदल्नुपर्छ।\nउदाहरणका लागि, घरमा कपडाको काम गर्ने मेसिन चाहिएको व्यक्तिले पसलमा आफूलाई मन परेको एउटा कपडा सिलाउनुभन्दा, अन्तिम सिलाइमा सधैँ अप्ठ्यारो पर्ने बाहुलाको बाक्लो मोहोरी लिएर जान सक्छ। एक दिन चलाएर हेर्दा मेसिनले छिटो सिए पनि हरेक पटक राख्ने तख्ताबाट टेबलसम्म बोक्न गह्रौँ रहेछ भन्ने थाहा हुन सक्छ। त्यसपछि नकिन्ने निर्णय गरेको व्यक्तिको भाडा खेर गयो त? म यहाँ त्यो रकमलाई ‘परीक्षण खर्च’ भन्न चाहन्छु। पछि किनेमा फिर्ता पाइने रकम भनेको होइन।\nहातले चलाएर नहेरी सम्भावित सामानहरू नियाल्दा भन्दा फरक कुरा के हो भने, एक दिन प्रयोग गरेपछि नकिन्ने निर्णय गर्ने आधार पनि आफूसँग बाँकी रहन्छ। त्यस्तो आधार चाहिएको हो भने सामान फिर्ता गरिसकेपछि एउटा जवाफ निकाल्न सकिने प्रश्न हुनुपर्छ। भाडाको उपकरणले राम्रोसँग कति सामान बनाउन सकियो भनेर मात्र एक दिनको खर्च उठ्यो कि उठेन भन्ने हिसाब गरेमा त्यो निर्णयको आधारका लागि तिरेको हिस्सा देखिँदैन।"
+          ]
+        },
+        "vi": {
+          "body": [
+            "Nếu phân vân có nên mua một dụng cụ lớn không, trước khi so giá mua với phí thuê, hãy quyết định thử mượn một lần để kiểm tra điều gì. Câu hỏi mơ hồ như “Dùng rồi liệu có thích không?” dễ khiến ta tính cả ấn tượng tốt về nhân viên vào giá trị của máy. Hãy biến điều cần kiểm tra thành một câu hỏi có thể trả lời dựa vào sinh hoạt thực tế của mình.\nVí dụ, nếu muốn mua máy xử lý vải dùng tại nhà, thay vì may thử ở cửa hàng với một mảnh vải mình thích, hãy mang theo cổ tay áo dày mà mình thường mất nhiều công hoàn thiện. Thử một ngày, có thể thấy máy may nhanh nhưng quá nặng để mỗi lần đều nhấc từ kệ cất đến bàn. Nếu vì thế mà không mua, có phải phí thuê bị lãng phí không? Ở đây tôi muốn gọi khoản đó là “tiền thử”. Đó không phải khoản được hoàn lại nếu sau này mua máy.\nKhác với chỉ ngắm các máy mình đang cân nhắc mà chưa tự tay làm, sau một ngày dùng thử ta còn có căn cứ để quyết định không mua. Muốn có căn cứ đó, cần một câu hỏi mà sau khi trả máy ta có thể tự trả lời. Nếu chỉ đếm được bao nhiêu món làm tốt để xem một ngày có đáng tiền không, ta sẽ bỏ qua phần đã trả để có căn cứ quyết định."
+          ]
+        },
+        "ko": {
+          "body": [
+            "큰 도구를 살지 고민될 때는 물건값과 대여료를 비교하기 전에, 한 번 빌려 무엇을 확인할지 정해 두는 편이 좋다. 써 보면 마음에 들지 않을까 하는 막연한 질문으로는, 매장 직원이 친절했다는 인상까지 기계의 가치로 치게 된다. 확인하고 싶은 점을 자신의 생활에 비추어 판단할 수 있는 한 가지 질문으로 바꾸는 것이다.\n가령 집에서 옷감을 다룰 기계를 원하는 사람이라면, 매장에서 마음에 드는 천 한 장을 꿰매 보는 대신 늘 마감에 애를 먹는 두꺼운 소맷부리를 가져가면 된다. 하루 써 보면 바느질은 빨라도 매번 보관하는 선반에서 작업대까지 옮기기엔 무겁다는 사실을 알게 될지도 모른다. 그래서 사지 않기로 한 사람은 대여료를 낭비한 것일까? 여기서는 그 돈을 ‘시험 사용료’라고 부르고 싶다. 나중에 사면 돌려받는 돈이라는 뜻이 아니다.\n손을 움직이지 않고 후보만 둘러볼 때와 달리, 하루 써 본 뒤에는 사지 않기로 결정할 근거도 손에 남는다. 근거를 얻으려면 도구를 반납한 뒤 한 가지 답을 낼 수 있는 질문이 필요하다. 빌린 도구로 잘 만들어 낸 물건의 개수만으로 하루치 본전을 뽑았는지 판단하면, 그런 판단 근거를 얻기 위해 낸 돈의 가치는 보이지 않게 된다."
+          ]
+        },
+        "id": {
+          "body": [
+            "Saat ragu hendak membeli alat berukuran besar, sebaiknya tentukan dulu apa yang hendak diuji dengan menyewanya sekali, baru bandingkan harga barang dengan biaya sewa. Jika pertanyaannya samar, seperti «Apakah saya akan menyukainya setelah mencoba?», kesan bahwa petugas toko itu ramah pun bisa ikut kita masukkan dalam penilaian atas mesinnya. Ubah hal yang ingin dipastikan menjadi satu pertanyaan yang bisa dijawab berdasarkan kebutuhan sehari-hari.\nSebagai contoh, orang yang ingin membeli mesin untuk mengerjakan kain di rumah bisa membawa ujung lengan tebal yang selalu sulit dirapikan, alih-alih menjahit selembar kain kesukaan di toko. Setelah mencobanya sehari, mungkin ia tahu bahwa mesinnya memang cepat menjahit, tetapi terlalu berat untuk dibawa dari rak penyimpanan ke meja setiap kali digunakan. Apakah berarti orang yang kemudian memutuskan untuk tidak membeli telah membuang biaya sewanya? Di sini saya ingin menyebut uang itu «biaya uji coba». Maksudnya bukan biaya yang akan dikembalikan apabila kelak jadi membeli.\nBerbeda dengan sekadar melihat-lihat pilihan tanpa mencobanya, setelah satu hari digunakan, kita juga mempunyai dasar untuk memutuskan bahwa alat itu tidak perlu dibeli. Untuk mendapatkan dasar tersebut, kita perlu satu pertanyaan yang bisa dijawab setelah alat dikembalikan. Jika manfaat seharian itu hanya diukur dari banyaknya barang yang berhasil dibuat dengan alat sewaan, kita tak akan melihat bagian dari biaya yang dibayarkan untuk mendapatkan dasar pengambilan keputusan itu."
+          ]
+        },
+        "th": {
+          "body": [
+            "ถ้าลังเลว่าจะซื้ออุปกรณ์ชิ้นใหญ่ไหม ก่อนเปรียบเทียบราคาซื้อกับค่าเช่า ควรกำหนดให้ชัดว่าจะเช่ามาลองเพื่อทดสอบเรื่องอะไร ถ้าตั้งคำถามกว้าง ๆ ว่าใช้แล้วจะชอบไหม เราอาจเผลอเอาความประทับใจที่พนักงานร้านมีน้ำใจไปรวมเป็นคุณค่าของเครื่องด้วย ควรเปลี่ยนสิ่งที่ต้องการตรวจให้เป็นคำถามหนึ่งข้อที่ตัดสินได้โดยอิงชีวิตจริงของตัวเอง\nเช่น คนที่อยากได้เครื่องสำหรับทำงานผ้าที่บ้าน อาจเอาปลายแขนเสื้อหนาที่มักทำให้เสียเวลาตอนเก็บงานไปลอง แทนที่จะลองเย็บผ้าชิ้นที่ชอบที่ร้าน เมื่อลองใช้หนึ่งวันอาจพบว่าแม้เครื่องจะเย็บเร็ว แต่หนักเกินไปถ้าต้องยกจากชั้นเก็บมาที่โต๊ะทุกครั้ง คนที่ตัดสินใจไม่ซื้อเพราะเหตุนี้เสียค่าเช่าไปเปล่าจริงหรือ ในที่นี้ฉันอยากเรียกเงินนั้นว่า “ค่าทดลอง” ไม่ได้หมายถึงเงินที่จะได้คืนหากตัดสินใจซื้อภายหลัง\nต่างจากตอนที่แค่มองดูตัวเลือกโดยไม่ลงมือทำ หลังใช้มาหนึ่งวันเรายังมีข้อมูลพอจะตัดสินว่าไม่ซื้อได้ หากต้องการข้อมูลแบบนั้น ต้องมีคำถามที่ตอบได้สักข้อหลังคืนอุปกรณ์ หากคิดว่าหนึ่งวันนั้นคุ้มไหมจากจำนวนชิ้นที่ทำได้สำเร็จด้วยของที่เช่ามาเท่านั้น เงินที่จ่ายเพื่อให้ได้ข้อมูลสำหรับตัดสินใจก็จะหลุดจากสายตา"
+          ]
+        },
+        "hi": {
+          "body": [
+            "बड़ा औज़ार खरीदने में दुविधा हो तो कीमत और किराया मिलाने से पहले तय करें कि एक बार उसे किराए पर लेकर क्या जाँचेंगे। “इस्तेमाल करने पर पसंद आएगा या नहीं” जैसे धुँधले सवाल में दुकान वाले के अच्छे बर्ताव का असर भी मशीन के गुणों में जुड़ जाता है। इसलिए जिस बात की पुष्टि करनी है, उसे अपने रोज़मर्रा के काम के आधार पर परखे जा सकने वाले एक सवाल में बदलें।\nमिसाल के लिए, घर पर कपड़े का काम करने वाली मशीन चाहिए तो दुकान में पसंद का कोई कपड़ा सिलकर देखने के बजाय वह मोटा कफ़ ले जाएँ जिसकी सिलाई पूरी करने में हमेशा दिक्कत होती है। एक दिन आज़माने पर पता चल सकता है कि मशीन तेज़ सिलती है, मगर हर बार शेल्फ़ से मेज़ तक लाने के लिए भारी है। यह देखकर जिसने उसे न खरीदा क्या उसका किराया बेकार गया? मैं इस रकम को “आज़माने की फीस” कहूँगा। इसका मतलब यह नहीं कि बाद में खरीद लें तो यह रकम लौटाई जाएगी।\nबिना हाथ लगाए विकल्पों को देखने से अलग, एक दिन इस्तेमाल करने के बाद अपने पास न खरीदने का फ़ैसला करने के आधार भी होते हैं। ऐसा आधार चाहते हैं तो एक सवाल होना चाहिए जिसका जवाब औज़ार लौटाने के बाद दे सकें। अगर एक दिन की कीमत बस यह गिनकर आँकें कि किराए वाले औज़ार से कितनी चीज़ें ठीक से बनीं, तो फ़ैसले के उन आधारों पर खर्च हुई रकम का मूल्य नज़र नहीं आएगा।"
+          ]
+        },
+        "bn": {
+          "body": [
+            "বড় কোনো যন্ত্র কিনবেন কি না বুঝতে না পারলে, জিনিসের দাম আর ভাড়া তুলনা করার আগে ঠিক করুন, একবার ভাড়া নিয়ে কী পরীক্ষা করবেন। “ব্যবহার করলে কি ভালো লাগবে?” এমন অস্পষ্ট প্রশ্নে দোকানের কর্মীর ভালো ব্যবহারকেও যন্ত্রের গুণ হিসেবে ধরে নেবেন। যা যাচাই করতে চান, সেটিকে এমন একটিমাত্র প্রশ্নে বদলান, যার উত্তর নিজের রোজকার জীবনের নিরিখে দিতে পারবেন।\nযেমন বাড়িতে কাপড়ের কাজ করার জন্য যন্ত্র চান যিনি, তিনি দোকানে পছন্দের কাপড় সেলাই করে দেখার বদলে সেই মোটা কাফটি নিয়ে যেতে পারেন, যা শেষ করতে তাঁর সব সময় কষ্ট হয়। এক দিন চালিয়ে হয়তো বুঝবেন, যন্ত্রটি দ্রুত সেলাই করলেও, প্রতিবার তাক থেকে টেবিলে তুলতে এটি বেশি ভারী। সেটা জেনে যিনি যন্ত্র কেনা বাদ দিলেন, তাঁর ভাড়ার টাকা কি নষ্ট হলো? আমি এই টাকা “পরখের খরচ” বলতে চাই। পরে কিনলে যে টাকা ফেরত দেওয়া হবে, তেমন মূল্য নয়।\nহাত না লাগিয়ে সম্ভাব্য যন্ত্রগুলো দেখার সঙ্গে তফাত হলো, এক দিন কাজ করার পর না কেনার সিদ্ধান্ত নেওয়ার মতো অভিজ্ঞতাও হাতে থাকে। সেটি পেতে হলে এমন একটি প্রশ্ন দরকার, যার উত্তর যন্ত্র ফেরত দেওয়ার পর আপনি দিতে পারেন। ভাড়া করা যন্ত্রে ভালোভাবে কতগুলো জিনিস বানাতে পেরেছেন, শুধু তা দিয়ে এক দিনের খরচ উঠেছে কি না বিচার করলে, সেই অভিজ্ঞতার জন্য যা দিয়েছেন, তা আর চোখে পড়বে না।"
+          ]
+        },
+        "my": {
+          "body": [
+            "ကိရိယာအကြီးတစ်လုံးကို ဝယ်ရမလား ဝေခွဲမရဖြစ်နေချိန်တွင် ပစ္စည်းတန်ဖိုးနှင့် ငှားရမ်းခကို မနှိုင်းယှဉ်မီ တစ်ကြိမ်ငှားသုံးပြီး ဘာကို စစ်ဆေးကြည့်မည်ဆိုသည်ကို ကြိုဆုံးဖြတ်ထားသင့်သည်။ “သုံးကြည့်လိုက်ရင် သဘောကျလာမလား” ဟူသော မရေရာသည့် မေးခွန်းမျိုးဆိုလျှင် ဆိုင်ဝန်ထမ်း ဖော်ရွေသည်ဟူသော ခံစားချက်ကိုပင် စက်၏တန်ဖိုးထဲ ထည့်တွက်မိမည်။ စစ်ဆေးလိုသည့်အချက်ကို မိမိ၏နေ့စဉ်ဘဝနှင့် တိုက်ဆိုင်ကြည့်ကာ အဖြေထုတ်နိုင်မည့် မေးခွန်းတစ်ခုအဖြစ် ပြောင်းသင့်သည်။\nဥပမာ အိမ်တွင် အထည်ချုပ်စက်လိုချင်သူသည် ဆိုင်တွင် မိမိနှစ်သက်သော အထည်စတစ်စကို ချုပ်ကြည့်မည့်အစား အပြီးသတ်ချုပ်ရတိုင်း အချိန်ကုန်ရသော လက်ကောက်ဝတ်နေရာက အထူသားအင်္ကျီလက်အနားကို ယူလာနိုင်သည်။ တစ်ရက် စမ်းသုံးကြည့်ပါက ချုပ်ရသည်မှာ မြန်သော်လည်း သိမ်းထားရာစင်မှ စားပွဲအထိ အကြိမ်တိုင်း ရွှေ့ယူရန် လေးလွန်းကြောင်း သိလာနိုင်သည်။ သို့ဖြစ်၍ မဝယ်တော့ဟု ဆုံးဖြတ်သူသည် ငှားရမ်းခကို အလဟဿ ကုန်စေခဲ့သလော။ ဤနေရာတွင် ထိုငွေကို “စမ်းသုံးခ” ဟု ခေါ်လိုသည်။ နောင်တွင် ဝယ်ဖြစ်ပါက ပြန်ရမည့်ငွေဟု ဆိုလိုခြင်း မဟုတ်ပါ။\nကိုယ်တိုင် ဘာမှမလုပ်ဘဲ ရွေးစရာများကို ကြည့်နေရုံနှင့် မတူဘဲ တစ်ရက် သုံးကြည့်ပြီးသောအခါ မဝယ်တော့ဟု ဆုံးဖြတ်နိုင်ရန် အထောက်အထားလည်း မိမိလက်ထဲတွင် ကျန်ခဲ့သည်။ ထိုအထောက်အထားကို လိုချင်လျှင် ပစ္စည်းပြန်အပ်ပြီးနောက် အဖြေတစ်ခု ထုတ်နိုင်မည့် မေးခွန်းတစ်ခု လိုသည်။ ငှားသုံးသော ကိရိယာဖြင့် ကောင်းစွာလုပ်နိုင်ခဲ့သည့် ပစ္စည်းအရေအတွက်ကိုသာ ကြည့်ပြီး တစ်ရက်စာ အဖိုးတန်မတန် တွက်လျှင် ထိုအထောက်အထားအတွက် ပေးခဲ့သော အဖိုးကို မမြင်နိုင်တော့ပေ။"
+          ]
+        },
+        "zh": {
+          "body": [
+            "拿不定主意要不要买大型工具时，与其先比较售价和租金，不如先想清楚借用一次要弄明白什么。如果只问“用了会喜欢吗”这种含糊的问题，甚至会把店员热心带来的好感算进机器的价值。应把要弄明白的事变成一个能按自己的生活情况作出判断的问题。\n比如，想在家用机器处理布料的人，与其在店里选块喜欢的布试缝，不如带上自己平时收边最费工的厚袖口。试用一天，可能发现机器缝得快，却太重，每次要从收纳架搬到桌上都不方便。这样决定不买的人，是不是浪费了租金？这里不妨把这笔钱称为“试用费”。它并不是以后决定购买就能退还的费用。\n和只看着候选工具、完全不动手不同，用过一天后，即使决定不买，手里也有判断依据。要得到这个依据，得有一个归还之后能回答的问题。如果只数借用那天成功做出了几件东西来衡量值不值，就看不到为取得判断依据而付出的那部分钱。"
+          ]
+        },
+        "zh2": {
+          "body": [
+            "拿不定主意要不要買大型工具時，與其先比較售價和租金，不如先想清楚借用一次要弄明白什麼。如果只問“用了會喜歡嗎”這種含糊的問題，甚至會把店員熱心帶來的好感算進機器的價值。應把要弄明白的事變成一個能按自己的生活情況作出判斷的問題。\n比如，想在家用機器處理布料的人，與其在店裡選塊喜歡的布試縫，不如帶上自己平時收邊最費工的厚袖口。試用一天，可能發現機器縫得快，卻太重，每次要從收納架搬到桌上都不方便。這樣決定不買的人，是不是浪費了租金？這裡不妨把這筆錢稱為“試用費”。它並不是以後決定購買就能退還的費用。\n和只看著候選工具、完全不動手不同，用過一天後，即使決定不買，手裡也有判斷依據。要得到這個依據，得有一個歸還之後能回答的問題。如果只數借用那天成功做出了幾件東西來衡量值不值，就看不到為取得判斷依據而付出的那部分錢。"
           ]
         }
-      ]
+      }
     },
     {
       "id": "N1-D-M-0009",
@@ -656,7 +1027,108 @@
           "evidence": [
             "必要の大きい人を見分けて呼ぶのは失礼だと考え、戸口から奥へ順に声をかけた。",
             "それでは立っている場所で順番が決まってしまうと反発し、乗客全員に挙手を求めた。"
-          ]
+          ],
+          "i18n": {
+            "en": {
+              "q": "What considerations led the attendants in the two vehicles to address the passengers as they did?",
+              "choices": [
+                "The rear attendant thought people who needed seats most would gather by the door and asked those farther away to raise their hands.",
+                "The front attendant thought people standing nearby needed seats more and approached whoever was closest.",
+                "The front attendant wanted to avoid judging people's needs from appearances, so approached passengers in order of proximity.",
+                "The rear attendant asked everyone to raise their hands so riders would not have to declare their need in public."
+              ]
+            },
+            "ne": {
+              "q": "दुई गाडीका जिम्मेवार व्यक्तिहरूले के सोचेर यात्रुहरूलाई बोलाए?",
+              "choices": [
+                "पछाडिको गाडीका जिम्मेवार व्यक्तिले जसलाई सिट बढी आवश्यक छ ऊ ढोकानजिक हुन्छ भन्ने ठानेर टाढाका यात्रुलाई हात उठाउन भने।",
+                "अगाडिको गाडीका जिम्मेवार व्यक्तिले नजिकका यात्रुलाई सिट बढी चाहिन्छ ठानेर हातैछेउकालाई सोधे।",
+                "अगाडिको गाडीका जिम्मेवार व्यक्तिले अरूको अवस्था बाहिरी रूप हेरेर आँक्न नचाहेकाले नजिकबाट सुरु गरेर पालैपालो सोधे।",
+                "पछाडिको गाडीका जिम्मेवार व्यक्तिले अरूका अगाडि आफ्नो आवश्यकता भन्नु नपरोस् भनेर गाडीभरिका यात्रुलाई हात उठाउन लगाए।"
+              ]
+            },
+            "vi": {
+              "q": "Mỗi người phụ trách hai xe đã cân nhắc gì khi hỏi hành khách?",
+              "choices": [
+                "Người xe sau cho rằng ai càng cần ghế càng đứng gần cửa, nên bảo người ở xa giơ tay.",
+                "Người xe trước nghĩ người gần cửa cần ngồi hơn nên hỏi những người ngay cạnh mình.",
+                "Người xe trước muốn tránh đánh giá hoàn cảnh người khác qua vẻ ngoài, nên hỏi theo thứ tự từ gần đến xa.",
+                "Người xe sau muốn hành khách khỏi phải công khai nhu cầu nên mời cả xe giơ tay."
+              ]
+            },
+            "ko": {
+              "q": "두 차의 담당자는 각각 무엇을 생각하며 승객에게 말을 걸었는가?",
+              "choices": [
+                "뒤차 담당자는 자리가 더 필요한 사람이 문 가까이 모인다고 생각하여, 멀리 있는 사람들에게 손을 들어 달라고 했다.",
+                "앞차 담당자는 가까운 사람이 앉을 필요가 더 크다고 생각하여, 바로 앞 사람들에게 말을 걸었다.",
+                "앞차 담당자는 다른 사람의 사정을 외모로 가늠하기를 꺼려, 가까이에 있는 순서로 말을 걸었다.",
+                "뒤차 담당자는 여러 사람 앞에서 필요하다고 밝히지 않아도 되게 하려고, 차 안의 모든 사람에게 손을 들어 달라고 했다."
+              ]
+            },
+            "id": {
+              "q": "Apa pertimbangan masing-masing petugas saat menawarkan kursi di kedua kendaraan?",
+              "choices": [
+                "Petugas kendaraan belakang menganggap orang yang paling membutuhkan kursi akan berkumpul di dekat pintu, lalu meminta penumpang yang jauh untuk mengangkat tangan.",
+                "Petugas kendaraan depan menganggap orang di dekatnya lebih membutuhkan kursi, lalu menawarkannya kepada mereka.",
+                "Petugas kendaraan depan tidak ingin menilai keadaan orang lain dari penampilannya, sehingga ia menawarkan kursi secara berurutan, mulai dari orang terdekat.",
+                "Petugas kendaraan belakang meminta seluruh penumpang mengangkat tangan agar kebutuhan mereka tak perlu dinyatakan di depan umum."
+              ]
+            },
+            "th": {
+              "q": "ผู้ดูแลรถทั้งสองคันคำนึงถึงอะไรเมื่อถามผู้โดยสาร",
+              "choices": [
+                "ผู้ดูแลคันหลังคิดว่าคนยิ่งจำเป็นต้องนั่งก็ยิ่งมารวมที่ประตู จึงขอให้คนที่อยู่ไกลยกมือ",
+                "ผู้ดูแลคันหน้าคิดว่าคนอยู่ใกล้มีความจำเป็นต้องนั่งมาก จึงถามคนที่อยู่ใกล้ก่อน",
+                "ผู้ดูแลคันหน้าไม่ต้องการประเมินความจำเป็นของใครจากหน้าตา จึงสอบถามตามลำดับจากคนที่อยู่ใกล้",
+                "ผู้ดูแลคันหลังให้คนทั้งรถยกมือ เพื่อไม่ให้ใครต้องแสดงความจำเป็นต่อหน้าคนอื่น"
+              ]
+            },
+            "hi": {
+              "q": "दोनों गाड़ियों के इंचार्जों ने क्या सोचकर यात्रियों को बुलाया?",
+              "choices": [
+                "पीछे वाला इंचार्ज मानता था कि ज़रूरतमंद दरवाज़े पर जमा होते हैं, इसलिए उसने दूर खड़े लोगों से हाथ उठाने को कहा।",
+                "आगे वाले इंचार्ज को लगा कि पास खड़े लोगों को बैठने की ज़रूरत ज़्यादा होगी, इसलिए उनसे पूछा।",
+                "आगे वाले इंचार्ज को दूसरों की हालत उनके रूप से आँकना ठीक नहीं लगा, इसलिए सबसे पास से शुरू करके क्रम से पूछा।",
+                "पीछे वाले इंचार्ज ने पूरी गाड़ी से हाथ उठाने को कहा ताकि लोग सबके सामने अपनी ज़रूरत न बताएँ।"
+              ]
+            },
+            "bn": {
+              "q": "দুই গাড়ির দায়িত্বে থাকা ব্যক্তিরা কে কী ভেবে যাত্রীদের ডেকেছিলেন?",
+              "choices": [
+                "পেছনের গাড়ির কর্মী ভেবেছিলেন, যাঁদের প্রয়োজন বেশি তাঁরা দরজায় ভিড় করেন, তাই দূরের যাত্রীদের হাত তুলতে বলেছিলেন।",
+                "সামনের গাড়ির কর্মী ভেবেছিলেন, কাছের লোকেদেরই বসা বেশি দরকার, তাই হাতের কাছে যাঁরা ছিলেন তাঁদের ডাকেন।",
+                "সামনের গাড়ির কর্মী চেহারা দেখে অন্যের প্রয়োজন মাপতে চাননি, তাই কাছে থেকে দূরে ক্রমে কথা বলেছেন।",
+                "পেছনের গাড়ির কর্মী যাতে কাউকে সবার সামনে নিজের প্রয়োজন বলতে না হয়, সে জন্য সবাইকে হাত তুলতে বলেছিলেন।"
+              ]
+            },
+            "my": {
+              "q": "ကားနှစ်စီးတွင် တာဝန်ခံတစ်ဦးစီက ဘာကို စဉ်းစားပြီး ခရီးသည်များကို မေးခဲ့သနည်း။",
+              "choices": [
+                "နောက်ကား၏ တာဝန်ခံက ထိုင်ခုံ အလိုအပ်ဆုံးသူများ တံခါးနားတွင် စုနေမည်ဟု ယူဆကာ ဝေးသောနေရာကလူများကို လက်ထောင်ခိုင်းခဲ့သည်။",
+                "ရှေ့ကား၏ တာဝန်ခံက အနီးရှိသူများသည် ထိုင်ခုံ အလွန်လိုအပ်မည်ဟု ယူဆကာ အနီးဆုံးလူများကို မေးခဲ့သည်။",
+                "ရှေ့ကား၏ တာဝန်ခံက သူတစ်ပါး၏ အခြေအနေကို အပြင်ပန်းကြည့်ပြီး မဆုံးဖြတ်ချင်သဖြင့် တံခါးနှင့် နီးသူမှစ၍ အစဉ်လိုက် မေးခဲ့သည်။",
+                "နောက်ကား၏ တာဝန်ခံက လူရှေ့တွင် လိုအပ်ကြောင်း ထုတ်ပြောရန် မလိုစေချင်သဖြင့် ကားပေါ်ရှိလူအားလုံးကို လက်ထောင်ခိုင်းခဲ့သည်။"
+              ]
+            },
+            "zh": {
+              "q": "两辆车的负责人分别是出于什么考虑向乘客询问的？",
+              "choices": [
+                "后车负责人觉得越需要座位的人越会站在门口，所以让离门远的人举手。",
+                "前车负责人觉得站在附近的人更需要坐下，因此先问身边的人。",
+                "前车负责人不愿仅凭外表判断别人的处境，因此从近到远逐个问。",
+                "后车负责人为了让乘客不必当众说自己有需要，于是请全车举手。"
+              ]
+            },
+            "zh2": {
+              "q": "兩輛車的負責人分別是出於什麼考慮向乘客詢問的？",
+              "choices": [
+                "後車負責人覺得越需要座位的人越會站在門口，所以讓離門遠的人舉手。",
+                "前車負責人覺得站在附近的人更需要坐下，因此先問身邊的人。",
+                "前車負責人不願僅憑外表判斷別人的處境，因此從近到遠逐個問。",
+                "後車負責人為了讓乘客不必當眾說自己有需要，於是請全車舉手。"
+              ]
+            }
+          }
         },
         {
           "id": "N1-D-M-0009-q2",
@@ -676,7 +1148,108 @@
           ],
           "evidence": [
             "席を求めるとき人に何を引き受けさせているかは変えられる。"
-          ]
+          ],
+          "i18n": {
+            "en": {
+              "q": "What does the author emphasize in choosing how to offer a seat?",
+              "choices": [
+                "Looking at what people have to do to communicate a need, rather than at how orderly the way of asking is.",
+                "Deciding the boarding order in advance in case people who once got a seat take the vehicle again.",
+                "Finding people who seem to want a seat most and seating them in turn until enough people ask.",
+                "Recording usage of the two vehicles because using the same communication method makes the strength of people's requests comparable."
+              ]
+            },
+            "ne": {
+              "q": "सिट दिने उपाय छान्दा लेखकले कुन कुरालाई महत्त्व दिएका छन्?",
+              "choices": [
+                "कसलाई कसरी बोलाउने भन्ने प्रक्रिया कति व्यवस्थित छ भन्नेभन्दा पनि, आफ्नो आवश्यकता बताउन खोज्नेले के बोझ झेल्नुपर्छ भन्नेमा ध्यान दिनु।",
+                "एकपटक सिट पाइसकेको व्यक्ति फेरि चढेमा भनेर चढ्ने पालो पहिल्यै तय गर्नु।",
+                "आफूलाई सिट चाहिएको भन्नेहरू पर्याप्त नभएसम्म, बढी चाहिएको जस्तो देखिनेहरूलाई पहिचान गरेर पालैपालो सिटमा बसाल्नु।",
+                "सूचना दिने तरिका एउटै भए आवश्यकताको स्तर तुलना गर्न सकिने भएकाले दुवै गाडीको उपयोगको विवरण राख्नु।"
+              ]
+            },
+            "vi": {
+              "q": "Khi chọn cách nhường ghế, tác giả coi trọng điều gì?",
+              "choices": [
+                "Chú ý đến việc người cần ghế phải làm để nói ra nhu cầu, hơn là chỉ xét trình tự hỏi có quy củ không.",
+                "Định trước thứ tự lên xe phòng trường hợp người từng có ghế lại tiếp tục sử dụng xe.",
+                "Chừng nào chưa có đủ người lên tiếng, tìm ai có vẻ cần nhất và mời họ ngồi lần lượt.",
+                "Ghi lại tình hình sử dụng hai xe vì có thể so mức độ mong muốn nếu dùng cùng cách truyền đạt."
+              ]
+            },
+            "ko": {
+              "q": "빈자리를 양보하는 방법을 고를 때 글쓴이가 중요하게 여기는 것은 무엇인가?",
+              "choices": [
+                "말을 거는 절차가 얼마나 잘 갖춰졌는지보다, 자리가 필요하다고 알리려는 사람이 지는 부담에 주목하는 것이다.",
+                "한 번 자리에 앉았던 사람이 다시 탈 때에 대비하여, 타는 순서를 미리 정하는 것이다.",
+                "자리를 원하는 사람이 충분히 많아질 때까지, 원하는 마음이 커 보이는 사람을 가려 차례로 좌석에 안내하는 것이다.",
+                "알리는 방식을 통일하면 의사가 얼마나 강한지 비교할 수 있으므로, 두 차량의 이용 상황을 기록하는 것이다."
+              ]
+            },
+            "id": {
+              "q": "Apa yang diutamakan penulis ketika memilih cara menawarkan kursi?",
+              "choices": [
+                "Memperhatikan beban yang ditanggung orang saat ingin menyatakan kebutuhannya, melampaui sekadar memastikan urutan penawaran yang tertib.",
+                "Menentukan urutan naik terlebih dahulu untuk berjaga-jaga jika orang yang sudah mendapat kursi kembali menggunakan kendaraan.",
+                "Sampai cukup banyak orang menyatakan kebutuhannya, mengenali orang yang tampak paling menginginkan kursi dan mempersilakan mereka duduk secara berurutan.",
+                "Mencatat penggunaan kedua kendaraan karena tingkat kebutuhan bisa dibandingkan jika cara menyampaikan permintaan diseragamkan."
+              ]
+            },
+            "th": {
+              "q": "เมื่อเลือกวิธีมอบที่นั่งให้ผู้โดยสาร ผู้เขียนให้ความสำคัญกับสิ่งใด",
+              "choices": [
+                "สนใจภาระของคนที่พยายามสื่อว่าตัวเองจำเป็นต้องนั่ง มากกว่าความเป็นระเบียบของขั้นตอนที่ใช้ถาม",
+                "กำหนดลำดับขึ้นรถล่วงหน้า เผื่อคนที่เคยได้นั่งจะกลับมาใช้บริการอีก",
+                "จนกว่าจะมีคนขอที่นั่งมากพอ ให้หาคนที่ดูเหมือนอยากนั่งมากและพาไปทีละคน",
+                "บันทึกการใช้รถทั้งสองคัน เพราะเมื่อทำวิธีสื่อสารให้เหมือนกันแล้วจะเทียบระดับความต้องการได้"
+              ]
+            },
+            "hi": {
+              "q": "सीट देने का तरीका चुनते समय लेखक किस बात को अहम मानता है?",
+              "choices": [
+                "सिर्फ़ इस पर न जाएँ कि बुलाने की प्रक्रिया कितनी ठीक है, बल्कि देखें कि ज़रूरत बताने वाले को क्या बोझ उठाना पड़ता है।",
+                "एक बार बैठे यात्री के फिर आने की स्थिति के लिए चढ़ने का क्रम पहले से तय करें।",
+                "जब तक काफ़ी लोग खुद माँग न लें, तब तक जिनकी इच्छा ज़्यादा लगती है उन्हें ढूँढ़कर क्रम से सीट दें।",
+                "माँग बताने का तरीका एक करने से ज़रूरत की तीव्रता की तुलना होगी, इसलिए दोनों गाड़ियों का उपयोग दर्ज करें।"
+              ]
+            },
+            "bn": {
+              "q": "আসন ছেড়ে দেওয়ার পদ্ধতি বাছতে লেখক কিসে গুরুত্ব দিয়েছেন?",
+              "choices": [
+                "ডাকার ক্রম কতটা সুবিন্যস্ত তার চেয়ে, প্রয়োজন জানাতে গিয়ে মানুষের ওপর যে চাপ পড়ে, সেদিকে নজর দেওয়া।",
+                "একবার আসন পেয়েছেন এমন যাত্রী আবার এলে কী হবে, তা ভেবে ওঠার ক্রম আগেই ঠিক করে রাখা।",
+                "যথেষ্ট মানুষ বসার ইচ্ছা জানানো পর্যন্ত, প্রয়োজন বেশি বলে মনে হয় এমন লোক খুঁজে ক্রমে তাঁদের বসানো।",
+                "জানানোর পদ্ধতি এক করলেই ইচ্ছার মাত্রা তুলনা করা যাবে, তাই দুই গাড়ির ব্যবহারের তথ্য নথি করা।"
+              ]
+            },
+            "my": {
+              "q": "ထိုင်ခုံပေးမည့် နည်းလမ်းကို ရွေးရာတွင် စာရေးသူက ဘာကို အလေးထားသနည်း။",
+              "choices": [
+                "မေးခေါ်ပုံ အဆင့်ဆင့် စနစ်ကျခြင်းထက် မိမိလိုအပ်ချက်ကို ပြောပြလိုသူက ဘာဝန်ကို ထမ်းရသည်ကို အာရုံစိုက်ခြင်း။",
+                "ထိုင်ခုံရဖူးသူ ထပ်မံစီးလာနိုင်သဖြင့် ကားပေါ်တက်မည့် အစဉ်ကို ကြိုတင်သတ်မှတ်ထားခြင်း။",
+                "တောင်းဆိုသူ အရေအတွက် လုံလောက်လာသည်အထိ အလိုအပ်ဆုံးဟု ထင်ရသူများကို ရှာကာ ထိုင်ခုံဆီ အလှည့်ကျ ခေါ်ပေးခြင်း။",
+                "အသိပေးနည်းကို တစ်ပြေးညီ သတ်မှတ်လိုက်လျှင် လိုအပ်ချက်ပြင်းအားကို နှိုင်းနိုင်သောကြောင့် ကားနှစ်စီးလုံး၏ အသုံးပြုမှုအခြေအနေကို မှတ်တမ်းတင်ခြင်း။"
+              ]
+            },
+            "zh": {
+              "q": "选择让座方式时，作者看重什么？",
+              "choices": [
+                "比起询问程序是否规整，更要留意提出需求的人为此要承担什么。",
+                "考虑曾经坐到座位的人会再次乘车，最好事先决定乘车顺序。",
+                "在提出需求的人足够多之前，先找看起来最想坐的人，按顺序请他们入座。",
+                "询问方式相同就能比较需求强弱，所以应记录两辆车的使用情况。"
+              ]
+            },
+            "zh2": {
+              "q": "選擇讓座方式時，作者看重什麼？",
+              "choices": [
+                "比起詢問程式是否規整，更要留意提出需求的人為此要承擔什麼。",
+                "考慮曾經坐到座位的人會再次乘車，最好事先決定乘車順序。",
+                "在提出需求的人足夠多之前，先找看起來最想坐的人，按順序請他們入座。",
+                "詢問方式相同就能比較需求強弱，所以應記錄兩輛車的使用情況。"
+              ]
+            }
+          }
         },
         {
           "id": "N1-D-M-0009-q3",
@@ -697,9 +1270,167 @@
           "evidence": [
             "降りる際に次の乗車日と希望を書いた札を箱に入れ",
             "次に乗る時だけ席の希望を個別に伝えられる。"
+          ],
+          "i18n": {
+            "en": {
+              "q": "Which situation could the author's proposed slips address?",
+              "choices": [
+                "A driver wants to know which of the standing passengers to approach about a seat free right now.",
+                "A person taking the clinic shuttle again wants to ask for a seat on their next trip without making a request where everyone can hear.",
+                "A passenger in a once-only tour wants to report discomfort just as they are getting off and ask for a different seat.",
+                "An attendant wants to identify popular seats in order to switch to a smaller vehicle only when few people travel."
+              ]
+            },
+            "ne": {
+              "q": "लेखकले सुझाएको पर्चीको उपायबाट तलका कुन अनुरोध सम्बोधन गर्न सकिन्छ?",
+              "choices": [
+                "चालकले अहिले खाली भएको सिटका लागि उभिएका यात्रुमध्ये कसलाई बोलाउने भन्ने थाहा पाउन चाहन्छन्।",
+                "उपचारका लागि फेरि अस्पतालको आउजाउ गराउने गाडी चढ्ने व्यक्तिले सबैले सुन्ने गरी नमागीकन अर्को यात्रामा सिट चाहिएको कुरा पुर्‍याउन चाहन्छन्।",
+                "एकपटक मात्र चढेको समूहका यात्रुहरू ओर्लने बेलामा त्यस दिनको सिट कस्तो थियो भनेर बताएर सिट फेरिदिन माग्न चाहन्छन्।",
+                "यात्रु कम हुने बेलामा मात्र सानो गाडी चलाउन, जिम्मेवार व्यक्तिले कुन स्थानका सिट बढी रुचाइन्छन् थाहा पाउन चाहन्छन्।"
+              ]
+            },
+            "vi": {
+              "q": "Phiếu tác giả đề xuất có thể giải quyết tình huống nào?",
+              "choices": [
+                "Tài xế muốn biết nên hỏi ai trong số những người đang đứng về chiếc ghế hiện đang trống.",
+                "Người sẽ đi xe đưa đón khám bệnh lần nữa muốn gửi yêu cầu chỗ ngồi cho chuyến sau mà không phải nói trước mặt mọi người.",
+                "Khách đoàn chỉ đi một lần muốn kể chỗ ngồi hôm đó có thoải mái không ngay trước lúc xuống rồi yêu cầu đổi ghế.",
+                "Người phụ trách muốn biết ghế nào được ưa thích để chỉ thay xe nhỏ hơn vào giờ ít khách."
+              ]
+            },
+            "ko": {
+              "q": "글쓴이가 제안한 쪽지로 대응할 수 있는 요청은 어느 것인가?",
+              "choices": [
+                "운전자가 지금 빈자리를 두고 서 있는 사람 중 누구에게 말을 걸면 좋을지 알고 싶어 한다.",
+                "병원 통원 차량을 다시 이용할 사람이 남들이 듣는 곳에서 부탁하지 않고, 다음 탑승 때 자리를 원한다는 뜻을 전하고 싶어 한다.",
+                "한 번만 타는 단체 승객이 내리기 직전에 그날 좌석의 편안함에 대해 알리고, 자리를 바꿔 달라고 한다.",
+                "승객이 적은 시간에만 작은 차를 쓰기 위해 담당자가 인기 있는 좌석의 위치를 알고 싶어 한다."
+              ]
+            },
+            "id": {
+              "q": "Manakah kebutuhan berikut yang dapat dibantu dengan kartu yang diusulkan penulis?",
+              "choices": [
+                "Pengemudi ingin tahu kepada penumpang yang sedang berdiri mana kursi yang kosong saat ini sebaiknya ditawarkan.",
+                "Seseorang yang akan kembali menggunakan kendaraan antar-jemput untuk berobat ingin meminta kursi pada perjalanan berikutnya tanpa meminta di depan semua orang.",
+                "Peserta rombongan yang naik sekali saja ingin menyampaikan kesan mengenai kenyamanan kursi hari itu saat hendak turun sekaligus meminta pindah kursi.",
+                "Petugas ingin tahu letak kursi yang paling disukai agar dapat menggunakan kendaraan yang lebih kecil saat penumpang sedikit."
+              ]
+            },
+            "th": {
+              "q": "บัตรที่ผู้เขียนเสนอตอบโจทย์กรณีใดได้",
+              "choices": [
+                "คนขับอยากรู้ว่าควรถามคนที่ยังยืนอยู่คนไหนเกี่ยวกับที่นั่งที่ว่างตอนนี้",
+                "คนที่จะใช้รถรับส่งไปพบแพทย์อีกครั้งอยากแจ้งความต้องการที่นั่งเที่ยวถัดไปโดยไม่ต้องขอต่อหน้าคนอื่น",
+                "ผู้โดยสารหมู่คณะที่ขึ้นเพียงครั้งเดียวอยากแจ้งความสบายของที่นั่งตอนจะลง เพื่อขอเปลี่ยนที่ในวันเดียวกัน",
+                "ผู้ดูแลอยากรู้ตำแหน่งที่นั่งยอดนิยมเพื่อเปลี่ยนไปใช้รถเล็กลงเฉพาะช่วงผู้โดยสารน้อย"
+              ]
+            },
+            "hi": {
+              "q": "लेखक की पर्ची वाली योजना किसकी ज़रूरत पूरी कर सकती है?",
+              "choices": [
+                "चालक जानना चाहता है कि खड़े यात्रियों में से किससे अभी खाली सीट के लिए बात करे।",
+                "अस्पताल आने-जाने वाली गाड़ी फिर इस्तेमाल करने वाला व्यक्ति सबके सामने माँगे बिना अगली बार की सीट की इच्छा बताना चाहता है।",
+                "एक बार चढ़ने वाला समूह उतरते-उतरते उसी दिन बैठने का अनुभव बताना और सीट बदलवाना चाहता है।",
+                "कम यात्री होने पर छोटी गाड़ी लगाने के लिए इंचार्ज को सबसे पसंदीदा सीटों की जगह पता करनी है।"
+              ]
+            },
+            "bn": {
+              "q": "লেখকের প্রস্তাবিত কার্ড দিয়ে কোন অনুরোধ মেটানো সম্ভব?",
+              "choices": [
+                "চালক জানতে চান, এখন একটি আসন খালি হয়েছে, দাঁড়িয়ে থাকা কাকে ডাকবেন।",
+                "চিকিৎসার জন্য যাতায়াতের গাড়িতে আবার উঠবেন এমন কেউ, সবার সামনে না বলে পরের যাত্রার আসনের অনুরোধ জানাতে চান।",
+                "মাত্র এক বার ওঠা দলের যাত্রীরা নামার মুহূর্তে আজ কেমন বসেছেন জানিয়ে আসন বদলাতে চান।",
+                "যাত্রী কম থাকার সময় ছোট গাড়ি চালাতে দায়িত্বপ্রাপ্ত কর্মী জানতে চান, কোন আসনগুলো বেশি জনপ্রিয়।"
+              ]
+            },
+            "my": {
+              "q": "စာရေးသူ အကြံပြုသော ကတ်ဖြင့် မည်သည့် လိုအပ်ချက်ကို ဖြေရှင်းပေးနိုင်သနည်း။",
+              "choices": [
+                "ယာဉ်မောင်းက ယခုလွတ်နေသည့် ထိုင်ခုံအတွက် မတ်တတ်ရပ်နေသူများထဲမှ မည်သူ့ကို မေးရမည်ကို သိချင်သည်။",
+                "ဆေးခန်းသွားအပြန် ကြိုပို့ကားကို ထပ်စီးမည့်သူက အများကြားအောင် မတောင်းဘဲ နောက်ခရီးအတွက် ထိုင်ခုံလိုကြောင်း သီးသန့် အသိပေးချင်သည်။",
+                "တစ်ကြိမ်သာ စီးမည့် အုပ်စုဝင် ခရီးသည်တစ်ဦးက ဆင်းခါနီးတွင် ထိုနေ့ထိုင်ရသော ခုံ သက်သောင့်သက်သာ ရှိမရှိကို ပြောပြီး ထိုင်ခုံပြောင်းပေးစေချင်သည်။",
+                "ခရီးသည်နည်းသည့်အချိန်မှာသာ ကားအသေး သုံးနိုင်ရန် တာဝန်ခံက လူကြိုက်များသော ထိုင်ခုံများ၏ တည်နေရာကို သိချင်သည်။"
+              ]
+            },
+            "zh": {
+              "q": "作者提出的小纸条能解决哪种需求？",
+              "choices": [
+                "司机想知道该问哪位站着的乘客要不要坐现在空出来的座位。",
+                "下次还要坐就医接送车的人，想在不当众开口的情况下提出下次乘车的座位需求。",
+                "只乘坐一次的团体游客想下车前反馈当日的乘坐感受，并要求换座。",
+                "负责人为了在乘客少的时段换用小车，想知道受欢迎的座位在哪儿。"
+              ]
+            },
+            "zh2": {
+              "q": "作者提出的小紙條能解決哪種需求？",
+              "choices": [
+                "司機想知道該問哪位站著的乘客要不要坐現在空出來的座位。",
+                "下次還要坐就醫接送車的人，想在不當眾開口的情況下提出下次乘車的座位需求。",
+                "只乘坐一次的團體遊客想下車前反饋當日的乘坐感受，並要求換座。",
+                "負責人為了在乘客少的時段換用小車，想知道受歡迎的座位在哪兒。"
+              ]
+            }
+          }
+        }
+      ],
+      "i18n": {
+        "en": {
+          "body": [
+            "In a shared vehicle, who should get an empty seat? Asking whoever is nearest the door avoids deciding from appearances whether a person needs to sit. But only people able to stand by the door are asked first. On the other hand, asking “Would anyone who needs a seat raise a hand?” gives people anywhere in the vehicle a way to ask. It also means they must identify themselves in front of others as needing a seat. Agreeing on a fair way to ask does not necessarily mean everyone ends up seated fairly.\nOn the way home from a gathering, the attendants of two vehicles argued about this. The attendant in the front vehicle thought it rude to single out people who seemed to need the seat most and went from the doorway toward the back asking in order. The attendant in the vehicle behind objected that this made order depend on where people happened to stand, and asked all passengers to raise their hands if they wanted a seat. Each thought the other unfair, but the kinds of unfairness they wanted to avoid were different.\nOn a vehicle like this, which runs the same route, passengers could drop a slip with their next travel date and request into a box as they leave, and pass on their seat request privately for the next ride only. Even that would do little for a vehicle that carries different people each time, each making a single trip. Even when the number of seats stays the same, we can change what people have to do to ask for one. I would choose a method that directs attention to that burden."
+          ]
+        },
+        "ne": {
+          "body": [
+            "साझा गाडीमा खाली भएको सिट कसलाई दिने? ढोकाको सबैभन्दा नजिक भएको व्यक्तिलाई सोधेमा कसलाई सिट चाहिएको छ भनेर बाहिरी रूप हेरेर निर्णय गर्नुपर्दैन। तर ढोकानजिक उभिन सक्नेहरूलाई मात्र पहिले सोधिन्छ। अर्कातिर, ‘सिट चाहिनेले हात उठाउनुहोस्’ भनेमा गाडीमा जहाँ भए पनि सबैले माग्न सक्छन्, तर अरूका अगाडि आफूलाई सिट चाहिएको कुरा बताउनुपर्ने बोझ पर्छ। बोलाउने उपाय निष्पक्ष ठहरियो भन्दैमा सिट पनि निष्पक्ष रूपमा बाँडियो भन्ने हुँदैन।\nएउटा भेला सकेर फर्कँदा दुई गाडीका जिम्मेवार व्यक्तिबीच यही विषयमा भनाभन पर्‍यो। अगाडिको गाडी सम्हाल्ने व्यक्तिको विचारमा कसलाई बढी सिट चाहिन्छ भनेर छुट्याएर बोलाउनु असभ्य हुन्थ्यो, त्यसैले उनले ढोकाबाट भित्रतिर क्रमैसँग सोधे। पछाडिको गाडी सम्हाल्ने व्यक्तिले त्यसो गर्दा कहाँ उभिएको छ भन्ने आधारमा पालो तय हुन्छ भन्दै विरोध गरे, र सबै यात्रुलाई हात उठाउन भने। दुवैले अर्को पक्षलाई अन्यायी ठाने पनि उनीहरूले टार्न खोजेको अन्यायको स्वरूप फरक थियो।\nयो गाडी एउटै मार्गमा चल्ने भएकाले, ओर्लँदा अर्को पटक चढ्ने मिति र आफूलाई सिट चाहिएको कुरा लेखेको पर्ची बाकसमा हाल्न सकिन्छ। यसरी अर्को यात्राका लागि मात्र सिटको अनुरोध व्यक्तिगत रूपमा पुर्‍याउन सकिन्छ। तर हरेक पटक छुट्टाछुट्टै मानिसले एक पटक मात्र चढ्ने गाडीमा यो उपाय उपयोगी हुँदैन। सिटको सङ्ख्या उही रहे पनि सिट माग्दा मानिसले भोग्नुपर्ने बोझ बदल्न सकिन्छ। म त्यही बोझलाई ध्यानमा राख्ने तरिका रोज्न चाहन्छु।"
+          ]
+        },
+        "vi": {
+          "body": [
+            "Trên xe đi chung, nên nhường ghế trống cho ai? Hỏi người đứng gần cửa nhất giúp khỏi dựa vào vẻ ngoài để quyết định ai cần ngồi. Có điều chỉ những ai có thể đứng gần cửa mới được hỏi trước. Ngược lại, nói “Ai cần chỗ ngồi xin giơ tay” thì dù đứng đâu cũng có thể xin, nhưng người cần ghế lại phải công khai mình có nhu cầu trước mọi người. Cách hỏi công bằng không bảo đảm ai cũng được ngồi một cách công bằng.\nTrên đường về sau một buổi sinh hoạt, người phụ trách hai xe tranh cãi về chuyện đó. Người phụ trách xe trước thấy nhìn người khác để phán đoán họ cần ghế đến đâu rồi gọi tên là bất lịch sự, nên hỏi lần lượt từ cửa vào trong. Người phụ trách xe sau phản đối vì làm vậy thì thứ tự do chỗ đứng quyết định, nên mời mọi hành khách giơ tay nếu cần. Họ đều cho rằng người kia thiếu công bằng, nhưng điều bất công mà mỗi người muốn tránh lại khác nhau.\nVới xe chạy cùng một tuyến như thế này, lúc xuống khách có thể bỏ vào hộp một phiếu ghi ngày đi lần tới và nguyện vọng. Nhờ đó họ được gửi yêu cầu chỗ ngồi riêng, chỉ cho chuyến tiếp theo. Cách này không có mấy ích lợi cho xe mà mỗi lần toàn khách khác, ai cũng chỉ đi một lần. Dù số ghế không đổi, ta vẫn có thể thay đổi việc người xin ghế phải làm. Nên chọn cách khiến ta chú ý đến gánh nặng đó."
+          ]
+        },
+        "ko": {
+          "body": [
+            "여러 사람이 함께 타는 차에서 빈자리가 나면 누구에게 양보할까? 입구에서 가장 가까운 사람에게 말을 걸면 앉을 자리가 필요한지를 겉모습으로 판단하지 않아도 된다. 다만 입구 곁에 설 수 있는 사람만 먼저 질문을 받는다. 반대로 “자리가 필요한 분은 손을 들어 주세요”라고 하면 어디에 있는 사람이나 의사를 밝힐 수 있지만, 남들 앞에서 자리가 필요하다고 밝혀야 하는 부담이 생긴다. 공정한 호명 방법을 정했다고 해서 모두 공정하게 자리에 앉을 수 있는 것은 아니다.\n어느 모임에서 돌아오는 길에 두 차량의 담당자가 이 문제로 논쟁했다. 앞차 담당자는 필요가 큰 사람을 가려 불러 주는 것은 실례라고 여겨, 문 앞에서 안쪽으로 차례대로 말을 걸었다. 뒤차 담당자는 그러면 서 있는 자리로 순서가 정해진다고 반발해, 승객 모두에게 손을 들어 달라고 했다. 서로 상대가 불공평하다고 하지만, 두 사람이 피하려 한 불공평의 내용이 달랐다.\n늘 같은 길을 다니는 이 차라면 내릴 때 다음에 탈 날짜와 좌석을 원하는지를 적은 쪽지를 상자에 넣고, 다음에 탔을 때만 개별적으로 좌석을 요청할 수 있다. 그래도 매번 다른 사람이 한 번씩만 타는 차에는 도움이 되지 않을 것이다. 좌석 수가 달라지지 않아도, 자리를 요청하는 사람에게 어떤 부담을 지우는지는 바꿀 수 있다. 그 점에 주의를 기울일 수 있는 방법을 고르고 싶다."
+          ]
+        },
+        "id": {
+          "body": [
+            "Kepada siapa kursi yang kosong dalam kendaraan yang ditumpangi bersama sebaiknya diberikan? Kalau kita menawarkan kursi kepada orang yang paling dekat dengan pintu, kita tidak perlu menilai kebutuhan orang dari penampilannya. Namun, hanya orang yang mampu berdiri dekat pintu yang lebih dahulu ditanya. Sebaliknya, jika kita berkata, «Silakan angkat tangan jika memerlukan tempat duduk», siapa pun bisa meminta kursi dari tempatnya berdiri. Akan tetapi, mereka harus menyatakan kebutuhannya di depan orang lain. Prosedur menawarkan kursi yang adil belum tentu menghasilkan pembagian kursi yang adil.\nDalam perjalanan pulang dari sebuah acara, petugas dua kendaraan berdebat tentang hal ini. Petugas kendaraan di depan menganggap tidak sopan untuk menentukan siapa yang paling membutuhkan tempat duduk. Ia pun menawarkannya secara berurutan, mulai dari pintu hingga ke bagian dalam. Petugas kendaraan di belakang keberatan karena menurutnya urutan itu ditentukan oleh tempat orang berdiri. Ia pun meminta seluruh penumpang untuk mengangkat tangan. Mereka masing-masing menganggap tindakan pihak lain tidak adil, tetapi ketidakadilan yang ingin mereka hindari berbeda.\nKarena kendaraan ini melewati rute yang sama, ketika turun penumpang bisa memasukkan kartu ke kotak dengan menuliskan tanggal perjalanan berikutnya dan permintaan tempat duduk. Dengan demikian, permintaan kursi untuk perjalanan berikutnya saja dapat disampaikan secara pribadi. Namun, cara ini barangkali tidak berguna pada kendaraan yang setiap kali mengangkut orang berbeda yang hanya naik satu kali. Meski jumlah kursi tetap sama, kita bisa mengubah beban yang harus ditanggung orang saat meminta kursi. Saya ingin memilih cara yang mempertimbangkan beban itu."
+          ]
+        },
+        "th": {
+          "body": [
+            "ในรถโดยสารร่วมกัน ควรให้ที่นั่งว่างแก่ใคร ถ้าถามคนที่อยู่ใกล้ประตูที่สุดก่อน ก็ไม่ต้องใช้รูปลักษณ์ตัดสินว่าใครจำเป็นต้องนั่ง แต่คนที่ยืนใกล้ประตูได้จะถูกถามก่อนเสมอ ในทางกลับกัน ถ้าบอกว่า “คนที่ต้องการนั่งโปรดยกมือ” คนทุกตำแหน่งก็มีโอกาสขอ แต่ก็เป็นภาระที่ต้องบอกความจำเป็นต่อหน้าคนอื่น ต่อให้มีขั้นตอนถามที่เป็นธรรม ก็ใช่ว่าการได้นั่งจะเป็นธรรมด้วย\nขากลับจากการรวมกลุ่มครั้งหนึ่ง ผู้ดูแลรถสองคันถกเถียงกันเรื่องนี้ ผู้ดูแลคันหน้าคิดว่าการมองแล้วเลือกเรียกคนที่ดูจำเป็นมากเป็นการเสียมารยาท จึงถามตามลำดับจากประตูเข้าไปข้างใน ผู้ดูแลคันหลังแย้งว่าถ้าอย่างนั้นลำดับก็ขึ้นกับตำแหน่งที่ยืน จึงให้ผู้โดยสารทั้งคันยกมือ แต่ละฝ่ายว่าอีกฝ่ายไม่เป็นธรรม ทั้งที่ความไม่เป็นธรรมที่พยายามหลีกเลี่ยงเป็นคนละอย่างกัน\nถ้าเป็นรถคันนี้ที่วิ่งเส้นทางเดิม ผู้โดยสารสามารถเขียนวันที่จะใช้รถอีกกับความต้องการลงในบัตรแล้วหย่อนกล่องตอนลง และแจ้งความต้องการที่นั่งเป็นการส่วนตัวได้สำหรับเที่ยวถัดไปเท่านั้น ถึงอย่างนั้นคงใช้ไม่ได้กับรถที่แต่ละครั้งมีผู้โดยสารคนละกลุ่มและทุกคนขึ้นแค่ครั้งเดียว ถึงจำนวนที่นั่งไม่เปลี่ยน เราก็เปลี่ยนสิ่งที่คนต้องแบกรับเมื่อต้องขอที่นั่งได้ ฉันอยากเลือกวิธีที่ทำให้มองเห็นเรื่องนี้"
+          ]
+        },
+        "hi": {
+          "body": [
+            "लोगों को साथ ले जाने वाली गाड़ी में खाली सीट किसे दें? दरवाज़े के पास वाले व्यक्ति से पूछेंगे तो शक्ल देखकर तय नहीं करना पड़ेगा कि उसे सीट की ज़रूरत है या नहीं। मगर इससे सिर्फ़ वहीं खड़े हो सकने वाले लोगों से पहले पूछा जाता है। दूसरी ओर, “जिन्हें सीट की ज़रूरत है, वे हाथ उठाएँ” कहें तो किसी भी जगह के यात्री को माँगने का रास्ता मिलता है। लेकिन सबके सामने अपनी ज़रूरत बताने का बोझ पड़ता है। बुलाने का निष्पक्ष तरीका तय करने भर से हर किसी को निष्पक्ष ढंग से बैठने का मौक़ा नहीं मिलता।\nएक आयोजन से लौटते समय दो गाड़ियों के इंचार्जों ने इस पर बहस की। आगे वाली गाड़ी के इंचार्ज को लगा कि किसे ज़्यादा ज़रूरत है, यह देखकर बुलाना अपमानजनक होगा। इसलिए उसने दरवाज़े से अंदर की ओर क्रम से लोगों से पूछा। पीछे वाली गाड़ी के इंचार्ज ने कहा कि इससे क्रम खड़े होने की जगह से तय हो जाएगा, और सभी यात्रियों से हाथ उठाने को कहा। दोनों ने एक-दूसरे का तरीका ग़ैरनिष्पक्ष कहा, लेकिन वे जिस अन्याय से बचना चाहते थे वह अलग-अलग था।\nयह गाड़ी मुकर्रर रास्ते पर चलती है। उतरते समय लोग अगली सवारी की तारीख और सीट की इच्छा लिखकर एक पर्ची डिब्बे में डाल सकते हैं, और इस तरह सिर्फ़ अगली सवारी के लिए निजी तौर पर सीट की इच्छा पहुँचा सकते हैं। फिर भी हर बार अलग लोग बस एक बार जिस गाड़ी में चढ़ते हैं, वहाँ यह शायद काम न आए। सीटों की संख्या न बदल सके, तब भी सीट माँगते समय लोगों पर पड़ने वाला बोझ बदल सकते हैं। ऐसा तरीका चुनना चाहिए जो इस ओर ध्यान खींचे।"
+          ]
+        },
+        "bn": {
+          "body": [
+            "একসঙ্গে বেশ কয়েকজন যাতায়াত করেন এমন গাড়িতে একটি আসন খালি হলে কাকে বসতে দেওয়া হবে? প্রবেশের সবচেয়ে কাছে দাঁড়ানো ব্যক্তিকে ডাকলে চেহারা দেখে তাঁর আসন দরকার কি না ঠিক করতে হয় না। কিন্তু তাতে কেবল যাঁরা দরজার কাছে দাঁড়াতে পারেন, তাঁরাই আগে ডাক পান। উল্টোভাবে বললে, “যাঁদের বসা দরকার, হাত তুলুন”, যে যেখানেই থাকুন জানানোর সুযোগ পান, কিন্তু সবার সামনে নিজের প্রয়োজন জানাতে হয়। ডাকার পদ্ধতি ন্যায়সংগত বলেই ন্যায্যভাবে মানুষ বসতে পেরেছেন, তা নয়।\nএকটি সমাবেশ থেকে ফেরার পথে দুই গাড়ির দায়িত্বে থাকা ব্যক্তিদের এ নিয়ে তর্ক হলো। সামনের গাড়ির কর্মী ভাবলেন, কার প্রয়োজন বেশি তা দেখে ডাকা অভদ্রতা হবে, তাই দরজা থেকে ভেতরের দিকে ক্রমে ডাকলেন। পেছনের গাড়ির কর্মী আপত্তি করে বললেন, তাতে কে কোথায় দাঁড়িয়ে আছেন তা দিয়েই ক্রম ঠিক হয়ে যায়। তিনি সব যাত্রীকে হাত তুলতে বললেন। দুজনই অন্যজনকে অন্যায্য বলছেন, অথচ তাঁরা যে অন্যায় এড়াতে চেয়েছিলেন, তা এক নয়।\nএকই পথে যাতায়াত করে যে গাড়ি, তাতে নামার সময় পরের যাত্রার দিন আর বসতে চান কি না লিখে বাক্সে দেওয়া যায়; পরের বার উঠলেই কেবল আলাদা করে বসার ইচ্ছা জানানো যাবে। কিন্তু প্রতি বার ভিন্ন মানুষ একবারই ওঠেন এমন গাড়িতে পদ্ধতিটি বোধ হয় কাজে দেবে না। আসনের সংখ্যা না বদলালেও আসন চাইবার সময় মানুষকে কী ঝামেলা নিতে হচ্ছে, তা বদলানো যায়। আমি এমন পদ্ধতি বাছতে চাই, যাতে সেদিকে নজর যায়।"
+          ]
+        },
+        "my": {
+          "body": [
+            "အတူစီးသည့်ကားတွင် ထိုင်ခုံလွတ်ကို မည်သူ့အား ဦးစားပေးမည်နည်း။ တံခါးနှင့် အနီးဆုံးလူကို မေးလျှင် သူသည် ထိုင်ခုံ လိုအပ်မလိုအပ်ကို အပြင်ပန်းကြည့်ပြီး ဆုံးဖြတ်ရန် မလိုတော့ပေ။ သို့ရာတွင် တံခါးနားတွင် ရပ်နိုင်သူများကိုသာ အရင်မေးဖြစ်မည်။ “ထိုင်ခုံလိုသူတွေ လက်ထောင်ပေးပါ” ဟု ဆိုပါက မည်သည့်နေရာတွင်ရှိသူမဆို တောင်းဆိုနိုင်မည်။ သို့သော် လူရှေ့တွင် လိုအပ်ကြောင်း ထုတ်ပြောရမည့် ဝန်ထုပ်ဝန်ပိုး ရှိလာသည်။ တရားမျှတစွာ မေးခေါ်သည့်နည်းကို သတ်မှတ်နိုင်ခြင်းဖြင့် ထိုင်ခုံရရှိမှုပါ တရားမျှတသွားသည်ဟု အမြဲမဆိုနိုင်ပါ။\nပွဲတစ်ခုမှ အပြန်တွင် ကားနှစ်စီး၏ တာဝန်ခံများက ထိုအကြောင်းနှင့် ပတ်သက်၍ အငြင်းပွားခဲ့ကြသည်။ ရှေ့ကား၏ တာဝန်ခံက ထိုင်ခုံ အလိုအပ်ဆုံးသူကို ခွဲခြားရွေးပြီး မေးခြင်းသည် ရိုင်းရာရောက်သည်ဟု ယူဆ၍ တံခါးမှ အတွင်းဘက်သို့ အစဉ်လိုက် မေးခဲ့သည်။ ထိုသို့ဆိုလျှင် ရပ်နေသည့်နေရာနှင့်ပင် အလှည့်ဆုံးဖြတ်ပြီးသား ဖြစ်သွားမည်ဟု နောက်ကား၏ တာဝန်ခံက ကန့်ကွက်ပြီး ခရီးသည်အားလုံးကို လက်ထောင်ခိုင်းခဲ့သည်။ နှစ်ဦးလုံးက တစ်ဖက်သား၏နည်း မမျှတဟု ပြောကြသော်လည်း မိမိတို့ ရှောင်လိုသော မမျှတမှု အမျိုးအစားချင်း ကွာသည်။\nလမ်းကြောင်းတစ်ခုတည်းတွင် ပြေးဆွဲနေသည့် ဤကားမျိုးဆိုလျှင် ဆင်းသည့်အခါ နောက်တစ်ခါ စီးမည့်ရက်နှင့် ထိုင်ခုံတောင်းဆိုချက်ကို ကတ်ပေါ်ရေးပြီး သေတ္တာထဲ ထည့်နိုင်သည်။ ထိုသို့ဖြင့် နောက်တစ်ခါ စီးမည့်ခရီးအတွက်သာ မိမိ၏ ထိုင်ခုံတောင်းဆိုချက်ကို သီးသန့် အသိပေးနိုင်မည်။ သို့သော် အကြိမ်တိုင်း စီးသူမတူဘဲ တစ်ယောက်စီက တစ်ကြိမ်သာ စီးသည့်ကားအတွက် ယင်းနည်းက အသုံးဝင်ဖွယ်မရှိပါ။ ထိုင်ခုံအရေအတွက် မပြောင်းသည့်တိုင် လူတစ်ဦး ထိုင်ခုံတောင်းသည့်အခါ သူလက်ခံရသည့် ဝန်ထုပ်ဝန်ပိုးကို ပြောင်းလဲပေးနိုင်သည်။ ထိုအချက်ကို အလေးထားသည့် နည်းလမ်းကို ရွေးချင်သည်။"
+          ]
+        },
+        "zh": {
+          "body": [
+            "合乘车上有空位，该让谁坐呢？问离门最近的人，就不用凭外表判断谁需要座位。不过，先被问到的总是那些可以站在车门口的人。反过来，请有需要的人举手，车里任何位置的人都有机会提出需求，却得在别人面前表明自己需要座位。问法公平，并不保证就坐的结果也公平。\n一次聚会散场后，两辆车的负责人为此争了起来。前车负责人觉得看出谁最需要座位再叫对方不太礼貌，因此从车门开始往里逐个问。后车负责人反驳说，那样就按站的位置来排了，于是请全体乘客有需要就举手。两人都说对方做法不公平，但想避免的是两种不同的不公平。\n如果是一直走同一路线的这种车，乘客下车时可以把写着下次乘坐日期和需求的小纸条放进盒子，只为下一次乘车单独告知座位需求。但对每次都是不同乘客、大家只坐一趟的车，这个办法恐怕不起作用。即使座位数不变，仍可以改变乘客为了提出需求必须做的事。我想选择能让人留意这种负担的办法。"
+          ]
+        },
+        "zh2": {
+          "body": [
+            "合乘車上有空位，該讓誰坐呢？問離門最近的人，就不用憑外表判斷誰需要座位。不過，先被問到的總是那些可以站在車門口的人。反過來，請有需要的人舉手，車裡任何位置的人都有機會提出需求，卻得在別人面前表明自己需要座位。問法公平，並不保證就坐的結果也公平。\n一次聚會散場後，兩輛車的負責人為此爭了起來。前車負責人覺得看出誰最需要座位再叫對方不太禮貌，因此從車門開始往裡逐個問。後車負責人反駁說，那樣就按站的位置來排了，於是請全體乘客有需要就舉手。兩人都說對方做法不公平，但想避免的是兩種不同的不公平。\n如果是一直走同一路線的這種車，乘客下車時可以把寫著下次乘坐日期和需求的小紙條放進盒子，只為下一次乘車單獨告知座位需求。但對每次都是不同乘客、大家只坐一趟的車，這個辦法恐怕不起作用。即使座位數不變，仍可以改變乘客為了提出需求必須做的事。我想選擇能讓人留意這種負擔的辦法。"
           ]
         }
-      ]
+      }
     },
     {
       "id": "N1-D-M-0010",
@@ -734,7 +1465,108 @@
           ],
           "evidence": [
             "どの店も一台空けば札を出すという約束が要る。"
-          ]
+          ],
+          "i18n": {
+            "en": {
+              "q": "What assumption does “that starting assumption” refer to?",
+              "choices": [
+                "On days when a shop takes in more bicycles, it displays availability for longer, regardless of the shop.",
+                "Every shop announces availability whenever a space for one bicycle opens up.",
+                "Only shops where the entrance is visible during work take down the sign when one space is left.",
+                "With an availability sign, customers can accurately choose the time to drop off their bicycles before coming."
+              ]
+            },
+            "ne": {
+              "q": "‘यो प्रारम्भिक मान्यता’ भन्नाले कुन विचार बुझिन्छ?",
+              "choices": [
+                "जुनसुकै पसलले पनि साइकल धेरै जिम्मा लिने दिनमा ठाउँ खाली भएको सूचना झन् धेरै बेर देखाउँछ भन्ने विचार।",
+                "जुनसुकै पसलमा एउटा साइकल अट्ने ठाउँ खाली भए पनि ठाउँ खाली भएको सूचना दिइन्छ भन्ने विचार।",
+                "काम गरिरहँदा पनि प्रवेशद्वार देखिने पसलले मात्र एउटा खाली ठाउँ बाँकी हुँदा पाटी हटाउँछ भन्ने विचार।",
+                "खाली ठाउँको पाटी देखेपछि ग्राहकले आउनुअघि नै साइकल जिम्मा लगाउने समय ठ्याक्कै तय गर्न सक्छ भन्ने विचार।"
+              ]
+            },
+            "vi": {
+              "q": "“Giả định ban đầu” chỉ cách nghĩ nào?",
+              "choices": [
+                "Mọi tiệm đều treo biển còn chỗ lâu hơn vào những ngày nhận nhiều xe đạp.",
+                "Mọi tiệm đều báo còn chỗ ngay khi trống được một chỗ để xe.",
+                "Chỉ tiệm nhìn thấy cửa khi đang làm việc mới hạ biển xuống khi còn đúng một chỗ.",
+                "Chỉ cần thấy biển, khách có thể định chính xác giờ gửi xe trước khi tới."
+              ]
+            },
+            "ko": {
+              "q": "‘그 전제’가 가리키는 생각은 무엇인가?",
+              "choices": [
+                "어느 가게든 자전거를 많이 맡는 날일수록 오랫동안 빈자리를 표시한다는 생각이다.",
+                "어느 가게든 자전거 한 대를 놓을 자리가 나면 빈자리가 났다고 알린다는 생각이다.",
+                "일하는 중에도 입구가 보이는 가게만, 빈자리가 한 대분이 되면 표지를 내린다는 생각이다.",
+                "빈자리 표지만 보면 손님이 방문하기 전에 자전거를 맡길 시각을 정확히 정할 수 있다는 생각이다."
+              ]
+            },
+            "id": {
+              "q": "Gagasan manakah yang dimaksud dengan «asumsi awal tersebut»?",
+              "choices": [
+                "Semua toko menampilkan informasi ketersediaan lebih lama pada hari ketika menerima lebih banyak titipan sepeda.",
+                "Semua toko memberi tahu bahwa masih ada tempat begitu satu tempat untuk sepeda kosong.",
+                "Hanya toko yang pintu masuknya terlihat saat petugas bekerja yang menurunkan papan ketika tersisa satu tempat kosong.",
+                "Cukup dengan melihat papan tanda ketersediaan, pelanggan bisa menentukan dengan tepat jam menitipkan sepeda sebelum datang."
+              ]
+            },
+            "th": {
+              "q": "“หลักตั้งต้นนี้” หมายถึงความคิดข้อใด",
+              "choices": [
+                "ทุกร้านจะขึ้นป้ายว่ามีที่ว่างนานกว่าในวันที่รับฝากจักรยานหลายคัน",
+                "ทุกร้านจะแจ้งว่ามีที่ว่างทันทีที่มีที่สำหรับหนึ่งคัน",
+                "เฉพาะร้านที่มองเห็นทางเข้าขณะทำงานจะเอาป้ายลงเมื่อเหลือที่ว่างเพียงหนึ่งคัน",
+                "ถ้าดูป้ายว่ามีที่ว่าง ลูกค้าก็กำหนดเวลาที่จะเอาจักรยานมาฝากได้แน่นอนก่อนออกมา"
+              ]
+            },
+            "hi": {
+              "q": "“यह शुरुआती धारणा” किस विचार की ओर इशारा करती है?",
+              "choices": [
+                "हर दुकान की तख्ती उस दिन ज़्यादा देर लगी रहती है जिस दिन वह ज़्यादा साइकिलें रखती है।",
+                "हर दुकान एक साइकिल की जगह भी खाली होते ही इसकी सूचना देती है।",
+                "काम करते हुए प्रवेश देख सकने वाली दुकानें ही एक खाली जगह पर तख्ती हटा देती हैं।",
+                "तख्ती देखकर ग्राहक आने से पहले ही साइकिल रखने का सही समय तय कर सकता है।"
+              ]
+            },
+            "bn": {
+              "q": "“গোড়ার ধারণা” বলতে কোন ভাবনাটি বোঝায়?",
+              "choices": [
+                "সব দোকান যেদিন বেশি সাইকেল জমা নেয়, সেদিনই বেশি সময় জায়গা খালি দেখায়।",
+                "সব দোকান একটি সাইকেলের জায়গা খালি হলেই তা জানায়।",
+                "কাজ করার সময়ও যে দোকান দরজা দেখতে পায়, শুধু সে দোকান একটিমাত্র জায়গা খালি হলে ফলক নামায়।",
+                "জায়গা খালি দেখানো ফলক দেখলেই ক্রেতারা আসার আগেই ঠিক সময় বেছে নিতে পারবেন।"
+              ]
+            },
+            "my": {
+              "q": "“ထိုကနဦးယူဆချက်” က မည်သည့်အယူအဆကို ညွှန်းသနည်း။",
+              "choices": [
+                "ဆိုင်တိုင်းသည် စက်ဘီးအများအပြား အပ်လက်ခံသည့်နေ့များတွင် နေရာလွတ်ရှိကြောင်း ပိုကြာကြာ ပြသမည်ဟူသော အယူအဆ။",
+                "ဆိုင်တိုင်းသည် စက်ဘီးတစ်စီးစာ နေရာလွတ် ဖြစ်ပေါ်သည်နှင့် နေရာလွတ်ရှိကြောင်း အသိပေးမည်ဟူသော အယူအဆ။",
+                "အလုပ်လုပ်နေရင်း ဝင်ပေါက်ကို မြင်နိုင်သည့် ဆိုင်များသာ နေရာတစ်စီးစာ ကျန်ချိန်တွင် ဆိုင်းဘုတ်ကို ဖြုတ်ချမည်ဟူသော အယူအဆ။",
+                "နေရာလွတ် ဆိုင်းဘုတ်ကို ကြည့်ရုံနှင့် ဖောက်သည်က မရောက်မီကတည်းက မည်သည့်အချိန်တွင် စက်ဘီးအပ်မည်ကို အတိအကျ ဆုံးဖြတ်နိုင်မည်ဟူသော အယူအဆ။"
+              ]
+            },
+            "zh": {
+              "q": "“这个出发点”指哪种看法？",
+              "choices": [
+                "不管哪家店，寄存的自行车越多的日子，就越久地挂出有空位告示。",
+                "不管哪家店，只要产生一个空车位就会通知有空位。",
+                "只有做事时也看得到门口的店，才会在只剩一个车位时取下告示。",
+                "只要看到空位告示，顾客就可以在来之前准确确定寄车时间。"
+              ]
+            },
+            "zh2": {
+              "q": "“這個出發點”指哪種看法？",
+              "choices": [
+                "不管哪家店，寄存的腳踏車越多的日子，就越久地掛出有空位告示。",
+                "不管哪家店，只要產生一個空車位就會通知有空位。",
+                "只有做事時也看得到門口的店，才會在只剩一個車位時取下告示。",
+                "只要看到空位告示，顧客就可以在來之前準確確定寄車時間。"
+              ]
+            }
+          }
         },
         {
           "id": "N1-D-M-0010-q2",
@@ -755,7 +1587,108 @@
           "evidence": [
             "奥で袋詰めをすると入口から自転車が見えない。",
             "仕事を置いて出てきたときには、先に来た別の客に埋められていることがあった"
-          ]
+          ],
+          "i18n": {
+            "en": {
+              "q": "Why did the dried-goods shop owner leave the sign off if only one space was available?",
+              "choices": [
+                "People looking in from the road could see a single free space without the shop putting out a sign.",
+                "Using the same standard for every sign would make the dried-goods shop look smaller than the shoe shop.",
+                "If people leaving bicycles did not help bag the goods, the shop's work would not progress even after the bicycles were taken in.",
+                "The space could be taken while the owner came from the back, leaving them unable to help a waiting customer."
+              ]
+            },
+            "ne": {
+              "q": "सुक्खा खाद्यवस्तुको पसलेले एउटै मात्र ठाउँ खाली हुँदा किन पाटी राखेनन्?",
+              "choices": [
+                "बाटोबाट भित्र चियाउने ग्राहकले त्यो एउटा ठाउँ देख्न सक्ने भएकाले पसलले सूचना दिन आवश्यक नरहेकाले।",
+                "सबै पसलले एउटै नियममा पाटी राखे सुक्खा खाद्यवस्तुको पसलमा जुत्ता पसलमा भन्दा कम साइकल अट्ने जस्तो देखिने भएकाले।",
+                "साइकल जिम्मा लगाउने ग्राहकले सामान झोलामा हाल्न नसघाए साइकल लिएपछि पनि पसलको काम अगाडि नबढ्ने भएकाले।",
+                "पछाडिको कामबाट ढोकासम्म आइपुग्दा खाली ठाउँ भरिन सक्ने र पर्खिरहेका ग्राहकको अपेक्षा पूरा नहुन सक्ने भएकाले।"
+              ]
+            },
+            "vi": {
+              "q": "Vì sao chủ tiệm đồ khô không treo biển khi chỉ trống một chỗ?",
+              "choices": [
+                "Khách nhìn từ ngoài đường có thể thấy một chỗ trống nên tiệm không cần báo.",
+                "Nếu dùng chung tiêu chí treo biển, tiệm đồ khô có vẻ nhận được ít xe hơn tiệm giày dép.",
+                "Nếu người gửi xe không giúp đóng gói, công việc của tiệm sẽ không tiến triển sau khi nhận xe.",
+                "Trong lúc chủ tiệm từ phía trong ra cửa, chỗ trống có thể đã có người lấy, không thể đáp ứng khách chờ."
+              ]
+            },
+            "ko": {
+              "q": "건어물 가게 주인이 한 대분만 비었을 때 표지를 내놓지 않은 이유는 무엇인가?",
+              "choices": [
+                "길에서 안을 들여다보는 손님은 한 대 빈자리를 볼 수 있어, 가게에서 알릴 필요가 없기 때문이다.",
+                "가게마다 표지를 내놓는 기준을 통일하면, 건어물 가게가 신발 가게보다 자전거를 적게 맡을 수 있는 것처럼 보이기 때문이다.",
+                "자전거를 맡기는 손님이 물건을 봉지에 담는 일을 돕지 않으면, 자전거를 맡은 뒤에도 가게 일을 계속할 수 없기 때문이다.",
+                "안쪽에서 일하다 입구까지 나오는 사이 빈자리가 채워져, 기다린 손님의 기대에 응하지 못할 수 있기 때문이다."
+              ]
+            },
+            "id": {
+              "q": "Mengapa pemilik toko bahan pangan kering tidak memasang papan saat hanya satu tempat yang kosong?",
+              "choices": [
+                "Karena pelanggan bisa melihat satu tempat yang kosong dengan mengintip dari jalan, sehingga toko tidak perlu memasang pemberitahuan.",
+                "Karena jika standar penggunaan papan disamakan, kapasitas penitipan toko bahan pangan kering akan terlihat lebih kecil daripada toko alas kaki.",
+                "Karena jika pelanggan yang menitipkan sepeda tidak membantu pengemasan, pekerjaan toko tidak bisa berjalan setelah sepeda diterima.",
+                "Karena selama petugas berpindah dari belakang toko ke pintu masuk, tempat itu bisa terisi sehingga harapan pelanggan yang sudah menunggu tak terpenuhi."
+              ]
+            },
+            "th": {
+              "q": "เหตุใดเจ้าของร้านของแห้งจึงไม่ขึ้นป้ายเมื่อมีที่ว่างเพียงหนึ่งคัน",
+              "choices": [
+                "เพราะลูกค้าที่ส่องจากถนนเห็นว่ามีที่ว่างหนึ่งคัน ร้านจึงไม่ต้องประกาศ",
+                "เพราะถ้าทำเกณฑ์ติดป้ายของร้านให้ตรงกัน ร้านของแห้งจะดูเหมือนรับฝากได้น้อยกว่าร้านรองเท้า",
+                "เพราะถ้าคนฝากจักรยานไม่ช่วยบรรจุถุง งานของร้านจะไม่เดินแม้รับจักรยานแล้ว",
+                "เพราะระหว่างที่ออกจากงานด้านในมายังทางเข้า ที่ว่างอาจถูกใช้ไปจนตอบสนองความคาดหวังของลูกค้าที่รออยู่ไม่ได้"
+              ]
+            },
+            "hi": {
+              "q": "सूखा सामान बेचने वाला मालिक एक ही साइकिल की जगह खाली होने पर तख्ती क्यों नहीं लगाता था?",
+              "choices": [
+                "क्योंकि सड़क से झाँकने वालों को वह एक खाली जगह दिखती थी, इसलिए बताने की ज़रूरत नहीं थी।",
+                "क्योंकि तख्ती के नियम एक जैसे हो जाएँ तो उसकी दुकान में जूते की दुकान से कम जगह दिखेगी।",
+                "क्योंकि साइकिल रखने वाला ग्राहक अगर थैलियाँ भरने में मदद न दे, तो साइकिल लेने के बाद दुकान का काम नहीं बढ़ेगा।",
+                "क्योंकि पीछे से प्रवेश तक आते-आते जगह भर सकती थी और इंतज़ार करने वाले ग्राहक की उम्मीद पूरी नहीं कर पाता था।"
+              ]
+            },
+            "bn": {
+              "q": "একটিমাত্র জায়গা খালি থাকলে শুকনো খাবারের দোকানের মালিক ফলক দেন না কেন?",
+              "choices": [
+                "রাস্তা থেকে উঁকি দেওয়া ক্রেতা একটি জায়গা খালি দেখতে পান বলে দোকানের তরফে জানাতে হয় না।",
+                "ফলকের নিয়ম এক করলে শুকনো খাবারের দোকানে জুতার দোকানের চেয়ে কম সাইকেল রাখা যায় বলে মনে হবে।",
+                "সাইকেল রাখতে আসা ক্রেতা ব্যাগ ভরতে সাহায্য না করলে সাইকেল রাখার পরও দোকানের কাজ এগোবে না।",
+                "ভেতরের কাজ থেকে দরজা পর্যন্ত আসার মধ্যেই খালি জায়গা ভরে যেতে পারে, তখন অপেক্ষা করা ক্রেতার আশা পূরণ হয় না।"
+              ]
+            },
+            "my": {
+              "q": "တစ်စီးစာသာ လွတ်လျှင် အခြောက်အခြမ်းဆိုင်ရှင်က ဆိုင်းဘုတ်ကို ဘာကြောင့် မထုတ်ခဲ့သနည်း။",
+              "choices": [
+                "လမ်းပေါ်မှ ဆိုင်ထဲကို ကြည့်သည့် ဖောက်သည်က တစ်စီးစာ နေရာလွတ်ကို မြင်နိုင်သဖြင့် ဆိုင်ဘက်က အသိပေးရန် မလိုသောကြောင့်။",
+                "ဆိုင်တိုင်းအတွက် ဆိုင်းဘုတ်ထုတ်သည့် စံနှုန်းကို တစ်ပြေးညီထားလျှင် အခြောက်အခြမ်းဆိုင်က ဖိနပ်ဆိုင်ထက် စက်ဘီး လက်ခံနိုင်သည့် အရေအတွက် ပိုနည်းပုံ ပေါ်သွားမည်ဖြစ်သောကြောင့်။",
+                "စက်ဘီးလာအပ်သူက အိတ်သွင်းထုပ်ပိုးရာတွင် မကူညီလျှင် စက်ဘီးလက်ခံပြီးသည့်နောက်၌ပင် ဆိုင်အလုပ် ဆက်မတွင်သောကြောင့်။",
+                "အတွင်းဘက်ရှိ အလုပ်နေရာမှ ဝင်ပေါက်သို့ ထွက်လာစဉ် နေရာလွတ် ပြည့်သွားပြီး စောင့်ခဲ့သူ၏ မျှော်လင့်ချက်ကို မဖြည့်ဆည်းနိုင်သည့် အခါမျိုး ရှိသောကြောင့်။"
+              ]
+            },
+            "zh": {
+              "q": "干货店店主为什么只剩一个车位时不挂告示？",
+              "choices": [
+                "从街上往里看的顾客可以看出空了一个车位，店里用不着主动发出通知。",
+                "各店采用统一挂告示的标准，会让干货店看起来比鞋店能寄的自行车少。",
+                "寄自行车的顾客不帮忙装袋的话，即使接车之后店里也做不完手头的工作。",
+                "从里间走到入口的这段时间，空位有时会被占掉，没法满足等待的顾客。"
+              ]
+            },
+            "zh2": {
+              "q": "乾貨店店主為什麼只剩一個車位時不掛告示？",
+              "choices": [
+                "從街上往裡看的顧客可以看出空了一個車位，店裡用不著主動發出通知。",
+                "各店採用統一掛告示的標準，會讓乾貨店看起來比鞋店能寄的腳踏車少。",
+                "寄腳踏車的顧客不幫忙裝袋的話，即使接車之後店裡也做不完手頭的工作。",
+                "從裡間走到入口的這段時間，空位有時會被佔掉，沒法滿足等待的顧客。"
+              ]
+            }
+          }
         },
         {
           "id": "N1-D-M-0010-q3",
@@ -776,9 +1709,167 @@
           "evidence": [
             "通る客が知り得た機会で、それは利用を考える上で意味のある数字である。",
             "「店先で預け先を探す人から見た商店街」と題して札の時間を載せることにした。"
+          ],
+          "i18n": {
+            "en": {
+              "q": "What did the “sign display time” come to represent in the monthly report?",
+              "choices": [
+                "For how many minutes each shop appeared as an option to a passerby looking for bicycle storage.",
+                "How many minutes the shops that happened to finish their work early could free space to store bicycles.",
+                "How many minutes passed from the previous customer collecting a bicycle to the next one being taken in.",
+                "How many minutes a customer who saw the sign waited after calling the owner before it was their turn to show the bicycle."
+              ]
+            },
+            "ne": {
+              "q": "मासिक प्रतिवेदनमा राखिने ‘पाटी देखाइएको समय’ लाई अब कुन कुराको सूचक मानियो?",
+              "choices": [
+                "बाटो हिँड्दै साइकल राख्ने ठाउँ खोजेका ग्राहकका लागि हरेक पसल कति मिनेटसम्म एउटा सम्भावित विकल्पका रूपमा देखिएको थियो।",
+                "संयोगले छिट्टै काम सकेको पसलले साइकल जिम्मा लिन पुग्ने ठाउँ भित्र कति मिनेट खाली राख्न सकेको थियो।",
+                "पहिले साइकल राखेको व्यक्ति फिर्ता लिन आएपछि अर्का व्यक्तिको साइकल जिम्मा लिनुअघिसम्म कति मिनेट थियो।",
+                "पाटी देखेको ग्राहकले पसलेलाई बोलाएदेखि आफ्नो साइकल हेराउने पालो आउँदासम्म कति मिनेट पर्खेको थियो।"
+              ]
+            },
+            "vi": {
+              "q": "Trong báo cáo tháng, “thời gian treo biển” được xác định lại là số liệu chỉ điều gì?",
+              "choices": [
+                "Mỗi cửa tiệm hiện lên như một lựa chọn trong bao nhiêu phút đối với khách vừa đi bộ vừa tìm chỗ gửi xe.",
+                "Một cửa tiệm tình cờ làm xong việc sớm đã tạo đủ chỗ gửi xe bên trong trong bao nhiêu phút.",
+                "Từ lúc người trước quay lại lấy xe đến lúc nhận xe của người tiếp theo có bao nhiêu phút.",
+                "Khách thấy biển gọi chủ tiệm rồi đợi bao nhiêu phút mới đến lượt xe mình được xem."
+              ]
+            },
+            "ko": {
+              "q": "월간 보고서에 싣는 ‘표지를 내놓은 시간’은 무엇을 나타내는 숫자로 의미가 바뀌었는가?",
+              "choices": [
+                "길을 걸으며 자전거를 맡길 곳을 찾는 손님에게 각 가게가 후보로 몇 분 동안 보였는가.",
+                "마침 일을 일찍 끝낸 가게가 자전거를 맡아 줄 만한 자리를 가게 안에 몇 분 동안 마련했는가.",
+                "먼저 맡긴 사람이 자전거를 찾으러 돌아온 뒤 다음 손님의 자전거를 맡을 때까지 몇 분이 있었는가.",
+                "표지를 본 손님이 주인을 부르고 자신의 자전거를 봐 줄 차례가 오기까지 몇 분을 기다렸는가."
+              ]
+            },
+            "id": {
+              "q": "Dalam laporan bulanan, «lamanya pemasangan papan» akhirnya dianggap sebagai ukuran apa?",
+              "choices": [
+                "Berapa menit setiap toko tampak sebagai pilihan bagi pelanggan yang mencari tempat penitipan sambil berjalan di sepanjang jalan.",
+                "Berapa menit toko yang kebetulan menyelesaikan pekerjaannya lebih awal bisa menyediakan ruang kosong untuk menerima titipan sepeda.",
+                "Berapa menit berlalu sejak pelanggan pertama kembali untuk mengambil sepedanya sampai sepeda pelanggan berikutnya diterima.",
+                "Berapa menit pelanggan yang melihat papan lalu memanggil pemilik harus menunggu sampai tiba gilirannya menunjukkan sepeda."
+              ]
+            },
+            "th": {
+              "q": "“เวลาขึ้นป้าย” ที่ลงในรายงานรายเดือนถูกปรับให้เป็นตัวเลขที่แสดงอะไร",
+              "choices": [
+                "ระยะเวลาที่แต่ละร้านปรากฏเป็นตัวเลือกให้ลูกค้าที่เดินมองหาที่ฝากตามถนน",
+                "ระยะเวลาที่ร้านซึ่งบังเอิญทำงานเสร็จเร็วสามารถจัดที่ว่างสำหรับรับฝากไว้ข้างใน",
+                "ระยะเวลาหลังคนฝากคนก่อนกลับมารับจักรยาน จนถึงตอนรับฝากจักรยานของคนถัดไป",
+                "จำนวนเวลาที่ลูกค้าเห็นป้ายแล้วเรียกเจ้าของร้านต้องรอกว่าจะถึงคิวให้ดูจักรยาน"
+              ]
+            },
+            "hi": {
+              "q": "मासिक रिपोर्ट में “तख्ती लगे होने का समय” अब किस चीज़ को बताता है?",
+              "choices": [
+                "सड़क पर चलते हुए साइकिल रखने की जगह ढूँढ़ने वाले ग्राहक को हर दुकान कितने मिनट तक एक विकल्प के रूप में दिखाई दी।",
+                "संयोग से काम जल्दी खत्म करने वाली दुकान साइकिल रखने लायक खाली जगह भीतर कितने मिनट तक बना सकी।",
+                "पहला ग्राहक अपनी साइकिल लेने लौटा, तब से दूसरे की साइकिल रखे जाने तक कितने मिनट गुज़रे।",
+                "तख्ती देखकर मालिक को बुलाने वाले ग्राहक ने उसकी साइकिल देखे जाने की बारी आने तक कितने मिनट इंतज़ार किया।"
+              ]
+            },
+            "bn": {
+              "q": "মাসিক প্রতিবেদনের “ফলকের সময়”কে কোন হিসাব হিসেবে নতুন অর্থ দেওয়া হলো?",
+              "choices": [
+                "রাস্তা দিয়ে হেঁটে সাইকেল রাখার জায়গা খুঁজছেন যাঁরা, তাঁদের সামনে প্রতিটি দোকান কত মিনিট সম্ভাব্য জায়গা হিসেবে দেখা দিয়েছিল।",
+                "যেসব দোকানের কাজ হঠাৎ তাড়াতাড়ি মিটেছিল তারা দোকানের ভেতর সাইকেল রাখার মতো জায়গা কত মিনিট বের করতে পেরেছিল।",
+                "আগে সাইকেল রাখা ব্যক্তি তা নিতে ফেরার পর থেকে পরের সাইকেল জমা নেওয়ার মধ্যে কত মিনিট ছিল।",
+                "ফলক দেখা ক্রেতা মালিককে ডাকার পর তাঁর সাইকেল দেখার পালা আসতে কত মিনিট অপেক্ষা করেছিলেন।"
+              ]
+            },
+            "my": {
+              "q": "လစဉ်အစီရင်ခံစာတွင် ဖော်ပြမည့် “ဆိုင်းဘုတ် ထုတ်ထားသည့် ကြာချိန်” ကို ဘာကိုပြသော ကိန်းဂဏန်းအဖြစ် ပြန်သတ်မှတ်ခဲ့သနည်း။",
+              "choices": [
+                "လမ်းလျှောက်ရင်း စက်ဘီးအပ်စရာ ရှာနေသည့် ဖောက်သည်အတွက် ဆိုင်တစ်ဆိုင်စီကို ရွေးချယ်စရာအဖြစ် မိနစ်မည်မျှ မြင်တွေ့နိုင်ခဲ့သနည်း။",
+                "တိုက်ဆိုင်စွာ အလုပ်စောစောပြီးသည့်ဆိုင်က အပ်နှံမှု လက်ခံရန် လုံလောက်သော နေရာလွတ်ကို ဆိုင်အတွင်း မိနစ်မည်မျှ ဖန်တီးနိုင်ခဲ့သနည်း။",
+                "အရင် စက်ဘီးအပ်သူ ပြန်လာယူပြီးနောက် နောက်တစ်ဦး၏ စက်ဘီးကို လက်ခံသည်အထိ မိနစ်မည်မျှ ကြာခဲ့သနည်း။",
+                "ဆိုင်းဘုတ်ကို တွေ့သူက ဆိုင်ရှင်ကို ခေါ်ပြီး မိမိစက်ဘီးကို လာကြည့်ပေးမည့် အလှည့်ရောက်သည်အထိ မိနစ်မည်မျှ စောင့်ခဲ့ရသနည်း။"
+              ]
+            },
+            "zh": {
+              "q": "月报将“告示展示时段”重新定位成反映什么的数字？",
+              "choices": [
+                "对走在街上寻找寄车点的顾客来说，各家店作为一个候选出现了多少分钟。",
+                "碰巧提前做完生意的店，在里面留出了足够寄车的空间多少分钟。",
+                "前面寄车的人回来取车后，到接受下一辆车之间隔了多少分钟。",
+                "看到告示的顾客呼唤店主后，等了多少分钟才轮到自己的车被查看。"
+              ]
+            },
+            "zh2": {
+              "q": "月報將“告示展示時段”重新定位成反映什麼的數字？",
+              "choices": [
+                "對走在街上尋找寄車點的顧客來說，各家店作為一個候選出現了多少分鐘。",
+                "碰巧提前做完生意的店，在裡面留出了足夠寄車的空間多少分鐘。",
+                "前面寄車的人回來取車後，到接受下一輛車之間隔了多少分鐘。",
+                "看到告示的顧客呼喚店主後，等了多少分鐘才輪到自己的車被檢視。"
+              ]
+            }
+          }
+        }
+      ],
+      "i18n": {
+        "en": {
+          "body": [
+            "We recorded when bicycle storage shops on a shopping street displayed “space available” signs outside. We expected the shops that displayed signs longer to be able to accommodate more people looking for a place to leave their bicycles. But that expectation required an understanding that every shop would put out a sign as soon as there was space for even one bicycle. After interviewing the shopkeepers, that starting assumption no longer held.\nThe shoe shop turned its sign whenever a space became free because its layout let the shopkeeper see the bicycles while serving customers. The dried-goods shop across the street could not see the bicycles from inside when bagging goods at the back. The owner said they did not put out the sign if there was only one space: they had sometimes kept a customer waiting, left their work and come to the entrance only to find that another customer had already taken the last space. A passerby who only sees a sign has no way of knowing what is happening at the entrance.\nPartway through the survey, some suggested dropping the sign records and keeping only the actual number of spaces. But the signs showed the opportunities that passersby could know about, and that matters when considering how the service is used. To keep the two measures visible, we continued recording sign display times and separately counted bicycles inside at set times. We also removed the heading “Times when bicycles could be left” from the monthly report and decided to publish the display times under “The shopping street as seen by people looking for bicycle storage.”"
+          ]
+        },
+        "ne": {
+          "body": [
+            "बजारको सडकमा साइकल जिम्मा राखिदिने पसलहरूमा अगाडि ‘ठाउँ खाली छ’ भन्ने पाटी कति बेर राखिन्छ भनेर हामीले टिपोट गर्‍यौँ। पाटी जति धेरै बेर राख्ने पसल छ, त्यसले साइकल जिम्मा लगाउन आउने ग्राहकलाई उति सजिलै लिन सक्छ भन्ने सोचेका थियौँ। तर यो अनुमानका लागि सबै पसलले एउटा साइकल अट्ने ठाउँ खाली हुँदा पाटी देखाउने मान्यता चाहिन्थ्यो। सोधपुछको नतिजाले यो प्रारम्भिक मान्यता टिक्न दिएन।\nजुत्ता पसलमा एउटा साइकलको ठाउँ खाली हुनेबित्तिकै पाटी पल्टाएर ‘ठाउँ खाली छ’ देखाइन्थ्यो। त्यहाँको बनोटले साइकल हेर्दै ग्राहकसँग कुरा गर्न मिल्थ्यो। सामुन्नेको सुक्खा खाद्यवस्तुको पसलको भित्री भागमा सामान झोलामा हाल्दा प्रवेशद्वारमा रहेका साइकल देखिँदैनथे। एउटा मात्र ठाउँ खाली भए पाटी नराख्ने कुरा पसलेले बताए। आएका ग्राहकलाई पर्खाएर काम छाडेर बाहिर निस्कँदासम्म कहिलेकाहीँ त्यसभन्दा पहिले आएको अर्कै ग्राहकले ठाउँ भरिसकेको हुन्थ्यो। बाटोबाट पाटी हेरेर जाने मानिसले प्रवेशद्वारमा हुने यस्ता कुरा थाहा पाउँदैनन्।\nसर्वेक्षणकै बीचमा पाटीको अभिलेख छाडेर वास्तविक खाली ठाउँको सङ्ख्या मात्रै राख्ने प्रस्ताव पनि आयो। तर पाटीले देखाएको कुरा बाटो हिँड्ने ग्राहकले थाहा पाउन सक्ने अवसर थियो, र सुविधा उपयोग गर्ने विषयमा सोच्दा त्यो पनि अर्थपूर्ण आँकडा हो। फरक लुक्न नदिन हामीले पाटी देखाइएको समय टिपिरह्यौँ र छुट्टै निश्चित समयमा भित्र खाली रहेका ठाउँ गन्यौँ। मासिक प्रतिवेदनमा पनि ‘साइकल राख्न सकिने समय’ शीर्षक हटाएर ‘पसलअगाडिबाट साइकल राख्ने ठाउँ खोज्ने व्यक्तिको नजरमा बजारको सडक’ शीर्षकअन्तर्गत पाटी देखाइएको समय प्रकाशित गर्ने निर्णय गर्‍यौँ।"
+          ]
+        },
+        "vi": {
+          "body": [
+            "Chúng tôi ghi lại thời gian các điểm trông xe đạp trên phố mua sắm treo biển “còn chỗ” trước cửa. Lý do là chúng tôi nghĩ cửa tiệm treo lâu hơn có khả năng tiếp nhận những người muốn gửi xe nhiều hơn. Nhưng dự đoán đó đòi hỏi mọi cửa tiệm phải treo biển ngay khi trống dù chỉ một chỗ. Hỏi các chủ tiệm xong, chúng tôi không còn giữ được giả định ban đầu.\nTiệm giày dép lật biển mỗi khi trống một chỗ vì cửa tiệm được bố trí để chủ vừa tiếp khách vừa trông được xe. Tiệm đồ khô đối diện thì lúc đóng gói hàng ở phía trong lại không nhìn được xe ở lối vào. Chủ tiệm nói nếu chỉ trống một chỗ, ông không treo biển. Đã có lúc khách phải đợi, đến khi ông bỏ dở việc ra cửa thì chỗ trống đã bị khách khác đến trước chiếm mất. Người qua đường thấy biển không biết được chuyện ở lối vào.\nGiữa cuộc khảo sát, có ý kiến bỏ phần ghi thời gian treo biển, chỉ lưu số chỗ trống thật sự. Nhưng biển phản ánh cơ hội mà người qua đường có thể biết, một số liệu có ý nghĩa khi xem xét việc sử dụng dịch vụ. Để không che khuất hai cách đo, chúng tôi tiếp tục ghi thời gian treo biển và tách riêng việc đếm xe bên trong vào các giờ định trước. Báo cáo tháng cũng bỏ tiêu đề “Thời gian có thể gửi xe” và đăng thời gian treo biển dưới tiêu đề “Phố mua sắm qua mắt người tìm chỗ gửi xe trước cửa tiệm”."
+          ]
+        },
+        "ko": {
+          "body": [
+            "상점가의 자전거 보관소에서 가게 앞에 ‘빈자리 있음’이라는 표지를 내놓은 시간을 기록했다. 오래 내놓은 가게일수록 자전거를 맡기고 싶은 손님에게 응할 여유가 크다고 생각했기 때문이다. 하지만 이런 추정에는 어느 가게든 한 대를 둘 자리가 나면 표지를 내놓는다는 전제가 필요하다. 직원들 이야기를 들으니 그 전제는 더는 유지할 수 없었다.\n신발 가게는 한 대 자리가 날 때마다 표지를 뒤집었다. 자전거를 보면서 손님을 응대할 수 있는 구조이기 때문이다. 맞은편 건어물 가게는 안쪽에서 물건을 봉지에 담으면 입구 쪽 자전거가 보이지 않는다. 주인은 한 대 자리만 났을 때는 표지를 내놓지 않는다고 말했다. 찾아온 손님을 기다리게 하고 일을 멈춰 나온 사이, 먼저 온 다른 손님이 빈자리를 채운 적이 있기 때문이다. 표지를 보고 지나가는 사람에게는 입구의 그런 사정까지 전달되지 않는다.\n조사 중에 표지를 내놓은 기록을 버리고 실제 빈자리 수만 남기자는 말도 나왔다. 그러나 표지가 보여 준 것은 지나는 손님이 알 수 있었던 기회이고, 가게 이용을 생각하면 의미가 있는 숫자다. 차이를 감추지 않으려고 표지를 내놓은 시간을 계속 기록하고, 별도로 시각을 정해 안에 있는 자전거 대수를 셌다. 월간 보고서에서도 ‘자전거를 맡길 수 있었던 시간’이라는 제목을 빼고, ‘가게 앞에서 맡길 곳을 찾는 사람이 바라본 상점가’라는 제목으로 표지를 내놓은 시간을 싣기로 했다."
+          ]
+        },
+        "id": {
+          "body": [
+            "Di deretan pertokoan yang menyediakan penitipan sepeda, kami mencatat berapa lama papan bertuliskan «Masih ada tempat» terpasang di depan setiap toko. Kami menduga bahwa semakin lama toko memasang papan, semakin leluasa toko itu melayani pelanggan yang ingin menitipkan sepeda. Namun, dugaan itu hanya berlaku jika semua toko memasang papan begitu ada satu tempat kosong. Setelah mewawancarai para pemilik toko, asumsi awal tersebut tidak lagi dapat dipertahankan.\nToko alas kaki membalik papan ke sisi «Masih ada tempat» setiap kali satu tempat kosong. Tata letak tokonya memungkinkan petugas melayani pelanggan sambil mengawasi sepeda. Sebaliknya, di toko bahan pangan kering di seberangnya, sepeda di pintu masuk tidak terlihat saat petugas sedang mengemas barang di bagian belakang. Pemiliknya mengatakan bahwa ia tidak memasang papan jika hanya tersedia satu tempat. Pernah terjadi, saat ia membuat pelanggan menunggu dan meninggalkan pekerjaannya untuk keluar, tempat itu sudah diisi oleh pelanggan lain yang datang lebih dahulu. Orang yang lewat hanya melihat papan tanpa mengetahui keadaan di pintu masuk.\nDi tengah penelitian ada yang mengusulkan agar catatan mengenai papan dibuang dan hanya jumlah tempat kosong yang sebenarnya yang dicatat. Namun, papan itu menunjukkan kesempatan yang dapat diketahui pelanggan yang lewat, dan angka tersebut bermakna jika kita hendak memahami penggunaan jasa penitipan. Agar perbedaannya terlihat, kami terus mencatat lamanya papan dipasang, lalu secara terpisah menghitung tempat kosong di dalam pada waktu yang telah ditetapkan. Dalam laporan bulanan pun kami mengganti judul «Waktu ketika sepeda dapat dititipkan» dan memuat lamanya pemasangan papan dengan judul «Deretan pertokoan dari sudut pandang orang yang mencari penitipan sepeda di depan toko»."
+          ]
+        },
+        "th": {
+          "body": [
+            "ฉันจดเวลาที่จุดรับฝากจักรยานในย่านร้านค้าแขวนป้าย “มีที่ว่าง” ไว้หน้าร้าน เพราะคิดว่าร้านที่ขึ้นป้ายนานกว่าจะมีความพร้อมรองรับคนที่อยากฝากจักรยานมากกว่า แต่ข้อคาดการณ์นี้ต้องอาศัยหลักว่าทุกร้านจะขึ้นป้ายทันทีที่มีที่ว่างสำหรับหนึ่งคัน หลังจากสอบถามแต่ละแห่ง ปรากฏว่าใช้หลักตั้งต้นนี้ต่อไม่ได้\nร้านรองเท้าพลิกป้ายทุกครั้งที่มีที่ว่างหนึ่งคัน เพราะการจัดพื้นที่ในร้านทำให้พนักงานมองเห็นจักรยานได้ขณะรับลูกค้า ส่วนร้านของแห้งฝั่งตรงข้าม เมื่อต้องบรรจุถุงที่ด้านในก็จะมองจักรยานหน้าร้านไม่เห็น เจ้าของเล่าว่าถ้ามีว่างแค่คันเดียวจะไม่ขึ้นป้าย เพราะเคยมีครั้งที่ลูกค้าต้องรอ พอวางงานแล้วออกมาที่ประตู ที่ว่างก็ถูกลูกค้าคนอื่นที่มาก่อนใช้ไปแล้ว คนเดินผ่านที่เห็นป้ายไม่ได้รู้ถึงสถานการณ์ตรงทางเข้า\nระหว่างสำรวจมีคนเสนอให้ทิ้งบันทึกเรื่องป้าย เหลือแค่จำนวนที่ว่างจริง แต่สิ่งที่ป้ายบอกคือโอกาสที่คนเดินผ่านรับรู้ได้ และตัวเลขนั้นมีความหมายต่อการพิจารณาว่าคนใช้บริการอย่างไร เพื่อไม่ให้ความต่างนี้หายไป เราจดเวลาขึ้นป้ายต่อ และแยกนับจำนวนที่ว่างข้างในตามเวลาที่กำหนดไว้ ในรายงานรายเดือนเราก็เอาหัวข้อ “เวลาที่สามารถฝากได้” ออก แล้วลงเวลาขึ้นป้ายภายใต้หัวข้อ “ย่านร้านค้าในมุมของคนที่มองหาที่ฝากจักรยานจากหน้าร้าน”"
+          ]
+        },
+        "hi": {
+          "body": [
+            "बाज़ार की सड़क पर साइकिल रखवाने की दुकानों के बाहर “जगह खाली है” वाली तख्ती कितनी देर लगी, यह हमने दर्ज किया। लगा कि जिस दुकान में तख्ती अधिक देर हो वहाँ साइकिल रखने की गुंजाइश अधिक होगी। लेकिन इस अनुमान के लिए एक साझा नियम चाहिए कि हर दुकान एक भी साइकिल की जगह खाली होते ही तख्ती लगाए। दुकानदारों से पूछने पर यह शुरुआती धारणा टिक नहीं सकी।\nजूते-चप्पल की दुकान में एक साइकिल की जगह होते ही तख्ती पलट देते थे। दुकान की बनावट ऐसी थी कि वे साइकिल पर नज़र रखते हुए ग्राहक से बात कर सकें। सामने की सूखा सामान बेचने वाली दुकान में पीछे थैलियाँ भरते समय प्रवेश के पास रखी साइकिलें दिखाई नहीं देती थीं। मालिक ने कहा कि एक ही जगह हो तो वह तख्ती नहीं लगाता। कभी वह आने वाले ग्राहक को रुकने को कहकर अपना काम छोड़कर बाहर निकलता, और तब तक पहले आए किसी ग्राहक से जगह भर चुकी होती। सड़क से तख्ती देखने वालों को प्रवेश के पीछे की यह परिस्थिति पता नहीं चलती।\nबीच में यह सुझाव भी आया कि तख्ती का रिकॉर्ड छोड़ दें और सिर्फ़ अंदर की वास्तविक खाली जगहें गिनें। मगर तख्ती वह अवसर दिखाती थी जो गुज़रते ग्राहकों को पता चल सकता था, और इस्तेमाल की स्थिति समझने के लिए उसका आँकड़ा भी अहम है। फ़र्क छिप न जाए, इसलिए हमने तख्ती लगे होने का समय दर्ज रखना जारी रखा और अलग से तय समयों पर भीतर की साइकिलें गिनीं। महीने की रिपोर्ट में भी “साइकिल रखवा सकने का समय” शीर्षक हटाकर तख्ती का समय “दुकान के सामने साइकिल रखने की जगह ढूँढ़ने वाले की नज़र से बाज़ार” के तहत रखा।"
+          ]
+        },
+        "bn": {
+          "body": [
+            "দোকানপাড়ায় সাইকেল জমা রাখার জায়গাগুলোয় দোকানের সামনে “জায়গা আছে” ফলক কত সময় থাকে, তা লিখেছিলাম। ভেবেছিলাম, যাদের ফলক বেশি সময় থাকে, তারা সাইকেল রাখতে আসা ক্রেতাকে সেবা দেওয়ার জন্য বেশি খালি জায়গা পায়। কিন্তু এ অনুমান টিকতে হলে সব দোকানের নিয়ম হতে হবে, এক সাইকেলের জায়গা খালি হলেও ফলক দেখাবে। খোঁজ নিয়ে সেই গোড়ার ধারণা আর টিকল না।\nজুতার দোকানটি একটি জায়গা খালি হলেই ফলক উল্টে দিত। কারণ দোকানটি এমন যে, সাইকেলের দিকে নজর রেখেই ক্রেতার সঙ্গে কথা বলা যায়। সামনের শুকনো খাবারের দোকানে ভেতরে ব্যাগ ভরতে বসলে প্রবেশের দিকের সাইকেল দেখা যায় না। মালিক বললেন, এক সাইকেলের জায়গা খালি হলে তিনি ফলক বের করেন না। কারণ এক ক্রেতাকে অপেক্ষা করিয়ে কাজ ফেলে বেরোতে বেরোতেই আগে আসা অন্য কেউ জায়গাটা ভরে ফেলেছেন, এমনটা হয়েছে। পথ থেকে ফলক যাঁরা দেখেন, দরজার ভেতরের সমস্যা তাঁরা জানতে পারেন না।\nজরিপের মাঝপথে প্রস্তাব উঠল, ফলক কতক্ষণ থাকে তার নথি বাদ দিয়ে শুধু আসলে কত জায়গা খালি ছিল, তা রাখা হোক। কিন্তু ফলকে যা বোঝা গেছে, তা হলো পথ দিয়ে যাওয়া ক্রেতা কোন সুযোগটির কথা জানতে পেরেছিলেন। ব্যবহার নিয়ে ভাবতে এই সংখ্যার অর্থ আছে। তফাত গোপন না করতে আমরা ফলকের সময় আগের মতো লিখে গেলাম, এবং আলাদা করে ঠিক করা সময়ে ভেতরের সাইকেল গুনলাম। মাসিক প্রতিবেদনেও “সাইকেল জমা রাখা গেছে যতক্ষণ” শিরোনামটি সরিয়ে, “দোকানের সামনে জমা রাখার জায়গা খোঁজা মানুষের চোখে দোকানপাড়া” শিরোনামে ফলকের সময় প্রকাশের সিদ্ধান্ত নিলাম।"
+          ]
+        },
+        "my": {
+          "body": [
+            "ဈေးတန်းရှိ စက်ဘီးအပ်နှံရာဆိုင်များ၏ ဆိုင်ရှေ့တွင် “နေရာလွတ်ရှိသည်” ဟူသော ဆိုင်းဘုတ် ထုတ်ထားသည့် ကြာချိန်ကို မှတ်တမ်းတင်ခဲ့သည်။ ကြာကြာ ထုတ်ပြထားလေလေ စက်ဘီးလာအပ်ချင်သည့် ဖောက်သည်များကို လက်ခံရန် နေရာပိုလျှံလေလေဟု တွက်ဆခဲ့သောကြောင့် ဖြစ်သည်။ သို့သော် ယင်းတွက်ဆချက် မှန်ကန်ရန် ဆိုင်အားလုံးသည် စက်ဘီးတစ်စီးစာ လွတ်သည်နှင့် ဆိုင်းဘုတ်ပြရမည်ဟု ယူဆထားရသည်။ မေးမြန်းကြည့်သောအခါ ထိုကနဦးယူဆချက်ကို ဆက်လက်ကိုင်စွဲ၍ မရတော့ပေ။\nဖိနပ်ဆိုင်က စက်ဘီးတစ်စီးစာ လွတ်သည့်အခါတိုင်း ဆိုင်းဘုတ်ကို လှန်ပြခဲ့သည်။ ဆိုင်ပုံစံအရ စက်ဘီးများကို မြင်နေရင်း ဖောက်သည်နှင့် ဆက်ဆံနိုင်သောကြောင့် ဖြစ်သည်။ မျက်နှာချင်းဆိုင်ရှိ အခြောက်အခြမ်းဆိုင်တွင်မူ ဆိုင်အတွင်းဘက်၌ အိတ်သွင်းထုပ်ပိုးနေရင်း ဝင်ပေါက်ဘက်က စက်ဘီးများကို မမြင်ရပေ။ တစ်စီးစာသာ လွတ်လျှင် ဆိုင်းဘုတ် မထုတ်ဟု ဆိုင်ရှင်က ပြောသည်။ ရောက်လာသူကို စောင့်ခိုင်းပြီး အလုပ်ကို ချန်ထားကာ အရှေ့ဘက်သို့ ထွက်လာချိန်တွင် အရင်ရောက်လာသည့် အခြားဖောက်သည်တစ်ဦးက နေရာယူပြီးသား ဖြစ်နေတတ်သောကြောင့် ဖြစ်သည်။ လမ်းဖြတ်သွားရင်း ဆိုင်းဘုတ်ကို တွေ့သူများသည် ဝင်ပေါက်တွင် တကယ်ဖြစ်နေသည့် အခြေအနေကို မသိနိုင်ကြပေ။\nစစ်တမ်းကောက်နေစဉ် ဆိုင်းဘုတ်မှတ်တမ်းကို ပယ်၍ အမှန်တကယ် လွတ်နေသော နေရာအရေအတွက်ကိုသာ မှတ်တမ်းတင်ကြရန် အဆိုပြုသူလည်း ရှိခဲ့သည်။ သို့သော် ဆိုင်းဘုတ်က ဖော်ပြသည်မှာ လမ်းဖြတ်သွားသည့် ဖောက်သည်များ သိနိုင်သော အခွင့်အလမ်းဖြစ်ပြီး အသုံးပြုမည့်သူ၏ ရှုထောင့်မှကြည့်လျှင် အဓိပ္ပာယ်ရှိသော ကိန်းဂဏန်းတစ်ခု ဖြစ်သည်။ ကွာခြားချက်ကို ဖုံးကွယ်မထားရန် ဆိုင်းဘုတ်ထုတ်ထားချိန်ကို ကျွန်ုပ်တို့ ဆက်မှတ်ပြီး ဆိုင်အတွင်း အမှန်တကယ် လွတ်သောနေရာအရေအတွက်ကိုလည်း အချိန်သတ်မှတ်၍ သီးခြား ရေတွက်ခဲ့သည်။ လစဉ်အစီရင်ခံစာတွင်လည်း “စက်ဘီး အပ်နိုင်ခဲ့သည့် အချိန်” ဟူသော ခေါင်းစဉ်ကို ဖြုတ်ပြီး “ဆိုင်ရှေ့ကနေ စက်ဘီးအပ်စရာ ရှာသူ၏အမြင်မှ ဈေးတန်း” ဟူသော ခေါင်းစဉ်ဖြင့် ဆိုင်းဘုတ် ထုတ်ထားသည့် ကြာချိန်ကို ဖော်ပြရန် ဆုံးဖြတ်ခဲ့သည်။"
+          ]
+        },
+        "zh": {
+          "body": [
+            "我们在商店街的自行车寄存点记录了店门口挂出“有空位”告示的时段，以为挂得越久，就越有条件接待想寄车的顾客。但要让这个推测成立，前提是每家店只要空出一个车位就会挂告示。询问店方之后，这个出发点便站不住脚了。\n鞋店每空出一个车位就会翻告示，因为店面格局让店员在接待顾客时也能看到自行车。对面的干货店如果在后面装袋就看不到门口的车。店主说，只剩一个车位时他不会挂告示。因为曾有客人等着，他放下手头工作走到门口，却发现那个空位已被先来的另一位客人占用。路人看见告示，也无法知道店门里发生了什么。\n调查做到一半，有人建议丢开告示记录，只记实际剩余车位。然而，告示表示的是路过的顾客能够知道的机会，在考察使用情况时仍有意义。为了明确两者的区别，我们继续记录告示展示时段，同时在规定的时刻另行清点里面的自行车。月报也去掉了“可以寄车的时间”这一标题，把告示展示时段列在“从沿街寻找寄车点的顾客眼中看商店街”之下。"
+          ]
+        },
+        "zh2": {
+          "body": [
+            "我們在商店街的腳踏車寄存點記錄了店門口掛出“有空位”告示的時段，以為掛得越久，就越有條件接待想寄車的顧客。但要讓這個推測成立，前提是每家店只要空出一個車位就會掛告示。詢問店方之後，這個出發點便站不住腳了。\n鞋店每空出一個車位就會翻告示，因為店面格局讓店員在接待顧客時也能看到腳踏車。對面的乾貨店如果在後面裝袋就看不到門口的車。店主說，只剩一個車位時他不會掛告示。因為曾有客人等著，他放下手頭工作走到門口，卻發現那個空位已被先來的另一位客人佔用。路人看見告示，也無法知道店門裡發生了什麼。\n調查做到一半，有人建議丟開告示記錄，只記實際剩餘車位。然而，告示表示的是路過的顧客能夠知道的機會，在考察使用情況時仍有意義。為了明確兩者的區別，我們繼續記錄告示展示時段，同時在規定的時刻另行清點裡面的腳踏車。月報也去掉了“可以寄車的時間”這一標題，把告示展示時段列在“從沿街尋找寄車點的顧客眼中看商店街”之下。"
           ]
         }
-      ]
+      }
     },
     {
       "id": "N1-D-M-0011",

@@ -3,7 +3,18 @@
   "level": "N2",
   "daimon": "word_formation",
   "languages": [
-    "ja"
+    "bn",
+    "en",
+    "hi",
+    "id",
+    "ja",
+    "ko",
+    "my",
+    "ne",
+    "th",
+    "vi",
+    "zh",
+    "zh2"
   ],
   "items": [
     {
@@ -25,7 +36,42 @@
       ],
       "targetId": "n2-v-1477",
       "vocabId": "n2-v-1477",
-      "prompt": "調査記録の一部は昨年一度公開したが、寄贈者との取り決めにより、今後は研究者にも見せない。目録では今後、この部分を〔　〕公開の資料として扱う。"
+      "prompt": "調査記録の一部は昨年一度公開したが、寄贈者との取り決めにより、今後は研究者にも見せない。目録では今後、この部分を〔　〕公開の資料として扱う。",
+      "i18n": {
+        "en": {
+          "prompt": "Some of the survey records were made public once last year. Under an agreement with the donor, even researchers will no longer be allowed to see them. The catalog will now list this part of the records as closed to the public."
+        },
+        "ne": {
+          "prompt": "सर्वेक्षणका केही अभिलेख गत वर्ष एकपटक सार्वजनिक गरिएको थियो। तर दातासँगको सम्झौताअनुसार अब ती अनुसन्धानकर्तालाई समेत देखाइनेछैन। अब सूचीमा यो अंश सार्वजनिक पहुँच नभएको सामग्रीका रूपमा राखिनेछ।"
+        },
+        "vi": {
+          "prompt": "Một phần hồ sơ khảo sát từng được công khai một lần vào năm ngoái. Tuy nhiên, theo thỏa thuận với người hiến tặng, từ nay ngay cả các nhà nghiên cứu cũng không được xem. Phần này sẽ được xếp vào loại tài liệu không công khai trong danh mục."
+        },
+        "ko": {
+          "prompt": "조사 기록의 일부는 작년에 한 차례 공개했지만, 기증자와의 약정에 따라 앞으로는 연구자에게도 보여 주지 않는다. 목록에서는 앞으로 이 부분을 비공개 자료로 분류한다."
+        },
+        "id": {
+          "prompt": "Sebagian catatan penelitian pernah dibuka untuk umum tahun lalu. Namun, sesuai kesepakatan dengan penyumbang, mulai sekarang bahkan peneliti tidak boleh melihatnya. Bagian ini selanjutnya dicatat dalam katalog sebagai bahan yang tidak terbuka untuk umum."
+        },
+        "th": {
+          "prompt": "บันทึกการสำรวจบางส่วนเคยเปิดเผยต่อสาธารณะครั้งหนึ่งเมื่อปีที่แล้ว แต่ตามข้อตกลงกับผู้บริจาค ต่อไปนี้แม้แต่นักวิจัยก็จะไม่ได้ดู ในบัญชีรายการจะจัดบันทึกส่วนนี้เป็นเอกสารที่ไม่เปิดให้สาธารณชนเข้าถึง"
+        },
+        "hi": {
+          "prompt": "सर्वेक्षण के कुछ अभिलेख पिछले साल एक बार सार्वजनिक किए गए थे। लेकिन दानदाता के साथ हुए समझौते के अनुसार अब उन्हें शोधकर्ताओं को भी नहीं दिखाया जाएगा। सूची में अब इस हिस्से को गैर-सार्वजनिक सामग्री माना जाएगा।"
+        },
+        "bn": {
+          "prompt": "সমীক্ষার নথির কিছু অংশ গত বছর একবার প্রকাশ করা হয়েছিল। তবে দাতার সঙ্গে চুক্তি অনুযায়ী এখন থেকে গবেষকদেরও তা দেখানো হবে না। তালিকায় এই অংশটি এখন থেকে জনসাধারণের জন্য উন্মুক্ত নয় এমন নথি হিসেবে রাখা হবে।"
+        },
+        "my": {
+          "prompt": "စစ်တမ်းမှတ်တမ်းအချို့ကို ပြီးခဲ့တဲ့နှစ်က တစ်ကြိမ် အများပြည်သူ ဖတ်ရှုနိုင်အောင် ထုတ်ပြန်ခဲ့ပါတယ်။ ဒါပေမဲ့ လှူဒါန်းသူနဲ့ သဘောတူညီချက်အရ အခုကစပြီး သုတေသီတွေကိုတောင် ပြတော့မှာ မဟုတ်ပါဘူး။ စာရင်းထဲမှာ ဒီအပိုင်းကို အများပြည်သူကြည့်ရှုခွင့်မရှိတဲ့ မှတ်တမ်းအဖြစ် သတ်မှတ်ပါမယ်။"
+        },
+        "zh": {
+          "prompt": "部分调查记录去年曾公开过一次，但按照与捐赠者的约定，今后连研究人员也不能查阅。目录将把这部分列为不公开的资料。"
+        },
+        "zh2": {
+          "prompt": "部分調查記錄去年曾公開過一次，但按照與捐贈者的約定，今後連研究人員也不能查閱。目錄將把這部分列為不公開的資料。"
+        }
+      }
     },
     {
       "id": "N2-V-F-0002",
@@ -46,7 +92,42 @@
       ],
       "targetId": "n2-v-829",
       "vocabId": "n2-v-829",
-      "prompt": "この港は、布や食品の加工で栄えた町とは違い、造船所や製鉄所が集まる〔　〕工業の拠点として発展した。"
+      "prompt": "この港は、布や食品の加工で栄えた町とは違い、造船所や製鉄所が集まる〔　〕工業の拠点として発展した。",
+      "i18n": {
+        "en": {
+          "prompt": "Unlike towns that prospered by processing textiles and food, this port developed into a hub of heavy industry, with a concentration of shipyards and steelworks."
+        },
+        "ne": {
+          "prompt": "कपडा र खाद्यवस्तु प्रशोधनबाट फस्टाएका सहरहरूभन्दा फरक, यो बन्दरगाह जहाज बनाउने कारखाना र इस्पात कारखानाहरू रहेको भारी उद्योगको केन्द्रका रूपमा विकसित भयो।"
+        },
+        "vi": {
+          "prompt": "Khác với những thị trấn phát triển nhờ chế biến vải và thực phẩm, cảng này phát triển thành một trung tâm công nghiệp nặng, nơi tập trung các xưởng đóng tàu và nhà máy thép."
+        },
+        "ko": {
+          "prompt": "이 항구는 직물과 식품 가공으로 번성한 도시들과 달리, 조선소와 제철소가 모인 중공업의 거점으로 발전했다."
+        },
+        "id": {
+          "prompt": "Berbeda dengan kota-kota yang makmur berkat pengolahan kain dan makanan, pelabuhan ini berkembang menjadi pusat industri berat dengan banyak galangan kapal dan pabrik baja."
+        },
+        "th": {
+          "prompt": "ต่างจากเมืองที่รุ่งเรืองจากการแปรรูปผ้าและอาหาร ท่าเรือแห่งนี้พัฒนาจนเป็นศูนย์กลางอุตสาหกรรมหนักที่มีอู่ต่อเรือและโรงถลุงเหล็กอยู่รวมกัน"
+        },
+        "hi": {
+          "prompt": "कपड़े और खाद्य पदार्थों के प्रसंस्करण से समृद्ध हुए शहरों के विपरीत, यह बंदरगाह जहाज़ बनाने वाले कारखानों और इस्पात संयंत्रों के जमावड़े के साथ भारी उद्योग का केंद्र बन गया।"
+        },
+        "bn": {
+          "prompt": "কাপড় ও খাদ্য প্রক্রিয়াজাতকরণে সমৃদ্ধ শহরগুলোর মতো নয়, এই বন্দর জাহাজ নির্মাণকেন্দ্র ও ইস্পাত কারখানা নিয়ে ভারী শিল্পের কেন্দ্র হিসেবে গড়ে উঠেছিল।"
+        },
+        "my": {
+          "prompt": "အထည်နဲ့ အစားအသောက် ပြုပြင်ထုတ်လုပ်မှုကြောင့် စည်ပင်လာတဲ့ မြို့တွေနဲ့မတူဘဲ ဒီဆိပ်ကမ်းဟာ သင်္ဘောကျင်းတွေနဲ့ သံမဏိစက်ရုံတွေ စုဝေးရာ အကြီးစားစက်မှုလုပ်ငန်း ဗဟိုချက်တစ်ခု ဖြစ်လာခဲ့ပါတယ်။"
+        },
+        "zh": {
+          "prompt": "与靠纺织品和食品加工繁荣起来的城镇不同，这座港口发展成了造船厂和钢铁厂集中的重工业基地。"
+        },
+        "zh2": {
+          "prompt": "與靠紡織品和食品加工繁榮起來的城鎮不同，這座港口發展成了造船廠和鋼鐵廠集中的重工業基地。"
+        }
+      }
     },
     {
       "id": "N2-V-F-0003",
@@ -67,7 +148,42 @@
       ],
       "targetId": "n2-v-1739",
       "vocabId": "n2-v-1739",
-      "prompt": "映画評論家は、作品に参加した人の役職ではなく、演技を引き出す並外れた力をたたえて、彼女を当代の〔　〕監督と呼んだ。"
+      "prompt": "映画評論家は、作品に参加した人の役職ではなく、演技を引き出す並外れた力をたたえて、彼女を当代の〔　〕監督と呼んだ。",
+      "i18n": {
+        "en": {
+          "prompt": "The film critic called her one of the great directors of her generation, praising her exceptional ability to bring out performances rather than referring to anyone’s role on the production."
+        },
+        "ne": {
+          "prompt": "फिल्म समीक्षकले काममा सहभागी व्यक्तिको पद जनाउनुभन्दा पनि कलाकारबाट उत्कृष्ट अभिनय निकाल्ने उनको असाधारण क्षमताको प्रशंसा गर्दै उनलाई आफ्नो समयकी महान् निर्देशक भने।"
+        },
+        "vi": {
+          "prompt": "Nhà phê bình điện ảnh gọi bà là một đạo diễn kiệt xuất của thời đại, nhằm ca ngợi tài năng đặc biệt trong việc khơi gợi khả năng diễn xuất chứ không phải nói đến chức danh của người tham gia làm phim."
+        },
+        "ko": {
+          "prompt": "영화 평론가는 작품에 참여한 사람의 직책을 가리킨 것이 아니라, 배우의 연기를 끌어내는 그녀의 탁월한 능력을 높이 사서 그녀를 당대의 명감독이라고 불렀다."
+        },
+        "id": {
+          "prompt": "Kritikus film itu menyebutnya salah satu sutradara terkemuka pada zamannya. Ia memuji kemampuan luar biasanya dalam menggali akting para pemain, bukan merujuk pada jabatan orang yang terlibat dalam film itu."
+        },
+        "th": {
+          "prompt": "นักวิจารณ์ภาพยนตร์เรียกเธอว่าเป็นผู้กำกับยอดเยี่ยมแห่งยุค เพื่อชื่นชมความสามารถอันโดดเด่นในการดึงศักยภาพการแสดงของนักแสดง โดยไม่ได้หมายถึงตำแหน่งของผู้ร่วมสร้างผลงาน"
+        },
+        "hi": {
+          "prompt": "फ़िल्म समीक्षक ने उन्हें अपने दौर की महान निर्देशिका कहा। यह किसी प्रतिभागी के पद का ज़िक्र नहीं, बल्कि अभिनेताओं से बेहतरीन अभिनय करवाने की उनकी असाधारण क्षमता की प्रशंसा थी।"
+        },
+        "bn": {
+          "prompt": "চলচ্চিত্র সমালোচক তাঁকে তাঁর সময়ের সেরা পরিচালকদের একজন বলেছেন। এতে ছবিতে অংশগ্রহণকারীর পদ বোঝানো হয়নি; অভিনেতাদের কাছ থেকে অসাধারণ অভিনয় বের করে আনার তাঁর ক্ষমতার প্রশংসা করা হয়েছে।"
+        },
+        "my": {
+          "prompt": "ရုပ်ရှင်ဝေဖန်ရေးသမားက ဇာတ်ကားမှာ ပါဝင်ခဲ့သူတွေရဲ့ ရာထူးကို ဆိုလိုတာမဟုတ်ဘဲ၊ သရုပ်ဆောင်တွေရဲ့ သရုပ်ဆောင်စွမ်းရည်ကို ထုတ်ဖော်ပေးနိုင်တဲ့ သူမရဲ့ ထူးခြားတဲ့ အရည်အချင်းကို ချီးကျူးတဲ့အနေနဲ့ သူမကို ခေတ်ရဲ့ ထူးချွန်တဲ့ ဒါရိုက်တာတစ်ဦးလို့ ခေါ်ခဲ့ပါတယ်။"
+        },
+        "zh": {
+          "prompt": "影评人称她为当代名导演，赞扬的是她激发演员精彩表现的非凡能力，而不是在说明参与影片制作人员的职务。"
+        },
+        "zh2": {
+          "prompt": "影評人稱她為當代名導演，讚揚的是她激發演員精彩表現的非凡能力，而不是在說明參與影片製作人員的職務。"
+        }
+      }
     },
     {
       "id": "N2-V-F-0004",
@@ -88,7 +204,42 @@
       ],
       "targetId": "n2-v-1174",
       "vocabId": "n2-v-1174",
-      "prompt": "通常は一年間の保証だが、この機種には購入後十年間にわたる〔　〕期保証が付く。"
+      "prompt": "通常は一年間の保証だが、この機種には購入後十年間にわたる〔　〕期保証が付く。",
+      "i18n": {
+        "en": {
+          "prompt": "The warranty is usually for one year, but this model comes with an extended warranty covering ten years from the date of purchase."
+        },
+        "ne": {
+          "prompt": "सामान्यतया वारेन्टी एक वर्षको हुन्छ, तर यो मोडेलमा खरिद गरेको मितिदेखि दस वर्षसम्मको दीर्घकालीन वारेन्टी पाइन्छ।"
+        },
+        "vi": {
+          "prompt": "Thông thường thời hạn bảo hành là một năm, nhưng mẫu này có chế độ bảo hành dài hạn trong mười năm kể từ ngày mua."
+        },
+        "ko": {
+          "prompt": "보통 보증 기간은 1년이지만, 이 모델에는 구입 후 10년 동안 적용되는 장기 보증이 제공된다."
+        },
+        "id": {
+          "prompt": "Garansi biasanya berlaku satu tahun, tetapi model ini dilengkapi garansi jangka panjang selama sepuluh tahun sejak pembelian."
+        },
+        "th": {
+          "prompt": "ปกติรับประกันหนึ่งปี แต่รุ่นนี้มีการรับประกันระยะยาวถึงสิบปีนับจากวันที่ซื้อ"
+        },
+        "hi": {
+          "prompt": "आमतौर पर वारंटी एक साल की होती है, लेकिन इस मॉडल पर ख़रीद की तारीख से दस साल की लंबी वारंटी मिलती है।"
+        },
+        "bn": {
+          "prompt": "সাধারণত এক বছরের ওয়ারেন্টি থাকে, তবে এই মডেলে কেনার তারিখ থেকে দশ বছরের দীর্ঘমেয়াদি ওয়ারেন্টি দেওয়া হয়।"
+        },
+        "my": {
+          "prompt": "ပုံမှန်အားဖြင့် အာမခံက တစ်နှစ်ပါ။ ဒါပေမဲ့ ဒီမော်ဒယ်မှာ ဝယ်တဲ့နေ့ကနေ ဆယ်နှစ်အထိ အကျုံးဝင်တဲ့ ရေရှည်အာမခံ ပါပါတယ်။"
+        },
+        "zh": {
+          "prompt": "通常保修期为一年，但这款机型提供自购买之日起长达十年的保修。"
+        },
+        "zh2": {
+          "prompt": "通常保修期為一年，但這款機型提供自購買之日起長達十年的保修。"
+        }
+      }
     },
     {
       "id": "N2-V-F-0005",
@@ -109,7 +260,42 @@
       ],
       "targetId": "n2-v-66",
       "vocabId": "n2-v-66",
-      "prompt": "支払いが終わった申込書には「入金〔　〕」の印を押して返す。"
+      "prompt": "支払いが終わった申込書には「入金〔　〕」の印を押して返す。",
+      "i18n": {
+        "en": {
+          "prompt": "Once payment is complete, stamp the application form “Payment received” and return it."
+        },
+        "ne": {
+          "prompt": "भुक्तानी पूरा भएपछि आवेदन फाराममा “भुक्तानी प्राप्त” को छाप लगाएर फिर्ता पठाउनुहोस्।"
+        },
+        "vi": {
+          "prompt": "Khi đã nhận được khoản thanh toán, hãy đóng dấu “Đã nhận tiền” lên đơn rồi gửi trả lại."
+        },
+        "ko": {
+          "prompt": "입금이 끝난 신청서에는 ‘입금 완료’ 도장을 찍어 돌려준다."
+        },
+        "id": {
+          "prompt": "Setelah pembayaran diterima, bubuhkan cap “Pembayaran diterima” pada formulir permohonan, lalu kembalikan."
+        },
+        "th": {
+          "prompt": "เมื่อได้รับชำระเงินแล้ว ให้ประทับตรา «ได้รับชำระเงินแล้ว» บนใบสมัครและส่งคืน"
+        },
+        "hi": {
+          "prompt": "भुगतान पूरा होने पर आवेदन पत्र पर “भुगतान प्राप्त” की मुहर लगाकर उसे वापस कर दें।"
+        },
+        "bn": {
+          "prompt": "টাকা পাওয়ার পর আবেদনপত্রে ‘টাকা পাওয়া গেছে’ সিল মেরে সেটি ফেরত দিন।"
+        },
+        "my": {
+          "prompt": "ငွေပေးချေပြီးတဲ့ လျှောက်လွှာပေါ်မှာ «ငွေလက်ခံပြီး» ဆိုတဲ့တံဆိပ် ရိုက်နှိပ်ပြီး ပြန်ပေးပါ။"
+        },
+        "zh": {
+          "prompt": "在已付款的申请表上盖上“已收款”的印章，然后退回。"
+        },
+        "zh2": {
+          "prompt": "在已付款的申請表上蓋上“已收款”的印章，然後退回。"
+        }
+      }
     },
     {
       "id": "N2-V-F-0006",
@@ -130,7 +316,42 @@
       ],
       "targetId": "n2-v-1135",
       "vocabId": "n2-v-1135",
-      "prompt": "仮の足場は点検の日だけ使うため、〔　〕期間で撤去できる構造にした。"
+      "prompt": "仮の足場は点検の日だけ使うため、〔　〕期間で撤去できる構造にした。",
+      "i18n": {
+        "en": {
+          "prompt": "The temporary scaffolding is only needed on the day of the inspection, so it was designed to be dismantled quickly."
+        },
+        "ne": {
+          "prompt": "अस्थायी मचान निरीक्षणको दिन मात्र चाहिने भएकाले छोटो समयमै खोल्न मिल्ने गरी बनाइएको छ।"
+        },
+        "vi": {
+          "prompt": "Giàn giáo tạm chỉ dùng vào ngày kiểm tra nên được thiết kế để có thể tháo dỡ trong thời gian ngắn."
+        },
+        "ko": {
+          "prompt": "임시 비계는 점검 당일에만 쓰기 때문에 단기간에 철거할 수 있는 구조로 만들었다."
+        },
+        "id": {
+          "prompt": "Perancah sementara itu hanya dipakai pada hari pemeriksaan, jadi dibuat agar bisa dibongkar dalam waktu singkat."
+        },
+        "th": {
+          "prompt": "นั่งร้านชั่วคราวใช้เฉพาะวันตรวจสอบ จึงออกแบบให้รื้อถอนได้ในเวลาอันสั้น"
+        },
+        "hi": {
+          "prompt": "अस्थायी मचान केवल निरीक्षण के दिन इस्तेमाल होना था, इसलिए उसे इस तरह बनाया गया कि उसे कम समय में हटाया जा सके।"
+        },
+        "bn": {
+          "prompt": "অস্থায়ী মাচাটি শুধু পরিদর্শনের দিন ব্যবহার করা হবে, তাই তা অল্প সময়ে খুলে ফেলা যায় এমনভাবে বানানো হয়েছে।"
+        },
+        "my": {
+          "prompt": "ယာယီငြမ်းကို စစ်ဆေးတဲ့နေ့တစ်နေ့ပဲ သုံးမှာဖြစ်လို့ အချိန်တိုအတွင်း ဖြုတ်သိမ်းနိုင်အောင် ဆောက်ထားပါတယ်။"
+        },
+        "zh": {
+          "prompt": "临时脚手架只在检查当天使用，因此设计成可以在短时间内拆除的结构。"
+        },
+        "zh2": {
+          "prompt": "臨時腳手架只在檢查當天使用，因此設計成可以在短時間內拆除的結構。"
+        }
+      }
     },
     {
       "id": "N2-V-F-0007",
@@ -151,7 +372,42 @@
       ],
       "targetId": "n2-v-118",
       "vocabId": "n2-v-118",
-      "prompt": "この電動工具は会場で借りられるが、購入代金の代わりに一日分の使用〔　〕がかかる。"
+      "prompt": "この電動工具は会場で借りられるが、購入代金の代わりに一日分の使用〔　〕がかかる。",
+      "i18n": {
+        "en": {
+          "prompt": "You can borrow this power tool at the venue. Instead of paying to buy it, you pay a one-day usage fee."
+        },
+        "ne": {
+          "prompt": "यो विद्युतीय औजार कार्यक्रमस्थलमै सापट लिन सकिन्छ। किन्नुपर्ने सट्टा एक दिनको प्रयोग शुल्क तिर्नुपर्छ।"
+        },
+        "vi": {
+          "prompt": "Bạn có thể mượn dụng cụ điện này tại địa điểm tổ chức. Thay vì trả tiền mua, bạn phải trả phí sử dụng trong một ngày."
+        },
+        "ko": {
+          "prompt": "이 전동 공구는 행사장에서 빌릴 수 있다. 구입 비용 대신 하루치 사용료가 든다."
+        },
+        "id": {
+          "prompt": "Perkakas listrik ini bisa dipinjam di lokasi. Sebagai ganti biaya pembelian, Anda membayar biaya pemakaian untuk satu hari."
+        },
+        "th": {
+          "prompt": "ยืมเครื่องมือไฟฟ้านี้ได้ที่สถานที่จัดงาน โดยจ่ายค่าการใช้งานหนึ่งวันแทนค่าซื้อ"
+        },
+        "hi": {
+          "prompt": "यह बिजली से चलने वाला औज़ार आयोजन स्थल पर उधार मिल सकता है। ख़रीद की कीमत के बजाय एक दिन का इस्तेमाल शुल्क देना होगा।"
+        },
+        "bn": {
+          "prompt": "এই বৈদ্যুতিক যন্ত্রটি অনুষ্ঠানস্থলে ধার নেওয়া যায়। কেনার দাম না দিয়ে এক দিনের ব্যবহার-ফি দিতে হয়।"
+        },
+        "my": {
+          "prompt": "ဒီလျှပ်စစ်ကိရိယာကို ပွဲကျင်းပရာနေရာမှာ ငှားလို့ရပါတယ်။ ဝယ်ယူစရိတ်အစား တစ်ရက်စာ အသုံးပြုခ ပေးရပါမယ်။"
+        },
+        "zh": {
+          "prompt": "这件电动工具可以在现场借用，不用支付购买费用，但要付一天的使用费。"
+        },
+        "zh2": {
+          "prompt": "這件電動工具可以在現場借用，不用支付購買費用，但要付一天的使用費。"
+        }
+      }
     },
     {
       "id": "N2-V-F-0008",
@@ -173,7 +429,42 @@
       "targetId": "n2-v-430",
       "vocabId": "n2-v-430",
       "prompt": "投票で議長を決めるには、ちょうど半分では一票足りない。有効票の〔　〕半数を得た人が選ばれる。",
-      "formedWord": "過半数"
+      "formedWord": "過半数",
+      "i18n": {
+        "en": {
+          "prompt": "To elect a chair by vote, exactly half the votes is one vote short. The person who receives a majority of the valid votes is elected."
+        },
+        "ne": {
+          "prompt": "मतदानबाट अध्यक्ष छान्दा ठ्याक्कै आधा मत पुगे पनि एक मत कम हुन्छ। सदर मतको आधाभन्दा बढी पाउने व्यक्ति निर्वाचित हुन्छ।"
+        },
+        "vi": {
+          "prompt": "Để bầu chủ tọa, đúng một nửa số phiếu vẫn thiếu một phiếu. Người nhận được hơn một nửa số phiếu hợp lệ sẽ được chọn."
+        },
+        "ko": {
+          "prompt": "투표로 의장을 뽑을 때 정확히 절반을 얻으면 한 표가 부족하다. 유효표의 과반수를 얻은 사람이 선출된다."
+        },
+        "id": {
+          "prompt": "Untuk memilih ketua lewat pemungutan suara, tepat separuh suara masih kurang satu suara. Orang yang memperoleh lebih dari separuh suara sah akan terpilih."
+        },
+        "th": {
+          "prompt": "การลงคะแนนเลือกประธาน หากได้คะแนนพอดีครึ่งหนึ่งก็ยังขาดอีกหนึ่งเสียง ผู้ที่ได้คะแนนเกินครึ่งของบัตรที่ถูกต้องจะได้รับเลือก"
+        },
+        "hi": {
+          "prompt": "मतदान से अध्यक्ष चुनने के लिए ठीक आधे मत मिलने पर भी एक मत कम पड़ता है। जिसे वैध मतों के आधे से अधिक मत मिलते हैं, वही चुना जाता है।"
+        },
+        "bn": {
+          "prompt": "ভোটে সভাপতি বাছতে ঠিক অর্ধেক ভোট পেলেও একটি ভোট কম হয়। বৈধ ভোটের অর্ধেকের বেশি যিনি পান, তিনিই নির্বাচিত হন।"
+        },
+        "my": {
+          "prompt": "မဲပေးပြီး ဥက္ကဋ္ဌရွေးချယ်ရာမှာ မဲတစ်ဝက်တိတိပဲရရင် တစ်မဲလိုနေပါသေးတယ်။ အကျုံးဝင်မဲရဲ့ ထက်ဝက်ကျော်ရသူကို ရွေးချယ်ပါတယ်။"
+        },
+        "zh": {
+          "prompt": "投票选举主席时，恰好半数还差一票。获得过半数有效票的人当选。"
+        },
+        "zh2": {
+          "prompt": "投票選舉主席時，恰好半數還差一票。獲得過半數有效票的人當選。"
+        }
+      }
     },
     {
       "id": "N2-V-F-0009",
@@ -194,7 +485,42 @@
       ],
       "targetId": "n2-v-103",
       "vocabId": "n2-v-103",
-      "prompt": "古い写真に写る海辺の町を参考にして、店内を港町〔　〕に仕上げた。"
+      "prompt": "古い写真に写る海辺の町を参考にして、店内を港町〔　〕に仕上げた。",
+      "i18n": {
+        "en": {
+          "prompt": "Taking inspiration from a seaside town in an old photograph, we decorated the shop interior in the style of a port town."
+        },
+        "ne": {
+          "prompt": "पुरानो तस्बिरमा देखिएको समुद्री किनारको सहरलाई आधार मानेर हामीले पसलभित्र बन्दरगाहको सहरको शैलीमा सजायौँ।"
+        },
+        "vi": {
+          "prompt": "Lấy cảm hứng từ thị trấn ven biển trong một bức ảnh cũ, chúng tôi trang trí bên trong cửa hàng theo phong cách phố cảng."
+        },
+        "ko": {
+          "prompt": "오래된 사진 속 바닷가 마을을 참고해 가게 내부를 항구 마을 풍으로 꾸몄다."
+        },
+        "id": {
+          "prompt": "Terinspirasi oleh kota tepi laut dalam foto lama, kami menata interior toko dengan gaya kota pelabuhan."
+        },
+        "th": {
+          "prompt": "เราอ้างอิงเมืองชายทะเลในภาพถ่ายเก่า แล้วตกแต่งภายในร้านให้เป็นสไตล์เมืองท่า"
+        },
+        "hi": {
+          "prompt": "पुरानी तस्वीर में दिख रहे समुद्र किनारे के कस्बे से प्रेरणा लेकर हमने दुकान के अंदरूनी हिस्से को बंदरगाह वाले कस्बे की शैली में सजाया।"
+        },
+        "bn": {
+          "prompt": "পুরোনো ছবিতে দেখা সমুদ্রতীরের শহরটিকে আদর্শ ধরে দোকানের ভেতরটা বন্দরনগরীর আদলে সাজালাম।"
+        },
+        "my": {
+          "prompt": "ဓာတ်ပုံဟောင်းထဲက ပင်လယ်ကမ်းခြေမြို့ကို နမူနာယူပြီး ဆိုင်အတွင်းကို ဆိပ်ကမ်းမြို့ပုံစံနဲ့ အလှဆင်ခဲ့ပါတယ်။"
+        },
+        "zh": {
+          "prompt": "我们参考旧照片中的海滨小镇，把店内装修成了港口小镇的风格。"
+        },
+        "zh2": {
+          "prompt": "我們參考舊照片中的海濱小鎮，把店內裝修成了港口小鎮的風格。"
+        }
+      }
     },
     {
       "id": "N2-V-F-0010",
@@ -216,7 +542,42 @@
       "targetId": "n2-v-1504",
       "vocabId": "n2-v-1504",
       "prompt": "暗い舞台裏でも手元を照らして衣装を直せるよう、小さなライトをいつも腰に下げている。私の仕事には欠かせない必需〔　〕だ。",
-      "formedWord": "必需品"
+      "formedWord": "必需品",
+      "i18n": {
+        "en": {
+          "prompt": "I always carry a small light on my belt so I can illuminate my hands and mend costumes even in the dark backstage area. It is an essential item for my work."
+        },
+        "ne": {
+          "prompt": "मञ्चपछाडि अँध्यारो हुँदा पनि हातमा उज्यालो पारेर पोसाक मर्मत गर्न सकूँ भनेर म सधैँ कम्मरमा सानो बत्ती झुन्ड्याउँछु। मेरो कामका लागि यो अत्यावश्यक सामान हो।"
+        },
+        "vi": {
+          "prompt": "Tôi luôn đeo một chiếc đèn nhỏ ở thắt lưng để soi tay và sửa trang phục ngay cả khi hậu trường tối. Đó là vật dụng thiết yếu cho công việc của tôi."
+        },
+        "ko": {
+          "prompt": "어두운 무대 뒤에서도 손을 비춰 의상을 고칠 수 있도록 작은 조명을 늘 허리에 달고 다닌다. 내 일에 꼭 필요한 물건이다."
+        },
+        "id": {
+          "prompt": "Saya selalu menggantungkan lampu kecil di pinggang agar bisa menerangi tangan dan memperbaiki kostum sekalipun di belakang panggung yang gelap. Lampu itu sangat diperlukan dalam pekerjaan saya."
+        },
+        "th": {
+          "prompt": "ฉันพกไฟดวงเล็กห้อยไว้ที่เอวเสมอ เพื่อส่องให้เห็นมือและซ่อมเครื่องแต่งกายได้แม้อยู่หลังเวทีที่มืด เป็นของจำเป็นที่ขาดไม่ได้สำหรับงานของฉัน"
+        },
+        "hi": {
+          "prompt": "मैं हमेशा कमर पर एक छोटी बत्ती लटकाए रखता हूँ ताकि मंच के पीछे अँधेरे में भी अपने हाथों पर रोशनी डालकर पोशाक ठीक कर सकूँ। यह मेरे काम की ज़रूरी चीज़ है।"
+        },
+        "bn": {
+          "prompt": "মঞ্চের পেছনে অন্ধকারেও হাতের কাজ স্পষ্ট দেখে পোশাক মেরামত করতে পারি বলে ছোট একটি বাতি সব সময় কোমরে ঝুলিয়ে রাখি। আমার কাজে এটি অপরিহার্য।"
+        },
+        "my": {
+          "prompt": "ဇာတ်စင်နောက်ကွယ်မှာ မှောင်နေရင်တောင် လက်နားကို မီးထိုးပြီး ဝတ်စုံပြင်နိုင်ဖို့ မီးလုံးသေးသေးတစ်လုံးကို ခါးမှာ အမြဲချိတ်ထားပါတယ်။ ဒါဟာ ကျွန်တော့်အလုပ်အတွက် မရှိမဖြစ် အသုံးအဆောင်ပါ။"
+        },
+        "zh": {
+          "prompt": "为了在昏暗的后台也能照清手边、修补演出服，我总在腰间挂着一盏小灯。它是我工作中不可缺少的必需品。"
+        },
+        "zh2": {
+          "prompt": "為了在昏暗的後臺也能照清手邊、修補演出服，我總在腰間掛著一盞小燈。它是我工作中不可缺少的必需品。"
+        }
+      }
     },
     {
       "id": "N2-V-F-0011",
@@ -241,7 +602,42 @@
       "targetId": "n2-v-587",
       "formedWord": "現役",
       "vocabId": "n2-v-587",
-      "prompt": "弟は引退せず、今も〔　〕役の選手として試合に出ている。"
+      "prompt": "弟は引退せず、今も〔　〕役の選手として試合に出ている。",
+      "i18n": {
+        "en": {
+          "prompt": "My younger brother has not retired. He still competes as an active athlete."
+        },
+        "ne": {
+          "prompt": "मेरो भाइले खेलबाट संन्यास लिएको छैन। ऊ अझै सक्रिय खेलाडीका रूपमा प्रतियोगितामा भाग लिन्छ।"
+        },
+        "vi": {
+          "prompt": "Em trai tôi chưa giải nghệ và vẫn thi đấu với tư cách vận động viên còn hoạt động."
+        },
+        "ko": {
+          "prompt": "남동생은 은퇴하지 않고 지금도 현역 선수로 경기에 출전하고 있다."
+        },
+        "id": {
+          "prompt": "Adik laki-laki saya belum pensiun dan masih turun bertanding sebagai atlet aktif."
+        },
+        "th": {
+          "prompt": "น้องชายของฉันยังไม่ได้เลิกเล่นกีฬาและยังลงแข่งในฐานะนักกีฬาที่ยังเล่นอยู่"
+        },
+        "hi": {
+          "prompt": "मेरा छोटा भाई खेल से सेवानिवृत्त नहीं हुआ है। वह अब भी सक्रिय खिलाड़ी के रूप में प्रतियोगिताओं में भाग लेता है।"
+        },
+        "bn": {
+          "prompt": "আমার ছোট ভাই খেলা থেকে অবসর নেয়নি। সে এখনো সক্রিয় খেলোয়াড় হিসেবে প্রতিযোগিতায় অংশ নেয়।"
+        },
+        "my": {
+          "prompt": "ညီလေးက ကစားသမားဘဝက အနားမယူသေးဘဲ အခုထိ လက်ရှိကစားသမားတစ်ဦးအဖြစ် ပြိုင်ပွဲတွေမှာ ဝင်ကစားနေပါတယ်။"
+        },
+        "zh": {
+          "prompt": "我弟弟没有退役，现在仍以现役选手的身份参加比赛。"
+        },
+        "zh2": {
+          "prompt": "我弟弟沒有退役，現在仍以現役選手的身份參加比賽。"
+        }
+      }
     },
     {
       "id": "N2-V-F-0012",
@@ -266,7 +662,42 @@
       "targetId": "n2-v-1045",
       "formedWord": "総合計",
       "vocabId": "n2-v-1045",
-      "prompt": "支店ごとの小計ではなく、全国を合わせた〔　〕合計を明日出してください。"
+      "prompt": "支店ごとの小計ではなく、全国を合わせた〔　〕合計を明日出してください。",
+      "i18n": {
+        "en": {
+          "prompt": "Please submit the grand total for the entire country tomorrow, rather than the subtotals for each branch."
+        },
+        "ne": {
+          "prompt": "भोलि प्रत्येक शाखाको छुट्टाछुट्टै उपजम्मा नभई देशभरका शाखाहरूको कुल जम्मा पेस गर्नुहोस्।"
+        },
+        "vi": {
+          "prompt": "Ngày mai, hãy nộp tổng cộng của cả nước thay vì các số cộng riêng của từng chi nhánh."
+        },
+        "ko": {
+          "prompt": "지점별 소계 대신 전국 지점을 합친 총합계를 내일까지 제출해 주세요."
+        },
+        "id": {
+          "prompt": "Besok, mohon serahkan total keseluruhan untuk seluruh negeri, bukan subtotal masing-masing cabang."
+        },
+        "th": {
+          "prompt": "พรุ่งนี้กรุณาส่งยอดรวมทั่วประเทศ แทนยอดรวมย่อยของแต่ละสาขา"
+        },
+        "hi": {
+          "prompt": "कृपया कल हर शाखा का उप-योग देने के बजाय पूरे देश का कुल योग जमा करें।"
+        },
+        "bn": {
+          "prompt": "আগামীকাল প্রতিটি শাখার আলাদা উপমোটের বদলে সারা দেশের সর্বমোট জমা দিন।"
+        },
+        "my": {
+          "prompt": "မနက်ဖြန် ဆိုင်ခွဲတစ်ခုချင်းစီရဲ့ စုစုပေါင်းခွဲမဟုတ်ဘဲ တစ်နိုင်ငံလုံးကို ပေါင်းထားတဲ့ စုစုပေါင်းကို တင်ပေးပါ။"
+        },
+        "zh": {
+          "prompt": "请明天提交全国汇总后的总计，各分店的小计请先合并。"
+        },
+        "zh2": {
+          "prompt": "請明天提交全國彙總後的總計，各分店的小計請先合併。"
+        }
+      }
     },
     {
       "id": "N2-V-F-0013",
@@ -291,7 +722,42 @@
       "targetId": "n2-v-42",
       "formedWord": "国産",
       "vocabId": "n2-v-42",
-      "prompt": "輸入品と見分けられるよう、国内で採れた野菜に国〔　〕と表示する。"
+      "prompt": "輸入品と見分けられるよう、国内で採れた野菜に国〔　〕と表示する。",
+      "i18n": {
+        "en": {
+          "prompt": "Vegetables grown domestically are labeled “domestic produce” so they can be distinguished from imports."
+        },
+        "ne": {
+          "prompt": "आयात गरिएका तरकारीबाट छुट्याउन देशभित्र उब्जिएका तरकारीमा “स्वदेशी उत्पादन” भनेर लेखिन्छ।"
+        },
+        "vi": {
+          "prompt": "Rau trồng trong nước được dán nhãn “sản xuất trong nước” để phân biệt với hàng nhập khẩu."
+        },
+        "ko": {
+          "prompt": "수입품과 구분할 수 있도록 국내에서 재배한 채소에는 ‘국산’이라고 표시한다."
+        },
+        "id": {
+          "prompt": "Sayuran yang ditanam di dalam negeri diberi label “produk dalam negeri” agar bisa dibedakan dari barang impor."
+        },
+        "th": {
+          "prompt": "ติดป้าย «ผลิตในประเทศ» บนผักที่ปลูกในประเทศ เพื่อให้แยกจากสินค้านำเข้าได้"
+        },
+        "hi": {
+          "prompt": "आयातित उत्पादों से अलग पहचानने के लिए देश में उगाई गई सब्ज़ियों पर “देश में उत्पादित” लिखा जाता है।"
+        },
+        "bn": {
+          "prompt": "আমদানি করা পণ্য থেকে আলাদা করে চেনার জন্য দেশে উৎপাদিত সবজিতে ‘দেশীয় পণ্য’ লেখা হয়।"
+        },
+        "my": {
+          "prompt": "တင်သွင်းလာတဲ့ ပစ္စည်းတွေနဲ့ ခွဲခြားနိုင်ဖို့ ပြည်တွင်းမှာ စိုက်ပျိုးရရှိတဲ့ ဟင်းသီးဟင်းရွက်တွေပေါ် «ပြည်တွင်းထုတ်» လို့ တံဆိပ်ကပ်ပါတယ်။"
+        },
+        "zh": {
+          "prompt": "为便于与进口产品区分，国内种植采收的蔬菜标为“国产”。"
+        },
+        "zh2": {
+          "prompt": "為便於與進口產品區分，國內種植採收的蔬菜標為“國產”。"
+        }
+      }
     },
     {
       "id": "N2-V-F-0014",
@@ -316,7 +782,42 @@
       "targetId": "n2-v-48",
       "formedWord": "訓練日",
       "vocabId": "n2-v-48",
-      "prompt": "防災訓練〔　〕を、来月の第一日曜に決めた。"
+      "prompt": "防災訓練〔　〕を、来月の第一日曜に決めた。",
+      "i18n": {
+        "en": {
+          "prompt": "The disaster drill was scheduled for the first Sunday of next month."
+        },
+        "ne": {
+          "prompt": "विपद् तयारी अभ्यास अर्को महिनाको पहिलो आइतबार गर्ने निर्णय गरियो।"
+        },
+        "vi": {
+          "prompt": "Buổi diễn tập phòng chống thiên tai được ấn định vào Chủ nhật đầu tiên của tháng tới."
+        },
+        "ko": {
+          "prompt": "재난 대비 훈련 날짜를 다음 달 첫째 일요일로 정했다."
+        },
+        "id": {
+          "prompt": "Latihan kesiapsiagaan bencana ditetapkan pada hari Minggu pertama bulan depan."
+        },
+        "th": {
+          "prompt": "กำหนดให้จัดการฝึกซ้อมรับมือภัยพิบัติในวันอาทิตย์แรกของเดือนหน้า"
+        },
+        "hi": {
+          "prompt": "आपदा से निपटने के अभ्यास के लिए अगले महीने का पहला रविवार तय किया गया।"
+        },
+        "bn": {
+          "prompt": "দুর্যোগ মোকাবিলার মহড়ার দিন আগামী মাসের প্রথম রবিবার ঠিক করা হয়েছে।"
+        },
+        "my": {
+          "prompt": "ဘေးအန္တရာယ် ကြိုတင်ပြင်ဆင်ရေး လေ့ကျင့်မယ့်ရက်ကို နောက်လရဲ့ ပထမဆုံး တနင်္ဂနွေနေ့အဖြစ် သတ်မှတ်ခဲ့ပါတယ်။"
+        },
+        "zh": {
+          "prompt": "防灾演练定在下个月的第一个星期日。"
+        },
+        "zh2": {
+          "prompt": "防災演練定在下個月的第一個星期日。"
+        }
+      }
     },
     {
       "id": "N2-V-F-0015",
@@ -341,7 +842,42 @@
       "targetId": "n2-v-1465",
       "formedWord": "反体制",
       "vocabId": "n2-v-1465",
-      "prompt": "政権のあり方を根本から変えようとする〔　〕体制の運動が、町の各地に広がった。"
+      "prompt": "政権のあり方を根本から変えようとする〔　〕体制の運動が、町の各地に広がった。",
+      "i18n": {
+        "en": {
+          "prompt": "An anti-establishment movement seeking to change the way the country was governed at its roots spread to different parts of the town."
+        },
+        "ne": {
+          "prompt": "शासन चलाउने तरिका जरैदेखि बदल्न खोज्ने व्यवस्थाविरोधी आन्दोलन सहरका विभिन्न भागमा फैलियो।"
+        },
+        "vi": {
+          "prompt": "Phong trào chống lại hệ thống cầm quyền, với mục tiêu thay đổi tận gốc cách chính quyền vận hành, đã lan ra nhiều nơi trong thị trấn."
+        },
+        "ko": {
+          "prompt": "정권 운영 방식을 근본적으로 바꾸려는 반체제 운동이 도시 곳곳으로 퍼졌다."
+        },
+        "id": {
+          "prompt": "Gerakan anti-kemapanan yang berupaya mengubah cara pemerintahan secara mendasar menyebar ke berbagai bagian kota."
+        },
+        "th": {
+          "prompt": "ขบวนการต่อต้านระบอบเดิมที่ต้องการเปลี่ยนรูปแบบการปกครองจากรากฐานแพร่ไปทั่วเมือง"
+        },
+        "hi": {
+          "prompt": "शासन के तौर-तरीकों को बुनियादी रूप से बदलने की कोशिश कर रहा व्यवस्था-विरोधी आंदोलन शहर के कई हिस्सों में फैल गया।"
+        },
+        "bn": {
+          "prompt": "শাসনব্যবস্থাকে আমূল বদলাতে চাওয়া প্রতিষ্ঠানবিরোধী আন্দোলন শহরের বিভিন্ন এলাকায় ছড়িয়ে পড়ল।"
+        },
+        "my": {
+          "prompt": "အစိုးရအာဏာအုပ်ချုပ်ပုံကို အခြေခံကနေ ပြောင်းလဲဖို့ ကြိုးပမ်းတဲ့ စနစ်ဆန့်ကျင်ရေး လှုပ်ရှားမှုဟာ မြို့အနှံ့ ပျံ့နှံ့သွားပါတယ်။"
+        },
+        "zh": {
+          "prompt": "一场试图从根本上改变政权运作方式的反体制运动，在各地扩散开来。"
+        },
+        "zh2": {
+          "prompt": "一場試圖從根本上改變政權運作方式的反體制運動，在各地擴散開來。"
+        }
+      }
     },
     {
       "id": "N2-V-F-0016",
@@ -366,7 +902,42 @@
       "targetId": "n2-v-10",
       "formedWord": "自動化",
       "vocabId": "n2-v-10",
-      "prompt": "人が手で始動していた装置を、時刻に連動させて自動〔　〕した。"
+      "prompt": "人が手で始動していた装置を、時刻に連動させて自動〔　〕した。",
+      "i18n": {
+        "en": {
+          "prompt": "The device used to be started by hand. It was automated so that it starts at a set time."
+        },
+        "ne": {
+          "prompt": "पहिले हातले चलाउन सुरु गरिने उपकरणलाई तोकिएको समयमा आफैँ सुरु हुने गरी स्वचालित बनाइयो।"
+        },
+        "vi": {
+          "prompt": "Thiết bị trước đây được khởi động bằng tay. Nay thiết bị đã được tự động hóa để khởi động theo giờ đã định."
+        },
+        "ko": {
+          "prompt": "사람이 손으로 작동시키던 장치를 정해진 시각에 자동으로 시작하도록 바꾸었다."
+        },
+        "id": {
+          "prompt": "Perangkat yang sebelumnya dinyalakan secara manual kini diotomatisasi agar menyala pada waktu yang ditetapkan."
+        },
+        "th": {
+          "prompt": "ปรับอุปกรณ์ที่เดิมต้องให้คนเปิดเครื่องด้วยมือ ให้เริ่มทำงานอัตโนมัติตามเวลาที่กำหนด"
+        },
+        "hi": {
+          "prompt": "जिस उपकरण को पहले हाथ से चालू किया जाता था, उसे तय समय पर अपने-आप चालू होने के लिए स्वचालित कर दिया गया।"
+        },
+        "bn": {
+          "prompt": "যন্ত্রটি আগে হাতে চালু করা হতো। সেটিকে নির্দিষ্ট সময়ে নিজে থেকেই চালু হওয়ার মতো স্বয়ংক্রিয় করা হয়েছে।"
+        },
+        "my": {
+          "prompt": "အရင်က လူက လက်နဲ့ စက်နှိုးရတဲ့ ကိရိယာကို သတ်မှတ်ချိန်ရောက်ရင် အလိုအလျောက် စတင်အလုပ်လုပ်အောင် ပြောင်းခဲ့ပါတယ်။"
+        },
+        "zh": {
+          "prompt": "这台设备原先需要人工启动，现在改为按设定时间自动启动。"
+        },
+        "zh2": {
+          "prompt": "這臺裝置原先需要人工啟動，現在改為按設定時間自動啟動。"
+        }
+      }
     },
     {
       "id": "N2-V-F-0017",
@@ -391,7 +962,42 @@
       "targetId": "n2-v-1233",
       "formedWord": "低価格",
       "vocabId": "n2-v-1233",
-      "prompt": "不要な機能を省き、購入費を抑えられる〔　〕価格の機種を出す。"
+      "prompt": "不要な機能を省き、購入費を抑えられる〔　〕価格の機種を出す。",
+      "i18n": {
+        "en": {
+          "prompt": "We will release a low-priced model by removing unnecessary features to keep the purchase cost down."
+        },
+        "ne": {
+          "prompt": "अनावश्यक सुविधा हटाएर किन्न कम खर्च लाग्ने सस्तो मोडेल बजारमा ल्याउनेछौँ।"
+        },
+        "vi": {
+          "prompt": "Chúng tôi sẽ bỏ bớt những tính năng không cần thiết và đưa ra một mẫu giá thấp để người mua giảm chi phí."
+        },
+        "ko": {
+          "prompt": "불필요한 기능을 빼서 구입 비용을 줄일 수 있는 저가 모델을 출시한다."
+        },
+        "id": {
+          "prompt": "Kami akan meluncurkan model berharga rendah dengan menghapus fitur yang tidak diperlukan agar biaya pembelian lebih terjangkau."
+        },
+        "th": {
+          "prompt": "เราจะตัดฟังก์ชันที่ไม่จำเป็นออกและวางขายรุ่นราคาประหยัด เพื่อให้ผู้ซื้อจ่ายน้อยลง"
+        },
+        "hi": {
+          "prompt": "ग़ैरज़रूरी सुविधाएँ हटाकर हम कम कीमत वाला मॉडल जारी करेंगे, ताकि ख़रीद का खर्च कम हो सके।"
+        },
+        "bn": {
+          "prompt": "অপ্রয়োজনীয় বৈশিষ্ট্য বাদ দিয়ে আমরা কম দামের একটি মডেল বাজারে আনব, যাতে কেনার খরচ কম হয়।"
+        },
+        "my": {
+          "prompt": "မလိုအပ်တဲ့ လုပ်ဆောင်ချက်တွေကို ဖြုတ်ပြီး ဝယ်ယူစရိတ် သက်သာနိုင်မယ့် ဈေးနှုန်းနိမ့် မော်ဒယ်ကို ထုတ်မယ်။"
+        },
+        "zh": {
+          "prompt": "我们将删去不必要的功能，推出一款低价机型，让购买成本更低。"
+        },
+        "zh2": {
+          "prompt": "我們將刪去不必要的功能，推出一款低價機型，讓購買成本更低。"
+        }
+      }
     },
     {
       "id": "N2-V-F-0018",
@@ -416,7 +1022,42 @@
       "targetId": "n2-v-864",
       "formedWord": "初対面",
       "vocabId": "n2-v-864",
-      "prompt": "連絡は何年も取り合っていたが、実際に会うのは今日が〔　〕対面だ。"
+      "prompt": "連絡は何年も取り合っていたが、実際に会うのは今日が〔　〕対面だ。",
+      "i18n": {
+        "en": {
+          "prompt": "We've kept in touch for years, but today is the first time we've met in person."
+        },
+        "ne": {
+          "prompt": "हामी वर्षौँदेखि सम्पर्कमा थियौँ, तर आमनेसामने भेटेको आज पहिलो पटक हो।"
+        },
+        "vi": {
+          "prompt": "Chúng tôi đã liên lạc với nhau nhiều năm, nhưng hôm nay mới là lần đầu gặp mặt trực tiếp."
+        },
+        "ko": {
+          "prompt": "몇 년 동안 서로 연락을 주고받았지만, 실제로 만나는 건 오늘이 처음이다."
+        },
+        "id": {
+          "prompt": "Kami sudah berkomunikasi selama bertahun-tahun, tetapi baru hari ini bertemu langsung untuk pertama kalinya."
+        },
+        "th": {
+          "prompt": "เราติดต่อกันมาหลายปี แต่วันนี้เป็นครั้งแรกที่ได้พบกันต่อหน้า"
+        },
+        "hi": {
+          "prompt": "हम कई सालों से संपर्क में थे, लेकिन आज पहली बार आमने-सामने मिल रहे हैं।"
+        },
+        "bn": {
+          "prompt": "আমরা বহু বছর ধরে যোগাযোগ রেখেছি, কিন্তু আজই প্রথম মুখোমুখি দেখা হলো।"
+        },
+        "my": {
+          "prompt": "နှစ်ပေါင်းများစွာ အဆက်အသွယ်ရှိခဲ့ကြပေမဲ့ အပြင်မှာ လူချင်းတွေ့တာ ဒီနေ့ ပထမဆုံးပါ။"
+        },
+        "zh": {
+          "prompt": "我们联系了很多年，但今天还是第一次见面。"
+        },
+        "zh2": {
+          "prompt": "我們聯絡了很多年，但今天還是第一次見面。"
+        }
+      }
     },
     {
       "id": "N2-V-F-0019",
@@ -441,7 +1082,42 @@
       "targetId": "n2-v-50",
       "formedWord": "編集者",
       "vocabId": "n2-v-50",
-      "prompt": "役職のない一人の編集〔　〕が原稿を読み、著者へ修正案を送った。"
+      "prompt": "役職のない一人の編集〔　〕が原稿を読み、著者へ修正案を送った。",
+      "i18n": {
+        "en": {
+          "prompt": "An editor with no official title read the manuscript and sent proposed revisions to the author."
+        },
+        "ne": {
+          "prompt": "कुनै पदमा नरहेका एक सम्पादकले पाण्डुलिपि पढेर लेखकलाई संशोधनका सुझाव पठाए।"
+        },
+        "vi": {
+          "prompt": "Một biên tập viên không giữ chức vụ nào đã đọc bản thảo và gửi đề xuất chỉnh sửa cho tác giả."
+        },
+        "ko": {
+          "prompt": "직책이 없는 한 편집자가 원고를 읽고 저자에게 수정안을 보냈다."
+        },
+        "id": {
+          "prompt": "Seorang penyunting tanpa jabatan resmi membaca naskah dan mengirimkan usulan revisi kepada penulis."
+        },
+        "th": {
+          "prompt": "บรรณาธิการคนหนึ่งที่ไม่ได้ดำรงตำแหน่งทางการอ่านต้นฉบับ แล้วส่งข้อเสนอแก้ไขให้ผู้เขียน"
+        },
+        "hi": {
+          "prompt": "किसी पद पर न रहे एक संपादक ने पांडुलिपि पढ़कर लेखक को संशोधन के सुझाव भेजे।"
+        },
+        "bn": {
+          "prompt": "কোনো পদে না থাকা একজন সম্পাদক পাণ্ডুলিপি পড়ে লেখককে সংশোধনের প্রস্তাব পাঠালেন।"
+        },
+        "my": {
+          "prompt": "ရာထူးမရှိတဲ့ အယ်ဒီတာတစ်ယောက်က စာမူကို ဖတ်ပြီး ပြင်ဆင်ဖို့ အကြံပြုချက်တွေကို စာရေးဆရာဆီ ပို့လိုက်ပါတယ်။"
+        },
+        "zh": {
+          "prompt": "一名没有担任管理职务的普通编辑阅读了稿件，并把修改建议发给了作者。"
+        },
+        "zh2": {
+          "prompt": "一名沒有擔任管理職務的普通編輯閱讀了稿件，並把修改建議發給了作者。"
+        }
+      }
     },
     {
       "id": "N2-V-F-0020",
@@ -466,7 +1142,42 @@
       "targetId": "n2-v-1465",
       "formedWord": "反戦",
       "vocabId": "n2-v-1465",
-      "prompt": "武器を捨てて交渉するよう求め、地元の学生が〔　〕戦集会を開いた。"
+      "prompt": "武器を捨てて交渉するよう求め、地元の学生が〔　〕戦集会を開いた。",
+      "i18n": {
+        "en": {
+          "prompt": "Local students held an anti-war rally calling for weapons to be laid down and negotiations to begin."
+        },
+        "ne": {
+          "prompt": "हतियार बिसाएर वार्ता गर्न माग गर्दै स्थानीय विद्यार्थीहरूले युद्धविरोधी सभा आयोजना गरे।"
+        },
+        "vi": {
+          "prompt": "Sinh viên địa phương tổ chức một cuộc mít tinh phản chiến, kêu gọi các bên hạ vũ khí và đàm phán."
+        },
+        "ko": {
+          "prompt": "지역 학생들은 무기를 내려놓고 협상하라고 요구하며 반전 집회를 열었다."
+        },
+        "id": {
+          "prompt": "Para pelajar setempat mengadakan aksi antiperang yang menyerukan agar senjata diletakkan dan perundingan dimulai."
+        },
+        "th": {
+          "prompt": "นักเรียนในพื้นที่จัดการชุมนุมต่อต้านสงคราม เรียกร้องให้วางอาวุธและหันมาเจรจากัน"
+        },
+        "hi": {
+          "prompt": "स्थानीय छात्रों ने युद्ध-विरोधी सभा की और हथियार रखकर बातचीत करने की माँग की।"
+        },
+        "bn": {
+          "prompt": "অস্ত্র নামিয়ে আলোচনায় বসার আহ্বান জানিয়ে স্থানীয় শিক্ষার্থীরা যুদ্ধবিরোধী সমাবেশ করল।"
+        },
+        "my": {
+          "prompt": "လက်နက်ချပြီး ဆွေးနွေးညှိနှိုင်းဖို့ တောင်းဆိုရင်း ဒေသခံကျောင်းသားတွေက စစ်ဆန့်ကျင်ရေး လူထုစည်းဝေးပွဲ ကျင်းပခဲ့ပါတယ်။"
+        },
+        "zh": {
+          "prompt": "当地学生举行了反战集会，要求放下武器，进行谈判。"
+        },
+        "zh2": {
+          "prompt": "當地學生舉行了反戰集會，要求放下武器，進行談判。"
+        }
+      }
     },
     {
       "id": "N2-V-F-0021",
@@ -491,7 +1202,42 @@
       "targetId": "n2-v-1026",
       "formedWord": "前年度",
       "vocabId": "n2-v-1026",
-      "prompt": "今年度の数字と比べるため、一年さかのぼって〔　〕年度の集計を取り寄せた。"
+      "prompt": "今年度の数字と比べるため、一年さかのぼって〔　〕年度の集計を取り寄せた。",
+      "i18n": {
+        "en": {
+          "prompt": "To compare them with this fiscal year’s figures, I requested the figures compiled for the previous fiscal year."
+        },
+        "ne": {
+          "prompt": "यस आर्थिक वर्षका तथ्याङ्कसँग तुलना गर्न एक वर्षअघिको, अर्थात् अघिल्लो आर्थिक वर्षको, एकीकृत तथ्याङ्क मगाएँ।"
+        },
+        "vi": {
+          "prompt": "Để so sánh với số liệu của năm tài chính này, tôi đã yêu cầu gửi bản tổng hợp của năm tài chính trước đó."
+        },
+        "ko": {
+          "prompt": "올해 회계연도 수치와 비교하기 위해 한 해 전인 직전 회계연도의 집계 자료를 요청했다."
+        },
+        "id": {
+          "prompt": "Untuk dibandingkan dengan angka tahun anggaran ini, saya meminta rekapitulasi dari tahun anggaran sebelumnya."
+        },
+        "th": {
+          "prompt": "ฉันขอข้อมูลสรุปของปีงบประมาณก่อน เพื่อนำมาเปรียบเทียบกับตัวเลขของปีงบประมาณนี้"
+        },
+        "hi": {
+          "prompt": "इस वित्तीय वर्ष के आँकड़ों से तुलना करने के लिए मैंने एक साल पहले के, यानी पिछले वित्तीय वर्ष के संकलित आँकड़े मँगवाए।"
+        },
+        "bn": {
+          "prompt": "চলতি অর্থবছরের সংখ্যার সঙ্গে তুলনা করতে এক বছর আগের, অর্থাৎ গত অর্থবছরের, সংকলিত হিসাব আনালাম।"
+        },
+        "my": {
+          "prompt": "ဒီဘဏ္ဍာရေးနှစ်ရဲ့ ကိန်းဂဏန်းတွေနဲ့ နှိုင်းယှဉ်ဖို့ တစ်နှစ်နောက်ပြန်သွားပြီး အရင်ဘဏ္ဍာရေးနှစ်ရဲ့ စုစည်းစာရင်းကို တောင်းယူခဲ့ပါတယ်။"
+        },
+        "zh": {
+          "prompt": "为了与本财年的数字作比较，我调取了上一财年的汇总数据。"
+        },
+        "zh2": {
+          "prompt": "為了與本財年的數字作比較，我調取了上一財年的彙總資料。"
+        }
+      }
     },
     {
       "id": "N2-V-F-0022",
@@ -516,7 +1262,42 @@
       "targetId": "n2-v-25",
       "formedWord": "疲れ気味",
       "vocabId": "n2-v-25",
-      "prompt": "倒れるほどではないが、今週は残業で少し疲れ〔　〕だ。"
+      "prompt": "倒れるほどではないが、今週は残業で少し疲れ〔　〕だ。",
+      "i18n": {
+        "en": {
+          "prompt": "I am not about to collapse, but I am feeling a little tired from working overtime this week."
+        },
+        "ne": {
+          "prompt": "ढल्ने जति त भएको छैन, तर यो हप्ता अतिरिक्त समय काम गरेकाले अलि थाकेको महसुस भइरहेको छ।"
+        },
+        "vi": {
+          "prompt": "Chưa đến mức ngã quỵ, nhưng tôi hơi mệt vì phải làm thêm giờ tuần này."
+        },
+        "ko": {
+          "prompt": "쓰러질 정도는 아니지만 이번 주는 야근 때문에 조금 피곤한 편이다."
+        },
+        "id": {
+          "prompt": "Belum sampai rasanya mau ambruk, tetapi saya agak lelah karena lembur minggu ini."
+        },
+        "th": {
+          "prompt": "ยังไม่ถึงกับจะล้ม แต่สัปดาห์นี้ทำงานล่วงเวลาจนรู้สึกเหนื่อยนิดหน่อย"
+        },
+        "hi": {
+          "prompt": "हालत गिर पड़ने जैसी तो नहीं है, लेकिन इस हफ़्ते देर तक काम करने से थोड़ी थकान महसूस हो रही है।"
+        },
+        "bn": {
+          "prompt": "ঢলে পড়ার মতো অবস্থা নয়, তবে এই সপ্তাহে বাড়তি সময় কাজ করে একটু ক্লান্ত লাগছে।"
+        },
+        "my": {
+          "prompt": "လဲကျမယ့်အထိတော့ မဟုတ်ပေမဲ့ ဒီအပတ် အချိန်ပိုဆင်းရလို့ နည်းနည်း ပင်ပန်းနေပါတယ်။"
+        },
+        "zh": {
+          "prompt": "还不至于累倒，不过这周因为加班，有点疲惫。"
+        },
+        "zh2": {
+          "prompt": "還不至於累倒，不過這周因為加班，有點疲憊。"
+        }
+      }
     },
     {
       "id": "N2-V-F-0023",
@@ -541,7 +1322,42 @@
       "targetId": "n2-v-1627",
       "formedWord": "防音",
       "vocabId": "n2-v-1627",
-      "prompt": "音の記録をする部屋の外へ音を逃がさないよう、〔　〕音の扉を選んだ。"
+      "prompt": "音の記録をする部屋の外へ音を逃がさないよう、〔　〕音の扉を選んだ。",
+      "i18n": {
+        "en": {
+          "prompt": "We chose a soundproof door so sound would not escape from the recording room."
+        },
+        "ne": {
+          "prompt": "ध्वनि रेकर्ड गर्ने कोठाबाट आवाज बाहिर नजाओस् भनेर ध्वनिरोधी ढोका छान्यौँ।"
+        },
+        "vi": {
+          "prompt": "Chúng tôi chọn cửa cách âm để âm thanh không lọt ra ngoài phòng thu."
+        },
+        "ko": {
+          "prompt": "녹음실 밖으로 소리가 새어 나가지 않도록 방음문을 골랐다."
+        },
+        "id": {
+          "prompt": "Kami memilih pintu kedap suara agar suara tidak keluar dari ruang rekaman."
+        },
+        "th": {
+          "prompt": "เราเลือกประตูกันเสียง เพื่อไม่ให้เสียงออกไปนอกห้องบันทึกเสียง"
+        },
+        "hi": {
+          "prompt": "हमने ध्वनिरोधी दरवाज़ा चुना ताकि रिकॉर्डिंग वाले कमरे से आवाज़ बाहर न जाए।"
+        },
+        "bn": {
+          "prompt": "রেকর্ডিংয়ের ঘর থেকে যাতে শব্দ বাইরে না যায়, সে জন্য শব্দরোধী দরজা বেছে নিলাম।"
+        },
+        "my": {
+          "prompt": "အသံသွင်းခန်းအပြင်ကို အသံမထွက်အောင် အသံလုံတဲ့ တံခါးကို ရွေးခဲ့ပါတယ်။"
+        },
+        "zh": {
+          "prompt": "为防止录音室里的声音传到外面，我们选用了隔音门。"
+        },
+        "zh2": {
+          "prompt": "為防止錄音室裡的聲音傳到外面，我們選用了隔音門。"
+        }
+      }
     },
     {
       "id": "N2-V-F-0024",
@@ -566,7 +1382,42 @@
       "targetId": "n2-v-604",
       "formedWord": "小型",
       "vocabId": "n2-v-604",
-      "prompt": "手で持って運べるよう、同じ性能でも〔　〕型の装置を選んだ。"
+      "prompt": "手で持って運べるよう、同じ性能でも〔　〕型の装置を選んだ。",
+      "i18n": {
+        "en": {
+          "prompt": "We chose a compact device with the same performance so we could carry it by hand."
+        },
+        "ne": {
+          "prompt": "उस्तै कार्यक्षमता भए पनि हातमा बोकेर लैजान मिलोस् भनेर सानो आकारको उपकरण छान्यौँ।"
+        },
+        "vi": {
+          "prompt": "Chúng tôi chọn một thiết bị nhỏ gọn có cùng hiệu năng để có thể xách bằng tay."
+        },
+        "ko": {
+          "prompt": "성능은 같아도 손에 들고 다닐 수 있도록 소형 장치를 골랐다."
+        },
+        "id": {
+          "prompt": "Kami memilih perangkat yang ringkas dengan kinerja yang sama agar bisa dibawa dengan tangan."
+        },
+        "th": {
+          "prompt": "เราเลือกอุปกรณ์ขนาดเล็กที่มีประสิทธิภาพเท่ากัน เพื่อให้ถือไปได้ด้วยมือ"
+        },
+        "hi": {
+          "prompt": "हमने समान प्रदर्शन वाला छोटा उपकरण चुना ताकि उसे हाथ में उठाकर ले जा सकें।"
+        },
+        "bn": {
+          "prompt": "একই কার্যক্ষমতার ছোট আকারের যন্ত্রটি বেছে নিলাম, যাতে সেটি হাতে করে নিয়ে যাওয়া যায়।"
+        },
+        "my": {
+          "prompt": "စွမ်းဆောင်ရည်ချင်း တူပေမဲ့ လက်နဲ့ကိုင်ပြီး သယ်နိုင်အောင် အရွယ်အစားသေးတဲ့ ကိရိယာကို ရွေးခဲ့ပါတယ်။"
+        },
+        "zh": {
+          "prompt": "在性能相同的情况下，我们选了小型设备，以便用手提着走。"
+        },
+        "zh2": {
+          "prompt": "在效能相同的情況下，我們選了小型裝置，以便用手提著走。"
+        }
+      }
     },
     {
       "id": "N2-V-F-0025",
@@ -591,7 +1442,42 @@
       "targetId": "n2-v-71",
       "formedWord": "高速道路沿い",
       "vocabId": "n2-v-71",
-      "prompt": "道路の脇に続く観測地点を回り、高速道路〔　〕の騒音を調べた。"
+      "prompt": "道路の脇に続く観測地点を回り、高速道路〔　〕の騒音を調べた。",
+      "i18n": {
+        "en": {
+          "prompt": "We visited the observation points along the road to investigate noise beside the expressway."
+        },
+        "ne": {
+          "prompt": "हामी सडकछेउका अवलोकन बिन्दुहरू घुमेर द्रुतमार्गको छेउमा हुने आवाजको जाँच गर्‍यौँ।"
+        },
+        "vi": {
+          "prompt": "Chúng tôi lần lượt đến các điểm quan trắc ven đường để khảo sát tiếng ồn dọc theo đường cao tốc."
+        },
+        "ko": {
+          "prompt": "도로변에 이어진 관측 지점을 돌며 고속도로를 따라 발생하는 소음을 조사했다."
+        },
+        "id": {
+          "prompt": "Kami mendatangi titik-titik pengamatan di sisi jalan untuk mengukur kebisingan di sepanjang jalan tol."
+        },
+        "th": {
+          "prompt": "เราไปตามจุดตรวจวัดที่เรียงอยู่ริมถนน เพื่อสำรวจเสียงรบกวนตลอดแนวทางด่วน"
+        },
+        "hi": {
+          "prompt": "हम सड़क के किनारे बने निरीक्षण बिंदुओं पर गए और एक्सप्रेसवे के पास के शोर की जाँच की।"
+        },
+        "bn": {
+          "prompt": "রাস্তার পাশের পর্যবেক্ষণ কেন্দ্রগুলো ঘুরে এক্সপ্রেসওয়ের ধার বরাবর শব্দের মাত্রা পরীক্ষা করলাম।"
+        },
+        "my": {
+          "prompt": "လမ်းဘေးတစ်လျှောက်က စောင့်ကြည့်တိုင်းတာရေး နေရာတွေကို လှည့်သွားပြီး အမြန်လမ်းတစ်လျှောက် ဆူညံသံကို လေ့လာခဲ့ပါတယ်။"
+        },
+        "zh": {
+          "prompt": "我们走访路边沿线的观测点，调查了高速公路沿线的噪声。"
+        },
+        "zh2": {
+          "prompt": "我們走訪路邊沿線的觀測點，調查了高速公路沿線的噪聲。"
+        }
+      }
     },
     {
       "id": "N2-V-F-0026",
@@ -616,7 +1502,42 @@
       "targetId": "n2-v-68",
       "formedWord": "貨物船",
       "vocabId": "n2-v-68",
-      "prompt": "大量の穀物を海外の港へ届ける貨物〔　〕が、けさ岸壁を離れた。"
+      "prompt": "大量の穀物を海外の港へ届ける貨物〔　〕が、けさ岸壁を離れた。",
+      "i18n": {
+        "en": {
+          "prompt": "The cargo ship carrying a large shipment of grain to an overseas port left the quay this morning."
+        },
+        "ne": {
+          "prompt": "ठूलो परिमाणमा अन्न विदेशको बन्दरगाह पुर्‍याउने मालवाहक जहाज आज बिहान घाटबाट छुट्यो।"
+        },
+        "vi": {
+          "prompt": "Sáng nay, tàu chở hàng rời cầu cảng để đưa một lượng lớn ngũ cốc đến một cảng ở nước ngoài."
+        },
+        "ko": {
+          "prompt": "많은 양의 곡물을 해외 항구로 운반하는 화물선이 오늘 아침 부두를 떠났다."
+        },
+        "id": {
+          "prompt": "Kapal kargo yang mengangkut biji-bijian dalam jumlah besar ke pelabuhan luar negeri meninggalkan dermaga pagi ini."
+        },
+        "th": {
+          "prompt": "เรือบรรทุกสินค้าที่ขนธัญพืชจำนวนมากไปส่งยังท่าเรือต่างประเทศออกจากท่าเมื่อเช้านี้"
+        },
+        "hi": {
+          "prompt": "बड़ी मात्रा में अनाज विदेशी बंदरगाह तक पहुँचाने वाला मालवाहक जहाज़ आज सुबह घाट से रवाना हुआ।"
+        },
+        "bn": {
+          "prompt": "বিপুল পরিমাণ শস্য বিদেশের একটি বন্দরে পৌঁছে দিতে মালবাহী জাহাজটি আজ সকালে ঘাট ছেড়েছে।"
+        },
+        "my": {
+          "prompt": "ကောက်နှံအမြောက်အမြားကို နိုင်ငံခြားဆိပ်ကမ်းတစ်ခုဆီ ပို့ဆောင်မယ့် ကုန်တင်သင်္ဘောက ဒီမနက် ဆိပ်ခံတံတားကနေ ထွက်ခွာခဲ့ပါတယ်။"
+        },
+        "zh": {
+          "prompt": "一艘运送大量谷物前往海外港口的货轮，今天早上驶离了码头。"
+        },
+        "zh2": {
+          "prompt": "一艘運送大量穀物前往海外港口的貨輪，今天早上駛離了碼頭。"
+        }
+      }
     },
     {
       "id": "N2-V-F-0027",
@@ -641,7 +1562,42 @@
       "targetId": "n2-v-608",
       "formedWord": "高性能",
       "vocabId": "n2-v-608",
-      "prompt": "従来より精度も処理速度も優れた〔　〕性能の測定器を使った。"
+      "prompt": "従来より精度も処理速度も優れた〔　〕性能の測定器を使った。",
+      "i18n": {
+        "en": {
+          "prompt": "We used a high-performance measuring instrument with better accuracy and processing speed than before."
+        },
+        "ne": {
+          "prompt": "हामीले पहिलाभन्दा बढी शुद्धता र प्रशोधन गति भएको उच्च कार्यक्षमताको मापन उपकरण प्रयोग गर्‍यौँ।"
+        },
+        "vi": {
+          "prompt": "Chúng tôi dùng một thiết bị đo hiệu năng cao, có độ chính xác và tốc độ xử lý tốt hơn trước."
+        },
+        "ko": {
+          "prompt": "예전보다 정확도와 처리 속도가 모두 뛰어난 고성능 측정기를 사용했다."
+        },
+        "id": {
+          "prompt": "Kami menggunakan alat ukur berkinerja tinggi dengan akurasi dan kecepatan pemrosesan yang lebih baik daripada sebelumnya."
+        },
+        "th": {
+          "prompt": "เราใช้เครื่องมือวัดประสิทธิภาพสูงที่แม่นยำกว่าและประมวลผลเร็วกว่าเครื่องเดิม"
+        },
+        "hi": {
+          "prompt": "हमने उच्च प्रदर्शन वाला मापक यंत्र इस्तेमाल किया, जिसकी सटीकता और प्रसंस्करण गति पहले से बेहतर थी।"
+        },
+        "bn": {
+          "prompt": "আগের চেয়ে বেশি নির্ভুলতা ও প্রক্রিয়াকরণের গতি আছে, এমন উচ্চক্ষমতার পরিমাপক যন্ত্র ব্যবহার করলাম।"
+        },
+        "my": {
+          "prompt": "အရင်ကထက် တိကျမှုရော လုပ်ဆောင်နှုန်းပါ ပိုကောင်းတဲ့ စွမ်းဆောင်ရည်မြင့် တိုင်းတာကိရိယာကို သုံးခဲ့ပါတယ်။"
+        },
+        "zh": {
+          "prompt": "我们使用了精度和处理速度都优于以往的高性能测量仪。"
+        },
+        "zh2": {
+          "prompt": "我們使用了精度和處理速度都優於以往的高效能測量儀。"
+        }
+      }
     },
     {
       "id": "N2-V-F-0028",
@@ -666,7 +1622,42 @@
       "targetId": "n2-v-695",
       "formedWord": "再提出",
       "vocabId": "n2-v-695",
-      "prompt": "添付が読めないと返されたので、直した書類を〔　〕提出する。"
+      "prompt": "添付が読めないと返されたので、直した書類を〔　〕提出する。",
+      "i18n": {
+        "en": {
+          "prompt": "The submission was returned because the attachment could not be read, so I will resubmit the corrected document."
+        },
+        "ne": {
+          "prompt": "संलग्न फाइल पढ्न नसकिने भन्दै फिर्ता पठाइएकाले सुधारिएको कागजात फेरि पेस गर्नेछु।"
+        },
+        "vi": {
+          "prompt": "Hồ sơ bị trả lại vì không đọc được tệp đính kèm, nên tôi sẽ nộp lại giấy tờ đã sửa."
+        },
+        "ko": {
+          "prompt": "첨부 파일을 읽을 수 없다며 반려되어 수정한 서류를 다시 제출한다."
+        },
+        "id": {
+          "prompt": "Berkas itu dikembalikan karena lampirannya tidak bisa dibaca, jadi saya akan mengajukan kembali dokumen yang sudah diperbaiki."
+        },
+        "th": {
+          "prompt": "เอกสารถูกส่งกลับเพราะเปิดอ่านไฟล์แนบไม่ได้ ฉันจึงจะส่งฉบับที่แก้ไขแล้วอีกครั้ง"
+        },
+        "hi": {
+          "prompt": "संलग्न फ़ाइल पढ़ी नहीं जा सकी, इसलिए दस्तावेज़ वापस कर दिया गया। मैं सुधारा हुआ दस्तावेज़ फिर से जमा करूँगा।"
+        },
+        "bn": {
+          "prompt": "সংযুক্ত ফাইলটি পড়া যাচ্ছিল না বলে নথি ফেরত দিয়েছে। তাই সংশোধিত নথি আবার জমা দেব।"
+        },
+        "my": {
+          "prompt": "ပူးတွဲဖိုင်ကို ဖတ်မရဘူးဆိုပြီး ပြန်ပို့လာလို့ ပြင်ထားတဲ့ စာရွက်စာတမ်းကို ထပ်တင်ပါမယ်။"
+        },
+        "zh": {
+          "prompt": "对方以附件无法读取为由退回了文件，所以我会重新提交修改后的文件。"
+        },
+        "zh2": {
+          "prompt": "對方以附件無法讀取為由退回了檔案，所以我會重新提交修改後的檔案。"
+        }
+      }
     },
     {
       "id": "N2-V-F-0029",
@@ -691,7 +1682,42 @@
       "targetId": "n2-v-1732",
       "formedWord": "無地",
       "vocabId": "n2-v-1732",
-      "prompt": "首元に柄は入れず、白一色の〔　〕地の布で作った。"
+      "prompt": "首元に柄は入れず、白一色の〔　〕地の布で作った。",
+      "i18n": {
+        "en": {
+          "prompt": "I made it out of plain white fabric, without adding a pattern around the neckline."
+        },
+        "ne": {
+          "prompt": "घाँटी वरिपरि बुट्टा नराखी सादा सेतो कपडाले बनाएँ।"
+        },
+        "vi": {
+          "prompt": "Tôi may bằng vải trắng trơn, không thêm họa tiết quanh cổ."
+        },
+        "ko": {
+          "prompt": "목둘레에는 무늬를 넣지 않고 흰색 무지 천으로 만들었다."
+        },
+        "id": {
+          "prompt": "Saya membuatnya dari kain putih polos tanpa menambahkan motif di bagian leher."
+        },
+        "th": {
+          "prompt": "ฉันใช้ผ้าขาวล้วนไม่มีลาย และไม่ได้ใส่ลายบริเวณรอบคอ"
+        },
+        "hi": {
+          "prompt": "मैंने इसे सादे सफ़ेद कपड़े से बनाया और गले के पास कोई डिज़ाइन नहीं डाला।"
+        },
+        "bn": {
+          "prompt": "গলার কাছে কোনো নকশা না দিয়ে সাদা একরঙা কাপড় দিয়ে বানালাম।"
+        },
+        "my": {
+          "prompt": "လည်ပင်းနားမှာ အဆင်မထည့်ဘဲ အဖြူရောင်တစ်ရောင်တည်းရှိတဲ့ အဆင်မပါတဲ့ အထည်နဲ့ ချုပ်ခဲ့ပါတယ်။"
+        },
+        "zh": {
+          "prompt": "我没有在领口加图案，而是用纯白的无花纹布料做成的。"
+        },
+        "zh2": {
+          "prompt": "我沒有在領口加圖案，而是用純白的無花紋布料做成的。"
+        }
+      }
     },
     {
       "id": "N2-V-F-0030",
@@ -716,7 +1742,42 @@
       "targetId": "n2-v-118",
       "formedWord": "受講料",
       "vocabId": "n2-v-118",
-      "prompt": "参加する対価として、受講〔　〕を会場の入口で一人ずつ支払う。"
+      "prompt": "参加する対価として、受講〔　〕を会場の入口で一人ずつ支払う。",
+      "i18n": {
+        "en": {
+          "prompt": "To take part, each person pays the course fee at the entrance to the venue."
+        },
+        "ne": {
+          "prompt": "सहभागी हुन प्रत्येक व्यक्तिले कार्यक्रमस्थलको प्रवेशद्वारमा पाठ्यक्रमको शुल्क तिर्छ।"
+        },
+        "vi": {
+          "prompt": "Để tham gia, từng người đóng học phí của khóa học ngay tại lối vào địa điểm tổ chức."
+        },
+        "ko": {
+          "prompt": "참가하려면 행사장 입구에서 한 사람씩 수강료를 낸다."
+        },
+        "id": {
+          "prompt": "Untuk ikut serta, setiap orang membayar biaya kursus di pintu masuk tempat kegiatan."
+        },
+        "th": {
+          "prompt": "ผู้ที่จะเข้าร่วมต้องจ่ายค่าเรียนทีละคนที่ทางเข้าสถานที่จัดงาน"
+        },
+        "hi": {
+          "prompt": "भाग लेने के लिए हर व्यक्ति आयोजन स्थल के प्रवेश द्वार पर पाठ्यक्रम की फ़ीस देता है।"
+        },
+        "bn": {
+          "prompt": "অংশ নিতে প্রত্যেকে অনুষ্ঠানস্থলের প্রবেশপথে কোর্সের ফি দেন।"
+        },
+        "my": {
+          "prompt": "ပါဝင်တက်ရောက်ဖို့ သင်တန်းကြေးကို ပွဲကျင်းပရာနေရာ အဝင်ဝမှာ တစ်ယောက်ချင်းစီ ပေးရပါတယ်။"
+        },
+        "zh": {
+          "prompt": "参加者须在会场入口处逐一缴纳课程费用。"
+        },
+        "zh2": {
+          "prompt": "參加者須在會場入口處逐一繳納課程費用。"
+        }
+      }
     },
     {
       "id": "N2-V-F-0031",
@@ -741,7 +1802,42 @@
       "targetId": "n2-v-1841",
       "formedWord": "翌月",
       "vocabId": "n2-v-1841",
-      "prompt": "六月の利用料は、月末に締めて〔　〕月十日までに納める決まりだ。"
+      "prompt": "六月の利用料は、月末に締めて〔　〕月十日までに納める決まりだ。",
+      "i18n": {
+        "en": {
+          "prompt": "June usage charges are calculated at the end of the month and must be paid by the tenth of the following month."
+        },
+        "ne": {
+          "prompt": "जुन महिनाको प्रयोग शुल्क महिनाको अन्त्यमा हिसाब गरिन्छ र अर्को महिनाको दस तारिखभित्र बुझाउनुपर्छ।"
+        },
+        "vi": {
+          "prompt": "Phí sử dụng tháng sáu được chốt vào cuối tháng và phải nộp chậm nhất vào ngày mười tháng sau."
+        },
+        "ko": {
+          "prompt": "6월 사용료는 월말에 마감하고 다음 달 10일까지 납부해야 한다."
+        },
+        "id": {
+          "prompt": "Biaya pemakaian bulan Juni dihitung pada akhir bulan dan wajib dibayar paling lambat tanggal sepuluh bulan berikutnya."
+        },
+        "th": {
+          "prompt": "ค่าบริการเดือนมิถุนายนจะสรุปยอดในวันสิ้นเดือน และต้องชำระภายในวันที่สิบของเดือนถัดไป"
+        },
+        "hi": {
+          "prompt": "जून के उपयोग शुल्क का हिसाब महीने के अंत में बंद होता है और उसे अगले महीने की दस तारीख़ तक जमा करना होता है।"
+        },
+        "bn": {
+          "prompt": "জুন মাসের ব্যবহার-ফির হিসাব মাসের শেষে চূড়ান্ত করা হয় এবং পরের মাসের দশ তারিখের মধ্যে তা পরিশোধ করতে হয়।"
+        },
+        "my": {
+          "prompt": "ဇွန်လ အသုံးပြုခကို လကုန်မှာ စာရင်းပိတ်ပြီး နောက်လ ဆယ်ရက်နေ့ နောက်ဆုံးထား ပေးသွင်းရပါမယ်။"
+        },
+        "zh": {
+          "prompt": "六月的使用费于月底结算，最迟须于次月十日缴纳。"
+        },
+        "zh2": {
+          "prompt": "六月的使用費於月底結算，最遲須於次月十日繳納。"
+        }
+      }
     },
     {
       "id": "N2-V-F-0032",
@@ -766,7 +1862,42 @@
       "targetId": "n2-v-62",
       "formedWord": "試験場",
       "vocabId": "n2-v-62",
-      "prompt": "大型車の運転実技を行う試験〔　〕には屋外の走行コースを設けている。"
+      "prompt": "大型車の運転実技を行う試験〔　〕には屋外の走行コースを設けている。",
+      "i18n": {
+        "en": {
+          "prompt": "The test center has an outdoor driving course for practical tests with large vehicles."
+        },
+        "ne": {
+          "prompt": "ठूला सवारीसाधनको प्रयोगात्मक परीक्षा लिने केन्द्रमा बाहिरी ड्राइभिङ मार्ग बनाइएको छ।"
+        },
+        "vi": {
+          "prompt": "Trung tâm sát hạch có đường chạy ngoài trời để thi thực hành lái xe cỡ lớn."
+        },
+        "ko": {
+          "prompt": "대형차 운전 실기 시험장에는 야외 주행 코스가 마련되어 있다."
+        },
+        "id": {
+          "prompt": "Pusat ujian menyediakan lintasan luar ruang untuk tes praktik mengemudikan kendaraan besar."
+        },
+        "th": {
+          "prompt": "สนามสอบมีเส้นทางขับรถกลางแจ้งสำหรับการทดสอบขับรถขนาดใหญ่ภาคปฏิบัติ"
+        },
+        "hi": {
+          "prompt": "बड़े वाहनों की व्यावहारिक ड्राइविंग परीक्षा लेने वाले केंद्र में बाहर एक ड्राइविंग ट्रैक बनाया गया है।"
+        },
+        "bn": {
+          "prompt": "বড় গাড়ির ব্যবহারিক চালনা পরীক্ষাকেন্দ্রে খোলা জায়গায় একটি চালনার পথ রাখা হয়েছে।"
+        },
+        "my": {
+          "prompt": "ယာဉ်အကြီးစား မောင်းနှင်မှု လက်တွေ့စာမေးပွဲ စစ်ဆေးတဲ့နေရာမှာ အပြင်ဘက် မောင်းနှင်လမ်းကြောင်း ထားရှိထားပါတယ်။"
+        },
+        "zh": {
+          "prompt": "大型车辆驾驶实操考试的考场设有室外行驶路线。"
+        },
+        "zh2": {
+          "prompt": "大型車輛駕駛實操考試的考場設有室外行駛路線。"
+        }
+      }
     },
     {
       "id": "N2-V-F-0033",
@@ -791,7 +1922,42 @@
       "targetId": "n2-v-40",
       "formedWord": "一箱ごと",
       "vocabId": "n2-v-40",
-      "prompt": "同じ品でも、一箱〔　〕に違う番号を付けて中身を確かめる。"
+      "prompt": "同じ品でも、一箱〔　〕に違う番号を付けて中身を確かめる。",
+      "i18n": {
+        "en": {
+          "prompt": "Even when the goods are identical, we assign a different number to each box and check its contents."
+        },
+        "ne": {
+          "prompt": "सामान उस्तै भए पनि हरेक बाकसलाई फरक नम्बर दिएर भित्रको सामान जाँच्छौँ।"
+        },
+        "vi": {
+          "prompt": "Dù hàng giống nhau, chúng tôi vẫn đánh số khác nhau cho từng hộp và kiểm tra đồ bên trong."
+        },
+        "ko": {
+          "prompt": "같은 물건이라도 상자마다 다른 번호를 붙여 내용물을 확인한다."
+        },
+        "id": {
+          "prompt": "Meskipun barangnya sama, setiap kotak diberi nomor berbeda dan isinya diperiksa."
+        },
+        "th": {
+          "prompt": "แม้จะเป็นสินค้าเดียวกัน ก็ให้หมายเลขต่างกันกับแต่ละกล่องแล้วตรวจดูของข้างใน"
+        },
+        "hi": {
+          "prompt": "सामान एक जैसा हो, तब भी हर डिब्बे को अलग नंबर देकर उसके अंदर की चीज़ें जाँची जाती हैं।"
+        },
+        "bn": {
+          "prompt": "পণ্য একই হলেও প্রতিটি বাক্সে আলাদা নম্বর দিয়ে ভেতরের জিনিস পরীক্ষা করা হয়।"
+        },
+        "my": {
+          "prompt": "ပစ္စည်းအမျိုးအစားတူရင်တောင် တစ်ဘူးစီကို မတူတဲ့ နံပါတ်တပ်ပြီး အထဲကပစ္စည်းကို စစ်ဆေးပါတယ်။"
+        },
+        "zh": {
+          "prompt": "即使是同样的商品，也会给每箱编上不同的号码，并检查箱内的物品。"
+        },
+        "zh2": {
+          "prompt": "即使是同樣的商品，也會給每箱編上不同的號碼，並檢查箱內的物品。"
+        }
+      }
     },
     {
       "id": "N2-V-F-0034",
@@ -816,7 +1982,42 @@
       "targetId": "n2-v-1700",
       "formedWord": "未完成",
       "vocabId": "n2-v-1700",
-      "prompt": "脚の取り付けを来週に残しているので、机はまだ〔　〕完成だ。"
+      "prompt": "脚の取り付けを来週に残しているので、机はまだ〔　〕完成だ。",
+      "i18n": {
+        "en": {
+          "prompt": "The desk is still unfinished because the legs will not be attached until next week."
+        },
+        "ne": {
+          "prompt": "खुट्टा जडान गर्ने काम अर्को हप्तासम्म बाँकी भएकाले टेबुल अझै तयार भएको छैन।"
+        },
+        "vi": {
+          "prompt": "Chiếc bàn vẫn chưa hoàn thành vì phải đến tuần sau mới lắp chân."
+        },
+        "ko": {
+          "prompt": "다리를 붙이는 일이 다음 주로 남아 있어 책상은 아직 미완성이다."
+        },
+        "id": {
+          "prompt": "Meja itu belum selesai karena pemasangan kakinya baru akan dilakukan minggu depan."
+        },
+        "th": {
+          "prompt": "โต๊ะยังทำไม่เสร็จ เพราะยังเหลืองานติดขาโต๊ะไว้ทำสัปดาห์หน้า"
+        },
+        "hi": {
+          "prompt": "पैर लगाने का काम अगले हफ़्ते के लिए बाकी है, इसलिए मेज़ अभी अधूरी है।"
+        },
+        "bn": {
+          "prompt": "পায়া লাগানোর কাজ আগামী সপ্তাহে হবে, তাই টেবিলটি এখনো অসমাপ্ত।"
+        },
+        "my": {
+          "prompt": "စားပွဲခြေထောက် တပ်ဖို့ကို နောက်အပတ်အထိ ချန်ထားလို့ စားပွဲက မပြီးသေးပါဘူး။"
+        },
+        "zh": {
+          "prompt": "桌腿要到下周才安装，所以这张桌子还未完工。"
+        },
+        "zh2": {
+          "prompt": "桌腿要到下週才安裝，所以這張桌子還未完工。"
+        }
+      }
     },
     {
       "id": "N2-V-F-0035",
@@ -841,7 +2042,42 @@
       "targetId": "n2-v-1233",
       "formedWord": "低酸素",
       "vocabId": "n2-v-1233",
-      "prompt": "山頂では空気中の酸素が少ない〔　〕酸素状態になる。"
+      "prompt": "山頂では空気中の酸素が少ない〔　〕酸素状態になる。",
+      "i18n": {
+        "en": {
+          "prompt": "At the summit, the air contains less oxygen, creating low-oxygen conditions."
+        },
+        "ne": {
+          "prompt": "चुचुरोमा हावामा अक्सिजन कम हुने भएकाले अक्सिजनको कमी भएको अवस्था हुन्छ।"
+        },
+        "vi": {
+          "prompt": "Trên đỉnh núi, không khí có ít ôxy nên rơi vào tình trạng thiếu ôxy."
+        },
+        "ko": {
+          "prompt": "산 정상은 공기 중 산소가 적어 저산소 상태가 된다."
+        },
+        "id": {
+          "prompt": "Di puncak gunung, kadar oksigen di udara lebih rendah sehingga terjadi kondisi kekurangan oksigen."
+        },
+        "th": {
+          "prompt": "บนยอดเขามีออกซิเจนในอากาศน้อย จึงเกิดภาวะออกซิเจนต่ำ"
+        },
+        "hi": {
+          "prompt": "चोटी पर हवा में ऑक्सीजन कम होती है, जिससे कम ऑक्सीजन वाली स्थिति बनती है।"
+        },
+        "bn": {
+          "prompt": "পাহাড়ের চূড়ায় বাতাসে অক্সিজেন কম থাকে, ফলে কম অক্সিজেনের পরিবেশ তৈরি হয়।"
+        },
+        "my": {
+          "prompt": "တောင်ထိပ်မှာ လေထဲက အောက်ဆီဂျင် နည်းတဲ့အတွက် အောက်ဆီဂျင်နည်းတဲ့ အခြေအနေ ဖြစ်ပါတယ်။"
+        },
+        "zh": {
+          "prompt": "山顶空气中的氧气较少，会出现低氧状态。"
+        },
+        "zh2": {
+          "prompt": "山頂空氣中的氧氣較少，會出現低氧狀態。"
+        }
+      }
     },
     {
       "id": "N2-V-F-0036",
@@ -866,7 +2102,42 @@
       "targetId": "n2-v-9",
       "formedWord": "管理下",
       "vocabId": "n2-v-9",
-      "prompt": "品物は専門の担当者の管理〔　〕にあり、持ち出すには許可が要る。"
+      "prompt": "品物は専門の担当者の管理〔　〕にあり、持ち出すには許可が要る。",
+      "i18n": {
+        "en": {
+          "prompt": "The items are under the care of designated specialists and require permission to be taken out."
+        },
+        "ne": {
+          "prompt": "सामान विशेषज्ञ जिम्मेवार व्यक्तिको निगरानीमा छन्। बाहिर लैजान अनुमति चाहिन्छ।"
+        },
+        "vi": {
+          "prompt": "Các đồ vật do nhân viên chuyên trách quản lý và phải được phép mới có thể mang ra ngoài."
+        },
+        "ko": {
+          "prompt": "물품은 전문 담당자의 관리 아래에 있으며, 반출하려면 허가가 필요하다."
+        },
+        "id": {
+          "prompt": "Barang berada di bawah pengawasan petugas khusus. Izin diperlukan untuk membawanya keluar."
+        },
+        "th": {
+          "prompt": "สิ่งของอยู่ภายใต้การดูแลของเจ้าหน้าที่ผู้เชี่ยวชาญ หากจะนำออกไปต้องขออนุญาต"
+        },
+        "hi": {
+          "prompt": "सामान विशेषज्ञ प्रभारी की देखरेख में है। उसे बाहर ले जाने के लिए अनुमति चाहिए।"
+        },
+        "bn": {
+          "prompt": "জিনিসগুলো বিশেষ দায়িত্বপ্রাপ্ত কর্মকর্তার তত্ত্বাবধানে আছে। বাইরে নেওয়ার জন্য অনুমতি দরকার।"
+        },
+        "my": {
+          "prompt": "ပစ္စည်းတွေကို အထူးတာဝန်ခံတွေက ကြီးကြပ်ထားပြီး အပြင်ထုတ်ဖို့ ခွင့်ပြုချက် လိုပါတယ်။"
+        },
+        "zh": {
+          "prompt": "物品由专人管理，带出前须取得许可。"
+        },
+        "zh2": {
+          "prompt": "物品由專人管理，帶出前須取得許可。"
+        }
+      }
     },
     {
       "id": "N2-V-F-0037",
@@ -891,7 +2162,42 @@
       "targetId": "n2-v-1731",
       "formedWord": "無限",
       "vocabId": "n2-v-1731",
-      "prompt": "自然数は最後で終わらず、個数は〔　〕限である。"
+      "prompt": "自然数は最後で終わらず、個数は〔　〕限である。",
+      "i18n": {
+        "en": {
+          "prompt": "There is no last natural number. There are infinitely many natural numbers."
+        },
+        "ne": {
+          "prompt": "प्राकृतिक सङ्ख्याको अन्तिम सङ्ख्या हुँदैन। तिनको सङ्ख्या अनन्त छ।"
+        },
+        "vi": {
+          "prompt": "Các số tự nhiên không có số cuối cùng và có vô hạn số tự nhiên."
+        },
+        "ko": {
+          "prompt": "자연수에는 마지막 수가 없으며, 그 개수는 무한하다."
+        },
+        "id": {
+          "prompt": "Tidak ada bilangan asli terakhir. Jumlah bilangan asli tidak terhingga."
+        },
+        "th": {
+          "prompt": "จำนวนธรรมชาติไม่มีตัวสุดท้าย และมีอยู่เป็นอนันต์"
+        },
+        "hi": {
+          "prompt": "प्राकृतिक संख्याओं की कोई अंतिम संख्या नहीं होती। उनकी कुल संख्या अनंत है।"
+        },
+        "bn": {
+          "prompt": "স্বাভাবিক সংখ্যার কোনো শেষ সংখ্যা নেই। এগুলোর সংখ্যা অসীম।"
+        },
+        "my": {
+          "prompt": "သဘာဝကိန်းတွေမှာ နောက်ဆုံးကိန်း မရှိပါဘူး။ အရေအတွက်က အနန္တပါ။"
+        },
+        "zh": {
+          "prompt": "自然数没有最后一个，其个数是无限的。"
+        },
+        "zh2": {
+          "prompt": "自然數沒有最後一個，其個數是無限的。"
+        }
+      }
     },
     {
       "id": "N2-V-F-0038",
@@ -916,7 +2222,42 @@
       "targetId": "n2-v-696",
       "formedWord": "最大限",
       "vocabId": "n2-v-696",
-      "prompt": "九時まで使える人員と機材を〔　〕大限に活用して作業を終えた。"
+      "prompt": "九時まで使える人員と機材を〔　〕大限に活用して作業を終えた。",
+      "i18n": {
+        "en": {
+          "prompt": "We completed the work by making the best possible use of the staff and equipment available until nine."
+        },
+        "ne": {
+          "prompt": "नौ बजेसम्म उपलब्ध जनशक्ति र उपकरणको सक्दो सदुपयोग गरेर काम सक्यौँ।"
+        },
+        "vi": {
+          "prompt": "Chúng tôi hoàn thành công việc bằng cách tận dụng tối đa nhân lực và thiết bị có thể sử dụng đến chín giờ."
+        },
+        "ko": {
+          "prompt": "아홉 시까지 쓸 수 있는 인력과 장비를 최대한 활용해 작업을 마쳤다."
+        },
+        "id": {
+          "prompt": "Kami menyelesaikan pekerjaan dengan memanfaatkan semaksimal mungkin tenaga dan peralatan yang tersedia sampai pukul sembilan."
+        },
+        "th": {
+          "prompt": "เราใช้บุคลากรและอุปกรณ์ที่มีให้ใช้ถึงเก้าโมงอย่างเต็มที่จนทำงานเสร็จ"
+        },
+        "hi": {
+          "prompt": "नौ बजे तक उपलब्ध कर्मचारियों और उपकरणों का अधिकतम उपयोग करके हमने काम पूरा किया।"
+        },
+        "bn": {
+          "prompt": "নয়টা পর্যন্ত পাওয়া কর্মী ও সরঞ্জাম যথাসম্ভব কাজে লাগিয়ে কাজ শেষ করলাম।"
+        },
+        "my": {
+          "prompt": "ကိုးနာရီအထိ အသုံးပြုနိုင်တဲ့ လူအင်အားနဲ့ ကိရိယာတွေကို အစွမ်းကုန် အသုံးချပြီး အလုပ်ပြီးအောင် လုပ်ခဲ့ပါတယ်။"
+        },
+        "zh": {
+          "prompt": "我们充分利用九点前可调配的人员和设备，完成了工作。"
+        },
+        "zh2": {
+          "prompt": "我們充分利用九點前可調配的人員和裝置，完成了工作。"
+        }
+      }
     },
     {
       "id": "N2-V-F-0039",
@@ -941,7 +2282,42 @@
       "targetId": "n2-v-75",
       "formedWord": "調査団",
       "vocabId": "n2-v-75",
-      "prompt": "各国から専門家を集めて調査〔　〕を結成し、遺跡へ向かった。"
+      "prompt": "各国から専門家を集めて調査〔　〕を結成し、遺跡へ向かった。",
+      "i18n": {
+        "en": {
+          "prompt": "Experts from several countries formed a survey team and headed to the ruins."
+        },
+        "ne": {
+          "prompt": "विभिन्न देशका विज्ञहरू भेला गरेर अनुसन्धान टोली गठन गरियो र टोली पुरातात्त्विक स्थलतर्फ लाग्यो।"
+        },
+        "vi": {
+          "prompt": "Các chuyên gia từ nhiều nước tập hợp thành một đoàn khảo sát rồi lên đường đến khu di tích."
+        },
+        "ko": {
+          "prompt": "여러 나라의 전문가를 모아 조사단을 꾸리고 유적지로 향했다."
+        },
+        "id": {
+          "prompt": "Pakar dari berbagai negara dihimpun untuk membentuk tim penelitian, lalu berangkat ke situs purbakala."
+        },
+        "th": {
+          "prompt": "รวบรวมผู้เชี่ยวชาญจากหลายประเทศตั้งเป็นคณะสำรวจ แล้วออกเดินทางไปยังโบราณสถาน"
+        },
+        "hi": {
+          "prompt": "कई देशों के विशेषज्ञों को इकट्ठा करके एक सर्वेक्षण दल बनाया गया, जो पुरातात्त्विक स्थल की तरफ़ रवाना हुआ।"
+        },
+        "bn": {
+          "prompt": "বিভিন্ন দেশের বিশেষজ্ঞদের নিয়ে একটি সমীক্ষা দল গঠন করে প্রত্নস্থলের দিকে রওনা দিলাম।"
+        },
+        "my": {
+          "prompt": "နိုင်ငံအသီးသီးက ကျွမ်းကျင်သူတွေကို စုစည်းပြီး စစ်တမ်းအဖွဲ့ ဖွဲ့စည်းကာ ရှေးဟောင်းအမွေအနှစ်နေရာကို သွားခဲ့ပါတယ်။"
+        },
+        "zh": {
+          "prompt": "各国专家组成了调查团，随后前往遗址。"
+        },
+        "zh2": {
+          "prompt": "各國專家組成了調查團，隨後前往遺址。"
+        }
+      }
     },
     {
       "id": "N2-V-F-0040",
@@ -966,7 +2342,42 @@
       "targetId": "n2-v-587",
       "formedWord": "現住所",
       "vocabId": "n2-v-587",
-      "prompt": "引っ越したばかりなので、申込書には住民票の旧住所と〔　〕住所の両方を書いた。"
+      "prompt": "引っ越したばかりなので、申込書には住民票の旧住所と〔　〕住所の両方を書いた。",
+      "i18n": {
+        "en": {
+          "prompt": "Since I had just moved, I entered both the old and current addresses from my residence record on the application form."
+        },
+        "ne": {
+          "prompt": "भर्खरै बसाइँ सरेकाले आवेदन फाराममा बसोबास अभिलेखको पुरानो र हालको ठेगाना दुवै लेखेँ।"
+        },
+        "vi": {
+          "prompt": "Vì mới chuyển nhà nên trong đơn tôi ghi cả địa chỉ cũ và địa chỉ hiện tại theo hồ sơ cư trú."
+        },
+        "ko": {
+          "prompt": "막 이사한 참이라 신청서에 주민등록 기록의 이전 주소와 현재 주소를 모두 썼다."
+        },
+        "id": {
+          "prompt": "Karena baru pindah, saya menuliskan alamat lama dan alamat sekarang yang tercantum dalam catatan kependudukan pada formulir permohonan."
+        },
+        "th": {
+          "prompt": "เพราะเพิ่งย้ายบ้าน ฉันจึงเขียนทั้งที่อยู่เดิมและที่อยู่ปัจจุบันตามทะเบียนผู้อยู่อาศัยลงในใบสมัคร"
+        },
+        "hi": {
+          "prompt": "मैंने हाल ही में घर बदला था, इसलिए आवेदन पत्र में निवास रिकॉर्ड के पुराने और वर्तमान, दोनों पते लिखे।"
+        },
+        "bn": {
+          "prompt": "সবে বাসা বদলেছি বলে আবেদনপত্রে বসবাসের নথিতে থাকা পুরোনো ও বর্তমান ঠিকানা দুটিই লিখলাম।"
+        },
+        "my": {
+          "prompt": "အိမ်ပြောင်းထားတာ မကြာသေးလို့ နေထိုင်သူ မှတ်ပုံတင်စာရင်းထဲက လိပ်စာအဟောင်းနဲ့ လက်ရှိလိပ်စာ နှစ်ခုလုံးကို လျှောက်လွှာမှာ ရေးခဲ့ပါတယ်။"
+        },
+        "zh": {
+          "prompt": "因为刚搬家，我在申请表上填写了居民登记记录上的旧地址和现地址。"
+        },
+        "zh2": {
+          "prompt": "因為剛搬家，我在申請表上填寫了居民登記記錄上的舊地址和現地址。"
+        }
+      }
     },
     {
       "id": "N2-V-F-0041",
@@ -991,7 +2402,42 @@
       "targetId": "n2-v-1546",
       "formedWord": "不規則",
       "vocabId": "n2-v-1546",
-      "prompt": "勤務日は週ごとに変わり、時間も一定ではない。〔　〕規則な生活である。"
+      "prompt": "勤務日は週ごとに変わり、時間も一定ではない。〔　〕規則な生活である。",
+      "i18n": {
+        "en": {
+          "prompt": "My workdays change from week to week, and the hours vary too. I have an irregular routine."
+        },
+        "ne": {
+          "prompt": "काम गर्ने दिन हरेक हप्ता फेरिन्छन् र समय पनि एउटै हुँदैन। मेरो दिनचर्या अनियमित छ।"
+        },
+        "vi": {
+          "prompt": "Ngày làm việc thay đổi theo từng tuần, giờ làm cũng không cố định. Nếp sinh hoạt của tôi không đều đặn."
+        },
+        "ko": {
+          "prompt": "근무일은 주마다 바뀌고 근무 시간도 일정하지 않다. 불규칙한 생활이다."
+        },
+        "id": {
+          "prompt": "Hari kerja berubah setiap minggu dan jamnya pun tidak tetap. Rutinitas saya tidak teratur."
+        },
+        "th": {
+          "prompt": "วันทำงานเปลี่ยนทุกสัปดาห์ เวลาก็ไม่แน่นอน ชีวิตประจำวันจึงไม่เป็นเวลา"
+        },
+        "hi": {
+          "prompt": "काम के दिन हर हफ़्ते बदलते हैं और काम के घंटे भी तय नहीं हैं। मेरी दिनचर्या अनियमित है।"
+        },
+        "bn": {
+          "prompt": "কাজের দিন প্রতি সপ্তাহে বদলে যায়, সময়ও স্থির নয়। আমার জীবনযাপন অনিয়মিত।"
+        },
+        "my": {
+          "prompt": "အလုပ်ဆင်းရက်က အပတ်တိုင်း ပြောင်းပြီး အချိန်လည်း ပုံမှန်မဟုတ်ပါဘူး။ နေထိုင်မှုပုံစံက မမှန်မကန် ဖြစ်နေပါတယ်။"
+        },
+        "zh": {
+          "prompt": "工作日每周都变，工作时间也不固定，生活很不规律。"
+        },
+        "zh2": {
+          "prompt": "工作日每週都變，工作時間也不固定，生活很不規律。"
+        }
+      }
     },
     {
       "id": "N2-V-F-0042",
@@ -1016,7 +2462,42 @@
       "targetId": "n2-v-180",
       "formedWord": "幾通り",
       "vocabId": "n2-v-180",
-      "prompt": "条件を満たす図形は一種類には絞れず、組み方が〔　〕通りも残った。"
+      "prompt": "条件を満たす図形は一種類には絞れず、組み方が〔　〕通りも残った。",
+      "i18n": {
+        "en": {
+          "prompt": "We could not narrow the shapes meeting the conditions down to one type. Many arrangements were still possible."
+        },
+        "ne": {
+          "prompt": "सर्त मिल्ने आकृति एउटै प्रकारमा सीमित गर्न सकिएन। सजाउने धेरै तरिका बाँकी रहे।"
+        },
+        "vi": {
+          "prompt": "Không thể thu hẹp các hình thỏa điều kiện xuống còn một loại. Vẫn còn nhiều cách sắp xếp."
+        },
+        "ko": {
+          "prompt": "조건을 충족하는 도형은 한 종류로 좁힐 수 없었고, 배열 방법이 여러 가지 남았다."
+        },
+        "id": {
+          "prompt": "Bentuk yang memenuhi syarat tidak dapat dibatasi menjadi satu jenis. Masih ada banyak susunan yang mungkin."
+        },
+        "th": {
+          "prompt": "ไม่อาจจำกัดรูปทรงที่ตรงตามเงื่อนไขให้เหลือแบบเดียวได้ ยังมีวิธีจัดประกอบได้หลายแบบ"
+        },
+        "hi": {
+          "prompt": "शर्तें पूरी करने वाली आकृतियों को एक ही प्रकार तक सीमित नहीं किया जा सका। उन्हें जमाने के अभी भी कई तरीके बचे थे।"
+        },
+        "bn": {
+          "prompt": "শর্ত পূরণ করা আকৃতিগুলোকে একটিমাত্র ধরনে নামিয়ে আনা গেল না। সাজানোর আরও অনেক উপায় রয়ে গেল।"
+        },
+        "my": {
+          "prompt": "သတ်မှတ်ချက်နဲ့ ကိုက်ညီတဲ့ ပုံသဏ္ဌာန်တွေကို တစ်မျိုးတည်းအထိ မရွေးထုတ်နိုင်ခဲ့ဘဲ ပေါင်းစပ်ပုံ အမျိုးမျိုး ကျန်နေပါတယ်။"
+        },
+        "zh": {
+          "prompt": "符合条件的图形无法缩减为一种，仍有多种组合方式。"
+        },
+        "zh2": {
+          "prompt": "符合條件的圖形無法縮減為一種，仍有多種組合方式。"
+        }
+      }
     },
     {
       "id": "N2-V-F-0043",
@@ -1041,7 +2522,42 @@
       "targetId": "n2-v-1283",
       "formedWord": "同封",
       "vocabId": "n2-v-1283",
-      "prompt": "申込書を入れた封筒はまだ閉じず、顔写真も〔　〕封してから提出してください。"
+      "prompt": "申込書を入れた封筒はまだ閉じず、顔写真も〔　〕封してから提出してください。",
+      "i18n": {
+        "en": {
+          "prompt": "Do not seal the envelope containing the application yet. Enclose a photo of your face before submitting it."
+        },
+        "ne": {
+          "prompt": "आवेदन राखेको खाम अझै बन्द नगर्नुहोस्। आफ्नो अनुहार देखिने फोटो पनि त्यसैभित्र राखेर बुझाउनुहोस्।"
+        },
+        "vi": {
+          "prompt": "Đừng dán phong bì đựng đơn vội. Hãy bỏ cả ảnh chân dung vào cùng rồi mới nộp."
+        },
+        "ko": {
+          "prompt": "신청서를 넣은 봉투는 아직 봉하지 말고 얼굴 사진도 함께 넣은 뒤 제출해 주세요."
+        },
+        "id": {
+          "prompt": "Jangan segel dulu amplop yang berisi formulir permohonan. Sertakan foto wajah di dalamnya, baru serahkan."
+        },
+        "th": {
+          "prompt": "อย่าเพิ่งปิดผนึกซองที่ใส่ใบสมัคร กรุณาใส่รูปถ่ายใบหน้าลงในซองเดียวกันก่อนส่ง"
+        },
+        "hi": {
+          "prompt": "आवेदन पत्र वाला लिफ़ाफ़ा अभी बंद न करें। अपने चेहरे की तस्वीर भी उसी में रखकर जमा करें।"
+        },
+        "bn": {
+          "prompt": "আবেদনপত্র রাখা খামটি এখনই বন্ধ করবেন না। মুখের ছবিটিও খামের ভেতর দিয়ে তারপর জমা দিন।"
+        },
+        "my": {
+          "prompt": "လျှောက်လွှာထည့်ထားတဲ့ စာအိတ်ကို မပိတ်သေးဘဲ မျက်နှာဓာတ်ပုံပါ အတူထည့်ပြီးမှ တင်ပေးပါ။"
+        },
+        "zh": {
+          "prompt": "请先不要封上装有申请表的信封，把面部照片一并放入后再提交。"
+        },
+        "zh2": {
+          "prompt": "請先不要封上裝有申請表的信封，把面部照片一併放入後再提交。"
+        }
+      }
     },
     {
       "id": "N2-V-F-0044",
@@ -1066,7 +2582,42 @@
       "targetId": "n2-v-56",
       "formedWord": "研究所",
       "vocabId": "n2-v-56",
-      "prompt": "大学から独立した専門機関として、海洋研究〔　〕が設立された。"
+      "prompt": "大学から独立した専門機関として、海洋研究〔　〕が設立された。",
+      "i18n": {
+        "en": {
+          "prompt": "The marine research institute was established as a specialized organization independent of the university."
+        },
+        "ne": {
+          "prompt": "समुद्री अनुसन्धान संस्थान विश्वविद्यालयबाट स्वतन्त्र विशेषज्ञ निकायका रूपमा स्थापना गरियो।"
+        },
+        "vi": {
+          "prompt": "Viện Nghiên cứu Biển được thành lập như một cơ quan chuyên môn độc lập với trường đại học."
+        },
+        "ko": {
+          "prompt": "해양 연구소는 대학과 독립된 전문 기관으로 설립되었다."
+        },
+        "id": {
+          "prompt": "Institut penelitian kelautan didirikan sebagai lembaga khusus yang independen dari universitas."
+        },
+        "th": {
+          "prompt": "สถาบันวิจัยทางทะเลก่อตั้งขึ้นเป็นหน่วยงานเฉพาะทางที่เป็นอิสระจากมหาวิทยาลัย"
+        },
+        "hi": {
+          "prompt": "समुद्री अनुसंधान संस्थान को विश्वविद्यालय से स्वतंत्र एक विशेषज्ञ संस्था के रूप में स्थापित किया गया।"
+        },
+        "bn": {
+          "prompt": "সমুদ্র গবেষণা প্রতিষ্ঠানটি বিশ্ববিদ্যালয় থেকে স্বাধীন একটি বিশেষায়িত সংস্থা হিসেবে প্রতিষ্ঠিত হয়।"
+        },
+        "my": {
+          "prompt": "ပင်လယ်သုတေသနဌာနကို တက္ကသိုလ်ကနေ သီးခြားလွတ်လပ်တဲ့ အထူးပြုအဖွဲ့အစည်းအဖြစ် တည်ထောင်ခဲ့ပါတယ်။"
+        },
+        "zh": {
+          "prompt": "海洋研究所是作为独立于大学的专业机构设立的。"
+        },
+        "zh2": {
+          "prompt": "海洋研究所是作為獨立於大學的專業機構設立的。"
+        }
+      }
     },
     {
       "id": "N2-V-F-0045",
@@ -1091,7 +2642,42 @@
       "targetId": "n2-v-30",
       "formedWord": "電池切れ",
       "vocabId": "n2-v-30",
-      "prompt": "新しい電池に換えたらすぐ点灯したので、原因は電池〔　〕だったのだろう。"
+      "prompt": "新しい電池に換えたらすぐ点灯したので、原因は電池〔　〕だったのだろう。",
+      "i18n": {
+        "en": {
+          "prompt": "The light came on as soon as I put in a new battery, so the old one must have run out."
+        },
+        "ne": {
+          "prompt": "नयाँ ब्याट्री हाल्नेबित्तिकै बत्ती बल्यो, त्यसैले पुरानो ब्याट्री सकिएको हुनुपर्छ।"
+        },
+        "vi": {
+          "prompt": "Đèn sáng ngay sau khi thay pin mới nên chắc nguyên nhân là do hết pin."
+        },
+        "ko": {
+          "prompt": "새 건전지로 바꾸자마자 불이 들어왔으니 원인은 건전지가 다 닳아서였을 것이다."
+        },
+        "id": {
+          "prompt": "Lampunya langsung menyala setelah saya memasang baterai baru, jadi kemungkinan baterai lama sudah habis."
+        },
+        "th": {
+          "prompt": "พอเปลี่ยนถ่านก็ติดทันที สาเหตุน่าจะเป็นเพราะถ่านเดิมหมด"
+        },
+        "hi": {
+          "prompt": "नई बैटरी लगाते ही बत्ती जल उठी, इसलिए शायद पुरानी बैटरी ख़त्म हो गई थी।"
+        },
+        "bn": {
+          "prompt": "নতুন ব্যাটারি লাগাতেই আলো জ্বলল। নিশ্চয়ই পুরোনো ব্যাটারির চার্জ শেষ হয়ে গিয়েছিল।"
+        },
+        "my": {
+          "prompt": "ဓာတ်ခဲအသစ် လဲထည့်လိုက်တာနဲ့ မီးလင်းသွားလို့ ဓာတ်ခဲဟောင်း အားကုန်တာ ဖြစ်မယ်။"
+        },
+        "zh": {
+          "prompt": "一换上新电池，灯马上就亮了，原因大概是旧电池没电了。"
+        },
+        "zh2": {
+          "prompt": "一換上新電池，燈馬上就亮了，原因大概是舊電池沒電了。"
+        }
+      }
     },
     {
       "id": "N2-V-F-0046",
@@ -1116,7 +2702,42 @@
       "targetId": "n2-v-95",
       "formedWord": "敷地内",
       "vocabId": "n2-v-95",
-      "prompt": "門から奥の受付までは、公道に出ず敷地〔　〕の通路を歩いてください。"
+      "prompt": "門から奥の受付までは、公道に出ず敷地〔　〕の通路を歩いてください。",
+      "i18n": {
+        "en": {
+          "prompt": "From the gate to the reception desk at the back, please follow the path on the premises without going onto the public road."
+        },
+        "ne": {
+          "prompt": "गेटदेखि भित्रको स्वागत कक्षसम्म सार्वजनिक सडकमा ननिस्की परिसरभित्रकै बाटो हिँड्नुहोस्।"
+        },
+        "vi": {
+          "prompt": "Từ cổng đến quầy lễ tân ở phía trong, vui lòng đi theo lối trong khuôn viên, không đi ra đường công cộng."
+        },
+        "ko": {
+          "prompt": "정문에서 안쪽 접수처까지는 공도로 나가지 말고 부지 안 통로로 걸어가 주세요."
+        },
+        "id": {
+          "prompt": "Dari gerbang ke meja penerima tamu di bagian dalam, harap gunakan jalur di dalam area tanpa keluar ke jalan umum."
+        },
+        "th": {
+          "prompt": "จากประตูไปยังจุดต้อนรับด้านใน กรุณาเดินตามทางภายในบริเวณโดยไม่ออกไปบนถนนสาธารณะ"
+        },
+        "hi": {
+          "prompt": "फाटक से अंदर के स्वागत कक्ष तक परिसर के रास्ते से पैदल जाएँ, सार्वजनिक सड़क पर न निकलें।"
+        },
+        "bn": {
+          "prompt": "ফটক থেকে ভেতরের অভ্যর্থনা কাউন্টার পর্যন্ত জনসাধারণের রাস্তায় না উঠে চত্বরের ভেতরের পথ ধরে হাঁটুন।"
+        },
+        "my": {
+          "prompt": "ဂိတ်ကနေ အတွင်းဘက် ဧည့်ကြိုကောင်တာအထိ အများသုံးလမ်းပေါ် မထွက်ဘဲ ဝင်းအတွင်း လျှောက်လမ်းအတိုင်း သွားပေးပါ။"
+        },
+        "zh": {
+          "prompt": "从大门前往里侧的接待处时，请沿用地内的通道步行，不要走到公共道路上。"
+        },
+        "zh2": {
+          "prompt": "從大門前往裡側的接待處時，請沿用地內的通道步行，不要走到公共道路上。"
+        }
+      }
     },
     {
       "id": "N2-V-F-0047",
@@ -1141,7 +2762,42 @@
       "targetId": "n2-v-75",
       "formedWord": "使節団",
       "vocabId": "n2-v-75",
-      "prompt": "両国の交流事業を話し合う使節〔　〕が正式に結成された。"
+      "prompt": "両国の交流事業を話し合う使節〔　〕が正式に結成された。",
+      "i18n": {
+        "en": {
+          "prompt": "A delegation was officially formed to discuss exchange programs between the two countries."
+        },
+        "ne": {
+          "prompt": "दुई देशबीचका आदानप्रदान कार्यक्रमबारे छलफल गर्न औपचारिक रूपमा प्रतिनिधिमण्डल गठन गरियो।"
+        },
+        "vi": {
+          "prompt": "Một phái đoàn được chính thức thành lập để thảo luận về các chương trình giao lưu giữa hai nước."
+        },
+        "ko": {
+          "prompt": "양국의 교류 사업을 논의할 사절단이 정식으로 구성되었다."
+        },
+        "id": {
+          "prompt": "Sebuah delegasi resmi dibentuk untuk membahas program pertukaran antara kedua negara."
+        },
+        "th": {
+          "prompt": "มีการจัดตั้งคณะผู้แทนอย่างเป็นทางการเพื่อหารือเรื่องโครงการแลกเปลี่ยนระหว่างสองประเทศ"
+        },
+        "hi": {
+          "prompt": "दोनों देशों के बीच आदान-प्रदान कार्यक्रमों पर चर्चा करने के लिए आधिकारिक रूप से एक प्रतिनिधिमंडल बनाया गया।"
+        },
+        "bn": {
+          "prompt": "দুই দেশের বিনিময় কর্মসূচি নিয়ে আলোচনার জন্য আনুষ্ঠানিকভাবে একটি প্রতিনিধিদল গঠন করা হলো।"
+        },
+        "my": {
+          "prompt": "နှစ်နိုင်ငံ ဖလှယ်ရေးအစီအစဉ်တွေကို ဆွေးနွေးဖို့ ကိုယ်စားလှယ်အဖွဲ့ကို တရားဝင် ဖွဲ့စည်းခဲ့ပါတယ်။"
+        },
+        "zh": {
+          "prompt": "为商讨两国的交流项目，代表团已正式成立。"
+        },
+        "zh2": {
+          "prompt": "為商討兩國的交流專案，代表團已正式成立。"
+        }
+      }
     },
     {
       "id": "N2-V-F-0048",
@@ -1166,7 +2822,42 @@
       "targetId": "n2-v-864",
       "formedWord": "初出場",
       "vocabId": "n2-v-864",
-      "prompt": "何度も予選で敗れたチームが、今度は全国大会に〔　〕出場を果たした。"
+      "prompt": "何度も予選で敗れたチームが、今度は全国大会に〔　〕出場を果たした。",
+      "i18n": {
+        "en": {
+          "prompt": "After losing in the qualifiers many times, the team made its first appearance at the national tournament this time."
+        },
+        "ne": {
+          "prompt": "छनोट चरणमा धेरैपटक हारेको टोली यसपालि पहिलोपटक राष्ट्रिय प्रतियोगितामा सहभागी भयो।"
+        },
+        "vi": {
+          "prompt": "Sau nhiều lần thua ở vòng loại, lần này đội đã lần đầu tiên góp mặt tại giải toàn quốc."
+        },
+        "ko": {
+          "prompt": "여러 차례 예선에서 탈락한 팀이 이번에는 전국 대회에 처음으로 출전했다."
+        },
+        "id": {
+          "prompt": "Setelah berkali-kali tersingkir di babak kualifikasi, kali ini tim itu tampil untuk pertama kalinya di kejuaraan nasional."
+        },
+        "th": {
+          "prompt": "ทีมที่เคยตกรอบคัดเลือกหลายครั้งได้เข้าร่วมการแข่งขันระดับประเทศเป็นครั้งแรกในคราวนี้"
+        },
+        "hi": {
+          "prompt": "कई बार क्वालिफ़ाइंग दौर में हारने वाली टीम ने इस बार पहली बार राष्ट्रीय प्रतियोगिता में जगह बनाई।"
+        },
+        "bn": {
+          "prompt": "বাছাইপর্বে বহুবার হেরে যাওয়া দলটি এবার প্রথমবার জাতীয় প্রতিযোগিতায় অংশ নিল।"
+        },
+        "my": {
+          "prompt": "ခြေစစ်ပွဲမှာ အကြိမ်ကြိမ် ရှုံးခဲ့ဖူးတဲ့အသင်းက ဒီတစ်ကြိမ် နိုင်ငံလုံးဆိုင်ရာပြိုင်ပွဲကို ပထမဆုံး ဝင်ပြိုင်နိုင်ခဲ့ပါတယ်။"
+        },
+        "zh": {
+          "prompt": "这支多次在预选赛中落败的队伍，这次终于首次参加了全国大赛。"
+        },
+        "zh2": {
+          "prompt": "這支多次在預選賽中落敗的隊伍，這次終於首次參加了全國大賽。"
+        }
+      }
     },
     {
       "id": "N2-V-F-0049",
@@ -1191,7 +2882,42 @@
       "targetId": "n2-v-1700",
       "formedWord": "未確認",
       "vocabId": "n2-v-1700",
-      "prompt": "報告は受けましたが担当者はまだ調べておらず、情報は〔　〕確認です。"
+      "prompt": "報告は受けましたが担当者はまだ調べておらず、情報は〔　〕確認です。",
+      "i18n": {
+        "en": {
+          "prompt": "We have received the report, but the person responsible has not investigated it yet, so the information is unverified."
+        },
+        "ne": {
+          "prompt": "प्रतिवेदन प्राप्त भएको छ, तर जिम्मेवार व्यक्तिले अझै छानबिन गरेका छैनन्, त्यसैले जानकारी पुष्टि भएको छैन।"
+        },
+        "vi": {
+          "prompt": "Chúng tôi đã nhận được báo cáo nhưng người phụ trách chưa kiểm tra, nên thông tin vẫn chưa được xác minh."
+        },
+        "ko": {
+          "prompt": "보고는 받았지만 담당자가 아직 조사하지 않아 정보는 미확인 상태입니다."
+        },
+        "id": {
+          "prompt": "Laporan sudah diterima, tetapi petugas yang bertanggung jawab belum memeriksanya, sehingga informasinya belum terverifikasi."
+        },
+        "th": {
+          "prompt": "เราได้รับรายงานแล้ว แต่ผู้รับผิดชอบยังไม่ได้ตรวจสอบ ข้อมูลจึงยังไม่ได้รับการยืนยัน"
+        },
+        "hi": {
+          "prompt": "रिपोर्ट मिल गई है, लेकिन प्रभारी ने अभी उसकी जाँच नहीं की है। इसलिए जानकारी की पुष्टि नहीं हुई है।"
+        },
+        "bn": {
+          "prompt": "প্রতিবেদন পেয়েছি, তবে দায়িত্বপ্রাপ্ত ব্যক্তি এখনো তদন্ত করেননি। তাই তথ্যটি যাচাই করা হয়নি।"
+        },
+        "my": {
+          "prompt": "အစီရင်ခံစာ ရရှိထားပေမဲ့ တာဝန်ခံက မစစ်ဆေးရသေးတဲ့အတွက် အချက်အလက်ကို အတည်မပြုရသေးပါဘူး။"
+        },
+        "zh": {
+          "prompt": "报告已收到，但负责人还没有调查，信息尚未确认。"
+        },
+        "zh2": {
+          "prompt": "報告已收到，但負責人還沒有調查，資訊尚未確認。"
+        }
+      }
     },
     {
       "id": "N2-V-F-0050",
@@ -1216,7 +2942,42 @@
       "targetId": "n2-v-696",
       "formedWord": "最優先",
       "vocabId": "n2-v-696",
-      "prompt": "課題は多数あるが、救助を〔　〕優先とし、ほかの計画は後で検討する。"
+      "prompt": "課題は多数あるが、救助を〔　〕優先とし、ほかの計画は後で検討する。",
+      "i18n": {
+        "en": {
+          "prompt": "There are many tasks, but rescue takes top priority. We will consider the other plans later."
+        },
+        "ne": {
+          "prompt": "काम धेरै छन्, तर उद्धारलाई सबैभन्दा उच्च प्राथमिकता दिइनेछ। अरू योजना पछि विचार गरिनेछ।"
+        },
+        "vi": {
+          "prompt": "Có nhiều việc phải làm, nhưng cứu hộ là ưu tiên hàng đầu. Các kế hoạch khác sẽ được xem xét sau."
+        },
+        "ko": {
+          "prompt": "과제는 많지만 구조를 최우선으로 하고 다른 계획은 나중에 검토한다."
+        },
+        "id": {
+          "prompt": "Ada banyak tugas, tetapi penyelamatan menjadi prioritas utama. Rencana lain akan dibahas nanti."
+        },
+        "th": {
+          "prompt": "มีงานหลายอย่าง แต่การช่วยชีวิตเป็นเรื่องเร่งด่วนอันดับแรก ส่วนแผนอื่นจะพิจารณาภายหลัง"
+        },
+        "hi": {
+          "prompt": "काम कई हैं, लेकिन बचाव सबसे बड़ी प्राथमिकता है। बाकी योजनाओं पर बाद में विचार होगा।"
+        },
+        "bn": {
+          "prompt": "কাজ অনেক, তবে উদ্ধারকাজকে সর্বোচ্চ অগ্রাধিকার দেওয়া হবে। অন্য পরিকল্পনা পরে বিবেচনা করা হবে।"
+        },
+        "my": {
+          "prompt": "လုပ်စရာတွေ များပေမဲ့ ကယ်ဆယ်ရေးကို အမြင့်ဆုံး ဦးစားပေးပြီး အခြားအစီအစဉ်တွေကို နောက်မှ စဉ်းစားပါမယ်။"
+        },
+        "zh": {
+          "prompt": "任务虽然很多，但救援是第一优先事项，其他计划稍后再讨论。"
+        },
+        "zh2": {
+          "prompt": "任務雖然很多，但救援是第一優先事項，其他計劃稍後再討論。"
+        }
+      }
     },
     {
       "id": "N2-V-F-0051",
@@ -1241,7 +3002,42 @@
       "targetId": "n2-v-1700",
       "formedWord": "未納",
       "vocabId": "n2-v-1700",
-      "prompt": "留守で通知に気づかず締切を過ぎ、今月分は〔　〕納のままだ。"
+      "prompt": "留守で通知に気づかず締切を過ぎ、今月分は〔　〕納のままだ。",
+      "i18n": {
+        "en": {
+          "prompt": "I was away, missed the notice and let the deadline pass, so this month's payment is still outstanding."
+        },
+        "ne": {
+          "prompt": "घरमा नभएकाले सूचना देखिनँ र म्याद गुज्रियो। त्यसैले यो महिनाको रकम अझै तिर्न बाँकी छ।"
+        },
+        "vi": {
+          "prompt": "Tôi vắng nhà nên không để ý thông báo và đã quá hạn. Khoản phải trả tháng này vẫn chưa được thanh toán."
+        },
+        "ko": {
+          "prompt": "집을 비운 사이 통지를 놓쳐 기한이 지났고, 이번 달분은 아직 납부하지 못했다."
+        },
+        "id": {
+          "prompt": "Saya sedang tidak di rumah sehingga melewatkan pemberitahuan sampai tenggatnya lewat. Tagihan bulan ini masih belum dibayar."
+        },
+        "th": {
+          "prompt": "ฉันไม่อยู่บ้านจึงไม่เห็นหนังสือแจ้งจนเลยกำหนด ยอดของเดือนนี้จึงยังไม่ได้ชำระ"
+        },
+        "hi": {
+          "prompt": "मैं घर पर नहीं था, इसलिए सूचना पर ध्यान नहीं गया और समय-सीमा निकल गई। इस महीने का भुगतान अभी बाकी है।"
+        },
+        "bn": {
+          "prompt": "বাড়িতে না থাকায় বিজ্ঞপ্তি দেখিনি এবং সময়সীমা পেরিয়ে গেছে। এই মাসের টাকা এখনো বাকি।"
+        },
+        "my": {
+          "prompt": "အိမ်မှာ မရှိလို့ အကြောင်းကြားစာကို သတိမထားမိဘဲ သတ်မှတ်ရက် ကျော်သွားပြီး ဒီလအတွက် ငွေ မပေးသွင်းရသေးပါဘူး။"
+        },
+        "zh": {
+          "prompt": "我不在家，没注意到通知，结果错过了截止日期，本月的款项仍未缴纳。"
+        },
+        "zh2": {
+          "prompt": "我不在家，沒注意到通知，結果錯過了截止日期，本月的款項仍未繳納。"
+        }
+      }
     },
     {
       "id": "N2-V-F-0052",
@@ -1266,7 +3062,42 @@
       "targetId": "n2-v-687",
       "formedWord": "今年度",
       "vocabId": "n2-v-687",
-      "prompt": "来年度の募集についてではなく、〔　〕年度中に納める分の話です。"
+      "prompt": "来年度の募集についてではなく、〔　〕年度中に納める分の話です。",
+      "i18n": {
+        "en": {
+          "prompt": "I mean the amount to be paid this fiscal year rather than next year's recruitment."
+        },
+        "ne": {
+          "prompt": "कुरा अर्को आर्थिक वर्षको आवेदन खुलाउनेबारे होइन, यही आर्थिक वर्षभित्र बुझाउनुपर्ने रकमबारे हो।"
+        },
+        "vi": {
+          "prompt": "Ý tôi là khoản phải nộp trong năm tài chính này, chứ không phải đợt tuyển của năm sau."
+        },
+        "ko": {
+          "prompt": "다음 회계연도의 모집이 아니라 올해 회계연도 안에 납부할 금액 이야기입니다."
+        },
+        "id": {
+          "prompt": "Yang dimaksud adalah pembayaran dalam tahun anggaran ini, bukan penerimaan tahun depan."
+        },
+        "th": {
+          "prompt": "กำลังพูดถึงยอดที่ต้องชำระภายในปีงบประมาณนี้ ไม่ใช่การรับสมัครปีหน้า"
+        },
+        "hi": {
+          "prompt": "बात अगले वित्तीय वर्ष की भर्ती की नहीं, इस वित्तीय वर्ष में जमा की जाने वाली रकम की है।"
+        },
+        "bn": {
+          "prompt": "কথা আগামী অর্থবছরের নিয়োগ নিয়ে নয়, চলতি অর্থবছরে জমা দেওয়ার অংশ নিয়ে।"
+        },
+        "my": {
+          "prompt": "နောက်ဘဏ္ဍာရေးနှစ်ရဲ့ ခေါ်ယူမှုအကြောင်း မဟုတ်ဘဲ ဒီဘဏ္ဍာရေးနှစ်အတွင်း ပေးသွင်းရမယ့် အပိုင်းအကြောင်းပါ။"
+        },
+        "zh": {
+          "prompt": "我说的是本财年内应缴的款项，而不是下一财年的招募。"
+        },
+        "zh2": {
+          "prompt": "我說的是本財年內應繳的款項，而不是下一財年的招募。"
+        }
+      }
     },
     {
       "id": "N2-V-F-0053",
@@ -1291,7 +3122,42 @@
       "targetId": "n2-v-21",
       "formedWord": "緊張感",
       "vocabId": "n2-v-21",
-      "prompt": "合図を待つ舞台袖には、静かだが張り詰めた緊張〔　〕が漂っていた。"
+      "prompt": "合図を待つ舞台袖には、静かだが張り詰めた緊張〔　〕が漂っていた。",
+      "i18n": {
+        "en": {
+          "prompt": "A quiet but taut sense of tension hung in the wings as everyone waited for the cue."
+        },
+        "ne": {
+          "prompt": "सङ्केत पर्खिरहेको मञ्चको छेउमा शान्त तर तनावपूर्ण वातावरण थियो।"
+        },
+        "vi": {
+          "prompt": "Trong cánh gà, khi mọi người chờ tín hiệu, không khí yên lặng nhưng đầy căng thẳng."
+        },
+        "ko": {
+          "prompt": "신호를 기다리는 무대 옆에는 조용하지만 팽팽한 긴장감이 감돌았다."
+        },
+        "id": {
+          "prompt": "Di sisi panggung, suasana hening tetapi tegang ketika semua menunggu aba-aba."
+        },
+        "th": {
+          "prompt": "บริเวณปีกเวทีขณะรอสัญญาณ แม้จะเงียบแต่ก็อบอวลด้วยความตึงเครียด"
+        },
+        "hi": {
+          "prompt": "संकेत की प्रतीक्षा कर रहे मंच के पार्श्व में सन्नाटा था, लेकिन तनाव साफ़ महसूस हो रहा था।"
+        },
+        "bn": {
+          "prompt": "সংকেতের অপেক্ষায় মঞ্চের পাশটা নিস্তব্ধ ছিল, অথচ সেখানে টানটান উত্তেজনা অনুভূত হচ্ছিল।"
+        },
+        "my": {
+          "prompt": "အချက်ပြတာကို စောင့်နေတဲ့ ဇာတ်စင်ဘေးမှာ တိတ်ဆိတ်ပေမဲ့ တင်းမာနေတဲ့ ခံစားချက် လွှမ်းမိုးနေပါတယ်။"
+        },
+        "zh": {
+          "prompt": "等待信号的舞台侧翼一片安静，却弥漫着紧张的气氛。"
+        },
+        "zh2": {
+          "prompt": "等待訊號的舞臺側翼一片安靜，卻瀰漫著緊張的氣氛。"
+        }
+      }
     },
     {
       "id": "N2-V-F-0054",
@@ -1316,7 +3182,42 @@
       "targetId": "n2-v-54",
       "formedWord": "設計図集",
       "vocabId": "n2-v-54",
-      "prompt": "時代の異なる図面を一冊にまとめた設計図〔　〕を出版した。"
+      "prompt": "時代の異なる図面を一冊にまとめた設計図〔　〕を出版した。",
+      "i18n": {
+        "en": {
+          "prompt": "We published a collection of design drawings from different periods in a single volume."
+        },
+        "ne": {
+          "prompt": "फरक समयका डिजाइन नक्साहरू एउटै पुस्तकमा समेटेर प्रकाशित गर्‍यौँ।"
+        },
+        "vi": {
+          "prompt": "Chúng tôi xuất bản một tuyển tập bản vẽ thiết kế từ nhiều thời kỳ trong cùng một cuốn sách."
+        },
+        "ko": {
+          "prompt": "시대가 다른 도면을 한 권에 모은 설계 도면집을 출판했다."
+        },
+        "id": {
+          "prompt": "Kami menerbitkan kumpulan gambar rancangan dari berbagai zaman dalam satu jilid."
+        },
+        "th": {
+          "prompt": "เราตีพิมพ์หนังสือรวมแบบออกแบบจากหลายยุคไว้ในเล่มเดียว"
+        },
+        "hi": {
+          "prompt": "हमने अलग-अलग दौर के डिज़ाइन रेखाचित्रों का संग्रह एक ही पुस्तक में प्रकाशित किया।"
+        },
+        "bn": {
+          "prompt": "ভিন্ন সময়ের নকশাচিত্র এক খণ্ডে সংকলন করে প্রকাশ করলাম।"
+        },
+        "my": {
+          "prompt": "ခေတ်အမျိုးမျိုးက ဒီဇိုင်းပုံကြမ်းတွေကို တစ်အုပ်ထဲ စုစည်းပြီး ထုတ်ဝေခဲ့ပါတယ်။"
+        },
+        "zh": {
+          "prompt": "我们把不同时期的图纸汇编成一本设计图集出版。"
+        },
+        "zh2": {
+          "prompt": "我們把不同時期的圖紙彙編成一本設計圖集出版。"
+        }
+      }
     },
     {
       "id": "N2-V-F-0055",
@@ -1341,7 +3242,42 @@
       "targetId": "n2-v-608",
       "formedWord": "高温",
       "vocabId": "n2-v-608",
-      "prompt": "菌を減らすため、通常よりずっと〔　〕温で短時間処理する。"
+      "prompt": "菌を減らすため、通常よりずっと〔　〕温で短時間処理する。",
+      "i18n": {
+        "en": {
+          "prompt": "To reduce bacteria, process it briefly at a much higher temperature than usual."
+        },
+        "ne": {
+          "prompt": "जीवाणु कम गर्न सामान्यभन्दा निकै उच्च तापक्रममा छोटो समय प्रशोधन गर्नुहोस्।"
+        },
+        "vi": {
+          "prompt": "Để giảm lượng vi khuẩn, hãy xử lý trong thời gian ngắn ở nhiệt độ cao hơn bình thường nhiều."
+        },
+        "ko": {
+          "prompt": "균을 줄이기 위해 평소보다 훨씬 높은 온도에서 짧은 시간 처리한다."
+        },
+        "id": {
+          "prompt": "Untuk mengurangi bakteri, proses sebentar pada suhu yang jauh lebih tinggi dari biasanya."
+        },
+        "th": {
+          "prompt": "เพื่อลดเชื้อ ให้นำไปผ่านกระบวนการเป็นเวลาสั้น ๆ ที่อุณหภูมิสูงกว่าปกติมาก"
+        },
+        "hi": {
+          "prompt": "जीवाणु कम करने के लिए इसे सामान्य से कहीं अधिक तापमान पर थोड़ी देर संसाधित करें।"
+        },
+        "bn": {
+          "prompt": "জীবাণু কমাতে স্বাভাবিকের তুলনায় অনেক বেশি তাপমাত্রায় অল্প সময় প্রক্রিয়াজাত করুন।"
+        },
+        "my": {
+          "prompt": "ပိုးမွှား လျော့နည်းစေဖို့ ပုံမှန်ထက် အများကြီးမြင့်တဲ့ အပူချိန်မှာ အချိန်တိုအတွင်း ပြုပြင်ပေးပါတယ်။"
+        },
+        "zh": {
+          "prompt": "为了减少细菌，要在远高于通常温度的条件下进行短时间处理。"
+        },
+        "zh2": {
+          "prompt": "為了減少細菌，要在遠高於通常溫度的條件下進行短時間處理。"
+        }
+      }
     },
     {
       "id": "N2-V-F-0056",
@@ -1366,7 +3302,42 @@
       "targetId": "n2-v-14",
       "formedWord": "営業時間外",
       "vocabId": "n2-v-14",
-      "prompt": "開店前と閉店後は、営業時間〔　〕専用のフォームで受け付けます。"
+      "prompt": "開店前と閉店後は、営業時間〔　〕専用のフォームで受け付けます。",
+      "i18n": {
+        "en": {
+          "prompt": "Before we open and after we close, we accept requests through a form for submissions outside business hours."
+        },
+        "ne": {
+          "prompt": "खोल्नुअघि र बन्द गरेपछि कार्यालय समयभन्दा बाहिरका लागि छुट्टै फारामबाट अनुरोध लिन्छौँ।"
+        },
+        "vi": {
+          "prompt": "Trước giờ mở cửa và sau giờ đóng cửa, chúng tôi tiếp nhận yêu cầu qua mẫu dành riêng cho ngoài giờ làm việc."
+        },
+        "ko": {
+          "prompt": "개점 전과 폐점 후에는 영업시간 외 전용 양식으로 접수합니다."
+        },
+        "id": {
+          "prompt": "Sebelum buka dan setelah tutup, kami menerima permohonan melalui formulir khusus di luar jam operasional."
+        },
+        "th": {
+          "prompt": "ก่อนเปิดและหลังปิดร้าน เรารับเรื่องผ่านแบบฟอร์มสำหรับนอกเวลาทำการโดยเฉพาะ"
+        },
+        "hi": {
+          "prompt": "खुलने से पहले और बंद होने के बाद अनुरोध, कामकाज के समय के बाहर के लिए बने अलग फ़ॉर्म से स्वीकार किए जाते हैं।"
+        },
+        "bn": {
+          "prompt": "খোলার আগে ও বন্ধের পরে কর্মঘণ্টার বাইরের জন্য নির্দিষ্ট ফর্মে আবেদন গ্রহণ করি।"
+        },
+        "my": {
+          "prompt": "ဆိုင်မဖွင့်ခင်နဲ့ ပိတ်ပြီးနောက်မှာ ဆိုင်ဖွင့်ချိန်ပြင်ပအတွက် သီးသန့်ဖောင်နဲ့ လက်ခံပါတယ်။"
+        },
+        "zh": {
+          "prompt": "开店前和打烊后，请通过营业时间外的专用表单提交。"
+        },
+        "zh2": {
+          "prompt": "開店前和打烊後，請透過營業時間外的專用表單提交。"
+        }
+      }
     },
     {
       "id": "N2-V-F-0057",
@@ -1391,7 +3362,42 @@
       "targetId": "n2-v-28",
       "formedWord": "海運業",
       "vocabId": "n2-v-28",
-      "prompt": "この会社は海運〔　〕を始め、海外の港にも事務所を開いた。"
+      "prompt": "この会社は海運〔　〕を始め、海外の港にも事務所を開いた。",
+      "i18n": {
+        "en": {
+          "prompt": "The company entered the shipping business and opened offices at overseas ports."
+        },
+        "ne": {
+          "prompt": "यस कम्पनीले समुद्री ढुवानी व्यवसाय सुरु गर्‍यो र विदेशी बन्दरगाहहरूमा पनि कार्यालय खोल्यो।"
+        },
+        "vi": {
+          "prompt": "Công ty bắt đầu kinh doanh vận tải biển và mở văn phòng tại cảng ở nước ngoài."
+        },
+        "ko": {
+          "prompt": "이 회사는 해운업을 시작하고 해외 항구에도 사무소를 열었다."
+        },
+        "id": {
+          "prompt": "Perusahaan ini memasuki usaha pelayaran dan juga membuka kantor di pelabuhan luar negeri."
+        },
+        "th": {
+          "prompt": "บริษัทนี้เริ่มทำธุรกิจขนส่งทางทะเล และยังเปิดสำนักงานตามท่าเรือในต่างประเทศด้วย"
+        },
+        "hi": {
+          "prompt": "कंपनी ने समुद्री परिवहन का व्यवसाय शुरू किया और विदेशी बंदरगाहों पर भी कार्यालय खोले।"
+        },
+        "bn": {
+          "prompt": "কোম্পানিটি সামুদ্রিক পরিবহন ব্যবসা শুরু করে বিদেশের বন্দরেও কার্যালয় খুলেছে।"
+        },
+        "my": {
+          "prompt": "ဒီကုမ္ပဏီက ပင်လယ်ရေကြောင်း သယ်ယူပို့ဆောင်ရေးလုပ်ငန်းကို စတင်ပြီး နိုင်ငံခြားဆိပ်ကမ်းတွေမှာလည်း ရုံးခန်းဖွင့်ခဲ့ပါတယ်။"
+        },
+        "zh": {
+          "prompt": "这家公司开始经营海运业，并在海外港口也设立了办事处。"
+        },
+        "zh2": {
+          "prompt": "這家公司開始經營海運業，並在海外港口也設立了辦事處。"
+        }
+      }
     },
     {
       "id": "N2-V-F-0058",
@@ -1416,7 +3422,42 @@
       "targetId": "n2-v-695",
       "formedWord": "再建",
       "vocabId": "n2-v-695",
-      "prompt": "火事でなくなった元の劇場を、同じ跡地に〔　〕建する計画が決まった。"
+      "prompt": "火事でなくなった元の劇場を、同じ跡地に〔　〕建する計画が決まった。",
+      "i18n": {
+        "en": {
+          "prompt": "A plan was approved to rebuild the original theater, which was destroyed by fire, on the same site."
+        },
+        "ne": {
+          "prompt": "आगलागीमा नष्ट भएको पुरानो रङ्गमञ्चलाई त्यही ठाउँमा पुनर्निर्माण गर्ने योजना तय भयो।"
+        },
+        "vi": {
+          "prompt": "Phương án xây lại nhà hát cũ bị cháy ngay trên khu đất cũ đã được chốt."
+        },
+        "ko": {
+          "prompt": "화재로 사라진 옛 극장을 같은 터에 다시 짓기로 계획이 확정되었다."
+        },
+        "id": {
+          "prompt": "Rencana membangun kembali teater lama yang musnah akibat kebakaran di lokasi yang sama telah ditetapkan."
+        },
+        "th": {
+          "prompt": "ได้ข้อสรุปว่าจะสร้างโรงละครเดิมที่ถูกไฟไหม้ขึ้นใหม่บนพื้นที่เดิม"
+        },
+        "hi": {
+          "prompt": "आग में नष्ट हुए पुराने थिएटर को उसी जगह फिर से बनाने की योजना तय हो गई।"
+        },
+        "bn": {
+          "prompt": "আগুনে পুড়ে যাওয়া পুরোনো থিয়েটারটি একই জায়গায় আবার গড়ে তোলার পরিকল্পনা চূড়ান্ত হলো।"
+        },
+        "my": {
+          "prompt": "မီးလောင်ပျက်စီးသွားတဲ့ မူလဇာတ်ရုံကို နေရာဟောင်းမှာပဲ ပြန်လည်ဆောက်လုပ်ဖို့ အစီအစဉ် ဆုံးဖြတ်ပြီးပါပြီ။"
+        },
+        "zh": {
+          "prompt": "原剧院毁于火灾，现已确定在原址重建。"
+        },
+        "zh2": {
+          "prompt": "原劇院毀於火災，現已確定在原址重建。"
+        }
+      }
     },
     {
       "id": "N2-V-F-0059",
@@ -1441,7 +3482,42 @@
       "targetId": "n2-v-1124",
       "formedWord": "脱線",
       "vocabId": "n2-v-1124",
-      "prompt": "車輪が線路から外れ、運転士は列車が〔　〕線したと知らせた。"
+      "prompt": "車輪が線路から外れ、運転士は列車が〔　〕線したと知らせた。",
+      "i18n": {
+        "en": {
+          "prompt": "The wheels came off the tracks, and the driver reported that the train had derailed."
+        },
+        "ne": {
+          "prompt": "पाङ्ग्रा पटरीबाट छुटेपछि चालकले रेल पटरीबाट उत्रिएको खबर दिए।"
+        },
+        "vi": {
+          "prompt": "Bánh xe trật khỏi đường ray, và lái tàu báo rằng đoàn tàu đã bị trật bánh."
+        },
+        "ko": {
+          "prompt": "바퀴가 선로에서 벗어나자 기관사가 열차가 탈선했다고 알렸다."
+        },
+        "id": {
+          "prompt": "Roda keluar dari rel dan masinis melaporkan bahwa kereta telah anjlok."
+        },
+        "th": {
+          "prompt": "ล้อหลุดออกจากราง คนขับจึงแจ้งว่ารถไฟตกราง"
+        },
+        "hi": {
+          "prompt": "पहिए पटरी से उतर गए और चालक ने सूचना दी कि ट्रेन पटरी से उतर गई है।"
+        },
+        "bn": {
+          "prompt": "চাকা রেললাইন থেকে সরে গেলে চালক জানালেন, ট্রেনটি লাইনচ্যুত হয়েছে।"
+        },
+        "my": {
+          "prompt": "ဘီးတွေ သံလမ်းပေါ်ကနေ ချော်ထွက်သွားပြီး ရထားလမ်းချော်ကြောင်း ယာဉ်မောင်းက အကြောင်းကြားခဲ့ပါတယ်။"
+        },
+        "zh": {
+          "prompt": "车轮脱离轨道，司机报告列车已经脱轨。"
+        },
+        "zh2": {
+          "prompt": "車輪脫離軌道，司機報告列車已經脫軌。"
+        }
+      }
     },
     {
       "id": "N2-V-F-0060",
@@ -1466,7 +3542,42 @@
       "targetId": "n2-v-696",
       "formedWord": "最小",
       "vocabId": "n2-v-696",
-      "prompt": "借りる土地を一覧表で比べ、急いで整備を終えるため〔　〕小の区画から工事を始めた。"
+      "prompt": "借りる土地を一覧表で比べ、急いで整備を終えるため〔　〕小の区画から工事を始めた。",
+      "i18n": {
+        "en": {
+          "prompt": "We compared the land available for rent on a list and began work on the smallest plot so we could finish developing it quickly."
+        },
+        "ne": {
+          "prompt": "भाडामा लिन सकिने जग्गाहरू सूचीमा तुलना गरेर छिटो तयारी पूरा गर्न सबैभन्दा सानो खण्डबाट काम सुरु गर्‍यौँ।"
+        },
+        "vi": {
+          "prompt": "Chúng tôi so sánh các lô đất định thuê trong danh sách rồi thi công từ lô nhỏ nhất để sớm hoàn tất việc cải tạo."
+        },
+        "ko": {
+          "prompt": "임차할 땅을 목록에서 비교하고 정비를 서둘러 끝내기 위해 가장 작은 구역부터 공사를 시작했다."
+        },
+        "id": {
+          "prompt": "Kami membandingkan lahan yang akan disewa dalam daftar, lalu mulai mengerjakan petak terkecil agar penataannya cepat selesai."
+        },
+        "th": {
+          "prompt": "เราเปรียบเทียบที่ดินที่จะเช่าจากตาราง แล้วเริ่มงานที่แปลงเล็กที่สุดเพื่อให้ปรับพื้นที่เสร็จเร็ว"
+        },
+        "hi": {
+          "prompt": "किराए पर लेने वाली ज़मीन की सूची में तुलना की और तैयारी जल्दी पूरी करने के लिए सबसे छोटे भूखंड से काम शुरू किया।"
+        },
+        "bn": {
+          "prompt": "ভাড়া নেওয়ার জমিগুলো তালিকায় তুলনা করে দ্রুত প্রস্তুতি শেষ করতে সবচেয়ে ছোট খণ্ডে কাজ শুরু করলাম।"
+        },
+        "my": {
+          "prompt": "ငှားမယ့် မြေကွက်တွေကို စာရင်းထဲမှာ နှိုင်းယှဉ်ပြီး ပြင်ဆင်မှု မြန်မြန်ပြီးဖို့ အငယ်ဆုံး မြေကွက်ကနေ ဆောက်လုပ်ရေး စတင်ခဲ့ပါတယ်။"
+        },
+        "zh": {
+          "prompt": "我们在清单上比较拟租用的地块，为了尽快完成整备，从最小的一块开始施工。"
+        },
+        "zh2": {
+          "prompt": "我們在清單上比較擬租用的地塊，為了儘快完成整備，從最小的一塊開始施工。"
+        }
+      }
     },
     {
       "id": "N2-V-F-0061",
@@ -1491,7 +3602,42 @@
       "targetId": "n2-v-35",
       "formedWord": "生活圏",
       "vocabId": "n2-v-35",
-      "prompt": "新しい駅ができて通勤先が増え、私たちの生活〔　〕は隣の市まで広がった。"
+      "prompt": "新しい駅ができて通勤先が増え、私たちの生活〔　〕は隣の市まで広がった。",
+      "i18n": {
+        "en": {
+          "prompt": "The new station gave us more places to commute to, and the area where we go about our daily lives expanded as far as the neighboring city."
+        },
+        "ne": {
+          "prompt": "नयाँ स्टेसन बनेपछि काममा जान सकिने ठाउँ बढे र हाम्रो दैनिक आउजाउको क्षेत्र छिमेकी सहरसम्म फैलियो।"
+        },
+        "vi": {
+          "prompt": "Nhà ga mới mở giúp chúng tôi có thêm nơi có thể đi làm, và phạm vi sinh hoạt mở rộng tới thành phố bên cạnh."
+        },
+        "ko": {
+          "prompt": "새 역이 생겨 통근할 수 있는 곳이 늘면서 우리 생활권이 이웃 도시까지 넓어졌다."
+        },
+        "id": {
+          "prompt": "Stasiun baru menambah tempat kerja yang bisa dijangkau, dan wilayah kegiatan sehari-hari kami meluas sampai ke kota tetangga."
+        },
+        "th": {
+          "prompt": "เมื่อมีสถานีใหม่ เราก็เดินทางไปทำงานได้หลายที่ขึ้น และเขตการใช้ชีวิตประจำวันขยายไปถึงเมืองข้างเคียง"
+        },
+        "hi": {
+          "prompt": "नया स्टेशन बनने से आने-जाने के लिए काम की जगहें बढ़ीं और हमारा रोज़मर्रा का दायरा पड़ोसी शहर तक फैल गया।"
+        },
+        "bn": {
+          "prompt": "নতুন স্টেশন হওয়ায় যাতায়াত করে কাজ করা যায় এমন জায়গা বেড়েছে, আর আমাদের দৈনন্দিন জীবনযাপনের পরিসর পাশের শহর পর্যন্ত বিস্তৃত হয়েছে।"
+        },
+        "my": {
+          "prompt": "ဘူတာအသစ်ဖွင့်ပြီး သွားအလုပ်လုပ်နိုင်တဲ့နေရာတွေ ပိုများလာကာ ကျွန်တော်တို့ နေ့စဉ်သွားလာရာနယ်ပယ်က အိမ်နီးချင်းမြို့အထိ ကျယ်လာပါတယ်။"
+        },
+        "zh": {
+          "prompt": "新车站落成后，可以通勤前往的地方更多了，我们的生活圈扩展到了邻市。"
+        },
+        "zh2": {
+          "prompt": "新車站落成後，可以通勤前往的地方更多了，我們的生活圈擴充套件到了鄰市。"
+        }
+      }
     },
     {
       "id": "N2-V-F-0062",
@@ -1516,7 +3662,42 @@
       "targetId": "n2-v-1026",
       "formedWord": "前任",
       "vocabId": "n2-v-1026",
-      "prompt": "新しい担当に替わった私に、去年までの〔　〕任者が仕事の内容を教えてくれた。"
+      "prompt": "新しい担当に替わった私に、去年までの〔　〕任者が仕事の内容を教えてくれた。",
+      "i18n": {
+        "en": {
+          "prompt": "After I took over the assignment, my predecessor, who had been in charge until last year, explained the work to me."
+        },
+        "ne": {
+          "prompt": "मैले कामको नयाँ जिम्मेवारी सम्हालेपछि गत वर्षसम्म जिम्मा लिएका पूर्ववर्तीले त्यसको विवरण बताए।"
+        },
+        "vi": {
+          "prompt": "Khi tôi mới tiếp nhận công việc, người tiền nhiệm phụ trách đến năm ngoái đã giải thích nội dung công việc cho tôi."
+        },
+        "ko": {
+          "prompt": "새로 담당하게 된 나에게 작년까지 그 일을 맡았던 전임자가 업무 내용을 설명해 주었다."
+        },
+        "id": {
+          "prompt": "Ketika saya baru mengambil alih tugas, pendahulu saya yang bertugas sampai tahun lalu menjelaskan pekerjaannya kepada saya."
+        },
+        "th": {
+          "prompt": "เมื่อฉันมารับหน้าที่ใหม่ ผู้รับผิดชอบคนก่อนที่ทำงานนี้จนถึงปีที่แล้วได้อธิบายรายละเอียดงานให้ฟัง"
+        },
+        "hi": {
+          "prompt": "मुझे नई ज़िम्मेदारी मिलने पर पिछले साल तक यह काम सँभालने वाले मेरे पूर्ववर्ती ने काम की जानकारी दी।"
+        },
+        "bn": {
+          "prompt": "আমি নতুন দায়িত্ব নেওয়ার পর গত বছর পর্যন্ত দায়িত্বে থাকা পূর্বসূরি আমাকে কাজের বিবরণ বুঝিয়ে দিলেন।"
+        },
+        "my": {
+          "prompt": "တာဝန်ကို အသစ်လွှဲယူလိုက်တဲ့ ကျွန်တော့်ကို ပြီးခဲ့တဲ့နှစ်အထိ တာဝန်ယူခဲ့သူက အလုပ်အကြောင်း ရှင်းပြပေးခဲ့ပါတယ်။"
+        },
+        "zh": {
+          "prompt": "我刚接手这项工作，负责到去年的前任给我介绍了工作内容。"
+        },
+        "zh2": {
+          "prompt": "我剛接手這項工作，負責到去年的前任給我介紹了工作內容。"
+        }
+      }
     },
     {
       "id": "N2-V-F-0063",
@@ -1541,7 +3722,42 @@
       "targetId": "n2-v-1135",
       "formedWord": "短時間",
       "vocabId": "n2-v-1135",
-      "prompt": "この作業は何時間も続けず、〔　〕時間で終える必要がある。"
+      "prompt": "この作業は何時間も続けず、〔　〕時間で終える必要がある。",
+      "i18n": {
+        "en": {
+          "prompt": "This task needs to be completed in a short time rather than continued for hours."
+        },
+        "ne": {
+          "prompt": "यो काम घण्टौँ नगरी छोटो समयमै सक्नुपर्छ।"
+        },
+        "vi": {
+          "prompt": "Công việc này cần hoàn thành trong thời gian ngắn, không thể kéo dài hàng giờ."
+        },
+        "ko": {
+          "prompt": "이 작업은 몇 시간씩 계속하지 말고 짧은 시간 안에 끝내야 한다."
+        },
+        "id": {
+          "prompt": "Pekerjaan ini harus diselesaikan dalam waktu singkat dan tidak boleh berlanjut berjam-jam."
+        },
+        "th": {
+          "prompt": "ต้องทำงานนี้ให้เสร็จในเวลาสั้น ๆ อย่าทำต่อเนื่องหลายชั่วโมง"
+        },
+        "hi": {
+          "prompt": "यह काम घंटों जारी रखने के बजाय थोड़े समय में पूरा करना ज़रूरी है।"
+        },
+        "bn": {
+          "prompt": "কাজটি ঘণ্টার পর ঘণ্টা না চালিয়ে অল্প সময়ের মধ্যে শেষ করতে হবে।"
+        },
+        "my": {
+          "prompt": "ဒီအလုပ်ကို နာရီပေါင်းများစွာ မလုပ်ဘဲ အချိန်တိုအတွင်း ပြီးအောင် လုပ်ဖို့ လိုပါတယ်။"
+        },
+        "zh": {
+          "prompt": "这项工作不要持续数小时，必须在短时间内完成。"
+        },
+        "zh2": {
+          "prompt": "這項工作不要持續數小時，必須在短時間內完成。"
+        }
+      }
     },
     {
       "id": "N2-V-F-0064",
@@ -1566,7 +3782,42 @@
       "targetId": "n2-v-1724",
       "formedWord": "未満",
       "vocabId": "n2-v-1724",
-      "prompt": "会員登録は十五歳になる前まで受け付け、十五歳〔　〕満と表示する。"
+      "prompt": "会員登録は十五歳になる前まで受け付け、十五歳〔　〕満と表示する。",
+      "i18n": {
+        "en": {
+          "prompt": "We accept registrations before applicants turn fifteen and list the requirement as “under fifteen.”"
+        },
+        "ne": {
+          "prompt": "पन्ध्र वर्ष पुग्नुअघिसम्म सदस्यता आवेदन स्वीकार गरिन्छ र मापदण्डमा “पन्ध्र वर्षभन्दा कम” लेखिन्छ।"
+        },
+        "vi": {
+          "prompt": "Đơn đăng ký hội viên chỉ được nhận trước khi người đăng ký tròn mười lăm tuổi, nên điều kiện ghi là “dưới mười lăm tuổi”."
+        },
+        "ko": {
+          "prompt": "회원 등록은 열다섯 살이 되기 전까지 받으며, 조건은 ‘열다섯 살 미만’이라고 표시한다."
+        },
+        "id": {
+          "prompt": "Pendaftaran anggota diterima sebelum pendaftar berusia lima belas tahun, dan syaratnya dicantumkan sebagai “di bawah lima belas tahun”."
+        },
+        "th": {
+          "prompt": "รับสมัครสมาชิกจนถึงก่อนอายุครบสิบห้าปี และระบุเงื่อนไขว่า «อายุต่ำกว่าสิบห้าปี»"
+        },
+        "hi": {
+          "prompt": "सदस्यता के लिए आवेदन पंद्रह साल की उम्र पूरी होने से पहले तक लिए जाते हैं। शर्त में “पंद्रह साल से कम” लिखा जाता है।"
+        },
+        "bn": {
+          "prompt": "পনেরো বছর পূর্ণ হওয়ার আগ পর্যন্ত সদস্যপদের আবেদন গ্রহণ করা হয়। শর্তে লেখা হয় ‘পনেরো বছরের কম বয়স’।"
+        },
+        "my": {
+          "prompt": "အသင်းဝင်စာရင်းသွင်းတာကို ဆယ့်ငါးနှစ် မပြည့်ခင်အထိ လက်ခံပြီး «ဆယ့်ငါးနှစ်အောက်» လို့ ဖော်ပြထားပါတယ်။"
+        },
+        "zh": {
+          "prompt": "会员登记只接受未满十五岁的人申请，因此标注为“未满十五岁”。"
+        },
+        "zh2": {
+          "prompt": "會員登記只接受未滿十五歲的人申請，因此標註為“未滿十五歲”。"
+        }
+      }
     },
     {
       "id": "N2-V-F-0065",
@@ -1591,7 +3842,42 @@
       "targetId": "n2-v-104",
       "formedWord": "十年振り",
       "vocabId": "n2-v-104",
-      "prompt": "閉店した店が、最後に営業した春からちょうど十年〔　〕に開いた。"
+      "prompt": "閉店した店が、最後に営業した春からちょうど十年〔　〕に開いた。",
+      "i18n": {
+        "en": {
+          "prompt": "The shop reopened exactly ten years after the spring it last did business."
+        },
+        "ne": {
+          "prompt": "बन्द भएको पसल अन्तिमपटक खुलेको वसन्तदेखि ठ्याक्कै दस वर्षपछि फेरि खुल्यो।"
+        },
+        "vi": {
+          "prompt": "Cửa hàng đã đóng cửa nay mở lại, đúng mười năm kể từ mùa xuân cuối cùng còn hoạt động."
+        },
+        "ko": {
+          "prompt": "문을 닫았던 가게가 마지막으로 영업한 봄으로부터 꼭 10년 만에 다시 문을 열었다."
+        },
+        "id": {
+          "prompt": "Toko yang sempat tutup itu buka kembali, tepat sepuluh tahun setelah musim semi terakhir saat beroperasi."
+        },
+        "th": {
+          "prompt": "ร้านที่ปิดไปเปิดใหม่อีกครั้ง พอดีสิบปีนับจากฤดูใบไม้ผลิที่เปิดกิจการครั้งสุดท้าย"
+        },
+        "hi": {
+          "prompt": "बंद हो चुकी दुकान आख़िरी बार कारोबार वाले वसंत के ठीक दस साल बाद फिर खुली।"
+        },
+        "bn": {
+          "prompt": "বন্ধ হয়ে যাওয়া দোকানটি শেষবার ব্যবসা করা বসন্তের ঠিক দশ বছর পর আবার খুলল।"
+        },
+        "my": {
+          "prompt": "ပိတ်သွားတဲ့ဆိုင်က နောက်ဆုံး ဖွင့်ခဲ့တဲ့ နွေဦးကနေ ဆယ်နှစ်တိတိကြာပြီး ပြန်ဖွင့်ခဲ့ပါတယ်။"
+        },
+        "zh": {
+          "prompt": "这家关门的店从最后营业的那个春天算起，时隔整整十年重新开张。"
+        },
+        "zh2": {
+          "prompt": "這家關門的店從最後營業的那個春天算起，時隔整整十年重新開張。"
+        }
+      }
     },
     {
       "id": "N2-V-F-0066",
@@ -1616,7 +3902,42 @@
       "targetId": "n2-v-80",
       "formedWord": "見本帳",
       "vocabId": "n2-v-80",
-      "prompt": "印刷所には使える紙を一枚ずつ綴じた紙の見本〔　〕がある。"
+      "prompt": "印刷所には使える紙を一枚ずつ綴じた紙の見本〔　〕がある。",
+      "i18n": {
+        "en": {
+          "prompt": "The print shop has a sample book with one sheet of each type of paper it can use."
+        },
+        "ne": {
+          "prompt": "छापाखानामा प्रयोग गर्न मिल्ने हरेक प्रकारको कागजको एक-एक पाना बाँधिएको नमुना पुस्तिका छ।"
+        },
+        "vi": {
+          "prompt": "Nhà in có quyển mẫu giấy, đóng mỗi loại giấy có thể sử dụng thành từng tờ."
+        },
+        "ko": {
+          "prompt": "인쇄소에는 사용할 수 있는 종이를 한 장씩 묶어 만든 종이 견본 책자가 있다."
+        },
+        "id": {
+          "prompt": "Percetakan itu punya buku contoh yang menjilid satu lembar dari setiap jenis kertas yang bisa dipakai."
+        },
+        "th": {
+          "prompt": "โรงพิมพ์มีสมุดตัวอย่างกระดาษที่เย็บรวมกระดาษแต่ละชนิดที่ใช้ได้ไว้อย่างละหนึ่งแผ่น"
+        },
+        "hi": {
+          "prompt": "छापाखाने में एक नमूना पुस्तिका है, जिसमें उपयोग किए जा सकने वाले हर प्रकार के कागज़ का एक-एक पन्ना बँधा है।"
+        },
+        "bn": {
+          "prompt": "ছাপাখানায় ব্যবহারযোগ্য প্রতিটি ধরনের কাগজের একটি করে পাতা বাঁধাই করা নমুনা বই আছে।"
+        },
+        "my": {
+          "prompt": "ပုံနှိပ်တိုက်မှာ အသုံးပြုနိုင်တဲ့ စက္ကူအမျိုးအစားတိုင်းက တစ်ရွက်စီ ချုပ်ထားတဲ့ စက္ကူနမူနာစာအုပ် ရှိပါတယ်။"
+        },
+        "zh": {
+          "prompt": "印刷厂有一本纸张样本册，装订了每种可用纸张各一张。"
+        },
+        "zh2": {
+          "prompt": "印刷廠有一本紙張樣本冊，裝訂了每種可用紙張各一張。"
+        }
+      }
     },
     {
       "id": "N2-V-F-0067",
@@ -1641,7 +3962,42 @@
       "targetId": "n2-v-1233",
       "formedWord": "低気圧",
       "vocabId": "n2-v-1233",
-      "prompt": "等圧線が渦を描き、発達した〔　〕気圧の通過に備えてフェリーが運休した。"
+      "prompt": "等圧線が渦を描き、発達した〔　〕気圧の通過に備えてフェリーが運休した。",
+      "i18n": {
+        "en": {
+          "prompt": "The isobars formed a spiral, and ferry services were suspended in preparation for a well-developed low-pressure system passing through."
+        },
+        "ne": {
+          "prompt": "समदाब रेखाहरू घुमाउरो आकारमा देखिए। तीव्र भएको न्यूनचापीय प्रणाली पार हुने तयारीस्वरूप फेरी सेवा रोकियो।"
+        },
+        "vi": {
+          "prompt": "Các đường đẳng áp tạo thành vòng xoáy. Phà tạm ngừng chạy để đề phòng một vùng áp thấp đã mạnh lên đi qua."
+        },
+        "ko": {
+          "prompt": "등압선이 소용돌이 모양을 이루자 발달한 저기압의 통과에 대비해 여객선 운항을 중단했다."
+        },
+        "id": {
+          "prompt": "Garis isobar membentuk pusaran. Layanan feri dihentikan untuk mengantisipasi lewatnya sistem tekanan rendah yang telah menguat."
+        },
+        "th": {
+          "prompt": "เส้นความกดอากาศเท่าวนเป็นเกลียว เรือเฟอร์รีจึงหยุดให้บริการเพื่อเตรียมรับบริเวณความกดอากาศต่ำที่มีกำลังแรงขึ้น"
+        },
+        "hi": {
+          "prompt": "समदाब रेखाएँ सर्पिल आकार में दिखीं और मज़बूत हो चुके निम्न दबाव तंत्र के गुज़रने की तैयारी में फ़ेरी सेवा रोक दी गई।"
+        },
+        "bn": {
+          "prompt": "সমচাপ রেখাগুলো সর্পিল আকার নিয়েছিল। শক্তিশালী হয়ে ওঠা নিম্নচাপটি অতিক্রম করার আগে ফেরি চলাচল বন্ধ রাখা হলো।"
+        },
+        "my": {
+          "prompt": "လေဖိအားတူမျဉ်းတွေက ဝဲပုံသဏ္ဌာန် ဖြစ်လာပြီး အားကောင်းလာတဲ့ လေဖိအားနည်းရပ်ဝန်း ဖြတ်သန်းမယ့်အတွက် ကူးတို့သင်္ဘော ပြေးဆွဲမှုကို ရပ်နားခဲ့ပါတယ်။"
+        },
+        "zh": {
+          "prompt": "等压线呈旋涡状。为应对已增强的低气压系统过境，渡轮暂停运营。"
+        },
+        "zh2": {
+          "prompt": "等壓線呈旋渦狀。為應對已增強的低氣壓系統過境，渡輪暫停運營。"
+        }
+      }
     },
     {
       "id": "N2-V-F-0068",
@@ -1666,7 +4022,42 @@
       "targetId": "n2-v-1735",
       "formedWord": "無数",
       "vocabId": "n2-v-1735",
-      "prompt": "海岸には数え切れないほど、〔　〕数の小さな穴があった。"
+      "prompt": "海岸には数え切れないほど、〔　〕数の小さな穴があった。",
+      "i18n": {
+        "en": {
+          "prompt": "There were countless tiny holes along the shore."
+        },
+        "ne": {
+          "prompt": "समुद्री किनारमा गन्नै नसकिने गरी असङ्ख्य साना प्वाल थिए।"
+        },
+        "vi": {
+          "prompt": "Trên bờ biển có vô số lỗ nhỏ, không thể đếm xuể."
+        },
+        "ko": {
+          "prompt": "해안에는 셀 수 없을 만큼 무수히 많은 작은 구멍이 있었다."
+        },
+        "id": {
+          "prompt": "Di pantai terdapat lubang-lubang kecil yang tak terhitung jumlahnya."
+        },
+        "th": {
+          "prompt": "ชายฝั่งมีรูเล็ก ๆ มากมายนับไม่ถ้วน"
+        },
+        "hi": {
+          "prompt": "समुद्र तट पर अनगिनत छोटे-छोटे छेद थे।"
+        },
+        "bn": {
+          "prompt": "সমুদ্রতীরে অসংখ্য ছোট গর্ত ছিল, গুনে শেষ করা যেত না।"
+        },
+        "my": {
+          "prompt": "ပင်လယ်ကမ်းခြေမှာ ရေတွက်လို့မရနိုင်လောက်အောင် သေးငယ်တဲ့ အပေါက်တွေ အများကြီး ရှိပါတယ်။"
+        },
+        "zh": {
+          "prompt": "海岸上有无数个小孔，多得数不过来。"
+        },
+        "zh2": {
+          "prompt": "海岸上有無數個小孔，多得數不過來。"
+        }
+      }
     },
     {
       "id": "N2-V-F-0069",
@@ -1691,7 +4082,42 @@
       "targetId": "n2-v-23",
       "formedWord": "浄水器",
       "vocabId": "n2-v-23",
-      "prompt": "蛇口に取り付け、電気を使わず水をろ過する浄水〔　〕を注文した。"
+      "prompt": "蛇口に取り付け、電気を使わず水をろ過する浄水〔　〕を注文した。",
+      "i18n": {
+        "en": {
+          "prompt": "I ordered a water filter that attaches to the faucet and filters water without electricity."
+        },
+        "ne": {
+          "prompt": "धारामा जडान गरेर बिजुलीबिना पानी छान्ने उपकरण मगाएँ।"
+        },
+        "vi": {
+          "prompt": "Tôi đặt mua thiết bị lọc nước gắn vào vòi, có thể lọc mà không cần điện."
+        },
+        "ko": {
+          "prompt": "수도꼭지에 달아 전기 없이 물을 거르는 정수기를 주문했다."
+        },
+        "id": {
+          "prompt": "Saya memesan penjernih air yang dipasang pada keran dan menyaring air tanpa listrik."
+        },
+        "th": {
+          "prompt": "ฉันสั่งเครื่องกรองน้ำที่ติดกับก๊อกและกรองน้ำได้โดยไม่ต้องใช้ไฟฟ้า"
+        },
+        "hi": {
+          "prompt": "मैंने नल पर लगने वाला जल-शोधक मँगवाया जो बिना बिजली के पानी छानता है।"
+        },
+        "bn": {
+          "prompt": "কলের মুখে লাগিয়ে বিদ্যুৎ ছাড়াই পানি ছাঁকে এমন একটি পানি পরিশোধক অর্ডার করলাম।"
+        },
+        "my": {
+          "prompt": "ရေပိုက်ခေါင်းမှာ တပ်ပြီး လျှပ်စစ်မသုံးဘဲ ရေစစ်နိုင်တဲ့ ရေသန့်စက်တစ်လုံး မှာလိုက်ပါတယ်။"
+        },
+        "zh": {
+          "prompt": "我订购了一台装在水龙头上、不用电就能过滤水的净水器。"
+        },
+        "zh2": {
+          "prompt": "我訂購了一臺裝在水龍頭上、不用電就能過濾水的淨水器。"
+        }
+      }
     },
     {
       "id": "N2-V-F-0070",
@@ -1716,7 +4142,42 @@
       "targetId": "n2-v-687",
       "formedWord": "今学期",
       "vocabId": "n2-v-687",
-      "prompt": "前の学期で作業は終わり、〔　〕学期は結果の発表をします。"
+      "prompt": "前の学期で作業は終わり、〔　〕学期は結果の発表をします。",
+      "i18n": {
+        "en": {
+          "prompt": "The work was completed last term. This term, we will present the results."
+        },
+        "ne": {
+          "prompt": "काम अघिल्लो सत्रमै सकिएको थियो। यो सत्रमा नतिजा प्रस्तुत गर्नेछौँ।"
+        },
+        "vi": {
+          "prompt": "Công việc đã kết thúc ở học kỳ trước. Học kỳ này chúng tôi sẽ trình bày kết quả."
+        },
+        "ko": {
+          "prompt": "지난 학기에 작업을 마쳤고 이번 학기에는 결과를 발표합니다."
+        },
+        "id": {
+          "prompt": "Pekerjaan selesai pada semester lalu. Semester ini kami akan mempresentasikan hasilnya."
+        },
+        "th": {
+          "prompt": "งานเสร็จในภาคเรียนที่แล้ว ภาคเรียนนี้เราจะนำเสนอผล"
+        },
+        "hi": {
+          "prompt": "काम पिछले सत्र में पूरा हो गया था। इस सत्र में हम नतीजे प्रस्तुत करेंगे।"
+        },
+        "bn": {
+          "prompt": "কাজটি গত সেমিস্টারেই শেষ হয়েছে। এই সেমিস্টারে আমরা ফলাফল উপস্থাপন করব।"
+        },
+        "my": {
+          "prompt": "အလုပ်ကို အရင်စာသင်ကာလမှာ ပြီးစီးခဲ့ပြီး ဒီစာသင်ကာလမှာ ရလဒ်ကို တင်ပြပါမယ်။"
+        },
+        "zh": {
+          "prompt": "工作已在上学期结束，本学期将发表成果。"
+        },
+        "zh2": {
+          "prompt": "工作已在上學期結束，本學期將發表成果。"
+        }
+      }
     },
     {
       "id": "N2-V-F-0071",
@@ -1741,7 +4202,42 @@
       "targetId": "n2-v-43",
       "formedWord": "経済史",
       "vocabId": "n2-v-43",
-      "prompt": "産業と商取引の移り変わりを、大学の経済〔　〕の授業で時代順にたどった。"
+      "prompt": "産業と商取引の移り変わりを、大学の経済〔　〕の授業で時代順にたどった。",
+      "i18n": {
+        "en": {
+          "prompt": "In a university economic history class, we traced changes in industry and commerce in chronological order."
+        },
+        "ne": {
+          "prompt": "विश्वविद्यालयको आर्थिक इतिहास कक्षामा उद्योग र व्यापारमा आएका परिवर्तनहरू कालक्रमअनुसार अध्ययन गर्‍यौँ।"
+        },
+        "vi": {
+          "prompt": "Trong giờ lịch sử kinh tế ở đại học, chúng tôi tìm hiểu những thay đổi của công nghiệp và thương mại theo trình tự thời gian."
+        },
+        "ko": {
+          "prompt": "대학 경제사 수업에서 산업과 상거래의 변화를 시대순으로 살펴보았다."
+        },
+        "id": {
+          "prompt": "Dalam kuliah sejarah ekonomi, kami menelusuri perubahan industri dan perdagangan secara kronologis."
+        },
+        "th": {
+          "prompt": "ในวิชาประวัติศาสตร์เศรษฐกิจที่มหาวิทยาลัย เราศึกษาการเปลี่ยนแปลงของอุตสาหกรรมและการค้าตามลำดับเวลา"
+        },
+        "hi": {
+          "prompt": "विश्वविद्यालय की आर्थिक इतिहास की कक्षा में हमने उद्योग और व्यापार में आए बदलावों का समयक्रम से अध्ययन किया।"
+        },
+        "bn": {
+          "prompt": "বিশ্ববিদ্যালয়ের অর্থনৈতিক ইতিহাসের ক্লাসে শিল্প ও বাণিজ্যের পরিবর্তনগুলো কালানুক্রমে অনুসরণ করলাম।"
+        },
+        "my": {
+          "prompt": "တက္ကသိုလ်ရဲ့ စီးပွားရေးသမိုင်းအတန်းမှာ စက်မှုလုပ်ငန်းနဲ့ ကုန်သွယ်မှု ပြောင်းလဲလာပုံတွေကို ခေတ်အစဉ်လိုက် လေ့လာခဲ့ပါတယ်။"
+        },
+        "zh": {
+          "prompt": "在大学的经济史课上，我们按时间顺序梳理了产业和商业贸易的变迁。"
+        },
+        "zh2": {
+          "prompt": "在大學的經濟史課上，我們按時間順序梳理了產業和商業貿易的變遷。"
+        }
+      }
     },
     {
       "id": "N2-V-F-0072",
@@ -1766,7 +4262,42 @@
       "targetId": "n2-v-1556",
       "formedWord": "不潔",
       "vocabId": "n2-v-1556",
-      "prompt": "汚れが残った布は〔　〕潔なので、そのまま傷口には当てないでください。"
+      "prompt": "汚れが残った布は〔　〕潔なので、そのまま傷口には当てないでください。",
+      "i18n": {
+        "en": {
+          "prompt": "A cloth that is still dirty is unhygienic. Please do not place it directly on a wound."
+        },
+        "ne": {
+          "prompt": "फोहोर बाँकी भएको कपडा अस्वच्छ हुन्छ। त्यसैलाई घाउमा नलगाउनुहोस्।"
+        },
+        "vi": {
+          "prompt": "Vải còn bẩn là không vệ sinh. Vui lòng không đắp trực tiếp lên vết thương."
+        },
+        "ko": {
+          "prompt": "때가 남은 천은 불결하니 그대로 상처에 대지 마세요."
+        },
+        "id": {
+          "prompt": "Kain yang masih kotor tidak higienis. Jangan langsung menempelkannya pada luka."
+        },
+        "th": {
+          "prompt": "ผ้าที่ยังมีคราบสกปรกไม่ถูกสุขอนามัย กรุณาอย่านำมาปิดแผลโดยตรง"
+        },
+        "hi": {
+          "prompt": "जिस कपड़े पर गंदगी रह गई है, वह अस्वच्छ है। कृपया उसे सीधे घाव पर न रखें।"
+        },
+        "bn": {
+          "prompt": "যে কাপড়ে ময়লা রয়ে গেছে তা অস্বাস্থ্যকর। সেটি সরাসরি ক্ষতে লাগাবেন না।"
+        },
+        "my": {
+          "prompt": "အညစ်အကြေး ကျန်နေတဲ့ အဝတ်က မသန့်ရှင်းလို့ အဲဒီအတိုင်း ဒဏ်ရာပေါ် မတင်ပါနဲ့။"
+        },
+        "zh": {
+          "prompt": "还残留污渍的布不卫生，请勿直接贴在伤口上。"
+        },
+        "zh2": {
+          "prompt": "還殘留汙漬的布不衛生，請勿直接貼在傷口上。"
+        }
+      }
     },
     {
       "id": "N2-V-F-0073",
@@ -1791,7 +4322,42 @@
       "targetId": "n2-v-74",
       "formedWord": "傷だらけ",
       "vocabId": "n2-v-74",
-      "prompt": "硬い砂の上で荷物を引いて歩いたら、底が細かい傷〔　〕になった。"
+      "prompt": "硬い砂の上で荷物を引いて歩いたら、底が細かい傷〔　〕になった。",
+      "i18n": {
+        "en": {
+          "prompt": "After I dragged my luggage over hard sand, the bottom was covered in fine scratches."
+        },
+        "ne": {
+          "prompt": "कडा बालुवामाथि सामान तान्दै हिँड्दा त्यसको तल्लो भाग मसिना कोतराइले भरियो।"
+        },
+        "vi": {
+          "prompt": "Tôi kéo hành lý qua nền cát cứng, khiến đáy hành lý đầy vết xước nhỏ."
+        },
+        "ko": {
+          "prompt": "단단한 모래 위로 짐을 끌고 걸었더니 바닥에 자잘한 흠집이 잔뜩 났다."
+        },
+        "id": {
+          "prompt": "Saya menyeret barang bawaan di atas pasir yang keras hingga bagian bawahnya penuh goresan halus."
+        },
+        "th": {
+          "prompt": "พอลากสัมภาระไปบนทรายแข็ง ด้านล่างก็เป็นรอยขีดข่วนเล็ก ๆ เต็มไปหมด"
+        },
+        "hi": {
+          "prompt": "सख़्त रेत पर सामान खींचकर ले जाने पर उसका निचला हिस्सा महीन खरोंचों से भर गया।"
+        },
+        "bn": {
+          "prompt": "শক্ত বালির ওপর দিয়ে মালপত্র টেনে নিয়ে যাওয়ায় তলার দিকটায় অসংখ্য ছোট আঁচড় পড়ল।"
+        },
+        "my": {
+          "prompt": "မာတဲ့သဲပေါ်မှာ ပစ္စည်းကို ဆွဲပြီးလျှောက်တော့ အောက်ခြေမှာ ခြစ်ရာသေးသေးတွေ အများကြီး ထင်သွားပါတယ်။"
+        },
+        "zh": {
+          "prompt": "在坚硬的沙地上拖着行李走了一段后，行李底部布满了细小的划痕。"
+        },
+        "zh2": {
+          "prompt": "在堅硬的沙地上拖著行李走了一段後，行李底部佈滿了細小的劃痕。"
+        }
+      }
     },
     {
       "id": "N2-V-F-0074",
@@ -1816,7 +4382,42 @@
       "targetId": "n2-v-829",
       "formedWord": "重装備",
       "vocabId": "n2-v-829",
-      "prompt": "氷点下の山なので、防寒具も救助器具もそろえた〔　〕装備で出発した。"
+      "prompt": "氷点下の山なので、防寒具も救助器具もそろえた〔　〕装備で出発した。",
+      "i18n": {
+        "en": {
+          "prompt": "Temperatures on the mountain were below freezing, so we set off with heavy gear, including cold-weather clothing and rescue equipment."
+        },
+        "ne": {
+          "prompt": "पहाडमा तापक्रम शून्यभन्दा कम भएकाले न्यानो लुगा र उद्धार उपकरणसहित भारी बन्दोबस्त लिएर निस्कियौँ।"
+        },
+        "vi": {
+          "prompt": "Nhiệt độ trên núi dưới mức đóng băng, nên chúng tôi lên đường với đầy đủ trang bị chống rét và thiết bị cứu hộ."
+        },
+        "ko": {
+          "prompt": "영하의 산이라 방한 장비와 구조 장비를 모두 챙겨 중무장하고 출발했다."
+        },
+        "id": {
+          "prompt": "Karena suhu di gunung di bawah titik beku, kami berangkat dengan perlengkapan berat, termasuk pakaian antidingin dan alat penyelamatan."
+        },
+        "th": {
+          "prompt": "เพราะอุณหภูมิบนภูเขาต่ำกว่าจุดเยือกแข็ง เราจึงออกเดินทางพร้อมอุปกรณ์ชุดใหญ่ทั้งเครื่องกันหนาวและเครื่องมือกู้ภัย"
+        },
+        "hi": {
+          "prompt": "पहाड़ पर तापमान हिमांक से नीचे था, इसलिए हम ठंड से बचने के कपड़े और बचाव उपकरण समेत भारी साजोसामान लेकर निकले।"
+        },
+        "bn": {
+          "prompt": "পাহাড়ে তাপমাত্রা হিমাঙ্কের নিচে থাকায় শীতরোধী পোশাক ও উদ্ধার সরঞ্জামসহ ভারী সাজসরঞ্জাম নিয়ে রওনা দিলাম।"
+        },
+        "my": {
+          "prompt": "တောင်ပေါ်မှာ အပူချိန်က ရေခဲမှတ်အောက် ရောက်နေလို့ အအေးကာပစ္စည်းတွေနဲ့ ကယ်ဆယ်ရေးကိရိယာတွေ အပြည့်အစုံ ယူဆောင်ပြီး ထွက်ခွာခဲ့ပါတယ်။"
+        },
+        "zh": {
+          "prompt": "山上气温低于冰点，我们备齐了防寒用品和救援器材，全副装备出发。"
+        },
+        "zh2": {
+          "prompt": "山上氣溫低於冰點，我們備齊了防寒用品和救援器材，全副裝備出發。"
+        }
+      }
     },
     {
       "id": "N2-V-F-0075",
@@ -1841,7 +4442,42 @@
       "targetId": "n2-v-695",
       "formedWord": "再発",
       "vocabId": "n2-v-695",
-      "prompt": "一度止まった水漏れの〔　〕発を防ぐには配管そのものを換えるしかない。"
+      "prompt": "一度止まった水漏れの〔　〕発を防ぐには配管そのものを換えるしかない。",
+      "i18n": {
+        "en": {
+          "prompt": "The only way to prevent the leak from recurring is to replace the pipe itself."
+        },
+        "ne": {
+          "prompt": "रोकिएको चुहावट फेरि नहोस् भन्न पाइप नै फेर्नुको विकल्प छैन।"
+        },
+        "vi": {
+          "prompt": "Cách duy nhất để chỗ rò nước không bị lại là thay chính đường ống."
+        },
+        "ko": {
+          "prompt": "한번 멈춘 누수가 재발하지 않게 하려면 배관 자체를 교체할 수밖에 없다."
+        },
+        "id": {
+          "prompt": "Satu-satunya cara mencegah kebocoran yang sudah berhenti terulang adalah mengganti pipanya sendiri."
+        },
+        "th": {
+          "prompt": "ถ้าจะป้องกันไม่ให้น้ำที่เคยหยุดรั่วกลับมารั่วอีก ก็ต้องเปลี่ยนท่อเดิมเลย"
+        },
+        "hi": {
+          "prompt": "रुका हुआ रिसाव दोबारा न हो, इसका एकमात्र उपाय पाइप को ही बदलना है।"
+        },
+        "bn": {
+          "prompt": "বন্ধ হওয়া পানির ফুটো যাতে আবার না হয়, তার একমাত্র উপায় পাইপটিই বদলানো।"
+        },
+        "my": {
+          "prompt": "ရပ်သွားတဲ့ ရေယိုမှု ထပ်မဖြစ်အောင် ရေပိုက်ကိုယ်တိုင်ကို လဲဖို့ပဲ ရှိပါတယ်။"
+        },
+        "zh": {
+          "prompt": "要防止已经止住的漏水再次发生，唯一的办法是更换管道本身。"
+        },
+        "zh2": {
+          "prompt": "要防止已經止住的漏水再次發生，唯一的辦法是更換管道本身。"
+        }
+      }
     },
     {
       "id": "N2-V-F-0076",
@@ -1866,7 +4502,42 @@
       "targetId": "n2-v-111",
       "formedWord": "子ども向け",
       "vocabId": "n2-v-111",
-      "prompt": "読者を小学生に想定し、子ども〔　〕の文に書き直した。"
+      "prompt": "読者を小学生に想定し、子ども〔　〕の文に書き直した。",
+      "i18n": {
+        "en": {
+          "prompt": "I rewrote the text for children, with elementary school students in mind."
+        },
+        "ne": {
+          "prompt": "प्राथमिक विद्यालयका विद्यार्थीलाई पाठक मानेर बालबालिकाका लागि मिल्ने गरी लेख फेरि लेखेँ।"
+        },
+        "vi": {
+          "prompt": "Tôi viết lại bài theo lối dành cho trẻ em, với đối tượng đọc là học sinh tiểu học."
+        },
+        "ko": {
+          "prompt": "초등학생을 독자로 상정하고 어린이용 문장으로 고쳐 썼다."
+        },
+        "id": {
+          "prompt": "Teksnya saya tulis ulang untuk anak-anak dengan membayangkan pembacanya siswa sekolah dasar."
+        },
+        "th": {
+          "prompt": "ฉันเขียนข้อความใหม่ให้เหมาะกับเด็ก โดยตั้งใจให้เด็กประถมเป็นผู้อ่าน"
+        },
+        "hi": {
+          "prompt": "मैंने प्राथमिक विद्यालय के विद्यार्थियों को पाठक मानकर पाठ को बच्चों के लिए फिर से लिखा।"
+        },
+        "bn": {
+          "prompt": "প্রাথমিক বিদ্যালয়ের শিক্ষার্থীদের পাঠক ধরে লেখাটি শিশুদের উপযোগী করে আবার লিখলাম।"
+        },
+        "my": {
+          "prompt": "မူလတန်းကျောင်းသားတွေကို စာဖတ်သူအဖြစ် ရည်ရွယ်ပြီး ကလေးတွေအတွက် သင့်တော်အောင် ပြန်ရေးခဲ့ပါတယ်။"
+        },
+        "zh": {
+          "prompt": "我把小学生设想为读者，将文字改写成适合儿童阅读的版本。"
+        },
+        "zh2": {
+          "prompt": "我把小學生設想為讀者，將文字改寫成適合兒童閱讀的版本。"
+        }
+      }
     },
     {
       "id": "N2-V-F-0077",
@@ -1891,7 +4562,42 @@
       "targetId": "n2-v-1549",
       "formedWord": "副音声",
       "vocabId": "n2-v-1549",
-      "prompt": "映像を見る人は、主音声と同じ番組の別解説を流す〔　〕音声を切り替えて選べる。"
+      "prompt": "映像を見る人は、主音声と同じ番組の別解説を流す〔　〕音声を切り替えて選べる。",
+      "i18n": {
+        "en": {
+          "prompt": "Viewers can switch between the main audio and a secondary track carrying different commentary for the same program."
+        },
+        "ne": {
+          "prompt": "दर्शकहरूले मुख्य ध्वनि र सोही कार्यक्रमको छुट्टै व्याख्या प्रसारण गर्ने सहायक ध्वनिबीच आफूले चाहेको विकल्प छान्न सक्छन्।"
+        },
+        "vi": {
+          "prompt": "Người xem có thể chuyển qua lại giữa âm thanh chính và kênh âm thanh phụ phát phần bình luận khác cho cùng chương trình."
+        },
+        "ko": {
+          "prompt": "시청자는 주 음성과 같은 프로그램의 다른 해설을 내보내는 보조 음성을 전환해 선택할 수 있다."
+        },
+        "id": {
+          "prompt": "Penonton dapat beralih antara audio utama dan saluran audio sekunder yang memuat ulasan lain untuk acara yang sama."
+        },
+        "th": {
+          "prompt": "ผู้ชมสามารถสลับเลือกเสียงหลักหรือเสียงรองที่บรรยายรายการเดียวกันในอีกแบบหนึ่งได้"
+        },
+        "hi": {
+          "prompt": "दर्शक मुख्य ऑडियो और उसी कार्यक्रम की अलग टिप्पणी वाले द्वितीयक ऑडियो के बीच बदलकर चुन सकते हैं।"
+        },
+        "bn": {
+          "prompt": "দর্শকরা মূল অডিও ও একই অনুষ্ঠানের অন্য ধারাভাষ্য দেওয়া দ্বিতীয় অডিও চ্যানেলের মধ্যে বদলে নিতে পারেন।"
+        },
+        "my": {
+          "prompt": "ကြည့်ရှုသူတွေက ပင်မအသံနဲ့ အစီအစဉ်တစ်ခုတည်းအတွက် အခြားရှင်းလင်းချက်ကို ထုတ်လွှင့်ပေးတဲ့ အရန်အသံကို ပြောင်းလဲရွေးချယ်နိုင်ပါတယ်။"
+        },
+        "zh": {
+          "prompt": "观众可以在主音轨与播放同一节目另一版本解说的副音轨之间切换。"
+        },
+        "zh2": {
+          "prompt": "觀眾可以在主音軌與播放同一節目另一版本解說的副音軌之間切換。"
+        }
+      }
     },
     {
       "id": "N2-V-F-0078",
@@ -1916,7 +4622,42 @@
       "targetId": "n2-v-1045",
       "formedWord": "総重量",
       "vocabId": "n2-v-1045",
-      "prompt": "品物に梱包材も加えた〔　〕重量を量り、輸送を申し込んだ。"
+      "prompt": "品物に梱包材も加えた〔　〕重量を量り、輸送を申し込んだ。",
+      "i18n": {
+        "en": {
+          "prompt": "I weighed the goods together with the packing materials and arranged shipping using the gross weight."
+        },
+        "ne": {
+          "prompt": "सामान र प्याकिङ सामग्रीसहितको कुल तौल नापेर ढुवानीका लागि आवेदन दिएँ।"
+        },
+        "vi": {
+          "prompt": "Tôi cân tổng trọng lượng của hàng và vật liệu đóng gói rồi đăng ký vận chuyển."
+        },
+        "ko": {
+          "prompt": "물품과 포장재를 합한 총중량을 재고 운송을 신청했다."
+        },
+        "id": {
+          "prompt": "Saya menimbang berat kotor barang beserta bahan kemasannya, lalu mengajukan pengiriman."
+        },
+        "th": {
+          "prompt": "ฉันชั่งน้ำหนักรวมของสินค้าและวัสดุบรรจุภัณฑ์ แล้วจองการขนส่ง"
+        },
+        "hi": {
+          "prompt": "मैंने सामान और पैकिंग सामग्री का कुल वज़न करके ढुलाई का अनुरोध किया।"
+        },
+        "bn": {
+          "prompt": "পণ্য ও মোড়কের উপকরণ মিলিয়ে মোট ওজন মেপে পরিবহনের আবেদন করলাম।"
+        },
+        "my": {
+          "prompt": "ပစ္စည်းနဲ့ ထုပ်ပိုးပစ္စည်းတွေပါဝင်တဲ့ စုစုပေါင်းအလေးချိန်ကို ချိန်ပြီး သယ်ယူပို့ဆောင်ဖို့ လျှောက်ထားခဲ့ပါတယ်။"
+        },
+        "zh": {
+          "prompt": "我称量了货品连同包装材料的总重量，并申请了运输。"
+        },
+        "zh2": {
+          "prompt": "我稱量了貨品連同包裝材料的總重量，並申請了運輸。"
+        }
+      }
     },
     {
       "id": "N2-V-F-0079",
@@ -1941,7 +4682,42 @@
       "targetId": "n2-v-62",
       "formedWord": "処分場",
       "vocabId": "n2-v-62",
-      "prompt": "自治体は、粗大ごみを埋め立てる最終処分〔　〕の跡地を緑地にする方針を示した。"
+      "prompt": "自治体は、粗大ごみを埋め立てる最終処分〔　〕の跡地を緑地にする方針を示した。",
+      "i18n": {
+        "en": {
+          "prompt": "The local government announced plans to turn the former landfill for bulky waste into a green space."
+        },
+        "ne": {
+          "prompt": "स्थानीय सरकारले ठूला फोहोर गाड्ने अन्तिम विसर्जनस्थलको पुरानो ठाउँलाई हरित क्षेत्र बनाउने नीति घोषणा गर्‍यो।"
+        },
+        "vi": {
+          "prompt": "Chính quyền địa phương công bố chủ trương biến khu đất từng là bãi chôn lấp rác cồng kềnh thành không gian xanh."
+        },
+        "ko": {
+          "prompt": "지자체는 대형 폐기물을 매립하던 최종 처분장 터를 녹지로 바꾸겠다는 방침을 밝혔다."
+        },
+        "id": {
+          "prompt": "Pemerintah daerah menyatakan akan mengubah bekas tempat pembuangan akhir untuk sampah berukuran besar menjadi ruang hijau."
+        },
+        "th": {
+          "prompt": "หน่วยงานท้องถิ่นประกาศแนวทางเปลี่ยนพื้นที่เดิมของหลุมฝังกลบขยะชิ้นใหญ่ให้เป็นพื้นที่สีเขียว"
+        },
+        "hi": {
+          "prompt": "स्थानीय प्रशासन ने भारी-भरकम कचरा दफ़न करने वाले पुराने अंतिम निपटान स्थल को हरित क्षेत्र बनाने की योजना बताई।"
+        },
+        "bn": {
+          "prompt": "স্থানীয় প্রশাসন বড় আকারের বর্জ্য মাটিতে পুঁতে ফেলার পুরোনো চূড়ান্ত নিষ্পত্তিস্থলকে সবুজ এলাকায় পরিণত করার নীতি জানাল।"
+        },
+        "my": {
+          "prompt": "ဒေသအုပ်ချုပ်ရေးအဖွဲ့က အရွယ်ကြီးတဲ့ အမှိုက်တွေ မြေဖို့ခဲ့တဲ့ နောက်ဆုံးစွန့်ပစ်နေရာဟောင်းကို စိမ်းလန်းဧရိယာအဖြစ် ပြောင်းမယ့် မူဝါဒကို ထုတ်ပြန်ခဲ့ပါတယ်။"
+        },
+        "zh": {
+          "prompt": "地方政府表示，将把原来填埋大件垃圾的最终处置场旧址改造成绿地。"
+        },
+        "zh2": {
+          "prompt": "地方政府表示，將把原來填埋大件垃圾的最終處置場舊址改造成綠地。"
+        }
+      }
     },
     {
       "id": "N2-V-F-0080",
@@ -1966,7 +4742,42 @@
       "targetId": "n2-v-1641",
       "formedWord": "防犯",
       "vocabId": "n2-v-1641",
-      "prompt": "留守中の玄関の出入りを確認できるよう、〔　〕犯カメラを設置した。"
+      "prompt": "留守中の玄関の出入りを確認できるよう、〔　〕犯カメラを設置した。",
+      "i18n": {
+        "en": {
+          "prompt": "I installed a security camera to check who enters or leaves through the front door while I am away."
+        },
+        "ne": {
+          "prompt": "घरबाहिर हुँदा मूल ढोकाबाट को आउँछ र जान्छ हेर्न मिलोस् भनेर सुरक्षा क्यामेरा जडान गरेँ।"
+        },
+        "vi": {
+          "prompt": "Tôi lắp camera an ninh để kiểm tra người ra vào cửa chính khi tôi vắng nhà."
+        },
+        "ko": {
+          "prompt": "집을 비운 동안 현관 출입을 확인할 수 있도록 방범 카메라를 설치했다."
+        },
+        "id": {
+          "prompt": "Saya memasang kamera keamanan agar dapat memantau orang yang keluar masuk lewat pintu depan saat saya tidak di rumah."
+        },
+        "th": {
+          "prompt": "ฉันติดกล้องรักษาความปลอดภัยเพื่อตรวจดูการเข้าออกทางประตูหน้าตอนที่ไม่อยู่บ้าน"
+        },
+        "hi": {
+          "prompt": "मैंने सुरक्षा कैमरा लगाया ताकि घर से बाहर रहने के दौरान मुख्य दरवाज़े से होने वाली आवाजाही देख सकूँ।"
+        },
+        "bn": {
+          "prompt": "বাড়িতে না থাকলে মূল দরজা দিয়ে কে আসছে-যাচ্ছে দেখতে নিরাপত্তা ক্যামেরা লাগালাম।"
+        },
+        "my": {
+          "prompt": "အိမ်မှာ မရှိတဲ့အချိန် အိမ်ရှေ့တံခါးက အဝင်အထွက်ကို စစ်ဆေးနိုင်ဖို့ လုံခြုံရေးကင်မရာ တပ်ဆင်ခဲ့ပါတယ်။"
+        },
+        "zh": {
+          "prompt": "为了出门在外时也能查看前门的进出情况，我安装了安防摄像头。"
+        },
+        "zh2": {
+          "prompt": "為了出門在外時也能檢視前門的進出情況，我安裝了安防攝像頭。"
+        }
+      }
     },
     {
       "id": "N2-V-F-0081",
@@ -1991,7 +4802,42 @@
       "targetId": "n2-v-9",
       "formedWord": "監督下",
       "vocabId": "n2-v-9",
-      "prompt": "資格が取れるまで、新人技師は指導員の監督〔　〕に置かれ、単独では操作できない。"
+      "prompt": "資格が取れるまで、新人技師は指導員の監督〔　〕に置かれ、単独では操作できない。",
+      "i18n": {
+        "en": {
+          "prompt": "Until they are certified, new technicians work under an instructor’s supervision and cannot operate the equipment alone."
+        },
+        "ne": {
+          "prompt": "प्रमाणपत्र नपाएसम्म नयाँ प्राविधिक प्रशिक्षकको निगरानीमा रहन्छन् र एक्लै उपकरण चलाउन पाउँदैनन्।"
+        },
+        "vi": {
+          "prompt": "Cho đến khi có chứng chỉ, kỹ thuật viên mới phải chịu sự giám sát của người hướng dẫn và không được vận hành thiết bị một mình."
+        },
+        "ko": {
+          "prompt": "신입 기사는 자격을 얻기 전까지 지도원의 감독 아래에 있으며 혼자 조작할 수 없다."
+        },
+        "id": {
+          "prompt": "Sampai mendapatkan sertifikasi, teknisi baru berada di bawah pengawasan instruktur dan tidak boleh mengoperasikan peralatan sendirian."
+        },
+        "th": {
+          "prompt": "จนกว่าจะได้ใบรับรอง ช่างใหม่ต้องอยู่ภายใต้การดูแลของผู้ฝึกสอนและห้ามเดินเครื่องคนเดียว"
+        },
+        "hi": {
+          "prompt": "योग्यता प्रमाणपत्र मिलने तक नए तकनीशियन प्रशिक्षक की निगरानी में रहते हैं और अकेले उपकरण नहीं चला सकते।"
+        },
+        "bn": {
+          "prompt": "যোগ্যতার সনদ পাওয়ার আগে নতুন প্রযুক্তিবিদরা প্রশিক্ষকের তত্ত্বাবধানে থাকেন এবং একা যন্ত্র চালাতে পারেন না।"
+        },
+        "my": {
+          "prompt": "အရည်အချင်းလက်မှတ် မရမချင်း နည်းပညာရှင်အသစ်တွေက သင်တန်းဆရာရဲ့ ကြီးကြပ်မှုအောက်မှာ ရှိပြီး စက်ကို တစ်ယောက်တည်း မကိုင်တွယ်နိုင်ပါဘူး။"
+        },
+        "zh": {
+          "prompt": "取得资格之前，新技术员须在指导员的监督下工作，不能独自操作设备。"
+        },
+        "zh2": {
+          "prompt": "取得資格之前，新技術員須在指導員的監督下工作，不能獨自操作裝置。"
+        }
+      }
     },
     {
       "id": "N2-V-F-0082",
@@ -2016,7 +4862,42 @@
       "targetId": "n2-v-1841",
       "formedWord": "翌朝",
       "vocabId": "n2-v-1841",
-      "prompt": "十年前、旅先に着いた晩には店が閉まっていた。一泊して町を発つ前、〔　〕朝の十一時に道具を返した。"
+      "prompt": "十年前、旅先に着いた晩には店が閉まっていた。一泊して町を発つ前、〔　〕朝の十一時に道具を返した。",
+      "i18n": {
+        "en": {
+          "prompt": "Ten years ago, the shop was closed on the evening I arrived at my destination. I stayed one night and returned the equipment at eleven the following morning before leaving town."
+        },
+        "ne": {
+          "prompt": "दस वर्षअघि यात्राको गन्तव्यमा पुगेको साँझ पसल बन्द थियो। एक रात बसेर भोलिपल्ट बिहान एघार बजे उपकरण फिर्ता दिएपछि सहर छाडेँ।"
+        },
+        "vi": {
+          "prompt": "Mười năm trước, cửa hàng đã đóng vào buổi tối tôi đến nơi. Tôi ở lại một đêm và trả dụng cụ lúc mười một giờ sáng hôm sau, trước khi rời thị trấn."
+        },
+        "ko": {
+          "prompt": "10년 전 여행지에 도착한 저녁에는 가게가 문을 닫은 상태였다. 하룻밤을 묵고 다음 날 오전 11시에 도구를 돌려준 뒤 마을을 떠났다."
+        },
+        "id": {
+          "prompt": "Sepuluh tahun lalu, tokonya tutup pada malam ketika saya tiba di tujuan. Saya menginap semalam dan mengembalikan peralatan pukul sebelas keesokan paginya sebelum meninggalkan kota."
+        },
+        "th": {
+          "prompt": "สิบปีก่อน คืนที่ฉันไปถึงจุดหมายร้านปิดแล้ว ฉันค้างหนึ่งคืนและคืนอุปกรณ์ตอนสิบเอ็ดโมงเช้าวันถัดมาก่อนออกจากเมือง"
+        },
+        "hi": {
+          "prompt": "दस साल पहले यात्रा की मंज़िल पर पहुँचने की शाम दुकान बंद थी। एक रात ठहरकर मैंने अगली सुबह ग्यारह बजे, शहर छोड़ने से पहले, उपकरण लौटा दिया।"
+        },
+        "bn": {
+          "prompt": "দশ বছর আগে ভ্রমণের গন্তব্যে পৌঁছানোর সন্ধ্যায় দোকান বন্ধ ছিল। এক রাত থেকে পরদিন সকাল এগারোটায় সরঞ্জামটি ফিরিয়ে দিয়ে শহর ছাড়লাম।"
+        },
+        "my": {
+          "prompt": "လွန်ခဲ့တဲ့ ဆယ်နှစ်က ခရီးရောက်တဲ့ ညမှာ ဆိုင်ပိတ်နေပါတယ်။ တစ်ညတည်းပြီး နောက်နေ့မနက် ဆယ့်တစ်နာရီမှာ ကိရိယာကို ပြန်အပ်ကာ မြို့ကနေ ထွက်ခဲ့ပါတယ်။"
+        },
+        "zh": {
+          "prompt": "十年前，我到达旅行目的地的那天晚上，店已经关门了。我住了一晚，第二天早上十一点归还了工具，然后离开小镇。"
+        },
+        "zh2": {
+          "prompt": "十年前，我到達旅行目的地的那天晚上，店已經關門了。我住了一晚，第二天早上十一點歸還了工具，然後離開小鎮。"
+        }
+      }
     },
     {
       "id": "N2-V-F-0083",
@@ -2041,7 +4922,42 @@
       "targetId": "n2-v-1477",
       "formedWord": "非営利",
       "vocabId": "n2-v-1477",
-      "prompt": "設立の目的は利益を分け合うことではなく学習支援なので、〔　〕営利の団体だ。"
+      "prompt": "設立の目的は利益を分け合うことではなく学習支援なので、〔　〕営利の団体だ。",
+      "i18n": {
+        "en": {
+          "prompt": "It is a nonprofit organization whose founding purpose is to support learning rather than distribute profits."
+        },
+        "ne": {
+          "prompt": "यसको स्थापना नाफा बाँड्न नभई सिकाइमा सहयोग गर्न भएको हो। त्यसैले यो गैरनाफामूलक संस्था हो।"
+        },
+        "vi": {
+          "prompt": "Đây là tổ chức phi lợi nhuận vì mục đích thành lập là hỗ trợ học tập, chứ không phải chia lợi nhuận."
+        },
+        "ko": {
+          "prompt": "이 단체의 설립 목적은 이익을 나누는 것이 아니라 학습을 지원하는 것이므로 비영리 단체다."
+        },
+        "id": {
+          "prompt": "Tujuan pendiriannya adalah mendukung pembelajaran, bukan membagikan laba. Karena itu, ini organisasi nirlaba."
+        },
+        "th": {
+          "prompt": "องค์กรนี้ตั้งขึ้นเพื่อสนับสนุนการเรียนรู้ ไม่ใช่เพื่อแบ่งผลกำไร จึงเป็นองค์กรไม่แสวงหากำไร"
+        },
+        "hi": {
+          "prompt": "इसकी स्थापना का उद्देश्य मुनाफ़ा बाँटना नहीं, बल्कि सीखने में सहायता देना है। इसलिए यह एक गैर-लाभकारी संस्था है।"
+        },
+        "bn": {
+          "prompt": "লাভ ভাগ করার জন্য নয়, শেখার কাজে সহায়তা করতেই এটি প্রতিষ্ঠিত। তাই এটি একটি অলাভজনক সংস্থা।"
+        },
+        "my": {
+          "prompt": "ဖွဲ့စည်းရတဲ့ ရည်ရွယ်ချက်က အမြတ်ဝေဖို့မဟုတ်ဘဲ သင်ယူမှုကို ပံ့ပိုးဖို့ ဖြစ်တဲ့အတွက် အကျိုးအမြတ်မယူတဲ့ အဖွဲ့အစည်းပါ။"
+        },
+        "zh": {
+          "prompt": "成立的目的是支持学习，而不是分配利润，因此这是一个非营利组织。"
+        },
+        "zh2": {
+          "prompt": "成立的目的是支援學習，而不是分配利潤，因此這是一個非營利組織。"
+        }
+      }
     },
     {
       "id": "N2-V-F-0084",
@@ -2066,7 +4982,42 @@
       "targetId": "n2-v-1871",
       "formedWord": "両岸",
       "vocabId": "n2-v-1871",
-      "prompt": "川のこちら側と向こう側、〔　〕岸から同時に花火が上がった。"
+      "prompt": "川のこちら側と向こう側、〔　〕岸から同時に花火が上がった。",
+      "i18n": {
+        "en": {
+          "prompt": "Fireworks went up simultaneously from both banks of the river."
+        },
+        "ne": {
+          "prompt": "नदीको वारि र पारि दुवै किनारबाट एकै समयमा आतसबाजी भयो।"
+        },
+        "vi": {
+          "prompt": "Pháo hoa được bắn lên cùng lúc từ cả hai bờ sông."
+        },
+        "ko": {
+          "prompt": "강의 이쪽과 저쪽, 양쪽 강둑에서 동시에 불꽃이 올라갔다."
+        },
+        "id": {
+          "prompt": "Kembang api diluncurkan serentak dari kedua tepi sungai."
+        },
+        "th": {
+          "prompt": "ดอกไม้ไฟถูกจุดขึ้นพร้อมกันจากทั้งสองฝั่งแม่น้ำ"
+        },
+        "hi": {
+          "prompt": "नदी के दोनों किनारों से एक ही समय पर आतिशबाज़ी हुई।"
+        },
+        "bn": {
+          "prompt": "নদীর এপার ও ওপার, দুই তীর থেকেই একই সময়ে আতশবাজি ছোড়া হলো।"
+        },
+        "my": {
+          "prompt": "မြစ်ဒီဘက်နဲ့ ဟိုဘက် နှစ်ဖက်ကမ်းစလုံးကနေ မီးရှူးမီးပန်းတွေ တစ်ချိန်တည်း ပစ်လွှတ်ခဲ့ကြပါတယ်။"
+        },
+        "zh": {
+          "prompt": "河的这一侧和对岸同时升起了烟花。"
+        },
+        "zh2": {
+          "prompt": "河的這一側和對岸同時升起了煙花。"
+        }
+      }
     },
     {
       "id": "N2-V-F-0085",
@@ -2091,7 +5042,42 @@
       "targetId": "n2-v-84",
       "formedWord": "宿泊付き",
       "vocabId": "n2-v-84",
-      "prompt": "部屋代と朝食代が料金に含まれる宿泊〔　〕の研修を申し込んだ。"
+      "prompt": "部屋代と朝食代が料金に含まれる宿泊〔　〕の研修を申し込んだ。",
+      "i18n": {
+        "en": {
+          "prompt": "I signed up for a training course with lodging, with the room and breakfast both included in the price."
+        },
+        "ne": {
+          "prompt": "कोठा र बिहानको खाजाको मूल्य समावेश भएको बसाइँसहितको तालिममा नाम लेखाएँ।"
+        },
+        "vi": {
+          "prompt": "Tôi đăng ký khóa đào tạo có chỗ ở, trong đó tiền phòng và bữa sáng đã bao gồm trong giá."
+        },
+        "ko": {
+          "prompt": "숙박비와 아침 식사비가 요금에 포함된 숙박형 연수에 신청했다."
+        },
+        "id": {
+          "prompt": "Saya mendaftar pelatihan dengan akomodasi yang harganya sudah mencakup kamar dan sarapan."
+        },
+        "th": {
+          "prompt": "ฉันสมัครอบรมแบบมีที่พัก ซึ่งรวมค่าห้องและค่าอาหารเช้าไว้ในราคาแล้ว"
+        },
+        "hi": {
+          "prompt": "मैंने आवास वाले प्रशिक्षण के लिए नाम लिखाया। कीमत में कमरे और नाश्ते, दोनों का खर्च शामिल है।"
+        },
+        "bn": {
+          "prompt": "থাকাসহ একটি প্রশিক্ষণে নাম লিখিয়েছি, যার ফিতে ঘর ও সকালের খাবারের খরচ অন্তর্ভুক্ত।"
+        },
+        "my": {
+          "prompt": "အခန်းခနဲ့ မနက်စာခပါ ဈေးနှုန်းထဲ ထည့်တွက်ပေးထားတဲ့ တည်းခိုခွင့်ပါ သင်တန်းကို လျှောက်ထားခဲ့ပါတယ်။"
+        },
+        "zh": {
+          "prompt": "我报名参加了含住宿的培训，费用里包括房费和早餐费。"
+        },
+        "zh2": {
+          "prompt": "我報名參加了含住宿的培訓，費用裡包括房費和早餐費。"
+        }
+      }
     },
     {
       "id": "N2-V-F-0086",
@@ -2116,7 +5102,42 @@
       "targetId": "n2-v-16",
       "formedWord": "忘れがち",
       "vocabId": "n2-v-16",
-      "prompt": "家では気を付けているのに、出張の朝だけ社員証を忘れ〔　〕だ。"
+      "prompt": "家では気を付けているのに、出張の朝だけ社員証を忘れ〔　〕だ。",
+      "i18n": {
+        "en": {
+          "prompt": "I am careful at home, yet I tend to forget my employee ID on the mornings when I leave on business trips."
+        },
+        "ne": {
+          "prompt": "घरमा ध्यान दिए पनि कामको यात्रामा निस्कने बिहान मात्रै कर्मचारी परिचयपत्र बिर्सने गर्छु।"
+        },
+        "vi": {
+          "prompt": "Dù ở nhà tôi vẫn để ý, tôi lại hay quên thẻ nhân viên vào những buổi sáng đi công tác."
+        },
+        "ko": {
+          "prompt": "집에서는 신경을 쓰는데도 출장 가는 날 아침에만 사원증을 잊어버리기 쉽다."
+        },
+        "id": {
+          "prompt": "Walaupun sudah berhati-hati di rumah, saya sering lupa membawa kartu pegawai pada pagi keberangkatan dinas."
+        },
+        "th": {
+          "prompt": "ฉันระวังอยู่แล้วตอนอยู่บ้าน แต่พอเช้าวันเดินทางไปทำงานต่างที่กลับมักลืมบัตรพนักงาน"
+        },
+        "hi": {
+          "prompt": "घर पर मैं ध्यान रखता हूँ, लेकिन काम के दौरे पर निकलने की सुबह ही अक्सर कर्मचारी पहचान-पत्र भूल जाता हूँ।"
+        },
+        "bn": {
+          "prompt": "বাড়িতে খেয়াল রাখি, অথচ কাজের সফরে বেরোনোর সকালেই কর্মী পরিচয়পত্র প্রায়ই ভুলে যাই।"
+        },
+        "my": {
+          "prompt": "အိမ်မှာ သတိထားပေမဲ့ အလုပ်ခရီးထွက်ရတဲ့ မနက်တွေမှာပဲ ဝန်ထမ်းကတ် မေ့တတ်ပါတယ်။"
+        },
+        "zh": {
+          "prompt": "我在家时会留意，却唯独容易在出差当天早上忘带员工证。"
+        },
+        "zh2": {
+          "prompt": "我在家時會留意，卻唯獨容易在出差當天早上忘帶員工證。"
+        }
+      }
     },
     {
       "id": "N2-V-F-0087",
@@ -2141,7 +5162,42 @@
       "targetId": "n2-v-100",
       "formedWord": "光熱費",
       "vocabId": "n2-v-100",
-      "prompt": "経理表の「光熱〔　〕」の欄に、事務所で使った電気代とガス代を合計して記入した。"
+      "prompt": "経理表の「光熱〔　〕」の欄に、事務所で使った電気代とガス代を合計して記入した。",
+      "i18n": {
+        "en": {
+          "prompt": "I added the office’s electricity and gas bills and entered the sum under “Utilities” on the accounts sheet."
+        },
+        "ne": {
+          "prompt": "कार्यालयमा प्रयोग भएको बिजुली र ग्यासको खर्च जोडेर लेखापत्रको “बिजुली तथा इन्धन खर्च” शीर्षकमा लेखेँ।"
+        },
+        "vi": {
+          "prompt": "Tôi cộng tiền điện và tiền ga của văn phòng rồi ghi tổng vào mục “Chi phí điện, ga” trên bảng kế toán."
+        },
+        "ko": {
+          "prompt": "사무실에서 쓴 전기료와 가스비를 합해 회계표의 ‘광열비’ 항목에 적었다."
+        },
+        "id": {
+          "prompt": "Saya menjumlahkan tagihan listrik dan gas kantor, lalu mencatatnya di kolom “Biaya utilitas” pada lembar pembukuan."
+        },
+        "th": {
+          "prompt": "ฉันรวมค่าไฟและค่าแก๊สที่สำนักงานใช้ แล้วกรอกยอดในช่อง «ค่าแสงสว่างและเชื้อเพลิง» ของตารางบัญชี"
+        },
+        "hi": {
+          "prompt": "मैंने कार्यालय के बिजली और गैस के बिल जोड़कर लेखा पत्रक में “बिजली और ईंधन खर्च” वाले खाने में रकम लिखी।"
+        },
+        "bn": {
+          "prompt": "অফিসের বিদ্যুৎ ও গ্যাসের বিল যোগ করে হিসাবের ছকে ‘বিদ্যুৎ ও জ্বালানি ব্যয়’ ঘরে লিখলাম।"
+        },
+        "my": {
+          "prompt": "ရုံးမှာ သုံးခဲ့တဲ့ မီးဖိုးနဲ့ ဓာတ်ငွေ့ဖိုးကို ပေါင်းပြီး စာရင်းဇယားထဲက «မီးနှင့် လောင်စာစရိတ်» အကွက်မှာ ရေးသွင်းခဲ့ပါတယ်။"
+        },
+        "zh": {
+          "prompt": "我把办公室使用的电费和燃气费加在一起，填入会计表的“能源费用”一栏。"
+        },
+        "zh2": {
+          "prompt": "我把辦公室使用的電費和燃氣費加在一起，填入會計表的“能源費用”一欄。"
+        }
+      }
     },
     {
       "id": "N2-V-F-0088",
@@ -2166,7 +5222,42 @@
       "targetId": "n2-v-1544",
       "formedWord": "不運",
       "vocabId": "n2-v-1544",
-      "prompt": "最後の一点が偶然風で外れたのは選手の〔　〕運だった。"
+      "prompt": "最後の一点が偶然風で外れたのは選手の〔　〕運だった。",
+      "i18n": {
+        "en": {
+          "prompt": "It was bad luck for the athlete that a chance gust of wind made the final scoring attempt miss."
+        },
+        "ne": {
+          "prompt": "अचानक चलेको हावाले अन्तिम अङ्कका लागि गरिएको प्रयास चुक्नु खेलाडीको दुर्भाग्य थियो।"
+        },
+        "vi": {
+          "prompt": "Vận động viên không may khi một luồng gió bất chợt làm chệch lần ghi điểm cuối cùng."
+        },
+        "ko": {
+          "prompt": "마지막 득점 시도가 우연히 불어온 바람 때문에 빗나간 것은 선수의 불운이었다."
+        },
+        "id": {
+          "prompt": "Atlet itu kurang beruntung karena hembusan angin yang kebetulan datang membuat upaya mencetak poin terakhir meleset."
+        },
+        "th": {
+          "prompt": "เป็นความโชคไม่ดีของนักกีฬา เพราะลมที่พัดมาพอดีทำให้พลาดคะแนนสุดท้าย"
+        },
+        "hi": {
+          "prompt": "खिलाड़ी की बदक़िस्मती थी कि अचानक चली हवा से आख़िरी अंक का निशाना चूक गया।"
+        },
+        "bn": {
+          "prompt": "হঠাৎ বাতাসের ঝাপটায় শেষ পয়েন্টের চেষ্টা লক্ষ্যভ্রষ্ট হওয়া খেলোয়াড়টির দুর্ভাগ্য ছিল।"
+        },
+        "my": {
+          "prompt": "နောက်ဆုံးတစ်မှတ်အတွက် ကြိုးပမ်းတာ လေတိုက်လို့ ကံမကောင်းစွာ လွဲသွားတာက အားကစားသမားရဲ့ ကံဆိုးမှုပါ။"
+        },
+        "zh": {
+          "prompt": "最后一次得分机会碰巧因一阵风而落空，选手实在不走运。"
+        },
+        "zh2": {
+          "prompt": "最後一次得分機會碰巧因一陣風而落空，選手實在不走運。"
+        }
+      }
     },
     {
       "id": "N2-V-F-0089",
@@ -2191,7 +5282,42 @@
       "targetId": "n2-v-1045",
       "formedWord": "総面積",
       "vocabId": "n2-v-1045",
-      "prompt": "三棟の延べ床面積を全部足した〔　〕面積だけを記入してください。"
+      "prompt": "三棟の延べ床面積を全部足した〔　〕面積だけを記入してください。",
+      "i18n": {
+        "en": {
+          "prompt": "Enter only the total area obtained by adding the gross floor areas of the three buildings."
+        },
+        "ne": {
+          "prompt": "तीनवटा भवनका सबै तलाको क्षेत्रफल जोडेर निकालेको कुल क्षेत्रफल मात्र लेख्नुहोस्।"
+        },
+        "vi": {
+          "prompt": "Chỉ điền tổng diện tích, tính bằng cách cộng tổng diện tích sàn của cả ba tòa nhà."
+        },
+        "ko": {
+          "prompt": "세 동의 연면적을 모두 더한 총면적만 기입해 주세요."
+        },
+        "id": {
+          "prompt": "Isilah hanya luas total yang diperoleh dengan menjumlahkan luas lantai bruto ketiga bangunan."
+        },
+        "th": {
+          "prompt": "กรุณากรอกเฉพาะพื้นที่รวมที่ได้จากการบวกพื้นที่ใช้สอยทุกชั้นของอาคารทั้งสามหลัง"
+        },
+        "hi": {
+          "prompt": "तीनों इमारतों के सकल फ़र्श क्षेत्रफल को जोड़कर निकला कुल क्षेत्रफल ही लिखें।"
+        },
+        "bn": {
+          "prompt": "তিনটি ভবনের সব তলার ক্ষেত্রফল যোগ করে পাওয়া মোট ক্ষেত্রফলটিই শুধু লিখুন।"
+        },
+        "my": {
+          "prompt": "အဆောက်အအုံ သုံးလုံးရဲ့ အထပ်အားလုံး ကြမ်းခင်းဧရိယာကို ပေါင်းထားတဲ့ စုစုပေါင်းဧရိယာကိုပဲ ဖြည့်ပါ။"
+        },
+        "zh": {
+          "prompt": "请只填写三栋楼的总建筑面积之和。"
+        },
+        "zh2": {
+          "prompt": "請只填寫三棟樓的總建築面積之和。"
+        }
+      }
     },
     {
       "id": "N2-V-F-0090",
@@ -2216,7 +5342,42 @@
       "targetId": "n2-v-1283",
       "formedWord": "同行",
       "vocabId": "n2-v-1283",
-      "prompt": "一人では心細いという友人の頼みで、病院まで〔　〕行した。"
+      "prompt": "一人では心細いという友人の頼みで、病院まで〔　〕行した。",
+      "i18n": {
+        "en": {
+          "prompt": "A friend asked me to go along because they felt uneasy on their own, so I accompanied them to the hospital."
+        },
+        "ne": {
+          "prompt": "एक्लै जान अप्ठ्यारो लाग्छ भनेर साथीले अनुरोध गरेपछि अस्पतालसम्म सँगै गएँ।"
+        },
+        "vi": {
+          "prompt": "Bạn tôi thấy bất an khi đi một mình nên nhờ tôi đi cùng, và tôi đã đưa bạn đến bệnh viện."
+        },
+        "ko": {
+          "prompt": "혼자 가기 불안하다는 친구의 부탁으로 병원까지 동행했다."
+        },
+        "id": {
+          "prompt": "Teman saya merasa cemas jika pergi sendiri dan meminta ditemani, jadi saya menemaninya sampai ke rumah sakit."
+        },
+        "th": {
+          "prompt": "เพื่อนบอกว่าไปคนเดียวแล้วไม่สบายใจและขอให้ไปด้วย ฉันจึงไปเป็นเพื่อนจนถึงโรงพยาบาล"
+        },
+        "hi": {
+          "prompt": "अकेले जाने में घबराहट थी, इसलिए दोस्त ने साथ चलने को कहा और मैं अस्पताल तक उसके साथ गया।"
+        },
+        "bn": {
+          "prompt": "বন্ধু একা যেতে ভয় পাচ্ছিল এবং সঙ্গে যেতে বলেছিল, তাই তাকে হাসপাতালে সঙ্গ দিলাম।"
+        },
+        "my": {
+          "prompt": "တစ်ယောက်တည်းသွားရမှာ စိတ်မရဲဘူးလို့ သူငယ်ချင်းက အဖော်ခေါ်လို့ ဆေးရုံအထိ အတူလိုက်သွားခဲ့ပါတယ်။"
+        },
+        "zh": {
+          "prompt": "朋友说一个人去心里没底，请我陪同，我便陪他去了医院。"
+        },
+        "zh2": {
+          "prompt": "朋友說一個人去心裡沒底，請我陪同，我便陪他去了醫院。"
+        }
+      }
     },
     {
       "id": "N2-V-F-0091",
@@ -2241,7 +5402,42 @@
       "targetId": "n2-v-66",
       "formedWord": "整備済み",
       "vocabId": "n2-v-66",
-      "prompt": "部品の交換と試験運転を終えた車は、整備〔　〕と表示した。"
+      "prompt": "部品の交換と試験運転を終えた車は、整備〔　〕と表示した。",
+      "i18n": {
+        "en": {
+          "prompt": "Cars that had finished parts replacement and test drives were marked “Serviced.”"
+        },
+        "ne": {
+          "prompt": "पार्टपुर्जा फेर्ने र परीक्षण चलाउने काम सकिएका गाडीमा “मर्मत सम्पन्न” लेखियो।"
+        },
+        "vi": {
+          "prompt": "Những xe đã thay phụ tùng và chạy thử xong được ghi nhãn “Đã bảo dưỡng”."
+        },
+        "ko": {
+          "prompt": "부품 교체와 시험 운전을 마친 차량에는 ‘정비 완료’라고 표시했다."
+        },
+        "id": {
+          "prompt": "Mobil yang sudah selesai diganti komponennya dan diuji jalan diberi tanda “Sudah diservis”."
+        },
+        "th": {
+          "prompt": "รถที่เปลี่ยนอะไหล่และทดลองขับเสร็จแล้วถูกติดป้าย «บำรุงรักษาแล้ว»"
+        },
+        "hi": {
+          "prompt": "जिन गाड़ियों के पुर्ज़े बदल दिए गए थे और जिनका परीक्षण पूरा था, उन पर “सर्विस पूरी” लिखा गया।"
+        },
+        "bn": {
+          "prompt": "যন্ত্রাংশ বদল ও পরীক্ষামূলক চালনা শেষ হওয়া গাড়িতে ‘রক্ষণাবেক্ষণ সম্পন্ন’ লেখা হলো।"
+        },
+        "my": {
+          "prompt": "အစိတ်အပိုင်း လဲလှယ်ပြီး စမ်းမောင်းပြီးတဲ့ ကားတွေမှာ «ပြုပြင်ထိန်းသိမ်းပြီး» လို့ ဖော်ပြခဲ့ပါတယ်။"
+        },
+        "zh": {
+          "prompt": "更换零件并完成试车的车辆标注为“已保养”。"
+        },
+        "zh2": {
+          "prompt": "更換零件並完成試車的車輛標註為“已保養”。"
+        }
+      }
     },
     {
       "id": "N2-V-F-0092",
@@ -2266,7 +5462,42 @@
       "targetId": "n2-v-628",
       "formedWord": "高層",
       "vocabId": "n2-v-628",
-      "prompt": "遠くからでも見える何十階もの〔　〕層ビルが駅の目印だ。"
+      "prompt": "遠くからでも見える何十階もの〔　〕層ビルが駅の目印だ。",
+      "i18n": {
+        "en": {
+          "prompt": "A high-rise building dozens of stories tall and visible from far away serves as a landmark for the station."
+        },
+        "ne": {
+          "prompt": "टाढैबाट देखिने दर्जनौँ तलाको अग्लो भवन स्टेसन चिन्न सकिने चिनो हो।"
+        },
+        "vi": {
+          "prompt": "Tòa nhà cao tầng hàng chục tầng, có thể nhìn thấy từ xa, là mốc để nhận ra nhà ga."
+        },
+        "ko": {
+          "prompt": "멀리서도 보이는 수십 층짜리 고층 건물이 역을 찾는 표지가 된다."
+        },
+        "id": {
+          "prompt": "Gedung tinggi berpuluh-puluh lantai yang terlihat dari jauh menjadi penanda lokasi stasiun."
+        },
+        "th": {
+          "prompt": "อาคารสูงหลายสิบชั้นที่เห็นได้จากระยะไกล เป็นจุดสังเกตของสถานี"
+        },
+        "hi": {
+          "prompt": "दूर से भी दिखने वाली कई दर्जन मंज़िलों की ऊँची इमारत स्टेशन की पहचान है।"
+        },
+        "bn": {
+          "prompt": "দূর থেকেও দেখা যায় এমন কয়েক ডজন তলাবিশিষ্ট উঁচু ভবনটি স্টেশন চেনার চিহ্ন।"
+        },
+        "my": {
+          "prompt": "အဝေးကနေတောင် မြင်နိုင်တဲ့ အထပ်ပေါင်း ဒါဇင်နဲ့ချီတဲ့ အထပ်မြင့်အဆောက်အအုံက ဘူတာကို ရှာတွေ့ဖို့ အမှတ်အသားပါ။"
+        },
+        "zh": {
+          "prompt": "那栋有几十层、远处也能看到的高楼，是辨认车站的地标。"
+        },
+        "zh2": {
+          "prompt": "那棟有幾十層、遠處也能看到的高樓，是辨認車站的地標。"
+        }
+      }
     },
     {
       "id": "N2-V-F-0093",
@@ -2291,7 +5522,42 @@
       "targetId": "n2-v-3",
       "formedWord": "折り畳み式",
       "vocabId": "n2-v-3",
-      "prompt": "使い終えたら脚をたたんでしまえる折り畳み〔　〕の机を買った。"
+      "prompt": "使い終えたら脚をたたんでしまえる折り畳み〔　〕の机を買った。",
+      "i18n": {
+        "en": {
+          "prompt": "I bought a folding table whose legs fold away after use."
+        },
+        "ne": {
+          "prompt": "चलाइसकेपछि खुट्टा फोल्ड गर्न सकिने टेबुल किनेँ।"
+        },
+        "vi": {
+          "prompt": "Tôi mua một chiếc bàn gấp có thể gập chân lại sau khi dùng xong."
+        },
+        "ko": {
+          "prompt": "사용한 뒤 다리를 접어 둘 수 있는 접이식 책상을 샀다."
+        },
+        "id": {
+          "prompt": "Saya membeli meja lipat yang kakinya bisa dilipat setelah selesai dipakai."
+        },
+        "th": {
+          "prompt": "ฉันซื้อโต๊ะพับที่พับขาเก็บได้หลังใช้งานเสร็จ"
+        },
+        "hi": {
+          "prompt": "मैंने एक मोड़कर रखी जा सकने वाली मेज़ ख़रीदी, जिसके पाये इस्तेमाल के बाद मोड़े जा सकते हैं।"
+        },
+        "bn": {
+          "prompt": "ব্যবহার শেষে পায়াগুলো ভাঁজ করে রাখা যায় এমন একটি ভাঁজযোগ্য টেবিল কিনলাম।"
+        },
+        "my": {
+          "prompt": "သုံးပြီးရင် ခြေထောက်တွေ ခေါက်သိမ်းထားလို့ရတဲ့ ခေါက်စားပွဲတစ်လုံး ဝယ်ခဲ့ပါတယ်။"
+        },
+        "zh": {
+          "prompt": "我买了一张用完后可以把桌腿折起来收好的折叠桌。"
+        },
+        "zh2": {
+          "prompt": "我買了一張用完後可以把桌腿折起來收好的摺疊桌。"
+        }
+      }
     },
     {
       "id": "N2-V-F-0094",
@@ -2316,7 +5582,42 @@
       "targetId": "n2-v-24",
       "formedWord": "印刷機",
       "vocabId": "n2-v-24",
-      "prompt": "資料を両面で刷る設定にしたが、印刷〔　〕の制御盤に異常が表示され、作業が止まった。"
+      "prompt": "資料を両面で刷る設定にしたが、印刷〔　〕の制御盤に異常が表示され、作業が止まった。",
+      "i18n": {
+        "en": {
+          "prompt": "I set the machine to print the materials on both sides, but an error appeared on the printer’s control panel and the job stopped."
+        },
+        "ne": {
+          "prompt": "सामग्री दुवैतिर छाप्ने सेटिङ मिलाएँ, तर छाप्ने मेसिनको नियन्त्रण प्यानलमा त्रुटि देखियो र काम रोकियो।"
+        },
+        "vi": {
+          "prompt": "Tôi đặt chế độ in hai mặt cho tài liệu, nhưng bảng điều khiển máy in báo lỗi và việc in dừng lại."
+        },
+        "ko": {
+          "prompt": "자료를 양면으로 인쇄하도록 설정했지만 인쇄기 제어판에 이상 표시가 떠서 작업이 멈췄다."
+        },
+        "id": {
+          "prompt": "Saya mengatur dokumen agar dicetak bolak-balik, tetapi panel kendali mesin cetak menampilkan galat dan pekerjaan terhenti."
+        },
+        "th": {
+          "prompt": "ฉันตั้งให้พิมพ์เอกสารสองหน้า แต่แผงควบคุมของเครื่องพิมพ์ขึ้นข้อความผิดปกติ งานจึงหยุดลง"
+        },
+        "hi": {
+          "prompt": "मैंने सामग्री को दोनों ओर छापने की सेटिंग की, लेकिन प्रिंटर के नियंत्रण पटल पर त्रुटि दिखाई दी और काम रुक गया।"
+        },
+        "bn": {
+          "prompt": "কাগজের দুপিঠে ছাপার ব্যবস্থা করেছিলাম, কিন্তু ছাপার যন্ত্রের নিয়ন্ত্রণ প্যানেলে ত্রুটি দেখিয়ে কাজ থেমে গেল।"
+        },
+        "my": {
+          "prompt": "စာရွက်စာတမ်းကို နှစ်ဖက်စလုံး ပုံနှိပ်ဖို့ သတ်မှတ်ထားပေမဲ့ ပုံနှိပ်စက် ထိန်းချုပ်ခလုတ်ခုံပေါ်မှာ ချို့ယွင်းချက် ပေါ်လာပြီး အလုပ်ရပ်သွားပါတယ်။"
+        },
+        "zh": {
+          "prompt": "我把资料设为双面印刷，但印刷机的控制面板显示异常，作业停止了。"
+        },
+        "zh2": {
+          "prompt": "我把資料設為雙面印刷，但印刷機的控制面板顯示異常，作業停止了。"
+        }
+      }
     },
     {
       "id": "N2-V-F-0095",
@@ -2341,7 +5642,42 @@
       "targetId": "n2-v-1627",
       "formedWord": "防水",
       "vocabId": "n2-v-1627",
-      "prompt": "観測機器を一時的に水中へ沈めるので、継ぎ目から浸水しない〔　〕水ケースを選んだ。"
+      "prompt": "観測機器を一時的に水中へ沈めるので、継ぎ目から浸水しない〔　〕水ケースを選んだ。",
+      "i18n": {
+        "en": {
+          "prompt": "We will temporarily submerge the monitoring equipment, so we chose a waterproof case with seams that keep water out."
+        },
+        "ne": {
+          "prompt": "अवलोकन उपकरण केही समय पानीमा डुबाउनुपर्ने भएकाले जोडबाट पानी नछिर्ने जलरोधक खोल छानेका छौँ।"
+        },
+        "vi": {
+          "prompt": "Vì sẽ tạm ngâm thiết bị quan trắc dưới nước, chúng tôi chọn hộp chống nước không bị thấm ở các đường nối."
+        },
+        "ko": {
+          "prompt": "관측 기기를 잠시 물속에 넣어야 해서 이음새로 물이 들어오지 않는 방수 케이스를 골랐다."
+        },
+        "id": {
+          "prompt": "Karena alat pemantau akan direndam sementara, kami memilih wadah kedap air yang sambungannya tidak dapat dimasuki air."
+        },
+        "th": {
+          "prompt": "เพราะต้องจุ่มเครื่องมือตรวจวัดลงใต้น้ำชั่วคราว เราจึงเลือกกล่องกันน้ำที่น้ำซึมเข้าตามรอยต่อไม่ได้"
+        },
+        "hi": {
+          "prompt": "निगरानी उपकरण को थोड़ी देर पानी में डुबोना था, इसलिए हमने ऐसा जलरोधी डिब्बा चुना जिसके जोड़ से पानी न घुसे।"
+        },
+        "bn": {
+          "prompt": "পর্যবেক্ষণ যন্ত্রটি সাময়িকভাবে পানিতে ডোবানো হবে বলে এমন জলরোধী বাক্স বেছে নিলাম যার জোড় দিয়ে পানি ঢোকে না।"
+        },
+        "my": {
+          "prompt": "စောင့်ကြည့်တိုင်းတာရေးကိရိယာကို ရေထဲ ခဏနှစ်ထားရမှာဖြစ်လို့ ဆက်ရာကနေ ရေမဝင်တဲ့ ရေလုံဘူးကို ရွေးခဲ့ပါတယ်။"
+        },
+        "zh": {
+          "prompt": "观测设备要暂时沉入水中，所以我们选了接缝不会进水的防水盒。"
+        },
+        "zh2": {
+          "prompt": "觀測裝置要暫時沉入水中，所以我們選了接縫不會進水的防水盒。"
+        }
+      }
     },
     {
       "id": "N2-V-F-0096",
@@ -2366,7 +5702,42 @@
       "targetId": "n2-v-370",
       "formedWord": "各地",
       "vocabId": "n2-v-370",
-      "prompt": "北から南まで〔　〕地の生産者が、それぞれの地方の品を持ち寄った。"
+      "prompt": "北から南まで〔　〕地の生産者が、それぞれの地方の品を持ち寄った。",
+      "i18n": {
+        "en": {
+          "prompt": "Producers from all over the country, north to south, brought goods from their respective regions."
+        },
+        "ne": {
+          "prompt": "उत्तरदेखि दक्षिणसम्म विभिन्न क्षेत्रका उत्पादकहरूले आ-आफ्नो ठाउँका सामान ल्याए।"
+        },
+        "vi": {
+          "prompt": "Các nhà sản xuất từ khắp nơi, từ bắc đến nam, mang đến sản phẩm của từng vùng mình."
+        },
+        "ko": {
+          "prompt": "북쪽에서 남쪽까지 각지의 생산자들이 저마다 지역 물품을 가져왔다."
+        },
+        "id": {
+          "prompt": "Produsen dari berbagai daerah, dari utara sampai selatan, membawa produk daerah masing-masing."
+        },
+        "th": {
+          "prompt": "ผู้ผลิตจากพื้นที่ต่าง ๆ ตั้งแต่เหนือถึงใต้ นำสินค้าจากท้องถิ่นของตนมารวมกัน"
+        },
+        "hi": {
+          "prompt": "उत्तर से दक्षिण तक अलग-अलग इलाकों के उत्पादक अपने-अपने क्षेत्र के सामान लेकर आए।"
+        },
+        "bn": {
+          "prompt": "উত্তর থেকে দক্ষিণ পর্যন্ত নানা এলাকার উৎপাদক নিজ নিজ অঞ্চলের পণ্য নিয়ে এসেছিলেন।"
+        },
+        "my": {
+          "prompt": "မြောက်ကနေ တောင်အထိ ဒေသအသီးသီးက ထုတ်လုပ်သူတွေက ကိုယ့်ဒေသထွက် ပစ္စည်းတွေကို ယူလာကြပါတယ်။"
+        },
+        "zh": {
+          "prompt": "从北到南，各地的生产者都带来了自己地区的产品。"
+        },
+        "zh2": {
+          "prompt": "從北到南，各地的生產者都帶來了自己地區的產品。"
+        }
+      }
     },
     {
       "id": "N2-V-F-0097",
@@ -2391,7 +5762,42 @@
       "targetId": "n2-v-102",
       "formedWord": "編集部",
       "vocabId": "n2-v-102",
-      "prompt": "出版社の改編に伴い、編集〔　〕を他部門から独立させる。"
+      "prompt": "出版社の改編に伴い、編集〔　〕を他部門から独立させる。",
+      "i18n": {
+        "en": {
+          "prompt": "As part of the publisher’s reorganization, the editorial department will become independent of the other departments."
+        },
+        "ne": {
+          "prompt": "प्रकाशन गृहको पुनर्गठनसँगै सम्पादकीय विभागलाई अरू विभागबाट स्वतन्त्र बनाइनेछ।"
+        },
+        "vi": {
+          "prompt": "Trong đợt tái cơ cấu nhà xuất bản, bộ phận biên tập sẽ được tách ra hoạt động độc lập với các bộ phận khác."
+        },
+        "ko": {
+          "prompt": "출판사 개편에 따라 편집부를 다른 부서로부터 독립시킨다."
+        },
+        "id": {
+          "prompt": "Seiring reorganisasi penerbit, bagian redaksi akan dipisahkan agar berdiri sendiri dari bagian lain."
+        },
+        "th": {
+          "prompt": "ในการปรับโครงสร้างสำนักพิมพ์ จะแยกกองบรรณาธิการให้เป็นอิสระจากฝ่ายอื่น"
+        },
+        "hi": {
+          "prompt": "प्रकाशन गृह के पुनर्गठन के साथ संपादकीय विभाग को दूसरे विभागों से स्वतंत्र किया जाएगा।"
+        },
+        "bn": {
+          "prompt": "প্রকাশনা সংস্থা পুনর্গঠনের অংশ হিসেবে সম্পাদকীয় বিভাগকে অন্য বিভাগগুলো থেকে স্বাধীন করা হবে।"
+        },
+        "my": {
+          "prompt": "ထုတ်ဝေရေးတိုက် ပြန်လည်ဖွဲ့စည်းမှုနဲ့အတူ တည်းဖြတ်ရေးဌာနကို ကျန်ဌာနတွေကနေ ခွဲပြီး သီးခြားရပ်တည်စေပါမယ်။"
+        },
+        "zh": {
+          "prompt": "随着出版社重组，编辑部将从其他部门中独立出来。"
+        },
+        "zh2": {
+          "prompt": "隨著出版社重組，編輯部將從其他部門中獨立出來。"
+        }
+      }
     },
     {
       "id": "N2-V-F-0098",
@@ -2416,7 +5822,42 @@
       "targetId": "n2-v-867",
       "formedWord": "省資源",
       "vocabId": "n2-v-867",
-      "prompt": "材料の消費を抑える〔　〕資源設計を新製品に採用した。"
+      "prompt": "材料の消費を抑える〔　〕資源設計を新製品に採用した。",
+      "i18n": {
+        "en": {
+          "prompt": "The new product uses a resource-saving design that reduces the amount of material consumed."
+        },
+        "ne": {
+          "prompt": "नयाँ उत्पादनमा सामग्री खपत घटाउने, स्रोत बचत गर्ने डिजाइन अपनाइएको छ।"
+        },
+        "vi": {
+          "prompt": "Sản phẩm mới áp dụng thiết kế tiết kiệm tài nguyên để giảm lượng nguyên liệu sử dụng."
+        },
+        "ko": {
+          "prompt": "새 제품에 재료 소비를 줄이는 자원 절약형 설계를 적용했다."
+        },
+        "id": {
+          "prompt": "Produk baru ini memakai desain hemat sumber daya yang mengurangi penggunaan bahan."
+        },
+        "th": {
+          "prompt": "ผลิตภัณฑ์ใหม่ใช้การออกแบบที่ประหยัดทรัพยากร เพื่อลดปริมาณวัสดุที่ใช้"
+        },
+        "hi": {
+          "prompt": "नए उत्पाद में सामग्री की खपत कम करने वाला संसाधन-बचत डिज़ाइन अपनाया गया है।"
+        },
+        "bn": {
+          "prompt": "নতুন পণ্যে উপকরণের ব্যবহার কমাতে সম্পদ-সাশ্রয়ী নকশা নেওয়া হয়েছে।"
+        },
+        "my": {
+          "prompt": "ထုတ်ကုန်အသစ်မှာ ကုန်ကြမ်းသုံးစွဲမှုကို လျှော့ချနိုင်တဲ့ အရင်းအမြစ်ချွေတာရေး ဒီဇိုင်းကို အသုံးပြုထားပါတယ်။"
+        },
+        "zh": {
+          "prompt": "新产品采用了能减少材料消耗的节约资源设计。"
+        },
+        "zh2": {
+          "prompt": "新產品採用了能減少材料消耗的節約資源設計。"
+        }
+      }
     },
     {
       "id": "N2-V-F-0099",
@@ -2441,7 +5882,42 @@
       "targetId": "n2-v-1665",
       "formedWord": "毎度",
       "vocabId": "n2-v-1665",
-      "prompt": "いつもの取引先から届いた伝票の末尾に「〔　〕度ありがとうございます」と印刷されていた。"
+      "prompt": "いつもの取引先から届いた伝票の末尾に「〔　〕度ありがとうございます」と印刷されていた。",
+      "i18n": {
+        "en": {
+          "prompt": "The bottom of the slip from our regular business partner was printed with “Thank you for your continued business.”"
+        },
+        "ne": {
+          "prompt": "हाम्रो नियमित व्यापारिक साझेदारबाट आएको बिलको अन्त्यमा “सधैँको सहयोगका लागि धन्यवाद” भनेर छापिएको थियो।"
+        },
+        "vi": {
+          "prompt": "Cuối phiếu nhận từ đối tác quen có in dòng chữ “Cảm ơn quý khách đã luôn ủng hộ”."
+        },
+        "ko": {
+          "prompt": "늘 거래하는 거래처에서 온 전표 맨 아래에 ‘항상 이용해 주셔서 감사합니다’라고 인쇄되어 있었다."
+        },
+        "id": {
+          "prompt": "Di bagian akhir nota dari mitra langganan tercetak tulisan “Terima kasih atas kerja sama Anda selama ini”."
+        },
+        "th": {
+          "prompt": "ท้ายใบรายการที่ได้รับจากคู่ค้าประจำพิมพ์ข้อความว่า «ขอบคุณที่อุดหนุนมาโดยตลอด»"
+        },
+        "hi": {
+          "prompt": "नियमित कारोबारी साझेदार से आई पर्ची के नीचे छपा था, “हमेशा हमारे साथ कारोबार करने के लिए धन्यवाद।”"
+        },
+        "bn": {
+          "prompt": "নিয়মিত ব্যবসায়িক অংশীদারের পাঠানো রসিদের শেষে ছাপা ছিল, ‘বরাবরের সহযোগিতার জন্য ধন্যবাদ।’"
+        },
+        "my": {
+          "prompt": "အမြဲအရောင်းအဝယ်လုပ်နေကျ မိတ်ဖက်ဆီက ရောက်လာတဲ့ ပြေစာအောက်ဆုံးမှာ «အမြဲတမ်း အားပေးတဲ့အတွက် ကျေးဇူးတင်ပါတယ်» လို့ ပုံနှိပ်ထားပါတယ်။"
+        },
+        "zh": {
+          "prompt": "长期合作的交易方发来的单据末尾印着“感谢您一直以来的惠顾”。"
+        },
+        "zh2": {
+          "prompt": "長期合作的交易方發來的單據末尾印著“感謝您一直以來的惠顧”。"
+        }
+      }
     },
     {
       "id": "N2-V-F-0100",
@@ -2466,7 +5942,42 @@
       "targetId": "n2-v-1477",
       "formedWord": "非売品",
       "vocabId": "n2-v-1477",
-      "prompt": "展示用の試作なので注文は受け付けず、札には〔　〕売品とある。"
+      "prompt": "展示用の試作なので注文は受け付けず、札には〔　〕売品とある。",
+      "i18n": {
+        "en": {
+          "prompt": "The prototype is for display, so orders are not being accepted. The sign says “Not for sale.”"
+        },
+        "ne": {
+          "prompt": "यो प्रदर्शनका लागि बनाइएको नमुना भएकाले अर्डर लिइँदैन। पाटीमा “बिक्रीका लागि होइन” लेखिएको छ।"
+        },
+        "vi": {
+          "prompt": "Đây là mẫu thử để trưng bày nên không nhận đặt hàng. Tấm biển ghi “Không bán”."
+        },
+        "ko": {
+          "prompt": "전시용 시제품이라 주문은 받지 않으며, 표지에는 ‘비매품’이라고 쓰여 있다."
+        },
+        "id": {
+          "prompt": "Ini prototipe untuk dipamerkan, sehingga pesanan tidak diterima. Labelnya bertuliskan “Tidak dijual”."
+        },
+        "th": {
+          "prompt": "เพราะเป็นต้นแบบสำหรับจัดแสดงจึงไม่รับคำสั่งซื้อ และป้ายระบุว่า «ไม่จำหน่าย»"
+        },
+        "hi": {
+          "prompt": "यह प्रदर्शन के लिए बनाया गया नमूना है, इसलिए ऑर्डर नहीं लिए जा रहे। पट्टी पर “बिक्री के लिए नहीं” लिखा है।"
+        },
+        "bn": {
+          "prompt": "এটি প্রদর্শনীর জন্য তৈরি নমুনা, তাই অর্ডার নেওয়া হচ্ছে না। ফলকে লেখা আছে ‘বিক্রির জন্য নয়’।"
+        },
+        "my": {
+          "prompt": "ပြသဖို့ စမ်းသပ်ထုတ်ထားတဲ့ နမူနာမို့ အမှာစာ လက်မခံပါဘူး။ ဆိုင်းဘုတ်ပေါ်မှာ «ရောင်းရန် မဟုတ်ပါ» လို့ ရေးထားပါတယ်။"
+        },
+        "zh": {
+          "prompt": "这是用于展示的样品，因此不接受订购，牌子上写着“非卖品”。"
+        },
+        "zh2": {
+          "prompt": "這是用於展示的樣品，因此不接受訂購，牌子上寫著“非賣品”。"
+        }
+      }
     },
     {
       "id": "N2-V-F-0101",
@@ -2491,7 +6002,42 @@
       "targetId": "n2-v-867",
       "formedWord": "省力化",
       "vocabId": "n2-v-867",
-      "prompt": "同じ作業をもっと少ない手間で済ませる〔　〕力化を進めた。"
+      "prompt": "同じ作業をもっと少ない手間で済ませる〔　〕力化を進めた。",
+      "i18n": {
+        "en": {
+          "prompt": "We took steps to streamline the work so the same task could be done with less effort."
+        },
+        "ne": {
+          "prompt": "उही काम कम मेहनतमा सकियोस् भनेर श्रम बचाउने उपाय अघि बढायौँ।"
+        },
+        "vi": {
+          "prompt": "Chúng tôi đã cải tiến quy trình để hoàn thành cùng công việc với ít công sức hơn."
+        },
+        "ko": {
+          "prompt": "같은 작업을 더 적은 수고로 끝낼 수 있도록 작업의 간소화를 추진했다."
+        },
+        "id": {
+          "prompt": "Kami menerapkan langkah penghematan tenaga agar pekerjaan yang sama dapat diselesaikan dengan lebih sedikit upaya."
+        },
+        "th": {
+          "prompt": "เราปรับลดขั้นตอนและแรงงานเพื่อให้งานเดิมเสร็จได้โดยใช้ความพยายามน้อยลง"
+        },
+        "hi": {
+          "prompt": "हमने श्रम बचाने के उपाय आगे बढ़ाए ताकि वही काम कम मेहनत में पूरा हो सके।"
+        },
+        "bn": {
+          "prompt": "একই কাজ কম পরিশ্রমে শেষ করার জন্য আমরা শ্রম বাঁচানোর ব্যবস্থা এগিয়ে নিয়েছি।"
+        },
+        "my": {
+          "prompt": "အလုပ်အတူတူကို ပိုနည်းတဲ့ အားထုတ်မှုနဲ့ ပြီးစီးအောင် လုပ်အားသက်သာစေမယ့် နည်းလမ်းတွေ ဆောင်ရွက်ခဲ့ပါတယ်။"
+        },
+        "zh": {
+          "prompt": "我们推进了节省人力的改进，让同样的工作用更少的工夫就能完成。"
+        },
+        "zh2": {
+          "prompt": "我們推進了節省人力的改進，讓同樣的工作用更少的工夫就能完成。"
+        }
+      }
     },
     {
       "id": "N2-V-F-0102",
@@ -2516,7 +6062,42 @@
       "targetId": "n2-v-1571",
       "formedWord": "不通",
       "vocabId": "n2-v-1571",
-      "prompt": "倒木で線路がふさがり、この区間は夕方まで〔　〕通となった。"
+      "prompt": "倒木で線路がふさがり、この区間は夕方まで〔　〕通となった。",
+      "i18n": {
+        "en": {
+          "prompt": "A fallen tree blocked the tracks, and service on this section was suspended until evening."
+        },
+        "ne": {
+          "prompt": "ढलेको रूखले पटरी छेकेपछि यस खण्डमा साँझसम्म रेल सेवा अवरुद्ध भयो।"
+        },
+        "vi": {
+          "prompt": "Cây đổ chắn đường ray, khiến đoạn này phải ngừng chạy tàu đến tối."
+        },
+        "ko": {
+          "prompt": "쓰러진 나무가 선로를 막아 이 구간은 저녁까지 통행이 끊겼다."
+        },
+        "id": {
+          "prompt": "Pohon tumbang menutup rel sehingga layanan di jalur ini terputus sampai sore."
+        },
+        "th": {
+          "prompt": "ต้นไม้ล้มขวางราง ทำให้เส้นทางช่วงนี้ใช้การไม่ได้จนถึงตอนเย็น"
+        },
+        "hi": {
+          "prompt": "गिरे पेड़ ने पटरी रोक दी और इस हिस्से में शाम तक रेल सेवा बंद रही।"
+        },
+        "bn": {
+          "prompt": "গাছ পড়ে রেললাইন আটকে যাওয়ায় এই অংশে সন্ধ্যা পর্যন্ত চলাচল বন্ধ ছিল।"
+        },
+        "my": {
+          "prompt": "လဲကျတဲ့ သစ်ပင်က ရထားသံလမ်းကို ပိတ်ထားလို့ ဒီအပိုင်းမှာ ညနေအထိ ရထားပြေးဆွဲမှု ရပ်ခဲ့ပါတယ်။"
+        },
+        "zh": {
+          "prompt": "倒下的树堵住了铁轨，这一路段直至傍晚都无法通车。"
+        },
+        "zh2": {
+          "prompt": "倒下的樹堵住了鐵軌，這一路段直至傍晚都無法通車。"
+        }
+      }
     },
     {
       "id": "N2-V-F-0103",
@@ -2541,7 +6122,42 @@
       "targetId": "n2-v-1665",
       "formedWord": "毎分",
       "vocabId": "n2-v-1665",
-      "prompt": "気温が急に変わった時刻を分単位で追えるよう、観測装置を〔　〕分記録する設定にした。"
+      "prompt": "気温が急に変わった時刻を分単位で追えるよう、観測装置を〔　〕分記録する設定にした。",
+      "i18n": {
+        "en": {
+          "prompt": "We set the monitoring device to record every minute so we could pinpoint when the temperature changed suddenly."
+        },
+        "ne": {
+          "prompt": "तापक्रम अचानक बदलिएको समय मिनेटसम्म थाहा पाउन अवलोकन उपकरणलाई हरेक मिनेट रेकर्ड गर्ने गरी मिलायौँ।"
+        },
+        "vi": {
+          "prompt": "Chúng tôi cài thiết bị quan trắc ghi lại dữ liệu mỗi phút để có thể xác định chính xác đến từng phút lúc nhiệt độ đột ngột thay đổi."
+        },
+        "ko": {
+          "prompt": "기온이 갑자기 바뀐 시각을 분 단위로 확인할 수 있도록 관측 장치를 매분 기록하도록 설정했다."
+        },
+        "id": {
+          "prompt": "Perangkat pengamatan disetel untuk merekam setiap menit agar waktu perubahan suhu yang mendadak dapat dilacak hingga ketepatan menit."
+        },
+        "th": {
+          "prompt": "เราตั้งเครื่องมือตรวจวัดให้บันทึกข้อมูลทุกนาที เพื่อติดตามเวลาที่อุณหภูมิเปลี่ยนฉับพลันได้ละเอียดถึงระดับนาที"
+        },
+        "hi": {
+          "prompt": "तापमान अचानक बदलने का सही मिनट पता करने के लिए निगरानी उपकरण को हर मिनट रिकॉर्ड करने पर सेट किया।"
+        },
+        "bn": {
+          "prompt": "তাপমাত্রা হঠাৎ কোন মিনিটে বদলেছে তা জানতে পর্যবেক্ষণ যন্ত্রটি প্রতি মিনিটে রেকর্ড করার জন্য সেট করলাম।"
+        },
+        "my": {
+          "prompt": "အပူချိန် ရုတ်တရက်ပြောင်းတဲ့ အချိန်ကို မိနစ်အလိုက် ခြေရာခံနိုင်ဖို့ တိုင်းတာကိရိယာကို တစ်မိနစ်တစ်ကြိမ် မှတ်တမ်းတင်အောင် သတ်မှတ်ခဲ့ပါတယ်။"
+        },
+        "zh": {
+          "prompt": "为了查到气温骤变的具体分钟，我们将观测设备设为每分钟记录一次。"
+        },
+        "zh2": {
+          "prompt": "為了查到氣溫驟變的具體分鐘，我們將觀測裝置設為每分鐘記錄一次。"
+        }
+      }
     },
     {
       "id": "N2-V-F-0104",
@@ -2566,7 +6182,42 @@
       "targetId": "n2-v-69",
       "formedWord": "決勝戦",
       "vocabId": "n2-v-69",
-      "prompt": "地区の代表同士で優勝を争う決勝〔　〕が、明日一試合だけ行われる。"
+      "prompt": "地区の代表同士で優勝を争う決勝〔　〕が、明日一試合だけ行われる。",
+      "i18n": {
+        "en": {
+          "prompt": "Tomorrow, the regional representatives will compete for the title in a single final match."
+        },
+        "ne": {
+          "prompt": "भोलि क्षेत्रीय प्रतिनिधिहरूबीच उपाधिका लागि एउटा मात्र फाइनल खेल हुनेछ।"
+        },
+        "vi": {
+          "prompt": "Ngày mai sẽ chỉ có một trận chung kết giữa các đại diện khu vực để tranh chức vô địch."
+        },
+        "ko": {
+          "prompt": "지역 대표들이 우승을 다투는 결승전이 내일 한 경기만 열린다."
+        },
+        "id": {
+          "prompt": "Besok hanya akan ada satu pertandingan final antara para wakil daerah untuk memperebutkan gelar juara."
+        },
+        "th": {
+          "prompt": "พรุ่งนี้จะมีการแข่งขันรอบชิงชนะเลิศเพียงนัดเดียว โดยตัวแทนแต่ละเขตจะมาแข่งชิงแชมป์กัน"
+        },
+        "hi": {
+          "prompt": "क्षेत्रीय प्रतिनिधियों के बीच ख़िताब के लिए कल केवल एक फ़ाइनल मुकाबला होगा।"
+        },
+        "bn": {
+          "prompt": "আঞ্চলিক প্রতিনিধিদের মধ্যে শিরোপা নির্ধারণের জন্য আগামীকাল মাত্র একটি ফাইনাল ম্যাচ হবে।"
+        },
+        "my": {
+          "prompt": "ဒေသကိုယ်စားလှယ်တွေ ချန်ပီယံဆုအတွက် ယှဉ်ပြိုင်မယ့် ဗိုလ်လုပွဲကို မနက်ဖြန် တစ်ပွဲတည်း ကျင်းပပါမယ်။"
+        },
+        "zh": {
+          "prompt": "地区代表之间争夺冠军的决赛，明天只进行一场。"
+        },
+        "zh2": {
+          "prompt": "地區代表之間爭奪冠軍的決賽，明天只進行一場。"
+        }
+      }
     },
     {
       "id": "N2-V-F-0105",
@@ -2591,7 +6242,42 @@
       "targetId": "n2-v-3",
       "formedWord": "油圧式",
       "vocabId": "n2-v-3",
-      "prompt": "荷台は電動ではなく、油の圧力に頼る油圧〔　〕だ。"
+      "prompt": "荷台は電動ではなく、油の圧力に頼る油圧〔　〕だ。",
+      "i18n": {
+        "en": {
+          "prompt": "The load platform is hydraulic, using oil pressure rather than electric power."
+        },
+        "ne": {
+          "prompt": "सामान राख्ने प्लेटफर्म विद्युतीय होइन, तेलको दबाबमा चल्ने हाइड्रोलिक प्रकारको हो।"
+        },
+        "vi": {
+          "prompt": "Sàn chở hàng không dùng điện mà là loại thủy lực, hoạt động nhờ áp suất dầu."
+        },
+        "ko": {
+          "prompt": "적재판은 전동식이 아니라 기름의 압력을 이용하는 유압식이다."
+        },
+        "id": {
+          "prompt": "Platform muatannya menggunakan sistem hidrolik yang mengandalkan tekanan oli, bukan tenaga listrik."
+        },
+        "th": {
+          "prompt": "แท่นบรรทุกไม่ได้ขับด้วยไฟฟ้า แต่ใช้ระบบไฮดรอลิกที่อาศัยแรงดันน้ำมัน"
+        },
+        "hi": {
+          "prompt": "माल रखने का मंच बिजली से नहीं चलता। वह तेल के दबाव पर चलने वाला हाइड्रॉलिक प्रकार है।"
+        },
+        "bn": {
+          "prompt": "মাল রাখার প্ল্যাটফর্মটি বিদ্যুতে চলে না। এটি তেলের চাপের ওপর নির্ভরশীল হাইড্রলিক ব্যবস্থা।"
+        },
+        "my": {
+          "prompt": "ကုန်တင်ခုံက လျှပ်စစ်နဲ့ မောင်းတာမဟုတ်ဘဲ ဆီဖိအားကို အသုံးပြုတဲ့ ဟိုက်ဒရောလစ်စနစ် ဖြစ်ပါတယ်။"
+        },
+        "zh": {
+          "prompt": "载货平台不是电动的，而是依靠油压运行的液压式平台。"
+        },
+        "zh2": {
+          "prompt": "載貨平臺不是電動的，而是依靠油壓執行的液壓式平臺。"
+        }
+      }
     },
     {
       "id": "N2-V-F-0106",
@@ -2616,7 +6302,42 @@
       "targetId": "n2-v-15",
       "formedWord": "断り難い",
       "vocabId": "n2-v-15",
-      "prompt": "世話になった人に直接頼まれると、気が進まなくても断り〔　〕ものだ。"
+      "prompt": "世話になった人に直接頼まれると、気が進まなくても断り〔　〕ものだ。",
+      "i18n": {
+        "en": {
+          "prompt": "When someone who has helped you asks you directly, it is hard to refuse even if you are reluctant."
+        },
+        "ne": {
+          "prompt": "आफूलाई सहयोग गरेको व्यक्तिले सिधै अनुरोध गर्दा, मन नलागे पनि अस्वीकार गर्न गाह्रो हुन्छ।"
+        },
+        "vi": {
+          "prompt": "Khi người từng giúp đỡ mình trực tiếp nhờ vả, dù không muốn cũng khó từ chối."
+        },
+        "ko": {
+          "prompt": "신세를 진 사람에게 직접 부탁을 받으면 마음이 내키지 않아도 거절하기 어렵다."
+        },
+        "id": {
+          "prompt": "Ketika orang yang pernah membantu kita meminta langsung, sulit menolak meskipun kita enggan."
+        },
+        "th": {
+          "prompt": "เมื่อคนที่เคยช่วยเหลือเรามาขอด้วยตัวเอง แม้จะไม่อยากทำก็ปฏิเสธยาก"
+        },
+        "hi": {
+          "prompt": "जिसने आपकी मदद की हो, वह सीधे कुछ माँगे तो मन न होने पर भी मना करना मुश्किल होता है।"
+        },
+        "bn": {
+          "prompt": "যাঁর কাছে উপকার পেয়েছি তিনি সরাসরি অনুরোধ করলে, ইচ্ছে না থাকলেও না বলা কঠিন।"
+        },
+        "my": {
+          "prompt": "ကိုယ့်ကို ကူညီဖူးတဲ့သူက တိုက်ရိုက် တောင်းဆိုလာရင် စိတ်မပါရင်တောင် ငြင်းဖို့ ခက်ပါတယ်။"
+        },
+        "zh": {
+          "prompt": "如果曾经照顾过自己的人直接开口请求，即使不情愿也很难拒绝。"
+        },
+        "zh2": {
+          "prompt": "如果曾經照顧過自己的人直接開口請求，即使不情願也很難拒絕。"
+        }
+      }
     },
     {
       "id": "N2-V-F-0107",
@@ -2641,7 +6362,42 @@
       "targetId": "n2-v-1477",
       "formedWord": "非会員",
       "vocabId": "n2-v-1477",
-      "prompt": "会員にならずに講座を受ける人は〔　〕会員の料金表を確認してください。"
+      "prompt": "会員にならずに講座を受ける人は〔　〕会員の料金表を確認してください。",
+      "i18n": {
+        "en": {
+          "prompt": "If you take a course without becoming a member, please check the non-member price list."
+        },
+        "ne": {
+          "prompt": "सदस्य नबनी कक्षा लिन चाहनेहरूले गैरसदस्यका लागि शुल्क सूची हेर्नुहोस्।"
+        },
+        "vi": {
+          "prompt": "Nếu học khóa này mà không đăng ký hội viên, vui lòng xem bảng giá dành cho người không phải hội viên."
+        },
+        "ko": {
+          "prompt": "회원 가입 없이 강좌를 듣는 분은 비회원 요금표를 확인해 주세요."
+        },
+        "id": {
+          "prompt": "Jika mengikuti kursus tanpa menjadi anggota, harap periksa daftar tarif nonanggota."
+        },
+        "th": {
+          "prompt": "ผู้ที่เรียนหลักสูตรโดยไม่สมัครสมาชิก กรุณาดูตารางราคาสำหรับผู้ที่ไม่เป็นสมาชิก"
+        },
+        "hi": {
+          "prompt": "बिना सदस्य बने पाठ्यक्रम लेने वाले कृपया गैर-सदस्यों की शुल्क-सूची देखें।"
+        },
+        "bn": {
+          "prompt": "সদস্য না হয়ে কোর্সে অংশ নিলে অ-সদস্যদের মূল্যতালিকা দেখে নিন।"
+        },
+        "my": {
+          "prompt": "အသင်းဝင်မလုပ်ဘဲ သင်တန်းတက်သူတွေက အသင်းဝင်မဟုတ်သူတွေအတွက် ဈေးနှုန်းဇယားကို ကြည့်ပေးပါ။"
+        },
+        "zh": {
+          "prompt": "如果您不加入会员就参加课程，请查看非会员收费表。"
+        },
+        "zh2": {
+          "prompt": "如果您不加入會員就參加課程，請檢視非會員收費表。"
+        }
+      }
     },
     {
       "id": "N2-V-F-0108",
@@ -2666,7 +6422,42 @@
       "targetId": "n2-v-44",
       "formedWord": "専門紙",
       "vocabId": "n2-v-44",
-      "prompt": "新聞販売店には一般の日刊新聞のほか、水産業だけを扱う日刊の専門〔　〕もある。"
+      "prompt": "新聞販売店には一般の日刊新聞のほか、水産業だけを扱う日刊の専門〔　〕もある。",
+      "i18n": {
+        "en": {
+          "prompt": "The newspaper shop carries general daily newspapers and a specialized daily focused exclusively on fisheries."
+        },
+        "ne": {
+          "prompt": "पत्रिका पसलमा सामान्य दैनिक पत्रिकाका साथै मत्स्य उद्योग मात्र समेट्ने विशेष दैनिक पत्रिका पनि पाइन्छ।"
+        },
+        "vi": {
+          "prompt": "Ngoài các tờ nhật báo phổ thông, cửa hàng báo còn bán nhật báo chuyên về ngành thủy sản."
+        },
+        "ko": {
+          "prompt": "신문 판매점에는 일반 일간지 외에도 수산업만 다루는 일간 전문지가 있다."
+        },
+        "id": {
+          "prompt": "Toko koran itu menjual surat kabar harian umum dan harian khusus yang hanya membahas industri perikanan."
+        },
+        "th": {
+          "prompt": "ร้านขายหนังสือพิมพ์มีทั้งหนังสือพิมพ์รายวันทั่วไปและหนังสือพิมพ์รายวันเฉพาะด้านการประมง"
+        },
+        "hi": {
+          "prompt": "अख़बार की दुकान पर आम दैनिक अख़बारों के अलावा मत्स्य उद्योग को ही कवर करने वाला एक विशेष दैनिक भी है।"
+        },
+        "bn": {
+          "prompt": "সংবাদপত্রের দোকানটিতে সাধারণ দৈনিকের পাশাপাশি শুধু মৎস্যশিল্প নিয়ে প্রকাশিত একটি বিশেষায়িত দৈনিকও আছে।"
+        },
+        "my": {
+          "prompt": "သတင်းစာရောင်းတဲ့ဆိုင်မှာ သာမန်နေ့စဉ်သတင်းစာတွေအပြင် ရေလုပ်ငန်းအကြောင်းပဲ ဖော်ပြတဲ့ အထူးပြုနေ့စဉ်စာစောင်လည်း ရှိပါတယ်။"
+        },
+        "zh": {
+          "prompt": "报纸经销店除了有普通日报，还有只报道水产业的专业日报。"
+        },
+        "zh2": {
+          "prompt": "報紙經銷店除了有普通日報，還有隻報道水產業的專業日報。"
+        }
+      }
     },
     {
       "id": "N2-V-F-0109",
@@ -2691,7 +6482,42 @@
       "targetId": "n2-v-1174",
       "formedWord": "長距離",
       "vocabId": "n2-v-1174",
-      "prompt": "出張で三百キロ離れた町へ向かうような〔　〕距離の移動にも、この切符は使える。"
+      "prompt": "出張で三百キロ離れた町へ向かうような〔　〕距離の移動にも、この切符は使える。",
+      "i18n": {
+        "en": {
+          "prompt": "This ticket can also be used for long-distance trips, such as a business trip to a town three hundred kilometers away."
+        },
+        "ne": {
+          "prompt": "कामको सिलसिलामा तीन सय किलोमिटर टाढाको सहर जाँदाजस्ता लामो दूरीका यात्रामा पनि यो टिकट चल्छ।"
+        },
+        "vi": {
+          "prompt": "Vé này cũng dùng được cho chuyến đi đường dài, chẳng hạn khi đi công tác đến một thị trấn cách ba trăm ki-lô-mét."
+        },
+        "ko": {
+          "prompt": "출장으로 300킬로미터 떨어진 도시를 가는 등 장거리 이동에도 이 승차권을 쓸 수 있다."
+        },
+        "id": {
+          "prompt": "Tiket ini juga berlaku untuk perjalanan jarak jauh, misalnya perjalanan dinas ke kota yang berjarak tiga ratus kilometer."
+        },
+        "th": {
+          "prompt": "ตั๋วนี้ใช้เดินทางระยะไกลได้ด้วย เช่น ไปทำงานที่เมืองซึ่งอยู่ห่างออกไปสามร้อยกิโลเมตร"
+        },
+        "hi": {
+          "prompt": "यह टिकट लंबी दूरी की यात्रा में भी इस्तेमाल हो सकता है, जैसे काम से तीन सौ किलोमीटर दूर के शहर जाना।"
+        },
+        "bn": {
+          "prompt": "এই টিকিট দীর্ঘ দূরত্বের যাত্রাতেও ব্যবহার করা যায়, যেমন কাজের সফরে তিনশ কিলোমিটার দূরের শহরে যাওয়া।"
+        },
+        "my": {
+          "prompt": "အလုပ်ခရီးနဲ့ ကီလိုမီတာ သုံးရာဝေးတဲ့မြို့ကို သွားတာမျိုး ခရီးဝေးသွားရာမှာလည်း ဒီလက်မှတ်ကို သုံးနိုင်ပါတယ်။"
+        },
+        "zh": {
+          "prompt": "这张车票也可用于长途出行，例如出差去三百公里外的城镇。"
+        },
+        "zh2": {
+          "prompt": "這張車票也可用於長途出行，例如出差去三百公里外的城鎮。"
+        }
+      }
     },
     {
       "id": "N2-V-F-0110",
@@ -2716,7 +6542,42 @@
       "targetId": "n2-v-1549",
       "formedWord": "副委員長",
       "vocabId": "n2-v-1549",
-      "prompt": "選挙では委員長の代理を務められる正規の〔　〕委員長も一人選ぶ。"
+      "prompt": "選挙では委員長の代理を務められる正規の〔　〕委員長も一人選ぶ。",
+      "i18n": {
+        "en": {
+          "prompt": "The election will also select one official vice chair who can act in place of the chair."
+        },
+        "ne": {
+          "prompt": "निर्वाचनमा अध्यक्षको सट्टा कार्य गर्न सक्ने एक औपचारिक उपाध्यक्ष पनि छानिनेछ।"
+        },
+        "vi": {
+          "prompt": "Cuộc bầu cử cũng chọn một phó chủ tịch chính thức có thể thay mặt chủ tịch."
+        },
+        "ko": {
+          "prompt": "선거에서는 위원장을 대신할 수 있는 정식 부위원장도 한 사람 뽑는다."
+        },
+        "id": {
+          "prompt": "Pemilihan itu juga akan memilih seorang wakil ketua resmi yang dapat bertindak menggantikan ketua."
+        },
+        "th": {
+          "prompt": "การเลือกตั้งครั้งนี้จะเลือกรองประธานอย่างเป็นทางการหนึ่งคน ซึ่งสามารถทำหน้าที่แทนประธานได้"
+        },
+        "hi": {
+          "prompt": "चुनाव में एक औपचारिक उपाध्यक्ष भी चुना जाएगा जो अध्यक्ष की जगह काम कर सके।"
+        },
+        "bn": {
+          "prompt": "নির্বাচনে একজন আনুষ্ঠানিক সহসভাপতিকেও বেছে নেওয়া হবে, যিনি সভাপতির হয়ে দায়িত্ব পালন করতে পারবেন।"
+        },
+        "my": {
+          "prompt": "ရွေးကောက်ပွဲမှာ ဥက္ကဋ္ဌကိုယ်စား တာဝန်ယူနိုင်တဲ့ တရားဝင် ဒုဥက္ကဋ္ဌ တစ်ဦးကိုလည်း ရွေးချယ်ပါမယ်။"
+        },
+        "zh": {
+          "prompt": "选举也将选出一名可以代理委员长职务的正式副委员长。"
+        },
+        "zh2": {
+          "prompt": "選舉也將選出一名可以代理委員長職務的正式副委員長。"
+        }
+      }
     }
   ]
 }
