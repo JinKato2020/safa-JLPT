@@ -1,5 +1,5 @@
 name: まいにちJLPT (Pages配信 + iOS/Android ビルド)
-run-name: "${{ inputs.build_number && format('{0} — {1} {2} ビルド', inputs.build_number, inputs.variant == 'minimal' && 'JLPT lite' || 'まいにちJLPT', inputs.platforms) || format('Pages — まいにちJLPT 配信 ({0})', github.event.head_commit.message) }}"
+run-name: "${{ inputs.platforms == 'ios-runner-check' && format('iOSランナー確認 — {0}', inputs.ios_runner) || inputs.build_number && format('{0} — {1} {2} ビルド', inputs.build_number, inputs.variant == 'minimal' && 'JLPT lite' || 'まいにちJLPT', inputs.platforms) || format('Pages — まいにちJLPT 配信 ({0})', github.event.head_commit.message) }}"
 
 # =============================================================================
 # まいにちJLPT — 1ワークフローに統合(ユーザー要望 2026-07-17):
@@ -43,7 +43,18 @@ on:
         required: false
         default: 'both'
         type: choice
-        options: ['both', 'ios', 'android']
+        options: ['both', 'ios', 'android', 'ios-runner-check']
+      ios_runner:
+        description: 'iOSランナー。macos-26=Apple Silicon / macos-26-intel=標準Intel。ios-runner-check はSDKの確認のみ'
+        required: false
+        default: 'macos-26'
+        type: choice
+        options: ['macos-26', 'macos-26-intel']
+      ios_source_sha:
+        description: 'iOSのみの再試行用。提出済みのAndroidと同じ番号を使うため、元のmainコミットを指定できます'
+        required: false
+        default: ''
+        type: string
       variant:
         description: 'アプリの殻。immersive=没入版(既定・com.safa.jlpt) / minimal=ミニマル殻 Mainichi JLPT lite(com.safa.jlpt2・iOS専用)'
         required: false
@@ -181,10 +192,20 @@ jobs:
         id: deployment
         uses: actions/deploy-pages@v4
 
+  ios-runner-check:
+    if: github.event_name == 'workflow_dispatch' && inputs.platforms == 'ios-runner-check'
+    runs-on: ${{ inputs.ios_runner }}
+    timeout-minutes: 5
+    steps:
+      - name: Verify Xcode and iOS SDK
+        run: |
+          xcodebuild -version
+          xcrun --sdk iphoneos --show-sdk-version
+
   # ② iOSビルド(手動時のみ)。macOSランナー節約のため push では走らせない。
   build-ios:
     if: github.event_name == 'workflow_dispatch' && (inputs.platforms == 'both' || inputs.platforms == 'ios')
-    runs-on: macos-26
+    runs-on: ${{ inputs.ios_runner || 'macos-26' }}
     timeout-minutes: 90
     env:
       # Sentry: 認証トークン(Secret)が在ればビルド時にシンボルをアップロード、無ければアップロードを無効化する。
@@ -199,8 +220,24 @@ jobs:
           fetch-depth: 0
           submodules: recursive
 
+      - name: Reuse original release source for an iOS retry
+        if: inputs.ios_source_sha != ''
+        env:
+          SOURCE_SHA: ${{ inputs.ios_source_sha }}
+          PLATFORMS: ${{ inputs.platforms }}
+        run: |
+          if [[ "$PLATFORMS" != 'ios' || "$GITHUB_REF" != 'refs/heads/main' || ! "$SOURCE_SHA" =~ ^[0-9a-f]{40}$ ]] || ! git merge-base --is-ancestor "$SOURCE_SHA" "$GITHUB_SHA"; then
+            echo '::error::An iOS-only retry requires a full SHA from the history of main.'
+            exit 1
+          fi
+          git checkout --detach "$SOURCE_SHA"
+          git submodule update --init --recursive
+          echo "iOS retry source: $SOURCE_SHA" >> "$GITHUB_STEP_SUMMARY"
+
       - name: Verify Xcode version
-        run: xcodebuild -version
+        run: |
+          xcodebuild -version
+          xcrun --sdk iphoneos --show-sdk-version
 
       - name: Setup Node.js
         uses: actions/setup-node@v5

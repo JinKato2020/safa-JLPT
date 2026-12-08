@@ -5,6 +5,7 @@
     tools\build.ps1 -NoCommit                       # コミット済み・ビルドだけ
     tools\build.ps1 -Message "..." -DryRun          # 検証まで（push も dispatch もしない）
     tools\build.ps1 -Message "..." -Platforms ios   # 既定は both
+    tools\build.ps1 -NoCommit -Approved -Platforms ios -IosRunner macos-26-intel
     tools\build.ps1 -Message "..." -Variant minimal # ミニマル殻 Mainichi JLPT lite(com.safa.jlpt2・iOS専用)
     tools\build.ps1 -Message "..." -NoWatch         # dispatch まで（監視しない＝既定の運用方針）
 
@@ -28,6 +29,8 @@ param(
   [switch]$Major,              # バージョンをメジャー更新（中央+1・末尾を1へ）。既定はマイナー更新（末尾+1）。
   [ValidateSet('both', 'ios', 'android')]
   [string]$Platforms = 'both',
+  [ValidateSet('macos-26', 'macos-26-intel')]
+  [string]$IosRunner = 'macos-26',
   # アプリの殻。minimal=ミニマル殻 Mainichi JLPT lite(com.safa.jlpt2・iOS専用)。既定=没入版。
   [ValidateSet('immersive', 'minimal')]
   [string]$Variant = 'immersive'
@@ -219,10 +222,15 @@ Write-Host "  commits=$commits -> Build $build"
 
 # ---- 7. dispatch -----------------------------------------------------------
 Step 7 "ビルド起動（platforms=$Platforms / variant=$Variant）"
-gh workflow run build-jlpt.yml --ref main -f platforms=$Platforms -f build_number=$build -f variant=$Variant
+$dispatchResult = gh workflow run build-jlpt.yml --ref main -f platforms=$Platforms -f build_number=$build -f variant=$Variant -f ios_runner=$IosRunner
 if ($LASTEXITCODE -ne 0) { Die 'dispatch に失敗しました。' }
-Start-Sleep -Seconds 8
-$runId = gh run list --workflow=build-jlpt.yml --event workflow_dispatch --limit 1 --json databaseId -q '.[0].databaseId'
+$runId = [regex]::Match(($dispatchResult -join "`n"), '/actions/runs/(\d+)').Groups[1].Value
+if (-not $runId) {
+  Start-Sleep -Seconds 8
+  $recent = gh run list --workflow=build-jlpt.yml --event workflow_dispatch --limit 10 --json databaseId,displayTitle,headSha | ConvertFrom-Json
+  $head = git rev-parse HEAD
+  $runId = ($recent | Where-Object { $_.headSha -eq $head -and $_.displayTitle.StartsWith("$build — ") } | Select-Object -First 1).databaseId
+}
 if (-not $runId) { Die 'run-id を取得できませんでした。gh run list で確認してください。' }
 Write-Host "  run $runId — https://github.com/JinKato2020/safa-JLPT/actions/runs/$runId"
 
