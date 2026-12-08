@@ -45,9 +45,9 @@ on:
         type: choice
         options: ['both', 'ios', 'android', 'ios-runner-check']
       ios_runner:
-        description: 'iOSランナー。macos-26=Apple Silicon / macos-26-intel=標準Intel。ios-runner-check はSDKの確認のみ'
+        description: 'iOSランナー。既定の macos-26-intel は標準Intel。macos-26 はApple Silicon。ios-runner-check はSDKの確認のみ'
         required: false
-        default: 'macos-26'
+        default: 'macos-26-intel'
         type: choice
         options: ['macos-26', 'macos-26-intel']
       ios_source_sha:
@@ -205,7 +205,7 @@ jobs:
   # ② iOSビルド(手動時のみ)。macOSランナー節約のため push では走らせない。
   build-ios:
     if: github.event_name == 'workflow_dispatch' && (inputs.platforms == 'both' || inputs.platforms == 'ios')
-    runs-on: ${{ inputs.ios_runner || 'macos-26' }}
+    runs-on: ${{ inputs.ios_runner || 'macos-26-intel' }}
     timeout-minutes: 90
     env:
       # Sentry: 認証トークン(Secret)が在ればビルド時にシンボルをアップロード、無ければアップロードを無効化する。

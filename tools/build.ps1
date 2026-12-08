@@ -5,7 +5,7 @@
     tools\build.ps1 -NoCommit                       # コミット済み・ビルドだけ
     tools\build.ps1 -Message "..." -DryRun          # 検証まで（push も dispatch もしない）
     tools\build.ps1 -Message "..." -Platforms ios   # 既定は both
-    tools\build.ps1 -NoCommit -Approved -Platforms ios -IosRunner macos-26-intel
+    tools\build.ps1 -NoCommit -Approved -Platforms ios -IosRunner macos-26   # Apple Siliconを選択
     tools\build.ps1 -Message "..." -Variant minimal # ミニマル殻 Mainichi JLPT lite(com.safa.jlpt2・iOS専用)
     tools\build.ps1 -Message "..." -NoWatch         # dispatch まで（監視しない＝既定の運用方針）
 
@@ -30,7 +30,7 @@ param(
   [ValidateSet('both', 'ios', 'android')]
   [string]$Platforms = 'both',
   [ValidateSet('macos-26', 'macos-26-intel')]
-  [string]$IosRunner = 'macos-26',
+  [string]$IosRunner = 'macos-26-intel',
   # アプリの殻。minimal=ミニマル殻 Mainichi JLPT lite(com.safa.jlpt2・iOS専用)。既定=没入版。
   [ValidateSet('immersive', 'minimal')]
   [string]$Variant = 'immersive'
