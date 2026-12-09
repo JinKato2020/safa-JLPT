@@ -6,10 +6,11 @@ import { View, StyleSheet } from 'react-native';
 import { useNavigation } from '@react-navigation/native';
 import type { NativeStackNavigationProp } from '@react-navigation/native-stack';
 import type { RootStackParamList, StudyStackParamList } from '../navigation/types';
-import { ImmersiveTab, type TabEntry } from '../components/TabScene';
+import { ImmersiveTab } from '../components/TabScene';
 import { useTabBg } from '../data/tabArt';
 import CategoryCard from '../components/CategoryCard';
 import GradientButton, { tabChallengePlacement } from '../components/GradientButton';
+import MixedQuizButton from '../components/MixedQuizButton';
 import { useAppState } from '../store/store';
 import { examOf } from '../engine/examProfile';
 import { isUpperLevel, type Category } from '../engine/engine';
@@ -46,14 +47,10 @@ export default function StudyHomeScreen() {
       <ImmersiveTab
         source={bg}
         scrim={0.12}
-        entries={[
-          ...CATS.map((x) => ({ key: x.cat, glyph: x.glyph, label: x.labelKey ? t(x.labelKey) : t(prof.catLabel[x.cat]), accent: x.accent, renderCard: () => <CategoryCard cat={x.cat} /> })),
-          { key: 'timeTrial', icon: 'timer-outline', label: t('trial.title'), labelLines: 2, accent: '#9c671f', onGo: () => nav.navigate('WordDrill', { kind: 'examMix', timeTrial: true }) },
-        ] as TabEntry[]}
+        entries={CATS.map((x) => ({ key: x.cat, glyph: x.glyph, label: x.labelKey ? t(x.labelKey) : t(prof.catLabel[x.cat]), accent: x.accent, renderCard: () => <CategoryCard cat={x.cat} /> }))}
         aboveBar={
           <View style={[tabChallengePlacement, styles.actions]}>
-            <GradientButton style={styles.action} label={t('cards.practice_mix')} badge={t('cards.new_feature')}
-              onPress={() => nav.navigate('WordDrill', { kind: 'examMix' })} />
+            <MixedQuizButton style={styles.action} kind="examMix" />
             {mockAvailable ? <GradientButton style={styles.action} disabledLook={!isPro}
               label={isPro ? t('test.mock_exam') : `🔒 ${t('test.mock_exam')}`}
               accessibilityLabel={isPro ? t('test.mock_exam') : t('test.pro_locked')}

@@ -18,6 +18,11 @@ export function studyLevel(baseLevel: number, completed: number) {
   return baseLevel + Math.floor(completed / SESSIONS_PER_LEVEL);
 }
 
+export function currentStudyLevel(state: AppState) {
+  const { baseLevel, completed } = state.studyProgress ?? initialProgress(state);
+  return studyLevel(baseLevel, completed);
+}
+
 export function completeStudy(state: AppState, id: string): AppState {
   const progress = state.studyProgress ?? initialProgress(state);
   if (progress.recent.some(reward => reward.id === id)) return state;

@@ -526,11 +526,11 @@ const makeStyles = (c: ThemeColors) => StyleSheet.create({
   passbarFill: { position: 'absolute', top: 0, bottom: 0, left: 0, borderRadius: 6 },
   passbarGoal: { position: 'absolute', top: -2, bottom: -2, width: 2, backgroundColor: c.ink2, borderRadius: 2 },
   diff: { fontSize: 10.5, color: c.faint, marginTop: spacing.sm, lineHeight: 15, textAlign: 'center' },
-  // 試験カウントダウン帯(合格見込みカードの一番下)。数字を大きく＝ひと目で残り日数が分かる。
-  cd: { marginTop: spacing.md, borderRadius: radius.md, backgroundColor: c.blue, paddingVertical: spacing.sm, paddingHorizontal: spacing.md, alignItems: 'center' },
-  cdLabel: { fontSize: 13, fontWeight: '800', color: '#ffffff', opacity: 0.92 },
-  cdDays: { fontSize: 30, fontWeight: '900', color: '#ffffff', marginTop: 2 },
-  cdDate: { fontSize: 11.5, fontWeight: '700', color: '#ffffff', opacity: 0.85, marginTop: 2 },
+  // 試験カウントダウン帯(合格見込みカードの一番下)。
+  cd: { marginTop: 12, borderRadius: radius.md, backgroundColor: c.blue, paddingVertical: 6, paddingHorizontal: spacing.md, alignItems: 'center' },
+  cdLabel: { fontSize: 12, fontWeight: '800', color: '#ffffff', opacity: 0.92, textAlign: 'center' },
+  cdDays: { fontSize: 24, fontWeight: '900', color: '#ffffff', textAlign: 'center' },
+  cdDate: { fontSize: 11.5, fontWeight: '700', color: '#ffffff', opacity: 0.85, marginTop: 2, textAlign: 'center' },
   heroGoal: { fontSize: 12.5, fontWeight: '800', textAlign: 'center', marginTop: spacing.sm },
 
   card: { backgroundColor: c.surface, borderWidth: 1, borderColor: c.line, borderRadius: radius.lg, padding: spacing.md, ...shadow1(c) },

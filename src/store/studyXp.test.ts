@@ -2,20 +2,22 @@ import assert from 'node:assert/strict';
 import { test } from 'node:test';
 import { reducer } from './reducer';
 import { INITIAL_STATE, type AppState } from './state';
-import { EX_PER_SESSION, studyLevel } from './studyXp';
+import { currentStudyLevel, EX_PER_SESSION } from './studyXp';
 
 const finish = (state: AppState, n: number) =>
   reducer(state, { type: 'COMPLETE_STUDY', id: 'session-' + n, now: n });
 
 test('ten session completions raise the migrated overall level once', () => {
   assert.equal(EX_PER_SESSION, 10);
+  assert.equal(currentStudyLevel(INITIAL_STATE), 1);
   let state: AppState = { ...INITIAL_STATE, studyXp: { grammar: 280, reading: 64 } };
+  assert.equal(currentStudyLevel(state), 4);
   for (let n = 1; n <= 10; n++) {
     const current = finish(state, n);
     assert.equal(finish(current, n), current);
     assert.equal(current.studyProgress?.baseLevel, 4);
     assert.equal(current.studyProgress?.completed, n);
-    assert.equal(studyLevel(current.studyProgress!.baseLevel, n), n === 10 ? 5 : 4);
+    assert.equal(currentStudyLevel(current), n === 10 ? 5 : 4);
     state = current;
   }
 });

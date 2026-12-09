@@ -8,6 +8,7 @@ import type { NativeStackNavigationProp } from '@react-navigation/native-stack';
 import type { RootStackParamList } from '../navigation/types';
 import { useAppState, useAppActions } from '../store/store';
 import { learnedNow } from '../store/selectors';
+import { currentStudyLevel } from '../store/studyXp';
 import { TabBackground } from '../components/TabScene';
 import { useHomeScene } from '../data/tabArt';
 import { homeStatus } from '../home/homeStatus';
@@ -71,6 +72,7 @@ export default function HomeScreen() {
   const scoreTop = Math.max(safeTop + 54, Math.round(height * (height < 700 ? 0.145 : 0.17)));
   const scoreSize = Math.round(Math.min(width * 0.175, height * 0.095, 76));
   const scoreLabel = t('coach.pred_score');
+  const studyLevelLabel = t('home.study_level', { n: currentStudyLevel(state) });
   const coachLabel = t('home.coach_btn');
   const scoreInk = { color: simple ? c.ink : palette.ink, textShadowColor: simple ? 'transparent' : palette.shadow };
 
@@ -96,7 +98,7 @@ export default function HomeScreen() {
               style={({ pressed }) => [styles.scoreLink, pressed && styles.pressed]}
               onPress={() => nav.navigate('AICoach')}
               accessibilityRole="button"
-              accessibilityLabel={[scoreLabel, `${status.predScore} / ${status.predMax}`, levelLabel, coachLabel].join(', ')}
+              accessibilityLabel={[scoreLabel, `${status.predScore} / ${status.predMax}`, levelLabel, studyLevelLabel, coachLabel].join(', ')}
               accessibilityHint={t('home.a11y_open_coach')}
             >
               <Text numberOfLines={1} adjustsFontSizeToFit style={[styles.scoreLabel, scoreInk]}>{scoreLabel}</Text>
@@ -104,7 +106,10 @@ export default function HomeScreen() {
                 <Text numberOfLines={1} adjustsFontSizeToFit style={[styles.score, scoreInk, { fontSize: scoreSize }]}>{status.predScore}</Text>
                 <Text numberOfLines={1} style={[styles.scoreMax, scoreInk, { fontSize: Math.round(scoreSize * 0.31) }]}>/ {status.predMax}</Text>
               </View>
-              <Text style={[styles.scoreLevel, scoreInk]}>{levelLabel}</Text>
+              <View style={styles.levels}>
+                <Text style={[styles.scoreLevel, scoreInk]}>{levelLabel}</Text>
+                <Text style={[styles.studyLevel, scoreInk]}>{studyLevelLabel}</Text>
+              </View>
               <View style={[styles.coachButton, { backgroundColor: simple ? c.surface : palette.surface, borderColor: simple ? c.line : palette.border }]}>
                 <Text numberOfLines={1} adjustsFontSizeToFit style={[styles.coachLabel, { color: scoreInk.color }]}>{coachLabel}</Text>
               </View>
@@ -160,7 +165,9 @@ const styles = StyleSheet.create({
   scoreLine: { flexDirection: 'row', alignItems: 'baseline', justifyContent: 'center', columnGap: 7, maxWidth: '100%' },
   score: { flexShrink: 1, fontWeight: '700', fontFamily: Platform.select({ ios: 'Baskerville', android: 'serif', web: 'Georgia, serif' }), fontVariant: ['lining-nums', 'tabular-nums'], letterSpacing: -2, textShadowRadius: 3, textShadowOffset: { width: 0, height: 1 }, includeFontPadding: false },
   scoreMax: { fontWeight: '700', fontVariant: ['tabular-nums'], textShadowRadius: 3, textShadowOffset: { width: 0, height: 1 }, includeFontPadding: false },
+  levels: { maxWidth: '100%', flexDirection: 'row', flexWrap: 'wrap', alignItems: 'baseline', justifyContent: 'center', columnGap: 12, rowGap: 2 },
   scoreLevel: { fontSize: 16, fontWeight: '800', letterSpacing: 2, textShadowRadius: 3, textShadowOffset: { width: 0, height: 1 } },
+  studyLevel: { maxWidth: '100%', fontSize: 13, fontWeight: '800', textAlign: 'center', textShadowRadius: 3, textShadowOffset: { width: 0, height: 1 } },
   coachButton: { minHeight: 44, maxWidth: '100%', justifyContent: 'center', marginTop: 9, paddingVertical: 5, paddingHorizontal: 15, borderWidth: 1, borderRadius: 9 },
   coachLabel: { fontSize: 14, fontWeight: '800', textAlign: 'center' },
   // 今日のおすすめボタン(画面最下部・ボトムナビの上)の配置のみ(見た目は GradientButton 側)。
