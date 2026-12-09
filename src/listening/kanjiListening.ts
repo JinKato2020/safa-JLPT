@@ -1,12 +1,13 @@
 import { DICTIONARY_KANJI, DICTIONARY_VOCAB, KANJI_QUIZ_HOMOPHONES } from '../data/dictView';
 import { hiraganaReading, kanjiPracticeEligible, kanjiPracticeReadings, kanjiPracticeRepresentative, knownKanjiReadings } from '../kanji/kanjiPractice';
+import { foldKanaSpellingVariants } from '../words/kana';
 import type { KanjiRep } from './listeningQuiz';
 
 /** 同音語の表記や別の正しい読みを持つ字が、同じ設問の選択肢に並ばないようにする。 */
 export function kanjiListeningPool(level: string): KanjiRep[] {
   const charactersByReading = new Map<string, Set<string>>();
   const addSpelling = (reading: string, word: string) => {
-    const key = hiraganaReading(reading);
+    const key = foldKanaSpellingVariants(hiraganaReading(reading));
     const characters = charactersByReading.get(key) ?? new Set<string>();
     for (const char of word) characters.add(char);
     charactersByReading.set(key, characters);
@@ -26,5 +27,5 @@ export function kanjiListeningPool(level: string): KanjiRep[] {
     const rep = kanjiPracticeRepresentative(char, level, readings);
     return rep ? [{ id, char, level, ...rep }] : [];
   });
-  return items.map((item) => ({ ...item, sameSoundChars: charactersByReading.get(hiraganaReading(item.reading)) }));
+  return items.map((item) => ({ ...item, sameSoundChars: charactersByReading.get(foldKanaSpellingVariants(hiraganaReading(item.reading))) }));
 }

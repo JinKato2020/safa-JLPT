@@ -90,7 +90,7 @@ env:
 
 jobs:
   # ① Pages配信(push時): 音声と法務ページをGitHub Pagesへ。URL構造を従来どおり維持
-  #    (/assets/audio/*.mp3 など。プライバシー/規約は本番 www.safa-lang.com へ移行済み)。
+  #    (聴解は /assets/audio/*.m4a。語彙・漢字音声は従来のパスを使用)。
   deploy-pages:
     if: github.event_name == 'push'
     runs-on: ubuntu-latest
@@ -119,8 +119,9 @@ jobs:
           echo "::notice::regenerated content/_manifest.json before publish"
       - name: Build _site (audio + legal pages・URL構造維持)
         run: |
-          mkdir -p _site/assets
-          cp -r assets/audio _site/assets/audio
+          mkdir -p _site/assets/audio
+          # 聴解の旧MP3は直下にあり、辞書のMP3はサブディレクトリにある。
+          find assets/audio -mindepth 1 -maxdepth 1 ! -name '*.mp3' -exec cp -r -t _site/assets/audio -- {} +
           # 発話表現イラスト(オンデマンドDL用・同梱しない)
           [ -d assets/hatsuwa ] && cp -r assets/hatsuwa _site/assets/hatsuwa || true
           # 学習後画像のリモート一覧＋画像。以降の差し替えはアプリビルド不要。
@@ -178,7 +179,12 @@ jobs:
           curl -fsSL https://rclone.org/install.sh | sudo bash
           # アプリの教材 /content は deploy-content-jlpt.yml が手動配信する。
           for d in assets dict invite r schools grammar-notes afterstudy scene-art app-art; do
-            [ -d "_site/$d" ] && rclone sync "_site/$d" "r2:jlpt-assets/$d" --s3-no-check-bucket --transfers 32 --checkers 32 --fast-list
+            [ -d "_site/$d" ] || continue
+            filters=()
+            if [ "$d" = assets ]; then
+              filters=(--exclude '/audio/*.mp3')
+            fi
+            rclone sync "_site/$d" "r2:jlpt-assets/$d" --s3-no-check-bucket --transfers 32 --checkers 32 --fast-list "${filters[@]}"
           done
           rclone copy _site "r2:jlpt-assets" --include "/*.html" --s3-no-check-bucket
           echo "::notice::R2 sync 完了 → https://jlpt.safa-lang.com/"

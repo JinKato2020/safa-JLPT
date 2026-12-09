@@ -6,6 +6,7 @@ import { highlightSegments } from './highlight';
 import { shuffle } from './choiceOrder';
 export { shuffleChoices } from './choiceOrder';
 import { effectiveP, type ItemState } from '../engine/engine';
+import { foldKanaSpellingVariants, normalizeKanaLookup } from '../words/kana';
 
 // 問題形式(弱点ヒートマップの軸＋出題の多様化)。
 export type QFormat = 'reading' | 'meaning' | 'reverse' | 'cloze' | 'usage' | 'orthography' | 'synonym';
@@ -226,9 +227,25 @@ export function makeQuestion(item: StudyItem, pool: StudyItem[], rng: Rng = Math
   // 類義語の誤答は「他の検証済み類義語のうち正解と同じ語形(動詞/い形容詞/名詞)」から採る。
   // 従来は pool の生の見出し語(名詞/動詞が混在)を使ったため、動詞句の正解(例 音がする)だけ浮いていた。
   let cands = b.format === 'synonym' ? synonymCandidates(b.answer) : pool.map(b.valueOf);
+  if (b.format === 'orthography') {
+    // 読みだけを出す設問では、同じ音で読める別の漢字語も誤答にしない。
+    const readingKey = foldKanaSpellingVariants(normalizeKanaLookup(b.prompt));
+    cands = pool.filter((candidate) => candidate.type !== 'vocab'
+      || foldKanaSpellingVariants(normalizeKanaLookup(candidate.reading)) !== readingKey).map(b.valueOf);
+  }
   // 穴埋め(cloze)の誤答に「◯〜◯型」(たり〜たり・あまり〜ない等、範囲パターンの文法見出し)が混ざると、
   // 単一の空所には絶対に入らない=明らかな誤答になる。cloze の誤答からは 〜/～ を含む見出しを除外する。
   if (b.format === 'cloze') cands = cands.filter((v) => !/[〜～]/.test(v));
+  if (b.format === 'reading' || b.format === 'orthography') {
+    const seen = new Set([foldKanaSpellingVariants(b.answer)]);
+    cands = cands.filter((candidate) => {
+      if (candidate === b.prompt) return false;
+      const key = foldKanaSpellingVariants(candidate);
+      if (seen.has(key)) return false;
+      seen.add(key);
+      return true;
+    });
+  }
   const wrongs = distractors(cands.filter((v) => v !== b.prompt), b.answer, 3, rng);
   const choices = shuffle([b.answer, ...wrongs], rng);
   return { itemId: item.id, prompt: b.prompt, reading: b.reading, example: b.example, question: b.question, format: b.format, choices, answerIndex: choices.indexOf(b.answer) };

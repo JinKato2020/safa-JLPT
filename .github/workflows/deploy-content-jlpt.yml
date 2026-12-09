@@ -76,7 +76,9 @@ jobs:
             exit 0
           fi
           # 新しい聴解・語彙・漢字の音声と発話表現の画像は教材を公開する前に配置する。
-          rclone copy assets/audio r2:jlpt-assets/assets/audio --include '*.mp3' --include '*.m4a' --checksum "${flags[@]}"
+          rclone copy assets/audio r2:jlpt-assets/assets/audio \
+            --filter '- /*.mp3' --filter '+ **.mp3' --filter '+ **.m4a' --filter '- **' \
+            --checksum "${flags[@]}"
           if [ -d assets/hatsuwa ]; then
             rclone copy assets/hatsuwa r2:jlpt-assets/assets/hatsuwa --checksum "${flags[@]}"
           fi

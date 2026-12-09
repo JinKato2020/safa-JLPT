@@ -18,13 +18,14 @@ import json
 import os
 import re
 import sys
+import unicodedata
 
 if hasattr(sys.stdout, "reconfigure"):
     sys.stdout.reconfigure(encoding="utf-8", errors="replace")
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
-D = os.path.join(ROOT, "app", "content", "problems", "moji_goi")
-DICT = os.path.join(ROOT, "app", "dict")
+D = os.path.join(ROOT, "content", "problems", "moji_goi")
+DICT = os.path.join(ROOT, "dict")
 
 kata2hira = lambda s: "".join(chr(ord(c) - 0x60) if "ァ" <= c <= "ヶ" else c for c in s)
 IS_KANJI = lambda c: "㐀" <= c <= "鿿"
@@ -33,6 +34,11 @@ VOICE = {"か": "が", "き": "ぎ", "く": "ぐ", "け": "げ", "こ": "ご", "
          "せ": "ぜ", "そ": "ぞ", "た": "だ", "ち": "ぢ", "つ": "づ", "て": "で", "と": "ど",
          "は": "ば", "ひ": "び", "ふ": "ぶ", "へ": "べ", "ほ": "ぼ"}
 UNVOICE = {v: k for k, v in VOICE.items()}
+KANA_VARIANTS = str.maketrans("ぢづ", "じず")
+
+
+def reading_key(reading):
+    return kata2hira(unicodedata.normalize("NFKC", reading)).translate(KANA_VARIANTS)
 
 # --- 辞書 ---
 KANJI = {}
@@ -139,7 +145,7 @@ def real_words(word, answer):
 
 def build(word, answer, want=6):
     ng = readings_of(word) | {answer}        # その語の正しい読みは誤答にできない
-    seen, out = set(ng), []
+    seen, out = set(map(reading_key, ng)), []
     # 語形に応じて公式の型の優先順を変える(公式はここを使い分けている):
     #   送り仮名つき動詞 → B(同じ活用形の実在語) が主力  例 結んで→つかんで/ならんで
     #   熟語・単漢字     → A3(音訓の組み合わせ違い) が主力 例 小型→しょうがた/こけい
@@ -151,9 +157,10 @@ def build(word, answer, want=6):
              length_variants(answer), real_words(word, answer)])
     for gen in gens:
         for t, kind in gen:
-            if t in seen or not t or t == answer:
+            key = reading_key(t)
+            if not t or key in seen:
                 continue
-            seen.add(t)
+            seen.add(key)
             out.append((t, kind))
             if len(out) >= want:
                 return out

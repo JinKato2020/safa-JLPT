@@ -3,8 +3,8 @@ import assert from 'node:assert/strict';
 import { buildDrill, produceEligible, buildEligible, meaningEligible, toMorae } from './wordDrill';
 import { grammarListFor, vocabListFor } from '../words/levelList';
 import { KANJI_READ_BANK, ORTHOGRAPHY_BANK } from '../data';
-import { grammarPracticeMeaning, stripGrammarRuby } from './wordTabProblems';
-import { normalizeKanaLookup } from '../words/kana';
+import { grammarPracticeMeaning, stripGrammarRuby, vocabReadingProblem } from './wordTabProblems';
+import { foldKanaSpellingVariants, normalizeKanaLookup } from '../words/kana';
 
 test('toMorae: 拗音/長音は結合・促音は独立', () => {
   assert.deepEqual(toMorae('きゃく'), ['きゃ', 'く']);
@@ -35,6 +35,22 @@ test('N3の語彙パズルでは「弓なりに曲がる」の反るを「そる
   assert.equal(problem.itemId, id + '#produce');
   assert.equal(problem.answer.join(''), 'そる');
   assert.equal(problem.example, undefined);
+});
+
+test('気付くの読み問題とパズルは正しい表記を表示し、四つ仮名だけの誤答を除く', () => {
+  const id = 'n3-v-716';
+  for (let seed = 1; seed <= 12; seed++) {
+    const reading = vocabReadingProblem(id, seed);
+    assert.equal(reading?.choices[reading.answerIndex], 'きづく');
+    assert.equal(new Set(reading?.choices.map(foldKanaSpellingVariants)).size, 4);
+    const [puzzle] = buildDrill('vProduce', 'N3', 1, seed, candidate => candidate === id + '#produce' ? 0 : 1);
+    assert.ok(puzzle?.kind === 'vProduce');
+    assert.equal(puzzle.reading, 'きづく');
+    assert.ok(puzzle.tiles.includes('づ'));
+    assert.ok(!puzzle.tiles.includes('ず'));
+  }
+  assert.equal(foldKanaSpellingVariants('はなぢ'), foldKanaSpellingVariants('はなじ'));
+  assert.notEqual(foldKanaSpellingVariants('はなぢ'), foldKanaSpellingVariants('はなち'));
 });
 
 test('語彙パズルは、見出しの読みとその意味を同じ辞書項目から出す', () => {

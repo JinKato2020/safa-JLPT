@@ -2,6 +2,7 @@
 import { DAIMON_SPEC, type ContentFile, type LexiconFile, type Manifest } from './schema.ts';
 import { fileEntry } from './manifest.ts';
 import { problemIdPrefix } from '../../src/data/content/problemIds.ts';
+import { foldKanaSpellingVariants } from '../../src/words/kana.ts';
 
 // item単位で必須の訳フィールド。現状は context/orthography/synonym の explain のみ(DAIMON_SPEC由来)。
 // 読解/聴解の explain は設問単位なので item検査の対象外。用法/文法系は解説データ未整備。
@@ -39,6 +40,23 @@ export function checkLangCompleteness(file: ContentFile, requiredLangs: string[]
     if (!it.i18n?.[lang]?.[fld]) miss.push(`${it.id}#${lang}#${fld}`);
   }
   return miss;
+}
+
+export function checkReadingChoiceVariants(file: ContentFile): string[] {
+  if (file.daimon !== 'kanji_read' && file.daimon !== 'orthography') return [];
+  const problems: string[] = [];
+  for (const item of file.items) {
+    if (typeof item.answer !== 'string' || !Array.isArray(item.choices)) continue;
+    const seen = new Map<string, string>();
+    for (const option of new Set<string>([item.answer, ...item.choices.filter((choice): choice is string => typeof choice === 'string')])) {
+      const key = foldKanaSpellingVariants(option.trim());
+      const previous = seen.get(key);
+      if (previous !== undefined) {
+        problems.push(`${item.id}: 四つ仮名だけで区別する選択肢 ${previous} / ${option}`);
+      } else seen.set(key, option);
+    }
+  }
+  return problems;
 }
 export function checkManifest(manifest: Manifest, actual: Record<string, { text: string; count: number }>): string[] {
   const errs: string[] = [];

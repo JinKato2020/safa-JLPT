@@ -1,7 +1,7 @@
 // app/tools/content/validate.test.ts
 import { test } from 'node:test';
 import assert from 'node:assert/strict';
-import { checkIdsUnique, checkLangCompleteness, checkLexiconTranslations, checkManifest, checkOrphanLexicon, checkProblemIds } from './validate.ts';
+import { checkIdsUnique, checkLangCompleteness, checkLexiconTranslations, checkManifest, checkOrphanLexicon, checkProblemIds, checkReadingChoiceVariants } from './validate.ts';
 import type { ContentFile, LexiconFile, Manifest } from './schema.ts';
 
 const f = (daimon: string, level: string, items: any[]): ContentFile => ({ schema: 1, daimon, level, languages: ['ja', 'ne'], items });
@@ -28,6 +28,16 @@ test('checkLangCompleteness: 解説/訳の必須は全大問で廃止(translate:
   // 解説・翻訳の不要方針は src/data/content/explainTransPolicy.test.ts が正本。
   const file = { ...f('context', 'N4', [{ id: 'x', i18n: { ja: { explain: 'a' } } }]), languages: ['ja', 'ne'] } as ContentFile;
   assert.deepEqual(checkLangCompleteness(file, ['ja', 'ne']), []);
+});
+test('漢字読みと表記で、四つ仮名だけが違う選択肢を検出する', () => {
+  const readings = f('kanji_read', 'N3', [
+    { id: 'kizuku', answer: 'きづく', choices: ['きずく', 'きつく', 'ぎづく'] },
+    { id: 'chichi', answer: 'ちち', choices: ['ぢぢ', 'じじ', 'おじ'] },
+    { id: 'hanaji', answer: 'はなぢ', choices: ['はなち', 'はなし', 'はなぢ'] },
+  ]);
+  const spellings = f('orthography', 'N5', [{ id: 'pants', answer: 'ズボン', choices: ['ヅボン', 'ズポン', 'ズボム'] }]);
+  assert.deepEqual(checkReadingChoiceVariants(readings).map(issue => issue.split(':')[0]), ['kizuku', 'chichi']);
+  assert.equal(checkReadingChoiceVariants(spellings).length, 1);
 });
 test('checkLangCompleteness: translate空の大問はスキップ', () => {
   const file = f('kanji_read', 'N5', [{ id: 'k', i18n: {} }]);

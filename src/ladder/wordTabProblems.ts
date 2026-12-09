@@ -4,7 +4,7 @@ import { JLPT_LEVELS } from '../engine/engine';
 import { meaningIn } from '../data';
 import { grammarDictionaryEnglishMeaning } from '../data/grammarExampleEnglish';
 import { grammarListFor, vocabListFor } from '../words/levelList';
-import { normalizeKanaLookup as hiragana } from '../words/kana';
+import { foldKanaSpellingVariants, normalizeKanaLookup as hiragana } from '../words/kana';
 import kanjiCards from '../data/words/kanjiCards.json';
 import kanjiFacets from '../data/words/kanjiFacets.json';
 import grammarCategories from '../data/dict/grammarCategory.json';
@@ -169,16 +169,17 @@ export function vocabReadingProblem(vId: string, seed = 1, n = 3): McProblem | n
   const v = recognitionById.get(vId);
   if (!v || !kanji.test(v.word) || !kanaOnly.test(v.kana)
     || readingsBySpelling.get(v.spelling)?.size !== 1) return null;
+  const answerKey = foldKanaSpellingVariants(v.kana);
   const readings = (recognitionByLevel.get(v.level) ?? [])
-    .filter((x) => x.kana !== v.kana && kanaOnly.test(x.kana) && !unsuitableVocab.has(x.word)
+    .filter((x) => foldKanaSpellingVariants(x.kana) !== answerKey && kanaOnly.test(x.kana) && !unsuitableVocab.has(x.word)
       && (!/^[ァ-ヶー]+$/.test(x.word) || /^[ァ-ヶー]+$/.test(v.word)));
   const spelling = hiragana(v.spelling);
   const prefix = spelling.match(/^[ぁ-ゖー]+/)?.[0] ?? '';
   const suffix = spelling.match(/[ぁ-ゖー]+$/)?.[0] ?? '';
   const matching = readings.filter(({ kana }) => kana.startsWith(prefix) && kana.endsWith(suffix));
-  const candidates = new Set(matching.map(({ kana }) => kana)).size >= n ? matching : readings;
-  const pool = candidates.map(({ kana }) => ({ key: kana, bucket: String(kana.length), item: kana }));
-  const distractors = pickSimilar(v.kana, String(v.kana.length), pool, n, seed);
+  const candidates = new Set(matching.map(({ kana }) => foldKanaSpellingVariants(kana))).size >= n ? matching : readings;
+  const pool = candidates.map(({ kana }) => ({ key: foldKanaSpellingVariants(kana), bucket: String(kana.length), item: kana }));
+  const distractors = pickSimilar(answerKey, String(v.kana.length), pool, n, seed);
   if (distractors.length < n) return null; // ダミー不足=出題しない(4択を割らない)
   return { itemId: v.id, facet: 'on', promptKind: 'kanji', prompt: v.word, ...place(v.kana, distractors, seed) };
 }
@@ -193,24 +194,26 @@ export function vocabWritingProblem(vId: string, seed = 1, n = 3, lang = 'en'): 
   if (!prompt) return null;
   const senses = sensesBySpelling.get(v.spelling) ?? new Set<string>();
   const displayedSenses = new Set(glossKeys(prompt));
+  const spellingKey = foldKanaSpellingVariants(v.spelling);
   const peers = (recognitionByLevel.get(v.level) ?? [])
     .filter((x) => !conflictsInMeaning(v, x) && !unsuitableVocab.has(x.word)
       && kanji.test(x.spelling) && joyoSpelling(x.spelling) && !/[～~〜]/.test(x.word)
+      && foldKanaSpellingVariants(x.spelling) !== spellingKey
       && !(x.kana === v.kana && x.spellingStem === v.spellingStem)
       && ![...(sensesBySpelling.get(x.spelling) ?? [])].some((sense) => senses.has(sense))
       && (lang === 'en' || !glossKeys(practiceVocabClue(x, lang)).some((sense) => displayedSenses.has(sense))));
   const letters = new Set(Array.from(v.spelling).filter((char) => kanji.test(char)));
   const candidates: Candidate<string>[] = peers.map((x) => ({
-    key: x.spelling, item: x.word,
+    key: foldKanaSpellingVariants(x.spelling), item: x.word,
     bucket: Array.from(x.spelling).some((char) => letters.has(char)) ||
       (x.spelling.length === v.spelling.length && (x.kana[0] === v.kana[0] || x.kana.at(-1) === v.kana.at(-1)))
       ? 'similar' : 'other',
   }));
-  const homophoneKeys = new Set(peers.filter((x) => x.kana === v.kana).map((x) => x.spelling));
+  const homophoneKeys = new Set(peers.filter((x) => x.kana === v.kana).map((x) => foldKanaSpellingVariants(x.spelling)));
   const homophones = candidates.filter((x) => homophoneKeys.has(x.key));
   const near = candidates.filter((x) => !homophoneKeys.has(x.key));
-  const first = n > 0 ? pickSimilar(v.spelling, 'similar', homophones, 1, seed) : [];
-  const others = n > first.length ? pickSimilar(v.spelling, 'similar', near, n - first.length, seed + 1) : [];
+  const first = n > 0 ? pickSimilar(spellingKey, 'similar', homophones, 1, seed) : [];
+  const others = n > first.length ? pickSimilar(spellingKey, 'similar', near, n - first.length, seed + 1) : [];
   const distractors = [...first, ...others];
   if (distractors.length < n) return null; // ダミー不足=出題しない(4択を割らない)
   return { itemId: v.id, facet: 'kanji_write', promptKind: 'grammar', prompt, ...place(v.word, distractors, seed) };

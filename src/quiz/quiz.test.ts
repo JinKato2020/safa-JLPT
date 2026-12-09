@@ -64,6 +64,20 @@ test('makeQuestion(かな語): 読み問題は出ない(漢字なし)', () => {
   assert.ok([...fmts].every((f) => ['meaning', 'reverse', 'cloze', 'synonym'].includes(f)));
 });
 
+test('気付くと築くは読みと表記の四択で互いを誤答にしない', () => {
+  const notice = vocab('notice', '気付く', 'きづく', 'to notice');
+  const build = vocab('build', '築く', 'きずく', 'to build');
+  const pool = [notice, build, ...VPOOL];
+  const reading = makeQuestion(notice, pool, mulberry32(7), ['reading']);
+  assert.equal(reading.choices.length, 4);
+  assert.equal(reading.choices[reading.answerIndex], 'きづく');
+  assert.ok(!reading.choices.includes('きずく'));
+  const spelling = makeQuestion(notice, pool, mulberry32(7), ['orthography']);
+  assert.equal(spelling.choices.length, 4);
+  assert.equal(spelling.choices[spelling.answerIndex], '気付く');
+  assert.ok(!spelling.choices.includes('築く'));
+});
+
 test('makeQuestion(文法): usage/reverse 等で出題', () => {
   const g: GrammarItem = { id: 'g1', level: 'N4', category: 'bunpou', type: 'grammar', point: '〜なければならない', romaji: 'nakereba naranai', meaning: 'must, have to', exampleJa: '', exampleEn: '' };
   const g2: GrammarItem = { ...g, id: 'g2', point: '〜てもいい', meaning: 'may, it is ok to' };

@@ -70,3 +70,8 @@ export function kanaRowChars(script: 'hiragana' | 'katakana', rowKey: string): s
 export function normalizeKanaLookup(text: string): string {
   return text.normalize('NFKC').replace(/[ァ-ヶ]/g, (char) => String.fromCharCode(char.charCodeAt(0) - 0x60));
 }
+
+/** 比較用に四つ仮名をまとめる。問題や辞書に表示する表記は元の値を使う。 */
+export function foldKanaSpellingVariants(text: string): string {
+  return text.normalize('NFKC').replace(/ぢ/g, 'じ').replace(/づ/g, 'ず').replace(/ヂ/g, 'ジ').replace(/ヅ/g, 'ズ');
+}

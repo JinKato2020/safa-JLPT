@@ -4,6 +4,8 @@
 //  ・読みQ=訓読み優先(字の意味に直結・設計①)。1モーラの訓stem(た/あ/り)は紛らわしいので避け音読みへ。
 //    誤答に「答えと同じ読み(同音)」やその字の他の読みを入れない(設計②の一意化。特に音読みのみの字)。
 
+import { foldKanaSpellingVariants } from '../words/kana';
+
 export type KRKind = 'mean' | 'read';
 // reading=読みstem(送り仮名なし)。display=学習者向け表示形(訓は送り仮名を補い「つよ（い）」/音はカタカナ)。
 // display は呼び出し側(画面)が formatKanjiReading で解決して渡す。省略時は showReading が簡易整形。
@@ -26,7 +28,7 @@ export interface KRQuestion {
 const hiraToKata = (s: string): string => s.replace(/[ぁ-ゖ]/g, (ch) => String.fromCharCode(ch.charCodeAt(0) + 0x60));
 // 読みの表示: display(送り仮名付きの整形形)が有ればそれを使う。無ければ簡易整形(音=カタカナ/訓=ひらがなstem)。
 const showReading = (r: KRReading): string => r.display ?? (r.type === 'on' ? hiraToKata(r.reading) : r.reading);
-const readingKey = (text: string): string => hiraToKata(text.trim().replace(/[()（）.\-]/g, ''));
+const readingKey = (text: string): string => foldKanaSpellingVariants(hiraToKata(text.trim().replace(/[()（）.\-]/g, '')));
 
 function shuffle<T>(arr: T[], rng: () => number): T[] {
   const a = arr.slice();

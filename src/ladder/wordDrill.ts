@@ -8,7 +8,7 @@ import grammarDrillBlank from '../data/shared/grammarDrillBlank.json';
 import vocabProduceOverride from '../data/shared/vocabProduceOverride.json';
 import { meaningIn, VOCAB_EXAMPLE, VOCAB_FURIGANA, type GrammarItem } from '../data';
 import { grammarListFor, vocabListFor } from '../words/levelList';
-import { normalizeKanaLookup } from '../words/kana';
+import { foldKanaSpellingVariants, normalizeKanaLookup } from '../words/kana';
 import { PRACTICE_ADDITIONS } from '../data/content/practiceCatalog';
 import { OFFLINE_DICTIONARY_VOCAB, UPPER_GRAMMAR_EXAMPLES, UPPER_VOCAB_EXAMPLES } from '../data/dictView';
 // 産出(語彙パズル)の上書き。機械的な～除去では正しい産出形にならない語(いくら～ても→いくら/～おわる→おわり)用。
@@ -58,9 +58,9 @@ function shuffle<T>(arr: T[], seed: number): T[] {
 }
 
 function canAssemble(tiles: string[], reading: string[]): boolean {
-  const available = [...tiles];
+  const available = tiles.map(foldKanaSpellingVariants);
   for (const mora of reading) {
-    const index = available.indexOf(mora);
+    const index = available.indexOf(foldKanaSpellingVariants(mora));
     if (index < 0) return false;
     available.splice(index, 1);
   }
@@ -69,16 +69,19 @@ function canAssemble(tiles: string[], reading: string[]): boolean {
 
 // 答えのモーラ＋ダミーで約8タイルを作る。ダミー=答えに無いかな。カタカナ語はカタカナのダミーを使う。
 function buildTiles(answer: string[], seed: number, alternatives: string[][] = []): string[] {
-  const inAns = new Set(answer);
+  const inAns = new Set(answer.map(foldKanaSpellingVariants));
   const distractCount = Math.max(2, TARGET_TILES - answer.length);
   const hasKatakana = answer.some(isKatakana);
   const hasHiragana = answer.some((part) => /[ぁ-ゖ]/.test(part));
   const src = hasKatakana && hasHiragana ? [...KANA_POOL, ...KATAKANA_POOL] : hasKatakana ? KATAKANA_POOL : KANA_POOL;
   const tiles = [...answer];
-  for (const tile of shuffle(src.filter((k) => !inAns.has(k)), seed)) {
+  for (const tile of shuffle(src.filter((tile) => !inAns.has(foldKanaSpellingVariants(tile))), seed)) {
     if (tiles.length >= answer.length + distractCount) break;
+    const key = foldKanaSpellingVariants(tile);
+    if (inAns.has(key)) continue;
     if (!alternatives.some((other) => canAssemble([...tiles, tile], other))) {
       tiles.push(tile);
+      inAns.add(key);
     }
   }
   return shuffle(tiles, seed ^ 0x9e3779b9);

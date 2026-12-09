@@ -1,7 +1,7 @@
 // 聞き取りドリルの出題生成(純関数)。rng注入でテスト可能・毎回ダミーと順が変わる。
 import { vocabIdForWord } from '../words/vocabIndex';
 import { JLPT_LEVELS } from '../engine/engine';
-import { normalizeKanaLookup } from '../words/kana';
+import { foldKanaSpellingVariants, normalizeKanaLookup } from '../words/kana';
 import { vocabListFor } from '../words/levelList';
 
 export type LQItem = { id: string; word: string; reading: string; meaning: string; readingsForWord?: ReadonlySet<string> };
@@ -31,7 +31,7 @@ export function pickItems<T extends { id: string }>(pool: T[], count: number, rn
   return shuffle(pool, rng).slice(0, Math.min(count, pool.length));
 }
 
-const readingKey = (reading: string | undefined | null) => normalizeKanaLookup(reading?.trim() ?? '');
+const readingKey = (reading: string | undefined | null) => foldKanaSpellingVariants(normalizeKanaLookup(reading?.trim() ?? ''));
 const spellingKey = (word: string) => word.normalize('NFKC').trim();
 
 const vocabularyByLevel = new Map(JLPT_LEVELS.map((level) => [level, vocabListFor(level)]));

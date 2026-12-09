@@ -37,6 +37,7 @@ import { useSessionGate } from '../pro/useSessionGate';
 import LimitReachedSheet from '../pro/LimitReachedSheet';
 import TimeTrialClock from '../components/TimeTrialClock';
 import { createTrialClock, formatTrialTime, isTrialBest, trialRecordKey, TRIAL_LIMIT_MS, type TrialRecord } from '../ladder/timeTrial';
+import { foldKanaSpellingVariants } from '../words/kana';
 
 type Nav = NativeStackNavigationProp<RootStackParamList>;
 type Rt = RouteProp<RootStackParamList, 'WordDrill'>;
@@ -343,7 +344,7 @@ function ProduceView({ p, placed, setPlaced, judged, record, s, c, t }: {
     setPlaced(nextPlaced);
     if (nextPlaced.length === slotCount) {
       const built = nextPlaced.map((k) => p.tiles[k]).join('');
-      record(built === p.reading, p.itemId);
+      record(foldKanaSpellingVariants(built) === foldKanaSpellingVariants(p.reading), p.itemId);
     }
   };
   return (

@@ -166,9 +166,10 @@ def assemble_prepared(item, segments, parts, calibration):
     return join_with_gaps(parts, gaps)
 
 
-def render(data, out):
+def render_m4a(data, out):
     subprocess.run(["ffmpeg", "-nostdin", "-loglevel", "error", "-f", "s16le", "-ar", str(RATE_HZ),
-                    "-ac", "1", "-i", "pipe:0", "-c:a", "libmp3lame", "-b:a", "128k", str(out)],
+                    "-ac", "1", "-i", "pipe:0", "-c:a", "aac", "-b:a", "40k",
+                    "-movflags", "+faststart", str(out)],
                    input=data, check=True)
 
 
@@ -232,16 +233,17 @@ def main(argv):
         import Gemini試聴 as calibration
     review = AudioQualityReview()
     for item, segments in zip(items, plans, strict=True):
-        filename = item["id"] + (".wav" if args.pilot_wav else ".mp3")
+        filename = item["id"] + (".wav" if args.pilot_wav else ".m4a")
         target_dir = args.pilot or ROOT / "assets" / "audio"
         archive = args.pilot or AUDIO / item["level"] / FOLDERS[item["subtype"]]
         target = target_dir / filename
         sidecar = target.with_suffix(".音声記録.json")
-        playable = None if args.pilot_wav else target.with_suffix(".m4a")
+        master = None if args.pilot else archive / (item["id"] + ".wav")
+        master_sidecar = master.with_suffix(".音声記録.json") if master else None
         legacy = broadcast.OLD_IDS.get(item["id"]) if not args.pilot else None
         legacy_playable = target_dir / (legacy + ".m4a") if legacy else None
         if (not args.force and args.retake_segment is None and target.exists() and sidecar.exists()
-                and (playable is None or playable.exists())
+                and (master is None or (master.is_file() and master_sidecar.is_file()))
                 and (legacy_playable is None or legacy_playable.exists())
                 and json.loads(sidecar.read_text(encoding="utf-8")) == render_identity(item, segments, target, args.clear_read)):
             print(f"{item['id']} 同じ放送計画の音声あり")
@@ -254,32 +256,28 @@ def main(argv):
             parts = prepared_clips(item, segments, raw)
             quality = review.inspect(segments, raw, parts)
             pcm = assemble_prepared(item, segments, parts, calibration)
-            playable_draft = None
             if args.pilot_wav:
                 render_wav(pcm, draft)
             else:
-                render(pcm, draft)
-                playable_draft = draft.with_suffix(".m4a")
-                subprocess.run(["ffmpeg", "-nostdin", "-loglevel", "error", "-i", str(draft),
-                                "-c:a", "aac", "-b:a", "40k", "-ac", "1", "-movflags", "+faststart",
-                                str(playable_draft)], check=True)
+                render_m4a(pcm, draft)
             identity = render_identity(item, segments, draft, args.clear_read)
             draft_record = draft.with_suffix(".音声記録.json")
             draft_record.write_text(json.dumps(identity, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
             draft_quality = draft.with_suffix(".音声点検.json")
             quality.update({"素材ID": item["id"], **identity})
             draft_quality.write_text(json.dumps(quality, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
-            if not args.pilot:
-                archive.mkdir(parents=True, exist_ok=True)
-                shutil.copyfile(draft, archive / filename)
-                shutil.copyfile(draft_record, archive / draft_record.name)
+            if master is not None:
+                draft_master = draft.with_suffix(".wav")
+                render_wav(pcm, draft_master)
+                store_pcm(master, draft_master.read_bytes())
+                master_record = broadcast.audio_identity(item, draft_master)
+                store_pcm(master_sidecar,
+                          (json.dumps(master_record, ensure_ascii=False, indent=2) + "\n").encode("utf-8"))
             if legacy_playable is not None:
                 alias = Path(directory) / legacy_playable.name
-                shutil.copyfile(playable_draft, alias)
+                shutil.copyfile(draft, alias)
                 alias.replace(legacy_playable)
             draft.replace(target)
-            if playable_draft is not None:
-                playable_draft.replace(playable)
             draft_record.replace(sidecar)
             if replacement is not None:
                 store_pcm(*replacement)

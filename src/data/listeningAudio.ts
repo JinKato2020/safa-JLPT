@@ -1,14 +1,11 @@
 // 聴解音声のソース解決＋レベル一括プリフェッチ。
-//  ・全音声(現39本・将来レベルごとに増加)は配信(GitHub Pages)＋端末キャッシュでオフライン対応。
-//    同梱は廃止(アプリ容量削減)。レベル別の問題リスト= listening.json(OTA更新可)が実質マニフェスト。
+//  ・M4AをR2から取得し、端末キャッシュでオフラインに対応する。
 //  ・オンボードのレベル選択時、または聴解開始時に、そのレベルの全音声を一括DL(prefetchListening)。
 //  ・配信元は AUDIO_BASE_URL 差し替えだけで移行可。Web はストリーミング(ブラウザキャッシュ任せ)。
-//  生成: data-build/gen_listening_audio.py。
 import * as FileSystemNS from 'expo-file-system/legacy';
 import { Platform } from 'react-native';
 import { AUDIO_BASE_URL } from './audioBase';
 
-// 配信元(GitHub Pages)。assets/audio/ に全mp3。repo/移行時はこの1行だけ差し替え。
 export { AUDIO_BASE_URL };
 
 export type AudioSource = { uri: string };
@@ -21,7 +18,7 @@ const FS = FileSystemNS as unknown as {
   downloadAsync?: (url: string, dest: string) => Promise<{ uri: string }>;
 };
 // 配信済み音声の内容を差し替えた時はこの版を上げる→旧キャッシュ(別フォルダ)を捨てて全音声を再DLさせる。
-// 同名{id}.mp3はキャッシュ優先で再DLされないため、内容更新はこの版上げが唯一の伝達手段。
+// 同名のM4Aはキャッシュを優先するため、同じIDの音声を差し替えた際はキャッシュ版を上げる。
 // v2(2026-07-25): 発話001-010を差し替え(All Chirp3-HD・正解位置シャッフル)。
 // v3(2026-08-09): 全520本を48kbpsモノラルへ再エンコード=配信容量 272.5MB→102.2MB(-62.5%)。話し声は聞き分け不可の劣化のみ。
 // v4(2026-09-26): 配信/再生を mp3→opus に切替(-54%)。※opusは一部のiPad(iOS)で再生できず廃止。

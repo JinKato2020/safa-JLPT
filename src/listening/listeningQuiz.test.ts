@@ -122,6 +122,15 @@ test('聞き取りは片仮名の同音語と、別の辞書項目で同じ音�
   for (const word of ['コウセイ', '公正', '後世']) assert.ok(!q.choices.includes(word), word);
 });
 
+test('気付くと築くは同じ音なので、聞き取りで同じ選択肢に並ばない', () => {
+  const correct: LQItem = { id: 'notice', word: '気付く', reading: 'きづく', meaning: 'to notice' };
+  const build: LQItem = { id: 'build', word: '築く', reading: 'きずく', meaning: 'to build' };
+  const [q] = buildVocabQuiz([correct], [build, ...VP], rng0);
+  assert.equal(q.choices.length, 4);
+  assert.equal(q.choices[q.answerIndex], '気付く');
+  assert.ok(!q.choices.includes('築く'));
+});
+
 test('N2・N1の聞き取りは同じ辞書の音声IDで、重複しない四択を10問作る', () => {
   for (const level of ['N2', 'N1'] as const) {
     const pool = vocabListeningPool(level);
