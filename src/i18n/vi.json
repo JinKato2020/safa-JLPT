@@ -1,4 +1,8 @@
 {
+  "trial.mode_custom": "Tùy chỉnh",
+  "trial.custom_empty": "Chọn ít nhất một dạng câu hỏi.",
+  "trial.practice_format": "Luyện {format}",
+  "trial.audio_error": "Không phát được âm thanh. Vui lòng thử lại.",
   "test.mock_exam": "Thi thử",
   "cards.practice_mix": "Luyện tập tổng hợp",
   "mock.review_btn": "Xem đáp án, script & giải thích",

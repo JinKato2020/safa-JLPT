@@ -5,7 +5,7 @@ import ReviewFeedbackCard from '../home/ReviewFeedbackCard';
 //  ③単語帳の登録チェック＋正誤リスト(毎回)。※復習(私の単語帳)モードでは、記憶した(正解した)単語だけ
 //    チェックを外して単語帳から除外できる(外す前に確認ダイアログ)。通常は☑で「私の単語帳」へ追加。
 //  ・AIコーチ(成長分析)は最下部に添える。※付与ロジックは②の貝(全問正解=20)を正規化する所だけ触る(表示＋不足分の上乗せ)。
-import { Fragment, useEffect, useMemo, useState } from 'react';
+import { Fragment, useEffect, useMemo, useState, type ReactNode } from 'react';
 import { View, Text, Image, Pressable, StyleSheet, useWindowDimensions, Alert } from 'react-native';
 import { Ionicons } from '@expo/vector-icons';
 import { useNavigation, useRoute } from '@react-navigation/native';
@@ -36,11 +36,12 @@ const SHELLS_PER_SESSION = 20; // 1学習=満点20貝。問題数に依らず「
 // 学習後の桜コメントの締め(ねぎらい)。多言語化: 台詞は i18n キー voice.close_end.1..8(ja正本)。renderVoice で解決。
 const AFTER_CLOSER_COUNT = 8;
 
-export default function AfterStudyReward({ words = [], reviewByRef, reviewList, studyAttempts, shellsEarned = 0, scored = 0, accuracy, correct, total, completed = true, mode, seed, review = false }: {
+export default function AfterStudyReward({ words = [], reviewByRef, reviewList, studyAttempts, followUp, shellsEarned = 0, scored = 0, accuracy, correct, total, completed = true, mode, seed, review = false }: {
   words?: StudiedWord[];
   reviewByRef?: Record<string, StudiedQuestion>; // 語ごとの正誤表(単語帳)行→問題の見直しへ(文字語彙・文法)。ref(type:id)→スナップショット
   reviewList?: StudiedQuestion[]; // 語に紐づかない問題(読解・聴解)の見直し一覧。順番どおり。
   studyAttempts?: readonly StudiedQuestion[];
+  followUp?: ReactNode;
   shellsEarned?: number;
   scored?: number;      // 計測用(session_complete)。画面には出さない。
   accuracy?: number;    // 正解率%(◯問正解 と 貝 の正規化に使う)
@@ -185,6 +186,7 @@ export default function AfterStudyReward({ words = [], reviewByRef, reviewList, 
         ) : null}
       </View>
 
+      {followUp}
       <MistakeStudyPanel refs={mistakeStudyRefs(studyAttempts ?? [
         ...words.flatMap((word) => word.q ? [word.q] : []),
         ...Object.values(reviewByRef ?? {}),

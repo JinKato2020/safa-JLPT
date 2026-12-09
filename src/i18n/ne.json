@@ -1,4 +1,8 @@
 {
+  "trial.mode_custom": "आफ्नो रोजाइअनुसार",
+  "trial.custom_empty": "कम्तीमा एक प्रकारको प्रश्न छान्नुहोस्।",
+  "trial.practice_format": "{format} को अभ्यास गर्नुहोस्",
+  "trial.audio_error": "अडियो बजाउन सकिएन। फेरि प्रयास गर्नुहोस्।",
   "test.mock_exam": "नमुना परीक्षा",
   "cards.practice_mix": "मिश्रित अभ्यास",
   "mock.review_btn": "उत्तर र व्याख्या हेर्नुहोस्",

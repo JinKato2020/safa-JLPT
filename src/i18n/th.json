@@ -1,4 +1,8 @@
 {
+  "trial.mode_custom": "ปรับแต่ง",
+  "trial.custom_empty": "เลือกประเภทคำถามอย่างน้อยหนึ่งประเภท",
+  "trial.practice_format": "ฝึก{format}",
+  "trial.audio_error": "เล่นเสียงไม่ได้ โปรดลองอีกครั้ง",
   "test.mock_exam": "ข้อสอบจำลอง",
   "cards.practice_mix": "แบบฝึกหัดรวม",
   "mock.review_btn": "ดูเฉลย สคริปต์ และคำอธิบาย",

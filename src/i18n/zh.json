@@ -1,4 +1,8 @@
 {
+  "trial.mode_custom": "自定义",
+  "trial.custom_empty": "请至少选择一种题型。",
+  "trial.practice_format": "练习{format}",
+  "trial.audio_error": "无法播放音频，请重试。",
   "test.mock_exam": "模拟考试",
   "cards.practice_mix": "综合练习",
   "mock.review_btn": "查看答案、听力原文、解析",

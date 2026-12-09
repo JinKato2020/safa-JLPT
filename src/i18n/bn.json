@@ -1,4 +1,8 @@
 {
+  "trial.mode_custom": "নিজের মতো সাজান",
+  "trial.custom_empty": "অন্তত এক ধরনের প্রশ্ন বেছে নিন।",
+  "trial.practice_format": "{format} অনুশীলন করুন",
+  "trial.audio_error": "অডিও চালানো যায়নি। আবার চেষ্টা করুন।",
   "test.mock_exam": "মডেল পরীক্ষা",
   "cards.practice_mix": "মিশ্র অনুশীলন",
   "mock.review_btn": "উত্তর, স্ক্রিপ্ট, ব্যাখ্যা দেখুন",

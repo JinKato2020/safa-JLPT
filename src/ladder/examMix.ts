@@ -1,30 +1,38 @@
-import { allItemIdsFor, READING_MOCK, LISTENING_MOCK, type meaningIn } from '../data';
+import { allItemIdsFor, READING_MOCK, LISTENING_MOCK, readingItemsForSub, listeningItemsForSub, type ListeningItem, type meaningIn } from '../data';
 import { SIGNAL_WEIGHT } from '../engine/engine';
 import { daimonUnitIds, questionForUnit, mockUnitIds, mojiDaimons, BUNPOU_DAIMON } from '../data/daimon';
 import type { Level } from '../engine/engine';
-import { sample, type Question, type Rng } from '../quiz/quiz';
+import { sample, shuffleChoices, type Question, type Rng } from '../quiz/quiz';
 import { levelListFor } from '../words/levelList';
 import type { AppState } from '../store/state';
 import { practicePriority, practiceCandidates, practiceFamily, type PracticeProblem } from './practiceMix';
+import { MIX_QUESTION_COUNT, type ExamMixFormat, type WeaknessFormat } from './mixFormats';
 
 type Progress = Pick<AppState, 'items' | 'mastery'>;
 export type ExamProblem = {
   kind: 'examChoice';
   itemId: string;
-  family: 'vocab' | 'grammar';
+  family: 'vocab' | 'grammar' | 'dokkai' | 'choukai';
+  format: ExamMixFormat | WeaknessFormat;
   question: Question;
+  clip?: ListeningItem;
 };
 
 type Candidate = { id: string; make: () => ExamProblem | null };
 
-function examFormats(level: Level, rng: Rng): Candidate[][] {
+export function examMixFormats(level: Level): ExamMixFormat[] {
+  return [...mojiDaimons(level), ...BUNPOU_DAIMON].filter((daimon): daimon is ExamMixFormat =>
+    daimon !== 'passage_grammar' && daimonUnitIds(level, daimon, 'learn').length > 0);
+}
+
+function examFormats(level: Level, rng: Rng, selected?: readonly ExamMixFormat[]): Candidate[][] {
   const vocabFormats = mojiDaimons(level);
-  return [...vocabFormats, ...BUNPOU_DAIMON.filter(d => d !== 'passage_grammar')].map(daimon =>
+  return examMixFormats(level).filter(daimon => !selected || selected.includes(daimon)).map(daimon =>
     daimonUnitIds(level, daimon, 'learn').map(id => ({
       id,
       make: (): ExamProblem | null => {
         const question = questionForUnit(id, rng);
-        return question && { kind: 'examChoice', itemId: id, family: vocabFormats.includes(daimon) ? 'vocab' : 'grammar', question };
+        return question && { kind: 'examChoice', itemId: id, format: daimon, family: vocabFormats.includes(daimon) ? 'vocab' : 'grammar', question };
       },
     })),
   );
@@ -35,21 +43,22 @@ function unitPriority(progress: Progress, id: string, now: number) {
   return practicePriority(progress.mastery ?? {}, id, now, progress.items[id]);
 }
 
-function examCandidates(level: Level, progress: Progress, now: number, rng: Rng, perFormat = 1): ExamProblem[] {
-  const problems: ExamProblem[] = [];
-  for (const format of examFormats(level, rng)) {
+function examCandidates(level: Level, progress: Progress, now: number, rng: Rng, perFormat: number, selected?: readonly ExamMixFormat[]): ExamProblem[] {
+  const buckets = examFormats(level, rng, selected).map(format => {
+    const problems: ExamProblem[] = [];
     const ranked = format.map(candidate => ({ candidate, score: unitPriority(progress, candidate.id, now), tie: rng() }));
     ranked.sort((a, b) => a.score - b.score || a.tie - b.tie);
-    let added = 0;
     for (const { candidate } of ranked) {
       const problem = candidate.make();
       if (problem && problem.question.choices[problem.question.answerIndex]) {
         problems.push(problem);
-        if (++added === perFormat) break;
+        if (problems.length === perFormat) break;
       }
     }
-  }
-  return problems;
+    return problems;
+  });
+  const ordered = sample(buckets, buckets.length, rng);
+  return Array.from({ length: perFormat }, (_, rank) => ordered.flatMap(bucket => bucket[rank] ? [bucket[rank]] : [])).flat();
 }
 
 function shuffleFamilies<T>(problems: T[], family: (p: T) => string, rng: Rng): T[] {
@@ -71,11 +80,37 @@ function shuffleFamilies<T>(problems: T[], family: (p: T) => string, rng: Rng): 
   return result;
 }
 
-export function buildExamMix(level: Level, progress: Progress, now: number, rng = Math.random): ExamProblem[] {
-  return shuffleFamilies(examCandidates(level, progress, now, rng), p => p.family, rng);
+export function buildExamMix(level: Level, progress: Progress, now: number, rng = Math.random, formats?: readonly ExamMixFormat[]): ExamProblem[] {
+  const count = (formats ?? examMixFormats(level)).length;
+  const perFormat = count ? Math.ceil(MIX_QUESTION_COUNT / count) : 1;
+  const candidates = examCandidates(level, progress, now, rng, perFormat, formats);
+  return shuffleFamilies(candidates.slice(0, MIX_QUESTION_COUNT), p => p.family, rng);
 }
 
 export type MixedProblem = PracticeProblem | ExamProblem;
+
+function shortExamCandidates(level: Level, progress: Progress, now: number, rng: Rng): ExamProblem[] {
+  const ranked = <T extends { questions: { id: string }[] }>(pool: T[]) => sample(pool, pool.length, rng)
+    .filter(item => item.questions.length === 1)
+    .sort((a, b) => unitPriority(progress, a.questions[0].id, now) - unitPriority(progress, b.questions[0].id, now));
+  const reading = ranked(readingItemsForSub(level, 'naiyou_tan'))[0];
+  const audio = ranked(listeningItemsForSub(level, 'sokuji').filter(item => item.audio || item.script.trim()))[0];
+  const result: ExamProblem[] = [];
+  if (reading) {
+    const q = reading.questions[0];
+    result.push({ kind: 'examChoice', itemId: q.id, family: 'dokkai', format: 'naiyou_tan', question: {
+      itemId: q.id, prompt: reading.body, question: q.q, format: 'reading', explain: q.explain,
+      ...shuffleChoices(q.choices, q.answerIndex, rng),
+    } });
+  }
+  if (audio) {
+    const q = audio.questions[0];
+    result.push({ kind: 'examChoice', itemId: q.id, family: 'choukai', format: 'sokuji', clip: audio, question: {
+      itemId: q.id, prompt: '', question: q.q, format: 'reading', explain: q.explain, choices: q.choices, answerIndex: q.answerIndex,
+    } });
+  }
+  return result;
+}
 
 // Infer past tab usage from graded units in this level, including repeated answers.
 function examShare(level: Level, items: Progress['items']) {
@@ -105,7 +140,8 @@ function examShare(level: Level, items: Progress['items']) {
 export function buildWeaknessMix(
   level: Level, l1: Parameters<typeof meaningIn>[1], progress: Progress, now: number, rng = Math.random,
 ): MixedProblem[] {
-  const examCount = Math.round(10 * examShare(level, progress.items));
+  const short = shortExamCandidates(level, progress, now, rng);
+  const examCount = Math.max(short.length, Math.round(MIX_QUESTION_COUNT * examShare(level, progress.items)));
   const byPriority = (a: MixedProblem, b: MixedProblem) =>
     unitPriority(progress, a.itemId, now) - unitPriority(progress, b.itemId, now);
   const take = <T extends MixedProblem>(pool: T[], count: number, family: (p: T) => string) => {
@@ -118,9 +154,9 @@ export function buildWeaknessMix(
     });
     return [...first, ...ranked.filter(p => !first.includes(p))].slice(0, count);
   };
-  const exam = examCount ? examCandidates(level, progress, now, rng, examCount > (level === 'N5' ? 6 : 7) ? 2 : 1) : [];
+  const exam = examCount > short.length ? examCandidates(level, progress, now, rng, 2) : [];
   const practice = practiceCandidates(level, l1, progress.mastery ?? {}, now, progress.items, rng);
-  const selectedExam = take(exam, Math.max(examCount, 10 - practice.length), p => p.family);
-  const picked: MixedProblem[] = [...selectedExam, ...take(practice, 10 - selectedExam.length, practiceFamily)];
+  const selectedExam = [...short, ...take(exam, Math.max(examCount, MIX_QUESTION_COUNT - practice.length) - short.length, p => p.family)];
+  const picked: MixedProblem[] = [...selectedExam, ...take(practice, MIX_QUESTION_COUNT - selectedExam.length, practiceFamily)];
   return sample(picked, picked.length, rng);
 }

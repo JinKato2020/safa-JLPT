@@ -1,4 +1,8 @@
 {
+  "trial.mode_custom": "自訂",
+  "trial.custom_empty": "請至少選擇一種題型。",
+  "trial.practice_format": "練習{format}",
+  "trial.audio_error": "無法播放音訊，請再試一次。",
   "test.mock_exam": "模擬考試",
   "cards.practice_mix": "綜合練習",
   "mock.review_btn": "檢視答案、聽力原文、解析",

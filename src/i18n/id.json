@@ -1,4 +1,8 @@
 {
+  "trial.mode_custom": "Sesuaikan",
+  "trial.custom_empty": "Pilih minimal satu jenis soal.",
+  "trial.practice_format": "Latih {format}",
+  "trial.audio_error": "Audio tidak dapat diputar. Coba lagi.",
   "test.mock_exam": "Simulasi Ujian",
   "cards.practice_mix": "Latihan Campuran",
   "mock.review_btn": "Lihat Jawaban, Skrip, Penjelasan",

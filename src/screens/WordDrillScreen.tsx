@@ -18,8 +18,9 @@ import { useStudyColors } from '../components/StudyPresentation';
 import { useAppState, useAppActions } from '../store/store';
 import { walletPoints } from '../store/wallet';
 import { buildDrill, type DrillProblem } from '../ladder/wordDrill';
-import { buildPracticeMix, type PracticeChoice } from '../ladder/practiceMix';
+import { buildPracticeMix, practiceFormat, type PracticeChoice } from '../ladder/practiceMix';
 import { buildExamMix, buildWeaknessMix, type MixedProblem } from '../ladder/examMix';
+import { mixFormatLabel, PRACTICE_FORMAT_LABELS, type ExamMixFormat, type MixFormat, type PracticeFormat } from '../ladder/mixFormats';
 import { playKanjiRep, playVocab, stopVocab } from '../data/vocabAudio';
 import { resolveStudiedWords, type StudiedQuestion } from '../data/studiedWords';
 import { progressSnapshot } from '../store/selectors';
@@ -65,9 +66,12 @@ export default function WordDrillScreen() {
   const [seed] = useState(() => (Date.now() & 0xffff) | 1);
   const [problems] = useState<MixedProblem[]>(() => {
     const now = Date.now();
-    if (kind === 'examMix') return buildExamMix(level, state, now);
+    const formats = route.params.formats;
+    if (kind === 'examMix') return buildExamMix(level, state, now, Math.random,
+      formats?.filter((format): format is ExamMixFormat => !(format in PRACTICE_FORMAT_LABELS) && format !== 'naiyou_tan' && format !== 'sokuji'));
     if (kind === 'weaknessMix') return buildWeaknessMix(level, l1, state, now);
-    if (kind === 'practiceMix') return buildPracticeMix(level, l1, state.mastery ?? {}, now, state.items);
+    if (kind === 'practiceMix') return buildPracticeMix(level, l1, state.mastery ?? {}, now, state.items, Math.random,
+      formats?.filter((format): format is PracticeFormat => format in PRACTICE_FORMAT_LABELS));
     return buildDrill(kind, level, 10, seed, state.items, l1);
   });
 
@@ -212,6 +216,25 @@ export default function WordDrillScreen() {
   }
   if (trialResult || i >= problems.length) {
     const answered = trialKind ? Math.max(0, answeredIndex.current + 1) : problems.length;
+    const followUps = kind === 'examMix' || kind === 'practiceMix' || kind === 'weaknessMix'
+      ? [...new Set(problems.filter(problem => results[problem.itemId] === false)
+        .map(problem => problem.kind === 'examChoice' ? problem.format : practiceFormat(problem)))]
+      : [];
+    const openPractice = (format: MixFormat) => {
+      const title = t(mixFormatLabel(format));
+      switch (format) {
+        case 'naiyou_tan': return nav.push('Reading', { subtype: format, title });
+        case 'sokuji': return nav.push('Listening', { subtype: format, title });
+        case 'kMeaning': return nav.push('KanjiRecognition', { mode: 'mean' });
+        case 'kReading': return nav.push('KanjiRecognition', { mode: 'read' });
+        case 'kForm': return nav.push('KanjiForm');
+        case 'kListening': return nav.push('ListeningQuiz', { kind: 'kanji' });
+        case 'vListening': return nav.push('ListeningQuiz', { kind: 'vocab' });
+        case 'vMeaning': case 'vReading': case 'vWriting': case 'vProduce': case 'gMeaning': case 'gBuild':
+          return nav.push('WordDrill', { kind: format, level });
+        default: return nav.push('Quiz', { daimon: format, title });
+      }
+    };
     return (
       <SafeAreaView style={s.c} edges={['top', 'bottom']}>
         <View style={{ paddingHorizontal: spacing.lg }}><ExamHeader study title={screenTitle} onClose={() => nav.goBack()} /></View>
@@ -229,6 +252,12 @@ export default function WordDrillScreen() {
           {answered > 0 ? <AfterStudyReward
             words={studiedWords}
             reviewList={examReview}
+            followUp={followUps.length > 0 && <View style={s.followUps}>
+              {followUps.map(format => <Pressable key={format} accessibilityRole="button" style={[s.secondary, s.followUpButton]}
+                onPress={() => openPractice(format)}>
+                <Text style={s.secondaryText}>{t('trial.practice_format', { format: t(mixFormatLabel(format)) })}</Text>
+              </Pressable>)}
+            </View>}
             shellsEarned={Math.max(0, walletPoints(state) - walletStart)}
             scored={progressSnapshot(state, Date.now()).touched - before.touched}
             accuracy={problems.length ? Math.round((score / problems.length) * 100) : 0}
@@ -261,6 +290,8 @@ export default function WordDrillScreen() {
                 setExamReview(list => [...list, {
                   ...q, picked: index, studyRefs: distinctStudyRefs(q.saveRef ? [q.saveRef] : []),
                   explain: q.orderSentence ?? q.explain, correct,
+                  ...(p.format === 'naiyou_tan' ? { passage: q.prompt, passageKind: 'reading' as const, prompt: '' } : {}),
+                  ...(p.clip ? { script: p.clip.script, clipTitle: p.clip.title, label: p.clip.title } : {}),
                 }]);
               }
             }} />
@@ -453,5 +484,7 @@ const makeStyles = (c: ThemeColors) => StyleSheet.create({
   cta: { backgroundColor: c.blue, borderRadius: radius.lg, paddingVertical: spacing.md, paddingHorizontal: spacing.xl, alignItems: 'center' },
   ctaTxt: { color: '#fff', fontSize: ty.h2, fontWeight: '800' },
   secondary: { padding: spacing.md, alignItems: 'center' },
+  followUps: { alignSelf: 'stretch', gap: spacing.xs },
+  followUpButton: { borderWidth: 1, borderColor: c.line, borderRadius: radius.md, backgroundColor: c.bgSoft },
   secondaryText: { color: c.blueDark, fontSize: ty.body, fontWeight: '800' },
 });

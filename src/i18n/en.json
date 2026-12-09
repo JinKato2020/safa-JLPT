@@ -1,4 +1,8 @@
 {
+  "trial.mode_custom": "Customize",
+  "trial.custom_empty": "Select at least one question type.",
+  "trial.practice_format": "Practice {format}",
+  "trial.audio_error": "Couldn't play the audio. Please try again.",
   "test.mock_exam": "Mock Exam",
   "cards.practice_mix": "Mixed Practice",
   "mock.review_btn": "Answers & explanations",

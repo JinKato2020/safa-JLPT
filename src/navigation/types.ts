@@ -38,7 +38,7 @@ export type RootStackParamList = {
   KanjiRecognition: { mode?: 'mean' | 'read' } | undefined; // 漢字認識テスト(字を単独提示→意味/読み4択)。mode=意味/読みを別ボタンに分離
   KanjiForm: undefined; // 漢字の形の弁別テスト(似た字4択→正しい字を選ぶ・form面)
   RadicalLessons: undefined;
-  WordDrill: { kind: import('../ladder/wordDrill').DrillKind | 'practiceMix' | 'examMix' | 'weaknessMix'; level?: Level; timeTrial?: boolean };
+  WordDrill: { kind: import('../ladder/wordDrill').DrillKind | 'practiceMix' | 'examMix' | 'weaknessMix'; level?: Level; timeTrial?: boolean; formats?: import('../ladder/mixFormats').MixFormat[] };
   PosterList: undefined; // ポスター朗読のテーマ選択(単語タブ→語彙カード「ポスター朗読」から)
   PosterAudio: { lessonId?: string } | undefined; // ポスター朗読(画像＋カードをハイライトしながら母語→日本語で連続再生)
   // バグ・不具合の報告フォーム。入口=設定タブ「サポート・規約」/ 各問題画面ヘッダーの⚠報告。

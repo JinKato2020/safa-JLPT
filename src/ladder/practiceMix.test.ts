@@ -2,7 +2,7 @@ import assert from 'node:assert/strict';
 import { test } from 'node:test';
 import { newItemState } from '../engine/engine';
 import { meaningIn } from '../data';
-import { buildPracticeMix, practiceCandidates, practicePriority } from './practiceMix';
+import { buildPracticeMix, practiceCandidates, practiceFormat, practicePriority } from './practiceMix';
 import { grammarMeaningProblem, vocabMeaningProblem, vocabWritingProblem } from './wordTabProblems';
 
 const NOW = 1_800_000_000_000;
@@ -13,7 +13,7 @@ function random() {
 
 test('each JLPT level has eleven formats, with the same kanji practiced from three angles', () => {
   for (const level of ['N5', 'N4', 'N3'] as const) {
-    assert.equal(buildPracticeMix(level, 'en', {}, NOW, {}, random()).length, level === 'N5' ? 6 : 7);
+    assert.equal(buildPracticeMix(level, 'en', {}, NOW, {}, random()).length, 7);
     const mix = practiceCandidates(level, 'en', {}, NOW, {}, random());
     assert.equal(mix.length, 11);
     const choices = mix.filter(q => q.kind === 'practiceChoice');
@@ -29,6 +29,17 @@ test('each JLPT level has eleven formats, with the same kanji practiced from thr
     }
     assert.equal(new Set(mix.map(q => q.itemId)).size, mix.length);
   }
+});
+
+test('custom practice fills seven distinct questions using only selected formats', () => {
+  const pool = practiceCandidates('N3', 'en', {}, NOW, {}, random());
+  for (const format of pool.map(practiceFormat)) {
+    const mix = buildPracticeMix('N3', 'en', {}, NOW, {}, random(), [format]);
+    assert.equal(mix.length, 7, format);
+    assert.equal(new Set(mix.map(p => p.itemId)).size, 7, format);
+    assert.ok(mix.every(p => practiceFormat(p) === format), format);
+  }
+  assert.deepEqual(buildPracticeMix('N3', 'en', {}, NOW, {}, random(), []), []);
 });
 
 test('a due facet on another kanji takes priority over the paired kanji', () => {
