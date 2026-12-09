@@ -7,9 +7,9 @@
     tools\build.ps1 -Message "..." -Platforms ios   # 既定は both
     tools\build.ps1 -NoCommit -Approved -Platforms ios -IosRunner macos-26   # Apple Siliconを選択
     tools\build.ps1 -Message "..." -Variant minimal # ミニマル殻 Mainichi JLPT lite(com.safa.jlpt2・iOS専用)
-    tools\build.ps1 -Message "..." -NoWatch         # dispatch まで（監視しない＝既定の運用方針）
+    tools\build.ps1 -Approved -Message "..."        # 起動と実行リンクの報告まで
 
-  やること: manifest再生成 → テスト+tsc → commit → push → Build番号算出 → dispatch → 監視(-NoWatch で省略)
+  やること: manifest再生成 → テスト+tsc → commit → push → Build番号算出 → dispatch → 実行リンクを報告して終了
   iOSを含むビルドは、IPA作成後に必ずTestFlightへ提出する。
   GitHub Actionsの実行名とチャット報告に、対象コミットのアプリ版とビルド番号を併記する。
   Build番号 = 3000 + commit数（push後に数える。2026-10-17 squashで base 2000→3000・workflowと一致必須）
@@ -24,7 +24,7 @@ param(
   [string]$Message,
   [switch]$NoCommit,
   [switch]$DryRun,
-  [switch]$NoWatch,
+  [switch]$NoWatch,            # 既存呼び出しとの互換用。指定に関係なく起動後に終了する。
   [switch]$Force,
   [switch]$Approved,           # ★勝手にBuild厳禁ゲート。ユーザーが明示的に「ビルドして」と言った時だけ付ける。
   [switch]$Major,              # バージョンをメジャー更新（中央+1・末尾を1へ）。既定はマイナー更新（末尾+1）。
@@ -56,7 +56,7 @@ if (-not $DryRun -and -not $Approved -and $env:JLPT_BUILD_OK -ne '1') {
 このビルドは承認されていません（勝手にBuild厳禁・ユーザー厳命の永久ルール）。
 ユーザーが明示的に「ビルドして」と言った時だけ実行できます。
   検証だけ   : -DryRun（push も dispatch もしない）
-  承認して実行: -Approved を付ける（例: tools\build.ps1 -NoWatch -Approved -Message "..."）
+  承認して実行: -Approved を付ける（例: tools\build.ps1 -Approved -Message "..."）
 Claude はユーザーの明示指示なしに -Approved を付けないこと。
 '@
 }
@@ -264,28 +264,4 @@ try {
   Add-Content -Path $DISPATCH_LEDGER -Encoding utf8 -Value ($entry | ConvertTo-Json -Compress)
 } catch { Write-Host "  (台帳記録は失敗しましたが続行) $($_.Exception.Message)" -ForegroundColor DarkYellow }
 
-if ($NoWatch) {
-  exit 0
-}
-
-# ---- 8. 監視して報告 -------------------------------------------------------
-Step 8 '監視（10〜30分かかります）'
-gh run watch $runId --exit-status *> $null
-$watchExit = $LASTEXITCODE
-
-$jobs = gh run view $runId --json jobs -q '.jobs[] | "\(.name): \(.conclusion)"'
-$pages = gh run list --workflow=build-jlpt.yml --event push --limit 1 --json conclusion -q '.[0].conclusion'
-
-Write-Host ''
-if ($watchExit -eq 0) {
-  Write-Output "**$releaseLabel** の${targets}ビルドが完了しました。[GitHub Actions]($runUrl)"
-}
-else {
-  Write-Output "**$releaseLabel** の${targets}ビルドが失敗しました。[GitHub Actions]($runUrl)"
-}
-$jobs | ForEach-Object { Write-Host "  $_" }
-Write-Host "  Pages配信: $pages"
-if ($watchExit -ne 0) {
-  Write-Host "`n原因: gh run view $runId --log-failed" -ForegroundColor Yellow
-  exit 1
-}
+exit 0
