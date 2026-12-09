@@ -16,14 +16,14 @@ import { SafeAreaView } from 'react-native-safe-area-context';
 import { useNavigation, useRoute, type RouteProp } from '@react-navigation/native';
 import type { NativeStackNavigationProp } from '@react-navigation/native-stack';
 import { Audio, type AVPlaybackStatus } from 'expo-av';
-import { useT } from '../i18n';
+import { meaningL1, pickTr, useT } from '../i18n';
 import { spacing, radius, type as ty, useColors, type ThemeColors } from '../theme';
 import { useAppState, useAppActions } from '../store/store';
 
 import { guessCorrect, jftMockScore, mockScoreEstimate } from '../store/selectors';
 import { dayStr, type SaveRef } from '../store/state';
 import type { PassageGrade } from '../quiz/passageSet';
-import { rubyNeeded, READING_SUBTYPES } from '../data';
+import { rubyNeeded, READING_SUBTYPES, PASSAGE_TRANS, Q_TRANS } from '../data';
 import RubyText from '../components/RubyText';
 import { formatListeningScript } from '../listening/utterances';
 
@@ -35,8 +35,8 @@ import { listeningSource } from '../data/listeningAudio';
 import { mockTicketCount } from '../store/tickets';
 import { sendMock } from '../telemetry/telemetry';
 import { DAIMON_LABEL, type Daimon } from '../data/examBlueprint';
-import { buildExam, type MockItem, type Sec } from '../mock/buildExam';
-import { isUpperLevel, type Level } from '../engine/engine';
+import { buildExam, mockAvailableFor, type MockItem, type Sec } from '../mock/buildExam';
+import { type Level } from '../engine/engine';
 import type { RootStackParamList } from '../navigation/types';
 
 const IMG_BREAK = require('../../assets/mock/mock_break.jpg');
@@ -72,6 +72,8 @@ const MOCK_TIME_SECTIONS: Record<string, { label: string; secs: Sec[]; min: numb
   N5: [{ label: 'mock.block_gengo_dokkai', secs: ['moji_goi', 'bunpou', 'dokkai'], min: 60 }, { label: 'mock.block_choukai', secs: ['choukai'], min: 30 }],
   N4: [{ label: 'mock.block_gengo_dokkai', secs: ['moji_goi', 'bunpou', 'dokkai'], min: 80 }, { label: 'mock.block_choukai', secs: ['choukai'], min: 35 }],
   N3: [{ label: 'mock.block_moji_goi', secs: ['moji_goi'], min: 30 }, { label: 'mock.block_bunpou_dokkai', secs: ['bunpou', 'dokkai'], min: 70 }, { label: 'mock.block_choukai', secs: ['choukai'], min: 40 }],
+  N2: [{ label: 'mock.block_gengo_dokkai', secs: ['moji_goi', 'bunpou', 'dokkai'], min: 105 }, { label: 'mock.block_choukai', secs: ['choukai'], min: 50 }],
+  N1: [{ label: 'mock.block_gengo_dokkai', secs: ['moji_goi', 'bunpou', 'dokkai'], min: 110 }, { label: 'mock.block_choukai', secs: ['choukai'], min: 55 }],
 };
 // 小区分キー→i18nラベルキー(大問分野の見出し用)。
 const READING_SUB_LABEL: Record<string, string> = Object.fromEntries(READING_SUBTYPES.map((x) => [x.key, x.labelKey]));
@@ -100,6 +102,8 @@ const PASS_RULE: Record<string, { overall: number; sections: { secs: Sec[]; min:
   N5: { overall: 80 / 180, sections: [{ secs: ['moji_goi', 'bunpou', 'dokkai'], min: 38 / 120 }, { secs: ['choukai'], min: 19 / 60 }] },
   N4: { overall: 90 / 180, sections: [{ secs: ['moji_goi', 'bunpou', 'dokkai'], min: 38 / 120 }, { secs: ['choukai'], min: 19 / 60 }] },
   N3: { overall: 95 / 180, sections: [{ secs: ['moji_goi', 'bunpou'], min: 19 / 60 }, { secs: ['dokkai'], min: 19 / 60 }, { secs: ['choukai'], min: 19 / 60 }] },
+  N2: { overall: 90 / 180, sections: [{ secs: ['moji_goi', 'bunpou'], min: 19 / 60 }, { secs: ['dokkai'], min: 19 / 60 }, { secs: ['choukai'], min: 19 / 60 }] },
+  N1: { overall: 100 / 180, sections: [{ secs: ['moji_goi', 'bunpou'], min: 19 / 60 }, { secs: ['dokkai'], min: 19 / 60 }, { secs: ['choukai'], min: 19 / 60 }] },
 };
 function passJlpt(answers: { section: Sec; correct: boolean }[], level: Level): boolean {
   const rule = PASS_RULE[level];
@@ -167,7 +171,7 @@ export default function MockScreen() {
   const state = useAppState();
   const nav = useNavigation();
   const t = useT();
-  if (isUpperLevel(state.settings.level) && state.settings.targetExam !== 'jft') {
+  if (!mockAvailableFor(state.settings.level, state.settings.targetExam === 'jft')) {
     return <StudyLayout current={0} total={0} showProgress={false} countLabel="" title={t('mock.upper_unavailable')} onClose={() => nav.goBack()}>{null}</StudyLayout>;
   }
   return <MockPlayer />;
@@ -248,7 +252,8 @@ function MockPlayer() {
   }, [phase]);
 
   const cur = exam[idx];
-  useEffect(() => { setPlayCount(0); }, [idx]); // 問題が変わったら再生回数リセット
+  const playbackKey = cur?.audioRevision ? cur.clipId : idx;
+  useEffect(() => { setPlayCount(0); }, [playbackKey]);
   // 合否画面へ入ったら、証明書を見せてから約2秒後に桜の吹き出し(合否に合わせた一言)をふわっと出す。
   useEffect(() => {
     if (phase !== 'result') { setShowBubble(false); bubbleOp.setValue(0); return; }
@@ -268,7 +273,7 @@ function MockPlayer() {
   const play = async () => {
     if (!cur || !cur.clipId) return;
     if (cur.kind === 'listening' && playCount >= LISTEN_MAX) return; // 再生回数の上限(本番仕様)
-    const src = await listeningSource(cur.clipId);
+    const src = await listeningSource(cur.clipId, { revision: cur.audioRevision });
     if (!src) return;
     await stopSound();
     try {
@@ -447,10 +452,16 @@ function MockPlayer() {
       return key ? t(key) : '';
     };
     // 1設問カード。正解=緑(✓)、自分の誤答=赤。pickedはword/listeningのみ(passageは未追跡=正解と○×のみ)。
-    const renderQuestionCard = ({ ck, qNo, sentence, script, question, choices, answerIndex, pickedIndex, explain, ok, studyRefs, studyIncorrect }: {
+    const l1 = meaningL1(state.settings);
+    const renderQuestionCard = ({ ck, qNo, sentence, script, question, choices, answerIndex, pickedIndex, explain, ok, studyRefs, studyIncorrect, sourceIndices, scriptId, meaning }: {
       ck: string; qNo?: string; sentence?: string; script?: string; question?: string;
       choices: string[]; answerIndex: number; pickedIndex?: number; explain?: string; ok?: boolean; studyRefs?: SaveRef[]; studyIncorrect?: boolean;
-    }) => (
+      sourceIndices?: number[]; scriptId?: string; meaning?: Record<string, string>;
+    }) => {
+      const translation = pickTr(l1, Q_TRANS[ck]);
+      const bodyTranslation = scriptId ? pickTr(l1, PASSAGE_TRANS[scriptId])?.join('\n') : undefined;
+      const translatedMeaning = pickTr(l1, meaning);
+      return (
       <View key={ck} style={s.rvCard}>
         <View style={s.rvHead}>
           {ok === undefined ? null : <Text style={[s.rvBadge, ok ? s.rvOk : s.rvNg]}>{ok ? t('mock.review_ok') : t('mock.review_ng')}</Text>}
@@ -465,14 +476,19 @@ function MockPlayer() {
               : <View key={index} style={{ height: spacing.xs }} />)}
           </View>
         ) : null}
+        {bodyTranslation ? <Text style={s.rvExplainTxt}>{bodyTranslation}</Text> : null}
         {question ? <RubyText text={question} style={s.rvQ} rubyStyle={s.mockRuby} rubyGate={rubyGate} /> : null}
+        {translation?.q ? <Text style={s.rvExplainTxt}>{translation.q}</Text> : null}
         <View style={s.rvChoices}>
           {choices.map((ch, i) => {
             const isAns = i === answerIndex;
             const isMine = pickedIndex != null && i === pickedIndex;
             return (
               <View key={i} style={[s.rvChoice, isAns && s.rvChoiceOk, isMine && !isAns && s.rvChoiceMine]}>
-                <View style={s.choiceTxtWrap}><RubyText text={ch} style={s.rvChoiceTxt} rubyStyle={s.mockRuby} rubyGate={rubyGate} /></View>
+                <View style={s.choiceTxtWrap}>
+                  <RubyText text={ch} style={s.rvChoiceTxt} rubyStyle={s.mockRuby} rubyGate={rubyGate} />
+                  {translation?.choices[sourceIndices?.[i] ?? i] ? <Text style={s.rvExplainTxt}>{translation.choices[sourceIndices?.[i] ?? i]}</Text> : null}
+                </View>
                 {isAns ? <Text style={s.rvCorrectTag}>{t('mock.review_correct')}</Text> : isMine ? <Text style={s.rvMineTag}>{t('mock.review_your')}</Text> : null}
               </View>
             );
@@ -480,20 +496,23 @@ function MockPlayer() {
         </View>
         {studyRefs ? <AnswerStudyPanel refs={studyRefs} incorrect={studyIncorrect ?? ok === false} study={false} /> : null}
         {explain ? (<View style={s.rvExplain}><Text style={s.rvExplainLbl}>{t('passage.explainLabel')}</Text><Text style={s.rvExplainTxt}>{explain}</Text></View>) : null}
+        {translatedMeaning ? <Text style={s.rvExplainTxt}>{translatedMeaning}</Text> : null}
       </View>
-    );
+      );
+    };
     // 1文章(読解/文章の文法)ブロックの描画。FlatListの1行として遅延描画する(全問一括mountの重さ回避)。
     const renderPassage = (it: MockItem) => (
       <View style={s.rvPassage}>
         {it.set!.passages.map((p, pi) => (
           <View key={pi} style={s.rvPassageInner}>
             {p.title ? <RubyText text={p.title} style={s.rvPassageTitle} rubyStyle={s.mockRuby} rubyGate={rubyGate} /> : null}
+            {pickTr(l1, PASSAGE_TRANS[it.id])?.[pi] ? <Text style={s.rvExplainTxt}>{pickTr(l1, PASSAGE_TRANS[it.id])?.[pi]}</Text> : null}
             {p.body ? p.body.split('\n').map((ln, li) => (ln ? <RubyText key={li} text={ln} style={s.rvPassageBody} rubyStyle={s.mockRuby} rubyGate={rubyGate} /> : <View key={li} style={{ height: spacing.xs }} />)) : null}
           </View>
         ))}
         {it.set!.questions.map((q, qi) => renderQuestionCard({
           ck: q.id, qNo: q.blankNo != null ? t('passage.blankLabel', { n: q.blankNo }) : t('passage.qLabel', { n: qi + 1 }),
-          question: q.q, choices: q.choices, answerIndex: q.answerIndex, explain: q.explain,
+          question: q.q, choices: q.choices, answerIndex: q.answerIndex, explain: q.explain, sourceIndices: q.sourceIndices,
           ok: answerById.get(q.id)?.correct, pickedIndex: answerById.get(q.id)?.picked,
           studyRefs: it.set!.kind === 'passage_grammar' ? passageStudyRefs(it.set!, q) : undefined,
         }))}
@@ -534,6 +553,7 @@ function MockPlayer() {
           script: it.kind === 'listening' && it.script ? formatListeningScript(it.script) : undefined,
           question: it.question, choices: it.choices, answerIndex: it.answerIndex, pickedIndex: answerById.get(it.id)?.picked,
           explain: it.explain, ok: answerById.get(it.id)?.correct, studyRefs, studyIncorrect,
+          sourceIndices: it.sourceIndices, scriptId: it.clipId, meaning: it.meaning,
         } });
       }
     });

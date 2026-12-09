@@ -103,7 +103,7 @@ type SynonymTranslations = {
   answerTr?: Record<string, string>;
   choicesTr?: Record<string, string[]>;
 };
-type UpperChoice = BankUnit & SynonymTranslations & {
+export type UpperChoice = BankUnit & SynonymTranslations & {
   sentence?: string; underline?: string; prompt?: string; orderSentence?: string;
 };
 const UPPER_CHOICES = UPPER_CHOICE_BANK as UpperChoice[];
@@ -117,7 +117,10 @@ for (const item of UPPER_CHOICES) {
 }
 export function bankLevelOf(id: string): string | undefined { return BANK_LEVEL.get(id) ?? UPPER_BY_ID.get(id)?.level; }
 export function upperQuestionRef(id: string): SaveRef | undefined {
-  const item = UPPER_BY_ID.get(id);
+  return saveRefForUpper(UPPER_BY_ID.get(id));
+}
+
+function saveRefForUpper(item: UpperChoice | undefined): SaveRef | undefined {
   if (item?.pointId) return { type: 'grammar', id: item.pointId };
   if (!item?.vocabId) return undefined;
   if (item.underline && item.daimon === 'kanji_read') {
@@ -353,23 +356,27 @@ export function problemPickerEntries(level: Level, daimon: Daimon): Map<string, 
   return entries;
 }
 
+export function questionForUpperItem(upper: UpperChoice, rng: Rng = Math.random): Question {
+  const { choices, answerIndex } = build4Choices(upper.answer, upper.choices, rng);
+  const synonymTr = upper.daimon === 'synonym' && Object.keys(upper.sentenceTr ?? {}).length
+    ? synonymQuestionTranslations(upper, choices) : {};
+  return {
+    itemId: upper.id, problemId: upper.id, prompt: upper.prompt ?? upper.stem ?? '', question: upper.question,
+    format: DAIMON_QFORMAT[upper.daimon],
+    choices, answerIndex,
+    ...(upper.sentence ? { example: underlineSegments(upper.sentence, upper.underline ?? '') } : {}),
+    orderSentence: upper.orderSentence, orderMeaningTr: upper.explainTr,
+    promptTransTr: upper.promptTr, answerTransTr: upper.daimon === 'usage' ? upper.answerTr : undefined,
+    ...synonymTr, saveRef: saveRefForUpper(upper),
+  };
+}
+
 /** 学習ユニットid → 4択問題(出題形式は大問で固定)。Question.itemId はユニットid(=状態キー)にする。 */
 export function questionForUnit(unit: string, rng: Rng = Math.random, useMock = false, exactProblemId?: string): Question | null {
   const upper = UPPER_BY_ID.get(unit);
   if (upper) {
     if (exactProblemId && exactProblemId !== upper.id) return null;
-    const { choices, answerIndex } = build4Choices(upper.answer, upper.choices, rng);
-    const synonymTr = upper.daimon === 'synonym' && Object.keys(upper.sentenceTr ?? {}).length
-      ? synonymQuestionTranslations(upper, choices) : {};
-    return {
-      itemId: unit, problemId: upper.id, prompt: upper.prompt ?? upper.stem ?? '', question: upper.question,
-      format: DAIMON_QFORMAT[upper.daimon],
-      choices, answerIndex,
-      ...(upper.sentence ? { example: underlineSegments(upper.sentence, upper.underline ?? '') } : {}),
-      orderSentence: upper.orderSentence, orderMeaningTr: upper.explainTr,
-      promptTransTr: upper.promptTr, answerTransTr: upper.daimon === 'usage' ? upper.answerTr : undefined,
-      ...synonymTr, saveRef: upperQuestionRef(unit),
-    };
+    return questionForUpperItem(upper, rng);
   }
   // useMock=模試: 用法は模試専用プール(初見)を優先。無ければ学習バンクへフォールバック。
   const bank = (useMock ? (USAGE_MOCK_INDEX.get(unit) ?? GF_MOCK_INDEX.get(unit) ?? ORDER_MOCK_INDEX.get(unit)) : undefined) ?? BANK_INDEX.get(unit);

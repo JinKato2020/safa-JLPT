@@ -126,7 +126,8 @@ import f123 from '../../../content/problems/moji_goi/synonym_N4.json';
 import f124 from '../../../content/problems/moji_goi/synonym_N5.json';
 import f125 from '../../../content/problems/moji_goi/usage_N3.json';
 import f126 from '../../../content/problems/moji_goi/usage_N4.json';
-import f127 from '../../../content/upper/released.json';
+import f127 from '../../../content/upper/mock-v1.json';
+import f128 from '../../../content/upper/released.json';
 export const BUNDLED: Record<string, unknown> = {
   'lexicon/dictionaryChanges.json': f0,
   'lexicon/exampleGrammar_N3.json': f1,
@@ -255,5 +256,6 @@ export const BUNDLED: Record<string, unknown> = {
   'problems/moji_goi/synonym_N5.json': f124,
   'problems/moji_goi/usage_N3.json': f125,
   'problems/moji_goi/usage_N4.json': f126,
-  'upper/released.json': f127,
+  'upper/mock-v1.json': f127,
+  'upper/released.json': f128,
 };

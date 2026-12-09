@@ -1,5 +1,11 @@
 name: まいにちJLPT (Pages配信 + iOS/Android ビルド)
-run-name: "${{ inputs.platforms == 'ios-runner-check' && format('iOSランナー確認 — {0}', inputs.ios_runner) || inputs.build_number && format('{0} — {1} {2} ビルド', inputs.build_number, inputs.variant == 'minimal' && 'JLPT lite' || 'まいにちJLPT', inputs.platforms) || format('Pages — まいにちJLPT 配信 ({0})', github.event.head_commit.message) }}"
+run-name: >-
+  ${{ inputs.platforms == 'ios-runner-check' && format('iOSランナー確認 — {0}', inputs.ios_runner)
+      || github.event_name == 'workflow_dispatch' && format('{0}{1}{2} {3} ビルド',
+         inputs.build_number && format('{0} — ', inputs.build_number) || '',
+         inputs.variant == 'minimal' && 'JLPT lite' || 'まいにちJLPT',
+         inputs.app_version && format(' {0}', inputs.app_version) || '', inputs.platforms)
+      || format('Pages — まいにちJLPT 配信 ({0})', github.event.head_commit.message) }}
 
 # =============================================================================
 # まいにちJLPT — 1ワークフローに統合(ユーザー要望 2026-07-17):
@@ -9,7 +15,7 @@ run-name: "${{ inputs.platforms == 'ios-runner-check' && format('iOSランナー
 #                    ※internal=審査なしで即時反映=iOS TestFlight 相当(2026-09-04 alphaから変更)。テスターはPlayの「内部テスト」トラックに登録が必要。
 #  「ビルドして」= iOS+Android 両方が既定(platforms=both)。②③は別ランナーで並列に走る。
 #
-# 版番号(CLAUDE.md #0・最重要): run-name の先頭に必ず番号を出す。
+# 版番号（AGENTS.md）: CLIから起動すると、実行名にビルド番号とアプリ版が表示される。
 #   ★Build番号 = Android versionCode = 3000 + commit数 (iOS/Android で【同一値】。2026-07-17統一・2026-10-17 squashでbase 2000→3000)
 #   起点2000の理由: Play は前回 versionCode 超えが必須で、App C の既存枠(現1270)を超える必要がある。
 #   iOS(旧 1000+commit)を大きい側へ寄せた。iOS の CFBundleVersion は増加さえしていればよく、
@@ -62,7 +68,12 @@ on:
         type: choice
         options: ['immersive', 'minimal']
       build_number:
-        description: 'Build番号=Android versionCode(=2000+commit数・iOS/Android同一値)。run-name先頭に出すため dispatch 側で渡す。空ならジョブ内で計算'
+        description: 'ビルド番号（3000＋コミット数、iOS・Android共通）。空欄の場合はジョブ内で計算'
+        required: false
+        default: ''
+        type: string
+      app_version:
+        description: 'アプリ版（例 1.3.21）。空欄の場合もジョブ概要には対象コミットのアプリ版を表示'
         required: false
         default: ''
         type: string
@@ -255,7 +266,7 @@ jobs:
         run: npm ci || npm install
 
       - name: Verify N1 and N2 study banks
-        run: node --import tsx --test src/data/content/upperRelease.test.ts
+        run: node --import tsx --test src/data/content/upperRelease.test.ts src/data/content/upperMockCatalog.test.ts
 
       # 殻(variant)を解決: 以降の段は BUNDLE_ID / APP_VARIANT を読む。
       #  APP_VARIANT は app.config.js が prebuild 時に読む(immersive=app.jsonそのまま=従来と同一)。
@@ -271,26 +282,23 @@ jobs:
             echo "::notice::variant=immersive (まいにちJLPT / com.safa.jlpt)"
           fi
 
-      - name: Calculate build number
+      - name: Record iOS app version and build number
+        env:
+          REQUESTED_BUILD: ${{ inputs.build_number }}
+          REQUESTED_VERSION: ${{ inputs.app_version }}
         run: |
-          # ★Android の versionCode と同一値(2000+commit)。iOS は増加さえしていればよいので
-          #   旧採番(1000+commit)から大きい側へ寄せた。混乱を避けるため両OSで1つの番号にする。
-          # 2026-10-17 履歴squashでcommit数が1に激減→base 2000では番号が2001へ退行し、
-          #   直近最大ビルド2987より小さくなりApple/Playに却下される。base を 3000 に引き上げ(3001〜)。
-          #   ※将来また squash する場合は、当時の最大ビルド番号を超えるよう base を上げること。
           BUILD_NUMBER=$((3000 + $(git rev-list --count HEAD)))
-          # run-name に出した番号(dispatch入力)と実際のビルド番号がズレたら、版の追跡が壊れる。
-          # (dispatch後に別コミットが載った等)。黙って進めず落とす。
-          WANT="${{ inputs.build_number }}"
-          if [ -n "$WANT" ] && [ "$WANT" != "$BUILD_NUMBER" ]; then
-            echo "::error::run-nameの番号($WANT)と実際のビルド番号($BUILD_NUMBER)が不一致。dispatch後にコミットが載った可能性。再実行してください"
+          APP_VERSION=$(node -p "require('./app.json').expo.version")
+          APP_LABEL=$([ "$APP_VARIANT" = "minimal" ] && echo "Mainichi JLPT lite" || echo "まいにちJLPT")
+          BUILD_LABEL="$APP_LABEL $APP_VERSION（ビルド $BUILD_NUMBER）"
+          echo "## $BUILD_LABEL ・ iOS（$BUNDLE_ID）" >> "$GITHUB_STEP_SUMMARY"
+          if [[ ( -n "$REQUESTED_BUILD" && "$REQUESTED_BUILD" != "$BUILD_NUMBER" ) ||
+                ( -n "$REQUESTED_VERSION" && "$REQUESTED_VERSION" != "$APP_VERSION" ) ]]; then
+            echo "::error::指定したアプリ版またはビルド番号と、対象コミットの $BUILD_LABEL が一致しません。"
             exit 1
           fi
-          echo "BUILD_NUMBER=$BUILD_NUMBER" >> $GITHUB_ENV
-          echo "::notice::Build number: $BUILD_NUMBER"
-          APP_VERSION=$(node -p "require('./app.json').expo.version" 2>/dev/null || echo "?")
-          APP_LABEL=$([ "$APP_VARIANT" = "minimal" ] && echo "Mainichi JLPT lite" || echo "まいにちJLPT")
-          echo "## 📦 ${BUILD_NUMBER} — iOS build ・ $APP_LABEL v$APP_VERSION (TestFlight / $BUNDLE_ID)" >> $GITHUB_STEP_SUMMARY
+          printf 'BUILD_NUMBER=%s\nBUILD_LABEL=%s\n' "$BUILD_NUMBER" "$BUILD_LABEL" >> "$GITHUB_ENV"
+          echo "::notice::$BUILD_LABEL"
 
       # Firebase Analytics 設定ファイルを base64 Secret から復元(公開repoに置けないため)。
       #  prebuild が @react-native-firebase/app プラグインでネイティブへ取り込む前に必要。
@@ -501,8 +509,8 @@ jobs:
           printf '%s' "$KEY_B64" | base64 --decode > "$key_file"
           echo "::notice::Uploading $IPA_PATH to TestFlight..."
           xcrun altool --upload-app --file "$IPA_PATH" --type ios --apiKey "$KEY_ID" --apiIssuer "$ISSUER_ID"
-          echo "::notice::TestFlight upload accepted for build ${BUILD_NUMBER}."
-          echo "TestFlight upload accepted for build ${BUILD_NUMBER}." >> "$GITHUB_STEP_SUMMARY"
+          echo "::notice::$BUILD_LABEL — TestFlight upload accepted."
+          echo "$BUILD_LABEL のTestFlightへのアップロードが受理されました。" >> "$GITHUB_STEP_SUMMARY"
 
       - name: Upload IPA artifact
         if: ${{ !cancelled() && steps.export_ipa.outcome == 'success' }}
@@ -558,22 +566,23 @@ jobs:
       - name: Install npm dependencies
         run: npm ci || npm install
       - name: Verify N1 and N2 study banks
-        run: node --import tsx --test src/data/content/upperRelease.test.ts
-      - name: Calculate versionCode (2000+commit, App C 1270 超・iOS Build番号と同一値)
+        run: node --import tsx --test src/data/content/upperRelease.test.ts src/data/content/upperMockCatalog.test.ts
+      - name: Record Android app version and build number
+        env:
+          REQUESTED_BUILD: ${{ inputs.build_number }}
+          REQUESTED_VERSION: ${{ inputs.app_version }}
         run: |
-          # 2026-10-17 履歴squashでcommit数が1に激減→base 2000では番号が2001へ退行し、
-          #   直近最大ビルド2987より小さくなりApple/Playに却下される。base を 3000 に引き上げ(3001〜)。
-          #   ※将来また squash する場合は、当時の最大ビルド番号を超えるよう base を上げること。
           BUILD_NUMBER=$((3000 + $(git rev-list --count HEAD)))
-          # run-name に出した番号(dispatch入力)と実際の versionCode がズレたら版の追跡が壊れる。黙って進めず落とす。
-          WANT="${{ inputs.build_number }}"
-          if [ -n "$WANT" ] && [ "$WANT" != "$BUILD_NUMBER" ]; then
-            echo "::error::run-nameの番号($WANT)と実際のversionCode($BUILD_NUMBER)が不一致。dispatch後にコミットが載った可能性。再実行してください"
+          APP_VERSION=$(node -p "require('./app.json').expo.version")
+          BUILD_LABEL="まいにちJLPT $APP_VERSION（ビルド $BUILD_NUMBER）"
+          echo "## $BUILD_LABEL ・ Android（com.safa.english）" >> "$GITHUB_STEP_SUMMARY"
+          if [[ ( -n "$REQUESTED_BUILD" && "$REQUESTED_BUILD" != "$BUILD_NUMBER" ) ||
+                ( -n "$REQUESTED_VERSION" && "$REQUESTED_VERSION" != "$APP_VERSION" ) ]]; then
+            echo "::error::指定したアプリ版またはビルド番号と、対象コミットの $BUILD_LABEL が一致しません。"
             exit 1
           fi
-          echo "BUILD_NUMBER=$BUILD_NUMBER" >> $GITHUB_ENV
-          APP_VERSION=$(node -p "require('./app.json').expo.version" 2>/dev/null || echo "?")
-          echo "## 🤖 ${BUILD_NUMBER} — Android AAB ・ まいにちJLPT v$APP_VERSION (App C枠 com.safa.english)" >> $GITHUB_STEP_SUMMARY
+          printf 'BUILD_NUMBER=%s\nBUILD_LABEL=%s\n' "$BUILD_NUMBER" "$BUILD_LABEL" >> "$GITHUB_ENV"
+          echo "::notice::$BUILD_LABEL"
       # Firebase Analytics 設定ファイルを base64 Secret から復元(公開repoに置けないため)。
       - name: Decode Firebase config files (Analytics)
         env:
@@ -657,8 +666,8 @@ jobs:
           fi
           echo "$PLAY_SA_B64" | base64 --decode > play-sa.json
           test -s play-sa.json || { echo "::error::Play SA JSON のデコードに失敗(値を確認)"; exit 1; }
-          echo "## 🚀 Play 提出 — track=${{ inputs.track }} / versionCode=${BUILD_NUMBER} / com.safa.english" >> $GITHUB_STEP_SUMMARY
       - name: Publish AAB to Google Play (track=${{ inputs.track }})
+        id: play_upload
         if: ${{ inputs.publish }}
         uses: r0adkll/upload-google-play@v1
         with:
@@ -668,6 +677,11 @@ jobs:
           track: ${{ inputs.track }}
           status: completed
           releaseName: ${{ env.BUILD_NUMBER }}
+      - name: Record Google Play upload
+        if: ${{ steps.play_upload.outcome == 'success' }}
+        env:
+          PLAY_TRACK: ${{ inputs.track }}
+        run: echo "$BUILD_LABEL をGoogle Playにアップロードしました（トラック $PLAY_TRACK）。" >> "$GITHUB_STEP_SUMMARY"
       - name: Clean SA file
         if: ${{ always() && inputs.publish }}
         run: rm -f play-sa.json

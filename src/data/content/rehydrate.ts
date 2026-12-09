@@ -1,6 +1,7 @@
 // app/src/data/content/rehydrate.ts — 新フォーマット(content/)→旧shape(*BANK/READING/...)へ再構成する純関数。
 // consumerを変えないため旧フィールド名(explain/explainNe/reason/reasonNe/subtype/level/daimon)を厳密に復元する。
 import { canonicalProblemId, mapProblemIds } from './problemIds';
+import { UPPER_MOCK_PATH } from './upperMockCatalog';
 
 type Any = Record<string, any>;
 // pool='mock'(模試専用プール=通常学習に出さない初見文)は wantMock で学習バンクと分離する。
@@ -50,7 +51,10 @@ const restoreQ = (q: Any): Any => { const { i18n, ...rest } = q; return { ...res
 
 export function rehydrateBanks(files: Record<string, Any>) {
   const released = files['upper/released.json']?.files as Any[] | undefined;
-  const upper = (released ?? []).filter((file) => file.level === 'N1' || file.level === 'N2');
+  const reservations = files[UPPER_MOCK_PATH]?.reserved;
+  const reserved = new Set<string>(Array.isArray(reservations) ? reservations : []);
+  const upper = (released ?? []).filter((file) => file.level === 'N1' || file.level === 'N2')
+    .map((file): Any => ({ ...file, items: (file.items as Any[]).filter((item) => !reserved.has(canonicalProblemId(item.id))) }));
   const UPPER_CHOICE_BANK = upper
     .filter((file) => ['kanji_read', 'orthography', 'word_formation', 'context', 'synonym', 'usage', 'grammar_form', 'order'].includes(file.daimon))
     .flatMap((file) => file.items.map((item: Any) => ({

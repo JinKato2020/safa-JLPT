@@ -41,12 +41,13 @@ async function ensureDir(): Promise<void> {
  *  ・stream=true(配信モード): キャッシュがあれば使うが、無ければDLせず都度ストリーミング(容量節約)。
  *  ・web/非対応端末・失敗時は常にストリーミング。
  */
-export async function listeningSource(id: string, opts?: { stream?: boolean }): Promise<AudioSource | null> {
-  const url = `${AUDIO_BASE_URL}${id}.m4a`;
+export async function listeningSource(id: string, opts?: { stream?: boolean; revision?: string }): Promise<AudioSource | null> {
+  const version = opts?.revision;
+  const url = `${AUDIO_BASE_URL}${id}.m4a${version ? `?sha=${encodeURIComponent(version)}` : ''}`;
   if (!LISTENING_CACHEABLE) return { uri: url };
   try {
     await ensureDir();
-    const local = `${cacheDir}${id}.m4a`;
+    const local = `${cacheDir}${id}${version ? `-${encodeURIComponent(version)}` : ''}.m4a`;
     const info = await FS.getInfoAsync!(local);
     if (info?.exists) return { uri: local };
     if (opts?.stream) return { uri: url }; // 配信モード: DLせずストリーミング

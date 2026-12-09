@@ -13,7 +13,8 @@ import GradientButton, { tabChallengePlacement } from '../components/GradientBut
 import MixedQuizButton from '../components/MixedQuizButton';
 import { useAppState } from '../store/store';
 import { examOf } from '../engine/examProfile';
-import { isUpperLevel, type Category } from '../engine/engine';
+import { type Category } from '../engine/engine';
+import { mockAvailableFor } from '../mock/buildExam';
 import { useProStatus } from '../pro/useProStatus';
 import { useColors } from '../theme';
 import { useT } from '../i18n';
@@ -39,7 +40,7 @@ export default function StudyHomeScreen() {
   // Proは所持チケットで挑戦(暦月ごとに配布・購入も可)=イントロ側でチケット残数を判定。
   // useProStatus=キャンペーン等のフラグ変化でも再描画（実質Proなのに🔒が残る矛盾を防ぐ）。
   const isPro = useProStatus().isPro;
-  const mockAvailable = prof.exam === 'jft' || !isUpperLevel(state.settings.level);
+  const mockAvailable = mockAvailableFor(state.settings.level, prof.exam === 'jft');
   const bg = useTabBg('exam');
 
   return (

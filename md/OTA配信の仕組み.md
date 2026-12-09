@@ -13,6 +13,28 @@
 
 ## 2. ビルド／配信側（tools/content/, tools/publish-content.ps1）
 
+### N1・N2の模試
+
+`tools/content/upperMockReservations.json` に模試1回分ごとのIDを登録する。大問別の小問数はアプリの出題構成と共通。読解・文章の文法・聴解は素材単位で確保し、統合理解の共通音声と二つの設問を切り分けない。対応アプリの通常出題から確保したIDを除外するため、履歴に使う元のIDはそのまま使う。
+
+追加のたびに必要な級だけ予約する。既存の回と素材が重ならないよう、登録済みIDを除いて同じ在庫から選ぶ。追加回数に設定値はなく、在庫の範囲で繰り返せる。
+
+```powershell
+node --import tsx tools/content/buildUpperMock.ts reserve N1
+node --import tsx tools/content/buildUpperMock.ts reserve N2
+```
+
+予約直後は公開前。登録IDを基に、承認済みの上位級聴解生成フローで `assets/audio/<ID>.m4a` と対応する `<ID>.音声記録.json` を作成し、試聴して現在の台本・問い・選択肢順と照合する。準備できた回だけ、次回の教材配信対象にする。
+
+```powershell
+node --import tsx tools/content/buildUpperMock.ts publish N1-mock-001
+node --import tsx tools/content/rebuild.ts
+```
+
+公開指定は、各大問の小問数と全聴解M4A・音声記録のハッシュがそろった場合だけ成功する。予約台帳、対象の正本、該当音声と音声記録をコミットし、従来のR2教材配信を実行する。R2ワークフローが音声を先にアップロードし、公開版 `content/upper/mock-v1.json` とマニフェストを反映する。対応済みのアプリは教材取得後の次回起動で模試を利用できる。先に公開した回もカタログに残る。
+
+多言語訳は後から正本の `i18n.<言語>` に追記して同じ手順で配信する。本文・設問・選択肢の訳は元のIDと選択肢順で保持し、模試終了後の見直しに表示する。同じ音声を使う限り、翻訳追加で音声の再生成は不要。
+
 ### 正本
 - `content/**/*.json` が唯一の正本（大問×レベル=1ファイル: `content/problems/<section>/<daimon>_<level>.json` 等）。
 

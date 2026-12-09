@@ -1,10 +1,11 @@
 // 模試の組み立て(純ロジック・React非依存=node テスト可)。旧 MockScreen.tsx から切り出し(挙動不変)。
 // 比率駆動: フル=本番の出題数、ミニ=round(÷3)。JLPTは大問内訳まで本番比率、JFTは区分(セクション)比率。
 // 大問横断の語ユニーク化(usedWords)・⑧文章の文法の意図的除外・出題数の穴埋め等はここに集約。
-import { examReadingFor, examListeningFor, passageGrammarSetsFor, passageGrammarMockSetsFor, readingItemsForSub, readingMockItemsForSub, listeningItemsForSub, listeningMockItemsForSub, LISTENING_SUBTYPES, JFT_EXPRESSION, type ReadingSubtype, type ListeningSubtype } from '../data';
+import { examReadingFor, examListeningFor, passageGrammarSetsFor, passageGrammarMockSetsFor, readingItemsForSub, readingMockItemsForSub, listeningItemsForSub, listeningMockItemsForSub, LISTENING_SUBTYPES, JFT_EXPRESSION, UPPER_MOCKS, type ListeningItem, type ReadingItem, type ReadingSubtype, type ListeningSubtype } from '../data';
 import { sample, shuffleChoices, type ExampleHint, type SaveRef } from '../quiz/quiz';
 import { blueprintCounts, daimonCounts, DAIMON_SEC, DOKKAI_BLUEPRINT, CHOUKAI_BLUEPRINT, type Daimon } from '../data/examBlueprint';
-import { daimonUnitIds, questionForUnit, mockUnitIds, MOJI_DAIMON } from '../data/daimon';
+import { daimonUnitIds, questionForUnit, questionForUpperItem, mockUnitIds, MOJI_DAIMON, type UpperChoice } from '../data/daimon';
+import { upperMockLevel } from '../data/content/upperMockCatalog';
 import { presentListeningQuestions } from '../quiz/choiceOrder';
 import { presentPassageSet, readingToSet, type PassageSet, type StudyTargets } from '../quiz/passageSet';
 import type { Level } from '../engine/engine';
@@ -28,6 +29,9 @@ export interface MockItem {
   title?: string;
   body?: string;
   clipId?: string;
+  audioRevision?: string;
+  sourceIndices?: number[];
+  meaning?: Record<string, string>;
   script?: string;
   studyTargets?: StudyTargets;
   audioChoices?: boolean; // 概要/発話/即時=選択肢が音声で読まれる=番号のみ表示・シャッフル不可
@@ -136,6 +140,7 @@ function listeningItems(levels: Level[], nClips: number, seen: Seen): MockItem[]
       return {
         kind: 'listening' as const, id: q.id, section: 'choukai' as Sec,
         title: cl.title, clipId: cl.id, script: cl.script, studyTargets: q, audioChoices: cl.audioChoices, question: q.q, choices: q.choices, answerIndex: q.answerIndex, explain: q.explain,
+        sourceIndices: 'sourceIndices' in q ? q.sourceIndices as number[] : undefined,
       };
     }),
   );
@@ -173,7 +178,8 @@ function listeningByBlueprint(levels: Level[], level: Level, full: boolean, seen
       if (q >= targetQ) break;
       for (const qq of presentListeningQuestions(cl)) {
         // 発話/即時(audioChoices)は選択肢が音声で順に流れる=正解位置が音声に焼込み済ゆえシャッフル不可(ListeningScreenと同じ)。
-        out.push({ kind: 'listening' as const, id: qq.id, section: 'choukai' as Sec, grpKey: LISTEN_SUB_LABEL[sub], title: cl.title, clipId: cl.id, script: cl.script, studyTargets: qq, audioChoices: cl.audioChoices, question: qq.q, choices: qq.choices, answerIndex: qq.answerIndex, explain: qq.explain });
+        out.push({ kind: 'listening' as const, id: qq.id, section: 'choukai' as Sec, grpKey: LISTEN_SUB_LABEL[sub], title: cl.title, clipId: cl.id, script: cl.script, studyTargets: qq, audioChoices: cl.audioChoices, question: qq.q, choices: qq.choices, answerIndex: qq.answerIndex, explain: qq.explain,
+          sourceIndices: 'sourceIndices' in qq ? qq.sourceIndices as number[] : undefined });
       }
       q += cl.questions.length;
     }
@@ -183,7 +189,45 @@ function listeningByBlueprint(levels: Level[], level: Level, full: boolean, seen
 
 // JFT模試は4セクションを必ず含む＝本番構成。出題はJFT公式順 ①文字と語彙②会話と表現③聴解④読解 にグループ化(セクション不可逆の本番再現)。
 const JFT_SEC_ORDER: Record<Sec, number> = { moji_goi: 0, bunpou: 1, choukai: 2, dokkai: 3 };
+export function mockAvailableFor(level: Level, jft: boolean): boolean {
+  return jft || !upperMockLevel(level) || UPPER_MOCKS.some((form) => form.level === level);
+}
+
+export function buildUpperMockExam(form: typeof UPPER_MOCKS[number]): MockItem[] {
+  const wordItems = (form.banks.UPPER_CHOICE_BANK as UpperChoice[]).map((item): MockItem => {
+    const question = questionForUpperItem(item);
+    return {
+      ...question, kind: 'word', id: item.id, section: DAIMON_SEC[item.daimon], daimon: item.daimon,
+      explain: question.orderSentence,
+      meaning: question.orderMeaningTr ?? question.promptTransTr ?? question.answerTransTr ?? item.sentenceTr,
+    };
+  });
+  const passageItem = (section: Sec, set: PassageSet): MockItem => ({
+    kind: 'passageSet', id: set.id, section, question: '', choices: [], answerIndex: -1, set: presentPassageSet(set),
+  });
+  const grammar = (form.banks.PASSAGE_GRAMMAR as PassageSet[]).map((set) => passageItem('bunpou', set));
+  const reading = (form.banks.READING as ReadingItem[]).map((item) => passageItem('dokkai', readingToSet(item)));
+  const listening = (form.banks.LISTENING as (ListeningItem & { audioRevision: string })[]).flatMap((clip) =>
+    presentListeningQuestions(clip).map((q): MockItem => ({
+      kind: 'listening', id: q.id, section: 'choukai', title: clip.title, clipId: clip.id, script: clip.script,
+      grpKey: clip.subtype && LISTEN_SUB_LABEL[clip.subtype], audioChoices: clip.audioChoices,
+      audioRevision: clip.audioRevision, sourceIndices: 'sourceIndices' in q ? q.sourceIndices as number[] : undefined,
+      question: q.q, choices: q.choices, answerIndex: q.answerIndex, explain: q.explain, studyTargets: q,
+    })),
+  );
+  return [...wordItems, ...grammar, ...reading, ...listening];
+}
+
+function upperExam(level: Level, seen: Seen): MockItem[] {
+  const forms = sample(UPPER_MOCKS.filter((form) => form.level === level), UPPER_MOCKS.length);
+  const seenCount = (form: typeof UPPER_MOCKS[number]) => form.files.reduce((total, file) =>
+    total + file.items.reduce((sum, item) => sum + (item.questions?.filter((q) => seen[q.id]).length ?? Number(Boolean(seen[item.id]))), 0), 0);
+  const selected = forms.sort((a, b) => seenCount(a) - seenCount(b))[0];
+  return selected ? buildUpperMockExam(selected) : [];
+}
+
 export function buildExam(levels: Level[], full: boolean, jft: boolean, seen: Seen): MockItem[] {
+  if (!jft && upperMockLevel(levels[0])) return upperExam(levels[0], seen);
   const bp = blueprintCounts(levels[0], full, jft);
   // 大問横断で同じ語(語彙/漢字/文法)を2つ以上の大問に出さない＝この模試1回で共有する既使用語セット。
   // 各大問を順に組み立て、先に使った語は後の大問でスキップ(プール自体は大問間で重複可・別回で再利用可)。

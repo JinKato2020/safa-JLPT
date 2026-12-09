@@ -11,7 +11,8 @@ import { useAppState } from '../store/store';
 import { mockTicketCount } from '../store/tickets';
 import { useT } from '../i18n';
 import { useColors, type ThemeColors } from '../theme';
-import { isUpperLevel, type Level } from '../engine/engine';
+import { type Level } from '../engine/engine';
+import { mockAvailableFor } from '../mock/buildExam';
 import type { RootStackParamList } from '../navigation/types';
 
 const TOP = require('../../assets/mock/mock_intro_top.jpg');
@@ -25,6 +26,8 @@ const MOCK_INFO: Partial<Record<Level, { min: number; pass: string; cutoff: { la
   N5: { min: 90,  pass: '80/180', cutoff: [{ label: 'mock.block_gengo_dokkai', val: '38/120', time: 60 }, { label: 'mock.block_choukai', val: '19/60', time: 30 }] },
   N4: { min: 115, pass: '90/180', cutoff: [{ label: 'mock.block_gengo_dokkai', val: '38/120', time: 80 }, { label: 'mock.block_choukai', val: '19/60', time: 35 }] },
   N3: { min: 140, pass: '95/180', cutoff: [{ label: 'mock.block_gengo', val: '19/60', time: 30 }, { label: 'mock.block_dokkai', val: '19/60', time: 70 }, { label: 'mock.block_choukai', val: '19/60', time: 40 }] },
+  N2: { min: 155, pass: '90/180', cutoff: [{ label: 'mock.block_gengo_dokkai', val: '19/60 × 2', time: 105 }, { label: 'mock.block_choukai', val: '19/60', time: 50 }] },
+  N1: { min: 165, pass: '100/180', cutoff: [{ label: 'mock.block_gengo_dokkai', val: '19/60 × 2', time: 110 }, { label: 'mock.block_choukai', val: '19/60', time: 55 }] },
 };
 
 export default function MockIntroScreen() {
@@ -41,7 +44,7 @@ export default function MockIntroScreen() {
   const isPro = useProStatus().isPro;
   const tickets = isPro ? mockTicketCount(state) : 0;
   const unlimitedMock = state.settings.devUnlimitedMock === true;
-  if (isUpperLevel(level) && state.settings.targetExam !== 'jft') return (
+  if (!mockAvailableFor(level, state.settings.targetExam === 'jft')) return (
     <SafeAreaView style={s.c}>
       <Pressable accessibilityRole="button" onPress={() => nav.goBack()} style={s.head}>
         <Text style={s.subtC}>{t('mock.close')} · {t('mock.upper_unavailable')}</Text>

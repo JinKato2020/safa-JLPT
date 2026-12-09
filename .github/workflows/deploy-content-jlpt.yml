@@ -43,7 +43,7 @@ jobs:
           CONTENT_VERSION: ${{ github.sha }}
         run: |
           npx --yes tsx@4.22.4 tools/content/rebuild.ts
-          npx --yes tsx@4.22.4 --test tools/content/manifest.test.ts tools/content/validate.test.ts src/data/content/rehydrate.test.ts src/data/content/otaDiff.test.ts src/data/content/practiceContent.test.ts src/data/content/explainTransPolicy.test.ts src/data/exam/passageTransNe.test.ts
+          npx --yes tsx@4.22.4 --test tools/content/manifest.test.ts tools/content/validate.test.ts src/data/content/rehydrate.test.ts src/data/content/otaDiff.test.ts src/data/content/practiceContent.test.ts src/data/content/explainTransPolicy.test.ts src/data/content/upperMockCatalog.test.ts src/data/exam/passageTransNe.test.ts
 
       - name: Validate dictionary and merge its entries into the live manifest
         if: inputs.scope == 'dictionary'

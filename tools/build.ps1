@@ -11,6 +11,7 @@
 
   やること: manifest再生成 → テスト+tsc → commit → push → Build番号算出 → dispatch → 監視(-NoWatch で省略)
   iOSを含むビルドは、IPA作成後に必ずTestFlightへ提出する。
+  GitHub Actionsの実行名とチャット報告に、対象コミットのアプリ版とビルド番号を併記する。
   Build番号 = 3000 + commit数（push後に数える。2026-10-17 squashで base 2000→3000・workflowと一致必須）
   ※アプリの実体はリポジトリ直下（submodule 撤去・独立化で app/ は廃止）。$APP=リポジトリルート。
 
@@ -212,37 +213,58 @@ git push -q origin main
 if ($LASTEXITCODE -ne 0) { Die 'push に失敗しました。' }
 Write-Host '  origin/main へ push 済み'
 
-# ---- 6. Build 番号（push 後に数える）--------------------------------------
-Step 6 'Build 番号'
-$commits = git rev-list --count origin/main
+# ---- 6. アプリ版とビルド番号（push したコミットから取得）-------------------
+Step 6 'アプリ版とビルド番号'
+$source = git rev-parse origin/main
+if ($LASTEXITCODE -ne 0) { Die 'ビルド対象のコミットを特定できませんでした。' }
+$commits = git rev-list --count $source
+if ($LASTEXITCODE -ne 0) { Die 'ビルド対象のコミット数を取得できませんでした。' }
 # ★base=3000。2026-10-17 の履歴squashでcommit数が激減→workflow(build-jlpt.yml)は base を 2000→3000 に上げた。
 # build.ps1 も同じ base に揃える（ズレると workflow の番号不一致ガードで dispatch が黙って失敗する）。
 $build = 3000 + [int]$commits
-Write-Host "  commits=$commits -> Build $build"
+$appJson = git show "${source}:app.json"
+if ($LASTEXITCODE -ne 0) { Die 'ビルド対象コミットの app.json を読み取れませんでした。' }
+$ver = ($appJson -join "`n" | ConvertFrom-Json).expo.version
+if ($ver -notmatch '^\d+\.\d+\.\d+$') { Die 'ビルド対象コミットのアプリ版を確認できませんでした。' }
+$appLabel = if ($Variant -eq 'minimal') { 'JLPT lite' } else { 'まいにちJLPT' }
+$releaseLabel = "$appLabel $ver（ビルド $build）"
+Write-Host "  $releaseLabel"
 
 # ---- 7. dispatch -----------------------------------------------------------
 Step 7 "ビルド起動（platforms=$Platforms / variant=$Variant）"
-$dispatchResult = gh workflow run build-jlpt.yml --ref main -f platforms=$Platforms -f build_number=$build -f variant=$Variant -f ios_runner=$IosRunner
+$dispatchResult = gh workflow run build-jlpt.yml --ref main -f platforms=$Platforms -f build_number=$build -f app_version=$ver -f variant=$Variant -f ios_runner=$IosRunner
 if ($LASTEXITCODE -ne 0) { Die 'dispatch に失敗しました。' }
 $runId = [regex]::Match(($dispatchResult -join "`n"), '/actions/runs/(\d+)').Groups[1].Value
 if (-not $runId) {
   Start-Sleep -Seconds 8
   $recent = gh run list --workflow=build-jlpt.yml --event workflow_dispatch --limit 10 --json databaseId,displayTitle,headSha | ConvertFrom-Json
-  $head = git rev-parse HEAD
-  $runId = ($recent | Where-Object { $_.headSha -eq $head -and $_.displayTitle.StartsWith("$build — ") } | Select-Object -First 1).databaseId
+  $expectedTitle = "$build — $appLabel $ver $Platforms ビルド"
+  $runId = ($recent | Where-Object { $_.headSha -eq $source -and $_.displayTitle -eq $expectedTitle } | Select-Object -First 1).databaseId
 }
 if (-not $runId) { Die 'run-id を取得できませんでした。gh run list で確認してください。' }
-Write-Host "  run $runId — https://github.com/JinKato2020/safa-JLPT/actions/runs/$runId"
+$runUrl = "https://github.com/JinKato2020/safa-JLPT/actions/runs/$runId"
+$targets = switch ($Platforms) {
+  'ios' { 'iOS' }
+  'android' { 'Android' }
+  'both' { 'iOS・Android' }
+}
+Write-Output "**$releaseLabel** の${targets}ビルドを開始しました。[GitHub Actions]($runUrl)"
 
 # 1日ガード用の台帳へ記録（iOSを含む=both/ios を ios:true で残す。翌日リセットは日付で自然に）。
 try {
-  $iosFlag = if ($Platforms -eq 'android') { 'false' } else { 'true' }
-  Add-Content -Path $DISPATCH_LEDGER -Encoding utf8 -Value "{`"date`":`"$((Get-Date).ToString('yyyy-MM-dd'))`",`"build`":$build,`"platforms`":`"$Platforms`",`"variant`":`"$Variant`",`"ios`":$iosFlag,`"run`":`"$runId`"}"
+  $entry = [ordered]@{
+    date = (Get-Date).ToString('yyyy-MM-dd')
+    build = $build
+    app_version = $ver
+    platforms = $Platforms
+    variant = $Variant
+    ios = $Platforms -ne 'android'
+    run = "$runId"
+  }
+  Add-Content -Path $DISPATCH_LEDGER -Encoding utf8 -Value ($entry | ConvertTo-Json -Compress)
 } catch { Write-Host "  (台帳記録は失敗しましたが続行) $($_.Exception.Message)" -ForegroundColor DarkYellow }
 
 if ($NoWatch) {
-  $ver = (Get-Content app.json -Raw | ConvertFrom-Json).expo.version
-  Write-Host "`nv$ver($build) dispatch 済み。-NoWatch のため監視しません（運用方針）。" -ForegroundColor Green
   exit 0
 }
 
@@ -251,16 +273,15 @@ Step 8 '監視（10〜30分かかります）'
 gh run watch $runId --exit-status *> $null
 $watchExit = $LASTEXITCODE
 
-$ver = (Get-Content app.json -Raw | ConvertFrom-Json).expo.version
 $jobs = gh run view $runId --json jobs -q '.jobs[] | "\(.name): \(.conclusion)"'
 $pages = gh run list --workflow=build-jlpt.yml --event push --limit 1 --json conclusion -q '.[0].conclusion'
 
 Write-Host ''
 if ($watchExit -eq 0) {
-  Write-Host "v$ver($build) 成功" -ForegroundColor Green
+  Write-Output "**$releaseLabel** の${targets}ビルドが完了しました。[GitHub Actions]($runUrl)"
 }
 else {
-  Write-Host "v$ver($build) 失敗" -ForegroundColor Red
+  Write-Output "**$releaseLabel** の${targets}ビルドが失敗しました。[GitHub Actions]($runUrl)"
 }
 $jobs | ForEach-Object { Write-Host "  $_" }
 Write-Host "  Pages配信: $pages"

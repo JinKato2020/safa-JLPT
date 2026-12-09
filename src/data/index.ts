@@ -27,8 +27,14 @@ import kanjiCards from './words/kanjiCards.json';
 // (起動時にエントリ index.ts が setContentFiles でキャッシュを注入してから本モジュールが読まれる。)
 import { getContentFiles } from './content/source';
 import { rehydrateBanks } from './content/rehydrate';
+import { readUpperMockForms, UPPER_MOCK_PATH } from './content/upperMockCatalog';
 import { PRACTICE_VOCAB_EXAMPLES } from './content/practiceCatalog';
-const _R = rehydrateBanks(getContentFiles() as Record<string, any>); // eslint-disable-line @typescript-eslint/no-explicit-any
+const files = getContentFiles() as Record<string, any>; // eslint-disable-line @typescript-eslint/no-explicit-any
+const _R = rehydrateBanks(files);
+export const UPPER_MOCKS = readUpperMockForms(files[UPPER_MOCK_PATH]).map((form) => ({
+  ...form,
+  banks: rehydrateBanks({ 'upper/released.json': { files: form.files } }),
+}));
 import { isUpperLevel, type Category, type Level } from '../engine/engine';
 import type { PassageSet, StudyTargets } from '../quiz/passageSet';
 
@@ -403,9 +409,9 @@ export const READING = _R.READING as ReadingItem[];
 export const LISTENING = _R.LISTENING as ListeningItem[];
 export const UPPER_CHOICE_BANK = _R.UPPER_CHOICE_BANK;
 /** 読解/聴解/文章の文法の本文対訳。itemId→lang→行配列。lang は content の i18n にある言語すべて(言語追加はコード改修不要)。PassageSetPlayer 等で pickTr(l1, …) して表示。 */
-export const PASSAGE_TRANS = _R.PASSAGE_TRANS as Record<string, Record<string, string[]>>;
+export const PASSAGE_TRANS = Object.assign({}, _R.PASSAGE_TRANS, ...UPPER_MOCKS.map(({ banks }) => banks.PASSAGE_TRANS)) as Record<string, Record<string, string[]>>;
 /** 設問・選択肢の対訳。設問id→lang→{ q, choices[] }。 */
-export const Q_TRANS = _R.Q_TRANS as Record<string, Record<string, { q: string; choices: string[] }>>;
+export const Q_TRANS = Object.assign({}, _R.Q_TRANS, ...UPPER_MOCKS.map(({ banks }) => banks.Q_TRANS)) as Record<string, Record<string, { q: string; choices: string[] }>>;
 
 // 文章の文法(大問⑧・セット形式=1文章＋5設問)。旧知識バンク(passage_grammar daimon)から本セットへ移行(BANKからは除外・daimon.ts)。
 // 生成: 問題/tools(文章の文法量産パイプライン)。id=pg-<Level>-<3桁連番>、設問id=pg-<Level>-<3桁>-q5..q9。

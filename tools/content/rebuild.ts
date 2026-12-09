@@ -5,6 +5,7 @@ import { readFileSync, writeFileSync, mkdirSync, readdirSync, statSync } from 'n
 import { join } from 'node:path';
 import { buildManifest } from './manifest.ts';
 import { buildUpperRelease } from './buildUpperRelease.ts';
+import { buildUpperMock } from './buildUpperMock.ts';
 import { checkIdsUnique, checkLexiconTranslations, checkProblemIds, checkReadingChoiceVariants } from './validate.ts';
 import type { ContentFile } from './schema.ts';
 import { GRAMMAR_ENGLISH_PATH, readGrammarEnglishFile } from '../../src/data/content/grammarEnglishCatalog.ts';
@@ -28,6 +29,7 @@ function main() {
   const duplicates = checkIdsUnique(banks);
   if (duplicates.length) throw new Error(`Duplicate problem IDs: ${duplicates.join(', ')}`);
   buildUpperRelease();
+  buildUpperMock();
   const files: Record<string, { text: string; count: number }> = {};
   const practice: Record<string, unknown> = {};
   for (const abs of walk(OUT)) {
@@ -50,6 +52,9 @@ function main() {
         practice[rel] = j;
         const { vocab, grammar, kanji, forms } = readPracticeFile(rel, j);
         count = vocab.length + grammar.length + kanji.length + forms.length;
+      } else if (rel === 'upper/mock-v1.json') {
+        count = j.forms.reduce((sum: number, form: { files: { items: unknown[] }[] }) =>
+          sum + form.files.reduce((n, file) => n + file.items.length, 0), 0);
       } else count = rel === 'upper/released.json'
         ? j.files.reduce((n: number, f: { items: unknown[] }) => n + f.items.length, 0)
         : Array.isArray(j.items) ? j.items.length : (j.items ? Object.keys(j.items).length : 0);
