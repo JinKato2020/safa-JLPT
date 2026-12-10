@@ -2,7 +2,7 @@
   {
     "id": "N1-mock-001",
     "level": "N1",
-    "published": false,
+    "published": true,
     "groups": {
       "kanji_read": [
         "N1-V-K-0007",
@@ -117,7 +117,7 @@
         "N1-C-S-0014",
         "N1-C-S-0024",
         "N1-C-S-0037",
-        "N1-C-S-0049",
+        "N1-C-S-0047",
         "N1-C-S-0035",
         "N1-C-S-0043",
         "N1-C-S-0032",
@@ -133,7 +133,7 @@
   {
     "id": "N2-mock-001",
     "level": "N2",
-    "published": false,
+    "published": true,
     "groups": {
       "kanji_read": [
         "N2-V-K-0013",
@@ -258,7 +258,7 @@
         "N2-C-S-0047",
         "N2-C-S-0030",
         "N2-C-S-0020",
-        "N2-C-S-0058"
+        "N2-C-S-0056"
       ],
       "tougou_choukai": [
         "N2-C-T-0026",

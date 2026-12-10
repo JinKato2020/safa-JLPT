@@ -1,4 +1,5 @@
 {
-  "台本SHA256": "8074defbf3b4221939dbd6f3fac52995ee71b92b2ec13de88ad96a05691a902b",
-  "音声SHA256": "a2c9e4d35951c4f22092462fa69fcca5778b8b01e4ff63d54dab832044043191"
+  "放送計画SHA256": "f87b977ca18d3b46b6bed1cb28b21585ec3ea051fa42b92ccaee8aaaca7b2c7c",
+  "音声SHA256": "5e774d3613ac53dbe6e2bf2d1d872e9ab09d7059f4e0b4edb76c8f6bc5a1f37d",
+  "音声処理": "pyav"
 }

@@ -235,7 +235,7 @@ def main(argv):
     for item, segments in zip(items, plans, strict=True):
         filename = item["id"] + (".wav" if args.pilot_wav else ".m4a")
         target_dir = args.pilot or ROOT / "assets" / "audio"
-        archive = args.pilot or AUDIO / item["level"] / FOLDERS[item["subtype"]]
+        archive = args.pilot or AUDIO / item["level"] / "_master" / FOLDERS[item["subtype"]]
         target = target_dir / filename
         sidecar = target.with_suffix(".音声記録.json")
         master = None if args.pilot else archive / (item["id"] + ".wav")

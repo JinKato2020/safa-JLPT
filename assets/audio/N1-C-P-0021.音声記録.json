@@ -1,0 +1,5 @@
+{
+  "放送計画SHA256": "f2104e6a98785e9db227ec16eef72bc4452ca5837df5849be97d299d439ff45d",
+  "音声SHA256": "e9565ad3ab8e243b3cd23f05a6884fd01c9358575194efa87c6bf03ce16253ed",
+  "音声処理": "pyav"
+}

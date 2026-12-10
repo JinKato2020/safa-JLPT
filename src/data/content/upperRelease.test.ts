@@ -26,9 +26,22 @@ test('公開教材は採用した問題IDだけで、大問と級の区分を保
   assert.deepEqual(ids.map(canonicalProblemId).sort(), Object.values(releaseIds).flat().sort());
   assert.equal(new Set(ids).size, ids.length);
   for (const id of ids) assert.equal(legacyProblemId(canonicalProblemId(id)), id);
-  for (const id of ['N2-13g', 'N2-14h', 'N2-L3i', 'N1-L4g', 'N1-L4h', 'N1-L5i', 'N2-L1g']) assert.ok(!ids.includes(id));
+  for (const id of ['N2-13g', 'N2-14h']) assert.ok(!ids.includes(id));
+  const canonicalIds = new Set(ids.map(canonicalProblemId));
+  for (const id of ['N1-C-S-0049', 'N1-C-T-0023', 'N1-C-T-0027', 'N2-C-S-0058', 'N1-C-S-0061']) {
+    assert.ok(!canonicalIds.has(id), id);
+  }
   const raw = { level: 'N1', daimon: 'naiyou_tan', items: [{ id: 'N1-unreviewed' }] };
   assert.deepEqual(rehydrateBanks({ 'problems/dokkai/naiyou_tan_N1.json': raw }).READING, []);
+});
+
+test('追加の聴解素材は配信で音声付きになり、保留中のIDは混ざらない', () => {
+  const approved = new Set<string>(releaseIds.approvedListeningAudio);
+  const catalog = rehydrateBanks({ 'upper/released.json': release });
+  const items = catalog.LISTENING.filter((item) => approved.has(item.id));
+  assert.equal(items.length, approved.size);
+  assert.ok(items.length > 0);
+  assert.ok(items.every((item) => item.audio === true));
 });
 
 test('上位級の問題・小問は旧形式から変換でき、端末とクラウドの記録を引き継ぐ', () => {
