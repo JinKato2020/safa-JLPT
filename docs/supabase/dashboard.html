@@ -257,13 +257,15 @@
         <label><input type="checkbox" class="lvchk" data-g="trend" value="N5" checked> N5</label>
         <label><input type="checkbox" class="lvchk" data-g="trend" value="N4" checked> N4</label>
         <label><input type="checkbox" class="lvchk" data-g="trend" value="N3" checked> N3</label>
+        <label><input type="checkbox" class="lvchk" data-g="trend" value="N2" checked> N2</label>
+        <label><input type="checkbox" class="lvchk" data-g="trend" value="N1" checked> N1</label>
       </span>
     </h2>
     <div id="trendCharts" class="charts-wrap"></div>
   </section>
 
   <section>
-    <h2>コンテンツ利用 <span class="note">直近30日。学習コンテンツ順に、N5・N4・N3の利用者数と開いた回数を表示します。</span></h2>
+    <h2>コンテンツ利用 <span class="note">直近30日。学習コンテンツ順に、N5〜N1の利用者数と開いた回数を表示します。</span></h2>
     <p class="usage-legend">各レベルの最多利用者数に対する割合
       <span class="usage-low">25%以上</span><span class="usage-medium">50%以上</span><span class="usage-high">75%以上</span>
     </p>
@@ -277,6 +279,8 @@
         <label><input type="checkbox" class="lvchk" data-g="facet" value="N5"> N5</label>
         <label><input type="checkbox" class="lvchk" data-g="facet" value="N4"> N4</label>
         <label><input type="checkbox" class="lvchk" data-g="facet" value="N3"> N3</label>
+        <label><input type="checkbox" class="lvchk" data-g="facet" value="N2"> N2</label>
+        <label><input type="checkbox" class="lvchk" data-g="facet" value="N1"> N1</label>
       </span>
     </h2>
     <div class="scroll"><table id="tFacetAcc"></table></div>
@@ -289,6 +293,8 @@
         <label><input type="checkbox" class="lvchk" data-g="score" value="N5" checked> N5</label>
         <label><input type="checkbox" class="lvchk" data-g="score" value="N4" checked> N4</label>
         <label><input type="checkbox" class="lvchk" data-g="score" value="N3" checked> N3</label>
+        <label><input type="checkbox" class="lvchk" data-g="score" value="N2" checked> N2</label>
+        <label><input type="checkbox" class="lvchk" data-g="score" value="N1" checked> N1</label>
       </span>
     </h2>
     <div class="scroll"><table id="tScoreDist"></table></div>
@@ -446,7 +452,7 @@ function renderBugs(rows){
   $('bugCount').textContent = rows.length ? `（${rows.length}件${rows.length>=500?'＝上限・古い分はSQLで':''}）` : '（0件）';
   const el = $('tBugs');
   if(!rows.length){ el.innerHTML = '<tr><td class="empty">まだ報告はありません。</td></tr>'; return; }
-  const head = '<tr><th>日時</th><th>種類</th><th>内容</th><th>級</th><th>問題ID</th><th>大問</th><th>画面</th><th>版</th><th>端末</th><th>母語</th><th>身元</th></tr>';
+  const head = '<tr><th>日時</th><th>種類</th><th>内容</th><th>級</th><th>問題ID</th><th>大問</th><th>画面</th><th>版</th><th>端末</th><th>アプリ表示言語</th><th>身元</th></tr>';
   const body = rows.map(r => {
     const cx = (r && typeof r.context==='object' && r.context) ? r.context : {};
     const kind = BUG_KIND_LABEL[r.kind] || r.kind || '—';
@@ -654,7 +660,7 @@ function loadAnalysis(){
   ].map(id=>loadPanel(id)));
 }
 
-const CONTENT_LEVELS = ['N5', 'N4', 'N3'];
+const CONTENT_LEVELS = ['N5', 'N4', 'N3', 'N2', 'N1'];
 // 行の順序はアプリの学習メニューに合わせる。利用件数では並べ替えない。
 const CONTENT_SECTIONS = [
   [
@@ -667,6 +673,7 @@ const CONTENT_SECTIONS = [
   ],
   [
     ['exam_reading', '模試：漢字読み'], ['exam_writing', '模試：表記'],
+    ['vocab_word_formation', '模試：語形成'],
     ['vocab_context', '模試：文脈規定'], ['vocab_synonym', '模試：言い換え類語'], ['vocab_usage', '模試：用法'],
   ],
   [
@@ -674,12 +681,14 @@ const CONTENT_SECTIONS = [
   ],
   [
     ['reading_short', '模試：短文'], ['reading_medium', '模試：中文'], ['reading_long', '模試：長文'],
+    ['reading_integrated', '模試：読解の統合理解'], ['reading_argument', '模試：主張理解'],
     ['reading_info', '模試：情報検索'],
   ],
   [
     ['listening_task', '模試：課題理解'], ['listening_point', '模試：ポイント理解'],
     ['listening_outline', '模試：概要理解'], ['listening_expression', '模試：発話表現'],
     ['listening_response', '模試：即時応答'],
+    ['listening_integrated', '模試：聴解の統合理解'],
   ],
   [
     ['practice_mix', '練習問題：総合'],
@@ -742,7 +751,7 @@ function renderContentUsage(rows){
     + '</tr></thead>';
   const body = sections.map(section => {
     const tab = CONTENT_TAB_TITLES[section[0][0]];
-    const heading = tab ? `<tr><th class="usage-section" scope="rowgroup" colspan="7">${esc(tab)}</th></tr>` : '';
+    const heading = tab ? `<tr><th class="usage-section" scope="rowgroup" colspan="${1 + CONTENT_LEVELS.length * 2}">${esc(tab)}</th></tr>` : '';
     const rows = section.map(([key, label]) => {
       const cells = CONTENT_LEVELS.map(level => {
         const usage = lookup.get(key + '/' + level);
@@ -814,7 +823,7 @@ function hm(min){
   const m = Number(min||0);
   return m < 60 ? `${m}分` : `${Math.floor(m/60)}時間${m%60}分`;
 }
-const LV_ORDER = { N5:1, N4:2, N3:3, N2:4, N1:5 };
+const LV_ORDER = Object.fromEntries(CONTENT_LEVELS.map((level, index) => [level, index + 1]));
 const byLevel = (a,b) => (LV_ORDER[a.level]||9) - (LV_ORDER[b.level]||9);
 
 const REF_STATUS = { pending:'保留', qualified:'継続達成', rewarded:'報酬付与済', rejected:'無効' };
@@ -905,7 +914,7 @@ function renderLevel(level){
 // 帯の見出し(0-10 … 90-100)。b0..b9 と1対1。
 const BANDS10 = ['0–10','10–20','20–30','30–40','40–50','50–60','60–70','70–80','80–90','90–100'];
 // レベル表示の共通ヘルパー('*'=全レベル合算)。色/表示名/並び順。
-const LV_COLORS = { '*':'#8a7fd0', N5:'#3a7bc8', N4:'#2e9c6b', N3:'#c8483a' };
+const LV_COLORS = { '*':'#8a7fd0', N5:'#3a7bc8', N4:'#2e9c6b', N3:'#c8483a', N2:'#9b6619', N1:'#773d96' };
 const lvDisp = l => l==='*' ? '全' : l;
 const lvOrd  = l => l==='*' ? 0 : (LV_ORDER[l]||9);
 // 表示中(チェックon)のレベル値配列を返す。group='trend'|'facet'|'score'。
@@ -1007,7 +1016,7 @@ function multiLineChartSVG(label, series){
 }
 function renderTrend(){
   const el = $('trendCharts');
-  const sel = checkedLevels('trend');   // ['*'(全),'N5','N4','N3'] のうちonのもの
+  const sel = checkedLevels('trend');
   const all = (dailyData||[]).filter(r=> sel.includes(r.level));
   if(all.length===0){ el.innerHTML = `<div class="empty">${sel.length ? 'データがまだありません。日々の利用が溜まると推移が出ます。' : '表示するレベルを選んでください。'}</div>`; return; }
   const days = [...new Set(all.map(r=>r.day))].sort((a,b)=> String(a).localeCompare(String(b))).slice(-45);
@@ -1072,6 +1081,7 @@ function renderAvatarUsage(){
 const STOCK_COLS = [
   { g:'文字・語彙(大問)', k:'kanji_read',      l:'漢字読み' },
   { g:'文字・語彙(大問)', k:'orthography',     l:'表記' },
+  { g:'文字・語彙(大問)', k:'word_formation',  l:'語形成' },
   { g:'文字・語彙(大問)', k:'context',         l:'文脈規定' },
   { g:'文字・語彙(大問)', k:'synonym',         l:'類義',   t:'言い換え類義' },
   { g:'文字・語彙(大問)', k:'usage',           l:'用法',   t:'用法（N5には無い大問）' },
@@ -1080,13 +1090,16 @@ const STOCK_COLS = [
   { g:'文法(大問)',      k:'passage_grammar', l:'文章文法', t:'文章の文法' },
   { g:'読解(大問)',      k:'dokkai_naiyou_tan', l:'短文', t:'内容理解（短文）' },
   { g:'読解(大問)',      k:'dokkai_naiyou_chu', l:'中文', t:'内容理解（中文）' },
-  { g:'読解(大問)',      k:'dokkai_choubun',    l:'長文', t:'内容理解（長文）＝N3のみ' },
+  { g:'読解(大問)',      k:'dokkai_choubun',    l:'長文', t:'内容理解（長文）' },
+  { g:'読解(大問)',      k:'dokkai_tougou_dokkai', l:'統合理解' },
+  { g:'読解(大問)',      k:'dokkai_shuchou',    l:'主張理解' },
   { g:'読解(大問)',      k:'dokkai_joho',       l:'情報検索', t:'情報検索' },
   { g:'聴解(大問)',      k:'choukai_kadai',     l:'課題',  t:'課題理解' },
   { g:'聴解(大問)',      k:'choukai_point',     l:'ポイント', t:'ポイント理解' },
-  { g:'聴解(大問)',      k:'choukai_gaiyou',    l:'概要',  t:'概要理解＝N3のみ' },
+  { g:'聴解(大問)',      k:'choukai_gaiyou',    l:'概要',  t:'概要理解' },
   { g:'聴解(大問)',      k:'choukai_hatsuwa',   l:'発話',  t:'発話表現' },
   { g:'聴解(大問)',      k:'choukai_sokuji',    l:'即時',  t:'即時応答' },
+  { g:'聴解(大問)',      k:'choukai_tougou_choukai', l:'統合理解' },
   { g:'単語タブ',        k:'w_produce',       l:'語つくり',   t:'単語タブ: 語をかなタイルで作る' },
   { g:'単語タブ',        k:'w_gbuild',        l:'文くみたて', t:'単語タブ: 文法をかなタイルで作る' },
   { g:'単語タブ',        k:'w_gmeaning',      l:'意味えらび', t:'単語タブ: 文法の意味を4択' },
@@ -1151,7 +1164,7 @@ const dmCol = (k, label, full, grp) => ({ g:grp||'大問別 正解/母数（文�
 // 読解・聴解の大問(公式の区分)。文字語彙/文法と同じ [正解,母数] で並べる。
 const RD = '大問別 正解/母数（読解・聴解）';
 
-// 母語コード→日本語名(読みやすさ用)。未知コードはそのまま表示。
+// アプリ表示言語のコードを日本語名に変換する。未知コードはそのまま表示。
 const LANG_JA = { ja:'日本語', en:'英語', ne:'ネパール語', vi:'ベトナム語', my:'ミャンマー語', id:'インドネシア語', ko:'韓国語', zh:'中国語', bn:'ベンガル語', th:'タイ語' };
 const langLabel = code => { const c=String(code||'').toLowerCase(); return LANG_JA[c] || code; };
 
@@ -1257,8 +1270,8 @@ const COLS = [
   { g:'利用者', key:'who',   label:'ID / メール', val:r=>(r.email||r.anon_id||''),
     cell:r=> r.email ? esc(r.email) : `<span class="mono">${esc(String(r.anon_id||'').slice(0,8))}</span>` },
   { g:'言語プロフィール', key:'nickname',    label:'名前', title:'本人が設定した表示名', val:r=>r.nickname||'', cell:r=> esc(r.nickname||'—') },
-  { g:'言語プロフィール', key:'geo_country',label:'国名', title:'接続国=IP由来のおおよその国(user_geo)。母語とは独立=英語話者でも日本にいれば「日本」。ログイン者のみ・匿名は—', val:r=>r.geo_country||'', cell:r=> esc(countryLabel(r.geo_country)) },
-  { g:'言語プロフィール', key:'l1',          label:'母語', title:'ユーザーが選んだUI言語(=学習者の母語)。未選択は端末言語', val:r=>r.l1||'', cell:r=> esc(r.l1? langLabel(r.l1) : '—') },
+  { g:'言語プロフィール', key:'geo_country',label:'国名', title:'ログイン時にIPから推定した接続国。匿名利用者は—', val:r=>r.geo_country||'', cell:r=> esc(countryLabel(r.geo_country)) },
+  { g:'言語プロフィール', key:'l1',          label:'アプリ表示言語', title:'メニューやボタンの表示言語。初期値は端末の優先言語をもとに決まります', val:r=>r.l1||'', cell:r=> esc(r.l1? langLabel(r.l1) : '—') },
   // アプリ利用時間は「言語プロフィール」と「利用者(種別/状態)」の間に配置(ユーザー指定)。左固定列に含める。
   { g:'活動', key:'study_min',  label:'アプリ利用時間', num:1, title:'累計のアプリ利用時間(前面・アクティブな時間。ホームや設定の閲覧も含む。対応版では15秒ごとに加算、60秒ごとと中断時に送信)', val:r=>numOr(r.study_min),  cell:r=> hm(r.study_min ?? 0) },
   { g:'活動', key:'study_sessions', label:'学習回数', num:1,
@@ -1298,19 +1311,22 @@ const COLS = [
   { g:'カバー率', key:'cov_kanji',   label:'漢字', num:1, val:r=>numOr(r.cov_kanji),   cell:r=> pct(r.cov_kanji) },
   { g:'カバー率', key:'cov_vocab',   label:'語彙', num:1, val:r=>numOr(r.cov_vocab),   cell:r=> pct(r.cov_vocab) },
   { g:'カバー率', key:'cov_grammar', label:'文法', num:1, val:r=>numOr(r.cov_grammar), cell:r=> pct(r.cov_grammar) },
-  dmCol('kanji_read','漢字読み'), dmCol('orthography','表記'), dmCol('context','文脈規定'),
+  dmCol('kanji_read','漢字読み'), dmCol('orthography','表記'), dmCol('word_formation','語形成'), dmCol('context','文脈規定'),
   dmCol('synonym','類義','言い換え類義'), dmCol('usage','用法','用法（N5には出ない大問）'),
   dmCol('grammar_form','文法形式'), dmCol('order','並べ替え'), dmCol('passage_grammar','文章文法','文章の文法'),
   dmCol('dokkai_naiyou_tan','読解:短文','読解 内容理解（短文）',RD),
   dmCol('dokkai_naiyou_chu','読解:中文','読解 内容理解（中文）',RD),
-  dmCol('dokkai_choubun','読解:長文','読解 内容理解（長文）＝N3のみ',RD),
+  dmCol('dokkai_choubun','読解:長文','読解 内容理解（長文）',RD),
+  dmCol('dokkai_tougou_dokkai','読解:統合','読解 統合理解',RD),
+  dmCol('dokkai_shuchou','読解:主張','読解 主張理解',RD),
   dmCol('dokkai_joho','読解:情報','読解 情報検索',RD),
   dmCol('choukai_kadai','聴解:課題','聴解 課題理解',RD),
   dmCol('choukai_point','聴解:ポイント','聴解 ポイント理解',RD),
-  dmCol('choukai_gaiyou','聴解:概要','聴解 概要理解＝N3のみ',RD),
+  dmCol('choukai_gaiyou','聴解:概要','聴解 概要理解',RD),
   dmCol('choukai_hatsuwa','聴解:発話','聴解 発話表現',RD),
   dmCol('choukai_sokuji','聴解:即時','聴解 即時応答',RD),
-  { g:RD, key:'daimon_learned', label:'合計', num:1, title:'全大問（文字語彙5＋文法3＋読解4＋聴解5）の合計',
+  dmCol('choukai_tougou_choukai','聴解:統合','聴解 統合理解',RD),
+  { g:RD, key:'daimon_learned', label:'合計', num:1, title:'その級の全大問の合計',
     val:r=>numOr(r.daimon_learned),
     cell:r=> r.daimon ? `${r.daimon_learned ?? 0}/${r.daimon_total ?? 0}` : '<span class="off">—</span>' },
   { g:'活動', key:'mylist_count', label:'単語帳', num:1, title:'私の単語帳に入れた語数', val:r=>numOr(r.mylist_count), cell:r=> (r.mylist_count ?? 0) },
@@ -1321,7 +1337,7 @@ const COLS = [
   { g:'活動', key:'streak',     label:'継続',   num:1, title:'連続学習日数',         val:r=>numOr(r.streak),     cell:r=> (r.streak ?? 0) },
   { g:'活動', key:'days',       label:'日数',   num:1, title:'データを送ってきた日数(使った日数)', val:r=>numOr(r.days), cell:r=> (r.days ?? '—') },
 ];
-const FROZEN_COUNT = 8; // 利用者一覧で左に固定表示する列数（ID/メール・名前・国名・母語・アプリ利用時間・学習回数・種別・状態）
+const FROZEN_COUNT = 8; // 利用者一覧で左に固定表示する列数（ID/メール・名前・国名・アプリ表示言語・アプリ利用時間・学習回数・種別・状態）
 const isFirstOfGroup = (i) => i===0 || COLS[i-1].g !== COLS[i].g;
 // 同じグループ内でも罫線を入れたい境界(大問の意味の切れ目)。この列の左に縦罫線を引く。
 //  d_grammar_form=文字語彙|文法 / d_choukai_kadai=読解|聴解 / daimon_learned=聴解|合計

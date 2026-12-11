@@ -86,7 +86,7 @@ test('user study count renders in its actual column scope without summary helper
   assert.equal(cols[cols.indexOf(count) - 1].key, 'study_min');
 });
 
-test('content usage shows one row per menu in fixed order with N5, N4, N3 pairs', () => {
+test('content usage shows one row per menu in fixed order with N5 through N1 pairs', () => {
   const html = fs.readFileSync(path.join(__dirname, 'dashboard.html'), 'utf8');
   const start = html.indexOf('const CONTENT_LEVELS =');
   const end = html.indexOf('// 関係・報告タブ', start);
@@ -105,6 +105,10 @@ test('content usage shows one row per menu in fixed order with N5, N4, N3 pairs'
     {content:'exam_mix', level:'N4', users:'4', opens:'21'},
     {content:'practice_mix', level:'N4', users:'1', opens:'4'},
     {content:'grammar_lessons', level:'N3', users:'1', opens:'2'},
+    {content:'vocab_word_formation', level:'N2', users:'7', opens:'29'},
+    {content:'reading_integrated', level:'N2', users:'5', opens:'11'},
+    {content:'reading_argument', level:'N1', users:'4', opens:'12'},
+    {content:'listening_integrated', level:'N1', users:'8', opens:'19'},
     {content:'study_list', level:'N5', users:'100', opens:'300'},
     {content:'listening_drill', level:'N5', users:'100', opens:'300'},
     {content:'expression', level:'N5', users:'100', opens:'300'},
@@ -113,15 +117,15 @@ test('content usage shows one row per menu in fixed order with N5, N4, N3 pairs'
     ...['reading_general', 'listening_general', 'general_quiz', 'kanji_recognition', 'general_drill', 'dictionary_general']
       .map(content => ({content, level:'N5', users:'100', opens:'300'})),
   ]);
-  const headers = [...table.innerHTML.matchAll(/scope="colgroup" colspan="2">(N[345])/g)].map(m => m[1]);
-  assert.deepEqual(headers, ['N5', 'N4', 'N3']);
-  assert.deepEqual([...table.innerHTML.matchAll(/scope="rowgroup" colspan="7">([^<]+)/g)].map(m => m[1]),
+  const headers = [...table.innerHTML.matchAll(/scope="colgroup" colspan="2">(N[1-5])/g)].map(m => m[1]);
+  assert.deepEqual(headers, ['N5', 'N4', 'N3', 'N2', 'N1']);
+  assert.deepEqual([...table.innerHTML.matchAll(/scope="rowgroup" colspan="11">([^<]+)/g)].map(m => m[1]),
     ['ホーム', '試験問題', '練習問題', '書庫', 'その他']);
   const rows = [...table.innerHTML.matchAll(/<tr><th scope="row">([^<]+)<\/th>(.*?)<\/tr>/g)];
   const labels = rows.map(row => row[1]);
   assert.deepEqual(labels.slice(0, 4), ['AIコーチ', 'ホーム：苦手な分野に挑戦する', '試験問題：総合', '模試試験']);
-  assert.deepEqual(labels.slice(4, 13), [
-    '模試：漢字読み', '模試：表記', '模試：文脈規定', '模試：言い換え類語', '模試：用法',
+  assert.deepEqual(labels.slice(4, 14), [
+    '模試：漢字読み', '模試：表記', '模試：語形成', '模試：文脈規定', '模試：言い換え類語', '模試：用法',
     '模試：文法形式', '模試：文の組み立て', '模試：文章の文法', '模試：短文',
   ]);
   const i = labels.indexOf('練習：漢字リスト');
@@ -129,17 +133,26 @@ test('content usage shows one row per menu in fixed order with N5, N4, N3 pairs'
   assert.deepEqual(labels.slice(i, i+7), ['練習：漢字リスト', '練習：部首', '練習：書き取り', '練習：意味', '練習：読み', '練習：似た漢字', '練習：聞き取り']);
   assert.deepEqual(labels.slice(-12), ['練習：文法リスト', '練習：文法教材', '練習：文法の意味', '練習：文をつくる', '辞書：漢字', '辞書：語彙', '辞書：文法', '辞書：単語帳', '日本語の町', 'ショップ', 'アカウント', '設定']);
   const cells = row => [...row[2].matchAll(/<td[^>]*>([^<]+)/g)].map(m => m[1]);
-  assert.deepEqual(cells(rows[1]), ['0人', '0回', '0人', '0回', '2人', '3回']);
-  assert.deepEqual(cells(rows[i - 1]), ['0人', '0回', '1人', '4回', '0人', '0回']);
-  assert.deepEqual(labels.filter(label => label.includes('総合')), ['試験問題：総合', '練習問題：総合']);
+  assert.ok(rows.every(row => cells(row).length === 10));
+  assert.deepEqual(cells(rows[1]).slice(0, 6), ['0人', '0回', '0人', '0回', '2人', '3回']);
+  assert.deepEqual(cells(rows[i - 1]).slice(0, 6), ['0人', '0回', '1人', '4回', '0人', '0回']);
+  assert.deepEqual(labels.filter(label => label.endsWith('：総合')), ['試験問題：総合', '練習問題：総合']);
   for (const removed of ['練習：初回学習', '練習：試験問題の復習', '練習：会話と表現', '練習：学習カードの復習', '練習：総合']) {
     assert(!labels.includes(removed));
   }
-  assert.deepEqual(cells(rows[2]), ['0人', '0回', '4人', '21回', '0人', '0回']);
-  assert.deepEqual(cells(rows[4]), ['1人', '100回', '0人', '0回', '3人', '30回']);
-  assert.deepEqual(cells(rows[5]), ['0人', '0回', '20人', '40回', '0人', '0回']);
+  assert.deepEqual(cells(rows[2]).slice(0, 6), ['0人', '0回', '4人', '21回', '0人', '0回']);
+  assert.deepEqual(cells(rows[4]).slice(0, 6), ['1人', '100回', '0人', '0回', '3人', '30回']);
+  assert.deepEqual(cells(rows[5]).slice(0, 6), ['0人', '0回', '20人', '40回', '0人', '0回']);
+  for (const [label, counts] of [
+    ['模試：語形成', ['7人', '29回', '0人', '0回']],
+    ['模試：読解の統合理解', ['5人', '11回', '0人', '0回']],
+    ['模試：主張理解', ['0人', '0回', '4人', '12回']],
+    ['模試：聴解の統合理解', ['0人', '0回', '8人', '19回']],
+  ]) {
+    assert.deepEqual(cells(rows.find(row => row[1] === label)).slice(6), counts);
+  }
   const dictionary = rows.find(row => row[1] === '辞書：語彙');
-  assert.deepEqual(cells(dictionary), ['2人', '10回', '0人', '0回', '0人', '0回']);
+  assert.deepEqual(cells(dictionary).slice(0, 6), ['2人', '10回', '0人', '0回', '0人', '0回']);
   assert.match(rows[4][2], /usage-medium">1人<\/td><td class="num usage-medium">100回/);
   assert.match(rows[4][2], /class="num level-start">0人/);
   assert.match(dictionary[2], /usage-high">2人/);

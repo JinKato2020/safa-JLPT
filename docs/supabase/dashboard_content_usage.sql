@@ -6,7 +6,7 @@ with raw as (
   from public.tel_event
   where name = 'screen_view'
     and created_at >= now() - interval '30 days'
-    and level in ('N3', 'N4', 'N5')
+    and level in ('N1', 'N2', 'N3', 'N4', 'N5')
 ), menu_map(raw_content, content) as (
   values
     ('Quiz:kanji_read', 'exam_reading'), ('KanjiRecognition:read', 'kanji_reading'),
@@ -16,6 +16,7 @@ with raw as (
     ('Quiz:orthography', 'exam_writing'), ('WordDrill:vWriting', 'vocab_writing'),
     ('WordDrill:vMeaning', 'vocab_meaning'), ('WordDrill:vProduce', 'vocab_produce'),
     ('ListeningQuiz:vocab', 'vocab_listening'),
+    ('Quiz:word_formation', 'vocab_word_formation'),
     ('Quiz:context', 'vocab_context'), ('Quiz:synonym', 'vocab_synonym'), ('Quiz:usage', 'vocab_usage'),
     ('Quiz:grammar_form', 'grammar_form'), ('Quiz:order', 'grammar_order'),
     ('Quiz:passage_grammar', 'grammar_passage'), ('PassageGrammar', 'grammar_passage'),
@@ -24,9 +25,10 @@ with raw as (
     ('GrammarLessons', 'grammar_lessons'),
     ('Reading:naiyou_tan', 'reading_short'), ('Reading:naiyou_chu', 'reading_medium'),
     ('Reading:choubun', 'reading_long'), ('Reading:joho', 'reading_info'),
+    ('Reading:tougou_dokkai', 'reading_integrated'), ('Reading:shuchou', 'reading_argument'),
     ('Listening:kadai', 'listening_task'), ('Listening:point', 'listening_point'),
     ('Listening:gaiyou', 'listening_outline'), ('Listening:hatsuwa', 'listening_expression'),
-    ('Listening:sokuji', 'listening_response'),
+    ('Listening:sokuji', 'listening_response'), ('Listening:tougou_choukai', 'listening_integrated'),
     ('PosterAudio', 'poster'),
     ('Quiz:review', 'review'), ('Quiz:expression', 'expression'),
     ('Mock:full', 'mock'), ('Mock:mini', 'mock'),
